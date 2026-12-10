@@ -900,6 +900,22 @@ and to a service worker that lists none and fetches none by itself.
 it runs the tool's own tests (`scripts/bird-side/sightings/test_sightings.py`),
 the tests of the way in and of the check (`test_take_in.py`, which makes its runs in folders of temporary files and plants its faults there),
 and `sightings_check.py` on the repository;
+it names the tests of the tool that must go on being tried:
+a file whose keys are codes,
+every line of which is joined to its card by the bird's name,
+a line whose name is no card's,
+which goes by a number of the table of keys,
+the table of names (every card's own name, a name for one card and no second, a table that says otherwise, which is refused, and the one changed cell that joins a name that waits for a person's yes),
+a card's own name that waits where the repository's review of the species says it is another bird's today or a part of the card's bird,
+which gives its card no square until one cell says yes,
+a name of an old book,
+which names its leaf,
+the words read there and every step of its tie,
+a name with lines in two files,
+the region of a name that is a card's in one region alone (named places inside it and outside, its edges on whole and half degrees and on no border of a state, the squares outside it counted apart),
+the request the tool writes and the request that follows it,
+and the proposal from GBIF's own list of names,
+which joins nothing;
 it names the tests of the way in that must go on being tried:
 made-up counts,
 a record that does not name what its map rests on,
@@ -909,13 +925,19 @@ the eight hexagons,
 a made-up piece planted in the data,
 a text that is neither a fixed word nor a named text of the record,
 a line that is not the coast's,
-and records of two downloads.
+records that do not all name the same download,
+a run of two files read as one,
+whose records name both,
+and a name joined for a region,
+which a record has to say as the table of names says it.
 It holds the sightings' folders to being none that the way in of the bird pages owns,
 no program of the folder to asking a host for anything,
 the frame's style sheet to the tool's own rules for its piece and to no rule for a dark page and no `visibility`,
 the frame's code to no `innerHTML`,
 the frame's words to the first lines of the sightings' approved list,
 every line of that list to being a row of every language file,
+but for the legend's line of a name that is joined for a region,
+which it holds to standing last in the list and to a row of the table of names,
 the service worker's lists to naming no file of the sightings,
 and what the site serves to saying nothing of made-up counts.
 The scripts are plain Python with no package and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
@@ -5022,10 +5044,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
 
 ### The map of recorded sightings
 
-A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from one download of GBIF's counts.
+A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **No bird has such a map yet.**
-The download has not been made, `src/assets/data/bird-sightings/index.json` names no bird, and for a visitor every page is what it was.
-What is here is the tool that draws the maps, the one way they come in, the check, and the frame a page shows them in, built and held on made-up counts.
+No download has been taken in, `src/assets/data/bird-sightings/index.json` names no bird, and for a visitor every page is what it was.
+What is here is the tool that writes the request and draws the maps, the one way they come in, the check, and the frame a page shows them in, built and held on made-up counts.
 **With the first maps some browser tests of other files go red**, because they speak of a bird's page as it is without one: `e2e/README.md` names them, after the frame's own tests.
 [scripts/bird-side/sightings/README.md](scripts/bird-side/sightings/README.md) is the guide, in the order of a download, and [RULES.md](scripts/bird-side/sightings/RULES.md) beside it has the rules.
 
@@ -5034,12 +5056,115 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   A bird's record (`scripts/bird-side/sightings/record/<bird>.json`) keeps the DOI of the download,
   its date,
   its licence,
-  the SHA-256 of the file of counts and the bird's key at GBIF,
+  the SHA-256 of the file of counts,
+  and the keys and the names the bird's lines came under,
+  as the file gave them,
   and the map is made from the record alone.
   The credit under every map names the download as GBIF asks, names the licence as the download states it, and says that this site uses the counts for no commercial purpose.
   That sentence has to stay true: the licence to expect is CC BY-NC 4.0.
   **No program of the repository asks GBIF or the DOI's host for anything**: not the tool, not a test, not a check of a link (`test/bird-sightings.test.mjs` holds the folder's programs to it).
   The file of counts and GBIF's record of the download are never in the repository.
+- **The tool writes the request, and a person sends it.**
+  `python3 -I -B scripts/bird-side/sightings/sightings_request.py` prints the request for every card:
+  the names the table of names says are asked for,
+  sorted,
+  in a `species IN (…)`,
+  and records whose `occurrencestatus` is `DETECTED`.
+  It is the first request's text with exactly those two changes.
+  That request asked for records whose status is `PRESENT`,
+  and in a download a record's status is `DETECTED` or `NOT_DETECTED`;
+  and it asked for the birds by the numbers of the table of keys,
+  which are not a download's keys (the next point).
+  `--other-names`, with `--cards` for a list of cards, prints the request that follows the full one: the names of those cards that the table marks for it and that the full request does not ask.
+  **The files of the two requests are read as one**,
+  both handed to `sightings.py`,
+  and a name's lines lie in one file:
+  the tool refuses two files that share a name,
+  or a key whose lines carry no name,
+  so that no record is counted twice,
+  and it does not take the newer file's lines for the older's.
+  A bird's record then names each download, and its credit has the sentence for each.
+  GBIF's record of a finished download says `SUCCEEDED`, which was read in the records of finished downloads; the tool takes no other word for finished.
+  A download's record holds its request,
+  and the tool holds that request to the maps' words (`held_to()`):
+  it has to count from the year 2000 on,
+  and to leave eBird's dataset out exactly when the maps say that eBird's records are not counted.
+- **A line of the file finds its card by the bird's name.**
+  A line of the file of counts carries a key (`specieskey`), a name (`species`), a half-degree square, its records and its years.
+  **In a download the key is a code of capital letters and figures, and on some lines a whole number**; the tool keeps it as text, and a key's form never stops the reading.
+  **The numbers of `scripts/bird-side/sightings/keys.tsv` are Wikidata's statements ("GBIF taxon ID" of the bird's item) and not the keys a download gives**,
+  so nothing asks by them and no line is looked up by them first.
+  That table stays, byte for byte, as the list of the cards with their scientific names.
+  A line is joined to a card by its name,
+  through the table of names beside it,
+  `names.tsv`:
+  the card,
+  a name a line may carry for it,
+  the name's kind,
+  whether a request asks for it,
+  whether it is joined,
+  a region where it is joined for one alone,
+  and where the name comes from.
+  **A name belongs to exactly one card**, and the tool refuses a table that says otherwise, with both cards named.
+  **Every row says where its name comes from**,
+  a file of this repository or a document that was read,
+  with the statement,
+  and no name is written from memory:
+  the card's own name from the table of keys;
+  a name the first request asked a card by,
+  from that request's list;
+  the taxon name of the card's item at Wikidata,
+  an English alias of it that is a scientific name and the taxon name of an item it names as a synonym,
+  each with the item,
+  its revision and the day it was read;
+  the name GBIF's own list of names files the bird under;
+  the name eBird's taxonomy has for the bird,
+  from `scripts/species/ebird-match.json`;
+  and a name an old book prints for the bird,
+  by the Internet Archive's item,
+  the leaf and the words that were read there,
+  with every step that ties the printed name to the card's bird and the place of each.
+  The words are the scan's text as a machine read it, or a line read on the picture of the page, and nobody has held a tie to the books themselves.
+  A line whose name is no card's goes by its key where that is a number of the table of keys,
+  and the report says how many lines went that way;
+  every other line is no card's and is listed by key and name (`no-card.tsv`).
+  A name under two keys and a card whose lines came under two names are said in the report, and their squares are added up.
+  [The tool's README](scripts/bird-side/sightings/README.md) has the table's columns, its kinds and the report's parts.
+- **Some lines are read and counted apart, and give a card no square and no map.**
+  The report names each such group with its card, its name, its lines, its records and why.
+  **A name that GBIF's list alone,
+  or eBird's taxonomy alone,
+  ties to a card is joined by a person's yes and in no other way**:
+  until then its cell of the table says `to be confirmed`,
+  and the yes is that one cell changed to `confirmed on` and the day.
+  **A card's own name waits in the same way where the repository's review of the species (`scripts/species/overrides.json`) says that the name is another bird's today,
+  or a part of the card's bird,
+  and GBIF's list of names holds another name of the split**:
+  the Barn Owl's (card 22),
+  the Yellow Warbler's (707),
+  the Australasian Pipit's (264) and the Rufous-Naped Wren's (672),
+  each row with the review's words.
+  Such a card has no map until a person has said yes.
+  A name of an old book that Wikispecies alone ties to the card's bird waits in the same way.
+  The tool's README has, under "What the rule does not stop", what nothing here sees: a split the review does not speak of, or a name under which GBIF files a second bird.
+  **The lines of a whole species are never the lines of a card that is one race of it**: the request asks for the species, because a download has no line under a race's name, and such a card has no map.
+  **A name can be a card's in one region alone.**
+  GBIF files the Australian Zebra Finch (card 272) under a name that also holds another finch, of the Lesser Sundas, and introduced birds elsewhere.
+  The name is joined for "mainland Australia and Tasmania":
+  boxes in whole and half degrees,
+  each edge with its reason,
+  in `sightings_region.py`,
+  which the tool's tests hold to named places inside and outside and to the coast of the map base.
+  A square of the name outside the boxes is counted apart and is never drawn or added to the card's numbers.
+  An island that lies in a square of the coast's own box is in, no edge lies on the border of a state, and nothing of a region is drawn on any map.
+  The legend of such a map has one line more, "records filed under T. guttata, Australia only", and a piece carries it exactly when its record says the name and the region.
+- **GBIF's own list of names gives a proposal and joins nothing.**
+  `sightings_names.py`,
+  with that list (a small download of its own: a line for every name GBIF files records of birds under) and a run's folder,
+  writes for every card the run found no line for the card's names that the list holds,
+  and the list's names in the card's genus that are no card's,
+  each with its records.
+  A person reads it; no table is changed by it.
 - **The maps come in by one command,
   and no file it writes is changed by hand**:
   `python3 -I -B scripts/bird-side/sightings/sightings_take_in.py <run>`,
@@ -5056,7 +5181,9 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   a text that is neither a fixed word nor a named text of the record,
   markup the site's lists do not let in,
   a line that is not the coast's,
-  and records of two downloads.
+  records that do not all name the same download or downloads,
+  a record that does not say which keys and which names its lines came under,
+  and a record that says another thing of a name's region than the table of names.
   `sightings_check.py`, inside `npm run test:data`, holds the repository to the same.
   **These folders are not the bird pages'**:
   `take-in.py` owns five folders whole and takes out of them what a hand-over does not give,
@@ -5148,6 +5275,10 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   the component hands them to the translation as it does a part's `labels`.
   Each is a row of the `Other` sheet and of every language file, as a part's fixed words are: `scripts/bird-side/add-labels.py` reads the pages' list and then this one.
   None is translated today, so every language shows them in English, inside the part's `lang="en"`; a word that a language has says that language (`relabel()`).
+  **One line of the list is no row yet**: the legend's line of a name that is joined for a region, "records filed under T. guttata, Australia only", the last line of the list.
+  It is a bird's name and a place's, no language file has it, and every language shows it as it is written.
+  `test/bird-sightings.test.mjs` leaves lines of that shape out of what it asks the language files for, and holds them to being exactly the lines that the table's rows with a region make.
+  The next run of `add-labels.py` makes it a row of the sheets like the others, for a translator who wants the place's name in the language.
 - **On paper** the frame is the view that is on, with its lands, without chips and arrows.
 - **Offline.**
   No file of the sightings is in a list of the service worker:
@@ -8572,7 +8703,9 @@ the tests of the tool that draws the maps of recorded sightings,
 the tests of their way in and the check of the repository are plain Python with no dependency and make no request,
 and CI runs them inside `npm run test:data` (see "The map of recorded sightings");
 the browser tests run `made_up_site.py` for the made-up maps they answer a page with;
-only the tool on a download (`sightings.py`) and the way in (`sightings_take_in.py`) are run by hand.
+only the request's writer (`sightings_request.py`),
+the tool on a download (`sightings.py`),
+the proposal from GBIF's list of names (`sightings_names.py`) and the way in (`sightings_take_in.py`) are run by hand.
 
 Source spreadsheets in [scripts/transform/](scripts/transform/),
 transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):

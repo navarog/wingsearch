@@ -3,6 +3,10 @@
 
     python3 -I made_up.py five <out.zip> --keys <table of keys> --map <folder> --lists <folder> [--form squares|cell]
     python3 -I made_up.py large <out.zip> --keys <table of keys> --map <folder> --lists <folder> [--lines 3000000]
+    python3 -I made_up.py codes <out.zip> --keys <table of keys> --map <folder> --lists <folder>
+    python3 -I made_up.py follow-up <out.zip> --keys <table of keys> [--clash]
+    python3 -I made_up.py probe <out.zip> --keys <table of keys>
+    python3 -I made_up.py names-list <out.zip> --keys <table of keys>
 
 Nothing this program writes is data. No count stands where anybody saw a bird: a count stands where a seeded
 run of numbers put it, inside the lands that the bird's existing map already fills (its list in --lists, the
@@ -24,6 +28,27 @@ birds that have a list in --lists get the counts `five` would give them, inside 
 bird gets a block of squares round a square of land that the seeded run picks, which says nothing of the bird
 and is there to be read, not drawn.
 
+`five` and `large` write the numbers of the table of keys into the column specieskey, as the tool's first
+days took a download to do. A download writes codes of capital letters and figures there, and the tool finds
+a line's card by its name. The three other files are in a download's own shapes, with made-up codes:
+
+`codes` is the full request's shape (specieskey, species, lat_cell, lon_cell, records, years, datasets; a table
+named .csv and divided by tabs, as a download's is). It holds the five birds of `five`, square for square, each
+under its own name and a code, and beside them every case of the join by name (CASES below says what each is):
+a name no card has, under two codes; a card under another name of the table of names; a name under two codes;
+a card under two names in one square; the species of two cards that are one race of it; a card whose name of
+three words is asked by two; a name in double quotes; a name that waits for a person's yes; and a name that is
+joined for a region alone, with squares inside the region, on its edge and outside it.
+
+`follow-up` is the shape of the file of a request that follows the full one with further names: a card whose
+lines lie in it alone, a card that has lines in `codes` under its own name and here under another, and a name
+of no card. The two files are read as one. With --clash it also holds a name that `codes` holds, which the
+reading of the two refuses.
+
+`probe` is the shape of a small download that counts a few birds by licence, kind of record and status and
+has no squares. `names-list` is the shape of a list of GBIF's own names (specieskey, species, genus, family,
+records): the names of a few genera, some of them names of the table of names and some names of no card.
+
 The same seed gives the same file, byte for byte: every number comes from random.Random(seed).random() alone,
 the lines are written in one order, and the zip carries one fixed date.
 
@@ -42,14 +67,24 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from sightings_grid import LAT_CELLS, LON_CELLS  # noqa: E402
 from sightings_land import Land  # noqa: E402
-from sightings_read import read_keys, square_cell, NAMES_OF_CARDS_WITHOUT_A_KEY  # noqa: E402
+from sightings_read import read_keys, square_cell  # noqa: E402
 
 SEED = 20261206
 COMMENT = b'Made-up counts, not data. Written by made_up.py from a seeded run of numbers.'
 TABLE = 'made-up-counts.tsv'
+TABLE_AS_A_DOWNLOADS = 'made-up-counts.csv'      # a download names its table .csv and divides it by tabs
+TABLE_OF_A_PROBE = 'made-up-probe.csv'
+TABLE_OF_NAMES = 'made-up-names.csv'
 FIVE = (2, 194, 435, 232, 357)
 SPARSE = (357,)
 YEARS_MOST = 27                                  # 2000 to 2026
+# The three cards the table of keys has no number for, and the names `large` writes their lines under: names
+# of the table of names for these cards, in the order the tool's first request asked them.
+NAMES_OF_CARDS_WITHOUT_A_KEY = {
+    178: ('Accipiter gentilis', 'Astur gentilis'),
+    399: ('Phasianus versicolor',),
+    653: ('Nannopterum brasilianum', 'Nannopterum brasilianus', 'Phalacrocorax brasilianus'),
+}
 
 
 def _pick(rng, items):
@@ -136,7 +171,7 @@ def filled_squares(land, bird_list):
     return inside
 
 
-def _write(path, lines, form):
+def _write(path, lines, form, table=TABLE):
     head = ('specieskey', 'species', 'lat_cell', 'lon_cell', 'records', 'years', 'datasets') if form == 'squares' else \
            ('specieskey', 'species', 'cell', 'records', 'years', 'datasets')
     text = io.StringIO()
@@ -144,12 +179,16 @@ def _write(path, lines, form):
     for key, species, lat, lon, records, years, datasets in lines:
         where = '%d\t%d' % (lat, lon) if form == 'squares' else square_cell(lat, lon)
         text.write('%s\t%s\t%s\t%d\t%d\t%d\n' % (key, species, where, records, years, datasets))
-    info = zipfile.ZipInfo(TABLE, date_time=(2026, 12, 6, 0, 0, 0))
+    _zip(path, table, text.getvalue())
+
+
+def _zip(path, table, text):
+    info = zipfile.ZipInfo(table, date_time=(2026, 12, 6, 0, 0, 0))
     info.compress_type = zipfile.ZIP_DEFLATED
     info.external_attr = 0o644 << 16
     with zipfile.ZipFile(path, 'w') as z:
         z.comment = COMMENT
-        z.writestr(info, text.getvalue().encode('utf-8'), compresslevel=6)
+        z.writestr(info, text.encode('utf-8'), compresslevel=6)
 
 
 def _shuffled(rng, lines):
@@ -161,7 +200,7 @@ def _shuffled(rng, lines):
 
 def five(args):
     land = Land(args.map)
-    cards, _, _ = read_keys(args.keys)
+    cards, _ = read_keys(args.keys)
     by_card = {c['card']: c for c in cards}
     lines = []
     for card in FIVE:
@@ -178,7 +217,7 @@ def five(args):
 
 def large(args):
     land = Land(args.map)
-    cards, _, _ = read_keys(args.keys)
+    cards, _ = read_keys(args.keys)
     rng = random.Random(args.seed)
     anywhere = sorted(land.squares_of('world'))
     per_bird = args.lines / float(len(cards))
@@ -230,9 +269,174 @@ def large(args):
     print('made-up: %d lines for %d cards in %s' % (len(kept), len(cards), os.path.basename(args.out)))
 
 
+# ---------------------------------------------------------------- a download's own shapes: codes, and names
+
+_CODE_SIGNS = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+
+# The cases of `codes` beside the five birds: (what the case is, the card or None, the name as the file writes
+# it, how many codes the name comes under, the squares of each code: (lat_cell, lon_cell, records, years)).
+# The names are names of the table of names for the card; the test of the table holds each to its kind.
+# A name that is joined for a region alone (card 272, within "mainland Australia and Tasmania"): a block of
+# squares well inside the region; a square in the last row inside its north edge (11.0 south) and one in the last
+# column inside its east edge (154.0 east); the squares just beyond those two edges; and squares far outside it
+# (two on Timor, one in Puerto Rico, one in Portugal).
+REGION_INSIDE = tuple((lat, lon, 5, 3) for lat in range(-60, -40) for lon in range(256, 276))
+REGION_EDGE_IN = ((-23, 262, 7, 3), (-60, 307, 6, 2))
+REGION_EDGE_OUT = ((-22, 262, 9, 3), (-60, 308, 8, 2))
+REGION_OUT = ((-21, 247, 40, 6), (-18, 251, 12, 4), (36, -133, 25, 5), (77, -19, 30, 5))
+
+CASES = (
+    ('a name no card has, under two codes', None, 'Avis ignota', (((10, 10, 3, 1), (10, 11, 4, 1), (11, 10, 2, 1)), ((10, 10, 5, 2), (12, 10, 1, 1)))),
+    ('a second name no card has', None, 'Avis incognita', (((-20, 40, 6, 2),),)),
+    ('a card under another name of the table of names', 100, 'Dryobates pubescens', (((84, -180, 9, 3), (84, -179, 4, 2), (85, -180, 2, 1)),)),
+    ('a name under two codes, one square under both', 227, 'Actitis macularius', (((80, -200, 5, 2), (81, -200, 2, 1)), ((80, -200, 7, 4), (82, -200, 1, 1)))),
+    ('a card under two names in one square: its own name', 178, 'Accipiter gentilis', (((100, 20, 4, 2), (100, 21, 6, 3)),)),
+    ('a card under two names in one square: its other name', 178, 'Astur gentilis', (((100, 20, 3, 1),),)),
+    ('the species of a card that is one race of it', 481, 'Anser caerulescens', (((90, -150, 30, 5), (91, -150, 12, 4), (92, -150, 7, 2)),)),
+    ('the species of a second card that is one race of it', 530, 'Sternula nereis', (((-72, 348, 8, 3), (-73, 348, 2, 1)),)),
+    ('a card whose name of three words is asked by two', 399, 'Phasianus versicolor', (((70, 276, 11, 4), (71, 276, 5, 2)),)),
+    ('the species that card is not asked by: another card\'s own name', 503, 'Phasianus colchicus', (((104, 2, 14, 5), (104, 3, 6, 2)),)),
+    ('a name in double quotes', 91, '"Corvus corax"', (((120, 30, 16, 6), (121, 30, 3, 1)),)),
+    ('a name that waits for a person\'s yes', 22, 'Tyto furcata', (((60, -200, 9, 3), (61, -200, 4, 2)),)),
+    ('a name joined for a region alone: squares inside the region, on its edge and outside it', 272, 'Taeniopygia guttata',
+     (REGION_INSIDE + REGION_EDGE_IN + REGION_EDGE_OUT + REGION_OUT,)),
+    ('a card whose other name lies in a second file: its own name', 201, 'Picoides borealis',
+     (tuple((lat, lon, 4, 3) for lat in range(60, 70) for lon in range(-180, -160)),)),
+)
+
+# The cases of `follow-up`, the file of a request that follows the full one: (what, the card or None, the name,
+# the squares). Card 201's squares here share two rows of squares with its squares in `codes`.
+FOLLOW_UP = (
+    ('a card with lines in both files: its other name', 201, 'Leuconotopicus borealis',
+     tuple((lat, lon, 3, 2) for lat in range(68, 78) for lon in range(-180, -160))),
+    ('a card whose lines lie in the second file alone', 95, 'Astur cooperii',
+     tuple((lat, lon, 6, 3) for lat in range(80, 90) for lon in range(-240, -220))),
+    ('a name no card has', None, 'Avis secunda', ((0, 0, 2, 1),)),
+)
+# With --clash: a name that `codes` holds too.
+CLASH = ('a name that the first file holds as well', 100, 'Dryobates pubescens', ((86, -180, 1, 1),))
+
+
+def _codes(rng, count):
+    """Made-up codes of four or five capital letters and figures, each with a letter in it, no two alike."""
+    out = []
+    while len(out) < count:
+        code = ''.join(_pick(rng, _CODE_SIGNS) for _ in range(4 + int(rng.random() * 2)))
+        if not code.isdigit() and code not in out:
+            out.append(code)
+    return out
+
+
+def codes_lines(args):
+    """([(code, name, lat_cell, lon_cell, records, years, datasets)], {(card or None, name without its quotes): [codes]}):
+    the lines of `codes` before they are shuffled, and the codes each name came under."""
+    land = Land(args.map)
+    cards, _ = read_keys(args.keys)
+    by_card = {c['card']: c for c in cards}
+    codes = _codes(random.Random(args.seed * 7 + 1), len(FIVE) + sum(len(case[3]) for case in CASES))
+    lines, under = [], {}
+    for card in FIVE:
+        c = by_card[card]
+        with open(os.path.join(args.lists, c['scientific'] + '.json'), encoding='utf-8') as f:
+            bird_list = json.load(f)
+        rng = random.Random(args.seed * 1000 + card)
+        squares = bird_squares(rng, land, filled_squares(land, bird_list), sparse=card in SPARSE)
+        code = codes.pop(0)
+        under[(card, c['scientific'])] = [code]
+        for (lat, lon), (records, years, datasets) in sorted(squares.items()):
+            lines.append((code, c['scientific'], lat, lon, records, years, datasets))
+    for _, card, name, groups in CASES:
+        for squares in groups:
+            code = codes.pop(0)
+            under.setdefault((card, name.strip('"')), []).append(code)
+            lines += [(code, name, lat, lon, records, years, 1) for lat, lon, records, years in squares]
+    return lines, under
+
+
+def codes(args):
+    lines, under = codes_lines(args)
+    _write(args.out, _shuffled(random.Random(args.seed), lines), 'squares', TABLE_AS_A_DOWNLOADS)
+    print('made-up: %d lines under %d names and %d codes in %s' % (len(lines), len(under), sum(len(v) for v in under.values()), os.path.basename(args.out)))
+
+
+def follow_up_lines(args):
+    """[(code, name, lat_cell, lon_cell, records, years, datasets)] of `follow-up`, before they are shuffled."""
+    cases = FOLLOW_UP + ((CLASH,) if getattr(args, 'clash', False) else ())
+    lines = []
+    for code, (_, _, name, squares) in zip(_codes(random.Random(args.seed * 7 + 6), len(cases)), cases):
+        lines += [(code, name, lat, lon, records, years, 1) for lat, lon, records, years in squares]
+    return lines
+
+
+def follow_up(args):
+    lines = follow_up_lines(args)
+    _write(args.out, _shuffled(random.Random(args.seed + 1), lines), 'squares', TABLE_AS_A_DOWNLOADS)
+    print('made-up: %d lines under %d names in %s' % (len(lines), len({line[1] for line in lines}), os.path.basename(args.out)))
+
+
+# What a small download counts its records by, as a download writes each.
+PROBE_COLUMNS = ('specieskey', 'species', 'license', 'basisofrecord', 'occurrencestatus', 'hascoordinate', 'hasgeospatialissues', 'records')
+PROBE_NAMES = ((2, 'Melanerpes formicivorus'), (178, 'Astur gentilis'), (None, 'Avis ignota'))
+_PROBE_VALUES = (('CC0_1_0', 'CC_BY_4_0', 'CC_BY_NC_4_0'), ('HUMAN_OBSERVATION', 'MACHINE_OBSERVATION', 'PRESERVED_SPECIMEN'),
+                 ('DETECTED', 'NOT_DETECTED'), ('true', 'false'), ('false', 'true'))
+
+
+def probe_lines(args):
+    """[(code, name, licence, kind, status, has coordinates, doubtful place, records)]: for each of three names
+    (a card under its own name, a card under another name, a name of no card) some of the ways a record can
+    be, each once."""
+    rng = random.Random(args.seed * 7 + 2)
+    lines = []
+    for code, (_, name) in zip(_codes(random.Random(args.seed * 7 + 3), len(PROBE_NAMES)), PROBE_NAMES):
+        seen = set()
+        for _ in range(14):
+            way = tuple(_pick(rng, values) for values in _PROBE_VALUES)
+            if way not in seen:
+                seen.add(way)
+                lines.append((code, name) + way + (1 + int(10 ** _between(rng, 0.0, 4.5)),))
+    return lines
+
+
+def probe(args):
+    lines = probe_lines(args)
+    _zip(args.out, TABLE_OF_A_PROBE, ''.join('\t'.join(str(v) for v in line) + '\n' for line in [PROBE_COLUMNS] + lines))
+    print('made-up: %d lines under %d names in %s' % (len(lines), len(PROBE_NAMES), os.path.basename(args.out)))
+
+
+# A list of names as GBIF could have them: (name, family). Some are names of the table of names (a card's own,
+# or one the request does not ask for), some are names of no card, in a genus of a card or in none.
+NAMES_LIST = (
+    ('Recurvirostra americana', 'Recurvirostridae'),         # a card's own name: card 3, which `codes` has no line for
+    ('Recurvirostra ficta', 'Recurvirostridae'),             # a name of no card, in that card's genus
+    ('Leuconotopicus borealis', 'Picidae'),                  # card 201, which `codes` has lines for, under its other name
+    ('Picoides ficta', 'Picidae'),                           # a name of no card, in the genus of card 201's own name
+    ('Picoides inventa', 'Picidae'),
+    ('Astur cooperii', 'Accipitridae'),                      # card 95, which `codes` has no line for, under the name that
+                                                             # a request that follows the full one asks
+    ('Tyto furcata', 'Tytonidae'),                           # card 22, whose only lines in `codes` wait for a person's yes
+    ('Melanerpes formicivorus', 'Picidae'),                  # a card that `codes` has lines for
+    ('Melanerpes fictus', 'Picidae'),
+    ('Avis ignota', 'Fictidae'),                             # a name of no card, in no card's genus
+)
+
+
+def names_lines(args):
+    """[(code, name, genus, family, records)] of the made-up list of names."""
+    rng = random.Random(args.seed * 7 + 4)
+    return [(code, name, name.split()[0], family, 1 + int(10 ** _between(rng, 1.0, 6.0)))
+            for code, (name, family) in zip(_codes(random.Random(args.seed * 7 + 5), len(NAMES_LIST)), NAMES_LIST)]
+
+
+def names_list(args):
+    lines = names_lines(args)
+    head = ('specieskey', 'species', 'genus', 'family', 'records')
+    _zip(args.out, TABLE_OF_NAMES, ''.join('\t'.join(str(v) for v in line) + '\n' for line in [head] + lines))
+    print('made-up: %d names in %s' % (len(lines), os.path.basename(args.out)))
+
+
 def main(argv):
     p = argparse.ArgumentParser(description='A file of made-up counts in the shape of the download. Not data.')
-    p.add_argument('what', choices=('five', 'large'))
+    p.add_argument('what', choices=('five', 'large', 'codes', 'follow-up', 'probe', 'names-list'))
     p.add_argument('out')
     p.add_argument('--keys', required=True)
     p.add_argument('--map', default=None)
@@ -240,15 +444,13 @@ def main(argv):
     p.add_argument('--form', choices=('squares', 'cell'), default='squares')
     p.add_argument('--seed', type=int, default=SEED)
     p.add_argument('--lines', type=int, default=3000000)
+    p.add_argument('--clash', action='store_true', help='follow-up: with a name that `codes` holds too')
     args = p.parse_args(argv)
     if 'made-up' not in os.path.basename(args.out).lower():
         p.error('the file\'s name must say what it is: it must hold "made-up"')
-    if not args.lists:
+    if not args.lists and args.what in ('five', 'large', 'codes'):
         p.error('--lists is needed: the birds that have a map of today get their counts inside its filled lands')
-    if args.what == 'five':
-        five(args)
-    else:
-        large(args)
+    {'five': five, 'large': large, 'codes': codes, 'follow-up': follow_up, 'probe': probe, 'names-list': names_list}[args.what](args)
     return 0
 
 
