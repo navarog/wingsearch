@@ -7,7 +7,7 @@
   "wikidata": "Q1420315"
  },
  "why": [
-  "The lead is the voice: the article says that eye alone seldom tells this crow from the American crow and that the voice differs most, and the 1903 book says in its few words that the voice is different. The birders’ trick with the question stands there, its ending as a block of Wikipedia’s.",
+  "The lead is the voice: the article says that eye alone seldom tells this crow from the American crow and that the voice differs most, and the 1903 book says in its few words that the voice is different. The lead tells in this site’s own words how the calls differ.",
   "The book’s account is short and the page has no picture, so the numbers are drawn: the length against the spread wings, and the weights of the two sexes with Wikidata’s weight at birth. The book’s range of 1903 stands in lines beside today’s; the map is filled from sentences alone, because the book gives ends of a range and names no area can take."
  ],
  "parts": [
@@ -37,36 +37,21 @@
     {
      "line": {
       "id": "lead2",
-      "say": "“Caw caw” is the call an American crow gives most often. A fish crow’s commonest call is “nyuh unh” instead, a nasal sound.",
+      "say": "The call an American crow gives most often and a fish crow’s commonest call are not alike. The fish crow’s is a nasal sound.",
       "on": [
        "wp:Description/p4/s4"
-      ]
-     },
-     "more": {
-      "id": "lead2b",
-      "say": "People have also written the fish crow’s call as “ark-ark-ark”, through the nose, or as a begging “waw-waw”.",
-      "on": [
-       "wp:Description/p4/s2"
       ]
      }
     },
     {
      "line": {
       "id": "lead3",
-      "say": "Where the two crows share their range, birders often tell them apart with a memory trick: ask the bird whether it is an American crow.",
+      "say": "Where the two crows share their range, birders often tell them apart by voice.",
       "on": [
-       "wp:Description/p4/s3"
+       "wp:Description/p4/s3",
+       "wp:Description/p4/s4"
       ]
      }
-    },
-    {
-     "wp": {
-      "id": "trick",
-      "wpq": "wp:Description/p4/s4",
-      "from": "If he says 'no'",
-      "to": "he is a fish crow"
-     },
-     "lead_in": "The answer, as Wikipedia writes it"
     }
    ]
   },
@@ -602,11 +587,18 @@
  ],
  "candidates": [
   {
-   "say": "One more call, a single one, is written “cahrrr”.",
+   "say": "There is one more call, a single one.",
    "on": [
     "wp:Description/p4/s5"
    ],
-   "why": "the lead writes out three calls already; a fourth adds little"
+   "why": "the lead tells of the calls already"
+  },
+  {
+   "say": "The article also has the call described as a begging one.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "the second line of the lead tells what the call is like"
   },
   {
    "say": "The differences often show only when the two crows stand next to each other, or call.",
