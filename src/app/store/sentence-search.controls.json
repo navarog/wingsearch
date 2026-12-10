@@ -1,5 +1,5 @@
 {
-  "about": "What each query of sentence-search.fixture.json showed, in order, before a search could be read as a sentence. A frozen snapshot: never regenerate it to make a spec pass. One entry was changed by hand when a translation run went through German and the language's file gained texts: d143 (\"Bonuskarten ziehen\") gained 517 and 538, which have the words in such a text.",
+  "about": "What each query of sentence-search.fixture.json showed, in order, before a search could be read as a sentence. A frozen snapshot: never regenerate it to make a spec pass. One entry was changed by hand when a translation run went through German and the language's file gained texts: d143 (\"Bonuskarten ziehen\") gained 517 and 538, which have the words in such a text. One entry was changed by hand when a translation run went through French: d153 (\"prédateurs\") has its three cards in another order.",
   "results": [
     {"id":"d001","ids":[182]},
     {"id":"d002","ids":[20]},
@@ -153,7 +153,7 @@
     {"id":"d150","ids":[]},
     {"id":"d151","ids":[]},
     {"id":"d152","ids":[]},
-    {"id":"d153","ids":[480,481,461]},
+    {"id":"d153","ids":[461,480,481]},
     {"id":"t001","ids":[22]},
     {"id":"t002","ids":[210]},
     {"id":"t003","ids":[]},

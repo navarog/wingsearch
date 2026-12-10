@@ -2873,7 +2873,7 @@ and German and French sentences are no better than before (0.339 → 0.360 on 30
 Those are the experiment's figures.
 A frozen list follows a language's file in the commit of a translation run that changes what a query of that language finds as text.
 The figures the spec holds for `before` follow it.
-Since German's run they are 0.322 for all 228 and 0.347 for German and French.
+Since German's and French's runs they are 0.323 for all 228 and 0.351 for German and French.
 `forest or wetland birds` shows the birds of both habitats,
 not of either,
 and `fish or rodent eaters` the birds that eat both:
@@ -4287,7 +4287,18 @@ The other languages, in the order of the list:
   its files hold a machine's texts beside the printed ones,
   and it has a rulings file.
   Its count of English card texts would make it shipped, and it is held back: the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page.
-- French (`fr`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- French (`fr`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped,
+  and it is held back:
+  the flavour texts of Cockatiel (card 280) and Purple Sunbird (card 468) are cut at the card's lower edge on the card's page,
+  and the names of Long-Tailed Cuckoo (card 527),
+  New Zealand Falcon (card 531),
+  New Zealand Scaup (card 533) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates.
 - Japanese (`ja`):
   only listed,
   with the publisher of its printed edition recorded,

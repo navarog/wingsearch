@@ -540,7 +540,9 @@ describe('the text search in every script', () => {
          */
         const BETTER: { [language: string]: { [query: string]: string } } = {
             fr: {
-                réserve: 'one more card: its text writes the é as e and a mark of its own (U+0301), which used to cut the word in two',
+                réserve: 'more cards: one writes é as e and a mark of its own (U+0301); a translation run gave the others their text',
+                ouett: 'more cards: a translation run gave the language a name or a text for them',
+                mangeoire: 'more cards: a translation run gave the language a name or a text for them',
             },
             ja: {
                 キムネ: 'found: the start of a name, where there was nothing',

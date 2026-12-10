@@ -72,8 +72,9 @@ import FrJson from '../../assets/data/i18n/fr.json'
  * The tables are the experiment's, on the language files of its day. A frozen list follows a language's
  * file when a translation run changes what a query of that language finds as text, in that run's
  * commit (the file's note names the entry). German's run gave one German query a longer list, of
- * which more is relevant, so `before` is 0.322 for all 228 since then and 0.347 for German and French,
- * and those are the figures held below.
+ * which more is relevant, and French's run put the three cards of one French query in another order,
+ * so `before` is 0.323 for all 228 since then and 0.351 for German and French, and those are the
+ * figures held below.
  *
  * The floors below are those figures, rounded down. A change that lowers one fails here; one that raises
  * them should raise the floor in the same commit.
@@ -209,11 +210,11 @@ describe('the search on the sentence query sets', () => {
     })
 
     describe('on the experiment\'s 228 queries', () => {
-        it('measured 0.322 before, with nothing relevant in the first ten for 143', () => {
+        it('measured 0.323 before, with nothing relevant in the first ten for 143', () => {
             const { ndcgBefore, emptyBefore } = measure(LAB)
 
             expect(LAB.length).toBe(228)
-            expect(ndcgBefore).toBeCloseTo(0.3223, 3)
+            expect(ndcgBefore).toBeCloseTo(0.3228, 3)
             expect(emptyBefore).toBe(143)
         })
 
@@ -236,7 +237,7 @@ describe('the search on the sentence query sets', () => {
             ['comparison', 18, 0.012, 0.84, 2],
             ['negation', 14, 0.000, 0.85, 2],
             ['vague', 15, 0.015, 0.20, 10],
-            ['other-language', 30, 0.3468, 0.36, 17],
+            ['other-language', 30, 0.3505, 0.36, 17],
         ]
 
         FLOORS.forEach(([type, count, was, floor, empty]) => {

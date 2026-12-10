@@ -11,7 +11,7 @@
     "da": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Tomtit (card 543) takes two lines over the card's native name and leaves the name plate" },
     "de": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate" },
     "es": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page" },
-    "fr": { "firstVisit": "english", "machineTexts": false },
+    "fr": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour texts of Cockatiel (card 280) and Purple Sunbird (card 468) are cut at the card's lower edge on the card's page, and the names of Long-Tailed Cuckoo (card 527), New Zealand Falcon (card 531), New Zealand Scaup (card 533) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates" },
     "ja": { "firstVisit": "english", "machineTexts": false },
     "lt": { "firstVisit": "english", "machineTexts": false },
     "nl": { "firstVisit": "english", "machineTexts": false },
