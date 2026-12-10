@@ -6717,8 +6717,18 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
   the first look at a card is by where it stands and is held there to the window's height,
   after a scroll a card is near there when it is in sight,
   and `e2e/near-screen.spec.ts` holds what a scroll brings on the built site.
+- **What a first visit asks for** was measured on 10 Dec 2026, on local builds at a server that answers as Pages does, with the cookie question unanswered and the service worker kept out.
+  At 1280×800 the first eighteen cards are all within a window's height of the window,
+  and the list asks for their 18 pictures as it did before:
+  460 kB where the silhouettes were 26 kB,
+  15 of them plates.
+  At 390×844 it asks for 10 pictures (226 kB) and for 4 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
+  Without the wait each of the three sizes asked for all 18.
+  With the worker, a second load inside the ten minutes for which a browser may keep a file of Pages asks the server for no picture.
+  After them the worker asks the server again for each plate the list shows, because the plates are a `freshness` group, and is answered with a 304; a silhouette it has kept is not asked for again.
 - **Not done.**
   The list behind an open card's page is painted like any list: its cards near the window are covered by the page and ask for their pictures all the same, on a card's own address too.
+  On a first visit that starts on a card's own address those were 18 pictures at 1280×800 (460 kB, where the silhouettes were 26 kB) and 10 at 390×844 (226 kB), in the same measure.
 
 ### The AI-made pack is for a local build only
 
