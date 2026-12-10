@@ -18,6 +18,7 @@ import PtBrJson from '../../assets/data/i18n/pt-BR.json'
 import TrJson from '../../assets/data/i18n/tr.json'
 import UkJson from '../../assets/data/i18n/uk.json'
 import FiJson from '../../assets/data/i18n/fi.json'
+import ItJson from '../../assets/data/i18n/it.json'
 
 /**
  * The closest-rulings search, held to the questions in ruling-finder.fixture.json: 70 rules questions
@@ -513,6 +514,7 @@ describe('the rulings a rules question finds', () => {
             ['de', DeJson, 282], ['da', DaJson, 283], ['es', EsJson, 283], ['fr', FrJson, 283], ['ja', JaJson, 284], ['lt', LtJson, 282],
             ['nl', NlJson, 283], ['pl', PlJson, 283], ['pt-BR', PtBrJson, 283], ['tr', TrJson, 283], ['uk', UkJson, 284],
             ['fi', FiJson, 284],
+            ['it', ItJson, 284],
         ]
         languages.forEach(([language, payload, sameByName]) => describe(`(${language})`, () => {
             const site = translate(payload, language)
