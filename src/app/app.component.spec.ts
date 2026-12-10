@@ -180,6 +180,16 @@ describe('AppComponent', () => {
         .toEqual([['button', 'plate-credits', 'Plate credits']])
     })
 
+    // Pinned as it is: the line does not follow the display. The plates such a visitor is shown are
+    // those of the birds' pages; whether the line should be theirs too is the site owner's to rule.
+    for (const [visitor, assetPack] of [['the silhouettes', 'silhouette'], ['Robbie\'s birds', 'robbie']])
+      it(`is said to a visitor who chose ${visitor} as well`, () => {
+        TestBed.inject(MockStore).setState({ app: { translatedContent: {}, assetPack } })
+        fixture.detectChanges()
+
+        expect(line().textContent).toBe('The painted birds are plates from old bird books, not the game\'s art. Plate credits')
+      })
+
     it('stands under who made the site and its data, before the fonts', () => {
       fixture.detectChanges()
       const text = fixture.nativeElement.querySelector('footer .text') as HTMLElement

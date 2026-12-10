@@ -409,6 +409,7 @@ a card that is not the list's painting its bird at once,
 and a card that follows a change of the display once it paints.
 `src/app/app.component.spec.ts` holds the footer's line about the painted birds:
 its sentence,
+which is said whatever the display,
 its place,
 the button that ends it opening the list of plate credits,
 and in another language the sentence saying that it is English beside a button that is translated.
