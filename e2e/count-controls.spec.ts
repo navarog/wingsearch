@@ -1,10 +1,10 @@
-import { BrowserContext, Page } from '@playwright/test'
+import { BrowserContext, Locator, Page } from '@playwright/test'
 import {
   ANATOMIST, AVOCET, HABITATS, KINDS, ROBIN, ROWS, SETS, SLIDERS, birdPage, birdPart, birdle, list, listens, panel, pickSets, slide, staysHere,
 } from './controls-walk'
 import { cardOf, isCard, isMember, isUse, isView, member } from './count-names'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
-import { ZONE, guessBox } from './daily'
+import { ZONE, answerOf, at, guess, guessBox, helpSheet, reveal } from './daily'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
 import { serveMadeUp } from './made-up-sightings'
 
@@ -212,8 +212,15 @@ test.describe('every button of a row says the row\'s name', () => {
       await leave(told)
     })
 
-  // The links that leave the site by way of a source, one kind after each load: every one says `link-source`.
-  test('every kind of link to a source: a plate\'s scan and its licence, on the page and in the list of credits, and a player\'s name and licence', async ({ browser, baseURL }) => {
+  // The links that leave the site by way of a source: every one says `link-source`. Three templates
+  // put that name on three links each (the plate of a bird's page, a row of the list of plate
+  // credits, a picture of "Fan art"), and a name is sent once for a page load. So each of the nine
+  // is pressed after a load of its own, or nothing would notice a link that has lost its name
+  // beside one that has it. Each press first says which of a template's branches it is on.
+  test('every link to a source that shares its template with another: the scan with a holder and without, and the licence, under a plate and in the list of credits; Robbie\'s credit, a player\'s name and a player\'s licence', async ({ browser, baseURL }) => {
+    // A link that says nothing is waited for before the next is tried, so that the test reaches its
+    // end, where it names every such link: with all nine silent that is longer than a test's time.
+    test.setTimeout(120_000)
     const told = await counted(browser, baseURL)
     const { page, context } = told
     await staysHere(context)
@@ -224,28 +231,121 @@ test.describe('every button of a row says the row\'s name', () => {
     } } } }))
     await context.route(/\/assets\/cards\/birds-community\/\d+\.webp$/, route => route.fulfill({ status: 404, body: '' }))
     const sheet = page.getByRole('dialog')
-    const kinds: [string, number, (page: Page) => Promise<unknown>][] = [
-      ['the scan of a plate whose page names no holder', ROBIN, () => sheet.locator('app-page-plate figcaption .source a').click()],
-      ['a player\'s name', ROBIN, () => sheet.locator('app-fan-art figcaption .by a').last().click()],
-      ['the licence of a player\'s picture', ROBIN, () => sheet.locator('app-fan-art figcaption .terms a').click()],
-      ['the scan of a plate, in the list of credits', AVOCET, async () => {
-        await sheet.getByRole('button', { name: 'Plate credits' }).click()
-        await page.locator('app-plate-credits-dialog .source a').first().click()
+    const under = sheet.locator('app-page-plate figcaption')
+    const fanArt = sheet.locator('app-fan-art figcaption')
+    /** The list of plate credits, opened from the page, and the row of a bird in it. */
+    const rowOf = async (bird: string) => {
+      await sheet.getByRole('button', { name: 'Plate credits' }).click()
+      const row = page.locator('app-plate-credits-dialog li', { has: page.locator('.bird', { hasText: new RegExp(`^${bird}$`) }) })
+      await expect(row).toHaveCount(1)
+      return row
+    }
+    /** A line that names who the scan comes from begins "Scan:", and one that names nobody "Source:". */
+    const pressScan = async (line: Locator, begins: RegExp) => {
+      await expect(line).toHaveText(begins)
+      await line.locator('a').click()
+    }
+    const kinds: [string, number, () => Promise<unknown>][] = [
+      ['the scan of a plate whose page names no holder, under the plate', ROBIN, () => pressScan(under.locator('.source'), /^Source: /)],
+      ['the scan of a plate whose page names a holder, under the plate', AVOCET, () => pressScan(under.locator('.source'), /^Scan: /)],
+      ['the licence of a plate\'s scan, under the plate', AVOCET, () => under.locator('.licence a').click()],
+      ['the credit of Robbie\'s drawing', AVOCET, async () => {
+        await expect(fanArt.locator('a')).toHaveCount(1)
+        await fanArt.locator('.by a').click()
       }],
-      ['the licence of a plate\'s scan, in the list of credits', AVOCET, async () => {
-        await sheet.getByRole('button', { name: 'Plate credits' }).click()
-        await page.locator('app-plate-credits-dialog .licence a').first().click()
-      }],
+      ['a player\'s name', ROBIN, () => fanArt.locator('.by a').last().click()],
+      ['the licence of a player\'s picture', ROBIN, () => fanArt.locator('.terms a').click()],
+      ['the scan of a plate whose page names a holder, in the list of credits', AVOCET, async () => pressScan((await rowOf('American Avocet')).locator('.source'), /^Scan: /)],
+      ['the scan of a plate whose page names no holder, in the list of credits', AVOCET, async () => pressScan((await rowOf('American Robin')).locator('.source'), /^Source: /)],
+      ['the licence of a plate\'s scan, in the list of credits', AVOCET, async () => (await rowOf('American Avocet')).locator('.licence a').click()],
     ]
+    // Every kind is tried, and the kinds that said something else are named together.
+    const heard: Record<string, string[]> = {}
     for (const [kind, card, press] of kinds) {
       await page.goto(`./card/${card}`)
       await expect(sheet.locator('.sheet')).toBeVisible()
-      await press(page)
-      await expect.poll(() => sinceLoad(told), { message: kind, timeout: 10_000 }).toEqual(['link-source'])
+      await press()
+      await expect.poll(() => sinceLoad(told), { timeout: 5_000 }).toEqual(['link-source']).catch(() => undefined)
+      heard[kind] = sinceLoad(told)
     }
+    expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, ['link-source']])))
     expectOnlyNames(told)
     await leave(told)
   })
+})
+
+// The rules question page puts the name of a link to a card on three links: the card a question
+// names, in the line above the rulings of its page; the card a ruling is written about, which
+// heads it; and a card a general ruling applies to, under it. A name is sent once for a page
+// load, so each is pressed after a load of its own. Such a link takes the page it stands on away
+// at the click, and its name is heard all the same.
+test('every link to a card on the rules question page says the link\'s name after a load of its own: the card a question names, the card that heads a ruling and a card a general ruling applies to', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL)
+  const { page } = told
+  const finder = page.getByRole('dialog', { name: 'Rules questions' })
+  const kinds: [string, string, Locator][] = [
+    ['the card a question names', 'Mallard', finder.locator('.card-page a.card-link')],
+    ['the card that heads a ruling', 'Can the Bronzed Cowbird hold any eggs?', finder.locator('.finder-results .ruling-header h3 a.card-link').first()],
+    ['a card a general ruling applies to', 'Can I use a pink power on my own turn?', finder.locator('.finder-results .ruling-cards a.card-link').first()],
+  ]
+  // Every kind is tried, and the kinds that said something else are named together.
+  const heard: Record<string, string[]> = {}
+  for (const [kind, question, link] of kinds) {
+    await page.goto(`./rulings?ask=${encodeURIComponent(question)}`)
+    await expect(link, kind).toBeVisible()
+    await link.click()
+    await expect(page, kind).toHaveURL(/\/card\/\d+$/)
+    await expect.poll(() => sinceLoad(told), { timeout: 5_000 }).toEqual(['card-link']).catch(() => undefined)
+    heard[kind] = sinceLoad(told)
+  }
+  expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, ['card-link']])))
+  expectOnlyNames(told)
+  await leave(told)
+})
+
+// Birdle has three buttons that open a sheet, under one name: "How to play" and "Results" in its
+// head and "Your results" of a game that is over. Each is pressed after a load of its own. The
+// test also holds one order over everything the count is told on the way: the visit, Birdle's own
+// line, the language the site is shown in, which is the last thing a page load tells, a control's
+// name and a guess. Birdle's page has no name of a screen: its own line is that count.
+test('Birdle\'s three buttons that open a sheet each say the sheet\'s name after a load of their own, in one order with the visit, Birdle\'s line and a guess', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL, { more: ZONE })
+  const { page } = told
+  await page.clock.install({ time: at() })
+  /** Everything that arrived at the counter, by what it names, in the order the browser sent it. */
+  const everything = () => told.arrived.map(address => new URL(address).searchParams.get('p'))
+  const loadBirdle = async () => {
+    await page.goto('./birdle')
+    await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+    // A newcomer is shown how to play, by the page itself: no press of a control that is counted.
+    if (await helpSheet(page).evaluate((sheet: HTMLDialogElement) => sheet.open))
+      await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+  }
+  const loaded = ['/', '/birdle', 'language-shown-en']
+
+  await loadBirdle()
+  await page.locator('app-daily-page .open-help').click()
+  await expect(helpSheet(page).locator('button.done')).toHaveText('Close')
+  await expect.poll(everything, { message: '"How to play"', timeout: 10_000 }).toEqual([...loaded, 'birdle-sheet'])
+
+  await loadBirdle()
+  await page.locator('app-daily-page .open-stats').click()
+  await page.locator('app-daily-stats .done').click()
+  await expect.poll(everything, { message: '"Results"', timeout: 10_000 }).toEqual([...loaded, 'birdle-sheet', ...loaded, 'birdle-sheet'])
+  // A guess that solves the puzzle, after the control: the two kinds of name leave in the order they were made.
+  await guess(page, answerOf()['Common name'])
+  await expect(reveal(page).locator('.result')).toBeVisible()
+  const solved = [...loaded, 'birdle-sheet', ...loaded, 'birdle-sheet', 'birdle-try-1-successful']
+  await expect.poll(everything, { message: 'a guess after a control', timeout: 10_000 }).toEqual(solved)
+
+  await loadBirdle()
+  await reveal(page).locator('button.results').click()
+  await page.locator('app-daily-stats .done').click()
+  await expect.poll(everything, { message: '"Your results"', timeout: 10_000 }).toEqual([...solved, ...loaded, 'birdle-sheet'])
+  await page.waitForTimeout(1500)
+  expect(everything()).toEqual([...solved, ...loaded, 'birdle-sheet'])
+  expectOnlyNames(told)
+  await leave(told)
 })
 
 // The map of recorded sightings shares a frame with the range map, and a visitor turns the frame

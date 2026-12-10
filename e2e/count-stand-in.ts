@@ -20,6 +20,9 @@ import { fromOwnServer } from './own-server'
 // the names of use say is held by count-controls.spec.ts and count-usage.spec.ts, and by every
 // test that ends with `leave()`: no name of use twice between two visits, and none at the views
 // address.
+// So none of these lists says where a name of use stands among the rest. One test of
+// count-controls.spec.ts reads `arrived` whole for that: a visit, Birdle's line, the language, a
+// control's name and a guess, in the order they were made.
 //
 // The page is handed stand-in count addresses in place of the two lines of the build
 // (`<meta name="count-visits">` and `<meta name="count-views">` in src/index.html), so that a test

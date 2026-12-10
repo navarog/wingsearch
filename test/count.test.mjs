@@ -422,6 +422,42 @@ test('every name a template or a component hands over is a name of the list, wri
   assert.deepEqual([...directive.matchAll(/\.used\(([^)]*)\)/g)].map(([, handed]) => handed), ['this.appCount', 'this.appCount, this.countOf as never'])
 })
 
+// A name is sent once for a page load. Where a template puts one name on several elements, each of
+// them is held to the name only by a press that is the name's first use after a load: pressed
+// after another of them, an element that has lost the name, or has another's, sends nothing either
+// way. So every such template stands here, with the number of its elements that carry the name and
+// the browser test that presses each of them after a load of its own. An element that joins one of
+// them, or a template that becomes one, fails here until that test presses it too.
+// The two of the bonus field are one press: the list hears that a card was picked and the option
+// says which card it was, so a pick is both, and the test picks a card after a load of its own
+// and holds the field's name and, after it, the card's number.
+const SEVERAL_OF_ONE_NAME = [
+  ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
+  ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
+  ['src/app/page-plate/page-plate.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
+  ['src/app/plates/plate-credits-dialog.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
+  ['src/app/ruling-finder/ruling-finder.component.html', 'card-link', 3, 'every link to a card on the rules question page says the link'],
+  ['src/app/search/search.component.html', 'bonus-filter', 2, 'a bonus card that is picked as a filter says which, by its number', 'e2e/count-usage.spec.ts'],
+  ['src/app/stats/stats.component.html', 'filter-card-kinds', 3, 'the handles of the sliders, the count chips and the sets'],
+  ['src/app/stats/stats.component.html', 'filter-habitats', 3, 'the handles of the sliders, the count chips and the sets'],
+]
+test('a template that puts one name on several elements is one of a list, and a browser test presses each of its elements after a load of its own', () => {
+  const elements = new Map()
+  for (const [file, , name] of inTemplates) elements.set(`${file} ${name}`, (elements.get(`${file} ${name}`) ?? 0) + 1)
+  const several = [...elements].filter(([, count]) => count > 1).map(([at, count]) => [...at.split(' '), count]).sort()
+  assert.deepEqual(several, SEVERAL_OF_ONE_NAME.map(([file, name, count]) => [file, name, count]),
+    'the templates that put one name on several elements, each with the number of those elements: '
+    + 'press an element that is new here after a page load of its own in e2e/count-controls.spec.ts, and then change this list')
+  const spec = read('e2e/count-controls.spec.ts')
+  for (const [file, name, , title, tests = 'e2e/count-controls.spec.ts'] of SEVERAL_OF_ONE_NAME)
+    assert.ok(read(tests).includes(title), `${tests} has no test "${title} …", which is to press each element of ${file} that says ${name}`)
+  // The test of the links tries as many links as those three templates have.
+  const links = SEVERAL_OF_ONE_NAME.filter(([, name]) => name === 'link-source').reduce((sum, [, , count]) => sum + count, 0)
+  const kinds = /const kinds: \[string, number, \(\) => Promise<unknown>\]\[\] = \[\n([\s\S]*?)\n {4}\]\n/.exec(spec)
+  assert.ok(kinds, 'the test of the links has its list of kinds')
+  assert.equal(kinds[1].split('\n').filter(line => /^ {6}\['/.test(line)).length, links, 'the kinds of link the test presses, against the links of the three templates')
+})
+
 // What a control's element holds is a visitor's: the words typed into a field, the card a tile
 // shows, the address of a link. The directive reads the kind of element it stands on, to know what
 // using it is, and nothing else of it.

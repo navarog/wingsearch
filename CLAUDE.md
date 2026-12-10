@@ -52,6 +52,29 @@ the `setLanguage`/`resetLanguage` round trip,
 what a language change does to an active bonus filter,
 and the rulings view (~91% statement coverage of the store).
 `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels.
+`src/app/fittext.directive.spec.ts` holds the fit of a text to its box and of the texts of a column to the column (see "Cards size their own typography"),
+on a column of its own whose sums are in its comments:
+a column with room,
+left as the stylesheet has it,
+a condition that ends no further under the top of the points than the reach,
+left alone,
+one that ends further down,
+made smaller until it ends above them with nothing else changed,
+the reach of a small text,
+no reach beside a scoring line that the column has made smaller,
+a text that cannot help keeping its size,
+a note that is too long at its least size,
+which has no reach,
+the least share,
+the order of giving way,
+the same sizes whatever sizes were there before,
+a pass when a font has arrived and when a picture in a text has loaded,
+and one pass a frame.
+`src/app/bonus-card/bonus-card.component.spec.ts` holds what a bonus card hands the fit:
+the two sizes a condition starts from,
+every text with the card as its column,
+the order in which they give way,
+and the least sizes.
 `src/app/store/cards-search.spec.ts` holds the text search in every script (see "The index reads the letters of every script"):
 a Cyrillic word that is not searched as the Latin letter o,
 in any language,
@@ -223,7 +246,10 @@ and what it tells after a page loaded again,
 results cleared,
 storage refused,
 midnight with the page open and a game that another tab played on.
-It also holds the button of a sheet and the button of a hint to handing the count their names, and the sheet a newcomer is shown and a guess to handing it none.
+It also holds each of the three buttons that open a sheet,
+pressed by itself,
+and the button of a hint to handing the count their names,
+and the sheet a newcomer is shown and a guess to handing it none.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -555,6 +581,8 @@ or of every button or each click,
 the names of the controls,
 small letters and hyphens,
 each handed over by a template or by the code as it is written and each name of the list by something,
+the templates that put one name on several elements,
+which are one list with the number of such elements in each and the browser test that presses each of them after a page load of its own,
 the guide's table of them,
 which has the list's rows in the list's order with the files that hand each over,
 the names of the screens and the guide's table of them,
@@ -1120,6 +1148,19 @@ at the note's end,
 and on a first visit at 1280,
 1000 and 390px on screen,
 with a press at the middle of each of its lines landing on the note.
+`e2e/room-on-a-bonus-card.spec.ts` holds every bonus card to holding its texts,
+in every language of `i18n/languages.json` and in the four places the site draws a bonus card (its tile in the list, its own page, the row beside that card and a bird's page):
+no text of a card on another text of it and none outside the card,
+by the boxes of the letters as a browser laid them (`e2e/card-texts.ts` is the measure and says what it cannot see);
+each English condition as it was drawn before the condition was fitted (no size of the fit's, the stylesheet's part of its card's height, its lines);
+a named list,
+which is empty,
+of the cards that do not fit at their least sizes;
+and made-up words,
+a condition longer than any language has and a table taller than any card's,
+each with its ground first,
+and the first of them at one size on a first visit,
+after a reload and from the list.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
@@ -1562,7 +1603,16 @@ every button of a row,
 every handle of a slider,
 every count chip and every set by its row's one name,
 and after it which one it was;
-every kind of link to a source;
+each of the nine links to a source that share a template with another,
+after a load of its own (under a plate and in the list of plate credits the scan with a holder,
+the scan without one and the licence,
+and in "Fan art" Robbie's credit,
+a player's name and a player's licence);
+Birdle's three buttons that open a sheet,
+each after a load of its own,
+in one order with the visit,
+Birdle's line,
+the language and a guess;
 a bird's two maps turned by a chip,
 an arrow and a finger,
 with made-up maps;
@@ -5677,20 +5727,37 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and "Cookie settings";
   the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
   the buttons that clear a field or put a row back,
+  and the cross of a chosen bonus card's chip,
   which undo a control that is counted;
+  a press on a field that types nothing,
+  Enter in the search field,
+  and what is typed into the bonus field,
+  which only narrows the list a card is picked from;
+  the Expansions list as it is opened and the pick in the Language list,
+  since the pick is what is counted of the first,
+  and of the second the opening and the language the site is then shown in;
   a chip of a search read as a sentence;
   the help beside the Language list and the "Bird display" list,
-  which is drawn only while the search text is `images`;
+  which is drawn only while the search text is `images`,
+  with everything in the dialogs the two open;
+  the Fan Art Pack's switch,
+  which is not drawn and has no name in the list (see "The Fan Art Pack");
   a card opened from the row of bonus cards of another card's page,
   whose page is counted when it is drawn;
   a card opened over Birdle,
   of which nothing is told (below);
+  the "+N" that shows the rest of the cards a ruling is filed under,
+  and its "Show less";
   the rules question page's own field,
   its examples and its buttons;
   Birdle's guess box and its questions,
-  since a game is counted by its guesses and its end;
+  since a game is counted by its guesses and its end,
+  its link back to the list,
+  "Start guessing" on the sheet a newcomer is shown,
+  "Clear my results" and "Try again";
   "Plate credits" and every "Close";
   and the footer's links.
+  A press of the middle button on a link opens the link and is no click to a browser, so it is not counted; a click with Control held is.
   The scrolling of the list is not counted either: no press makes it.
   **A phone and a desk are not told apart**: no name says how the page was laid out.
   The same control has the same name at every width, and the one name a wide window never sends is `related-rulings-fold`, because that fold is drawn up to 760px only.
@@ -5703,7 +5770,15 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   add its row to the table,
   and read the sentence the pages show about what is counted:
   a control that is none of the things it names makes it untrue.
+  Four names of the list are at the edge of the sentence's words:
+  `search-typed`,
+  which says that something was typed into the search field and what the search came to,
+  the two folds of a card's page and `bird-map-switched`.
+  **The sentence is about this count alone.**
+  For a visitor who accepted, Google Analytics is told the name of a card that is opened from the list (`Bird detail`), as it was before; the question's next paragraph is the one about Analytics.
   `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`), and fails until the walks send every name of the list between them.
+  **Where the control's template already has an element with the same name, the walk is not enough**: a name leaves once after a load, so the walk holds whichever of the two it presses first.
+  `test/count.test.mjs` fails on such a template until it is in that test's list, and the test of `e2e/count-controls.spec.ts` that the list names presses each of the elements after a load of its own.
 - **A family says which one of the site's own things it was.**
   A family is a fixed name and the values the site's data has for it, 17 families in [src/app/count-families.ts](src/app/count-families.ts) (the third table below).
   A member's name is the fixed name, a hyphen and the member in small letters, digits and hyphens (`wild (food)` is `wild-food`, `promoCA` is `promo-ca`).
@@ -5942,6 +6017,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 - **Never more than four requests in a second.**
   The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
   `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait in one of its lists (above), the newest are dropped.
+  The sixteen of the first list are of everything that was counted before a name said which screen or which one,
+  so a guess of Birdle that is made while sixteen names of controls wait is dropped and is not told later.
+  That takes twenty controls, each used for the first time since the page loaded, inside the second before the guess.
   It keeps the times in memory and nothing else.
   Twenty controls pressed in one moment are therefore twenty requests, the last of them 4.4 seconds after the first (`e2e/count-controls.spec.ts` presses them).
   **The limit is one page's.**
@@ -6115,6 +6193,68 @@ after a reload and from the grid and requires the same sizes each time,
 every line inside its box by rectangles,
 and nothing shrunk more than needed.
 Range rectangles and line counting were tried as the measure and are wrong on the scoring lines (icons, mixed line heights); a slack on `scrollHeight` depends on the font.
+
+**A bonus card's texts are fitted together, as one column.**
+A text's own box does not say whether it has room on a bonus card.
+The card is a column of a fixed height, and its condition (`.description`) has a least height of its own, `min-height: 14%`, which takes the place of the least height a flex item has from its lines.
+So a card that is too full squeezes the condition's box down to that height while the condition's lines run on,
+over the points under it,
+and what the column still cannot hold leaves the card at its lower edge.
+Until December 2026 the condition was also the one text of a card that was not fitted at all.
+A whole line of it lay on the points on eleven cards in three languages,
+on the card's own page (the Dutch Forest, Grassland and Wetland Ranger, the Ukrainian Forest, Grassland and Wetland Data Analyst, five Japanese cards),
+and on the Ukrainian and the Japanese ones wherever else the card is drawn,
+a scoring line of the Japanese Cartographer left the card,
+and on nine English tiles of the list the share of cards stood under the card's edge,
+where the tile cuts it off.
+Every text of a bonus card now names the card as its `fitColumn`,
+and `FitColumn` in `fittext.directive.ts` fits them in one pass a frame,
+whichever of them asked:
+first every text by its own box,
+from the top down,
+as before;
+then,
+only where a text's lines end further below the top of the next text than `REACH` or the last text ends below the card,
+the texts that say `givesWay` once more,
+the last to give way first,
+each with the texts that give way before it held at their least sizes.
+A bonus card's condition gives way first, then its share of cards, its explanation and, last, its scoring lines; its title never does.
+The scoring lines are in that order because the Japanese Cartographer needs them: its three scoring lines alone are taller than the room a card has for them.
+A text is made smaller only as far as that helps the column, so a text that cannot help (a condition whose box is already at its least height) keeps its size.
+**A card that holds its texts is left exactly as the texts' own fits leave it**,
+which at the two sizes the tests open is every English card in every place but those nine tiles,
+whose explanation is now smaller so that the share of cards is on the card.
+`REACH` is what sees to that:
+the English Forest,
+Grassland and Wetland Ranger's conditions end 2.4 to 3.5px below the top of their points wherever a card is drawn,
+and read clean,
+so a text that ends no further down than 4px,
+and three tenths of one of its lines,
+is left.
+One that ends further down is not fitted to that reach: it is fitted to end above the next text.
+So is one whose next text the column has made smaller: the reach was read beside points of the size the stylesheet asks for.
+And the reach is a squeezed box's alone:
+the explanation's box is held at a greatest height (`max-height: 9%`) under lines that are too long at their least size,
+and such a text has to end above the share of cards under it.
+The condition's least size is six tenths of the size the stylesheet asks for (`CONDITION_LEAST_SHARE` in `bonus-card.component.ts`),
+and 7px like every text of a card;
+the Japanese Cartographer's is the one condition that ends there.
+The pass starts from the stylesheet's sizes every time, so what it ends at depends on the texts and the card's size and not on what an earlier pass left.
+**The stylesheet did not change.**
+A layout in which the points begin under the condition's last line moves the English cards whose condition reaches into that gap,
+in every place,
+and no rule of a stylesheet gives a box "its lines' height, or less where the card is full, but never under the lines".
+`fittext.directive.spec.ts` holds the fit on a column of its own whose sums are in its comments,
+`bonus-card.component.spec.ts` holds what a bonus card hands the fit,
+and [e2e/room-on-a-bonus-card.spec.ts](e2e/room-on-a-bonus-card.spec.ts) reads every bonus card in every language where a browser draws it.
+**A text added to a bonus card names the card as its `fitColumn` and says when it gives way**, or it is fitted alone and the column does not know that it is there.
+**Left as it is:** a card can still be too full at its least sizes at a width the tests do not open.
+A sweep at 320, 768, 1000 and 1920px (9 Dec 2026) found seventeen such cards at 768 and 1000px, none English and none that the site before the fit did not have there (`e2e/README.md` names them).
+Most are an explanation that is too long at 7px for its box on the smallest cards the site draws, and that is the explanation's own fit, which the column does not change.
+At those widths the fit also moves sixteen English cards that it leaves alone at the two sizes (`e2e/README.md` names them too).
+And a card that is opened from its tile is fitted while its dialog is still growing,
+as every fitted text of a dialog is:
+there a text can end a px larger than by the card's address (the share of cards of five Dutch cards; `e2e/README.md` has them and what would mend it).
 
 The detail views are off measured heights too.
 In the bonus card's dialog the card wrapper's radius is `clamp(9.75px, 1.365vw, 15.6px)` (2.5% of a card that is `35vw * 1.56` clamped the way its width is;
@@ -6689,6 +6829,9 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
   the sentence search (the phrase is not in the vocabulary, in English or as a translator wrote the label),
   and the reducer (a query with `fanArt: true` is not narrowed).
   **Set it to `true` and the filter is back as it was; nothing else has to change.**
+  The switch is then the one filter of the panel that the count without cookies has no name for:
+  a build that shows it counts nothing for it,
+  and giving it a name is a change of its own (see "The count without cookies").
   It is not a setting: no address, cookie, stored value or typed word changes it, and `test/fan-art-filter.test.mjs` holds the file to reading nothing.
   - **An address is the one place a visitor can have the filter saved**: a link, a bookmark, a tab the browser restores, an entry of the history.
     The site stores no query (its cookies are the language, the picture pack, the sets and the cookie answer, and the daily puzzle keeps its results in `localStorage`).

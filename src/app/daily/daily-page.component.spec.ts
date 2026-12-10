@@ -215,6 +215,25 @@ describe('DailyPageComponent', () => {
     expect(controls).toEqual(['birdle-sheet'])
   })
 
+  // Three buttons open a sheet and share one name. The service sends a name once for a page load,
+  // so a button is held to the name only by a press of its own: each is pressed here by itself.
+  it('hands the count the sheet\'s name from each of its three buttons: "How to play", "Results" and "Your results"', () => {
+    open()
+    element.querySelector<HTMLDialogElement>('app-daily-help dialog').close()
+    expect(controls).toEqual([])
+    const press = (button: string) => {
+      controls.length = 0
+      const pressed = element.querySelector<HTMLElement>(button)
+      pressed.click()
+      fixture.detectChanges()
+      return [pressed.textContent.trim(), ...controls]
+    }
+    expect(press('.head .open-help')).toEqual(['How to play', 'birdle-sheet'])
+    expect(press('.head .open-stats')).toEqual(['Results', 'birdle-sheet'])
+    guess(answer())
+    expect(press('app-daily-reveal button.results')).toEqual(['Your results', 'birdle-sheet'])
+  })
+
   // Decision: the day's bird is nowhere but on the solved page.
   it('does not hold the day\'s bird anywhere on the page until the game is over', () => {
     open()

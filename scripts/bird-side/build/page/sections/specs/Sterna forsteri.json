@@ -412,7 +412,7 @@
     {
      "line": {
       "id": "voice1",
-      "say": "Its common call is a falling “kerr”. Attacking in defence, it gives a threat call: a low, harsh “zaar”.",
+      "say": "Its common call is a falling sound. Attacking in defence, it gives a threat call: a low, harsh one.",
       "on": [
        "wp:Vocalization/p1/s1",
        "wp:Vocalization/p1/s2"
@@ -832,7 +832,7 @@
    "on": [
     "wp:lead/p5/s6"
    ],
-   "why": "the two calls the article writes out are shown"
+   "why": "the page tells of the common call, the threat call and the begging call already"
   }
  ],
  "not_found": [],
@@ -852,7 +852,7 @@
   "The map, from sentences: Canada is marked “Breeds” (clause “part”: the sentence says southern Canada), Mexico and the Caribbean “Winters” (clause “named”). The United States is named in the same sentence for breeding in its north and wintering in its south; one land cannot carry both, so it stays the book’s “Lives”. Central America is not marked: the sentence names its north alone and another sentence hedges it. Manitoba and Wisconsin, named for nests, lie inside lands the map already fills.",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says “of little concern” and names no year; it also names listings of four states of the United States, which stand in a line of Conservation and are no Red List status.",
   "“Sitting on the eggs may last 24–25 days”: the article’s sentence says “may last”, and the name over the figure keeps it.",
-  "The “kerr” and “zaar” calls are spelt as the article spells them.",
+  "Only the call of the courtship line is written out; it is spelt as the article spells it.",
   "The winter name: the book’s passage says only that in winter plumage the bird is “S. havelli Aud.”; the page quotes it and draws no conclusion about who gave that name or when."
  ],
  "status_read": [
