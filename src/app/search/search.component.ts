@@ -553,9 +553,8 @@ export class SearchComponent implements OnInit {
     this.address.show({ query: this.query, language }, false)
   }
 
-  // Remembered like the language: only a choice that differs from the default is stored, so the
-  // default can change later for everyone who never chose. Every pack but the silhouettes says
-  // what it is in a dialog.
+  // Only a choice that differs from the default is stored, so the default can change later for
+  // everyone who never chose.
   // A choice is stored when it is not what a visitor who chose nothing sees, the silhouettes among
   // them, and once the cookie question is answered; choosing that default again takes the stored
   // choice away. The pack's note opens for a pack that is neither the default nor the silhouettes:

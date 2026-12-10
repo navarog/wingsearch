@@ -40,7 +40,12 @@ describe('the bird display a visitor is shown', () => {
   const keep = (name: string, value: string) => document.cookie = `${name}=${value}; path=/`
   const stored = () => new CookiesService().getCookie('assetPack')
 
-  /** The display the store starts a page with: the line of the reducer's first state. */
+  /**
+   * The display the store starts a page with. This is a copy of the line of the reducer's first
+   * state, which a spec cannot run again: that state is made once, when the reducer's file is
+   * loaded. test/bird-display.test.mjs holds the reducer to the line, and the browser tests of a
+   * stored choice hold the page.
+   */
   const storeStartsWith = () => displayFor(new CookiesService().getCookie('assetPack'))
   /** What the form told the store since the page was loaded. */
   const told = () => (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0])
