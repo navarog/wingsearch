@@ -1955,7 +1955,10 @@ at 1280x800,
 every sign among the first cards of the list and the sign of a bird's page must take a press at its middle and 4px inside either end,
 and no cookie may be written.
 A first visit must ask for the same files with signs on its first screen as with an empty list in the site's script, and for none with `art-wanted` in its name.
-The build must hold no file of the list, hold the list once in its scripts and not what the list's file says of itself, and the page written at build time for the bird must not hold the sign.
+The build must hold no file of the list,
+hold the list's ids once in its scripts,
+and neither the names the file has for them nor what the file says of itself,
+and the page written at build time for the bird must not hold the sign.
 With Analytics accepted and answered by the stand-in, a press and Enter on the sign, kept from going anywhere, must send no event and no request to an analytics host.
 And in the daily puzzle, on the first day whose bird carries the sign in the list, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
 
