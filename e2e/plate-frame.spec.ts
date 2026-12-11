@@ -28,16 +28,18 @@ const STEP = 1 / 80
 // `faint` is for a plate this site edited so that a cut edge fades to nothing: so many rows of the box at
 // that side are too faint for a screenshot to tell from the frame's white, and by the pixels the bird ends there.
 interface Framed { id: number, name: string, box: number[], tall: number, faint?: { bottom: number } }
-// The three widest birds of the pack. The first two are wider than the lowest frame, which is twice
-// as wide as tall: each stands in it with more room above and below. The first is one of the edited
-// plates: a bird that lies along a bank, cut again from its whole scan, with the painted wash behind
-// it taken away. The third is edited too: it was the widest, in the lowest frame too, until its
-// painted scene was taken away.
+// The three widest birds of the pack. All three are wider than the lowest frame, which is twice
+// as wide as tall: each stands in it with more room above and below. The first two are edited plates,
+// and both came later than the third. The first is a dove on a soft patch of ground. The second is a
+// bird that lies along a bank, cut again from its whole scan, with the painted wash behind it taken away.
 const WIDEST: Framed[] = [
+  { id: 706, name: 'White-Tipped Dove', box: [73, 203, 355, 136], tall: 40 },
   { id: 459, name: 'Great Eared Nightjar', box: [73, 193, 355, 155], tall: 40 },
   { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
-  { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 },
 ]
+// The fourth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
+// painted scene was taken away. Its page is the one the tests of the two files open.
+const ROADRUNNER: Framed = { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 }
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
 // picture's own shape: they stand in it with more room at their sides. The second is one of the
 // edited plates: the trunk its bird perches on fades at the bottom, where the cut ended it, and
@@ -55,8 +57,7 @@ const TALLEST: Framed[] = [
 const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 339], tall: 118, faint: { bottom: 3 } }
 const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 258], tall: 61, faint: { bottom: 4 } }
 const WOODSTAR: Framed = { id: 2000, name: 'Amethyst Woodstar', box: [88, 101, 326, 340], tall: 84 }
-const PIPIT = WIDEST[1]
-const ROADRUNNER = WIDEST[2]
+const PIPIT = WIDEST[2]
 const SHOWN = [...WIDEST, GRACKLE, WOODSTAR, WOODPECKER, ...TALLEST]
 
 const BOXES = /\/assets\/data\/plate-boxes\.json$/
@@ -217,7 +218,7 @@ test('the box of every plate is the box of what a browser draws of its picture',
   // Every box lies inside the picture, and the plates of this spec are as the spec says.
   for (const [left, top, width, height] of Object.values(boxes))
     expect(left >= 0 && top >= 0 && width > 0 && height > 0 && left + width <= PICTURE.width && top + height <= PICTURE.height).toBe(true)
-  for (const plate of SHOWN) expect(boxes[plate.id], plate.name).toEqual(plate.box)
+  for (const plate of [...SHOWN, ROADRUNNER]) expect(boxes[plate.id], plate.name).toEqual(plate.box)
   // The three widest and the three narrowest birds of the pack are the ones named above.
   const byShape = Object.keys(boxes).sort((a, b) => boxes[b][2] / boxes[b][3] - boxes[a][2] / boxes[a][3]).map(Number)
   expect(byShape.slice(0, 3)).toEqual(WIDEST.map(plate => plate.id))
