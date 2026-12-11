@@ -240,7 +240,7 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
 const BY_ITSELF = 'what the worker fetches by itself draws every symbol, and holds no bird picture, preview or page'
 test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   test.setTimeout(150_000)
-  // A visitor who has answered the cookie question; its two pictures are not fetched up front.
+  // A visitor who has answered the cookie question.
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   const upFront = await fetchedUpFront(page, baseURL)
   const pictures = upFront.filter(file => /\.(webp|svg|png|jpg)$/.test(file))

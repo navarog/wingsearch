@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Output, inject } from '@angular/core'
 import { AnalyticsService } from '../analytics.service'
-import { COUNT_WORDS, CountSentence, CountService, countLines } from '../count.service'
+import { COUNT_WORDS, CountService } from '../count.service'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe, phrase } from '../translate.pipe'
 
@@ -28,28 +28,17 @@ export class ConsentComponent {
     this.consentChange.emit('denied')
   }
 
-  /** What is asked. With visits counted without cookies, only Google Analytics is left to ask about. */
+  /** What is asked: the question's one line. */
   heading(): string {
     return this.t(this.headingWords)
   }
 
-  /** The heading's row: the question about Google Analytics alone while visits are counted without cookies. */
+  /**
+   * The line's row. While visits are counted without cookies it names Google Analytics, which is
+   * all that is left to ask about; where nothing is counted it is the question the site always had.
+   */
   get headingWords(): string {
     return this.count.countsVisits ? COUNT_WORDS.heading : phrase('May we count your visit?')
-  }
-
-  /** Visits are counted without cookies: the question has its line about that, and is wider for it. */
-  get counting(): boolean {
-    return this.count.countsVisits
-  }
-
-  /**
-   * What is counted whatever the answer, sentence by sentence, or nothing where nothing is. Each
-   * sentence says for itself whether it is English inside another language.
-   */
-  counted(): CountSentence[] {
-    const elsewhere = this.elsewhere()
-    return countLines(this.count, text => this.t(text)).map(({ text, english }) => ({ text, english: elsewhere && english }))
   }
 
   /** Whether a text of the question is shown in English inside another language. */
