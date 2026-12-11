@@ -4,11 +4,22 @@ import {
   continentsOf, foodCostIcons, habitatIcons, nestIcon, POWER_TITLES, powerIcons, wingspanText
 } from '../../store/card-words'
 import { beakDirectionIcons } from '../../store/fan-art'
+import { Phrases } from '../../phrase'
 import { TranslatePipe } from '../../translate.pipe'
 
+/** The label over a power's text, by the power's colour: the names the filters give the five colours. */
+const POWER_LABELS: Record<string, string> = {
+  brown: 'brown power',
+  white: 'white power',
+  pink: 'pink power',
+  teal: 'teal power',
+  yellow: 'yellow power',
+} satisfies Phrases
+
 /**
- * What a bird's card says, a tile each, in the card's own symbols and numbers, and under them the
- * card's power in words. On the card's page it is inside a fold, which is closed when the page opens.
+ * What a bird's card says, a tile each: a label, and under it the value in the card's own symbols
+ * and numbers. Last, the card's power in words. On the card's page it stands open under its
+ * heading, beside the card or under it.
  */
 @Component({
   standalone: false,
@@ -55,6 +66,11 @@ export class CardTilesComponent {
   /** The power's text, in the language of the card; nothing for a bird that has no power. */
   get power(): string {
     return this.card.Color && this.card['Power text'] ? String(this.card['Power text']) : ''
+  }
+
+  /** The label over the power's text: its colour, as the filters name it. */
+  get powerLabel(): string {
+    return POWER_LABELS[this.card.Color] ?? ''
   }
 
   /** The words the card opens its power with, which say its kind: a brown power is "when activated". */

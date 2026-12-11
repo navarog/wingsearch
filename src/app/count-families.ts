@@ -1,6 +1,7 @@
 import BonusCards from '../assets/data/bonus.json'
 import HummingbirdCards from '../assets/data/hummingbirds.json'
 import Sides from '../assets/data/bird-side/index.json'
+import { PAGE_PARTS, PagePart } from './bird-card/card-page-parts'
 import type { View } from './bird-sightings/map-frame'
 import { birdCards } from './store/card-data'
 import type { SearchQuery } from './store/app.interfaces'
@@ -63,6 +64,8 @@ export interface Members {
   'bird-part-jump': PartSection
   'bird-part-box': PartSection
   'bird-map-switched': View
+  /** A container of a bird's page that the bar's pair leads to. */
+  'card-page-jump': PagePart
   'search-typed': SearchKind
   /** A card whose page is drawn, by its number. */
   'view-card-bird': number
@@ -99,6 +102,7 @@ const VALUES: { [F in Family]: () => readonly (string | number)[] } = {
   'bird-part-jump': () => JUMP_SECTIONS,
   'bird-part-box': () => PART_SECTIONS,
   'bird-map-switched': () => MAP_VIEWS,
+  'card-page-jump': () => PAGE_PARTS,
   'search-typed': () => SEARCH_KINDS,
   'view-card-bird': () => numbers(birdCards),
   'view-card-hummingbird': () => numbers(HummingbirdCards),

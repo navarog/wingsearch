@@ -119,7 +119,8 @@ export const CONTROL_NAMES = [
   'card-opened-bonus',
   'card-link',
   // A card's page.
-  'card-words-fold',
+  'card-page-jump',
+  'list-link',
   'related-rulings-fold',
   'ruling-note',
   // The part about the bird at the end of a bird's page.

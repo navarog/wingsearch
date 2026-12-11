@@ -1,0 +1,25 @@
+<!-- The line over the name: the kind of card, the mark of the card's set and the set's name. An
+     expansion's mark says nothing that its name does not say after it. A promo pack has two marks:
+     the one all the packs share, which is named, and the pack's own. -->
+<p class="kind">
+  <span [appWords]="kind"></span>
+  @if (set) {
+    <span class="of">
+      @if (pack) {
+        <img class="mark" src="assets/icons/png/expansion-indicators/promopack.webp" appAlt="Fan-Designed Bird Packs">
+        <img class="mark" src="assets/icons/png/expansion-indicators/{{pack}}.webp" alt="">
+      } @else {
+        <img class="mark" src="assets/icons/png/expansion-indicators/{{card.Set}}.webp" alt="">
+      }
+      <span [appWords]="set"></span>
+    </span>
+  }
+</p>
+<!-- The card's name: the page's one heading of the first rank, and the dialog's name. -->
+<h1 [id]="titleId" class="name" [appEnglish]="englishName">{{name}}</h1>
+@if (scientific) {
+  <p class="scientific">{{scientific}}</p>
+}
+@if (native) {
+  <p class="native">{{native}}</p>
+}

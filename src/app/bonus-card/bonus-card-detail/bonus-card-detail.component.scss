@@ -1,402 +1,73 @@
-.detail-container {
-    display: flex;
+// The page of a bonus card: what its one container holds. The frame around it (what scrolls, the
+// bar, the page on its ground, the container's edge, the card's box) is card-page-frame.scss, which
+// this component lists first.
+// The widest a block of running text gets: about 75 characters of the text face at its size here.
+$measure: 540px;
+
+.how {
+    padding-bottom: var(--ws-s2);
 }
 
-.mobile.detail-container {
-    flex-direction: column;
+.note > div,
+.rulings > div {
+    max-width: $measure;
 }
 
-.flex-content {
-    flex: 1 1 0;
-    display: flex;
-    align-items: center;
-    min-height: min-content;
-    min-width: min-content;
+// The first part beside the card stands at the card's top.
+.rest > .rulings:first-child {
+    padding-top: 0;
 }
 
-.right {
-    justify-content: flex-end;
-}
+// The bonus cards that go well with this one: as many side by side as fit at 168px, the width a
+// bonus card has in the row of a bird's page on a phone.
+.together {
+    padding-top: var(--ws-s5);
 
-.card-wrapper {
-    max-width: 400px;
-    min-width: 250px;
-    width: 35vw;
-    // 2.5% of the card's height, which was an `offsetHeight` read piped through `cardHeight$`. The
-    // card is `35vw * 1.56` clamped the same way its width is, so the radius is `1.365vw` between
-    // 9.75px and 15.6px. (`offsetHeight` rounds to whole pixels, so the old value was 10.925px
-    // where 436.8px * 0.025 is 10.92px -- the CSS one is the accurate one.)
-    border-radius: clamp(9.75px, 1.365vw, 15.6px);
-    background-color: #f5f6f1;
-    padding: 0;
-    z-index: 1000;
-    pointer-events: auto;
-}
-
-.card-content {
-    width: 100%;
-    // `.card-wrapper` is a scrolling flex column (mat-card, `max-height: 90vh`) and the card is the
-    // only shrinkable item in it, so a bird with a long appendix used to squash the card itself:
-    // 400x624 collapsed to 400x390, its `min-height` floor, an aspect ratio of 1.03 instead of
-    // 1.56. Now the panel scrolls, which is what its `overflow-y: auto` is for -- and the card's
-    // height becomes a pure function of the viewport, which is what lets the radius above be CSS.
-    flex-shrink: 0;
-    height: 35vw * 1.56;
-    max-height: 400px * 1.56;
-    min-height: 250px * 1.56;
-}
-
-.desktop {
-    .card-wrapper {
-        max-height: 90vh;
-        overflow-y: auto;
-    }
-
-    .card-wrapper::-webkit-scrollbar-track {
-        box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
-        -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
-        background-color: #F5F5F5;
-    }
-
-    .card-wrapper::-webkit-scrollbar {
-        width: 6px;
-        background-color: #F5F5F5;
-    }
-
-    .card-wrapper::-webkit-scrollbar-thumb {
-        background-color: #666666;
-    }
-
-    .flex-content {
-        margin: auto;
-    }
-}
-
-.mobile {
-    .card-content {
-        height: 80vw * 1.56;
-    }
-
-    .card-wrapper {
-        width: 80vw;
-        // The same 2.5%, against the mobile card height of `80vw * 1.56`.
-        border-radius: clamp(9.75px, 3.12vw, 15.6px);
-    }
-
-    .flex-content {
-        justify-content: center;
-        margin-top: 10%;
-    }
-}
-
-.negative-margin {
-    margin-top: calc(-10%);
-}
-
-.note {
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-weight: 300;
-    font-style: italic;
-    padding: 0 5% 0%;
-    margin-bottom: 3%!important;
-    margin-top: 5%;
-    font-size: 18px;
-
-    h2 {
-        margin: 0px 0 6px;
-        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-        text-align: center;
-    }
-}
-
-// The note on the card's texts that are not a printed edition's: a line of its own under them, as
-// wide as they are, with its mark at its end.
-.about {
-    max-width: none;
-    margin: 0 5% 3%;
-
-    &.alone {
-        margin-top: 3%;
-    }
-}
-
-.rulings {
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-weight: 300;
-    padding: 0 5% 3%;
-    font-size: 18px;
-
-    h2 {
-        margin: 12px 0 0px;
-        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-        text-align: center;
-    }
-
-    .ruling {
-        a {
-            margin-left: 6px;
-
-            mat-icon {
-                width: 12px;
-                height: 12px;
-            }
-        }
-
-        // The source's icon and the note's mark go to the next line together, or not at all.
-        .marks {
-            white-space: nowrap;
-        }
-    }
-
-    .ruling:not(:first-child) {
-        margin-top: 10px;
-    }
-}
-
-@media screen and (max-width: 800px) {
-    .note {
-        font-size: 16px;
-    }
-
-    .rulings {
-        font-size: 16px;
-    }
-}
-
-// The cross that closes the card stands on what lies behind the dialog: the dimmed list, which is
-// nearly white in one place and nearly black in the next, a card's coloured band, the site's
-// background, and on a desktop the corner of the carousel's title. No one colour stands out from
-// all of those, and the cross used to be white at half strength: 1.5 to 1 on a phone, over the
-// dimmed search panel. So the cross is white on a dark disc of its own, which is the button, and is
-// 15 to 1 on it whatever is behind. The disc has a white rim, because a dark disc is lost on a dark
-// ground: where the ground is light the disc's face stands out from it by 3 to 1 or more, and where
-// it is dark the rim does. The face must stay this dark for that, a luminance of 0.066 at the most,
-// and the rim white. Material lays a white layer over the face under the pointer, the keyboard and a
-// press: the strengths below are 14% together at their most, which leaves the face at 0.058.
-// The rim is a border and not a shadow: a forced-colours mode keeps a border and paints no
-// background of the page's own.
-$disc: #2a2622;
-$rim: 2px;
-
-// `button.close` and not `.close` alone: the theme sizes an icon button by a rule of two classes,
-// which a rule of one class here would only beat by standing later in the page.
-button.close {
-    position: absolute;
-    top: 6px;
-    right: 6px;
-    // Above the card, which is 1000: on a screen narrower than about 360px the disc reaches a few
-    // pixels into the card's rounded corner, and on a phone up to 390px wide, at the least, the
-    // card's edge passes under it once the card is scrolled. The disc is whole over both.
-    z-index: 1001;
-    pointer-events: auto;
-    box-sizing: border-box;
-    // Material's 48px, less the rim, around an icon of 24px.
-    padding: 12px - $rim;
-    border: $rim solid #fff;
-    background-color: $disc;
-    --mat-icon-button-icon-color: #fff;
-    --mat-icon-button-state-layer-color: #fff;
-    --mat-icon-button-hover-state-layer-opacity: 0.06;
-    --mat-icon-button-focus-state-layer-opacity: 0.1;
-    --mat-icon-button-pressed-state-layer-opacity: 0.1;
-    --mat-icon-button-ripple-color: rgba(255, 255, 255, 0.04);
-
-    // The keyboard is shown by a rim more than twice as thick, drawn inside the disc: white on the
-    // disc's own face, so it shows on every ground, and nothing of it can be cut off by the pane,
-    // which the disc stands 2px from on a phone. The outline lies over the rim and not beside it:
-    // beside it, a hairline of the face showed between the two.
-    &:focus-visible {
-        outline: ($rim + 3px) solid #fff;
-        outline-offset: -($rim + 3px);
-    }
-
-    mat-icon {
-        color: #fff;
-    }
-}
-
-// On a phone the card is as wide as the pane was, so the pane spans the window (styles.scss, at the
-// same width) and the disc stands in the corner that the gutter beside the card and the card's own
-// top margin leave. It is 44px there, the least a finger's target should be: the gutter is 39px
-// wide at 390px.
-@media screen and (max-width: 599px) {
-    button.close {
-        top: 2px;
-        right: 2px;
-        --mat-icon-button-state-layer-size: 44px;
-        width: 44px;
-        height: 44px;
-        padding: 10px - $rim;
-    }
-}
-
-.carousel-info {
-    flex: 1 1 0;
-    height: 90vh;
-}
-
-.carousel-wrapper {
-    height: 90vh;
-    flex: 1 1 0;
-    display: flex;
-    flex-direction: column;
-    pointer-events: auto;
-}
-
-.carousel-title {
-    font-size: 2vw;
-    line-height: calc(2vw + 2px);
-    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-    color: #666666;
-    text-align: center;
-    margin-bottom: 0.4vw;
-    background-color: #f5f6f1;
-    padding: 1vw;
-    border-radius: 1vw;
-    
     .subtitle {
-        font-size: 0.8em;
+        margin-left: 6px;
+        font-size: var(--ws-t-small);
+        font-weight: 400;
+        color: var(--ws-ink-2);
     }
 }
 
 .carousel {
-    flex: 1 1 0;
-    display: flex;
-    flex-direction: column;
-    overflow-y: auto;
-    overflow-x: hidden;
-    border-radius: 4px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+    gap: var(--ws-s5) var(--ws-s4);
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        min-width: 0;
+    }
 }
 
 .bonus-card-wrapper {
-    // `window.innerWidth / 5 * 1.50` in CSS -- five carousel cards across, at the 1:1.5 the
-    // carousel draws them -- with the same 2.5% radius as the main card. This came from
-    // `bonusCardHeight$` via a fresh Observable built per item on every change detection pass.
-    height: 30vw;
-    border-radius: 0.75vw;
-    background-color: #f5f6f1;
-    transition: .2s;
-    // The carousel scrolls, so these keep the height the component gives them. Spelling that out
-    // matters now that the bonus card is a size container: a flex item's automatic minimum size
-    // comes from its contents, and a size container reports none, so without this the items would
-    // shrink to share the carousel's height instead of overflowing it.
+    aspect-ratio: 400 / 624;
+    // The bonus card is a size container, which reports no size of its own: nothing may shrink the box.
     flex-shrink: 0;
+    border-radius: 3.9% / 2.5%;
+    overflow: hidden;
+    background-color: var(--ws-print-paper);
+    outline: 1.5px solid var(--ws-line);
 }
 
-.bonus-card-wrapper:hover {
-    .bonus-card-stats {
-        display: flex;
-    }
+.bonus-card-title {
+    margin-top: 10px;
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-body);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--ws-ink);
+    overflow-wrap: anywhere;
 }
 
-.bonus-card-stats {
-    display: none;
-    position: absolute;
-    top: 30vh;
-    left: 50vw;
-    z-index: 1000;
-    color: #666666;
-    width: 16vw;
-    text-align: center;
-    flex-direction: column;
-    background-color: #f5f6f1;
-    padding: 1vw;
-    border-radius: 1vw;
-
-    .bonus-card-title {
-        font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
-        text-transform: uppercase;
-        font-size: 2.3vw;
-        line-height: calc(2.3vw + 2px);
-        margin-bottom: 0.4vw;
-    }
-
-    .bonus-card-vp-average {
-        font-size: 1.8vw;
-        line-height: calc(1.8vw + 2px);
-        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-    }
-}
-
-.bonus-card-wrapper:not(:first-child) {
-    margin-top: -123%;
-}
-
-.bonus-card-wrapper:hover~.bonus-card-wrapper {
-    transform: translateY(82%)
-}
-
-.carousel::-webkit-scrollbar-track {
-    box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
-    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
-    background-color: #F5F5F5;
-}
-
-.carousel::-webkit-scrollbar {
-    width: 6px;
-    background-color: #F5F5F5;
-}
-
-.carousel::-webkit-scrollbar-thumb {
-    background-color: #666666;
-}
-
-.mobile {
-    .carousel-title {
-        font-size: 2em;
-        line-height: calc(1em + 2px);
-        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-        color: #666666;
-        text-align: center;
-        margin-bottom: 0.2em;
-        background-color: #f5f6f1;
-        padding: 0.5em;
-        border-radius: 1vw;
-    }
-
-    .carousel-wrapper {
-        height: unset;
-        margin-bottom: 5vh;
-        // The dialog pane is the whole viewport below 600px while the card inside it stays 80vw,
-        // so the carousel has to take the *card's* width rather than the pane's -- `flex: 1 1 0`
-        // would give it all 100vw. Everything the carousel sizes off its own width assumes 80vw:
-        // the cards' `124.8vw` height is `80vw * 1.56`, and the `-123%` that stacks them is a
-        // percentage of this width, so at 100vw each card covered the one before it completely
-        // and only the last was visible.
-        flex: 0 0 auto;
-        width: 80vw;
-    }
-    
-    .carousel {
-        flex: unset;
-        overflow-y: unset;
-        overflow-x: unset;
-    }
-
-    .bonus-card-wrapper {
-        // Mobile stacks the carousel under the card and matches the card's height, so this is the
-        // same expression `.card-content` gets, and only the top corners are rounded -- the stats
-        // strip below carries the bottom two.
-        height: clamp(390px, 124.8vw, 624px);
-        border-radius: clamp(9.75px, 3.12vw, 15.6px) clamp(9.75px, 3.12vw, 15.6px) 0 0;
-    }
-
-    .bonus-card-stats {
-        display: flex;
-        position: unset;
-        width: -webkit-fill-available;
-        background-color: #f5f6f1;
-        padding: 4px;
-        border-radius: 0 0 clamp(9.75px, 3.12vw, 15.6px) clamp(9.75px, 3.12vw, 15.6px);
-        font-size: 1.5em;
-
-        .bonus-card-vp-average {
-            font-size: unset;
-            line-height: unset;
-        }
-    }
-
-    .bonus-card-wrapper:hover~.bonus-card-wrapper {
-        transform: translateY(94%)
-    }
+.bonus-card-vp-average {
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-small);
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--ws-ink-2);
 }

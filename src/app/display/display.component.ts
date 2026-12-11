@@ -176,14 +176,14 @@ export class DisplayComponent implements OnInit {
     this.openPage(card, this.HUMMINGBIRD_DIALOG_ID)
   }
 
-  // A bird's or a hummingbird's page: the dialog, the size of the window, with the site's background
-  // behind it in place of the dimmed list (`cardPageDialog`, which the daily puzzle opens a card with
-  // as well).
-  private openPage(card: BirdCard, id: string) {
-    const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID]
+  // A card's page: the dialog, the size of the window, with the page's ground behind it in place of
+  // the dimmed list (`cardPageDialog`, which the daily puzzle opens a card with as well).
+  private openPage(card: BirdCard | BonusCard, id: string, title?: string) {
+    const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID, this.BONUS_DIALOG_ID]
     this.holdListWidth()
     // The list's page does not close itself (`leftByTheVisitor`): the address closes it.
-    const page = this.dialog.open(BirdCardDetailComponent, { ...cardPageDialog(id, { card }), disableClose: true })
+    const page = this.dialog.open<unknown>(id === this.BONUS_DIALOG_ID ? BonusCardDetailComponent : BirdCardDetailComponent,
+      { ...cardPageDialog(id, { card }, title), disableClose: true })
     this.leftByTheVisitor(page)
     page.afterClosed().subscribe(() => {
       if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
@@ -208,19 +208,9 @@ export class DisplayComponent implements OnInit {
     releaseWidthBehind(document)
   }
 
+  // A bonus card's page: the same dialog, named by its own heading.
   openBonusDialog(card: BonusCard) {
-    this.leftByTheVisitor(this.dialog.open(BonusCardDetailComponent, {
-      data: { card },
-      panelClass: 'card-detail-panel',
-      closeOnNavigation: false,
-      disableClose: true,
-      height: '100vh',
-      width: '80vw',
-      maxWidth: '80vw',
-      id: this.BONUS_DIALOG_ID,
-      autoFocus: 'dialog',
-      ariaLabelledBy: 'bonus-dialog-title',
-    }))
+    this.openPage(card, this.BONUS_DIALOG_ID, 'bonus-dialog-title')
   }
 
   onScroll() {
