@@ -1074,7 +1074,11 @@ test.describe('the words', () => {
       // The footer's button brings the question back, with its one line.
       await told.page.locator('footer .cookie-settings').evaluate((button: HTMLElement) => button.click())
       expect(await said(told.page)).toEqual({ heading: SAYS.heading, choices: CHOICES })
-      await expect.poll(() => told.counts.length).toBe(loads('list').length)
+      // The press says the button's own name, after what the page load sent. A wait for the page
+      // load's number alone was met before the name had left, and was red when both came at once.
+      await expect.poll(() => asked(told)).toEqual([...loads('list'), ...uses('cookie-settings')].sort())
+      await settled(told)
+      expect(asked(told)).toEqual([...loads('list'), ...uses('cookie-settings')].sort())
       await leave(told)
     })
 
