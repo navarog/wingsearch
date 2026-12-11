@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { PNG } from 'pngjs'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, expectPath, tiles } from './fixtures'
 import { contrast, hex } from './contrast'
 import { QUESTION } from './count-lines'
@@ -304,10 +305,13 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 // sheets of the daily puzzle close with the word "Close", and the note beside a ruling has no cross.
 // Two draw a cross: the rules question page, the same symbol in grey on the page's own paper, and
 // a bird's page, a character in the page's ink on its bar. Neither stands on what is behind its
-// dialog, and each is held to the same line here.
-test('the other two crosses that close a dialog stand on a ground of their own, 3 to 1 or more', async ({ page, baseURL }) => {
+// dialog, and each is held to the same line here. The rules question page's is held while the site
+// has that page (src/app/store/rules-page.ts).
+test('the other crosses that close a dialog each stand on a ground of their own, 3 to 1 or more', async ({ page, baseURL }) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-  for (const [address, button, glyph] of [['rulings', '.ruling-finder-panel .finder-close', 'mat-icon'], ['card/182', 'app-card-page-bar .close', '.cross']]) {
+  const crosses = [['rulings', '.ruling-finder-panel .finder-close', 'mat-icon'], ['card/182', 'app-card-page-bar .close', '.cross']]
+    .filter(([address]) => RULES_PAGE || address !== 'rulings')
+  for (const [address, button, glyph] of crosses) {
     await page.goto(address)
     const close = page.locator(button)
     await expect(close).toBeVisible()

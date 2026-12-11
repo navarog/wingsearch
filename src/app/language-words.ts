@@ -2,8 +2,9 @@ import type { Phrases } from './phrase'
 
 /**
  * The words of the language picker, of the first visit's line, of the note on a card's texts that
- * are not the printed edition's, of the button that suggests a better translation, and of "English
- * original" under a translated ruling.
+ * are not the printed edition's, of the button that suggests a better translation, of "English
+ * original" under a translated ruling, and of the button that fetches every text of a language as
+ * a spreadsheet.
  *
  * Each is a row of the `Other` sheets, which scripts/languages/add-strings.py adds from this file.
  * The file imports nothing but a type, which is gone before the file runs, so that the script and
@@ -78,5 +79,11 @@ export const LANGUAGE_WORDS = {
     /** `{mark}` is drawn as the mark of a card's note. */
     // eslint-disable-next-line max-len
     sentence: 'Card names and texts come from the printed edition where one exists. Everything else is machine translation. Open a card: its {mark} says which texts.',
+  },
+  sheet: {
+    /** The button that fetches the workbook of every text of the language the page is shown in. */
+    all: 'All texts in this language as a spreadsheet',
+    /** Under the button, where the workbook could not be had. */
+    failed: 'The spreadsheet could not be fetched.',
   },
 } satisfies Phrases
