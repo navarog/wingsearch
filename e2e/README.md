@@ -3642,7 +3642,7 @@ and the American Robin,
 for a card without the part "The bird",
 with the sightings alone.
 The part has come to the Robin's page since,
-so the test of a card without the part shows the site without the Robin's entry in its list of the cards that have it:
+so every test that opens that card with the made-up maps shows the site without the Robin's entry in its list of the cards that have the part:
 `withoutItsPart()` answers the request for the site's script with the script as the build made it but for that entry,
 and a test fails where the entry is not found exactly once for a page that is loaded.
 Those are the test of a card without the part and the three that also look at that card's frame: the lines of its map, the two narrow widths, and the band over a made-up map.
