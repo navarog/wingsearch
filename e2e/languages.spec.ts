@@ -92,7 +92,8 @@ test('a name is set in the capitals of the language it is in', async ({ page, co
   await expect(name).toHaveText('Amerikan Kılıçgagası')
   expect(await name.getAttribute('lang')).toBeNull()
   expect(await page.locator('.bar-name').getAttribute('lang')).toBeNull()
-  expect(await drawn()).toBe('AMERİKAN KILIÇGAGASI')
+  // The text as it is drawn, and a card's page is drawn once it is whole: until then it is in the page and not in sight.
+  await expect.poll(drawn).toBe('AMERİKAN KILIÇGAGASI')
 
   // The Amazon Kingfisher has none.
   await page.goto('./card/599')
@@ -100,7 +101,7 @@ test('a name is set in the capitals of the language it is in', async ({ page, co
   await expect(name).toHaveAttribute('lang', 'en')
   await expect(name).toHaveAttribute('dir', 'ltr')
   await expect(page.locator('.bar-name')).toHaveAttribute('lang', 'en')
-  expect(await drawn()).toBe('AMAZON KINGFISHER')
+  await expect.poll(drawn).toBe('AMAZON KINGFISHER')
 })
 
 test('an English word under a slider keeps English capitals on the Turkish site', async ({ page, context, baseURL }) => {

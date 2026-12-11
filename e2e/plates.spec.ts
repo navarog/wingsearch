@@ -386,6 +386,9 @@ async function setLanguage(context: BrowserContext, baseURL: string, language: s
 
 async function find(page: Page, scientific: string) {
   await searchBox(page).fill(scientific)
+  // The one tile, and that bird's: a list of one tile can be the list of the search before, which is in
+  // the page until this search is drawn.
+  await expect(tiles(page).locator('.scientific')).toHaveText([scientific])
   await expect(tiles(page)).toHaveCount(1)
   return tiles(page).first()
 }

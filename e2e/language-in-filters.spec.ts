@@ -61,7 +61,7 @@ test('the header holds the search field and the arrow and nothing of the languag
   await expect(header(page).locator('app-language-picker, [aria-label^="Language"], img[src*="icons/i18n"]')).toHaveCount(0)
   // With a text in the field, the field's own button to clear it.
   await searchBox(page).fill('heron')
-  expect(await controls()).toEqual(['text', 'Clear', ...counts])
+  await expect.poll(controls).toEqual(['text', 'Clear', ...counts])
   await searchBox(page).fill('')
 
   // The picker: after the beaks, before the expansions, inside the filters.

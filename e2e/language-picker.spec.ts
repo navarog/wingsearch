@@ -308,6 +308,9 @@ test('a row is a button: no element of the page holds an address with a language
   await languageRow(page, 'Deutsch').click()
   await expect(languagePanel(page)).toHaveCount(0)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+  // The language is written when its file arrives, and the page is drawn in it in its next pass: two
+  // frames in the page, which that pass comes before, and then the read that nothing holds such an address.
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
   expect(await withLanguage(page)).toEqual([])
 })
 
