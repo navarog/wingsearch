@@ -681,7 +681,15 @@ a row's English text to the English card;
 what a row says of who wrote its text to the file's mark and to the line of the memory that the builder takes,
 which the test finds by a reading of its own;
 the first sheet to saying what the marks mean,
-that a machine's text may be wrong and how a correction is sent;
+that a machine's text may be wrong and how a correction is sent,
+and to "1 text" where a writer has one;
+a text of the interface that is,
+word for word,
+the translation that a record of `scripts/` brings for it to a note that says so,
+every other row to having no such note,
+the first sheet to counting such texts,
+each such note to the words of the repository it rests on,
+and the maker's list of those records to every file of `scripts/` that holds translations;
 and the address in a row to the address the site's own button opens for that text,
 with the maker's copy of that function held to the app's.
 With a language that is made up and stands in no file of the repository it holds a text of each kind of writer to a row that says so,
@@ -690,8 +698,11 @@ a goal,
 a word of the interface,
 a ruling and a heading among them,
 a text that is not built to being no row,
-and what a line's `read`,
-`check` and `mcheck` and the record of aligned lines put into a row.
+what a line's `read`,
+`check` and `mcheck` and the record of aligned lines put into a row,
+and a label that a made-up record brought to its note,
+with a label that was worded anew,
+a machine's and a printed one to none.
 It holds the maker to stopping where a built file's mark and its line say two things,
 to the same bytes twice and in another process,
 to naming a changed workbook and a file that is no language's with `--check`,
@@ -4357,22 +4368,39 @@ It is the last step of `build-pages` and of `build-preview`, plain Node with no 
   A bird's mark for one of the four bonus cards that go by a bird's name is a row of Birds, a goal's texts are rows though the site reads no goal, and the parameters are settings and no rows.
   The columns are `Id`, `Card`, `Text`, `English`, `Translation`, `Written by`, `Credit`, `Source`, `Read by a person`, `Note`, `Kind` and `Correction`.
 - **`Written by` is the line of the memory that the builder took.**
-  The maker has the builder say which line it took for each text (`taken` in `build.mjs`, which nothing else sets), and stops where a built file's mark and that line say two things.
+  The maker has the builder say which line it took for each text (`lineTaken` in `build.mjs`, which nothing else sets), and stops where a built file's mark and that line say two things.
   A row says one of four things,
   in fixed words (`WRITTEN` in `sheets.mjs`):
   "typed in by a player from the printed edition" for a printed text from a translators' workbook,
   "from the printed edition or the publisher's rules" for a printed text from elsewhere,
   "written by people",
-  which the labels of the site's own pages are,
+  which the memory says of the labels of the site's own pages,
   and "machine-made".
   Today every row says the first or the third: no memory has a line by a machine, or a printed line that is not from a workbook.
   `Credit` and `Source` are the line's `by` (with its `licence`) and its `source`, and `Read by a person` is its `read`.
   `Note` says of a line that it is still to be confirmed (`check`),
   that a machine read it a second time (`mcheck`),
   and that a script set its numbers to the English card's (`i18n/aligned-with-english.json`).
+- **A text that came with the site's code says so in its `Note`.**
+  Two records hold translations that a script writes into the empty cells of the translators' workbooks when a text of the interface is new:
+  `scripts/count/strings.json` and `scripts/plates/strings.json` (`BROUGHT` in `sheets.mjs`).
+  The importer reads such a cell as it reads every cell of the `Other` sheet that no card prints,
+  as a text of the workbook's translators,
+  so the memory and the built file know no more of it,
+  and its row says "written by people" with the credit "the translators of the workbook".
+  That alone would say more than is known: the first record says of its translations that they were made by machine, and no native speaker has read those of either.
+  So a row of `Other` whose text is, word for word, the translation a record holds for it says so in its `Note`, with what the repository says of that record's translations.
+  The first sheet says how many of the texts "written by people" are such and how many of those a machine made by their record,
+  that they are not among the machine-made texts it counts,
+  and that such a text may be wrong.
+  A text that a translator has worded anew in the workbook is no longer the record's, and its row has no such note.
+  **The memory, the language file and the site say nothing of it**: such a text has no mark in the built file, so no card's note and no sentence of the footer speaks of it.
+  Whether those lines become a machine's in the memory, which would show on the site, is for the site's owner to rule.
+  **A new record of that kind is added to `BROUGHT`** with what its own words say of its translations:
+  the data test finds every file of `scripts/` with a `translations` block and fails on one that is not listed.
 - **`Correction` is a link to the form for a better translation, filled in for the row** with what the note on a card's texts hands the form for that text.
   `sheets.mjs` has a copy of the app's function (`correctionAddress`), and the data test holds the copy to the app's.
-  With the links the workbooks are about three fifths larger than without: 1.44 MB against 0.89 MB for the eleven languages of 10 December 2026, the largest 218 kB.
+  With the links the workbooks are about three fifths larger than without.
   A workbook holds no address of another host than the form's and the site's own.
 - **A cell that holds a text is a text cell.**
   No cell is a formula, whatever its text begins with (`=`, `+`, `-`, `@`), so a spreadsheet program is handed nothing of a translation to work out.

@@ -22,7 +22,12 @@
 //   6. the importer of the translators' workbooks refuses such a workbook, and says why;
 //   7. the address of the form in a row is the address the site's own button opens for that text;
 //   8. the files are the build's and nobody's ahead of time: the two build scripts make them, no
-//      group of the service worker reaches them, and no file of the repository is one.
+//      group of the service worker reaches them, and no file of the repository is one;
+//   9. a text of the interface that is, word for word, a translation that came with the site's code
+//      (a record with a `translations` block, from which a script fills the translators' empty
+//      cells) says so in its note, with what the repository says of that record's translations, and
+//      the first sheet counts such texts: the importer reads such a cell as the translators' own,
+//      so "written by people" alone would say more than is known.
 //
 // A workbook is read back here with the repository's reader of workbooks. No test names a language
 // of the list: each goes over the list, and the examples are of a language that stands in no file.
@@ -33,14 +38,14 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { asTitle, staysEnglish, taken } from '../scripts/i18n/build.mjs'
+import { asTitle, staysEnglish, lineTaken } from '../scripts/i18n/build.mjs'
 import { importWorkbook, run as runImport } from '../scripts/i18n/import.mjs'
 import { Memory, fromWorkbook } from '../scripts/i18n/memory.mjs'
 import { FLAGS, GOAL_FIELDS, BIRD_FIELDS, BONUS_FIELDS, places, readSite } from '../scripts/i18n/site.mjs'
 import { readWorkbook, sheetParts, table, unzip } from '../scripts/i18n/workbook.mjs'
 import {
-  ABOUT, COLUMNS, ENGLISH, SERVED_FOLDER, SUGGEST, WRITTEN, beginning, correctionAddress, notTyped, run, served, servedLanguages, sheetsOf,
-  stringOf, textsOf, workbookBytes, writtenBy,
+  ABOUT, BROUGHT, COLUMNS, ENGLISH, SERVED_FOLDER, SUGGEST, WRITTEN, beginning, broughtAt, broughtNote, correctionAddress, notTyped, run, served,
+  servedLanguages, sheetsOf, stringOf, textsIn, textsOf, workbookBytes, writtenBy,
 } from '../scripts/i18n/sheets.mjs'
 import * as site_ from '../src/app/correction/correction-address.ts'
 
@@ -230,11 +235,14 @@ test('what a row says of who wrote its text is the built file\'s mark, and the l
       if (text.sheet !== 'Rulings') holdsTo(row, lineOf(memory, row, stays), code, where)
     }
     assert.deepEqual(counted, made.get(code).by, `${code}: the counts the maker gives`)
-    // The first sheet says how many texts there are of each writer that the file has.
+    // The first sheet says how many texts there are of each writer that the file has: "1 text", "25 texts", "1,980 texts".
     const about = aboutOf(made.get(code).bytes).join('\n')
     for (const [written, count] of Object.entries(counted))
-      if (count || written !== WRITTEN.printed) assert.ok(about.includes(`${written} (${String(count).replace(/\B(?=(\d{3})+$)/g, ',')} texts)`), `${code}: ${written}: ${count}`)
+      if (count || written !== WRITTEN.printed)
+        assert.ok(about.includes(`${written} (${String(count).replace(/\B(?=(\d{3})+$)/g, ',')} ${count === 1 ? 'text' : 'texts'})`), `${code}: ${written}: ${count}`)
+    assert.doesNotMatch(about, /\(1 texts\)|\b1 texts\b/, code)
   }
+  assert.deepEqual([0, 1, 2, 1980].map(textsIn), ['0 texts', '1 text', '2 texts', '1,980 texts'])
 })
 
 test('the first sheet is in English and says what the marks mean, that a machine\'s text may be wrong and how a correction is sent', () => {
@@ -244,7 +252,7 @@ test('the first sheet is in English and says what the marks mean, that a machine
     const about = aboutOf(bytes).join('\n')
     assert.ok(about.includes(language.english), language.code)
     for (const written of [WRITTEN.typed, WRITTEN.people, WRITTEN.machine]) assert.ok(about.includes(written), `${language.code}: ${written}`)
-    assert.match(about, /Every machine-made text may be wrong\. When in doubt, the English text counts\./)
+    assert.match(about, /Every machine-made text may be wrong(, and so may a text that no native speaker has read)?\. When in doubt, the English text counts\./)
     assert.match(about, /How to send a correction/)
     assert.ok(about.includes(`"${SUGGEST}"`))
     assert.match(about, /what is sent there is public/)
@@ -253,6 +261,82 @@ test('the first sheet is in English and says what the marks mean, that a machine
     const files = unzip(bytes)
     assert.deepEqual([...linksOf(files, new Map(sheetParts(files)).get(ABOUT)).values()], [site_.correctionAddress({ language: language.code })])
   }
+})
+
+// ---- a text that came with the site's code ----
+
+/** The files of `scripts`, one folder down, that hold translations by language: a JSON object with a `translations` block. */
+const recordsOfTranslations = () => fs.readdirSync(path.join(root, 'scripts'), { withFileTypes: true }).filter(entry => entry.isDirectory())
+  .flatMap(folder => fs.readdirSync(path.join(root, 'scripts', folder.name)).filter(name => name.endsWith('.json')).map(name => `scripts/${folder.name}/${name}`))
+  .filter(file => {
+    const text = read(file)
+    if (!text.includes('"translations"')) return false
+    const record = JSON.parse(text)
+    return record && typeof record === 'object' && !Array.isArray(record) && typeof record.translations === 'object'
+  }).sort()
+
+test('the records of translations that came with the site\'s code are the ones the maker knows, and each note rests on the repository\'s words', () => {
+  assert.deepEqual(recordsOfTranslations(), BROUGHT.map(one => one.record).sort(),
+    'A record under scripts/ holds translations that a script writes into the translators\' workbooks, and BROUGHT of scripts/i18n/sheets.mjs '
+    + 'does not list it (or lists one that is gone). A row with such a text says where the text is from: add the record with what the repository says of its translations.')
+  for (const one of BROUGHT) {
+    const about = json(one.record).translations.about
+    assert.equal(typeof about, 'string', `${one.record}: its translations say what they are`)
+    // A script writes them into empty cells and never over a translator's text: what the note says of the record.
+    assert.match(about, /writes each into its workbook's Translated cell where that cell is empty, and never over a translator's text/, one.record)
+    for (const [file, words] of one.rests) assert.ok(read(file).includes(words), `${file} no longer says ${JSON.stringify(words)}, which the note of ${one.record} rests on`)
+    // "Made by machine" is said of a record's translations exactly where the record says it.
+    assert.equal(/made by machine/.test(about), one.machine, `${one.record}: whether its translations were made by machine, by its own words`)
+    assert.equal(/made by machine/.test(one.says), one.machine, one.record)
+    assert.equal(/does not say who made/.test(one.says), !one.machine, one.record)
+    assert.ok(broughtNote(one).includes(one.record) && broughtNote(one).endsWith(one.says))
+  }
+  // What the maker reads of them is the records' own blocks.
+  assert.deepEqual(broughtAt(at).map(one => [one.record, one.translations]), BROUGHT.map(one => [one.record, json(one.record).translations]))
+})
+
+test('a text that is a record\'s own translation says so in its row, no other row does, and the first sheet counts such texts', () => {
+  const records = BROUGHT.map(one => ({ ...one, translations: json(one.record).translations }))
+  let noted = 0, byMachine = 0
+  for (const { code } of languages) {
+    // By this test's own reading: the texts of the built file's interface that a record has word for word.
+    const other = json(`src/assets/data/i18n/${code}.json`).other
+    const expected = new Map(Object.entries(other).filter(([, entry]) => entry.Translated !== null && entry.Translated !== undefined)
+      .map(([label, entry]) => [label, records.find(one => one.translations[code]?.[label] === entry.Translated)]).filter(([, record]) => record))
+    const rows = rowsOf(made.get(code).bytes)
+    for (const row of rows) {
+      const record = row.sheet === 'Other' ? expected.get(row.English) : undefined
+      const where = `${code}: ${placeOfRow(row)}`
+      if (record) {
+        assert.equal(row.Note, broughtNote(record), where)
+        // The memory's word for the line stays, and the note beside it says what else is known.
+        assert.equal(row['Written by'], WRITTEN.people, where)
+        assert.equal(row['Read by a person'], null, where)
+      } else assert.ok(!String(row.Note ?? '').includes('word for word'), `${where}: a note of a record on a text that is none of its translations`)
+    }
+    assert.equal(rows.filter(row => String(row.Note ?? '').includes('word for word')).length, expected.size, code)
+    assert.equal(made.get(code).brought, expected.size, `${code}: the count the maker gives`)
+    const machine = [...expected.values()].filter(record => record.machine).length
+    noted += expected.size
+    byMachine += machine
+    // The first sheet: how many of the texts "written by people" are such, how many of those a machine made, and that they may be wrong.
+    const about = aboutOf(made.get(code).bytes).join('\n')
+    if (expected.size) {
+      assert.ok(expected.size > 1 && machine > 1, `${code}: the sentence is held here as it reads of several texts; the made-up language has it of one`)
+      assert.ok(about.includes(`Of these, ${expected.size} are, word for word, translations that came with the site's code`), code)
+      assert.ok(about.includes(`No native speaker has read them, and ${machine} of them were made by machine, by the record they come from.`), code)
+      assert.ok(about.includes('so they are not among the machine-made texts below. The column "Note" says so in each such row.'), code)
+      assert.ok(about.includes('Every machine-made text may be wrong, and so may a text that no native speaker has read.'), code)
+      assert.ok(expected.size <= made.get(code).by[WRITTEN.people], code)
+    } else {
+      assert.doesNotMatch(about, /came with the site's code|no native speaker/i, code)
+      assert.ok(about.includes('Every machine-made text may be wrong. When in doubt, the English text counts.'), code)
+    }
+    // No first sheet says that people wrote the labels: it says where they stand.
+    assert.doesNotMatch(about, /that the translators wrote/, code)
+  }
+  // The records bring translations today, so the check above was of something.
+  assert.ok(noted > 0 && byMachine > 0 && byMachine < noted, `${noted} texts of the records, ${byMachine} of them a machine's`)
 })
 
 test('the address in a row is the address the site\'s own button opens for that text', () => {
@@ -422,6 +506,53 @@ test('a made-up language: a text of every writer is a row that says so, and a te
   assert.ok(!rows.some(one => /Show bonus cards/.test(JSON.stringify(one))))
 })
 
+test('a made-up language: a label that a made-up record brought says so, and a label that was worded anew, a machine\'s and a printed one do not', () => {
+  const label = (rows, english) => rows.filter(one => one.sheet === 'Other' && one.English === english).map(one => [one.Translation, one['Written by'], one.Note])
+  const record = (translations, machine = true) => ({ record: 'scripts/zz/strings.json', machine,
+    says: machine ? 'That file says that a machine made them.' : 'That file does not say who made them.', translations: { [ZZ.code]: translations, yy: { Reset: 'Zurück' } } })
+  const noteOf = one => `This is, word for word, the translation that the site's file ${one.record} holds for this text. `
+    + `A script writes that file's translations into empty cells of the translators' workbook. ${one.says}`
+  // The record has the text of all three labels: only the one that the memory has as the translators' own is its row.
+  const all = record({ Reset: 'Zurück', Language: 'Sprache', 'GAME END': 'SPIELENDE' })
+  assert.equal(broughtNote(all), noteOf(all))
+  const withIt = madeUp(LINES, { brought: [all] })
+  const rows = rowsOf(withIt.bytes)
+  assert.deepEqual(label(rows, 'Reset'), [['Zurück', WRITTEN.people, noteOf(all)]])
+  assert.deepEqual(label(rows, 'Language'), [['Sprache', WRITTEN.machine, null]])
+  assert.deepEqual(label(rows, 'GAME END'), [['SPIELENDE', WRITTEN.typed, null]])
+  assert.equal(rows.filter(row => String(row.Note ?? '').includes('word for word')).length, 1)
+  // The first sheet, of one such text, and of one that the record does not call a machine's.
+  const about = aboutOf(withIt.bytes).join('\n')
+  assert.ok(about.includes(`${WRITTEN.people} (4 texts)`), about)
+  assert.ok(about.includes('Of these, 1 is, word for word, a translation that came with the site\'s code: a script writes such a text into an empty cell of the translators\' workbook. '
+    + 'No native speaker has read it, and it was made by machine, by the record it comes from. '
+    + 'The site\'s files count it with the translators\' texts, so it is not among the machine-made texts below. The column "Note" says so in each such row.'), about)
+  const unsaid = record({ Reset: 'Zurück' }, false)
+  const aboutUnsaid = aboutOf(madeUp(LINES, { brought: [unsaid] }).bytes).join('\n')
+  assert.ok(aboutUnsaid.includes('No native speaker has read it. The site\'s files count it with the translators\' texts'), aboutUnsaid)
+  assert.deepEqual(label(rowsOf(madeUp(LINES, { brought: [unsaid] }).bytes), 'Reset'), [['Zurück', WRITTEN.people, noteOf(unsaid)]])
+  // A label that a translator has worded anew is no longer the record's, and neither is one of another language's block.
+  for (const other of [record({ Reset: 'Zurücksetzen' }), record({}), { ...all, translations: { yy: all.translations[ZZ.code] } }]) {
+    const without = madeUp(LINES, { brought: [other] })
+    assert.deepEqual(label(rowsOf(without.bytes), 'Reset'), [['Zurück', WRITTEN.people, null]])
+    assert.doesNotMatch(aboutOf(without.bytes).join('\n'), /came with the site's code|no native speaker/i)
+  }
+  // Several texts of a record, one of them a machine's by its record.
+  const second = { ...record({ Language: 'Sprache' }, false), record: 'scripts/zz/more.json' }
+  const both = madeUp(LINES.map(line => line.en === 'Language' ? { ...line, ...people('the translators of the workbook'), source: `i18n/${ZZ.code}.xlsx, sheet Other`, run: undefined, glossary: undefined } : line),
+    { brought: [record({ Reset: 'Zurück' }), second] })
+  assert.ok(aboutOf(both.bytes).join('\n').includes('Of these, 2 are, word for word, translations that came with the site\'s code: a script writes such a text into an empty cell of the translators\' workbook. '
+    + 'No native speaker has read them, and 1 of them was made by machine, by the record it comes from. '
+    + 'The site\'s files count them with the translators\' texts, so they are not among the machine-made texts below.'))
+  assert.deepEqual(label(rowsOf(both.bytes), 'Language'), [['Sprache', WRITTEN.people, noteOf(second)]])
+  // Without a record the workbook is the one it always was.
+  assert.ok(madeUp().bytes.equals(madeUp(LINES, { brought: [] }).bytes))
+  // One text of a writer is "1 text".
+  const one = aboutOf(madeUp(LINES.filter(line => line.from !== 'community' || line.en === 'Reset'), { rulings: undefined }).bytes).join('\n')
+  assert.ok(one.includes(`${WRITTEN.people} (1 text): not printed`), one)
+  assert.doesNotMatch(one, /1 texts/)
+})
+
 test('a made-up language: the rows are the texts of the file the builder makes, and the address of a ruling\'s row is the site\'s', async () => {
   const { build, dump } = await import('../scripts/i18n/build.mjs')
   const { buildRulings } = await import('../scripts/i18n/rulings.mjs')
@@ -452,7 +583,7 @@ test('a mark that is not its line\'s is refused: the maker stops where the file 
   // maker another: a machine's while the builder runs (the maker listens to the builder just then), people's after.
   const twoFaced = (memory, wanted) => {
     const [key, line] = [...memory.lines].find(([, one]) => wanted(one))
-    memory.lines.set(key, Object.defineProperty({ ...line }, 'from', { enumerable: true, get: () => taken.heard ? 'machine' : 'community' }))
+    memory.lines.set(key, Object.defineProperty({ ...line }, 'from', { enumerable: true, get: () => lineTaken.heard ? 'machine' : 'community' }))
     return line
   }
   const ofACard = memoryOf(LINES)
@@ -464,7 +595,7 @@ test('a mark that is not its line\'s is refused: the maker stops where the file 
   assert.throws(() => textsOf(site, ofTheSite, { stays: STAYS }), /the interface's .* is marked otherwise than its line/, word.en)
   // As the memory is, the maker goes through, and it leaves the builder's ear as it found it.
   assert.doesNotThrow(() => textsOf(site, memoryOf(LINES), { stays: STAYS }))
-  assert.equal(taken.heard, undefined)
+  assert.equal(lineTaken.heard, undefined)
   // What a row says of a line is said in one place, and it says each kind of line by its own words.
   assert.equal(writtenBy({ from: 'machine' }), WRITTEN.machine)
   assert.equal(writtenBy({ from: 'community', by: 'x' }), WRITTEN.people)

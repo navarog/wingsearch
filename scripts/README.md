@@ -96,7 +96,11 @@ changed by hand, each fail `npm run test:data`.
 `sheets.mjs` is the one script of this directory that the site's build runs. The workbooks it
 makes are for readers and are in no commit; nothing reads one back, and `import.mjs` refuses one.
 `test/i18n-sheets.test.mjs` holds its rows to the built language files and to the lines of the
-memory the builder takes.
+memory the builder takes. It reads two records of other directories, `count/strings.json` and
+`plates/strings.json` (`BROUGHT`): a label that is, word for word, a translation one of them
+brings says so in its row's note, because the memory knows such a label only as the translators'
+own. A new record with a `translations` block is added to that list, and the test fails until it
+is.
 
 Every script of this directory that adds rows to the workbooks ends with
 `transform/run.py language-to-json`, which runs these two tools. **After a merge that leaves a

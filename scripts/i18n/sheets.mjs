@@ -24,8 +24,9 @@
 //     Credit, Source      the line's `by` (with its `licence`) and its `source`
 //     Read by a person    the line's `read`
 //     Note                what else the files say of the text: a line that is still to be confirmed
-//                         (`check`), a second reading by a machine (`mcheck`), and a line whose numbers a
-//                         script set to the English card's (i18n/aligned-with-english.json)
+//                         (`check`), a second reading by a machine (`mcheck`), a line whose numbers a
+//                         script set to the English card's (i18n/aligned-with-english.json), and a text
+//                         of the interface that is the translation a script brings for it (BROUGHT)
 //     Kind                the line's `kind`
 //     Correction          the address of the form for a better translation, filled in for the row by
 //                         the rules of src/app/correction/correction-address.ts
@@ -39,12 +40,14 @@
 // begins with. The same input gives the same bytes: nothing in a file says when it was made.
 //
 // It reads the memories, the translators' workbooks (for the order of the rows), the English card
-// data and the list of languages. It makes no request and needs nothing but Node.
+// data, the list of languages, the record of the lines that were aligned with English and the
+// records of the translations that came with the site's code (BROUGHT). It makes no request and
+// needs nothing but Node.
 import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { crc32, deflateRawSync } from 'node:zlib'
-import { build, staysEnglish, taken } from './build.mjs'
+import { build, staysEnglish, lineTaken } from './build.mjs'
 import { Memory, fromWorkbook } from './memory.mjs'
 import { buildRulings } from './rulings.mjs'
 import { BIRD_FIELDS, BONUS_FIELDS, FLAGS, GOAL_FIELDS, PRINTED_OTHER, orderOf, places, readSite, said, workbookOf } from './site.mjs'
@@ -114,6 +117,30 @@ const NOTES = {
   aligned: 'A script set the numbers of this line to the English card\'s. No printed card of the language was read for it.',
 }
 
+/**
+ * The records of translations that came with the site's code. Each has a `translations` block, by
+ * language and English text, and a script beside it writes those into the empty cells of the
+ * translators' workbooks. The importer reads such a cell as it reads every cell of the `Other`
+ * sheet that no card prints, as a text of the workbook's translators, and the memory and the built
+ * file know no more of it. So a row whose text is, word for word, a record's own says so in its
+ * note, with what the repository says of that record's translations: `says` is the sentence,
+ * `rests` the words of the repository that it rests on, each with its file, and `machine` whether
+ * the record says that a machine made them. test/i18n-sheets.test.mjs holds each entry to those
+ * words, and fails on a record of this kind that is not listed here.
+ */
+export const BROUGHT = [
+  { record: 'scripts/count/strings.json', machine: true,
+    says: 'That file says that its translations were made by machine and that no native speaker has read them.',
+    rests: [['scripts/count/strings.json', 'They were made by machine and read back once; no native speaker has read them.']] },
+  { record: 'scripts/plates/strings.json', machine: false,
+    says: 'That file does not say who made its translations, and the guide beside it says that no native speaker has read them.',
+    rests: [['scripts/plates/README.md', 'no native speaker has read those translations']] },
+]
+
+/** The note of a row whose text is the translation a record of BROUGHT holds for it. */
+export const broughtNote = one => `This is, word for word, the translation that the site's file ${one.record} holds for this text. `
+  + `A script writes that file's translations into empty cells of the translators' workbook. ${one.says}`
+
 const credit = line => line.by ? `${line.by}${line.licence ? ` (${line.licence})` : ''}` : ''
 const readBy = line => line.read
   ? `yes: ${[line.read.by, line.read.on, line.read.issue ? `issue ${line.read.issue}` : ''].filter(Boolean).join(', ')}`
@@ -125,21 +152,23 @@ const noteOf = (line, more = []) => [line.check ? NOTES.check : '',
 /**
  * The texts of a language as rows, by sheet: what the builder makes of `memory`, each text with the
  * line of the memory it was built from. `rulings` is the language's rulings memory, where it has
- * one; `aligned` are the lines of i18n/aligned-with-english.json.
+ * one; `aligned` are the lines of i18n/aligned-with-english.json, and `brought` the entries of
+ * BROUGHT, each with its record's `translations`.
  *
  * A row is { id, card, text, english, translation, line, form, note }: `text` is the field's name in
- * the language file, `form` what the form for a better translation is told of the row.
+ * the language file, `form` what the form for a better translation is told of the row. A text of
+ * the interface that is a record's own translation has that record's entry as `brought`.
  */
-export const textsOf = (site, memory, { order = orderOf(site), stays = new Set(), rulings = undefined, aligned = [] } = {}) => {
+export const textsOf = (site, memory, { order = orderOf(site), stays = new Set(), rulings = undefined, aligned = [], brought = [] } = {}) => {
   const language = memory.header.language
   const from = new Map()
   const key = (kind, card, field) => `${kind}\u0000${card}\u0000${field}`
-  taken.heard = (kind, card, field, line) => from.set(key(kind, card, field), line)
+  lineTaken.heard = (kind, card, field, line) => from.set(key(kind, card, field), line)
   let file
   try {
     file = build(site, memory, { order, stays }).file
   } finally {
-    taken.heard = undefined
+    lineTaken.heard = undefined
   }
   const lineOf = (kind, card, field, text) => {
     const line = from.get(key(kind, card, field))
@@ -177,8 +206,12 @@ export const textsOf = (site, memory, { order = orderOf(site), stays = new Set()
   const other = [...file.get('other')].filter(([, entry]) => entry.Translated !== null).map(([label, entry]) => {
     const line = lineOf('ui', label, 'Translated', entry.Translated)
     if ((entry.m === true) !== (line.from === 'machine')) throw new Error(`${language}: the interface's ${JSON.stringify(label)} is marked otherwise than its line`)
+    // The translators' own by the memory, and a record's own word for word: the row says both.
+    const record = line.from === 'community' && fromWorkbook(line)
+      ? brought.find(one => one.translations?.[language]?.[label] === entry.Translated) : undefined
     return { id: null, card: PRINTED_OTHER.includes(label) ? 'Printed on a card or a box' : 'The site\'s own pages', text: 'Interface',
-      english: label, translation: entry.Translated, line, note: noteOf(line),
+      english: label, translation: entry.Translated, line, note: noteOf(line, record ? [broughtNote(record)] : []),
+      ...(record ? { brought: record } : {}),
       form: { language, title: beginning(label), field: 'A word of the site', current: entry.Translated } }
   })
 
@@ -217,6 +250,8 @@ export const textsOf = (site, memory, { order = orderOf(site), stays = new Set()
 const link = (text, address) => ({ text, address })
 
 const number = count => String(count).replace(/\B(?=(\d{3})+$)/g, ',')
+/** So many texts, in words: "1 text", "1,086 texts". */
+export const textsIn = count => `${number(count)} ${count === 1 ? 'text' : 'texts'}`
 
 /**
  * The sheets of a language's workbook. `language` is its entry of the list of languages and `texts`
@@ -228,8 +263,14 @@ export const sheetsOf = (language, texts) => {
   const count = written => all.filter(row => writtenBy(row.line) === written).length
   const named = language.english === language.name ? language.english : `${language.english} (${language.name})`
   const has = name => texts.has(name)
+  // The texts of the interface that are a record's own translations (BROUGHT), and those of them
+  // that the record says a machine made.
+  const scripted = all.filter(row => row.brought), byMachine = scripted.filter(row => row.brought.machine)
+  const [is, them, such] = scripted.length === 1 ? ['is', 'it', 'a translation'] : ['are', 'them', 'translations']
+  const madeByMachine = !byMachine.length ? '' : scripted.length === 1 ? ', and it was made by machine, by the record it comes from'
+    : `, and ${number(byMachine.length)} of them ${byMachine.length === 1 ? 'was' : 'were'} made by machine, by the record ${byMachine.length === 1 ? 'it comes' : 'they come'} from`
   const about = [
-    [`Wingsearch in ${named}: every text, one a row`, true],
+    [`Wingsearch in ${named}: every text, one per row`, true],
     [''],
     [`This file holds every text that Wingsearch shows in ${language.english}, each beside its English text: ${number(all.length)} texts. `
       + 'Wingsearch is an unofficial fan site for the board game Wingspan: https://navarog.github.io/wingsearch/'],
@@ -238,13 +279,17 @@ export const sheetsOf = (language, texts) => {
     ['The file is made from the site\'s own files whenever the site is built. It is for reading: nothing reads it back, and a change made in it changes nothing on the site.'],
     [''],
     ['Who wrote a text: the column "Written by"', true],
-    [`${WRITTEN.typed} (${number(count(WRITTEN.typed))} texts): the wording of the printed ${language.english} edition, on a card, on a box or in a rulebook, as a player typed it in.`],
+    [`${WRITTEN.typed} (${textsIn(count(WRITTEN.typed))}): the wording of the printed ${language.english} edition, on a card, on a box or in a rulebook, as a player typed it in.`],
     // No workbook of a translator holds such a text, so the line is there only for a file that has one.
-    ...(count(WRITTEN.printed) ? [[`${WRITTEN.printed} (${number(count(WRITTEN.printed))} texts): the publisher's own wording, from the place that the column "Source" names.`]] : []),
-    [`${WRITTEN.people} (${number(count(WRITTEN.people))} texts): not printed. A label of the site's own pages that the translators wrote, a name from a list that people keep, `
-      + 'or a reader\'s correction. The column "Credit" names them.'],
-    [`${WRITTEN.machine} (${number(count(WRITTEN.machine))} texts): translated by a machine. No person has read such a text unless the column "Read by a person" says so.`],
-    ['Every machine-made text may be wrong. When in doubt, the English text counts.'],
+    ...(count(WRITTEN.printed) ? [[`${WRITTEN.printed} (${textsIn(count(WRITTEN.printed))}): the publisher's own wording, from the place that the column "Source" names.`]] : []),
+    [`${WRITTEN.people} (${textsIn(count(WRITTEN.people))}): not printed, and not marked as a machine's in the site's files. A label of the site's own pages as the translators' workbook has it, `
+      + 'a name from a list that people keep, or a reader\'s correction. The column "Credit" names them.'],
+    // A text that a script brought is counted with the translators' own, which is all the site's files know of it: said here, and in its row.
+    ...(scripted.length ? [[`Of these, ${number(scripted.length)} ${is}, word for word, ${such} that came with the site's code: a script writes such a text into an empty cell of the translators' workbook. `
+      + `No native speaker has read ${them}${madeByMachine}. `
+      + `The site's files count ${them} with the translators' texts, so ${scripted.length === 1 ? 'it is' : 'they are'} not among the machine-made texts below. The column "Note" says so in each such row.`]] : []),
+    [`${WRITTEN.machine} (${textsIn(count(WRITTEN.machine))}): translated by a machine, and marked so in the site's files. No person has read such a text unless the column "Read by a person" says so.`],
+    [`Every machine-made text may be wrong${scripted.length ? ', and so may a text that no native speaker has read' : ''}. When in doubt, the English text counts.`],
     [''],
     ['How to send a correction', true],
     [`Every row ends with "${SUGGEST}". It opens the site's form for that text with the row filled in: you write your wording and where it is from.`],
@@ -422,6 +467,10 @@ const json = file => JSON.parse(fs.readFileSync(file, 'utf8'))
 /** The languages that have a workbook: every language of the list but English. `at` are the folders of `places()`. */
 export const servedLanguages = at => json(path.join(at.workbooks, 'languages.json')).filter(language => language.code !== ENGLISH)
 
+/** The entries of BROUGHT, each with the `translations` of its record under `at.root`. A checkout without a record has none of its notes. */
+export const broughtAt = at => BROUGHT.filter(one => fs.existsSync(path.join(at.root, one.record)))
+  .map(one => ({ ...one, translations: json(path.join(at.root, one.record)).translations ?? {} }))
+
 /**
  * The workbook of one language of the list: its sheets, its bytes and what was counted. `site` is
  * the English side (readSite) and `at` the folders it was read from.
@@ -436,10 +485,10 @@ export const served = (site, language, at = site.at) => {
   const record = path.join(at.workbooks, 'aligned-with-english.json')
   const texts = textsOf(site, memory, { order: orderOf(site, workbookOf(at.workbooks, code)), stays,
     rulings: fs.existsSync(beside('rulings.jsonl')) ? Memory.load(beside('rulings.jsonl')) : undefined,
-    aligned: fs.existsSync(record) ? json(record).lines : [] })
+    aligned: fs.existsSync(record) ? json(record).lines : [], brought: broughtAt(at) })
   const sheets = sheetsOf(language, texts)
   const all = [...texts.values()].flat()
-  return { texts, sheets, bytes: workbookBytes(sheets), rows: all.length,
+  return { texts, sheets, bytes: workbookBytes(sheets), rows: all.length, brought: all.filter(row => row.brought).length,
     by: Object.fromEntries(Object.values(WRITTEN).map(written => [written, all.filter(row => writtenBy(row.line) === written).length])) }
 }
 
@@ -462,7 +511,7 @@ export const run = ({ at = places(), out, codes = [], check = false } = {}) => {
       fs.mkdirSync(out, { recursive: true })
       fs.writeFileSync(file, made.bytes)
     }
-    result[language.code] = { same, file, rows: made.rows, by: made.by, bytes: made.bytes.length, sheets: made.sheets.map(sheet => sheet.name) }
+    result[language.code] = { same, file, rows: made.rows, by: made.by, brought: made.brought, bytes: made.bytes.length, sheets: made.sheets.map(sheet => sheet.name) }
   }
   const strangers = fs.existsSync(out) ? fs.readdirSync(out).filter(name => !list.some(language => name === `${language.code}.xlsx`)).sort() : []
   return { result, strangers }
@@ -481,7 +530,8 @@ const main = argv => {
   let wrong = 0, bytes = 0
   for (const [code, made] of Object.entries(result)) {
     bytes += made.bytes
-    const counted = `${made.rows} texts (${Object.entries(made.by).filter(([, count]) => count).map(([written, count]) => `${count} ${written}`).join(', ') || 'none'}), ${made.bytes} bytes`
+    const counted = `${made.rows} texts (${Object.entries(made.by).filter(([, count]) => count).map(([written, count]) => `${count} ${written}`).join(', ') || 'none'}`
+      + `${made.brought ? `; ${made.brought} of them as a script brought them` : ''}), ${made.bytes} bytes`
     if (made.same) console.log(`${code}.xlsx: as it is made. ${counted}`)
     else if (!check) console.log(`${code}.xlsx: written. ${counted}`)
     else {

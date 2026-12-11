@@ -45,7 +45,7 @@ const MARK = { machine: 'm', community: 'c' }
  * serves), and is told the kind, the row's English name, the field and the line of every text that
  * is built. Nothing is built otherwise for it.
  */
-export const taken = { heard: undefined }
+export const lineTaken = { heard: undefined }
 
 /**
  * A card's name as its title: the first letter a capital, by the language's rules. A list of names
@@ -113,7 +113,7 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
       if (!line) continue
       if (kind === 'name' && line.from === 'community' && !fromWorkbook(line)) row[mine] = asTitle(line.t, language)
       counted[line.from]++
-      taken.heard?.(kind, card, mine, line)
+      lineTaken.heard?.(kind, card, mine, line)
       if (mark === 'm') (marks.m ??= []).push(mine)
       if (mark === 'c') (marks.c ??= {})[mine] = line.by ?? ''
       if (mark === 'o') {
@@ -124,7 +124,7 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
     for (const flag of flags) {
       const line = memory.get('flag', flag, card)
       row[flag] = line && !line.orphan ? line.t : null
-      if (row[flag] !== null) taken.heard?.('flag', card, flag, line)
+      if (row[flag] !== null) lineTaken.heard?.('flag', card, flag, line)
     }
     return { ...row, ...marks }
   }
@@ -143,7 +143,7 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
     for (const [mine, kind] of GOAL_FIELDS) {
       const line = kind === 'goal.name' ? memory.get(kind, name) : memory.get(kind, '', name)
       row[mine] = line && !line.orphan ? line.t : null
-      if (row[mine] !== null) taken.heard?.(kind, name, mine, line)
+      if (row[mine] !== null) lineTaken.heard?.(kind, name, mine, line)
     }
     return [id, row]
   })
@@ -151,7 +151,7 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
     const line = memory.get('ui', label)
     const built = line && !line.orphan && !(line.from === 'machine' && stays.has(`ui\u0000${label}`))
     if (built) counted[line.from]++
-    if (built) taken.heard?.('ui', label, 'Translated', line)
+    if (built) lineTaken.heard?.('ui', label, 'Translated', line)
     return [label, { Translated: built ? line.t : null, ...(built && line.from === 'machine' ? { m: true } : {}) }]
   })
   const parameters = memory.header.parameters ?? Object.fromEntries(site.parameters.map(name => [name, { Value: null }]))
