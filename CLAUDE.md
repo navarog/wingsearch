@@ -2418,6 +2418,64 @@ So after `touchscreen.tap`,
 wait with `expect.poll` or with an assertion on a locator,
 and read once only what is changed inside the click:
 by the browser (a `<details>` that opens) or by a listener that writes to the page itself.
+**A wait after a step helps only if the step has to be drawn for the wait to come true.**
+What reads the page once is `textContent()`,
+`innerText()`,
+`getAttribute()`,
+`inputValue()`,
+`count()`,
+`all()`,
+`allTextContents()`,
+`isVisible()`,
+`boundingBox()`,
+`evaluate()`,
+`evaluateAll()` and `page.url()`,
+and every helper of a spec file that is built of them.
+Such a read stood behind four waits that held nothing:
+a wait for the address,
+which is written inside the click,
+while the list that goes with it is drawn in the next pass;
+a wait for a note's box or for the language picker's panel,
+which are shown and put away inside the click,
+while the tint and the panel's rows are drawn in the next pass;
+a wait that was true before the step,
+as a list of one tile is after a search when the search before it found one tile too;
+and a wait for a card's name,
+which is in the page before the card's page is shown.
+A key and a press wait as a read does:
+the suggestions of the bonus cards field hear a key only once they are drawn,
+Enter chooses a suggestion only once it is marked,
+Tab comes to the cross that clears a field only once the cross is drawn,
+Escape leaves a card only once the card that Enter opens is in the page,
+and the layer behind an open list takes a press only once it is shown.
+**A press that must change nothing cannot be waited for**: an assertion that is true before the press is true at once.
+Such a test waits first for something else that the same press changes,
+or,
+where the press draws nothing,
+for the page's pass itself (two frames in the page, which the pass comes before),
+and reads after that.
+**A late page finds a read, a key or a press that does not wait, without luck.**
+`E2E_LATE_MS=100 npx playwright test e2e/<file>.spec.ts --trace=off` runs the tests on pages whose timers and frames come 100 ms later than they were asked for (`e2e/late-page.ts`),
+so the pass that draws a step comes that much later than the step:
+what does not wait for it comes before it every time,
+and what waits is as green as on the page as built.
+The suite and the workflow never set the variable, and without it no page is touched.
+`e2e/late-page.spec.ts` holds the tool:
+that a timer,
+an interval and a frame are that late,
+that what was cancelled never runs,
+that a press is handled inside its click and drawn late,
+that without the variable the timers and the frames are the browser's own,
+and that with it every context is late,
+one that a test makes itself too.
+On `master` at `5f91aa270` (11 Dec 2026) the whole suite was run that way once, and every test that was red there and green on the page as built was read.
+A late page cannot find a test that holds a press to changing nothing, which is as green early as late: those were found by a search of the spec files and by reading.
+Three kinds of test are red on a late page without being wrong,
+and `e2e/README.md` ("After a press a test waits") names them:
+a test that counts frames or waits for frames of its own,
+presses in a row with a locator's `click()`,
+and an event that the test sends the page by hand.
+**Run a new browser test once with `E2E_LATE_MS=100` before it is handed over.**
 `e2e/count.spec.ts` shows the build under the published name,
 with the site's files answered from the local server and the counter by a stand-in (`e2e/count-stand-in.ts`),
 and holds the count:
