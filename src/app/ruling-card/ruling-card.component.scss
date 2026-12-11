@@ -9,7 +9,7 @@
 }
 
 .ruling-wrapper {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     font-size: 18px;
     background-color: #f5f6f1;
@@ -24,7 +24,7 @@
     align-items: baseline;
 
     h2 {
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         font-size: 20px;
         margin: 0;
     }
