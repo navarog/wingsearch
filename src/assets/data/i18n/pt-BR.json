@@ -807,7 +807,7 @@
       "Common name": "Gavi\u00e3o-de-asa-larga",
       "Power text": "Role todos os dados que n\u00e3o estejam no comedouro. Se algum for [rodent], ganhe 1 [rodent] e estoque-o nesta carta.",
       "Flavor text": "Este gavi\u00e3o \u00e9 visto com mais frequ\u00eancia durante a migra\u00e7\u00e3o do que quando est\u00e1 no interior da floresta.",
-      "Note": null,
+      "Note": "Aves que comem roedores ou peixes rolam todos os dados que n\u00e3o est\u00e3o no comedouro. (Note que voc\u00ea nunca ir\u00e1 rolar mais do que 4 dados, pois quando todos os 5 dados estiverem fora do comedouro eles devem ser rerrolados dentro dele imediatamente.) Role-os na mesa; eles n\u00e3o voltam para o comedouro. Se um ou mais dados mostrarem o tipo especificado, pegue apenas 1 ficha de comida desse tipo do estoque e estoque-a nesta carta (veja \u201cEstocando Comida\u201d). Cada ficha em uma carta de ave garante 1 ponto ao final do jogo.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -971,7 +971,7 @@
       "Common name": null,
       "Power text": "Todos os jogadores compram 1 [card] do baralho.",
       "Flavor text": "O pato-de-lombo-branco mais r\u00e1pido j\u00e1 registrado voava a 116 quil\u00f4metros por hora.",
-      "Note": null,
+      "Note": "Comprem em sentido hor\u00e1rio, come\u00e7ando pelo jogador ativo.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -2383,7 +2383,7 @@
       "Common name": null,
       "Power text": "Repita 1 poder [predator] neste habitat.",
       "Flavor text": "Filhotes de merganso saltam de seu ninho de cavidade para o solo quando t\u00eam apenas 1 dia de idade.",
-      "Note": null,
+      "Note": "Algumas poucas aves possuem o poder de repetir um poder marrom de outras aves. A ave cujo poder ser\u00e1 repetido deve estar no mesmo habitat.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3207,7 +3207,7 @@
       "Common name": "Merganso-de-poupa",
       "Power text": "Compre 2 [card]. Se o fizer, descarte 1 [card] de sua m\u00e3o ao final de seu turno.",
       "Flavor text": "Um merganso-de-poupa foi registrado voando a 160 quil\u00f4metros por hora, o mais veloz de todos os patos.",
-      "Note": null,
+      "Note": "Este poder adiciona cartas para a a\u00e7\u00e3o \u201cComprar Cartas\u201ddo P\u00e2ntano, mas isso possui um custo. O pr\u00f3ximo jogador pode iniciar o turno dele enquanto voc\u00ea decide quais cartas ir\u00e1 descartar.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -6793,14 +6793,13 @@
       "Common name": null,
       "Power text": "Role 2 quaisquer [die]. Se voc\u00ea rolar pelo menos 1 [fish], ganhe 1 [fish] e estoque-o aqui. Todos os jogadores podem descartar 1 [card] de suas m\u00e3os para ganhar 1 [fish] do estoque.",
       "Flavor text": "Para a \u00e9poca de reprodu\u00e7\u00e3o, estas aves ca\u00e7adoras em bando desenvolvem uma estrutura em forma de chifre acima dos bicos.",
-      "Note": "Ao rolar 2 dados, voc\u00ea estoca apenas 1 [fish], mesmo que ambos os dados mostrem [fish].<br>A segunda metade destes poderes \u00e9 independente da primeira: Todos os jogadores podem descartar um para ganhar uma comida, independentemente de a rolagem do dado ter sido bem sucedida ou n\u00e3o. Voc\u00ea est\u00e1 sempre inclu\u00eddo em \u201ctodos os jogadores.\u201d",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -7037,15 +7036,14 @@
       "Common name": null,
       "Power text": "Role qualquer 1 [die]. Se voc\u00ea rolar um [invertebrate], estoque 1 [invertebrate] do estoque nesta ave. Todos os jogadores podem descartar 1 [card] de suas m\u00e3os para ganhar 1 [invertebrate] do estoque.",
       "Flavor text": "Assim como as corujas, os bocas-de-sapo ca\u00e7am \u00e0 noite \u2013 mas capturam presas com o bico, n\u00e3o com os p\u00e9s.",
-      "Note": "Rolar a face ([invertebrate]/[seed]) conta como rolar [invertebrate].<br>A segunda metade destes poderes \u00e9 independente da primeira: Todos os jogadores podem descartar um para ganhar uma comida, independentemente de a rolagem do dado ter sido bem sucedida ou n\u00e3o. Voc\u00ea est\u00e1 sempre inclu\u00eddo em \u201ctodos os jogadores.\u201d",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -7107,15 +7105,14 @@
       "Common name": null,
       "Power text": "Se voc\u00ea tiver ganhado um [invertebrate] do comedouro neste turno, ganhe 1 [fruit] do estoque.",
       "Flavor text": "O verditer \u00e9 um azul intenso obtido pela adi\u00e7\u00e3o de giz ou de branco de Espanha a uma solu\u00e7\u00e3o de nitrato de cobre.",
-      "Note": "Voc\u00ea pode aplicar este poder a [invertebrate] ganhos antes ou depois de ativar Verditer flycatcher. Por\u00e9m, voc\u00ea s\u00f3 pode usar o poder uma vez por turno: voc\u00ea ganha apenas 1 [fruit], n\u00e3o importando quantos tenha ganhado.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": "X",
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -7244,7 +7241,7 @@
       "Common name": "Rola-zebrada",
       "Power text": "Todos os jogadores podem descartar 1 [seed] do seu estoque para botar 1 [egg].",
       "Flavor text": "Esta ave \u00e9 bem camuflada para se alimentar em solo aberto.",
-      "Note": "Se voc\u00ea descartar [seed], pode botar [egg] em qualquer ave, n\u00e3o necessariamente na pr\u00f3pria Rola-zebrada.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7254,8 +7251,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

@@ -24,7 +24,7 @@
       "Common name": "Preeria-avosetti",
       "Power text": "Kun toinen pelaaja valitsee Muni munia -toiminnon, munit 1 [egg] toiselle linnulle, jonka pes\u00e4 on [ground].",
       "Flavor text": "Preeria-avosetit rakentavat omat pes\u00e4ns\u00e4, mutta ne my\u00f6s loisivat muiden lintujen pesiss\u00e4.",
-      "Note": "N\u00e4m\u00e4 linnut ovat kaikki luonnossa pes\u00e4loisia: ne munivat munia toisten lintujen pesiin. Lehm\u00e4linnut eiv\u00e4t edes rakenna omia pesi\u00e4\u00e4n.<br>Kun toinen pelaaja k\u00e4ytt\u00e4\u00e4 [grassland]-toimintoa munien munimiseen, voit munia 1 munan. Voit tehd\u00e4 t\u00e4m\u00e4n vain kerran vuorojen v\u00e4liss\u00e4 riippumatta siit\u00e4, kuinka monta muuta pelaajaa munii. Lehm\u00e4lintu voi munia munia t\u00e4htipesille.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -34,8 +34,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "4": {
@@ -415,7 +414,7 @@
       "Common name": "Amerikanviirup\u00f6ll\u00f6",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 75 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "Amerikanviirup\u00f6ll\u00f6n aavemainen huuto kuulostaa kysymykselt\u00e4 \u201dKuka sinulle ruokaa laittaa?\u201d",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -425,8 +424,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "25": {
@@ -434,7 +432,7 @@
       "Common name": "Amerikantelkk\u00e4",
       "Power text": "Kun toinen pelaaja valitsee Muni munia -toiminnon, munit 1 [egg] toiselle linnulle, jonka pes\u00e4 on [cavity].",
       "Flavor text": "N\u00e4m\u00e4 sorsat munivat munansa mink\u00e4 tahansa kolopesiss\u00e4 pesiv\u00e4n sorsan pes\u00e4\u00e4n.",
-      "Note": "N\u00e4m\u00e4 linnut ovat kaikki luonnossa pes\u00e4loisia: ne munivat munia toisten lintujen pesiin. Lehm\u00e4linnut eiv\u00e4t edes rakenna omia pesi\u00e4\u00e4n.<br>Kun toinen pelaaja k\u00e4ytt\u00e4\u00e4 [grassland]-toimintoa munien munimiseen, voit munia 1 munan. Voit tehd\u00e4 t\u00e4m\u00e4n vain kerran vuorojen v\u00e4liss\u00e4 riippumatta siit\u00e4, kuinka monta muuta pelaajaa munii. Lehm\u00e4lintu voi munia munia t\u00e4htipesille.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": "X",
@@ -444,8 +442,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "26": {
@@ -491,7 +488,7 @@
       "Common name": "Tarhapeukaloinen",
       "Power text": "Jos t\u00e4m\u00e4 lintu on kaikkien muiden elinymp\u00e4rist\u00f6ns\u00e4 lintujen oikealla puolella, siirr\u00e4 se toiseen elinymp\u00e4rist\u00f6\u00f6n.",
       "Flavor text": "N\u00e4m\u00e4 peukaloiset ovat suurelta osin h\u00e4vinneet levinneisyysalueensa it\u00e4osista pes\u00e4rosvouksen vuoksi.",
-      "Note": "N\u00e4m\u00e4 linnut voivat kaikki el\u00e4\u00e4 useissa elinymp\u00e4rist\u00f6iss\u00e4, ja niiden kyky on siirty\u00e4 elinymp\u00e4rist\u00f6st\u00e4 toiseen, mutta vain, jos ne ovat rivin viimeisen\u00e4 lintuna. (Ne voivat olla miss\u00e4 tahansa sarakkeessa.) T\u00e4m\u00e4 voi olla tehokasta, kun haluat kasvattaa kykyj\u00e4si useissa elinymp\u00e4rist\u00f6iss\u00e4 ja pisteytt\u00e4\u00e4 kierroksen tavoitteita. Ole varovainen, ettet pelaa toista lintua t\u00e4llaisen kortin oikealle puolelle, tai et voi k\u00e4ytt\u00e4\u00e4 sen kyky\u00e4!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -501,8 +498,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "29": {
@@ -751,7 +747,7 @@
       "Common name": "Sinikardinaali",
       "Power text": "Jos t\u00e4m\u00e4 lintu on kaikkien muiden elinymp\u00e4rist\u00f6ns\u00e4 lintujen oikealla puolella, siirr\u00e4 se toiseen elinymp\u00e4rist\u00f6\u00f6n.",
       "Flavor text": "Paksunokat pit\u00e4v\u00e4t erityisesti sotkeutuneista k\u00f6ynn\u00f6ksist\u00e4 ja pensaikkoisista mets\u00e4nreunoista.",
-      "Note": "N\u00e4m\u00e4 linnut voivat kaikki el\u00e4\u00e4 useissa elinymp\u00e4rist\u00f6iss\u00e4, ja niiden kyky on siirty\u00e4 elinymp\u00e4rist\u00f6st\u00e4 toiseen, mutta vain, jos ne ovat rivin viimeisen\u00e4 lintuna. (Ne voivat olla miss\u00e4 tahansa sarakkeessa.) T\u00e4m\u00e4 voi olla tehokasta, kun haluat kasvattaa kykyj\u00e4si useissa elinymp\u00e4rist\u00f6iss\u00e4 ja pisteytt\u00e4\u00e4 kierroksen tavoitteita. Ole varovainen, ettet pelaa toista lintua t\u00e4llaisen kortin oikealle puolelle, tai et voi k\u00e4ytt\u00e4\u00e4 sen kyky\u00e4!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -761,8 +757,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "43": {
@@ -917,7 +912,7 @@
       "Common name": "Vihelt\u00e4j\u00e4hiirihaukka",
       "Power text": "Heit\u00e4 kaikki nopat, jotka eiv\u00e4t ole lintulaudassa. Jos jokin niist\u00e4 on [rodent], k\u00e4tke t\u00e4h\u00e4n lintuun 1 [rodent] varastosta.",
       "Flavor text": "T\u00e4m\u00e4 haukka n\u00e4kyy muuttoaikana useammin kuin mets\u00e4n sis\u00e4osissa oleskellessaan.",
-      "Note": null,
+      "Note": "Linnut, jotka sy\u00f6v\u00e4t jyrsij\u00f6it\u00e4 tai kalaa, heitt\u00e4v\u00e4t kaikki lintulaudan ulkopuolella olevat nopat. (Huomaa, ett\u00e4 et koskaan heit\u00e4 enemp\u00e4\u00e4 kuin 4 noppaa, sill\u00e4 kun kaikki 5 noppaa ovat lintulaudan ulkopuolella, lintulauta t\u00e4ytyy uusia heti.) Heit\u00e4 nopat p\u00f6yd\u00e4lle; niit\u00e4 ei palauteta lintulautaan. Jos yksi tai useampi noppa n\u00e4ytt\u00e4\u00e4 m\u00e4\u00e4ritetty\u00e4 tyyppi\u00e4, ota varastosta korkeintaan 1 t\u00e4m\u00e4n tyypin merkki ja k\u00e4tke se kortillesi (katso \u201dRuoan k\u00e4tkeminen\u201d). Jokainen linnun kortilla oleva merkki on arvoltaan 1 piste pelin lopussa.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -927,7 +922,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "52": {
@@ -935,7 +931,7 @@
       "Common name": "Pronssiturpiaali",
       "Power text": "Kun toinen pelaaja valitsee Muni munia -toiminnon, munit 1 [egg] linnulle, jonka pes\u00e4 on [bowl].",
       "Flavor text": "Lehm\u00e4linnut munivat munansa muiden lintujen pesiin ja rikkovat tai ty\u00f6nt\u00e4v\u00e4t usein is\u00e4nt\u00e4linnun munat ulos.",
-      "Note": "N\u00e4m\u00e4 linnut ovat kaikki luonnossa pes\u00e4loisia: ne munivat munia toisten lintujen pesiin. Lehm\u00e4linnut eiv\u00e4t edes rakenna omia pesi\u00e4\u00e4n.<br>Kun toinen pelaaja k\u00e4ytt\u00e4\u00e4 [grassland]-toimintoa munien munimiseen, voit munia 1 munan. Voit tehd\u00e4 t\u00e4m\u00e4n vain kerran vuorojen v\u00e4liss\u00e4 riippumatta siit\u00e4, kuinka monta muuta pelaajaa munii. Lehm\u00e4lintu voi munia munia t\u00e4htipesille.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -945,8 +941,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "53": {
@@ -972,7 +967,7 @@
       "Common name": "Lehm\u00e4turpiaali",
       "Power text": "Kun toinen pelaaja valitsee Muni munia -toiminnon, munit 1 [egg] linnulle, jonka pes\u00e4 on [bowl].",
       "Flavor text": "Lehm\u00e4linnut eiv\u00e4t rakenna pesi\u00e4; ne munivat munansa muiden lintujen pesiin.",
-      "Note": "N\u00e4m\u00e4 linnut ovat kaikki luonnossa pes\u00e4loisia: ne munivat munia toisten lintujen pesiin. Lehm\u00e4linnut eiv\u00e4t edes rakenna omia pesi\u00e4\u00e4n.<br>Kun toinen pelaaja k\u00e4ytt\u00e4\u00e4 [grassland]-toimintoa munien munimiseen, voit munia 1 munan. Voit tehd\u00e4 t\u00e4m\u00e4n vain kerran vuorojen v\u00e4liss\u00e4 riippumatta siit\u00e4, kuinka monta muuta pelaajaa munii. Lehm\u00e4lintu voi munia munia t\u00e4htipesille.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -982,8 +977,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "55": {
@@ -1104,7 +1098,7 @@
       "Common name": "Isopunasotka",
       "Power text": "Kaikki pelaajat nostavat 1 [card] pakasta.",
       "Flavor text": "Nopein kirjattu isopunasotka lensi 116 kilometrin tuntinopeudella.",
-      "Note": null,
+      "Note": "Nosta my\u00f6t\u00e4p\u00e4iv\u00e4\u00e4n, alkaen nykyisest\u00e4 pelaajasta.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -1114,7 +1108,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "62": {
@@ -1307,7 +1302,7 @@
       "Common name": "Piippukiit\u00e4j\u00e4",
       "Power text": "Jos t\u00e4m\u00e4 lintu on kaikkien muiden elinymp\u00e4rist\u00f6ns\u00e4 lintujen oikealla puolella, siirr\u00e4 se toiseen elinymp\u00e4rist\u00f6\u00f6n.",
       "Flavor text": "N\u00e4m\u00e4 linnut ovat sopeutuneet pesim\u00e4\u00e4n savupiipuissa ontelopuiden sijaan.",
-      "Note": "N\u00e4m\u00e4 linnut voivat kaikki el\u00e4\u00e4 useissa elinymp\u00e4rist\u00f6iss\u00e4, ja niiden kyky on siirty\u00e4 elinymp\u00e4rist\u00f6st\u00e4 toiseen, mutta vain, jos ne ovat rivin viimeisen\u00e4 lintuna. (Ne voivat olla miss\u00e4 tahansa sarakkeessa.) T\u00e4m\u00e4 voi olla tehokasta, kun haluat kasvattaa kykyj\u00e4si useissa elinymp\u00e4rist\u00f6iss\u00e4 ja pisteytt\u00e4\u00e4 kierroksen tavoitteita. Ole varovainen, ettet pelaa toista lintua t\u00e4llaisen kortin oikealle puolelle, tai et voi k\u00e4ytt\u00e4\u00e4 sen kyky\u00e4!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1317,8 +1312,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "73": {
@@ -1382,7 +1376,7 @@
       "Common name": "Kuusitiainen",
       "Power text": "Saa 1 [seed] varastosta ja k\u00e4tke se t\u00e4h\u00e4n korttiin. Milloin tahansa voit k\u00e4ytt\u00e4\u00e4 t\u00e4h\u00e4n korttiin k\u00e4tketty\u00e4 [seed]:t\u00e4.",
       "Flavor text": "Kuusitiaiset varastoivat kuusen siemeni\u00e4 (ja joskus selk\u00e4rangattomia) talveksi.",
-      "Note": "N\u00e4ille linnuille k\u00e4tkettyj\u00e4 [seed]:t\u00e4 ei lasketa varastoosi kuuluviksi kierrosten tavoitteiden kannalta, vaikka niit\u00e4 voi k\u00e4ytt\u00e4\u00e4 useampien lintujen pelaamiseen.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1392,8 +1386,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "77": {
@@ -1553,7 +1546,7 @@
       "Common name": "Pikkuhaikara",
       "Power text": "Saa 1 avoin [card], joka voi el\u00e4\u00e4 [grassland]:ssa.",
       "Flavor text": "T\u00e4m\u00e4 vain 38 cm korkea lintu on yksi pienimmist\u00e4 haikaroista.",
-      "Note": "Jos kyseisess\u00e4 elinymp\u00e4rist\u00f6ss\u00e4 ei ole [card], \u00e4l\u00e4 saa mit\u00e4\u00e4n.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1563,8 +1556,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "86": {
@@ -1629,7 +1621,7 @@
       "Common name": "Isohaukkakehr\u00e4\u00e4j\u00e4",
       "Power text": "Jos t\u00e4m\u00e4 lintu on kaikkien muiden elinymp\u00e4rist\u00f6ns\u00e4 lintujen oikealla puolella, siirr\u00e4 se toiseen elinymp\u00e4rist\u00f6\u00f6n.",
       "Flavor text": "Y\u00f6keiksit ovat h\u00e4m\u00e4r\u00e4aktiivisia ja saalistavat lent\u00e4vi\u00e4 hy\u00f6nteisi\u00e4 aamunkoitteessa ja iltah\u00e4m\u00e4r\u00e4ss\u00e4.",
-      "Note": "N\u00e4m\u00e4 linnut voivat kaikki el\u00e4\u00e4 useissa elinymp\u00e4rist\u00f6iss\u00e4, ja niiden kyky on siirty\u00e4 elinymp\u00e4rist\u00f6st\u00e4 toiseen, mutta vain, jos ne ovat rivin viimeisen\u00e4 lintuna. (Ne voivat olla miss\u00e4 tahansa sarakkeessa.) T\u00e4m\u00e4 voi olla tehokasta, kun haluat kasvattaa kykyj\u00e4si useissa elinymp\u00e4rist\u00f6iss\u00e4 ja pisteytt\u00e4\u00e4 kierroksen tavoitteita. Ole varovainen, ettet pelaa toista lintua t\u00e4llaisen kortin oikealle puolelle, tai et voi k\u00e4ytt\u00e4\u00e4 sen kyky\u00e4!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -1639,8 +1631,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "90": {
@@ -1740,7 +1731,7 @@
       "Common name": "Kyyhkyhaukka",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 75 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "Kyyhkyhaukat mets\u00e4st\u00e4v\u00e4t mets\u00e4lintuja ja nis\u00e4kk\u00e4it\u00e4 suurella salakavaluudella.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -1750,8 +1741,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "96": {
@@ -2002,7 +1992,7 @@
       "Common name": "Kuhankeitt\u00e4j\u00e4",
       "Power text": "Kun toinen pelaaja valitsee Saa ruokaa -toiminnon, saat h\u00e4nen vuoronsa lopussa lintulaudalta 1 [invertebrate] tai [fruit].",
       "Flavor text": "T\u00e4m\u00e4 lintu rakentaa kupinmuotoisen pes\u00e4n, joka riippuu korkealla puussa oksan alla.",
-      "Note": "Jos kaikki lintulaudan nopat n\u00e4ytt\u00e4v\u00e4t saman sivun, voit uusia lintulaudan ennen tietyn ruokatyypin saamista. Jos lintulaudalla ei ole lainkaan tietty\u00e4 ruokatyyppi\u00e4, et saa mit\u00e4\u00e4n.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2012,8 +2002,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "110": {
@@ -2153,7 +2142,7 @@
       "Common name": "Pikkuvarpunen",
       "Power text": "Kun toinen pelaaja valitsee Saa ruokaa -toiminnon, saat h\u00e4nen vuoronsa lopussa lintulaudalta 1 [seed].",
       "Flavor text": "Perinteinen japanilainen tanssi sai innoituksensa pikkuvarpusen lepattelusta.",
-      "Note": "Jos kaikki lintulaudan nopat n\u00e4ytt\u00e4v\u00e4t saman sivun, voit uusia lintulaudan ennen tietyn ruokatyypin saamista. Jos lintulaudalla ei ole lainkaan tietty\u00e4 ruokatyyppi\u00e4, et saa mit\u00e4\u00e4n.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -2163,8 +2152,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "118": {
@@ -2380,7 +2368,7 @@
       "Common name": "Maakotka",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 100 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "Maakotkat sy\u00f6v\u00e4t enimm\u00e4kseen kanin kokoisia saalisel\u00e4imi\u00e4, mutta voivat hy\u00f6k\u00e4t\u00e4 my\u00f6s kotiel\u00e4imiin ja lintuihin.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2390,8 +2378,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "130": {
@@ -2417,7 +2404,7 @@
       "Common name": "Naukumatkija",
       "Power text": "Toista toisen t\u00e4ss\u00e4 elinymp\u00e4rist\u00f6ss\u00e4 olevan linnun ruskea kyky.",
       "Flavor text": "Kissalinnut j\u00e4ljittelev\u00e4t muita lintuja, ja niill\u00e4 on my\u00f6s kutsu, joka kuulostaa kissan naukumiselta.",
-      "Note": "Muutamalla linnulla on kyky toistaa toisen linnun ruskea kyky. Toistettavan linnun on oltava samassa elinymp\u00e4rist\u00f6ss\u00e4.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2427,8 +2414,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "132": {
@@ -2511,7 +2497,7 @@
       "Common name": "Amerikanhuuhkaja",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 100 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "N\u00e4m\u00e4 vahvat p\u00f6ll\u00f6t voivat tappaa suuria saalisel\u00e4imi\u00e4, kuten haisun\u00e4\u00e4ti\u00e4, kissoja ja koiria.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2521,8 +2507,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "137": {
@@ -2586,7 +2571,7 @@
       "Common name": "Kalifornianjuoksuk\u00e4ki",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 50 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "Tiekiit\u00e4j\u00e4t lent\u00e4v\u00e4t harvoin, mutta ne voivat hyppi\u00e4 yl\u00f6s napatakseen saaliin ilmasta.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -2596,8 +2581,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "141": {
@@ -2977,7 +2961,7 @@
       "Common name": "R\u00e4mesirkku",
       "Power text": "Jos t\u00e4m\u00e4 lintu on kaikkien muiden elinymp\u00e4rist\u00f6ns\u00e4 lintujen oikealla puolella, siirr\u00e4 se toiseen elinymp\u00e4rist\u00f6\u00f6n.",
       "Flavor text": "Thomas Lincoln ker\u00e4si t\u00e4m\u00e4n varpusen Kanadassa yhdess\u00e4 John James Audubonin kanssa.",
-      "Note": "N\u00e4m\u00e4 linnut voivat kaikki el\u00e4\u00e4 useissa elinymp\u00e4rist\u00f6iss\u00e4, ja niiden kyky on siirty\u00e4 elinymp\u00e4rist\u00f6st\u00e4 toiseen, mutta vain, jos ne ovat rivin viimeisen\u00e4 lintuna. (Ne voivat olla miss\u00e4 tahansa sarakkeessa.) T\u00e4m\u00e4 voi olla tehokasta, kun haluat kasvattaa kykyj\u00e4si useissa elinymp\u00e4rist\u00f6iss\u00e4 ja pisteytt\u00e4\u00e4 kierroksen tavoitteita. Ole varovainen, ettet pelaa toista lintua t\u00e4llaisen kortin oikealle puolelle, tai et voi k\u00e4ytt\u00e4\u00e4 sen kyky\u00e4!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -2987,8 +2971,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "162": {
@@ -3314,7 +3297,7 @@
       "Common name": "Amerikansuohaukka",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 75 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "Amerikansuohaukat lent\u00e4v\u00e4t matalalla soiden ja niittyjen yll\u00e4 etsien saalista.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3324,8 +3307,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "180": {
@@ -3333,7 +3315,7 @@
       "Common name": "Taiturimatkija",
       "Power text": "Toista toisen t\u00e4ss\u00e4 elinymp\u00e4rist\u00f6ss\u00e4 olevan linnun ruskea kyky.",
       "Flavor text": "Matkijalintu-uros voi oppia el\u00e4m\u00e4ns\u00e4 aikana noin 200 laulua.",
-      "Note": "Muutamalla linnulla on kyky toistaa toisen linnun ruskea kyky. Toistettavan linnun on oltava samassa elinymp\u00e4rist\u00f6ss\u00e4.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3343,8 +3325,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "181": {
@@ -3445,7 +3426,7 @@
       "Common name": "Muuttohaukka",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 100 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "Sy\u00f6ksyess\u00e4\u00e4n hy\u00f6kk\u00e4ykseen muuttohaukka voi saavuttaa jopa 320 kilometrin tuntinopeuden.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3455,8 +3436,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "187": {
@@ -3689,7 +3669,7 @@
       "Common name": "Tukkakoskelo",
       "Power text": "Nosta 2 [card]. Jos teet niin, poista 1 [card] k\u00e4dest\u00e4si vuorosi lopussa.",
       "Flavor text": "Tukkakoskelon on mitattu lent\u00e4v\u00e4n 160 kilometrin tuntinopeudella, mik\u00e4 on ankoista nopein.",
-      "Note": null,
+      "Note": "T\u00e4m\u00e4 kyky lis\u00e4\u00e4 kortteja kosteikon nosta kortti(a) -toimintoon, mutta siit\u00e4 on hinta. Seuraava pelaaja voi aloittaa vuoronsa sill\u00e4 aikaa, kun p\u00e4\u00e4t\u00e4t, mitk\u00e4 kortit poistat.",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3699,7 +3679,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "200": {
@@ -3801,7 +3782,7 @@
       "Common name": "Ruostehiirihaukka",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 75 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "N\u00e4m\u00e4 haukat mets\u00e4st\u00e4v\u00e4t t\u00e4hystyspaikalta ja sy\u00f6ksyv\u00e4t alas, kun saalis on l\u00e4hell\u00e4.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3811,8 +3792,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "206": {
@@ -3820,7 +3800,7 @@
       "Common name": "Amerikanhiirihaukka",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 75 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "Elokuvissa k\u00e4ytet\u00e4\u00e4n l\u00e4hes aina amerikanhiirihaukan \u00e4\u00e4nt\u00e4 mink\u00e4 tahansa petolinnun \u00e4\u00e4nen\u00e4.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3830,8 +3810,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "207": {
@@ -4176,7 +4155,7 @@
       "Common name": "Laulusirkku",
       "Power text": "Jos t\u00e4m\u00e4 lintu on kaikkien muiden elinymp\u00e4rist\u00f6ns\u00e4 lintujen oikealla puolella, siirr\u00e4 se toiseen elinymp\u00e4rist\u00f6\u00f6n.",
       "Flavor text": "Kun resursseja on runsaasti, laulusirkut voivat kasvattaa nelj\u00e4 pesuetta munia vuodessa.",
-      "Note": "N\u00e4m\u00e4 linnut voivat kaikki el\u00e4\u00e4 useissa elinymp\u00e4rist\u00f6iss\u00e4, ja niiden kyky on siirty\u00e4 elinymp\u00e4rist\u00f6st\u00e4 toiseen, mutta vain, jos ne ovat rivin viimeisen\u00e4 lintuna. (Ne voivat olla miss\u00e4 tahansa sarakkeessa.) T\u00e4m\u00e4 voi olla tehokasta, kun haluat kasvattaa kykyj\u00e4si useissa elinymp\u00e4rist\u00f6iss\u00e4 ja pisteytt\u00e4\u00e4 kierroksen tavoitteita. Ole varovainen, ettet pelaa toista lintua t\u00e4llaisen kortin oikealle puolelle, tai et voi k\u00e4ytt\u00e4\u00e4 sen kyky\u00e4!",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4186,8 +4165,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "226": {
@@ -4270,7 +4248,7 @@
       "Common name": "R\u00e4\u00e4kk\u00e4haikara",
       "Power text": "Saa 1 avoin [card], joka voi el\u00e4\u00e4 [wetland]:ssa.",
       "Flavor text": "Parittelun\u00e4yt\u00f6ksiss\u00e4 urosr\u00e4\u00e4kk\u00e4haikarat nostavat pitk\u00e4t, n\u00e4ytt\u00e4v\u00e4t koristeh\u00f6yhenens\u00e4 pystyyn.",
-      "Note": "Jos kyseisess\u00e4 elinymp\u00e4rist\u00f6ss\u00e4 ei ole [card], \u00e4l\u00e4 saa mit\u00e4\u00e4n.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -4280,8 +4258,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "231": {
@@ -4308,7 +4285,7 @@
       "Common name": "Preeriahiirihaukka",
       "Power text": "Katso 1 [card] pakasta. Jos siipiv\u00e4li on alle 75 cm, sujauta se t\u00e4m\u00e4n linnun taakse. Jos ei, poista se.",
       "Flavor text": "N\u00e4m\u00e4 haukat ruokkivat poikasiaan pienill\u00e4 nis\u00e4kk\u00e4ill\u00e4 ja linnuilla, mutta aikuiset sy\u00f6v\u00e4t enimm\u00e4kseen hy\u00f6nteisi\u00e4.",
-      "Note": "N\u00e4m\u00e4 linnut sy\u00f6v\u00e4t muita lintuja. Katso pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li\u00e4 ja vertaa sit\u00e4 petolinnun saalistuskykyyn.<br>Jos pakan p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on pienempi kuin linnun saalistuskyky, sujauta kyseinen kortti merkiksi siit\u00e4, ett\u00e4 petolintusi saalisti onnistuneesti. Jokainen sujautettu kortti on pelin lopussa 1 pisteen arvoinen.<br>Jos p\u00e4\u00e4llimm\u00e4isen kortin siipiv\u00e4li on yht\u00e4 suuri tai suurempi kuin petolintusi kyky, poista kortti sen sijaan.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": "X",
@@ -4318,8 +4295,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "233": {
@@ -4568,7 +4544,7 @@
       "Common name": "Juovap\u00e4\u00e4sirkku",
       "Power text": "Jos t\u00e4m\u00e4 lintu on kaikkien muiden elinymp\u00e4rist\u00f6ns\u00e4 lintujen oikealla puolella, siirr\u00e4 se toiseen elinymp\u00e4rist\u00f6\u00f6n.",
       "Flavor text": "N\u00e4m\u00e4 varpuset viihtyv\u00e4t pensaikkoisilla alueilla monissa elinymp\u00e4rist\u00f6iss\u00e4 tundrasta aavikkoon.",
-      "Note": "N\u00e4m\u00e4 linnut voivat kaikki el\u00e4\u00e4 useissa elinymp\u00e4rist\u00f6iss\u00e4, ja niiden kyky on siirty\u00e4 elinymp\u00e4rist\u00f6st\u00e4 toiseen, mutta vain, jos ne ovat rivin viimeisen\u00e4 lintuna. (Ne voivat olla miss\u00e4 tahansa sarakkeessa.) T\u00e4m\u00e4 voi olla tehokasta, kun haluat kasvattaa kykyj\u00e4si useissa elinymp\u00e4rist\u00f6iss\u00e4 ja pisteytt\u00e4\u00e4 kierroksen tavoitteita. Ole varovainen, ettet pelaa toista lintua t\u00e4llaisen kortin oikealle puolelle, tai et voi k\u00e4ytt\u00e4\u00e4 sen kyky\u00e4!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4578,8 +4554,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "247": {
@@ -4791,7 +4766,7 @@
       "Common name": "Amerikank\u00e4ki",
       "Power text": "Kun toinen pelaaja valitsee Muni munia -toiminnon, munit 1 [egg] linnulle, jonka pes\u00e4 on [bowl].",
       "Flavor text": "Amerikank\u00e4et munivat munansa muiden lintujen pesiin, kun ruokaa on runsaasti.",
-      "Note": "N\u00e4m\u00e4 linnut ovat kaikki luonnossa pes\u00e4loisia: ne munivat munia toisten lintujen pesiin. Lehm\u00e4linnut eiv\u00e4t edes rakenna omia pesi\u00e4\u00e4n.<br>Kun toinen pelaaja k\u00e4ytt\u00e4\u00e4 [grassland]-toimintoa munien munimiseen, voit munia 1 munan. Voit tehd\u00e4 t\u00e4m\u00e4n vain kerran vuorojen v\u00e4liss\u00e4 riippumatta siit\u00e4, kuinka monta muuta pelaajaa munii. Lehm\u00e4lintu voi munia munia t\u00e4htipesille.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4801,8 +4776,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "259": {
@@ -4810,7 +4784,7 @@
       "Common name": "Laulukerttuli",
       "Power text": "Jos t\u00e4m\u00e4 lintu on kaikkien muiden elinymp\u00e4rist\u00f6ns\u00e4 lintujen oikealla puolella, siirr\u00e4 se toiseen elinymp\u00e4rist\u00f6\u00f6n.",
       "Flavor text": "Koska n\u00e4m\u00e4 linnut pit\u00e4v\u00e4t tiheist\u00e4 pensaikoista, niit\u00e4 kuullaan useammin kuin n\u00e4hd\u00e4\u00e4n.",
-      "Note": "N\u00e4m\u00e4 linnut voivat kaikki el\u00e4\u00e4 useissa elinymp\u00e4rist\u00f6iss\u00e4, ja niiden kyky on siirty\u00e4 elinymp\u00e4rist\u00f6st\u00e4 toiseen, mutta vain, jos ne ovat rivin viimeisen\u00e4 lintuna. (Ne voivat olla miss\u00e4 tahansa sarakkeessa.) T\u00e4m\u00e4 voi olla tehokasta, kun haluat kasvattaa kykyj\u00e4si useissa elinymp\u00e4rist\u00f6iss\u00e4 ja pisteytt\u00e4\u00e4 kierroksen tavoitteita. Ole varovainen, ettet pelaa toista lintua t\u00e4llaisen kortin oikealle puolelle, tai et voi k\u00e4ytt\u00e4\u00e4 sen kyky\u00e4!",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -4820,8 +4794,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "260": {
@@ -5306,7 +5279,7 @@
       "Common name": "Emu",
       "Power text": "Saa kaikki lintulaudalla olevat [seed]. Pid\u00e4 niist\u00e4 puolet (py\u00f6ristettyn\u00e4 yl\u00f6sp\u00e4in) ja valitse sitten, miten jaat loput muille pelaajille.",
       "Flavor text": "Jotkut alkuper\u00e4iskulttuurit n\u00e4kev\u00e4t Linnunradan pilviss\u00e4 emun, joka ilmestyy pesim\u00e4aikaan.",
-      "Note": "\u00c4l\u00e4 poista siemenmerkkej\u00e4; ne on jaettava muille pelaajille.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5316,8 +5289,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "287": {
@@ -5544,7 +5516,7 @@
       "Common name": "Kea",
       "Power text": "Nosta 1 bonuskortti. Voit poistaa kuinka monta tahansa [wild] nostaaksesi yht\u00e4 monta ylim\u00e4\u00e4r\u00e4ist\u00e4 bonuskorttia. Pid\u00e4 1 nostamistasi korteista ja poista loput.",
       "Flavor text": "N\u00e4it\u00e4 uhanalaisia papukaijoja on havaittu valmistamassa ja k\u00e4ytt\u00e4m\u00e4ss\u00e4 ty\u00f6kaluja.",
-      "Note": "Nostat ensin 1 bonuskortin, sitten p\u00e4\u00e4t\u00e4t, kuinka monta ylim\u00e4\u00e4r\u00e4ist\u00e4 korttia haluat nostaa, ja poistat vastaavan m\u00e4\u00e4r\u00e4n ruokaa. T\u00e4m\u00e4 on kertaluonteinen p\u00e4\u00e4t\u00f6s.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -5554,8 +5526,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "299": {
@@ -5802,7 +5773,7 @@
       "Common name": "Naamiohyypp\u00e4",
       "Power text": "Uusi lintulauta ja saat sitten 1 jokaisesta lintulaudalla olevasta ruokatyypist\u00e4.",
       "Flavor text": "N\u00e4m\u00e4 linnut puolustavat pesi\u00e4\u00e4n kova\u00e4\u00e4nisill\u00e4 huudoilla ja sy\u00f6ksyhy\u00f6kk\u00e4yksill\u00e4, joissa ne k\u00e4ytt\u00e4v\u00e4t siipiens\u00e4 kannuksia.",
-      "Note": "Kun nopassa n\u00e4kyy kaksi ruokatyyppi\u00e4, voit saada molemmat tyypit. T\u00e4m\u00e4n linnun kyky antaa kuitenkin saada korkeintaan 1 merkin kutakin ruokatyyppi\u00e4. Poista kukin noppa lintulaudalta, kun saat ruokaa.<br><br>Kun t\u00e4t\u00e4 kyky\u00e4 ratkaistaan, heit\u00e4 nopat vain kerran alussa. Jos t\u00e4m\u00e4n linnun kyvyn tuloksena saadun ruoan j\u00e4lkeen lintulaudalle j\u00e4\u00e4neiss\u00e4 nopissa n\u00e4kyy vain yksi sivu, et voi heitt\u00e4\u00e4 niit\u00e4 uudelleen Naamiohyyp\u00e4n toiminnon osana.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -5812,8 +5783,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "314": {
@@ -6331,7 +6301,7 @@
       "Common name": "Kyp\u00e4r\u00e4kasuaari",
       "Power text": "Poista lintu omasta [forest]-rivist\u00e4si ja aseta t\u00e4m\u00e4 lintu sen paikalle (\u00e4l\u00e4 maksa munahintaa). Jos teet niin, muni 4 [egg] t\u00e4lle linnulle ja saa 2 [fruit] varastosta.",
       "Flavor text": "N\u00e4m\u00e4 aggressiiviset linnut ovat t\u00e4rkeit\u00e4 suurten hedelmien siementen levitt\u00e4jin\u00e4 sademets\u00e4ss\u00e4.",
-      "Note": "Sinun t\u00e4ytyy maksaa kassuaarin ruokahinta, mutta ei munahintaa. Voit pelata kassuaarin tyhj\u00e4\u00e4n tilaan, mutta silloin sinun t\u00e4ytyy maksaa sen munahinta, etk\u00e4 muni munia etk\u00e4 saa hedelm\u00e4\u00e4.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -6341,8 +6311,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "343": {
@@ -7805,7 +7774,7 @@
       "Common name": "Sarvikiisla",
       "Power text": "Heit\u00e4 mitk\u00e4 tahansa 2 [die]. Jos heit\u00e4t v\u00e4hint\u00e4\u00e4n 1 [fish], k\u00e4tke t\u00e4h\u00e4n lintuun 1 [fish] yleisest\u00e4 varastosta. Kaikki pelaajat voivat poistaa k\u00e4sist\u00e4\u00e4n 1 [card] saadakseen 1 [fish] yleisest\u00e4 varastosta.",
       "Flavor text": "Pesim\u00e4kaudella n\u00e4m\u00e4 parvessa mets\u00e4st\u00e4v\u00e4t linnut kasvattavat sarvimaisen rakenteen nokkansa yl\u00e4puolelle.",
-      "Note": "Kun heit\u00e4t 2 noppaa, k\u00e4tket vain 1 [fish], vaikka molemmat nopat n\u00e4ytt\u00e4v\u00e4t [fish].<br>N\u00e4iden kykyjen toinen puolisko on riippumaton ensimm\u00e4isest\u00e4: kaikki pelaajat voivat poistaa yhden saadakseen ruokaa riippumatta siit\u00e4, onnistuiko noppaheitto. Sin\u00e4 kuulut aina joukkoon \u201ckaikki pelaajat\u201d.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -7815,8 +7784,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "422": {
@@ -8066,7 +8034,7 @@
       "Common name": "Srilankanp\u00f6ll\u00f6kehr\u00e4\u00e4j\u00e4",
       "Power text": "Heit\u00e4 mik\u00e4 tahansa 1 [die]. Jos heit\u00e4t [invertebrate], k\u00e4tke t\u00e4h\u00e4n lintuun 1 [invertebrate] yleisest\u00e4 varastosta. Kaikki pelaajat voivat poistaa k\u00e4sist\u00e4\u00e4n 1 [card] saadakseen 1 [invertebrate] yleisest\u00e4 varastosta.",
       "Flavor text": "Kuten p\u00f6ll\u00f6t, sammakkosuut mets\u00e4st\u00e4v\u00e4t y\u00f6ll\u00e4 \u2013 mutta ne pyydyst\u00e4v\u00e4t saaliinsa nokallaan, eiv\u00e4t jaloillaan.",
-      "Note": "Sivun ([invertebrate]/[seed]) heitt\u00e4minen lasketaan [invertebrate]n heitt\u00e4miseksi.<br>N\u00e4iden kykyjen toinen puolisko on riippumaton ensimm\u00e4isest\u00e4: kaikki pelaajat voivat poistaa yhden saadakseen ruokaa riippumatta siit\u00e4, onnistuiko noppaheitto. Sin\u00e4 kuulut aina joukkoon \u201ckaikki pelaajat\u201d.",
+      "Note": null,
       "Anatomist": "X",
       "Cartographer": "X",
       "Historian": null,
@@ -8076,8 +8044,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "436": {
@@ -8142,7 +8109,7 @@
       "Common name": "Turkoosisieppo",
       "Power text": "Jos olet t\u00e4ll\u00e4 vuorolla saanut lintulaudasta [invertebrate], saa 1 [fruit] varastosta.",
       "Flavor text": "Verditer-v\u00e4ri on voimakas sininen, joka valmistetaan lis\u00e4\u00e4m\u00e4ll\u00e4 liitua tai liitujauhetta kuparinitraattiliuokseen.",
-      "Note": "Voit soveltaa t\u00e4t\u00e4 kyky\u00e4 [invertebrate]-ruokaan, jonka saat ennen tai j\u00e4lkeen Turkoosisieppo-linnun aktivoinnin. Voit kuitenkin k\u00e4ytt\u00e4\u00e4 kyky\u00e4 vain kerran vuorossa \u2013 saat vain 1 [fruit]-ruoan riippumatta siit\u00e4, kuinka monta sait.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8152,8 +8119,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "440": {
@@ -8294,7 +8260,7 @@
       "Common name": "Seeprakyyhky",
       "Power text": "Kaikki pelaajat voivat poistaa 1 [seed] omasta varastostaan muniakseen 1 [egg].",
       "Flavor text": "T\u00e4m\u00e4 lintu on hyvin naamioitunut sy\u00f6dess\u00e4\u00e4n avoimella maalla.",
-      "Note": "Jos poistat [seed]:n, voit munia [egg]:n mille tahansa linnulle, ei v\u00e4ltt\u00e4m\u00e4tt\u00e4 seeprakyyhkylle itselleen.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -8304,8 +8270,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "573": {

@@ -9,7 +9,7 @@
   { "code": "nl", "name": "Nederlands", "english": "Dutch", "dir": "ltr", "state": "listed", "edition": "999 Games" },
   { "code": "pl", "name": "Polski", "english": "Polish", "dir": "ltr", "state": "listed", "edition": "Rebel" },
   { "code": "pt-BR", "name": "português (Brasil)", "english": "Brazilian Portuguese", "dir": "ltr", "formerly": ["pt"], "state": "shipped", "offer": "Este site também está em português do Brasil, como tradução automática." },
-  { "code": "tr", "name": "Türkçe", "english": "Turkish", "dir": "ltr", "state": "shipped", "edition": "Troy Games" },
+  { "code": "tr", "name": "Türkçe", "english": "Turkish", "dir": "ltr", "state": "listed", "edition": "Troy Games" },
   { "code": "uk", "name": "українська", "english": "Ukrainian", "dir": "ltr", "state": "listed", "edition": "Igromag/Tower Rex" },
   { "code": "fi", "name": "suomi", "english": "Finnish", "dir": "ltr", "state": "shipped", "offer": "Tämä sivusto on myös suomeksi, konekäännöksenä." },
   { "code": "it", "name": "italiano", "english": "Italian", "dir": "ltr", "state": "shipped", "offer": "Questo sito è disponibile anche in italiano, con traduzione automatica." },
