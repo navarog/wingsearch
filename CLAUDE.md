@@ -392,6 +392,15 @@ Forward and a page shown again ending at the site.
 `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
 in every language of the site (see "The rules question page"),
 and the two specs in `src/app/ruling-finder/` render that page's template and drive its opening and closing.
+`src/app/rules-page.spec.ts` holds the flag of the rules question page (see "The rules question page") to each of its doors in the app,
+both ways,
+whatever the flag says:
+the link above the list,
+the page's dialog,
+the page's address with a question and without (a page opened at it, Back or Forward onto it and a link inside the app),
+a question in the address,
+and what the count is told and sends.
+The specs of the page set the state they are about with `tryRulesPage(true)`, and `tryRulesPage()` afterwards puts the flag's own value back, as the specs of the Fan Art Pack filter do with theirs.
 `src/app/bird-side/bird-side.spec.ts` holds the site's frame around the part about the bird (see "The bird side of a bird's page"):
 that a bird without the part is answered at once and asks for nothing,
 that a bird's file and the part's style sheet are fetched once and asked for again after a failure,
@@ -921,6 +930,15 @@ the switch's template is under the flag's `@if`,
 and the card data's three columns,
 the strings in every language file,
 the switch's analytics event and its icon are still there.
+`test/rules-page.test.mjs` does the same for the flag of the rules question page (see "The rules question page"):
+the file that holds it reads nothing,
+only a Karma spec calls `tryRulesPage`,
+the line stands once (the page tool and the browser tests read it from that file),
+each door asks the flag,
+the link is in the shell's template under the flag's `@if` and in no other template,
+and the page's code,
+the route's name,
+the link's words in every language file and the count's word for the page are still there.
 `test/bird-display.test.mjs` holds what the display a visitor starts with has in files beside the app (see "The display a visitor starts with"):
 the footer's line about the painted birds,
 said through the lookup and ended by the button to the list of plate credits,
@@ -1026,6 +1044,11 @@ because it reads no scan,
 and the edit tool's check is what holds such a picture to its edit.
 The larger picture of a plate that was edited after the cut is pinned like any other, comes from the scan alone, and is in the credits.
 It names the edited plates whose larger picture a look kept out, fails on a larger picture of one of them, and holds the folder's README to the same plates.
+It counts the edited plates that have no larger picture and that no look kept out,
+whose scan gives none worth its file,
+and holds the folder's README and this file to that number,
+the README to their cards,
+and both to the number of edited plates that were looked at.
 It names the 49 plates of which an enlarged picture was made and kept out by a look, and fails on an enlarged picture of one of them.
 With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan,
 on an edited plate's record that pins the cutter's own cut-out,
@@ -1378,7 +1401,8 @@ the home page and `404.html` say every line of a link's preview once,
 as `src/index.html` says it;
 every card's page says each line once and of itself,
 with nothing of the home page's picture,
-and the rules question page and Birdle say the site's picture under their own title and address;
+and the rules question page and Birdle say the site's picture under their own title and address,
+where without the rules question page the file of its address says the home page's own lines (see "The rules question page");
 and the build's picture is the picture its script makes,
 which the test has the script draw anew in the browser that draws the cards' link previews:
 its mark is the script's mark and a new run gives it again,
@@ -1439,7 +1463,7 @@ which is a word like any other),
 the species links in a bird's dialog (the addresses, a new tab, and no request to those sites),
 Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile),
 the keyboard and screen-reader names (Enter and Space open each kind of card from its tile, the dialog takes the focus and is named after the card, and the icon-only controls have names),
-the rules question page (a question shows its ruling with the card link and the source link,
+the rules question page while the site has it (a question shows its ruling with the card link and the source link,
 a shared link,
 the two ways of saying nothing fits,
 the page of a card the question names,
@@ -1454,7 +1478,7 @@ and so does every chip of a sentence,
 at its middle and at its cross,
 with the banner beside the row and never over it,
 that the chips,
-the banner's buttons and the two links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`,
+the banner's buttons and the links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`,
 at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
@@ -2016,6 +2040,45 @@ Back and Forward and the typed words `fan art` each narrow nothing,
 and the address is put right where it stands;
 and on a first visit the foot of the panel takes its own presses.
 Shown: the switch with its count, the address and the typed phrase.
+`e2e/rules-page.spec.ts` reads the flag of the rules question page and holds the build to the state it says (see "The rules question page").
+Without the page:
+the puzzle's link has the row above the cards alone,
+with its words,
+its symbol,
+its size and its target;
+nothing on the list,
+a search,
+the list's rulings,
+a bird's page,
+a bonus card's dialog or the puzzle leads to the page;
+its address from before,
+alone,
+with a question,
+with a question and a search and with a question and a campaign tag,
+is answered with status 200 and shows the list at the list's own address,
+with no dialog,
+the list's title and no entry added,
+and Back leads to where the visitor came from;
+Back onto an entry of the open page that holds the address shows the list too;
+Analytics is told nothing of the question in such a link;
+and on a first visit at 1280x800,
+900x800 and 390x844 the puzzle's link is clear of the cookie question and takes its own presses.
+With the page: the link before the puzzle's, and the address showing the page with its question.
+The page's own tests (`e2e/rules-question.spec.ts`) and the tests of other files that open the page run only with the page:
+the rules question page as a place of `e2e/ruling-note.spec.ts`,
+`e2e/translated-rulings.spec.ts` and `e2e/english-in-parts.spec.ts`,
+the cards opened from a question in `e2e/way-back.spec.ts`,
+the question in the address in `e2e/view-address.spec.ts`,
+the page's cross in `e2e/bonus-card-cross.spec.ts`,
+the row of links made two lines in `e2e/chips-and-links.spec.ts`,
+and the page in the walks of `e2e/count.spec.ts`.
+The tests of the row of links under the search panel hold the links the site has:
+`e2e/chips-and-links.spec.ts`,
+`e2e/chips-first-visit.spec.ts`,
+`e2e/sentence-search.spec.ts`,
+`e2e/question-leaves.spec.ts`,
+`e2e/first-visit.spec.ts`,
+`e2e/daily.spec.ts` and `e2e/count.spec.ts`.
 `e2e/default-display.spec.ts` holds a first visit to the display a visitor starts with (see "The display a visitor starts with"),
 with the cookie question unanswered,
 at 1280x800,
@@ -2149,6 +2212,10 @@ and the picker's button its own in the filters once they are open;
 and what Analytics is told,
 which is nothing before an answer and after Decline,
 and after Accept the language it was always told and no address with a language in it.
+The rules question page is one of those pages only while the site has it (see "The rules question page"):
+without it the tests go over the other pages,
+and one holds a first visit at the address the page had to being a first visit to the list,
+in German with its line.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -2217,6 +2284,10 @@ on a ruling that is shown in translation and on one that is shown in English,
 a first visit with the cookie question unanswered at three sizes,
 the keyboard on a bird's page,
 and that Analytics is told nothing in each of the three states of the question.
+The rules question page is one of the four places only while the site has it (see "The rules question page"):
+without it the tests of that place are skipped,
+the mouse's among them,
+and the three walks that listen for Analytics go through the list's rulings.
 `e2e/translation-note.spec.ts` holds the note on a card's texts with a German that says of some texts who wrote them (`e2e/translated-cards.ts`; see "The note on a card's texts that are not printed"):
 for each kind of card the one mark,
 its rows,
@@ -2323,6 +2394,30 @@ with that sentence,
 and a test without the guard and one whose handler asked for something that is no address to failing as before,
 without it.
 `test/own-server.test.mjs` holds the server to keeping a connection that has had nothing to do for seven seconds, and the browser tests to no `route.fetch` outside the helper.
+**After a press, a browser test waits for what the press changes: it does not read the page once.**
+A press is not drawn inside its click:
+the click's handler runs,
+and the page draws what the press changed in its next pass,
+which Angular asks for through a timer and an animation frame at once and runs at whichever comes first.
+After a real press,
+a finger's or a mouse's,
+a pressed count of the search row had its class written inside a frame's callback in each of 480 presses that were measured for it on `master` at `589229a1e` (11 Dec 2026, on one busy machine),
+0.5 to 25 ms after the handler had returned and about 2 ms in the middle press;
+after a click that a script makes it was written inside a timer's callback in 179 of 240.
+A read that lands between the handler and the frame sees the address the press wrote and the classes from before it.
+`e2e/search-row-counts.spec.ts` read a pressed count's classes once, straight after the press, and was red that way on that commit in the workflow, at the sixth count.
+On the busy machine the test was red in none of 100 runs with the trace recorded,
+which is how the tests are run,
+and in 74 of 100 without the trace,
+which brings the read forward:
+in 67 at that read,
+and in 7 at the single reads that followed the presses which put a count back.
+No read came before the click itself, in 1,920 presses.
+So after `touchscreen.tap`,
+`mouse.click` or a locator's `click()`,
+wait with `expect.poll` or with an assertion on a locator,
+and read once only what is changed inside the click:
+by the browser (a `<details>` that opens) or by a listener that writes to the page itself.
 `e2e/count.spec.ts` shows the build under the published name,
 with the site's files answered from the local server and the counter by a stand-in (`e2e/count-stand-in.ts`),
 and holds the count:
@@ -2684,12 +2779,22 @@ After `ng build`, `build-pages` (and `build-preview`) run [tools/card-pages/card
   Pages serves `card/<id>.html` for the extensionless `/card/<id>` with status 200 (checked: the live `/wingsearch/index` answers 200 from `index.html`),
   so existing links keep their URL and no redirect is involved.
   Do **not** switch to `card/<id>/index.html`: Pages answers a directory URL without its trailing slash with a redirect to the slashed one, so every existing link would bounce.
-- **`rulings.html`** — the same for the route `/rulings` (see "The rules question page"): the shell with its own title, description and canonical URL, and two sentences inside `<app-root>`.
+- **`rulings.html`** — the same for the route `/rulings` (see "The rules question page"),
+  while the site has that page:
+  the shell with its own title,
+  description and canonical URL,
+  and two sentences inside `<app-root>`.
   One file serves every question, because the question is read from the address (`?ask=`) by the app.
   `RulingFinderLinkComponent` puts `HOME_TITLE` back when the person leaves the page, as `DisplayComponent` does for a card.
   It keeps the site's picture: there is nothing card-shaped to draw.
+  **While the site has no rules question page the file is the list's page under that name**:
+  the shell with the list's own title and description and one line more,
+  the list's address as its canonical URL.
+  It is still written so that Pages answers a link from before with status 200, as it answers a card's address, and the app then shows the list at the list's own address.
+  Without the file Pages would answer such a link from `404.html` with status 404 (not built that way, and not tried).
+  The generator reads the flag from its line of `src/app/store/rules-page.ts`, and throws where it cannot read it.
 - **`birdle.html`** — the same for the daily puzzle's route (see "The daily puzzle"), with no card in it and the site's general preview picture.
-- **`sitemap.xml`** — the home page, the rules question page, the daily puzzle and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
+- **`sitemap.xml`** — the home page, the rules question page while the site has it, the daily puzzle and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
 - **`robots.txt`** — allows everything and names the sitemap.
   Crawlers only read `robots.txt` at the root of a host,
   and `navarog.github.io/robots.txt` is not this repo's to write,
@@ -2793,13 +2898,21 @@ Things that hold this together:
 a page for every card id and no other,
 each naming its card and its own preview picture,
 every bird's page saying its power in words once with the words of its kind (nothing is folded in that file: it is what a crawler and a reader without JavaScript get),
-`rulings.html` named after the route in `router.ts`,
+`rulings.html` named after the route in `router.ts` (while the site has the rules question page),
 unique titles and descriptions,
 the sitemap listing exactly those URLs,
 no relative link to a missing file,
 the same bundles as `index.html`,
 `404.html` still the shell.
 It fails rather than skips when there is no build.
+[tools/card-pages/rules-page.test.mjs](tools/card-pages/rules-page.test.mjs) holds the generator to the flag of the rules question page (see "The rules question page"):
+it reads the flag's one line and throws at a line it cannot read;
+on a stand-in build it writes the page's own file and its line of the sitemap with the page,
+and the list's page and no such line without it,
+with every other file the same either way;
+and the build is in the state the line says,
+with no page,
+manifest or list of the build leading to the page while the site has none.
 [tools/card-pages/fan-art.test.mjs](tools/card-pages/fan-art.test.mjs) holds the "Fan art" part of those pages (see "The Fan art part of a bird's page"):
 what the generator writes for a bird with Robbie's drawing,
 with a player's picture,
@@ -3172,7 +3285,10 @@ From 850px up the room the panel used to keep below it as a margin (`--room-belo
 so the first row of cards does not move when chips appear,
 and chips that need more than the room push the cards down.
 They were positioned absolutely into the margin before, and the third row covered the cards.
-**The foot of that room is the two links'**: the link to the rules question page and the link to the daily puzzle, in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
+**The foot of that room is the links'**:
+the link to the daily puzzle,
+and before it the link to the rules question page while the site has that page,
+in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
 For a visitor who has answered the cookie question `app.component.scss` pulls that row up into the room by 52px, a link's 36px and the 16px under it, while the form's row shows nothing.
 **While the row shows anything the links are not pulled up: they follow the form, and so the chips, in the flow**, 12px under it.
 Nothing is kept free for the links then, so chips and links cannot lie on each other however many lines either takes.
@@ -3192,7 +3308,7 @@ by 16px.
 Before the puzzle's link came the one link was pulled up whatever the row showed, into a foot the row kept free under its chips; that rested on the foot being as tall as what was pulled into it.
 Below 850px the row is in the flow and pushes the links and the cards down.
 `e2e/chips-and-links.spec.ts` holds the chips,
-the question's two buttons and the two links to places of their own at twelve widths from 320 to 1440px,
+the question's two buttons and the links to places of their own at twelve widths from 320 to 1440px,
 on a first visit and after the question was declined,
 with nothing typed,
 one chip,
@@ -3204,7 +3320,9 @@ at the middle of each edge and at the corners of its shape,
 nothing lies over the corners of its box,
 and the list starts below all of them;
 from 850px the links and the first card are where they were before the chips appeared,
-also with the links made to stand one under the other.
+also,
+while the row has two links,
+with the links made to stand one under the other.
 They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
 The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, and its place in the grid of a first visit.
 They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
@@ -3279,7 +3397,7 @@ and asks what a click at the middle and at the cross of every chip,
 at the middle of every note and of the question's two buttons would hit;
 it also holds the question whole inside the window,
 the question,
-the rules link and the first card where they were before the chips appeared,
+the first link under the form and the first card where they were before the chips appeared,
 and the link under the row and under the question,
 taking its own presses,
 with sixteen chips too.
@@ -3409,6 +3527,66 @@ Headings go through `IconizePipe` like the body, because some of them are writte
 Those numbers move whenever `rulings.tsv` or a general predicate changes, exactly like `rulings.spec.ts`'s per-ruling counts — update both in the same commit and say why.
 
 ### The rules question page
+
+**The site has no rules question page today: `RULES_PAGE` in [src/app/store/rules-page.ts](src/app/store/rules-page.ts) is `false`.**
+The rules search is taken off the front page until it is better.
+**Set that line to `true` and the page is back as this section describes it; nothing else of the site or of its tests has to change.**
+One sentence is then to be put right by hand, because it says what the line says today: the first line of this section.
+The flag stands in front of the page's four doors.
+Three ask it through `rulesPage()`, and the page tool reads the line:
+
+- **The link above the list** (`hasRulesPage` in `AppComponent`, an `@if` around `<app-ruling-finder-link>` in `app.component.html`).
+  Without the page no element is drawn and no room is kept: the puzzle's link has the row `.list-links` alone, and the row's rules are what they were.
+  From 589px the puzzle's link stands in the middle of the page (at 1280 and at 900px wide 162.6px further left than beside the other link), and the cards start where they started.
+  On a phone the row is one row of 48px where it was two, and the cards start 48px higher.
+  Those were measured at 1280×800, 900×800 and 390×844, on a first visit and after the answer, on a build of the commit before the flag and on one with it.
+  The link's component is also the one thing that opens the page, so without the link nothing does.
+- **What the app takes for the page's address** (`isRulingsUrl()` in `store/router.ts`, which says no of every address while the site has no page).
+  The dialog,
+  the question kept in the address (`ViewAddressService`),
+  the count's word for the page and the scroll position kept behind the page each go by that answer,
+  so none of them has a line about the flag.
+- **The route** (`app-routing.module.ts`): the page's route has `canMatch: [rulesPage]`, and the route after it turns the same path to the list.
+  So `/rulings`, with a question or without, shows the list.
+  The router writes the list's address over the entry that held the old one, on a load and on Back or Forward alike, so no entry holds the old address and Back leads to where the visitor came from.
+  A question in the address goes with it,
+  because a question is written on the page's own entries only,
+  and anything else the address holds stays,
+  as on any address of the list:
+  `/rulings?ask=…&find=heron` becomes `/?find=heron`.
+  The address is turned in the table of routes and not where the dialog was opened: there the address would already have been read, counted and written for a page the site does not have.
+- **The page's file and its line of the sitemap** (`tools/card-pages/card-pages.mjs`; see "A real page for every card").
+  The generator reads the flag's line from the app's file, so the line stands once, and stops the build where it cannot read it.
+  Without the page `rulings.html` is the list's page under that name and the sitemap does not list the address.
+
+**Nothing of the page is taken away for it**:
+its code and the search behind it,
+the route's name,
+the rows of the translators' sheets and the word a view of the page is counted under are all still there.
+Nothing on the site leads to the page meanwhile: no link of any page, no shortcut of the installed app and no line of the sitemap.
+It is not a setting: no address, cookie, stored value or typed word changes it, and `test/rules-page.test.mjs` holds the file to reading nothing.
+**Tests follow the flag in two ways**, as they follow the flag of the Fan Art Pack filter (see "The Fan Art Pack").
+A Karma spec sets the state it is about with `tryRulesPage()`, which nothing but a spec calls, and `src/app/rules-page.spec.ts` holds every door both ways.
+A browser test imports the constant and runs the tests of the state the build has.
+`e2e/rules-page.spec.ts` holds the site without the page;
+the page's own tests,
+and the tests of other files that open the page,
+are skipped while the flag is off,
+so CI,
+whose one build is the site as the line has it,
+runs them only once the flag is set.
+As after any deploy, a visitor whose service worker has the site gets the page of the version before until the worker has the new one, which here still has the link and the page.
+That was tried on a local server,
+with a build from before the flag and then a build with it at the same address:
+the next two loads,
+seconds apart,
+were the old page,
+where the old address opened the page with its question,
+and the third load was the new one.
+Through the new worker the old address with a question and a search shows the list at the list's own address with the search kept,
+one entry added and Back leading where the visitor came from,
+and without a connection it shows the list too.
+**The rest of this section describes the page as it is with the flag set.**
 
 `/rulings`: a question typed in plain words, and under it the rulings the site holds that come closest to it, best first.
 Not the rulings view above.
@@ -4732,6 +4910,10 @@ the browser's languages and the choice;
 - **A page view that opens off the list is English until the list is seen.**
   The line and the picker stand in the list's form: the line under the search panel, and the picker among the filters, which a visitor opens for it (see "The language picker").
   The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
+  The rules question page is such a page only while the site has it (see "The rules question page"):
+  the kind of page is `pageKind()`,
+  which takes that page's address for the list's while the site has no such page,
+  so a page view that opens there opens on the list.
   Shown in the browser's language, a visitor who followed a link to a card or opened the puzzle had the site in a language they had not asked for, with no way to English on the page.
   So where no choice is kept and the address names no language,
   a page view that opens on a card's address,
@@ -5306,11 +5488,11 @@ A bonus card keeps its dialog.
   at the end of the page,
   or before the bird side on a page that has one.
   That is some way down:
-  on the 509 pages that have a plate,
+  on the 525 pages that have a plate,
   as they open,
-  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.8 on the middle one),
-  0.8 to 2.8 at 768×1024 (1.8) and 1.1 to 3.7 at 1000×800 (2.5),
-  measured on 8 Dec 2026.
+  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.9 on the middle one),
+  0.8 to 3.0 at 768×1024 (1.9) and 1.1 to 3.9 at 1000×800 (2.5),
+  measured on 10 Dec 2026.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
     A file that fails at once, as it does without a connection, takes the place away before the page is shown.
@@ -5370,7 +5552,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (391 of the 509; see "The larger picture" under "The historical plates"):
+    where the plate has one (406 of the 525; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -6497,7 +6679,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   which is what keeps the guess box above a phone's keyboard;
   a visitor who opens a shared link does not load and draw the list behind it;
   and the cookie question can be answered on it (the shell hands its `<app-consent>` to the page as a template, and the page puts it beside the board).
-  The link to it is `DailyLinkComponent`, between the search panel and the cards, in one row with the link to the rules question page (`.list-links` in `app.component.html`, the rules link first).
+  The link to it is `DailyLinkComponent`, between the search panel and the cards, in the row `.list-links` of `app.component.html`.
+  It has that row alone while the site has no rules question page (see "The rules question page"):
+  in the middle of the page at every width,
+  and on a phone one row of 48px,
+  so that the cards start 48px lower than without it.
+  With that page its link stands in the same row, before the puzzle's.
   The two stand side by side in a window from 589px wide and one under the other in a narrower one, so on a phone they are two rows of 48px and the cards start 96px lower than without them.
   From 850px the row sits in the empty room under the closed panel,
   so the cards start where they did:
@@ -6511,9 +6698,13 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and do not move at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
   `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
-  with the question unanswered the two links,
+  with the question unanswered the links of that row,
   the question's two buttons and every control of the puzzle's page take a tap at their middle.
-  It also holds the row: one row at 1280 and 850px, before the answer and after it, which takes no room from the cards once the question is answered, and two rows at 390px.
+  It also holds the row:
+  one row at 1280 and 850px,
+  before the answer and after it,
+  which takes no room from the cards once the question is answered,
+  and at 390px a row of 48px for each link the row has.
   It names the controls of each state of the puzzle's page, so **a control added to the puzzle's page fails there until it is named.**
 - **Not in the first load.**
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
@@ -7360,15 +7551,16 @@ The things worth knowing before touching it:
   The picture's two files are still in `src/assets` and are drawn by nothing.
   **Answering it takes it out of the form, and so does opening Cookie settings before answering.**
   From 850px the room under the closed panel is as tall with the question in it as without (see "Reading a search as a sentence"), so the list does not move.
-  On a phone the question stands in the flow between the panel and the two links,
+  On a phone the question stands in the flow between the panel and the row of links,
   and the links and the list go up by it in one step:
   by 105px at 390×844,
-  where the first card of a first visit starts 305px down the page and that of a visitor who has answered 200px (495px while the question was the tall box).
+  where the first card of a first visit starts 257px down the page and that of a visitor who has answered 152px,
+  with the puzzle's link alone in the row (305px and 200px with both links, and 495px while the question was the tall box).
   The room slides only with the panel (that section says how the row's `min-height` sees to it),
   and `e2e/question-leaves.spec.ts` reads the list's place in every frame after the answer and after the footer's link.
   `e2e/consent-one-line.spec.ts` holds the box to its sizes and to holding its line, its two buttons and nothing else, in every language of the site.
   **A control added under the panel goes into `.below-panel`**, where the form's layout keeps it clear of the question, and gets a test of that kind with the question unanswered.
-  The row of the two links is the one thing under the panel that is not in there:
+  The row of links is the one thing under the panel that is not in there:
   it follows the form,
   pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
 - The lookup that `TranslatePipe` reads is kept in signals.
@@ -7478,6 +7670,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 - **A page view is a route, never a keystroke.**
   The page a load opens is a view, sent with the visit.
   After that a card that is opened is one, another card again, and the list, the rules question page and Birdle are one each time they take the screen from another of the three.
+  While the site has no rules question page (see "The rules question page") its address is the list's to the count,
+  as it is to the router:
+  a visit that begins there is a visit and,
+  with a views address,
+  a view of the list,
+  and no name with `rulings` in it is sent.
   A card that closes over the page it was opened from is none: that page never left.
   Nothing typed, no filter and no step through the history of one page is a view, because none of them moves the router to another kind of page.
   A card opened over Birdle is none either (it adds a history entry and no route), and an address `/card/<id>` that names no card is still counted as `card`.
@@ -7814,7 +8012,9 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   the icons of the installed app (next section) and the picture that a shared link shows,
   `src/assets/ogimage.jpg` (the section after that).
   The head of every page names the first two, because every page of the build is a copy of the shell.
-  The third is named by the head of the home page and of the two pages that have no picture of their own, the rules question page and Birdle; a card's page names the card's own picture.
+  The third is named by the head of the home page and of the two pages that have no picture of their own,
+  the rules question page (the list's page under that name while the site has no such page) and Birdle;
+  a card's page names the card's own picture.
 - **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
   The picture that a shared link shows is the one file with the logo in it that another script writes: `share-picture.mjs` draws the mark with this script's functions and sets type under it.
   The script reads the drawing's shapes and draws them itself,
@@ -8033,7 +8233,7 @@ What is here follows the documents, and they leave open which colour a given lau
 A link to the site that is pasted into a chat or a post is shown with a picture, `src/assets/ogimage.jpg`, 1200 by 630 pixels, which the page's head names as its `og:image` and its `twitter:image`.
 It holds four things on one ground and nothing else: the logo's mark, the site's name, the line "Search every Wingspan card" and, small, "An unofficial fan site".
 Until December 2026 it was a screenshot of the list under a plain magnifying glass, beside the site's name and a painted great tit.
-The home page, the rules question page and Birdle show it; a card's page shows the card's own picture (see "A real page for every card").
+The home page, the rules question page while the site has it and Birdle show it; a card's page shows the card's own picture (see "A real page for every card").
 
 - **`node scripts/images/share-picture.mjs` makes the file, and it is made in no other way.**
   **Run it by hand after a change of the drawing, of a face it sets or of its own tables, and commit the file**; `--check` writes nothing and says what is wrong with the file that is there.
@@ -9102,15 +9302,15 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-509 public-domain plates from old bird books (473 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-14.6 MB,
+525 public-domain plates from old bird books (489 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+15.0 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 509 of the 747 bird and hummingbird cards (68.1%).
-391 of the 509 plates have a larger picture for a card's page as well,
+a plate for 525 of the 747 bird and hummingbird cards (70.3%).
+406 of the 525 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-31.6 MB,
+32.4 MB,
 which no list names and only that page asks for ("The larger picture" below).
-423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+439 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 22 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
@@ -9177,10 +9377,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (176 kB, 16 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (184 kB, 17 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (44 of the 509 show no work,
+  artist · work · year (44 of the 525 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -9216,7 +9416,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 276 of the 509),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 289 of the 525),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -9388,7 +9588,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 36 were found later by the bird's name,
+  The other 52 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -9684,13 +9884,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  391 of the 509 plates have a larger picture: 391 from the scan's own pixels and none enlarged by an upscaler.
-  118 keep the card's picture:
+  406 of the 525 plates have a larger picture: 406 from the scan's own pixels and none enlarged by an upscaler.
+  119 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and 103 that were edited after the cut and have no larger picture of their edit.
+  and 104 that were edited after the cut and have no larger picture of their edit.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 31.6 MB, 81 kB a plate and 220 kB at the most.
+  Together they are 32.4 MB, 80 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -9718,9 +9918,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    37 of the 140 plates that were edited after the cut have the larger picture of their edit.
-    7 have a scan that gives none worth its file.
-    **Each of the other 133 was looked at before it came in**,
+    52 of the 156 plates that were edited after the cut have the larger picture of their edit.
+    8 have a scan that gives none worth its file.
+    **Each of the other 148 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -9977,7 +10177,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   were fetched on 4 December 2026 (five files on 5 December:
   the Red Avadavat's rendition,
   the file page and the rendition of the American Bittern's wider scan,
-  and of the files found after the first nineteen the Amazon Kingfisher's and the Willow Tit's renditions),
+  and of the files found after the first nineteen the Amazon Kingfisher's and the Willow Tit's renditions;
+  and on 9 December the file pages of the 16 files that came into the pack that day,
+  which were fetched again to be read as they stood then),
   each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
@@ -9986,7 +10188,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   on 6 December,
   and those of the files found after these 20,
   16 in all,
-  on 7 December),
+  on 7 December,
+  and those of the 16 files that came on 9 December on that day),
   the leaves and records of the books at the Internet Archive from 4 to 8 December,
   the last two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   and `scripts/plates/fetched.tsv` lists every file with its address,
@@ -10041,7 +10244,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Seventy-four plates of that kind have had their scene taken away since (the American White Pelican's,
+  Ninety plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -10060,8 +10263,25 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Magenta Petrel's,
   the Mute Swan's,
   the Philippine Eagle's and the Sandwich Tern's,
-  and the Amazon Kingfisher's;
-  five of the seventy-four had no painted scene,
+  and the Amazon Kingfisher's,
+  and sixteen that came on 9 December 2026,
+  the Brahminy Starling's,
+  the Brazilian Merganser's,
+  the Eurasian Coot's,
+  the Great Eared Nightjar's,
+  the Great Kiskadee's,
+  the Greater Rhea's,
+  the Inca Tern's,
+  the Italian Sparrow's,
+  the Large-Billed Crow's,
+  the Olive-Backed Sunbird's,
+  the Paradise Tanager's,
+  the Pheasant Coucal's,
+  the Red-Vented Bulbul's,
+  the Sunbittern's,
+  the Wattled Jacana's and the Zebra Dove's,
+  twelve of which had no painted scene either;
+  five of the first seventy-four had no painted scene,
   the Red-Crowned Crane's,
   which stood on bare paper,
   the Least Seedsnipe's,
