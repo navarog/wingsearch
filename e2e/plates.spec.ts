@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdCount, openFilters, languageName, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdCount, openFilters, filtersFrame, showList, languageName, pickLanguage } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
@@ -499,7 +499,7 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
   await expect(packField(page)).toHaveText('Silhouettes')
   // The plates had a switch and a question mark of their own here.
   await expect(page.locator('.plates-toggle, .plates-credits')).toHaveCount(0)
-  await expect(page.locator('mat-expansion-panel')).not.toContainText(/historical plates|(picture|plate) credits/i)
+  await expect(filtersFrame(page)).not.toContainText(/historical plates|(picture|plate) credits/i)
 
   // More than the first screen: three more pages of the grid. No card of them is painted with a
   // plate, and nothing of the pack is asked for.
@@ -821,7 +821,7 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
             field: box(wrapper),
             fanArt: document.querySelector('.fan-art-toggle') ? box(document.querySelector('.fan-art-toggle')) : null,
             reset: box(document.querySelector('button[aria-label="Reset all filters"]')),
-            panel: box(document.querySelector('mat-expansion-panel')),
+            panel: box(document.querySelector('app-search aside.filters')),
           },
         }
       })
@@ -1870,13 +1870,11 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   }
   const list = creditsList(page)
 
-  // The cards, with the panel closed again, as a visit begins: every card of the first 18 that
-  // shows a plate, and the printed beak direction on it. All of them as they stand first, because
-  // scrolling to one moves the others.
-  await page.locator('mat-expansion-panel-header').press('Enter')
-  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
-  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
-    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+  // The cards, with the filters as a visit begins (closed in a narrow window, where they stand in
+  // the list's place while they are open): every card of the first 18 that shows a plate, and the
+  // printed beak direction on it. All of them as they stand first, because scrolling to one moves
+  // the others.
+  await showList(page)
   await page.evaluate(() => window.scrollTo(0, 0))
   await expect(platesInGrid(page).first()).toBeVisible()
   await page.evaluate(() => document.fonts.ready)

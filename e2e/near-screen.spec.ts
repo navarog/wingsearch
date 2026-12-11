@@ -72,9 +72,11 @@ async function choseSilhouettes(context: BrowserContext, baseURL: string) {
 }
 
 // At 1280x800 the first eighteen cards are three rows, all within a window's height of the first
-// screen. The lower window and the two phones have cards that are far.
-const SIZES = [[1280, 800], [1280, 450], [390, 844], [320, 568]]
-const WITH_FAR_CARDS = [[1280, 450], [390, 844]]
+// screen. The lower window and the two phones have cards that are far. Beside the open filters,
+// where the list stands in a window this wide, the cards are smaller than across the whole page,
+// so the lower window is as low as it takes for the third row to be far.
+const SIZES = [[1280, 800], [1280, 300], [390, 844], [320, 568]]
+const WITH_FAR_CARDS = [[1280, 300], [390, 844]]
 
 for (const [width, height] of SIZES) {
   test(`a first visit asks for the pictures of the cards within a window's height of the window, and for no other, at ${width}x${height}`,

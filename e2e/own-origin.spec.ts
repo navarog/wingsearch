@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test'
 import { LIVE, LIVE_ORIGIN, counted, leave } from './count-stand-in'
-import { test, expect, tiles, openFilters } from './fixtures'
+import { test, expect, tiles, openFilters, showList } from './fixtures'
 import { COUNTER_ORIGINS, QUESTION, loads, uses } from './count-lines'
 import { cardOf } from './count-names'
 
@@ -93,7 +93,7 @@ async function drawnFonts(page: Page): Promise<Record<string, { web: number, sys
   return drawn
 }
 
-test('a first visit asks no other host for anything while the cookie banner waits, but the counter for what the build counts of the visit', async ({ browser, baseURL }) => {
+test('a first visit asks no other host for anything while the cookie banner waits, but the counter for what the build counts of the visit', async ({ browser, baseURL, isMobile }) => {
   const told = await counted(browser, baseURL, { asBuilt: true })
   const { page } = told
   const requests: string[] = []
@@ -103,7 +103,7 @@ test('a first visit asks no other host for anything while the cookie banner wait
   await page.goto('./')
   await expect(banner(page)).toBeVisible()
   await expect(tiles(page)).toHaveCount(18)
-  // The filter panel holds the icons and most of the labels; the footer is set in Jost.
+  // The filters hold the icons and most of the labels; the footer is set in Jost.
   await openFilters(page)
   await page.locator('footer').scrollIntoViewIfNeeded()
   await settled(page)
@@ -122,9 +122,10 @@ test('a first visit asks no other host for anything while the cookie banner wait
   expect(requests.filter(url => /\.(woff2|otf)$/.test(url)).length).toBeGreaterThanOrEqual(FAMILIES.length)
   expect(hosts.sort(), 'every host asked before the banner was answered').toEqual([LIVE_ORIGIN, ...COUNTER_ORIGINS].sort())
   // Of the counter, what this build counts of each of the two pages that were loaded (the visit,
-  // the language, the screen, and for the card's page the card) and of the filter panel that was
-  // opened on the first, and nothing else. Of Google, nothing.
-  const counts = [...loads('list'), ...uses('filters-opened'), ...loads('card', cardOf(182))].sort()
+  // the language, the screen, and for the card's page the card) and of the filters that a press
+  // opened on the first, which is on a phone (beside the list they are open with the page, which
+  // is counted as nothing), and nothing else. Of Google, nothing.
+  const counts = [...loads('list'), ...(isMobile ? uses('filters-opened') : []), ...loads('card', cardOf(182))].sort()
   // No more than four requests leave in a second, so the last of the card's page follows a second later.
   await expect.poll(() => told.counts.length, { timeout: 10_000 }).toBe(counts.length)
   expect(requests.filter(url => !url.startsWith(LIVE)).sort(), 'every request that left the site').toEqual(counts)
@@ -166,7 +167,21 @@ test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site
   expect(unreadable, 'style sheets from another host').toEqual([])
   expect(faces.filter(face => !face.url.startsWith(baseURL)), '@font-face files that are not the site\'s own').toEqual([])
 
-  const drawn = await drawnFonts(page)
+  // What the page draws with the filters open and, where they stand in the list's place and hide
+  // the cards, what it draws once they are closed again: the cards are what is set in Open Sans.
+  const icons = () => page.locator('mat-icon.material-icons').evaluateAll(els => els.filter(el => el.getClientRects().length).length)
+  const looks = [{ fonts: await drawnFonts(page), icons: await icons() }]
+  if (!(await tiles(page).first().isVisible())) {
+    await showList(page)
+    await expect(tiles(page).first()).toBeVisible()
+    await settled(page)
+    looks.push({ fonts: await drawnFonts(page), icons: await icons() })
+  }
+  const drawn: Record<string, { web: number, system: number }> = {}
+  for (const { fonts } of looks) {
+    for (const [family, { web, system }] of Object.entries(fonts))
+      drawn[family] = { web: (drawn[family]?.web ?? 0) + web, system: (drawn[family]?.system ?? 0) + system }
+  }
   for (const family of FAMILIES) {
     const files = faces.filter(face => face.family === family).map(face => face.url)
     expect(files.length, `@font-face rules for ${family}`).toBeGreaterThan(0)
@@ -180,9 +195,9 @@ test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site
   expect(drawn['Open Sans'].system, 'Open Sans text drawn in a system font').toBe(0)
   expect(drawn['Pangolin'].system, 'Pangolin text drawn in a system font').toBe(0)
   // An icon is one glyph. In a system font it would be its name, spelt out.
-  const icons = await page.locator('mat-icon.material-icons').evaluateAll(els => els.filter(el => el.getClientRects().length).length)
-  expect(icons).toBeGreaterThan(0)
-  expect(drawn['Material Icons']).toEqual({ web: icons, system: 0 })
+  const drawnIcons = looks.reduce((sum, look) => sum + look.icons, 0)
+  expect(drawnIcons).toBeGreaterThan(0)
+  expect(drawn['Material Icons']).toEqual({ web: drawnIcons, system: 0 })
 })
 
 // A language whose letters are in another subset file than English: the file comes from the site

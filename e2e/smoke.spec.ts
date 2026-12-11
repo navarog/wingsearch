@@ -1,4 +1,4 @@
-import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pickLanguage, showList } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // Every test here also runs the guard in fixtures.ts: no uncaught error, no failed request for
@@ -97,8 +97,11 @@ test('a filter narrows the list', async ({ page }) => {
   await expect(birdTile(page, 'Osprey')).toHaveCount(0)
   expect(await birdCount(page)).toBeLessThan(before)
 
-  // A click on brown adds it to the colours in the list.
+  // A click on brown adds it to the colours in the list. On a phone the open filters stand in the
+  // list's place: the list is back in sight when they close.
   await page.getByRole('button', { name: 'brown power', exact: true }).click()
+  await expect(birdTile(page, 'Osprey')).toHaveCount(1)
+  await showList(page)
   await expect(birdTile(page, 'Osprey')).toBeVisible()
 })
 

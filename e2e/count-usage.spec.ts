@@ -6,6 +6,7 @@ import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, familyOf, isUse, member, 
 import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // Which of the site's own things is used, as the count without cookies is told it
 // (src/app/count.service.ts, src/app/count-families.ts): beside the fixed name of a control or of
@@ -52,6 +53,11 @@ const pageOf = (card: Drawn) => [
 const own = (card: Drawn) => member(`view-card-${card.kind}`, card.number)
 const cardAt = (page: Page) => cardOf(Number(/\/card\/(\d+)/.exec(page.url())[1]))
 const sorted = (names: string[]) => [...names].sort()
+/**
+ * What a test that opens the filters is told for it: the name of the press that opened them, in a window
+ * where they are closed when the page opens, and nothing where they stand beside the list from the start.
+ */
+const opened = (page: Page) => (page.viewportSize()?.width ?? 0) < FILTERS_BESIDE ? ['filters-opened'] : []
 /** Names leave four a second, so the last of a batch can follow some seconds later. */
 const soon = { timeout: 15_000, intervals: [200] }
 
@@ -192,7 +198,7 @@ for (const [consent, who] of WHO) {
       test.skip(RULES_PAGE, 'the site has the rules question page: the tests of its link and of its screen run instead')
       const names = (told: Counted) => told.arrived.map(address => new URL(address).searchParams.get('p'))
 
-      test('no press says the name of its link: the row between the search panel and the cards holds the link to Birdle alone, and a press on it says that link\'s name',
+      test('no press says the name of its link: the band has no door for it, its doors are "Cards" and Birdle, and a press on Birdle\'s says that link\'s name',
         async ({ browser, baseURL }) => {
           const told = await visitor(browser, baseURL)
           const { page } = told
@@ -201,10 +207,11 @@ for (const [consent, who] of WHO) {
           await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
           // Nothing of the page's link is drawn, and no element of the page is one that says its name.
           await expect(page.locator('app-ruling-finder-link, a.finder-link, [appcount="rules-link"]')).toHaveCount(0)
-          const links = page.locator('.list-links a')
-          await expect(links).toHaveCount(1)
-          // The one link of the row, pressed: one press, and one name.
-          await links.first().click()
+          const doors = page.locator('app-site-band nav.doors a')
+          await expect(doors).toHaveCount(2)
+          await expect(doors.first()).toHaveText('Cards')
+          // The one door that leads away from the cards, pressed: one press, and one name.
+          await doors.last().click()
           await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
           await expect.poll(told.controls, soon).toEqual(['birdle-link'])
           await page.waitForTimeout(1500)
@@ -283,7 +290,7 @@ for (const [consent, who] of WHO) {
           for (const _press of [1, 2]) await page.getByRole('button', { name: again, exact: true }).click()
           await page.waitForTimeout(1500)
           expect(told.members()).toEqual(which)
-          expect(told.controls()).toEqual(['filters-opened', ...half])
+          expect(told.controls()).toEqual([...opened(page), ...half])
           await expectOnlyNames(told)
           await leave(told)
         })
@@ -436,9 +443,10 @@ for (const [consent, who] of WHO) {
       await expect.poll(told.languages, soon).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-fr'])
       await page.waitForTimeout(1500)
       expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-fr'])
-      // The picker stands among the filters, which were opened for each pick, and it was opened four times: each of the two
-      // names once. What was picked in it is told by the language that is then shown.
-      expect(told.controls()).toEqual(['filters-opened', 'language-opened'])
+      // The picker stands among the filters. Where they are not open as the page opens they were shown for each
+      // pick and hidden after it, and the picker was opened four times: each of the three names once. What was
+      // picked in the picker is told by the language that is then shown.
+      expect(told.controls()).toEqual([...opened(page), 'language-opened', ...(opened(page).length ? ['filters-hidden'] : [])])
       expect(told.members()).toEqual([])
 
       // A page loaded again is shown in the language that was picked last, for every visitor: a cookie keeps it for one who
@@ -493,7 +501,7 @@ test.describe('by its number', () => {
     }
     await page.waitForTimeout(1500)
     expect(told.members()).toEqual(which)
-    expect(told.controls()).toEqual(['filters-opened', 'bonus-filter'])
+    expect(told.controls()).toEqual([...opened(page), 'bonus-filter'])
     // No card's name, and nothing that was typed into the field.
     const everything = told.counts.map(count => decodeURIComponent(count.url)).join(' ')
     for (const card of sample) expect(everything.toLowerCase()).not.toContain(card['Bonus card'].toLowerCase())

@@ -895,15 +895,13 @@ for (const width of [320, 344, 360, 375, 390]) {
   })
 }
 
-// A first visit: the cookie question is on the page and has not been answered. On the list it lies
-// in the room under the closed search panel from 850px, where the links to the rules question page
-// and to the puzzle go too once the question is answered; on the puzzle's page it is in the side
-// column, or under the board in a window narrower than 1180px. Nothing there may lie over anything
-// else. So with the question unanswered, the two links, the question's two buttons and every control
-// of the puzzle's page are tapped at their middle, as the page stands and scrolled to the screen's
-// lower edge: at the two sizes of the other tests and at a width between them. For the list that is
-// two widths: 850px is the narrowest window in which the question is in that room, so the one in
-// which the links and the question are nearest to each other.
+// A first visit: the cookie question is on the page and has not been answered. On the list it
+// stands above the cards, and the links to the rules question page and to the puzzle are doors in
+// the band at the page's head; on the puzzle's page it is in the side column, or under the board
+// in a window narrower than 1180px. Nothing there may lie over anything else. So with the question
+// unanswered, the doors, the question's two buttons and every control of the puzzle's page are
+// tapped at their middle, as the page stands and scrolled to the screen's lower edge: at the two
+// sizes of the other tests and at a width between them. For the list that is two widths more.
 const ON_THE_LIST: [number, number, boolean][] = [[1280, 800, false], [960, 800, false], [850, 800, false], [390, 844, true]]
 const ON_THE_PUZZLE: [number, number, boolean][] = [[1280, 800, false], [960, 800, false], [390, 844, true]]
 test.describe('on a first visit, with the cookie question unanswered', () => {
@@ -912,7 +910,7 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
 
   for (const [width, height, phone] of ON_THE_LIST) {
     const size = `${width}x${height}`
-    test(`at ${size} the links on the list and the question's two buttons each take their own taps`, async ({ page, isMobile }) => {
+    test(`at ${size} the doors of the band on the list and the question's two buttons each take their own taps`, async ({ page, isMobile }) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
       await page.setViewportSize({ width, height })
       await page.clock.install({ time: at() })
@@ -920,12 +918,13 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await expect(tiles(page)).toHaveCount(18)
       await expect(question(page)).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
-      const BOTH = 'app-consent button, .list-links a'
-      const all = { looked: [...ASKED, ...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link'], missed: [] }
-      /** Where a link and the question lie over each other, if they do anywhere: a tap at the middle of each can miss that. */
+      const BOTH = 'app-site-band nav.doors a, app-consent button'
+      const DOORS = ['a.door', ...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link']
+      const all = { looked: [...DOORS, ...ASKED], missed: [] }
+      /** Where a door and the question lie over each other, if they do anywhere: a tap at the middle of each can miss that. */
       const shared = () => page.evaluate(() => {
         const asked = document.querySelector('app-consent mat-card').getBoundingClientRect()
-        const lying = Array.from(document.querySelectorAll('.list-links a'), link => {
+        const lying = Array.from(document.querySelectorAll('app-site-band nav.doors a'), link => {
           const box = link.getBoundingClientRect()
           const wide = Math.min(box.right, asked.right) - Math.max(box.left, asked.left)
           const high = Math.min(box.bottom, asked.bottom) - Math.max(box.top, asked.top)
@@ -934,15 +933,16 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
         return lying.length ? lying.join('; ') : 'nothing'
       })
 
-      // All four are on the first screen, and each is on top where it is.
+      // All of them are on the first screen, and each is on top where it is.
       expect(await taps(page, BOTH), 'on the first screen').toEqual(all)
-      expect(await shared(), 'what the links and the question share of the screen').toBe('nothing')
+      expect(await shared(), 'what the doors and the question share of the screen').toBe('nothing')
       expect(await taps(page, BOTH, true), 'each scrolled to the screen\'s lower edge').toEqual(all)
-      // With the filter panel open the room under it is a third of what it was.
+      // With the filters open: beside the list from 1080px, where the question stands on above
+      // the list, and in the list's place below, where the question is out of sight with the list.
       await page.evaluate(() => scrollTo(0, 0))
       await openFilters(page)
-      expect(await taps(page, BOTH, true), 'under the open filter panel').toEqual(all)
-      expect(await shared(), 'what the links and the question share under the open filter panel').toBe('nothing')
+      expect(await taps(page, BOTH, true), 'with the filters open').toEqual(width >= 1080 ? all : { looked: DOORS, missed: [] })
+      expect(await shared(), 'what the doors and the question share with the filters open').toBe('nothing')
 
       // The link leads to the puzzle, where the question is still to be answered.
       await page.getByRole('link', { name: LINK, exact: true }).click()
@@ -952,34 +952,27 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
     })
   }
 
-  // The two links between the search panel and the cards are one row where both fit. From 850px
-  // that row is in the foot of the room the closed panel keeps free, so the cards start where they
-  // start without the links. With the question unanswered they start there too: the question is
-  // one line and two buttons in the corner of that room, which is as tall with it as without, and
-  // the cards stay where they are at the answer (question-leaves.spec.ts reads every frame of
-  // it). On a phone the two links do not fit side by side: they are two rows of 48px, the cards
-  // start that much lower than without them, and move up at the answer by what the question took.
-  // While the site has no rules question page (src/app/store/rules-page.ts) the puzzle's link has
-  // the row alone, which is one row of 48px on a phone.
+  // The links to the parts of the site are doors in the band, one row at every width: "Cards", the
+  // puzzle's, and before it the rules question page's while the site has that page
+  // (src/app/store/rules-page.ts). The question stands in the flow above the cards, so the cards
+  // move up at the answer by what the question took, and stay there (question-leaves.spec.ts reads
+  // every frame of it). The links used to be a row of their own between the search panel and the
+  // cards, which cost the cards a row for each link on a phone and, from 850px, no room.
   for (const [width, height, phone] of ON_THE_LIST.filter(([wide]) => wide !== 960)) {
-    const cost = phone ? (RULES_PAGE ? 'two rows' : 'one row') : 'no room'
-    test(`at ${width}x${height} the links between the search panel and the cards cost the cards ${cost}`, async (
+    test(`at ${width}x${height} the doors are one row of the band, and the cards start where a later visit finds them once the question is answered`, async (
       { page, isMobile },
     ) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
       await page.setViewportSize({ width, height })
       await page.clock.install({ time: at() })
-      /** Where the two links and the first card start, and where that card starts with the row of links taken away. */
+      /** Where the doors and the first card start. */
       const places = () => page.evaluate(() => {
         const top = (selector: string) => Math.round(document.querySelector(selector).getBoundingClientRect().top * 10) / 10
-        const row = document.querySelector<HTMLElement>('.list-links')
-        const here = { rules: top('.list-links a'), puzzle: top('app-daily-link a'), card: top('.card-grid .card-tile') }
-        row.style.display = 'none'
-        const without = top('.card-grid .card-tile')
-        row.style.removeProperty('display')
-        return { ...here, without }
+        return {
+          doors: Array.from(document.querySelectorAll('app-site-band nav.doors a'), door => Math.round(door.getBoundingClientRect().top * 10) / 10),
+          puzzle: top('app-daily-link a'), card: top('.card-grid .card-tile'),
+        }
       })
-      const rows = phone ? (RULES_PAGE ? 96 : 48) : 0
 
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
@@ -996,18 +989,14 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
 
       const times = [['with the question unanswered', asked], ['once it is answered', answered], ['on a later visit', later]] as const
       for (const [when, at] of times) {
-        // Alone in its row the puzzle's link is the row's first link: there is no second link to stand under or beside.
-        if (!RULES_PAGE) break
-        if (phone) expect(at.puzzle - at.rules, `the puzzle's link under the rules link, ${when}`).toBe(48)
-        else expect(at.puzzle, `the two links in one row, ${when}`).toBe(at.rules)
+        expect(at.doors, `the doors, ${when}`).toHaveLength(RULES_PAGE ? 3 : 2)
+        expect(new Set(at.doors).size, `the doors in one row, ${when}`).toBe(1)
+        expect(at.doors, `the puzzle's door is the last of them, ${when}`).toContain(at.puzzle)
+        expect(at.doors, `the doors stay where they are, ${when}`).toEqual(asked.doors)
       }
-      expect(answered.card - answered.without, 'what the links cost the cards once the question is answered').toBe(rows)
       expect(later, 'a later visit against the page just after the answer').toEqual(answered)
-      // The cards move up at the answer on a phone, where the question was in the flow above the
-      // links. On a desk it stood in the room under the panel, which is as tall without it, and
-      // the cards do not move.
-      if (phone) expect(asked.card, 'the cards move up at the answer').toBeGreaterThan(answered.card)
-      else expect(asked.card, 'the cards stay where they are at the answer').toBe(answered.card)
+      // The question stood in the flow above the cards: they move up at the answer.
+      expect(asked.card, 'the cards move up at the answer').toBeGreaterThan(answered.card)
     })
   }
 

@@ -1,24 +1,24 @@
-import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
+import { Locator, Page } from '@playwright/test'
+import { test, expect, searchBox, tiles, openFilters, closeFilters, filtersOpen, pressesMissed } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { QUESTION } from './count-lines'
 
-// On a first visit the visit-counting question is part of the page, and from 850px wide it stands in
-// the room under the closed search panel, at the right. That room is also where the chips of a search
-// read as a sentence stand. On windows up to about 1400px wide the question lay over the right end of
-// the row: a chip there showed its cross and took no click, because the click landed on the question.
+// On a first visit the visit-counting question is part of the page: it stands above the list, under
+// the chips of a search read as a sentence, which stand there too. The two follow one another in
+// the flow, so neither can lie on the other. (They used to share a room that the filter panel kept
+// free under itself, where on windows up to about 1400px wide the question lay over the right end
+// of the row: a chip there showed its cross and took no click, because the click landed on the
+// question.)
 //
-// These tests type sentences with the question still unanswered, at the widths where the two meet,
-// at one where they do not and on a phone. For every chip they ask what a click at its middle and a
-// click at its cross would hit, and the same for the notes beside the chips and for the question's
-// two buttons. They also hold the two boxes apart as boxes, whatever is in them.
+// These tests type sentences with the question still unanswered, at six sizes of a window on a
+// desk and on a phone. For every chip they ask what a click at its middle and a click at its cross
+// would hit, and the same for the notes beside the chips and for the question's two buttons. They
+// also hold the two boxes apart as boxes, whatever is in them.
 //
-// The row of links stands under the form: the link to the daily puzzle, and before it the link to
-// the rules question page while the site has that page (src/app/store/rules-page.ts). For a visitor
-// who has answered the row is pulled up into the foot of the room under the panel; pulled up on a
-// first visit its first link lay over the question, and over the last chips of a tall row. So with
-// the question unanswered the row follows the form, and the last test here holds its first link,
-// whichever that is, under the row of chips and under the question, taking its own presses.
-const FIRST_LINK = '.list-links > :first-child a'
+// The links to the parts of the site are doors in the band at the page's head: the last test here
+// holds the first of them after "Cards", whichever that is, above the row of chips and the
+// question, taking its own presses.
+const FIRST_LINK = 'app-site-band nav.doors > :nth-child(2) a'
 
 const SIZES = [[850, 800], [900, 700], [1024, 768], [1280, 800], [1366, 768], [1440, 900], [390, 844]]
 
@@ -41,6 +41,10 @@ const MANY = {
 }
 
 const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
+/** The box that holds the first visit's line and, when a sentence was read, the row of chips. */
+const ROW = 'app-understood'
+/** Where something is drawn, or nothing for what is not in the page or is not shown. */
+const drawn = async (target: Locator) => await target.count() && await target.first().isVisible() ? target.first().boundingBox() : null
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 const notes = (page: Page) => page.locator('app-understood .understood-note')
 
@@ -51,11 +55,11 @@ async function firstVisit(page: Page) {
   await page.evaluate(() => document.fonts.ready)
 }
 
-/** The page has drawn what it did with the last key, and nothing under the panel is still moving. */
+/** The page has drawn what it did with the last key, and nothing above the list is still moving. */
 async function settled(page: Page) {
   await page.evaluate(() => new Promise<void>(resolve =>
     requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve)))))
-  await expect.poll(() => page.locator('app-understood, .mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
+  await expect.poll(() => page.locator('app-understood, app-search .below-panel, app-search .results')
     .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
 }
 
@@ -66,18 +70,23 @@ async function type(page: Page, sentence: { typed: string, chips: number, notes:
   await settled(page)
 }
 
-/** The first link is under the row and under the question, above the list, and a press on it is its own. */
-async function expectLinkUnderTheForm(page: Page, when: string) {
+/**
+ * The first door after "Cards" takes its own presses, and stands above the row of chips and the
+ * question, which stand above the list. While the filters stand in the list's place the row, the
+ * question and the list are not drawn, and the door is held to its presses alone.
+ */
+async function expectDoorAboveTheList(page: Page, when: string) {
   const pressed = await pressesMissed(page, FIRST_LINK)
-  expect(pressed.tried, `points tried on the first link ${when}`).toBe(3)
-  expect(pressed.missed, `presses on the first link that would miss ${when}`).toEqual([])
+  expect(pressed.tried, `points tried on the first door ${when}`).toBe(3)
+  expect(pressed.missed, `presses on the first door that would miss ${when}`).toEqual([])
   const link = await page.locator(FIRST_LINK).boundingBox()
-  const row = await page.locator('app-understood .understood').boundingBox()
-  const question = await banner(page).boundingBox()
-  const list = await page.locator('app-display').boundingBox()
-  expect(link.y, `the link starts below the row ${when}`).toBeGreaterThanOrEqual(row.y + row.height)
-  expect(link.y, `the link starts below the question ${when}`).toBeGreaterThanOrEqual(question.y + question.height)
-  expect(list.y, `the list starts below the link ${when}`).toBeGreaterThanOrEqual(link.y + link.height)
+  const row = await drawn(page.locator(ROW))
+  const question = await drawn(page.locator('app-consent mat-card'))
+  const list = await drawn(page.locator('app-display'))
+  if (!row || !question || !list) return
+  expect(row.y, `the row starts below the door ${when}`).toBeGreaterThanOrEqual(link.y + link.height)
+  expect(question.y, `the question starts below the row ${when}`).toBeGreaterThanOrEqual(row.y + row.height)
+  expect(list.y, `the list starts below the question ${when}`).toBeGreaterThanOrEqual(question.y + question.height)
 }
 
 interface Look {
@@ -176,11 +185,20 @@ for (const [width, height] of SIZES) {
       await expect(chips(page)).toHaveCount(5)
     })
 
-    test('with the filter panel open the row and the question follow the panel, one clear of the other', async ({ page }) => {
+    test('with the filters open the row and the question stand beside them in a wide window and are out of sight in a narrower one, and one is clear of the other', async ({ page }) => {
       await firstVisit(page)
       await type(page, SENTENCES[0])
       await openFilters(page)
       await settled(page)
+      // Below 1080px the open filters stand in the list's place: the row of chips and the question
+      // are not drawn until the filters close, and are then as they were.
+      if (width < FILTERS_BESIDE) {
+        await expect(chips(page).first()).toBeHidden()
+        await expect(banner(page)).toBeHidden()
+        await closeFilters(page)
+        await expect(banner(page)).toBeVisible()
+        await settled(page)
+      }
       const seen = await look(page, true)
       expect(seen.tried).toBe(2 * SENTENCES[0].chips + 2)
       expect(seen.missed, 'clicks that would miss once each is scrolled to').toEqual([])
@@ -191,40 +209,50 @@ for (const [width, height] of SIZES) {
       expect(question.y, 'the question starts below the row').toBeGreaterThanOrEqual(row.y + row.height)
     })
 
-    test('the first link under the form follows it: under the row and under the question, and takes its own presses', async ({ page }) => {
+    test('the first door of the band after "Cards" takes its own presses, above the row of chips and the question, whatever the row holds', async ({ page }) => {
       await firstVisit(page)
       for (const sentence of [...SENTENCES, MANY]) {
         await type(page, sentence)
-        await expectLinkUnderTheForm(page, `with "${sentence.typed}"`)
+        await expectDoorAboveTheList(page, `with "${sentence.typed}"`)
       }
       await openFilters(page)
       await settled(page)
-      await expectLinkUnderTheForm(page, 'with the filter panel open')
-      // The chips and the question lost nothing to it.
+      await expectDoorAboveTheList(page, 'with the filters open')
+      // The chips and the question lost nothing to it: in a narrower window they are back when the filters close.
+      if (await filtersOpen(page) && width < FILTERS_BESIDE) {
+        await closeFilters(page)
+        await settled(page)
+      }
       const seen = await look(page, true)
       expect(seen.tried).toBe(2 * MANY.chips + MANY.notes + 2)
       expect(seen.missed, 'clicks that would miss once each is scrolled to').toEqual([])
     })
 
     if (width >= 850)
-      test('nothing moves when the first chip appears: not the question, not the first link under it, not the cards', async ({ page }) => {
+      test('when the first chip appears the doors stay where they are, and the question and the cards go down by the row of chips and no further', async ({ page }) => {
         await firstVisit(page)
         const link = page.locator(FIRST_LINK)
         const before = {
           question: await banner(page).boundingBox(), link: await link.boundingBox(), card: (await tiles(page).first().boundingBox()).y,
+          row: await page.locator(ROW).boundingBox(),
         }
         await searchBox(page).fill(WITH_CARDS)
         await expect(chips(page)).toHaveCount(2)
         await expect(tiles(page)).toHaveCount(18)
         await settled(page)
-        expect(await banner(page).boundingBox(), 'the question, with the row beside it').toEqual(before.question)
-        expect(await link.boundingBox(), 'the first link, under the question').toEqual(before.link)
-        expect((await tiles(page).first().boundingBox()).y, 'where the first card starts').toBe(before.card)
-        // The row starts where the panel does, as it does for a visitor who has answered.
-        const panel = await page.locator('mat-expansion-panel').boundingBox()
-        const row = await page.locator('app-understood .understood').boundingBox()
-        expect(row.x, 'the left edge of the row').toBe(panel.x)
-        expect(row.y, 'the top of the row').toBe(panel.y + panel.height)
+        const question = await banner(page).boundingBox()
+        const row = await page.locator(ROW).boundingBox()
+        expect(await link.boundingBox(), 'the first door, in the band').toEqual(before.link)
+        // The row of chips is in the flow above the question: what it grew by is what the question and the cards went down by.
+        const grown = row.height - before.row.height
+        expect(grown, 'the row of chips took room').toBeGreaterThan(0)
+        expect(question.y - before.question.y, 'how far the question went down').toBeCloseTo(grown, 1)
+        expect([question.x, question.width, question.height], 'the question, from side to side').toEqual([before.question.x, before.question.width, before.question.height])
+        expect((await tiles(page).first().boundingBox()).y - before.card, 'how far the first card went down').toBeCloseTo(grown, 1)
+        // The row starts where the list's column does, right under the row with the count of cards.
+        const results = await page.locator('app-search section.results').boundingBox()
+        expect(row.x, 'the left edge of the row').toBe(results.x)
+        expect(row.y, 'the top of the row').toBe(results.y)
       })
   })
 }
