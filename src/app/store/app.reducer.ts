@@ -28,7 +28,7 @@ import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
 import { hasFanArtCard } from './fan-art'
 import { fanArtFilter } from './fan-art-filter'
-import { DEFAULT_ASSET_PACK } from './asset-packs'
+import { displayFor } from './asset-packs'
 import { CookiesService } from '../cookies.service'
 
 const SLICE_WINDOW = 18
@@ -183,7 +183,7 @@ export const initialState: AppState = {
     query: UNFILTERED_QUERY,
     expansion: UNFILTERED_QUERY.expansion,
     promoPack: UNFILTERED_QUERY.promoPack,
-    assetPack: cookies.getCookie('assetPack') || DEFAULT_ASSET_PACK,
+    assetPack: displayFor(cookies.getCookie('assetPack')),
     // English until the effect's `setLanguage` arrives, which is also what the translated card text does.
     language: 'en',
 }
