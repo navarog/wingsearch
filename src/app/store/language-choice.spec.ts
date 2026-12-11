@@ -1,4 +1,5 @@
-import { allByName, firstVisit, found, ofBrowser, partly, shownByItself, visitorOf, yours } from './language-choice'
+import type { PageKind } from '../count.service'
+import { allByName, firstVisit, found, hasLine, heldBack, ofBrowser, partly, shownByItself, visitorOf, yours } from './language-choice'
 import { LANGUAGES, Language } from './languages'
 
 // Which language a visitor is shown, and what the picker lists. The list here is made up: the site's
@@ -131,6 +132,61 @@ describe('the language a visitor is shown', () => {
             expect(line(['de'], 'en')).toBeNull()
             // A link in another language than the offered one.
             expect(line(['ar'], 'de')).toBeNull()
+        })
+    })
+
+    // The line and the picker stand in the list's form, so a page view that opens anywhere else has
+    // no way out of a language the site would show by itself.
+    describe('a page view that opens off the list', () => {
+        const PAGES: PageKind[] = ['list', 'card', 'rulings', 'birdle']
+        const OFF_THE_LIST = PAGES.filter(page => page !== 'list')
+        const held = (page: PageKind, browser: string[], more: { stored?: string | null, said?: boolean } = {}) =>
+            heldBack({ visitor: visitor(browser, more.stored ?? null), page, said: !!more.said })
+
+        it('has the line and the picker in reach on the list, and on no other kind of page', () => {
+            expect(PAGES.filter(hasLine)).toEqual(['list'])
+        })
+
+        it('holds back the language the site would show by itself, for a visitor who never chose', () => {
+            for (const page of OFF_THE_LIST) {
+                expect(held(page, ['de-DE', 'en'])).withContext(page).toBe('de')
+                expect(held(page, ['fi'])).withContext(page).toBe('fi')
+                // Polish is only listed, so German is the one the site would follow the browser to.
+                expect(held(page, ['pl', 'de'])).withContext(page).toBe('de')
+            }
+        })
+
+        it('holds nothing back on the list, where the line says so and offers English', () => {
+            expect(held('list', ['de-DE', 'en'])).toBeNull()
+            expect(held('list', ['fi'])).toBeNull()
+        })
+
+        it('holds nothing back from a visitor who keeps a choice, on any kind of page', () => {
+            for (const page of PAGES) {
+                expect(held(page, ['de'], { stored: 'de' })).withContext(`${page}, German kept`).toBeNull()
+                expect(held(page, ['de'], { stored: 'en' })).withContext(`${page}, English kept`).toBeNull()
+                expect(held(page, ['de'], { stored: 'uk' })).withContext(`${page}, Ukrainian kept`).toBeNull()
+            }
+        })
+
+        it('holds a language back while a kept choice may not be read: the cookie question has no answer', () => {
+            for (const page of OFF_THE_LIST)
+                expect(heldBack({ visitor: visitor(['de'], 'en', false), page, said: false })).withContext(page).toBe('de')
+        })
+
+        it('holds nothing back where the address names a language, on any kind of page', () => {
+            for (const page of PAGES)
+                expect(held(page, ['de'], { said: true })).withContext(page).toBeNull()
+        })
+
+        it('has nothing to hold back where the site would show English anyway', () => {
+            for (const page of PAGES) {
+                // English first, a language that is offered, one that is only listed, none of the site's.
+                expect(held(page, ['en-US', 'de'])).withContext(`${page}, English first`).toBeNull()
+                expect(held(page, ['ar-EG', 'en'])).withContext(`${page}, offered`).toBeNull()
+                expect(held(page, ['pl'])).withContext(`${page}, listed`).toBeNull()
+                expect(held(page, ['xx'])).withContext(`${page}, unknown`).toBeNull()
+            }
         })
     })
 

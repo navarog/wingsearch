@@ -4456,9 +4456,6 @@
     "Rulings on the page of {card}": {
       "Translated": null
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": null
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": null
     },
@@ -5021,6 +5018,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     },
     "Public domain: {artist} died in {died}, more than 70 years ago, and the plate was published in {year}, before 1929": {

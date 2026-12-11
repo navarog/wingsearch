@@ -1,5 +1,5 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, openFilters, ANALYTICS } from './fixtures'
+import { test, expect, searchBox, tiles, ANALYTICS } from './fixtures'
 import { MADE_UP_1955_CREDIT, flatPicture } from './made-up-plate.mjs'
 import {
   ATTRIBUTION_CREDIT, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, OWN_WORK_CREDIT, SPEAKS_AS_HOLDER_CREDIT, WAIVED_CREDIT,
@@ -646,8 +646,8 @@ for (const [width, height] of [[1200, 800], [1424, 900]]) {
 }
 
 // The licence's link is a control the pack adds, so it is tried on a first visit too: the question
-// about counting the visit is still unanswered, and the plates are chosen the way a visitor
-// chooses them, since nothing is stored before the question is answered.
+// about counting the visit is still unanswered, and the visitor, who has chosen nothing, is shown
+// the plates.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`on a first visit, with the cookie question unanswered, the licence's link takes its own press in both places, ${width}px wide`,
     async ({ page, isMobile }) => {
@@ -657,14 +657,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(tiles(page)).toHaveCount(18)
       await expect(question(page)).toBeVisible()
 
-      // The search text `images` shows the "Bird display" select; the pack's note opens when the plates are chosen.
-      await searchBox(page).fill('images')
-      await openFilters(page)
-      await page.locator('.assetPack-select mat-select').click()
-      await page.getByRole('option', { name: PLATES_NAME, exact: true }).click()
-      const note = page.getByRole('dialog').filter({ hasText: 'You just selected a hidden asset pack!' })
-      await note.getByRole('button', { name: 'Close' }).click()
-      await expect(note).toHaveCount(0)
+      // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
+      await expect(page.getByRole('dialog')).toHaveCount(0)
 
       await searchBox(page).fill(AVOCET.scientific)
       await expect(tiles(page)).toHaveCount(1)
@@ -726,7 +720,10 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 // under such a licence is never shown without its credit, so the line that names the licence and
 // whom it asks to be named is on that page for every visitor as well.
 test('with the silhouettes chosen, the page of a bird whose plate is under a licence shows the plate with the licence\'s line, and its card stays the silhouette',
-  async ({ page, context }) => {
+  async ({ page, context, baseURL }) => {
+    const { hostname } = new URL(baseURL)
+    await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'silhouette' })
+      .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
     const seen = { plates: [] as string[], credits: [] as string[] }
     context.on('request', request => {
       if (PLATE.test(request.url())) seen.plates.push(request.url())
