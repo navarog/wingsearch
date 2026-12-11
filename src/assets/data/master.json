@@ -18174,7 +18174,7 @@
     "Wildlife Gardener":null,
     "id":286,
     "Native name":null,
-    "Note":"Do not discard any seed tokens; they must be distributed to other players.",
+    "Note":"You must gain all seeds available from the birdfeeder. Do not discard any seed tokens; they must be distributed to other players.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -29315,7 +29315,7 @@
     "Wildlife Gardener":null,
     "id":298,
     "Native name":null,
-    "Note":"You first draw 1 bonus card, then decide how many additional cards you want to draw and discard the corresponding amount of food. This is a one-time decision.",
+    "Note":"You first draw 1 bonus card, then decide how many additional cards you want to draw and discard the corresponding amount of food. This is a one-time decision. Among all the bonus cards drawn using this bird\u2019s power, you keep only 1.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -48092,7 +48092,7 @@
     "Wildlife Gardener":null,
     "id":342,
     "Native name":null,
-    "Note":"You must pay the food cost of the cassowary, but not the egg cost. You may play the cassowary in an empty space, but then you must pay its egg cost and you do not lay eggs or gain fruit.",
+    "Note":"You must pay the food cost of the cassowary, but not the egg cost. The discarded bird\u2019s eggs, cached food, and tucked cards are all discarded with it. You may play the cassowary in an empty space, but then you must pay its egg cost and you do not lay eggs or gain fruit.",
     "CardType":"Bird",
     "rulings":[
       {

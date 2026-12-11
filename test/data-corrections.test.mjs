@@ -450,6 +450,24 @@ test('four appendix entries are without their slips of typing, as the printed ap
   noEntrySays('If no with', 'is the slip the entries of Common Little Bittern and Squacco Heron had until December 2026')
 })
 
+// Three entries of the Oceania expansion had the print's words and lacked one sentence of the
+// printed passage, each a bird with a passage of its own.
+// - Emu (p. 5): the passage begins "You must gain all seeds available from the birdfeeder."
+// - Kea (p. 10): the passage ends "Among all the bonus cards drawn using this bird’s power, you
+//   keep only 1."
+// - Southern Cassowary (p. 10): after the sentence about the egg cost the passage says "The
+//   discarded bird’s eggs, cached food, and tucked cards are all discarded with it."
+test('the appendix entries of Emu, Kea and Southern Cassowary have the sentence of the printed appendix that they lacked', () => {
+  assert.equal(entryOf('Emu'),
+    'You must gain all seeds available from the birdfeeder. Do not discard any seed tokens; they must be distributed to other players.')
+  assert.ok(entryOf('Kea').endsWith(
+    ' This is a one-time decision. Among all the bonus cards drawn using this bird’s power, you keep only 1.'),
+  'Kea\'s entry does not end with the sentence about keeping only 1 of the bonus cards drawn')
+  assert.ok(entryOf('Southern Cassowary').includes(
+    ' but not the egg cost. The discarded bird’s eggs, cached food, and tucked cards are all discarded with it. You may play the cassowary in an empty space,'),
+  'Southern Cassowary\'s entry does not say, after the egg cost, what becomes of the discarded bird\'s eggs, cached food and tucked cards')
+})
+
 test('no English card text has a raw line break (the app needs <br>)', () => {
   const bad = []
   for (const [file, cards] of [['bonus.json', bonuses], ['master.json', birds], ['hummingbirds.json', hummingbirds]]) {
