@@ -1,0 +1,1014 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dark streaks cross its chest in a band, like a necklace. For that band it sometimes goes by the name “necklaced warbler”.",
+   "key_sha256": "c1f7e02618f4885c9d37931195e01d024e7a47f22e33c9eed982d72ebcd82d8c",
+   "note": "The line keeps the hedge: \"sometimes called the […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look nearly the same. His necklace is darker and stands out more, and his tail is longer.",
+   "key_sha256": "f4d73fe591a126407a38616cb48d159fa4a0cb4ccde140cc90c76a036781d72f",
+   "note": "\"minimal sexual dimorphism\" fairly gives \"nearly the same\", and the male's \"necklace […]\" carries the rest.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It wears “spectacles” too: white rings round the eyes, the most striking mark on its face.",
+   "key_sha256": "507e37e431ce8e431ec5d2bbbbcf9d5cf067903294c89869ec054135e726459b",
+   "note": "\"the most striking […]'\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12–15 cm",
+   "key_sha256": "f0e51b21a903a0ce81288322973e70a8954434fb50c16cd9e570d23e8178e056",
+   "note": "\"Adults are 12 […]\": the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 17–22 cm",
+   "key_sha256": "bb9976b9a0ffe0b723016f83646906910617d9b3699f40007f482b378f28364c",
+   "note": "\"have a wingspan […]\": the figure is the wingspan, which matches \"Wings spread\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 9–13 g",
+   "key_sha256": "705b2558cab162583a5ed322c18eeec7171403308a2ead198976c32e45ab77c0",
+   "note": "\"weigh 9–13 g\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chest, throat and belly are yellow, the back dark grey. The tail is white underneath; it has no bars on the wings and no spots on the tail.",
+   "key_sha256": "b506a8d920290efb3350026bcf7bc688d80eb0f88666bfe1a43c3b8b4231d7e0",
+   "note": "\"chest, throat, and belly ... are yellow, and […]\" and \"no wingbars or […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are coloured much like adults, only duller, with fainter marks on the face.",
+   "key_sha256": "6670ce2f2559f6c2234799db0648597202fa88ffd9378257b214711afd0567f8",
+   "note": "\"Immature specimens have […].\"",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Summer and winter alike, it lives in moist thickets.",
+   "key_sha256": "8664e3ac57855958d5f54c1157d28125564d932fd5100c923f6e48896186e005",
+   "note": "\"In both summer […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Aspen forests are what it frequents in the north-west of the range. In the middle it is found in swamps and wetlands with forest. Southward it lives in mountain thickets of rhododendron.",
+   "key_sha256": "5242278b14eb89acdad9d0b0d40e87cbfe9eb3dd96ebc6652c952fa20d59fcce",
+   "note": "The three parts of the range match: \"northwestern parts ... aspen forests; center ... forested wetlands and swamps; south ... montane rhododendron thickets.\" \"Southward\" plainly renders \"in the south\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New England it was found to be a “disturbance specialist”: it moves into patches of forest that are recovering after wind throw or the removal of timber.",
+   "key_sha256": "218f358d138faef1cc2e5e9e5b900dc2d6041d024f49fc86ab52cccc5cd7b385",
+   "note": "The line matches \"found to be […]\" in New England.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is insects, among them moths, flies, mosquitoes, beetles and smooth caterpillars.",
+   "key_sha256": "a5e501c88b827612ec72f8f5535380f286dc741d74c8e88de7a597798b131586",
+   "note": "\"eats insects for […]\" carries \"most of what it eats is insects\" and the listed kinds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiders, snails and worms come on top, and fruit too, at least in some seasons.",
+   "key_sha256": "2c0fc24d1982d4074c796171ef47ef8c338a46d479768bdfea784519d9698514",
+   "note": "\"supplemented by spiders […]\" carries the line, and its hedge \"at least seasonally\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flushes insects out of the leaves and catches them in flight, more often than other warblers do. It also searches among fallen leaves on the ground.",
+   "key_sha256": "5359d10fd32c71725fd6c8e3c882025a7e36e768024cddb93e4593e3d7018244",
+   "note": "\"flushing insects from […]\" carries the line, with the comparison kept as broad as the source's.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "674414696e24aa4e0f27fe63b481cf99c9982195c9ece888fa1ade06d9a48a76",
+   "note": "\"The female lays […]\" gives 4–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 12 days",
+   "key_sha256": "27565d02462d9db43edc3ad089a133f2add2dc293830918a96d7e27b8c15ad7e",
+   "note": "\"incubates for about […]\" gives about 12 days, with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest in dense cover, on the ground or very near it. Moss often covers a nest.",
+   "key_sha256": "8624ea21b7126effb0cd754fc81d4035f6c4568fe2aa91290d910deacc74d500",
+   "note": "\"Females build the […]\" and \"Moss covering is frequent\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest in the grass or weeds of wet woods.",
+   "key_sha256": "2352fbed1bd59d3ab50384f6f482aa3cf0edefd0d4d56f3e0dc4fd96863307c3",
+   "note": "Coues, Key to North American Birds, 1903, is a book of that year and says \"Nest on the ground or very close to it in the grass or weeds of wet woods\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs: white, dotted and blotched with reddish-brown and other shades.",
+   "key_sha256": "f8f51b7640c9bd88d115bd8181831d2e5d37eb64679b6f7550a36b5b6793f739",
+   "note": "The 1903 Coues book says the eggs are \"white, dotted and blotched with reddish-brown and other shades\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds that have left the nest go on needing their parents: two to three weeks more.",
+   "key_sha256": "36e2a4b08119b18be10cf30ac41dfaf3f8b5cec7094fb5e6cd48abcea7ac8168",
+   "note": "\"dependent on their […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are low “chup” sounds.",
+   "key_sha256": "75cf5d24f0e9a78e47904df2e06e2b9d78b4be6a3d0e7bd0ec18ae9ca64834e5",
+   "note": "The grounds say \"Their calls are […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "song2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of 2013 showed two ways of singing in males: slow, regular, set songs, mostly by day; and fast, uneven, varied songs with chirps between them, at dawn and near another male.",
+   "key_sha256": "2d61e8daa126b4f156d05b8c6953aae5b9707a4f19199a56aaf7710f99defa50",
+   "note": "The grounds carry each part: Mode I is \"used mostly during […]\" with \"stereotyped songs sung […]\". Mode II is \"used at dawn… when near another male\" with \"variable songs, sung […]\". Leaving out \"after pairing\" is only an omission.",
+   "rests_on": [
+    "wp:Song/p2/s1",
+    "wp:Song/p2/s2",
+    "wp:Song/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair keeps together for at least one season. From pairs seen on migration it was concluded that they stay together for good, but male and female winter at different heights, which speaks against it.",
+   "key_sha256": "85cad808fcae342a8c4de0425f77f0b9f0be717b50f86815b6e1166472bd841c",
+   "note": "\"At least seasonally monogamous\", the \"sightings of pairs […]\" that led to \"permanently monogamous\", and the conclusion \"contradicted by the […]\" carry the line. \"Heights\" is a plain word for elevations, and dropping Panama is an omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book has it breeding “northward to the limit of trees”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "d9bce53c9d3ba523318cf4abbde8d25838e9f827695256053ce75be7a47a1b39",
+   "note": "The book (Coues, 1903) does say \"breeding… northward to the limit of trees\", and the quotation is exact. The ruling of 7 Dec 2026 that fills Canada and the main part of the United States for \"Eastern N. Am.\" is not among the grounds, so I take it as the item gives it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For “Eastern N. Am.” the map fills Canada whole, and the United States but for Alaska and Hawaii.",
+   "key_sha256": "bf1dd3fa770bb529ade077276d4ec21d9d45e9c274e6646874cc3d89326e5f42",
+   "note": "The legend gives \"Breeds: Canada, United States (main part)\". Nothing in the grounds defines \"main part\" as all but Alaska and Hawaii. The line also leaves out that the fill is for breeding.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "share-can",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Canada: 82%",
+   "key_sha256": "d1666d21a89b0cef5bd5e1d9d6a959fde5f9a90a5f4f2d99e410defb8f4aeb0f",
+   "note": "The sentence gives 82% only \"during the breeding […] name \"In Canada\" drops that time, so it can be read as the share all year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "share-us",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the United States: 18%",
+   "key_sha256": "206b5f212fe87b34d221d075f2987d56a04e0248047e0a3dc143eeb7f7fd752a",
+   "note": "The sentence gives 18% only \"during the breeding […] name \"In the United States\" drops that time, so it can be read as the share all year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Summer is spent in Canada and the north-east of the United States, winter in the north of South America.",
+   "key_sha256": "e108ccc98f0ed970aeca88a0f1c54822eddc7480adfd4ebd8e17de8ed8aa87e6",
+   "note": "The grounds say \"summers in Canada […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The summer range in Canada runs from Yukon’s south-east to Nova Scotia. High in the Appalachians the bird nests down to Georgia.",
+   "key_sha256": "cc22b122810b9592c65bd53b9b902e92b6adf2fbaa072d08ec7546784ce7405d",
+   "note": "The grounds say \"from southeastern Yukon […]\" and \"nests in the […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The winter range begins in Guyana and bends round the north and west of the Andes’ crest to the north-west of Bolivia.",
+   "key_sha256": "3265971396237f2517d2102d4c6c46b4ded05d5cb4313a84bdcea60544685bf5",
+   "note": "The grounds say \"from Guyana to […]\", which the line restates faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It travels by night, by way of the Texas coast and southern Mexico, and reaches its winter grounds between late September and early October.",
+   "key_sha256": "4dd65e6efe50edc5462d0907ed475d24bd2056d7a4c56e14aeb63ef8638a8c96",
+   "note": "\"fly at night […]\" and \"arrive at the […]\" carry the line. Leaving out \"generally south and west\" is only an omission.",
+   "rests_on": [
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "in Canada, the committee for endangered wildlife has assessed it as “threatened”.",
+   "key_sha256": "7a90d41f09c7b1da66c38e1b184cd04af1bb242898a5646042e95792086b3f96",
+   "note": "\"assessed as 'threatened […]\" matches the line.",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "decline",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Numbers lost each year: 3.2%",
+   "key_sha256": "1fb85df1ad1d6b085c80eba97fafda74194a05bf14eacb60b9a3967bc5fd338c",
+   "note": "\"a population decline […]\" is the same figure, unit and span. The page drops that it comes from Breeding Bird Survey data across the breeding range, but the name does not claim more.",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest one known, at least: 8 years",
+   "key_sha256": "210032cee81bbd96632810987c46c4d26b3b716df606fc5d184aa3bc32e3fc9b",
+   "note": "\"The oldest known specimen ... at least 8 […]\" keeps both the figure and the hedge \"at least\".",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimates differ: Partners in Flight puts the world’s Canada Warblers at 4 million, the American Bird Conservancy at 1.5 million.",
+   "key_sha256": "015a6eb9d37aca9c23642f24b625b1d48cf7eab917e6138423572c59777b86ee",
+   "note": "\"Partners in Flight […] ... 1.5 million\" matches, and \"Estimates differ\" keeps the hedge.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its threats: forests broken into pieces, deer that browse the undergrowth too hard, acid rain, and the spreading woolly adelgid, which kills fir and hemlock trees.",
+   "key_sha256": "70c81eaa8fa1eae68d2b6a30aee32e24cedc03f778954f7161b146adfddcb1cb",
+   "note": "\"forest fragmentation; over […])\" is restated plainly, and \"Among its threats\" adds nothing.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has federal protection in the United States and in Canada.",
+   "key_sha256": "5479d8418a7b8dd5538071ecafa116c60860571d86f1fdaa70bd18d61a47a447",
+   "note": "\"protected at the […]\" matches the line.",
+   "rests_on": [
+    "wp:Status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the last birds to reach its breeding grounds and among the first to go again. It may stay only two months.",
+   "key_sha256": "68b4a96726edaeecb25e9e653a631bf4356850adc828bd33e9262460bbef41b1",
+   "note": "\"one of the […]\" and \"They may spend […]\" carry the line, and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2000 a female was watched singing in Virginia; or else it was a year-old male that had failed to moult, which nobody had ever observed.",
+   "key_sha256": "2a70809f7415fe7026f707148cb81cccba20d503b877dda55cb7406c936962e3",
+   "note": "\"In 2000, a female ... (or a post […]\" carries the line, and the alternative keeps the source's hedge.",
+   "rests_on": [
+    "wp:Song/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John James Audubon pictured it in his Birds of America, on Plate 73, under the name “Bonaparte’s Flycatching-Warbler”.",
+   "key_sha256": "2afbf61f8b556358f85f9594f1387904ca7c5bb21cf4e2d47dd42d2c6fafb10e",
+   "note": "\"illustrates the Canada […]'\" matches the line.",
+   "rests_on": [
+    "wp:In_art/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female on the plate perches on a magnolia branch which Joseph Mason painted.",
+   "key_sha256": "bc7fff7903757cd9ed6d78df8a2b1b1ef2ba9ceece6a9f492f03cfc46c3065b3",
+   "note": "The grounds say \"The single female ... is shown perched […]\" in Audubon's Plate 73.",
+   "rests_on": [
+    "wp:In_art/p1/s2",
+    "wp:In_art/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The French zoologist Brisson described the bird in 1760; the specimen he worked from had been collected in Canada.",
+   "key_sha256": "e30b5174aef4c9f0bddd5f0b74e6ce2ca9f5ac33137676a6f667d86775d20bf9",
+   "note": "The grounds say \"In 1760 the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1766 Carl Linnaeus took it into his own book, with the scientific name Muscicapa canadensis.",
+   "key_sha256": "4751f57b45dd062759e51551f93207192e30aa34cc5d2ffdab1dbf3a1d5a9fc3",
+   "note": "The grounds say that in 1766 Linnaeus, updating his Systema Naturae, added the Canada warbler and \"coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Canadian Fly-catching Warbler, and Bonaparte’s Sylvan Flycatcher too; canadensis, it notes, is Latin for “of Canada”.",
+   "key_sha256": "05a9bf130e1d9b952e439724ce7e79c2d5dbb96f1554ed0e644c46eb1bf12320",
+   "note": "Coues 1903 gives \"(Lat., of Canada ...) Canadian Fly-catching Warbler. Bonaparte’s Sylvan Flycatcher.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "844e160a213b3f6b42232792cbef1be653286a9ab1be51516fbd8a1dc30dc03d",
+   "note": "The reader saw the picture as a beetle that \"looks like an Egyptian scarab\" and judged it a \"stand-in\" for “beetles”, which the diet sentence names.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeding in the Alleghanies from as far S. at least as the mountains of western N. Carolina”, and the map does not draw it: a range of mountains and a southern limit (“from as far S. … as”); N. Carolina lies inside the United States, already filled as “Breeds”.",
+   "key_sha256": "c1f45dc1ae6991f79e906359c6be5fd82d6680c28e221b36a841ab3d487749aa",
+   "note": "The book's words are a mountain range with a southern limit (\"from as far S. at least as\"). The map line in note-5's grounds shows \"Breeds: ... United States (main part)\" already filled.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Middle States occasionally, from New England regularly, northward to the limit of trees”, and the map does not draw it: two districts for which the map’s set has no area, and a northern limit.",
+   "key_sha256": "a4a8e2095982ff038f369b59342a14a5fa3b5bb3186e2c4950274c512e77751a",
+   "note": "\"Middle States\" and \"New England\" are districts within the US, not lands of the map. \"northward to the limit of trees\" is a northern limit. The map's set itself is not given among these grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in winter S. to Central and S Am.”, and the map does not draw it: a limit (“S. to”): the book says how far south the bird goes in winter, not that it fills those lands.",
+   "key_sha256": "92bffbd09364968604ef3cccce6107188d747e8fd7197021d6a4448342c2abbe",
+   "note": "The words are \"in winter S. to Central and S Am.\", a southward limit rather than a statement that the bird fills those lands.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "South America is filled whole for a sentence of Wikipedia’s that names only its north; the other fills are a 1903 book’s. Central America, the book’s other winter end, is not filled; nor is Mexico, which the birds cross.",
+   "key_sha256": "c79bfdfeebaa6a8c2408acacda0dc60f5e5486f281013677df695448208581cc",
+   "note": "South America is filled whole for \"winters in northern […]\", and Central America and Mexico are unfilled; the birds' route \"to southern Mexico\" supports \"cross\". But the grounds do not show that the Canada and US \"Breeds\" fills rest on the book's \"Eastern N. Am.\" rather than on Wikipedia's \"summers in Canada […]\".",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shares of all the birds in the breeding season.",
+   "key_sha256": "13af2e3fd3a67786afaccb608abc25b0aa030ee39c3e2108bd650ed08d35d057",
+   "note": "The grounds say \"During the breeding […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: the book has it breeding “northward to the limit of trees”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7ff0d4ad574c7de9b75222aa2a737b2d92042b1db33f28a9058f6a590650a199",
+   "note": "The book has the bird 'breeding … from New England regularly, northward to the limit of trees', so it does nest there. The ruling of 7 Dec 2026 makes 'Eastern N. Am.' fill Canada whole; the book means only a part of Canada, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: the book has it breeding “northward to the limit of trees”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d5b399cbfefcd56c57a98ca52834f8b69bbc0df1bfbebcaa862de1261b13cb35",
+   "note": "The book has it 'breeding in the Alleghanies … western N. Carolina … from the Middle States occasionally, from New England regularly', which carries 'Breeds'. Under the ruling for 'Eastern N. Am.' the main part of the United States is filled whole, though the book means only its east.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5f64d61afa3f0cb4a53f600ed134629e986064b1537e4cb48fb88c58221fb670",
+   "note": "The sentence says it 'winters in northern […]', so 'Winters' is right. The sentence names only the north of the land, and the page's part-fills-whole clause covers that.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2989be7ae3036222de5600d920392fa22ac8e0c50b80355277121cca7d0a1981",
+   "note": "The sentence says only that 'The IUCN … ranks the Canada […]'. It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The necklace",
+   "key_sha256": "253f7e8ae9b08a80d347ecaf699b10d88e9e916a71983cc0dcc9ca1f8ce367da",
+   "note": "The part opens with the band of streaks 'like a necklace' and the name 'necklaced warbler', and it goes on to the male's 'necklace'. The title claims nothing beyond these, though the part also speaks of the spectacles.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1f1c68e080d246598b1a59cb74046b5f39b7f2b40e98a708dd1479bd24e8769e",
+   "note": "The ruler shows 12–15 cm, and the source has 'Adults are 12 […]'. That is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "4c6bc9871e5111dba5137b1b801fca85e0d17a80b054ac39ec9c81ab98a5ca7e",
+   "note": "The ruler shows 17–22 cm, and the source has 'have a wingspan […]'. 'Its wings, spread' names the wingspan rightly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "48880335f896bf902d837d3359ed268a49f18075d923c00ff27cf4077dbc4396",
+   "note": "Under this title stand the length, wingspan, weight and colours, each from its sentence ('chest, throat, and belly … yellow', 'Immature specimens … duller'). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "3f536b9e56d6e5df635d10fc12de008c0d773298a672ff6cf13518f40d5462f6",
+   "note": "The quotation comes from 'Elliott Coues, Key to North American Birds, vol. 1, 1903', so the kind of source (a book) and the year 1903 are right. 'eggs 3–5' matches its words.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "bb1072afce75373bcb823ff62d359013c50a3ee005edb4bbdfe58ac036137cf4",
+   "note": "The sentence reads \"The of this […]\", with the word for what is described missing. The grounds therefore do not show that it is the song rather than, say, the call.",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and behaviour",
+   "key_sha256": "8784e5f838dfe4607c416ee6223ed15e879e3d10ed6040d7328cb7b91912884c",
+   "note": "Under the title stand the loud, variable vocalisation, the low \"chup\" calls, the 2013 study of male song modes and the monogamy statements. All are voice or behaviour.",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Song/p2/s1",
+    "wp:Song/p2/s2",
+    "wp:Song/p2/s3",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and age",
+   "key_sha256": "3c4fcf1c36231702c10c77e0af0ac624f6c979adbfcdaf7d8a92bd03010c716c",
+   "note": "Under the title stand the IUCN least concern status, the COSEWIC \"threatened\" assessment, the population decline and estimates, threats and federal protection. \"Oldest known specimen... at least 8 […]\" carries \"age\".",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p2/s3",
+    "wp:Status/p2/s2",
+    "wp:Breeding/p5/s1",
+    "wp:Status/p1/s1",
+    "wp:Status/p2/s1",
+    "wp:Status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In New England it was found to be a “disturbance specialist”: it moves into patches of forest recovering after wind throw or the removal of timber.",
+   "key_sha256": "426867866f73efa8253b38fecde8c5f5166ca7d5f47763d28d779a2d92220bbf",
+   "note": "The line follows the sentence closely: \"In New England ... 'disturbance specialists' moving […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "false",
+   "line": "For “Eastern N. Am.” the map fills Canada and the main part of the United States, each whole, as “Breeds”.",
+   "key_sha256": "a76096712575bea6dc760f5e3d40f302b311c832ef3bcfc3b81d2debbc282c25",
+   "note": "\"Eastern N. Am.\" names neither Canada nor the United States, and the book's breeding words (\"in the Alleghanies ... from New England regularly, northward to the limit of trees\") are not a statement that the bird nests in either land as a whole. So these words do not carry a whole-area \"Breeds\" fill of Canada and the […].",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "share-can",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Canada, breeding season: 82%",
+   "key_sha256": "ee01ad4da30b456f1da8393c6d17595eb70a0dadfeaff3e1a71014bab57fe99d",
+   "note": "The sentence says \"During the breeding […]\"; the number, the unit and the season match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "share-us",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "United States, breeding season: 18%",
+   "key_sha256": "7385a670da0fc5b83de9e6f55e93eebd09f0cb7e366f01b619905b10c43c2dcc",
+   "note": "The sentence says \"... and 18% in […] number and the season match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The “Breeds” fills rest on a 1903 book’s “Eastern N. Am.”; South America is filled whole for a sentence of Wikipedia’s that names only its north. Central America, the book’s other winter end, is not filled; nor is Mexico, which the birds cross.",
+   "key_sha256": "dd586447ece7c0c91a3926f3a19d518a66698f0175ed096f5cda80f5e697546f",
+   "note": "The book is dated 1903 and its words are \"Eastern N. Am.\"; Wikipedia says \"winters in northern […]\" while the map fills South America. The book's winter range runs \"S. to Central and S Am.\", the route goes \"to southern Mexico\", and the map's Winters fill is South America only.",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Shares of the whole population.",
+   "key_sha256": "d23a952cb57d3175968de7258bc43aae5cdc7ae51f9c271cf40e3aa6a7c4dfe1",
+   "note": "The grounds say \"82% of the population ... in Canada and […]\". These are shares of the population, and they sum to the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Its voice, in Wikipedia’s words",
+   "key_sha256": "1fb785fa3cc119451ce0c30530db0435ce237fba48867109809359a254bc3486",
+   "note": "The sentence reads \"The of this […]\", so the word naming what is described is missing. It is unclear whether the grounds speak of its voice in general or only of its song.",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book says “Eastern N. Am.”. The map fills more than those words cover: Canada and the main part of the United States, each whole, as “Breeds”.",
+   "key_sha256": "f5011b5eb3b6cf79c09fc79f0dbba5885604ad8134db7bee830ce1854baafe47",
+   "note": "The book's words are \"Eastern N. Am.\", and its breeding range runs from the Alleghanies and New England \"northward to the limit of trees\". The map fills Canada and the main part of the United States whole as \"Breeds\", which is more than those words cover, so the line's disclosure fits the legend and map grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "A sound of this bird, in Wikipedia’s words",
+   "key_sha256": "46eec54ff9803218cd3a7a18de97e22d9d0e08ab51288471dc1eee887b83ac16",
+   "note": "The sentence lacks its noun (\"The of this […]\"), but \"loud\" and the syllables show it describes a vocal sound. The plainer word \"sound\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardellina canadensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Voice and behaviour",
+   "key_sha256": "97b76d6fd1122768d98a8c0d89e34e7eedb2855190ed43539734c7c7fb6d1c5c",
+   "note": "The calls (\"low chup's\") and the two song modes are voice. The pair bond (\"at least seasonally monogamous\", pairs seen on migration) is behaviour. The title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Song/p1/s2",
+    "wp:Song/p2/s1",
+    "wp:Song/p2/s2",
+    "wp:Song/p2/s3",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  }
+ ]
+}

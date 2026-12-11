@@ -1,0 +1,26 @@
+{
+ "bird": "Heliomaster squamosus",
+ "files": {
+  "sections/wikipedia/Stripe-breasted_starthroat.html": {
+   "url": "https://en.wikipedia.org/wiki/Stripe-breasted_starthroat",
+   "fetched": "2026-12-07T20:27:36Z",
+   "bytes": 123700,
+   "sha256": "d7e2dd03b7543514c7fce43b579bd7b27e5299a2bc7db29ed1475a038e6abb51",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q839013.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q839013.json",
+   "fetched": "2026-12-05T05:40:47Z",
+   "bytes": 116659,
+   "sha256": "1ca6bdf6839b555e8497690b0aaede2a430e3f94d856c092faab5c4fdda20b4c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q839013.html": {
+   "url": "https://www.wikidata.org/wiki/Q839013",
+   "fetched": "2026-12-07T20:27:41Z",
+   "bytes": 420720,
+   "sha256": "5daa233964c4b4b5dd90bfae203afaf2e80ea5a9dd97233537b5f8902def1cbf",
+   "licence": "CC0 1.0"
+  }
+ }
+}

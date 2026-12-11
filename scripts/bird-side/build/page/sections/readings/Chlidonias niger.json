@@ -1,0 +1,1107 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chlidonias niger",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of this small tern’s feathers are dark, as its name says. It is generally found on inland water or close to it.",
+   "key_sha256": "0f74ea259fe4774872e9361d1424fe051c35ed515baaa355eb8ec46b7aa937d5",
+   "note": "The grounds say \"predominantly dark plumage\" and \"As its name suggests\", and \"generally found in […]\"; the line keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The terns called “white” dive for fish. This tern does not: it finds its food in flight, picking things up at the water’s surface or near it, or snatching insects out of the air.",
+   "key_sha256": "da3d791d55088ad60ff673a0196ba84303aab644933d1058175cb26acb54a25b",
+   "note": "\"Unlike the 'white […]\" carries every part of the line; leaving out \"Sterna\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places are freshwater marshes.",
+   "key_sha256": "6808c10e5022f98de1614b230f4f3be0a44ce5bb2051195ded6e51ca098308cf",
+   "note": "\"Their breeding habitat […]\"; the line leaves out the places named, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book finds it in colonies on wet marshes or beside shallow pools, from about the third week of May.",
+   "key_sha256": "5e49d14844ae84d20fb4449988f907ee432270186aa9c549695a9296551eba91",
+   "note": "The book says \"this bird may be found in colonies on wet marshes or by shallow pools\"; the line's \"finds it\" loses the hedge \"may\". The year 1899 and the kind of source (a book) match the citation.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 25 cm",
+   "key_sha256": "0162cf7ee2b0ed9d3255ffb28c7b7f8d5c8f9b9844c2eecd1cee648e40a40c4a",
+   "note": "\"Adults are 25 […]\" gives the same number, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 61 cm",
+   "key_sha256": "87f94fceef96305f570be3b30c03cfedba7544715486cc68373aee45888b56b1",
+   "note": "\"with a wingspan […]\" is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 62 g",
+   "key_sha256": "40035eeec3ca9b8d74da061025a8ad643e86986b800e99d4eb75f264a62710e5",
+   "note": "\"weigh 62 g\" gives the same number and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Head, neck and belly are black and the back is dark grey, with white on the forewing. The tail, a light brownish grey, is “square”.",
+   "key_sha256": "9adb66c0d35524c7ba9941b432be4584b76b15e551d775b3d97e0dc25f98328e",
+   "note": "\"dark grey back […] ... and belly ... and a light […]\"; leaving out the hedge \"occasionally suffused with grey\" does not overstate the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its non-breeding plumage grey takes the place of most of the black, but not of the cap.",
+   "key_sha256": "8a7f5e0f70469158925d0231eba8121f3dd5f050e46ed7bf159e918ce15a13f4",
+   "note": "\"In non-breeding […].\"",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown bird in its breeding dress, the nearer one in its picture: head and neck dark lead-grey, nearly black on the crown and nape; back, wings and tail slate-grey; the tail slightly forked.",
+   "key_sha256": "0ff2b2367f994b0d1c2064dc8d50eed847454acc448e1ba4862715f624b4aa4c",
+   "note": "\"The adult in nuptial dress (figured in the foreground) has the head and neck dark lead-grey, nearly black on the crown and nape; back, wings and tail slate-grey (the last slightly forked)\" matches the line. Saunders 1899 is a book of that year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that the full dress comes only with the second spring, which is when the bird breeds.",
+   "key_sha256": "9bb577994676e41038220f25177b44441f1c311e98fe34a32a3bfa00fa4bca3a",
+   "note": "Book: \"The full dress is not acquired till the second spring, when breeding takes place\"; the line says the same.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main food is insects and fish, and it eats amphibians too.",
+   "key_sha256": "ea5671bee7509d5726df8b0bc16c763e277202d49fc80950c847aaa1534ef034",
+   "note": "\"They mainly eat […]\"; the line keeps \"mainly\" on insects and fish and adds amphibians, as the sentence does.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it feeds chiefly on insects of the water and takes many of them on the wing, dragonflies for one. The book calls it very partial to leeches as well, and says it will take small fish.",
+   "key_sha256": "7726f459a59880147b422869a306d6ee8825916fe3fd03f015fdbbe657c809f4",
+   "note": "\"feeds chiefly on aquatic insects, many of which—such as dragon-flies—it takes on the wing… very partial to leeches, and will take small fish\"; the line matches, and the 1899 book is named rightly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "704d8db89f7bfa05c1a76f4d1bfa6f198ec6c275754924f830754ce85dab01c8",
+   "note": "\"laying 2–4 eggs\": the span and unit match. The \"usually\" in the sentence belongs to the nest site, not to the clutch.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "A nest usually lies on material that floats in the marsh. If not, it is on the ground, right by the water.",
+   "key_sha256": "6cc2d6503f39060e7a424b7004a35a58aff25cbc32b24cabcaf514abdfcf98af",
+   "note": "The sentence says \"usually nest either […]\": \"usually\" covers both sites together. The line makes floating material the usual site and the ground the only other one, which the sentence does not say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes a nest of decayed plants, set on heaps of wrack that rise and fall with the water, or on the firmer hummocks of the bog.",
+   "key_sha256": "2f4cc52a18c905aa018c0106ecfdbe564e4a981125e0e35e86286df2fb1a247d",
+   "note": "\"making its nest of decayed plants on heaps of wrack which rise and fall with the water, or on the firmer hummocks of the bog\"; the line matches.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives the eggs an ochre or olive-green ground colour with bold blotches of dark brown, and their size as “1·45 by 1 in.”",
+   "key_sha256": "06f8d15343885aa794a49fe8791aed206f2d986e52a0b7952c45cedd560ec712",
+   "note": "\"ochreous or olive-green in ground-colour, boldly blotched with dark brown: measurements 1·45 by 1 in.\"; the line matches, leaving out \"3 in number\".",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the wing it looks slim. It beats its wings fully and with energy. Often it flies an erratic course while dropping to the surface to feed, which is the way of other terns too.",
+   "key_sha256": "042b77c313b9503c1d6e13e8f97d2509f0897c7f163fe825e1695d110f3b6f7b",
+   "note": "\"build appears slim\", \"wing-beats are […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have written its call as “kik”, a high-pitched sound.",
+   "key_sha256": "e9510ef3756206ad6ccb04caadf3bdf9360302ee9c91bc856148aa37b5cbbec4",
+   "note": "\"Its call has […] line keeps the hedge \"has been described\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the note as a shrill “crick, crick”.",
+   "key_sha256": "dd163385c2fc18de2e16da929f2ce6ebf97ffa52967e235ed6d31d357699506e",
+   "note": "\"The note is a shrill crick, crick\"; the line matches, and the 1899 book is named rightly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern Africa is filled whole for the book’s “North Africa”. Europe and Western Asia are filled whole for Wikipedia’s words, and so are Canada and the United States (main part), where the sentence means the greater part of Canada and the north of the United States; Alaska and Hawaii are not filled. The book’s lands in Europe, the rest of the Continent down to the Mediterranean and the England of former days, have no fills of their own: they lie in the filled Europe. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "0906a9c127167c8cd9f3731a868f8ce8c5e69d6baa92906f5d71cb222da41614",
+   "note": "The legend and map grounds fill Northern Africa for 'nests in the marshes of North Africa', Europe and Western Asia for 'breeds in Europe […] Canada and the United States (main part) for 'most of Canada […]'. The line says plainly that the sentence means only most of Canada and the north of the United States, and the 'Named in the book, not drawn' list matches its last sentence.",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Europe, in Western Asia and in North America, where its marshes lie across most of Canada and the north of the United States. For the winter it goes to coasts: Old World birds to Africa, North American birds to the north of South America, and some of those out on the open ocean.",
+   "key_sha256": "fe829a14e693a6c5d2260ec241c8284b03e3a3a83957c2c496f37b28b126fd2d",
+   "note": "The grounds carry each part: 'freshwater marshes across […]' and 'North American black […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the early 1800s black terns were plentiful in the Fens of eastern England, Cambridgeshire and Lincolnshire above all. Then its breeding grounds were drained on a large scale, which wiped out England’s birds by about 1840.",
+   "key_sha256": "f63a18f8c60479fd5310880ce44d316e03e9b2defc60345558ba0b37190c61c1",
+   "note": "The line matches 'abundant in the […]' and 'Extensive drainage of […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each try to settle England again has failed. The later half of the 1900s brought just a few breeding records there, and a single one in Ireland.",
+   "key_sha256": "377f35e5181655587c2dbf50accfe8093679aa92c5d98f7b8d1e0684eebf2e71",
+   "note": "The line matches 'Intermittent attempts ... to recolonise England […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it is not known to breed north of about latitude 60° in the Baltic, the Gulf of Finland or Russia, though it now and then wanders to the south of Norway. Over the rest of the Continent, the book goes on, it is abundant in places that suit it, down to the Mediterranean, and it nests in the marshes of North Africa too.",
+   "key_sha256": "6b9fd03417cce1781d23bf133e6aa01334f3a6c5a4b2f8153e628f7a77f1c782",
+   "note": "The line is a faithful paraphrase of Saunders 1899, p. 634. It keeps the hedges 'occasionally' and 'about lat. 60°', and 'abundant in suitable localities down to the Mediterranean'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Asia the book cannot trace it beyond Western Turkestan, and knows no sure record from India or China.",
+   "key_sha256": "3a45c9b1640ef931d192d7ded0fed4aef2f5e2eae96fd267e16e8e6938683694",
+   "note": "The line matches 'cannot be traced beyond Western Turkestan, and there is no authentic record from India or China' (Saunders 1899).",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America its numbers have gone down in recent times, because it has lost habitat.",
+   "key_sha256": "b398de594624f80819be79273cb91425eb598c0f6fae7fff9d0e803f6625c852",
+   "note": "The line matches 'The North American […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the birds covered by AEWA, an agreement to conserve the migratory waterbirds of Africa and Eurasia.",
+   "key_sha256": "f0e19f4a3db7905814f41c1b9592451461080be5f50ac4bbb4dba039c6240205",
+   "note": "The line matches 'one of the […]'.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells how England lost it: the bird came every spring to breed until drainage did away with most of the fens and morasses. Early in the 1800s its nests might have been found by hundreds on the alder-swamps; the last eggs on record were taken in Norfolk in 1858.",
+   "key_sha256": "c5167717bdb9a21deed86ac56b7c70be40c4d0e297c7e763e485323c9f71cc70",
+   "note": "The line rests on 'regular spring-visitor to England before drainage had done away with most of the fens and morasses', 'last eggs on record were taken as long ago as 1858' in Norfolk and 'early in this century ... by hundreds on the alder-swamps'. In an 1899 book, 'this century' is the 1800s.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the book’s own day it chiefly frequented “our eastern and southern coasts, rivers, and inland waters” in April and early May, and the young began to appear in August.",
+   "key_sha256": "99b887eb8d3808e66d226df87fff741b91145d263a8ccee7de1cd71d08da7bbe",
+   "note": "The line matches 'chiefly frequents our eastern and southern coasts, rivers, and inland waters in April and early May' and 'in August the young begin to make their appearance'. The book writes this in the present tense of its own day.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thomas Pennant, a naturalist from Wales, visited Lincolnshire in 1769. He wrote that the black terns came in “vast flocks” and all but deafened a person with their noise.",
+   "key_sha256": "cb98eaf3feb4c6e00e4bb2701e006610a06fb9b4435747727af5c13d0544153d",
+   "note": "Grounds: 'Welsh naturalist Thomas […]', 'vast flocks', 'almost deafen one […]'. 'All but deafened a person' renders 'almost deafen one' fairly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of a man who watched the black tern swoop down on field-crickets in the short moment when they showed at the mouths of their burrows.",
+   "key_sha256": "8fc113fa2d226cd005f6659b69fdf3c717c7aa730841cab87301f76f82a781e1",
+   "note": "Saunders 1899: 'Mr. F. S. Mitchell has watched it swooping down upon the field-crickets ... during their momentary appearance at the entrances of their burrows'. The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time, in certain light, it can look blue: hence “blue darr”, an old name for it in English.",
+   "key_sha256": "0888a48e0663540f5f030bc674ddff10044b3bb1f113d5d80d3eed6d44e577ea",
+   "note": "'In some lights […]\"'. The line keeps the hedge 'can' and the condition 'some lights'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758 and called it Sterna nigra.",
+   "key_sha256": "815b8c0dbc8f33bd5b1efb86796d2f564c110c03de609aa03510d1e3009a4a6f",
+   "note": "'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its species name, niger, is Latin for “shining black”.",
+   "key_sha256": "8010d972c14757aa175be228dd18eddbd6d7edc5d1ad04451cb892e59b3a0fd7",
+   "note": "'The species name […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chlidonias, the name of its genus, goes back to an Ancient Greek word that means “swallow-like”. One more English name of old was “carr swallow”, where carr means lake.",
+   "key_sha256": "6cff075c7f3d131b4769ed3a6be411cc96b7b0783fe7d0163131e3a0136480bb",
+   "note": "'genus name is […]\"' and 'another old English […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes “Car-Swallow” where it speaks of Lincolnshire, and says the bird was called the “Blue Darr”.",
+   "key_sha256": "0395848c82c34ee9f2c649f22503b4cb35b689d33c2441dbd4e7c7ec40e97b6b",
+   "note": "Saunders 1899 writes 'In Lincolnshire a pair or two of the \"Car-Swallow\"' and 'the \"Blue Darr,\" as the bird was called'. The book uses Blue Darr in its Norfolk passage, and the line does not place that name anywhere.",
+   "rests_on": [
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Black Tern” and gives the scientific name as “Hydrochelídon nigra”.",
+   "key_sha256": "91d7d6579af5be9653cd1887560aed5255dd7afb5a6f340bf4248b0977442b01",
+   "note": "'THE BLACK TERN. Hydrochelídon nigra (Linnæus).' Saunders 1899, p. 633.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book gives the tern that takes its place in America a name of its own, H. surinamensis: found from Canada in summer to Chile in winter, its adults deep black above and below.",
+   "key_sha256": "79d65fd444f82be4cb2f854ad283f99ac11b2f64b1ddfac58114f091cfa840df",
+   "note": "'In America, from Canada in summer to Chile in winter, its representative is H. surinamensis, the adults of which have the upper and under-parts deep black'. Saunders 1899, p. 634.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article has it as the North American race of the black tern. Whatever its plumage, it can be told apart from Europe’s form, and some people count it a separate species.",
+   "key_sha256": "60c8339b24519f62688c2c1bfadc3bd5540570d5cc5e45688262aaaf6a329ef6",
+   "note": "'The North American […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a frog for “amphibians”. Both words are Wikipedia’s.",
+   "key_sha256": "ea1a1721da866c28b58c0d69f731bb2ab84e0268b71f7775bbaf74c503deb8ea",
+   "note": "Both \"insects\" and \"amphibians\" stand in the sentence \"They mainly eat […].\" The beetle and the frog are held as stand-ins for those words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower figure is Wikidata’s, which marks it “birth weight”.",
+   "key_sha256": "b97245ec13265a2d585ddb009aca71834f24d0934e1794eff9b1223aca97eee2",
+   "note": "Wikidata gives \"mass: 11 gram\" with the role \"birth weight\". It is the lower figure, beside the article's 62 g.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it occasionally wanders to the south of Norway”, and the map does not draw it: the book has the bird there only as an occasional wanderer, and a straggler’s place is not filled for a book.",
+   "key_sha256": "500db3d1228793700947021becac678da3d2fc527c34db3986d7748efdc1f189",
+   "note": "The book's words are \"it occasionally wanders to the south of Norway\". That makes the bird a wanderer there, not a dweller or breeder.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is not known to breed north of about lat. 60° in the Baltic, the Gulf of Finland or Russia”, and the map does not draw it: a limit (“not … north of”): the book says how far north the bird breeds, in a sea, a gulf and a land.",
+   "key_sha256": "e2b0b9848e0e47beff9a8abd990ed598a28ad38330de59af57c8a23213460ce4",
+   "note": "\"it is not known to breed north of about lat. 60° in the Baltic, the Gulf of Finland or Russia\" is a northern limit. The places it names are a sea, a gulf and a land.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “cannot be traced beyond Western Turkestan”, and the map does not draw it: a limit (“cannot be traced beyond”): the book says how far into Asia it knew the bird.",
+   "key_sha256": "fdf489b6d6d95a0dcc641f02522c251ac8398e5af5fe0314d6b1c0d276bc2d10",
+   "note": "\"In Asia, the Black Tern cannot be traced beyond Western Turkestan\" states a limit of what the book knew, not a place filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “there is no authentic record from India or China”, and the map does not draw it: the book says it knows no sure record of the bird from these two lands.",
+   "key_sha256": "59bc9d8850f3c78969a7e4ebde7287e7fba0fda68600e2d27f7f8451e4fdbc74",
+   "note": "\"there is no authentic record from India or China\" is fairly put as no sure record from these two lands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In America, from Canada in summer to Chile in winter, its representative is H. surinamensis”, and the map does not draw it: the book counts the bird of America as another species, which stands there in this bird’s place; and “from … to” names the two ends of a range.",
+   "key_sha256": "f665a7b5e7b9ffed604cee40fc20744e0934ffd78a79ddfa1047474f85fe3365",
+   "note": "The book says \"its representative is H. surinamensis\" and contrasts it with \"the Old World species\". So the American bird is counted as another species. \"from Canada in summer to Chile in winter\" names the two ends of a range.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern Africa is filled from a book of 1899; Europe, Western Asia, Canada and the United States are filled for words of Wikipedia’s. Europe is filled whole, as a continent, England too, though the second line below says that England’s breeding birds are gone. Western Asia is filled whole, as a region: the sentence names no land inside it. The winter lands are not filled: the first line below names Africa and South America for their coasts, South America for its north only, and the north of Africa is marked as a breeding land from the book. The book’s “from Canada in summer to Chile in winter” fills nothing: the book says it of the American bird, which it counts as another species. Western Turkestan, the book’s limit in Asia in the third line, is not filled.",
+   "key_sha256": "dcde7c49b200a5a4cb07ac423e8a0597dac5eea75d9a4d124a5d6bde747b7cbc",
+   "note": "Its claims match the grounds: \"breeds in Europe […]\", \"nests in the marshes of North Africa\", the English population wiped out \"by about 1840\", winter \"coastal areas of […]\", and the map's Breeds list. Wikipedia also says plainly \"Old World birds […]\", but the note is describing the page's line, which speaks of coasts.",
+   "rests_on": [
+    "nest3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Breeds”, for these words of the book: “it also nests in the marshes of North Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a8299d9059092639a65e419bfea5b951c02813a56147ceedd54aede2481fed6b",
+   "note": "\"it also nests in the marshes of North Africa\" names the area and says the bird nests there, which carries Breeds. The book means only marshes, a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bae842f6b79fef5bd387c7c2caa509adbe83e61a23000e43dad24c3f8454c13c",
+   "note": "\"breeds in Europe […]\" names Europe as a breeding land, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Asia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Western Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1db883eae28c54c2294537917bbd5a1b99597267df547f9bc843a5277885364a",
+   "note": "The sentence says the bird \"breeds in Europe […] is named plainly as a breeding place, with no hedge on breeding.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “United States (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “most of Canada, the northern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ad7f1b7e3b426d1bace5b36f021ede55c8c3809668bb3e24d4ab2480d46ec91d",
+   "note": "\"Their breeding habitat […]\" names both lands as breeding places. The page's clause lets the named parts fill each land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dark tern of inland waters",
+   "key_sha256": "0d5a3e3a363cb1e777e56a2e9da23328849ddaffbb92f496a46416e1a9ee71be",
+   "note": "The grounds say \"predominantly dark plumage\" and \"generally found in […]\". The title says no more than this and claims no \"only\" or \"always\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s6",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "a5ea94f1764b339c8ff4276e05467a42c62ab66f893579ca3ca980d35b4668ec",
+   "note": "The 0.539 m figure beneath it is Wikidata's: \"wingspan: 0.539 metre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "20ef6209ec0b5c799b80d62b648028d5fc64a5b981f680c9c941a4b13c2d2647",
+   "note": "\"Adults are 25 […]\" matches the 25 cm length shown.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "ee8032f91f02449b98180d78693fae90574ccc034c73efdd6294c1f633136e38",
+   "note": "\"with a wingspan […]\" matches the 61 cm row; wingspan means the wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3b861712c6e59b0d759d05cbebb61b5329dfa41c37741f4394d0e9f7a40781c9",
+   "note": "The part holds the length, wingspan and weight figures and the plumage descriptions, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "size1",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "c707a40354765c5d0f95a56f11211cd6a71f5057dea50a9af572b8b1c603f9fe",
+   "note": "The quotation is from Saunders, An Illustrated Manual of British Birds, 1899: \"The eggs, 3 in number\". So the label's kind of source and year are right.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s weight",
+   "key_sha256": "0b0a7b480e212cebe609ce595d11ebdb11060db0de5c8d0e913e496874956bda",
+   "note": "\"Adults ... weigh 62 g\": this is the weight of grown birds.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth, on Wikidata",
+   "key_sha256": "12d9b16a73c3bed86108e930f273a04529b4a82518bc5cf9d9237fcbc1d4c5a1",
+   "note": "Wikidata gives \"mass: 11 gram; ... has role: birth weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The card prints \"nest: wild\", and the label \"On the game card, the nest is:\" stands over just that word, claiming nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flight and voice",
+   "key_sha256": "c1f229433ba064d7a4c73b3d81ec1bbdccd671a70a1721cda214129c1bf53a4f",
+   "note": "Under the title stand the flight lines (\"In flight, the […] the voice lines (the \"kik\" call and the book's 1899 \"crick, crick\"). \"Flight and voice\" names exactly that and claims nothing further.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p4/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "cbbfe9633cf94c2e2c5734e86ffa7ad231619478cab5bfb2b9688b6c36206050",
+   "note": "What stands under the title is all about range: where it breeds (\"breeds in Europe […]\"), where it winters (\"Old World birds […]\"), its past and present in England, and the 1899 book's limits of range. \"Where it lives\" is a plain title for that and asserts no fact of its own.",
+   "rests_on": [
+    "nest3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest3",
+    "nest3",
+    "range1",
+    "range1",
+    "range2",
+    "nest3",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "nest3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book says it may be found in colonies on wet marshes or beside shallow pools, from about the third week of May.",
+   "key_sha256": "650a956dc1f0ddd6b0ecf007b6966547c6f6f6d30b84d68e434673d2dbd09972",
+   "note": "The source is Saunders' Manual of 1899, a book, and it says 'From about the third week in May this bird may be found in colonies on wet marshes or by shallow pools'. The line keeps both 'about' and 'may'.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Usually the nest is in one of two places: on the ground right beside the water, or out in the marsh on material that floats.",
+   "key_sha256": "8a1475ba11c1178e88893f0355dba84f00908b8914d73580703f9f47544ca8a0",
+   "note": "The ground says 'They usually nest […]'. The line keeps 'usually' and the two places; 'right beside' is a plain rewording of 'very close to'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The dark tern of inland waters",
+   "key_sha256": "a387b4ef7a97b290bd9b8f4abfeaff822cb64fd725fd4f71ca8cbd96094c36ab",
+   "note": "The title rests on 'predominantly dark plumage' and 'generally found in […]'. It says no 'only' or 'always', so as a title it does not claim more than these hedged words carry.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s6",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Northern Africa is filled whole for the book’s “North Africa”. Europe and Western Asia are filled whole for Wikipedia’s words, and so are Canada and the United States (main part), where the sentence means the greater part of Canada and the north of the United States; Alaska and Hawaii are not filled. The book’s lands in Europe, the rest of the Continent down to the Mediterranean and the England of former days, have no fills of their own: they lie in the filled Europe. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "9bbd002a18c88eaf1a4726f8c0d87310dbc326960344ab4b6ab22c1776133b78",
+   "note": "The book's “it also nests in the marshes of North Africa” carries Northern Africa, and Wikipedia's “breeds in Europe […]” carry the other fills. The book's lands, “the rest of the Continent … down to the Mediterranean” and England, where it “used to resort for breeding-purposes”, do lie in Europe, and the map's “Named in the book, not drawn” list matches the line.",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Northern Africa is filled from a book of 1899; Europe, Western Asia, Canada and the United States are filled for words of Wikipedia’s. Europe is filled whole, as a continent, England too, though the second line below says that England’s breeding birds are gone. Western Asia is filled whole, as a region: the sentence names no land inside it. The winter lands are not filled: the first line below names Africa and South America for their coasts, South America for its north only, and the north of Africa is marked as a breeding land from the book. The book’s “from Canada in summer to Chile in winter” fills nothing: the book says it of the American bird, which it counts as another species. Western Turkestan, the book’s limit in Asia in the third line, is not filled.",
+   "key_sha256": "04aa9675cbd8bed75b1a50b3de293b2242ca6b94d7b44a9ec8660b4466db93e6",
+   "note": "The fills match the legend, and “wiped out the […]” is the second line's. The winter lines name “coastal areas of […]” and “coasts of northern […]”; the book calls the American bird its “representative … H. surinamensis” as against “the Old World species”, and Western Turkestan stands in the not-drawn list.",
+   "rests_on": [
+    "nest3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Europe” and “Western Asia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “breeds in Europe, Western Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "750cccaef06c3498ec5976d97b2e122ddb9b9ef2a2170854e0eccf5b223c90c6",
+   "note": "The sentence says it “breeds in Europe […]” and names the lands with no hedge. “generally” is said of its habitat (inland water), not of the lands.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "559ecf692e5e052e99a3fe60f1ce8c37911ee159d53a158cab6e494bcddc3ed9",
+   "note": "The parts under the title tell where it breeds, winters and wanders, and where it is not known or recorded. “Where it lives” claims no more than that.",
+   "rests_on": [
+    "nest3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest3",
+    "nest3",
+    "range1",
+    "range1",
+    "range2",
+    "nest3",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "nest3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Northern Africa is filled whole for the book’s “North Africa”, as a breeding land. Europe and Western Asia are filled whole for Wikipedia’s words, and so are Canada and the United States (main part), where the sentence means the greater part of Canada and the north of the United States; Alaska and Hawaii are not filled. The rest of Africa is marked “Winters” for Wikipedia’s words. The book’s lands in Europe, the rest of the Continent down to the Mediterranean and the England of former days, have no fills of their own: they lie in the filled Europe. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "c5557c64ed53b990cdaa709e0d003b60c15a7275cb1ee347a55d016f448af909",
+   "note": "The book's 'it also nests in the marshes of North Africa' carries Breeds for Northern Africa, and the rule allows a fill when the book means only a part. 'Breeds in Europe […]' match the legend's fills. The legend's 'United States (main part)' carries the line that Alaska and Hawaii are not filled.",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Northern Africa is filled from a book of 1899, as a breeding land; Europe, Western Asia, Canada and the United States are filled for words of Wikipedia’s. Africa is the winter land of the Old World birds in the first line below: the map marks the rest of Africa “Winters” for those words and keeps the book’s “Breeds” in the north. Europe is filled whole, as a continent, England too, though the second line below says that England’s breeding birds are gone. Western Asia is filled whole, as a region: the sentence names no land inside it. South America is not filled: the first line below names only the coasts of its north. The book’s “from Canada in summer to Chile in winter” fills nothing: the book says it of the American bird, which it counts as another species. Western Turkestan, the book’s limit in Asia in the third line, is not filled.",
+   "key_sha256": "968bf96cec6c7ebde3151426f743ee8a8977d132fd0a0f03190531d7b02120d6",
+   "note": "The note matches its grounds: 'Old World birds […]', and the page's 'North American birds to the north of South America'. The book gives 'Canada in summer to Chile in winter' of H. surinamensis, which it sets against 'the Old World species', and 'cannot be traced beyond Western Turkestan' as a limit.",
+   "rests_on": [
+    "nest3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the areas “Western Africa”, “Middle Africa”, “Eastern Africa” and “Southern Africa” are filled and listed under “Winters”, for these words of Wikipedia’s: “winter in Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4a6c9f274b9fbeda22f6a88c82b76fce7acff58a4153bef5370099c66d4e2f68",
+   "note": "'Old World birds […]' names Africa as the bird's winter land with no hedge. It carries Winters for the four African areas outside Northern Africa, which keeps the book's Breeds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chlidonias niger",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "1c18bf445c9b9755598b7e6389535102a2d14129f9f3918cbce44d3eb9c1b141",
+   "note": "The title 'Where it lives' stands over lines on where the bird breeds, winters, wanders and is not recorded, and over the map. It claims nothing more than those grounds.",
+   "rests_on": [
+    "nest3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "nest3",
+    "nest3",
+    "range1",
+    "range1",
+    "range2",
+    "nest3",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "nest3",
+    "range1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,898 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Delichon urbicum",
+ "common": "Western House Martin",
+ "card": {
+  "id": 522,
+  "common": "Western House Martin",
+  "set": "promoEurope",
+  "points": 4.0,
+  "wingspan_cm": 28,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Western house martins build their nests out of more than 1,000 beak-sized mud pellets.",
+  "power": "For each type of food in the personal supply of the player to your left, gain 1 food of that type from the general supply.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-2",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     0
+    ],
+    [
+     33,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "CHELIDON URBICA. House-Martin.",
+     "text": "CHELIDON URBICA. House-Martin.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Chelidon urbica”, “House-Martin”: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     15
+    ],
+    [
+     33,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "The bold, sweeping action of the Swift enables him to outstrip the others with ease; the Swallow, with its lengthened tail, makes many rapid and graceful turns when engaged in the capture of insects, while the flight of the Sand- and House-Martins, though not without many elegant movements, appears to be more laboured; when thus engaged, the fairylike House-Martin, although shorter and more robust than its congeners, attracts greater attention than either of the others, in consequence of the white spot on the rump showing very conspicuously as the bird glides away in the distance or glances about in the sun, and presenting a great contrast to the adjoining darktinted plumage and the water over which the bird may be flying.",
+     "text": "The bold, sweeping action of the Swift enables him to outstrip the others with ease; the Swallow, with its lengthened tail, makes many rapid and graceful turns when engaged in the capture of insects, while the flight of the Sand- and House-Martins, though not without many elegant movements, appears to be more laboured; when thus engaged, the fairy-like House-Martin, although shorter and more robust than its congeners, attracts greater attention than either of the others, in consequence of the white spot on the rump showing very conspicuously as the bird glides away in the distance or glances about in the sun, and presenting a great contrast to the adjoining dark-tinted plumage and the water over which the bird may be flying.",
+     "differences": [
+      {
+       "text_layer": "fairylike",
+       "scan": "fairy-like"
+      },
+      {
+       "text_layer": "darktinted",
+       "scan": "dark-tinted"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     22
+    ],
+    [
+     33,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "While it must be conceded that all the species evince but little fear of man, the Martin is by far the most familiar of them; for it apparently loves to be among us, and seems to court our intimacy and friendship more than the others.",
+     "text": "While it must be conceded that all the species evince but little fear of man, the Martin is by far the most familiar of them; for it apparently loves to be among us, and seems to court our intimacy and friendship more than the others.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     24
+    ],
+    [
+     33,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "If its neatly built mud nest be destroyed, it neither takes offence nor harbours malice, but immediately commences another near the same site, or on the other side of the house, but generally at the corner of a window.",
+     "text": "If its neatly built mud nest be destroyed, it neither takes offence nor harbours malice, but immediately commences another near the same site, or on the other side of the house, but generally at the corner of a window.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     26
+    ],
+    [
+     33,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "We may reasonably assume that there was a time when there were no houses under which to make its nest, nor man to afford it protection, in which case the sides of rocks and shelving cliffs were the places sought for the purposes of incubation; and even at the present day such situations are resorted to; for Dr. Percy has very kindly called my attention to the circumstance of its still building in the rocks of Port Neath, Vaughan, in the vale of Neath, his authority for the fact bemg Mr. Edward Young, a very good observer, who has paid considerable attention to natural history.",
+     "text": "We may reasonably assume that there was a time when there were no houses under which to make its nest, nor man to afford it protection, in which case the sides of rocks and shelving cliffs were the places sought for the purposes of incubation; and even at the present day such situations are resorted to; for Dr. Percy has very kindly called my attention to the circumstance of its still building in the rocks of Port Neath, Vaughan, in the vale of Neath, his authority for the fact being Mr. Edward Young, a very good observer, who has paid considerable attention to natural history.",
+     "differences": [
+      {
+       "text_layer": "fact bemg",
+       "scan": "fact being"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     36
+    ],
+    [
+     33,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "That the Martin is neither capricious nor ungrateful for such protection, I can readily believe; for, if not overtaken by misfortune during its winter residence in foreign climes, the same individual will return to the spot where, the last year, or for years before, it had been allowed to remain undisturbed; and, in confirmation of this, I append a note forwarded to me by Mr. Philip Crowley, of Alton, in Hampshire, a gentleman fully imbued with a love for nature, and intimately acquainted with our native birds.",
+     "text": "That the Martin is neither capricious nor ungrateful for such protection, I can readily believe; for, if not overtaken by misfortune during its winter residence in foreign climes, the same individual will return to the spot where, the last year, or for years before, it had been allowed to remain undisturbed; and, in confirmation of this, I append a note forwarded to me by Mr. Philip Crowley, of Alton, in Hampshire, a gentleman fully imbued with a love for nature, and intimately acquainted with our native birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     4
+    ],
+    [
+     34,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "We have seen, from Mr. Crowley’s note, that it certainly goes to Spain; and, in my opinion, it proceeds still further south to Morocco, the winter quarters of by far the greater portion of our migrants.",
+     "text": "We have seen, from Mr. Crowley’s note, that it certainly goes to Spain; and, in my opinion, it proceeds still further south to Morocco, the winter quarters of by far the greater portion of our migrants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     6
+    ],
+    [
+     34,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "So much is generally known respecting this bird that it is scarcely necessary for me to state it is found in all parts of Britain, and that it is equally numerous in the warm lowlands as on the sides of the bleakest mountains; wherever human habitations exist, there assuredly will be found this pleasing wanderer.",
+     "text": "So much is generally known respecting this bird that it is scarcely necessary for me to state it is found in all parts of Britain, and that it is equally numerous in the warm lowlands as on the sides of the bleakest mountains; wherever human habitations exist, there assuredly will be found this pleasing wanderer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     9
+    ],
+    [
+     34,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "In all these situations it rears one or two broods a year, according to the more or less favourable state of the season.",
+     "text": "In all these situations it rears one or two broods a year, according to the more or less favourable state of the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     13
+    ],
+    [
+     34,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "Besides the British Islands, the House-Martin ranges as far north as the Ferroe Islands and Iceland; it is also found in every part of Europe, from the shores of the Mediterranean to Uleabourg; as with us, it is everywhere a summer sprite, whose appearance gladdens the hearts of the inhabitants, assuring them by its appearance that summer is not far behind.",
+     "text": "Besides the British Islands, the House-Martin ranges as far north as the Ferroe Islands and Iceland; it is also found in every part of Europe, from the shores of the Mediterranean to Uleabourg; as with us, it is everywhere a summer sprite, whose appearance gladdens the hearts of the inhabitants, assuring them by its appearance that summer is not far behind.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     16
+    ],
+    [
+     34,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "Iam not satisfied that it is not found in other countries further east; at the same time I much question whether the assertion of its being a native of Amoorland, Kamtschatka, and even China be correct; indeed I feel assured that the bird is not found therein, but that the species mistaken for it is probably the one I have called Chelidon Cashmiriensis, which may also be the bird Mr. Jerdon speaks of in his ‘ Birds of India,’ under the name of English House-Martin, as having been found by him in small numbers, in one locality, on the Neilgherries.",
+     "text": "I am not satisfied that it is not found in other countries further east; at the same time I much question whether the assertion of its being a native of Amoorland, Kamtschatka, and even China be correct; indeed I feel assured that the bird is not found therein, but that the species mistaken for it is probably the one I have called Chelidon Cashmiriensis, which may also be the bird Mr. Jerdon speaks of in his ‘Birds of India,’ under the name of English House-Martin, as having been found by him in small numbers, in one locality, on the Neilgherries.",
+     "differences": [
+      {
+       "text_layer": "Iam not",
+       "scan": "I am not"
+      },
+      {
+       "text_layer": "‘ Birds of India",
+       "scan": "‘Birds of India"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     22
+    ],
+    [
+     34,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "It may, however, extend its range throughout Persia, to the confines of India; but we have no direct evidence of the fact.",
+     "text": "It may, however, extend its range throughout Persia, to the confines of India; but we have no direct evidence of the fact.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     36
+    ],
+    [
+     34,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "To give some idea of the numbers of insects which these birds capture to feed their young, besides those taken for their own support, I may mention that one of Macgillivray’s correspondents informed him that a pair of Martins began to feed their young ones, four in number, at twenty-five minutes after four o’clock in the morning; and at ten minutes after eight in the evening, when they ceased from their labours, they had fed them no less than 307 times: this was on a bright sunny day; on a subsequent dull rainy one, they only fed them 212 times.",
+     "text": "To give some idea of the numbers of insects which these birds capture to feed their young, besides those taken for their own support, I may mention that one of Macgillivray’s correspondents informed him that a pair of Martins began to feed their young ones, four in number, at twenty-five minutes after four o’clock in the morning; and at ten minutes after eight in the evening, when they ceased from their labours, they had fed them no less than 307 times: this was on a bright sunny day; on a subsequent dull rainy one, they only fed them 212 times.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     44
+    ],
+    [
+     34,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "The nest, which is built of pellets of mud collected by the bird, is lined with a layer of straws, and sometimes wool, and, lastly, a number of feathers; the eggs are four or five in number, of a pure white, without spots, but with a blush of flesh-colour showing through the almost transparent shell.",
+     "text": "The nest, which is built of pellets of mud collected by the bird, is lined with a layer of straws, and sometimes wool, and, lastly, a number of feathers; the eggs are four or five in number, of a pure white, without spots, but with a blush of flesh-colour showing through the almost transparent shell.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "arrive1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     0
+    ],
+    [
+     34,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "I have stated that the House-Martin, like its congeners, isa summer visitant only, arriving in spring, at the appointed time, almost to a day; this is neither early nor late in the season, generally about the middle of April; thus it is later in its arrival than the Sand-Martin and Swallow, and earlier than the Swift, which does not appear until the beginning of May.",
+     "text": "I have stated that the House-Martin, like its congeners, is a summer visitant only, arriving in spring, at the appointed time, almost to a day; this is neither early nor late in the season, generally about the middle of April; thus it is later in its arrival than the Sand-Martin and Swallow, and earlier than the Swift, which does not appear until the beginning of May.",
+     "differences": [
+      {
+       "text_layer": "isa summer",
+       "scan": "is a summer"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 34,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     34,
+     42
+    ],
+    [
+     34,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "unnumbered page",
+     "text_layer": "The male Martin slightly differs from the female in size, being smaller, and having a less forked tail; in other respects the two sexes are externally alike.",
+     "text": "The male Martin slightly differs from the female in size, being smaller, and having a less forked tail; in other respects the two sexes are externally alike.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "habits4",
+     "nest1",
+     "nest2",
+     "voice1",
+     "voice2",
+     "habitat1",
+     "nest6",
+     "habitat2",
+     "voice3",
+     "range2",
+     "food3",
+     "nest7",
+     "arrive1",
+     "sexes1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 33,
+   "parts": [
+    [
+     "Mus., p. 19.",
+     "i. p. 268."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 33,
+   "parts": [
+    "Deutschl., tom. i. p. 140."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 33,
+   "parts": [
+    [
+     "I xnow of no",
+     "respective species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 33,
+   "parts": [
+    [
+     "All these birds",
+     "during flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 33,
+   "parts": [
+    [
+     "Occasionally the mead",
+     "greatest advantage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 33,
+   "parts": [
+    [
+     "It is dated July",
+     "have returned."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 33,
+   "parts": [
+    [
+     "I tied a small",
+     "by experiment."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 33,
+   "parts": [
+    [
+     "While residing in",
+     "upon eges."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 33,
+   "parts": [
+    [
+     "The following season",
+     "attributed to it.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 33,
+   "parts": [
+    [
+     "In confirmation of",
+     "following May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 34,
+   "parts": [
+    [
+     "H. B. Tristram",
+     "northern Galilee.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 34,
+   "parts": [
+    [
+     "The chief differences",
+     "this kind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 34,
+   "parts": [
+    [
+     "Its sweeps and",
+     "and corn.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "habits4",
+  "nest1",
+  "nest2",
+  "voice1",
+  "voice2",
+  "habitat1",
+  "nest6",
+  "habitat2",
+  "voice3",
+  "range2",
+  "food3",
+  "nest7",
+  "arrive1",
+  "sexes1"
+ ]
+}

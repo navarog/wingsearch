@@ -1,0 +1,26 @@
+{
+ "bird": "Dumetella carolinensis",
+ "files": {
+  "sections/wikipedia/Gray_catbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Gray_catbird",
+   "fetched": "2026-12-07T16:30:38Z",
+   "bytes": 317294,
+   "sha256": "2747ad258fcd481c67faa8e2460377836a0f478a873d79f760fa2982b700de88",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q831597.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q831597.json",
+   "fetched": "2026-12-05T02:41:44Z",
+   "bytes": 157993,
+   "sha256": "08cef3458526be22c8496ec78affe9568d9f5ac94df9efac58b5ff03f5dfb21f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q831597.html": {
+   "url": "https://www.wikidata.org/wiki/Q831597",
+   "fetched": "2026-12-07T16:30:43Z",
+   "bytes": 577363,
+   "sha256": "6e662cd773050e661c5468cdbf3156f2f9bf54bb41081076e5c60b6aa2902f3e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

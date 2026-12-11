@@ -1,0 +1,26 @@
+{
+ "bird": "Egretta thula",
+ "files": {
+  "sections/wikipedia/Snowy_egret.html": {
+   "url": "https://en.wikipedia.org/wiki/Snowy_egret",
+   "fetched": "2026-12-07T14:42:51Z",
+   "bytes": 208542,
+   "sha256": "323e06274690a8e7bf1aebd79eeb63f95f9434ac52ece0fccc15a759cbf26b13",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q59785.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q59785.json",
+   "fetched": "2026-12-05T02:46:58Z",
+   "bytes": 156608,
+   "sha256": "782bf7da49227c231035aeaacd51f680ff7d2a98ab42703f1455d353139ff321",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q59785.html": {
+   "url": "https://www.wikidata.org/wiki/Q59785",
+   "fetched": "2026-12-07T14:42:56Z",
+   "bytes": 575621,
+   "sha256": "624f1d2bf6d44b1126254b1243ab365118ae174e90c23fc73d34b890d2d4826c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: 'UROCISSA CÆRULEA,' in capitals with the ligature Æ, then 'Gould.' in small italics; 'Formosan Blue Pie' in bold capital and small letters. The picture is small: the mark after 'Pie' looks like a comma with a short tail, as the words have it, but at this size I cannot rule out a full stop.",
+   "words": "UROCISSA CÆRULEA, Gould. Formosan Blue Pie,"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The picture is small and the type fine. All words, capitals, commas and the hyphen of 'oldest-known' agree as far as they can be read. Not certain: the joined letter in the italic 'cærulea' is a ligature, but at this size I cannot tell æ from œ. The bird names are in italics (type style).",
+   "words": "The Urocissa erythrorhyncha of Nepaul and the U. sinensis of China are the oldest-known members of this lovely form, to which modern research has added the U. magnirostris from Siam, the U. flavirostris from Sikim, the U. cucullatus from Kulu, and the U. cærulea from the Island of Formosa."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Small picture; the words given run over three lines and all can be read. 'U. magnirostris' in italics (type style).",
+   "words": "The last-mentioned new and beautiful species is nearly equal in size to the U. magnirostris, but differs from that and all the other members of its genus in its remarkably intense blue colouring."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Small picture; the line reads clearly.",
+   "words": "The Plate represents this bird, nearly of the size of life."
+  }
+ }
+}

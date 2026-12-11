@@ -1,0 +1,34 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The printed letters and points agree ('LOUISIANA TANAGER.' in capitals; 'PYRANGA LUDOVICIANA,' in capitals and small capitals, with y in 'PYRANGA'; 'Wils.' in italics). A pale grey cross '+' stands directly before 'PYRANGA' and is not in the words; it is paler and thinner than the type and hand-drawn in look (a reader's pencil mark), not print.",
+   "words": "LOUISIANA TANAGER. PYRANGA LUDOVICIANA, Wils."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'TOWNSEND', 'LEWIS' and 'CLARKE' are set in capitals and small capitals (type style); 'river' has a small r; no comma after 'river'. A small speck stands high between 'of' and 'Mr.'; a blemish.",
+   "words": "From his time until the return of Mr. Townsend from the Columbia river no specimen seems to have been procured. That gentleman forwarded several males in much finer condition than those brought by Lewis and Clarke."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Stacked fraction 1 over 4 after the 7; small but readable. A semicolon follows 'inches' in the print, after the last word given.",
+   "words": "Length to end of tail 7¼ inches"
+  },
+  "name3-1": {
+   "same": true,
+   "note": "'WILSON' is set in capitals and small capitals (type style).",
+   "words": "Wilson was the first ornithologist who figured this handsome bird."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Platte river. Columbia river. Common. Migratory."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'fore neck' is printed as two words and 'tail-coverts' with a hyphen within the line, as in the words. A small speck hangs under the 'o' of 'secondary'; a blemish, not a mark.",
+   "words": "The head all round is of a beautiful rich carmine, fading gradually on the nape, paler on the throat and fading on the fore neck; the rest of the neck, all the lower parts, two bands on the wing, formed by the middle coverts, and the extremities of the secondary coverts, together with the rump and upper tail-coverts pure bright yellow."
+  }
+ }
+}

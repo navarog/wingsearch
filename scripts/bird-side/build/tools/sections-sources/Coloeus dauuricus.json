@@ -1,0 +1,40 @@
+{
+ "bird": "Coloeus dauuricus",
+ "files": {
+  "sections/wikipedia/Daurian_jackdaw.html": {
+   "url": "https://en.wikipedia.org/wiki/Daurian_jackdaw",
+   "fetched": "2026-12-07T21:33:24Z",
+   "bytes": 158437,
+   "sha256": "51d644be5537946a33e6be2ea930a0dd4083f93dcb15c5132c84566bdf895e9e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q201461.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q201461.json",
+   "fetched": "2026-12-05T06:09:43Z",
+   "bytes": 81562,
+   "sha256": "3dcde6e8b72d246ad1014180ce2260eae955bf3bab6dd364be5b46f3991b5a5d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q201461.html": {
+   "url": "https://www.wikidata.org/wiki/Q201461",
+   "fetched": "2026-12-07T21:33:35Z",
+   "bytes": 333809,
+   "sha256": "8a6fddc8bf26512a611d5f10555d3bd31528d2397fbc962a6f23b2a2d1a383ab",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075327.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075327.json",
+   "fetched": "2026-12-05T05:44:33Z",
+   "bytes": 93812,
+   "sha256": "06a2f46532ac74096d87d30de0329fcb1e66eae2636dd6e528ce6bdb67d7627d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075327.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075327",
+   "fetched": "2026-12-07T21:33:29Z",
+   "bytes": 333521,
+   "sha256": "5ded5f28ca89398dec8c7760606e927d3e33fa83259e5e225cc41fc103a37ec2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "bird": "Regulus calendula",
+ "files": {
+  "sections/wikipedia/Ruby-crowned_kinglet.html": {
+   "url": "https://en.wikipedia.org/wiki/Ruby-crowned_kinglet",
+   "fetched": "2026-12-07T20:34:27Z",
+   "bytes": 321754,
+   "sha256": "016e7a9be12133a76a1f324f801d3b6a972c154f53e77d198a56b680d11d190d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q117266977.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q117266977.json",
+   "fetched": "2026-12-05T03:13:10Z",
+   "bytes": 21724,
+   "sha256": "3de4aed14990105116d9e197865c23b49b4cb5b788842a851e4cbdb99f30253a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q117266977.html": {
+   "url": "https://www.wikidata.org/wiki/Q117266977",
+   "fetched": "2026-12-07T20:34:38Z",
+   "bytes": 135645,
+   "sha256": "f15d6b09c53ec9839eac37d6fd0c9a9d6313ea68d6b795b3ca3b43c86de9713c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q576050.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q576050.json",
+   "fetched": "2026-12-05T02:46:22Z",
+   "bytes": 140251,
+   "sha256": "a445ee5e0508e6e8212e03d5281f8bdb2a97b80b10ba11189b80865bb6a6693c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q576050.html": {
+   "url": "https://www.wikidata.org/wiki/Q576050",
+   "fetched": "2026-12-07T20:34:33Z",
+   "bytes": 496453,
+   "sha256": "9679422eef23e0af5dbd1f80d45fb274abddcd798169033d2eaea75b4bd32a46",
+   "licence": "CC0 1.0"
+  }
+ }
+}

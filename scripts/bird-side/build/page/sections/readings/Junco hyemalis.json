@@ -1,0 +1,946 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Junco hyemalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter this small, greyish sparrow is a familiar sight in towns and all round them. In many places it is then the commonest bird at feeders.",
+   "key_sha256": "15586113147a4a681e914b22dc1b0073feaee903c61a562ab9a998d2ec43094b",
+   "note": "Grounds: \"small, grayish New […]\" and \"In winter... familiar in and […]\". The line keeps the \"in many places\" hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s10"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 13–17.5 cm",
+   "key_sha256": "bfcdd561d3674bacbcf4b45ccba1a4a72d1359bc1e9dd106f0bb2c063d2ddf17",
+   "note": "Grounds: \"13 to 17.5 cm... long\". The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 18–25 cm",
+   "key_sha256": "6551e07212562777a51f56a4d130198ecde2482bedb591cdc40b4f94d91bf3a3",
+   "note": "Grounds: \"has a wingspan […]\". \"Wings, spread\" means the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls this bird the “Common Snow-bird”, and says it grows gentle and tame as soon as hard weather draws near.",
+   "key_sha256": "6ac54572da98c93985ee8832ae010fe71dc0139d18fb274c414e8b7311484805",
+   "note": "The book is Audubon, The Birds of America, vol. 3, 1840–44, so \"an 1840s book\" fits. It heads the bird \"COMMON SNOW-BIRD\" and says \"So gentle and tame does it become on the least approach of hard weather\".",
+   "rests_on": [
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 18–30 g",
+   "key_sha256": "3f6d2960b8503bbd73f9cc083aaa496c47a5fb5114d6fd606e23aa36fa0c7cb2",
+   "note": "Grounds: \"Body mass can […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 6.1–7.3 cm",
+   "key_sha256": "facaa70b28a698712d4f7ff1557e1bcfcc036f0b9c9ab4fb418d9eedc1e9c2e3",
+   "note": "Grounds: \"the tail is […]\". It matches.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 0.9–1.3 cm",
+   "key_sha256": "b433c226e76fefa3a0e09321a3229200c5054feabdd88ea96019b7ab17b7331e",
+   "note": "Grounds: \"the bill is […]\". It matches.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A grown bird generally has a white belly; its head, neck and breast are grey, and its back and wings brown or grey. The details of the plumage vary to a confusing degree.",
+   "key_sha256": "e8d181c0202917c8f9c402bb28ee60c463a6cf8de62987900b763d50b17803c0",
+   "note": "In the source, \"generally\" covers the whole description: \"generally have gray […]\". The line ties \"generally\" to the white belly only and states the grey head, neck and breast after a semicolon with no hedge, so it can be read as firmer than the source.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its white outer tail feathers show in distinctive flashes when it flies and when it hops over the ground.",
+   "key_sha256": "db096c72aec548070733cb92b586a168016df7390612ba74966ef729eacf1549",
+   "note": "Grounds: \"The white outer […]\". The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across North America it breeds where there is forest, either mixed or of conifers.",
+   "key_sha256": "c4267e00ce93b2dd613838f6c4045c10ee3c02ed0eeaf5b20f71d26aa313f709",
+   "note": "Grounds: \"breeding habitat is […]\". The line rewords this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says that in fine weather it likes best to roost among the evergreen leaves of the holly, the cedar or low pines.",
+   "key_sha256": "abf2fe7421bfce24c0d438a69f46c04a0eb8d78ac42a15343b5964a763c9d914",
+   "note": "\"In fine weather, however, it prefers the evergreen foliage of the holly, the cedar or low pines, among which to roost.\" The ground gives Audubon's vol. 3, 1840–44, which fits \"an 1840s book\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In cold weather, the book says, it goes at night to stacks of corn or hay and makes a hole in one, “a snug retreat”.",
+   "key_sha256": "f409de57da61a6fe0fdad51abfeb8e57b237437f37f90d7a68df5ae71e578170",
+   "note": "\"resorting at night, during cold weather, to stacks of corn or hay, in which it forms a hole that affords a snug retreat\". The quotation is the book's own words.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food on the ground: mainly seeds and insects. Over the whole year, three quarters of what it eats is seeds.",
+   "key_sha256": "0c6c96c6b164d3315433f37108c81f85755e67f064728f1aaa4dedb31e977d8a",
+   "note": "\"These birds forage […].\" and \"They mainly eat […].\" The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it is breeding, though, nearly half of what a grown junco eats is insects. Young juncos, too, live mainly on insects.",
+   "key_sha256": "ae48ab5e0549043b60e18acd710e2af24c46ff6a576d20bad0bac7da5ab5ae94",
+   "note": "\"during the breeding […]\" and \"Young dark-eyed […].\" The hedges \"nearly\" and \"mainly\" are kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Behavior_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says that when the huckleberries are ripe it feeds partly on them.",
+   "key_sha256": "02d5ce8c80d65dedce10b1520a804c67f79cb4eac2815710e1d7525ffdba3af3",
+   "note": "\"During the period when the huckleberries are ripe, they feed partially upon them\". The book is 1840–44.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, normally: 4 eggs",
+   "key_sha256": "00fb6b7edf401173f969939b04e940fcea42c1e2e5a577e794b2b0d7e91d1ab8",
+   "note": "\"Normally, two clutches […]\". The figure of four eggs per clutch is the sentence's, with its hedge \"normally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–13 days",
+   "key_sha256": "3bb530527a401a957608b0299baeceb62b98c75449a527eb54c1fe584b70fa39",
+   "note": "\"The eggs are […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: 11–14 days",
+   "key_sha256": "8d6255842be6feedc2909fb2d7f3fa513e0e62092309195122bdc30ac8b99eb5",
+   "note": "\"The young leave […].\" The days from hatching to leaving the nest are the days in the nest.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests on the ground, in a hollow shaped like a cup and well hidden by plants or other material. Sometimes, though, a nest is found low in a shrub or tree, on its lower branches.",
+   "key_sha256": "51f137e2df8546dbc541bb3a5fb244ad514449bdd53996b2743d047351f46db1",
+   "note": "\"usually nest in […]\". Both \"usually\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the outside a nest measures about 10 cm across. Fine grasses and hair line it.",
+   "key_sha256": "03d91ac9d936c90cfc78d49fcb9b0f3883845c25205963729d6c9091d98713d0",
+   "note": "\"outer diameter of […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs have a slight gloss. They are greyish or a pale bluish white, with heavy spots, sometimes splotches, in various shades of purple, grey or brown, most of them at the large end. Normally there are two clutches in a breeding season.",
+   "key_sha256": "830e8c183288f5f892d227cca13073d0407f0fa919ec8bc70e0570898166cedb",
+   "note": "Matches 'slightly glossy eggs […]' and 'Normally, two clutches'. Leaving out the four eggs is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls it “a true hopping bird”: it makes its little leaps, the book says, without the least appearance of moving its feet or its legs.",
+   "key_sha256": "2e5710a126df415d4f7a0a583c418c38fd99794748ced06c0c90786797ebf47b",
+   "note": "Audubon, vol. 3, 1840–44: 'a true hopping bird, and performs its little leaps without the least appearance of moving either feet or legs'. 'An 1840s book' fits that span.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often feeds in flocks in winter, and several different subspecies may share one flock.",
+   "key_sha256": "4181d9a0c4327f40b66fcc6321a2b26ae9434527d0a4b83bc8a0c84a3fd8fa0f",
+   "note": "'In winter, they […]'. The line keeps both 'often' and 'may'.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1840s book was told of flocks of a thousand birds, but never saw so many together himself.",
+   "key_sha256": "bc573e63b3c848a2bdedfdeda69d445a0019caa1f149557e6d52f27977f37c30",
+   "note": "'I have been told of their congregating so as to form large flocks of a thousand individuals, but have never seen so many together' (Audubon, 1840–44).",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a trill, like that of the chipping sparrow; one kind, the red-backed, sings a more complex song. Among its calls are tick sounds and tinkling chips of very high pitch.",
+   "key_sha256": "fc4a564fb04a60f19b209652a1d0953cd4c9daf01a4b0b8a575976d343a698d3",
+   "note": "'song is a […] song is more complex' and 'Calls include tick […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As spring comes on, says an 1840s book, the males chase each other on the wing with their tails spread wide, and the white and black of the tails make a quite remarkable contrast.",
+   "key_sha256": "86f49acec7e1a3f62d532f8498e50ee459a4148f9f38247f3a773e4d62ddceee",
+   "note": "'as spring approaches ... the males chase each other on wing, when their tails being fully expanded, the white and black colours displayed in them present a quite remarkable contrast'.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "For the book’s “the Union” the main part of the United States is filled whole, without Alaska and Hawaii: the book says nobody there fails to know the bird. Louisiana and South Carolina, for which it gives the months of the bird’s stay, are marked “Winters” inside it; Maine lies inside it too. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "d2ba5fc9cdb8a1e55b1ec0d9ae4a006e274e339de58e37d0c47a954b164356b3",
+   "note": "'there is not an individual in the Union who does not know the little Snow-bird' says the bird is known, not plainly that it is found everywhere there. 'The Union' of 1840–44 also did not cover the whole present main part of the United States, so the filled area holds land the book's words do not cover.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "range5",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer its range reaches far into the Arctic. Northern birds fly farther south for the winter.",
+   "key_sha256": "15065f2b89eb67863dcf89ea68995c9d5cd9fac3008dc0039e2255342e5b9578",
+   "note": "'in summer it […]' and 'Northern birds migrate […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They reach their winter quarters between the middle of September and November. From the middle of March on they leave to breed, and by about the end of April almost all have gone.",
+   "key_sha256": "ffedd6658a82b541875e30535dbe00354796580476fd1ee7651cd4a611f9da14",
+   "note": "'arriving in their […]'. The line keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many populations live in one region all year, or just move up and down the mountains with the seasons. When a year is cold they may decide to stay where they wintered and breed there.",
+   "key_sha256": "cf4115ec641c8ae0ea9e8c0cd1b4711ce990a504662a75d1b0ce109226eec353",
+   "note": "'Many populations are […]'. The line keeps 'many' and 'may'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eastern California’s Sierra Nevada is one example: juncos there go down for the winter to ranges that lie 1,500–2,100 m below those of summer.",
+   "key_sha256": "ea3afcf6c008e6d40ff11cfff373950ea6ed39d66540c2d44f19d334ad1061b6",
+   "note": "Grounds: in the Sierra Nevada of eastern California, populations 'will migrate […]'. The line gives the same span and unit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book puts its chief breeding places in the range of the Alleghany Mountains and their spurs, beginning in the State of Virginia and going on eastward.",
+   "key_sha256": "e8addce625d6ee7058acbe0b45edc1abf1443654a78e04e158b5684f74210376",
+   "note": "Audubon, 1840–44: 'principal breeding places… in the range of the Alleghany Mountains, and their spurs, commencing in the State of Virginia, and continuing eastward'. Calling it an 1840s book matches the dates given.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over a large part of temperate North America it is a common bird.",
+   "key_sha256": "af855a93203bc133568a2fb98b92e57790bcca600aca3f1c0baaf5ae8a4df4dd",
+   "note": "'The species is […].' The line leaves out the Arctic part, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book tells how well people knew it then:",
+   "key_sha256": "ac491e19865121b180d7f768fa4be2aafb6764c21261fc18689855d6b0fcef23",
+   "note": "Audubon, 1840–44: 'there is not an individual in the Union who does not know the little Snow-bird'. The line says only that the book tells how well it was known.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scientists also take an interest in how these juncos respond as towns and cities grow. Much of that work is on a group that lives on a university campus in San Diego all year round.",
+   "key_sha256": "5f743492b9d085c2ff82e1d0337e99fb9e3dc6d5aed53c50e12e920d644e7939",
+   "note": "Grounds: 'of interest to […]', and 'remain on campus […]'.",
+   "rests_on": [
+    "wp:Urbanization/p1/s1",
+    "wp:Urbanization/p1/s2",
+    "wp:Urbanization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have been known to call a flock of these juncos a “blizzard”.",
+   "key_sha256": "591b34c1c91967cf017a8e4de235e89974358bd95ca4355a79c901ed5aaf4113",
+   "note": "'A flock of […].' The line keeps the same hedge.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A paper of December 2025 reported on juncos that live on a university campus in Los Angeles: those born during the COVID-19 lockdown had bills more like the bills of wild juncos nearby. When the restrictions were lifted, young birds’ bills soon went back to what they were before Covid.",
+   "key_sha256": "0ff245a015555f3eb970f326e73dda5d8c2df1d08b3f92828f848a8bc4d77e98",
+   "note": "Grounds: 'paper published in […]', and 'the bills of […]'.",
+   "rests_on": [
+    "wp:Urbanization/p5/s1",
+    "wp:Urbanization/p5/s2",
+    "wp:Urbanization/p5/s3",
+    "wp:Urbanization/p5/s4"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says these birds know what they gain when larger birds scratch the earth: to some degree they keep company with partridges, wild turkeys and even squirrels, to pick up food that those may think beneath their notice.",
+   "key_sha256": "8b7538ab90a7975736b621aa29b910c748e87bbe5a4f198221fe1f874cc4c220",
+   "note": "The line follows Audubon (1840–44) closely: 'aware of the advantages… from larger birds scratching the earth, and in some degree keep company with Partridges, Wild Turkeys, and even Squirrels… such food as these animals may deem beneath their notice'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 under the name Fringilla hyemalis.",
+   "key_sha256": "e572ab079726101dd40cbd4529303f064df76131c796df2e44e228d024d641fd",
+   "note": "'formally described by […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His whole description was one terse remark, that the “finch” was black with a white belly; he also stated that the bird came from America.",
+   "key_sha256": "fe37543562cd01549eccac54b398cf2155dcce84f8a16bb26a0b55d89c070c61",
+   "note": "'The description consisted […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus’s source was Mark Catesby, who had described a “Snow-Bird” and drawn it in a book of 1731.",
+   "key_sha256": "621309d909eb7a6fbdeb2dc870540e0ab2d2030cdd1f96104141c4b2bc311e86",
+   "note": "Grounds: Linnaeus based his […]\" Natural History. The line matches this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Winter junco” is what its scientific name of today means; hyemalis is Latin for “of the winter”. In Spanish, junco is the word for a rush.",
+   "key_sha256": "211768d7a5df10d48f711fd3b27f46859318979c5057905a29ae5872f5b103bc",
+   "note": "Grounds: the modern name means \"winter junco\", hyemalis is \"of the winter\", and Junco is \"the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies number 14 or 15. Their groups were once counted as separate species; yet where those groups meet, they interbreed a great deal.",
+   "key_sha256": "c3106534f47e1c39352cfaa0a8dee235e4bfca00c0b38c46b4db4d0538701383",
+   "note": "Grounds: \"Either 14 or […]\" and the groups were \"formerly […]\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "92125bd9f877f912f11a9d5ed5480e3b091d46ba77c5bbc71047837e0e0eb8d1",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a \"stand-in\" for the word, so a beetle does stand for insects.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “far up the Arkansas”, and the map does not draw it: a river, and a limit along it (“far up”); the book does not name the State.",
+   "key_sha256": "24433564eb88e0fe1d8f89608634f91e32c1a0b8306a7e4cc12859e3a0aebd19",
+   "note": "\"I have seen the Snow-birds far up the Arkansas\" names the river with a limit (\"far up\") and no State; the map lists it among the places not drawn.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on our Upper Lakes”, and the map does not draw it: lakes, not a land; no area of the map’s set has that name.",
+   "key_sha256": "8f3a7d60ce436bd7a43226eacd6b23547010c4dafa3af0067ced8f4c10589008",
+   "note": "\"on our Upper Lakes\" names lakes, not a land, and the map lists it as not drawn.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the range of the Alleghany Mountains, and their spurs, commencing in the State of Virginia, and continuing eastward”, and the map does not draw it: a range of mountains, with the State where the breeding places begin and a direction (“commencing in … continuing eastward”): a limit, not a State named as a place of its own.",
+   "key_sha256": "521d3de9a82a25587e91aebda8463f72bb30684139eec1b2ebd26b96ccbbc01b",
+   "note": "\"in the range of the Alleghany Mountains... commencing in the State of Virginia, and continuing eastward\" is a mountain range with a starting point and a direction, as the line says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Breeds from Maryland eastward, on the mountains”, and the map does not draw it: a starting point and a direction (“from … eastward”), and mountains that the book does not name.",
+   "key_sha256": "f031201628e4884a56c20e672a239b00963d909ab53aec0dd6f6efe4aa80ae06",
+   "note": "\"Breeds from Maryland eastward, on the mountains\" gives a starting point and a direction, and the mountains are not named.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “over the Southern, Western, and Middle Districts, as far as the base of the Rocky Mountains, and in the Fur Countries”, and the map does not draw it: districts told by their direction, a limit at the foot of a range of mountains (“as far as”), and “the Fur Countries”: no area of the map’s set has any of these names.",
+   "key_sha256": "f782566f1445ac88b72cd3f70f5b755d1590f864fae0bf95cc67572aea121c33",
+   "note": "\"over the Southern, Western, and Middle Districts, as far as the base of the Rocky Mountains, and in the Fur Countries\" gives directional districts, a limit and the Fur Countries, none of them a named area of the map.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States, with Louisiana, South Carolina and Maine inside it, is filled from a book of the 1840s. Sentences of Wikipedia’s add Canada, filled whole for “temperate North America”, and Alaska, which one sentence names as an end of a breeding range. North America as a whole and the Arctic, which lines of this page name, are not drawn as areas of their own. Virginia, where the book has the breeding mountains begin, is not marked as a breeding land.",
+   "key_sha256": "b9694c89369ec1c7aadc51640c8c50411cc9bc82529dabefe3e58a7d96afe242",
+   "note": "The map's own words match the line: \"Lives: United States (main part), Maine, Canada. Breeds: Alaska. Winters: Louisiana, South Carolina.\" Virginia is not among the breeding lands, and the Alaska sentence (\"breed... from Alaska to […] the \"temperate North America\" sentence are as described.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "range5",
+    "habitat3",
+    "wp:lead/p1/s2",
+    "wp:Subspecies/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “there is not an individual in the Union who does not know the little Snow-bird”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1cdf8e0f30b2af5c12c97b0ed8c7da6967379527aeb209d4a5fe3993a2a29c91",
+   "note": "The words \"there is not an individual in the Union who does not know the little Snow-bird\" say that people across the Union know the bird. They do not plainly say the bird is found throughout it, and the 1840s \"Union\" did not hold all of today's main part.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maine” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the province of Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dfa4d081d86c3c33919e490a6923bb297f8fd5b1b75c392cbb86d8bf156c2e12",
+   "note": "\"I have seen the Snow-birds ... in the province of Maine\": the province of Maine is an older name for Maine, and the book says the bird was seen there. The book likely means only a part of Maine, which is no fault under the rule.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “makes its appearance in Louisiana about the beginning of November, to remain a few months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8ed8dc58b3b24f1900d361d73b8138ec570b0b482a0969b1a4e47f7ef7197714",
+   "note": "\"one of our winter visitants ... makes its appearance in Louisiana about the beginning of November, to remain a few months\" says the bird spends the winter in Louisiana. The book likely means only a part of the state.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “arrives in South Carolina in November, and departs in March”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5f691ca5d79cf787bedc8fc25ddd386a1e80bb74736942c2d950cce0c0b1c97a",
+   "note": "\"It arrives in South Carolina in November, and departs in March\" says the bird stays there through the winter months. The book likely means only a part of the state.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “temperate North America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c829532dd434ac1e28233cbbffcc35046781ad0ad30989bc0ffb3fc7628bd8c9",
+   "note": "\"common across much […]\" does not name Canada at all. A broad region with the hedge \"much of\" does not carry a fill of Canada.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "92f278e53e3a2938d73ee8d4143839c883c41c5037db2d0293d578a5a3a9cdb7",
+   "note": "\"They breed in […]\" names Alaska as a breeding area at one end of the breeding range. Read as including its ends, the span takes in Alaska.",
+   "rests_on": [
+    "wp:Subspecies/p4/s1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The snow-bird",
+   "key_sha256": "a0806790c99dc008e74184dae0d85d3573327fd84082ca9c064b691800557c32",
+   "note": "The book's heading \"COMMON SNOW-BIRD\" and its words \"So gentle and tame does it become on the least approach of hard weather\" carry the title. The lines under it, on its being familiar in winter, fit what the bird is known for.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s10",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "H:s",
+    "habits1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "38061132a061b6080ed31405cdaad271b79c47864438be1ea0b0e96b7fa7d089",
+   "note": "\"The dark-eyed […] ... long\": the figure 13–17.5 cm is the length.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e869426eb9c96ecca69ac115cbc228ae407fd525d63c704aa7d86d0a3a2450ce",
+   "note": "The lines under the title give body mass, tail and bill measurements, and the plumage (\"gray heads, necks […] ... white outer tail feathers\"). Together these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on them.",
+   "key_sha256": "1bea6726270ae46e8b9ec24e5aba874ed7d46dd3a22ef68eab74d53d0fc450e7",
+   "note": "\"The eggs are […]\" carries \"The female sits on them.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label \"On the game card, the nest is:\" stands over \"ground\", and the card prints \"nest: ground.\" It claims nothing beyond what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Generally a grown bird has a white belly, a grey head, neck and breast, and a back and wings of grey or brown; yet the details of the plumage vary to a confusing degree.",
+   "key_sha256": "52b606966e4af9d36605acdd2605bf16a6f67db991d4fb072cce0991c679e400",
+   "note": "The line matches \"Adult dark-eyed […]\". It keeps the hedge \"generally\" and the \"confusing\" variation.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Maine is filled whole as “Lives”: the book’s writer saw the bird there. Louisiana and South Carolina are filled whole as “Winters”, for the months in which the book has the bird come and go. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "7fc95c45940c02a6004e8444a6c51c927d28294dc86ae015a7ab59c589b1daed",
+   "note": "\"I have seen the Snow-birds ... in the province of Maine\" carries Lives. \"winter visitants ... makes its appearance in Louisiana about the beginning of November, to remain a few months\" and \"arrives in South Carolina in November, and departs in March\" carry Winters. The \"Named in the book, not drawn\" list stands in the map's grounds.",
+   "rests_on": [
+    "habitat3",
+    "range1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in the Union”, and the map does not draw it: the book says that everyone there knows the bird, not plainly that the bird is found all over that land.",
+   "key_sha256": "2cad330f5a6d76be2ff357bcf3d23cc2c90009e7899ebf61e21c3525f84db650",
+   "note": "\"there is not an individual in the Union who does not know the little Snow-bird\" says the bird is known by everyone there, not plainly that it is found throughout the land. \"in the Union\" stands among what is named and not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Only four States are filled: Maine, Louisiana and South Carolina from a book of the 1840s, and California, filled whole for a sentence of Wikipedia’s about the mountains in its east. The lines of this page say much more than that: North America as a whole, its temperate part, the Arctic and the book’s “Union” are not drawn. Virginia, where the book has the breeding mountains begin, is not filled either.",
+   "key_sha256": "428b46c8c60a7711c48810aac9b8bd98f2272f070f5a420b98d1786f9043773a",
+   "note": "The map fills only Maine, California, Louisiana and South Carolina. California rests on \"in the Sierra […]\". North America, its temperate part, the Arctic, \"in the Union\" and the Alleghany range \"commencing in the State of Virginia\" are not drawn.",
+   "rests_on": [
+    "range1",
+    "range5",
+    "habitat3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range2",
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "279a6eff05a65330044cdb0f60f22fb4fda059e55b9e390ce51f176b9a9f443e",
+   "note": "\"in the Sierra […]\" says the bird lives there both summer and winter. The sentence names only the eastern part, and the page's rule fills the whole land from that part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ffc7aafec1bfec09e14a325339bc0976845fea88f4a0b41cbb6806d04fab6d84",
+   "note": "The title stands over body mass (\"18 to 30 g\"), tail and bill measurements, and plumage descriptions. These are size and look, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Junco hyemalis",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The San Diego campus juncos can have up to four broods in a year; populations nearby have one or two.",
+   "key_sha256": "9c6df898545dc81f905f544430216d18122bc7a9d79a76356ba76af236b707a2",
+   "note": "The grounds say \"UCSD juncos\" can have \"as many […].\" \"Up to four\" keeps that hedge, and \"the San Diego campus juncos\" matches the population on the University […].",
+   "rests_on": [
+    "wp:Urbanization/p1/s2",
+    "wp:Urbanization/p1/s9"
+   ]
+  }
+ ]
+}

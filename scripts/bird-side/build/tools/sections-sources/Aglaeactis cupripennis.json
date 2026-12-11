@@ -1,0 +1,26 @@
+{
+ "bird": "Aglaeactis cupripennis",
+ "files": {
+  "sections/wikipedia/Shining_sunbeam.html": {
+   "url": "https://en.wikipedia.org/wiki/Shining_sunbeam",
+   "fetched": "2026-12-07T20:28:54Z",
+   "bytes": 135037,
+   "sha256": "80b397a3d4196fedd9fdb151a7d1ce63aec069ebda2b018362d26eae3907339a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1271890.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1271890.json",
+   "fetched": "2026-12-05T05:40:21Z",
+   "bytes": 112661,
+   "sha256": "67556272927bc9151a7baf54dd4c8a1a919db25df3e45494fb4a2a077772739c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1271890.html": {
+   "url": "https://www.wikidata.org/wiki/Q1271890",
+   "fetched": "2026-12-07T20:29:04Z",
+   "bytes": 409314,
+   "sha256": "dcf32d38693b8bee9ff9db655cc2b2988e7768103ff74203b98a32fcf42df68f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

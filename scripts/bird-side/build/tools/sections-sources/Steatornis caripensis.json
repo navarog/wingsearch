@@ -1,0 +1,26 @@
+{
+ "bird": "Steatornis caripensis",
+ "files": {
+  "sections/wikipedia/Oilbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Oilbird",
+   "fetched": "2026-12-08T00:05:44Z",
+   "bytes": 298781,
+   "sha256": "dbd79e7a93079ec371ee336d57bf39122e32454026f80616e8a77ed60736375b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q213785.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q213785.json",
+   "fetched": "2026-12-05T05:33:50Z",
+   "bytes": 141052,
+   "sha256": "9a884c1c3da36f37b757ede4b2082a3999845644be1a05cd0032502553a64582",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q213785.html": {
+   "url": "https://www.wikidata.org/wiki/Q213785",
+   "fetched": "2026-12-08T00:05:50Z",
+   "bytes": 509072,
+   "sha256": "68747696d1d794e2f3ef1cbadb4abff667be283576aa66cd95a99a5d222208a0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

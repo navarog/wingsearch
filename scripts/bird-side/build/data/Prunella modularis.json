@@ -1,0 +1,819 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Prunella modularis",
+ "common": "Dunnock",
+ "card": {
+  "id": 101,
+  "common": "Dunnock",
+  "set": "european",
+  "points": 1.0,
+  "wingspan_cm": 20,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The chicks in a single nest of dunnocks often have different fathers.",
+  "power": "Choose 1 other player. For each action cube on their [grassland], lay 1 [egg] on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 229,
+   "page": "93",
+   "lines": [
+    [
+     229,
+     1
+    ],
+    [
+     229,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "93",
+     "text_layer": "THE HEDGE-SPARROW. Accentor nodularis (Linnoaus).",
+     "text": "THE HEDGE-SPARROW. Accéntor moduláris (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Accentor nodularis (Linnoaus)",
+       "scan": "Accéntor moduláris (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Hedge-Sparrow”, Accentor modularis (Linnæus): the card's bird, the Dunnock, under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 229,
+   "page": "93",
+   "lines": [
+    [
+     229,
+     3
+    ],
+    [
+     229,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "93",
+     "text_layer": "The Hedge-Sparrow is resident and generally distributed throughout the British Islands: the exceptions being the bleakest of the Outer Hebrides and the Shetlands, for in the Orkneys it has bred since 1887, and is increasing.",
+     "text": "The Hedge-Sparrow is resident and generally distributed throughout the British Islands: the exceptions being the bleakest of the Outer Hebrides and the Shetlands, for in the Orkneys it has bred since 1887, and is increasing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 229,
+   "page": "93",
+   "lines": [
+    [
+     229,
+     12
+    ],
+    [
+     229,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "93",
+     "text_layer": "The Hedge-Sparrow is known by a variety of names, such as ' Dunnock,' 'Dykie,' 'Smokie,' and ' Shuffle-wing ' (the last from its peculiar action).",
+     "text": "The Hedge-Sparrow is known by a variety of names, such as ‘Dunnock,’ ‘Dykie,’ ‘Smokie,’ and ‘Shuffle-wing’ (the last from its peculiar action).",
+     "differences": [
+      {
+       "text_layer": "' Dunnock,' 'Dykie,' 'Smokie,' and ' Shuffle-wing '",
+       "scan": "‘Dunnock,’ ‘Dykie,’ ‘Smokie,’ and ‘Shuffle-wing’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 229,
+   "page": "93",
+   "lines": [
+    [
+     229,
+     14
+    ],
+    [
+     229,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "93",
+     "text_layer": "Chaucer called it ' Haysogge,' and to this day it is known in Surrey as ' Isaac '; while some well-meaning writers name it the Hedge-Accentor, to show that it is no relative of the obnoxious House-Sparrow.",
+     "text": "Chaucer called it ‘Haysogge,’ and to this day it is known in Surrey as ‘Isaac’; while some well-meaning writers name it the Hedge-Accentor, to show that it is no relative of the obnoxious House-Sparrow.",
+     "differences": [
+      {
+       "text_layer": "' Haysogge,'",
+       "scan": "‘Haysogge,’"
+      },
+      {
+       "text_layer": "' Isaac '",
+       "scan": "‘Isaac’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 229,
+   "page": "93",
+   "lines": [
+    [
+     229,
+     18
+    ],
+    [
+     229,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "93",
+     "text_layer": "In Norway the Hedge-Sparrow breeds as far north as the limit of forest growth, and eastward it occurs sparingly up to 60° N. lat. in the Ural Mountains; but from the greater part of these northern regions it migrates southwards in autumn; large numbers passing by Heligoland.",
+     "text": "In Norway the Hedge-Sparrow breeds as far north as the limit of forest growth, and eastward it occurs sparingly up to 60° N. lat. in the Ural Mountains; but from the greater part of these northern regions it migrates southwards in autumn; large numbers passing by Heligoland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 229,
+   "page": "93",
+   "lines": [
+    [
+     229,
+     22
+    ],
+    [
+     230,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "93",
+     "text_layer": "Throughout Europe, south of the Baltic, it is",
+     "text": "Throughout Europe, south of the Baltic, it is",
+     "differences": []
+    },
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "generally distributed in summer down to the northern districts of Spain, and Mr. Tait found it nesting in the valley of the Douro, in Portugal; but in Southern Spain its familiar eggs have not yet been seen.",
+     "text": "generally distributed in summer down to the northern districts of Spain, and Mr. Tait found it nesting in the valley of the Douro, in Portugal; but in Southern Spain its familiar eggs have not yet been seen.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n228/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     4
+    ],
+    [
+     230,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "In the latter country, and, in fact, along the northern shores of the Mediterranean, it is a winter-visitor; wandering to the islands and to Algeria; Canon Tristram say.s that it is resident in the Lebanon; and Von Heuglin found it in winter in Arabia Petrcea.",
+     "text": "In the latter country, and, in fact, along the northern shores of the Mediterranean, it is a winter-visitor; wandering to the islands and to Algeria; Canon Tristram says that it is resident in the Lebanon; and Von Heuglin found it in winter in Arabia Petræa.",
+     "differences": [
+      {
+       "text_layer": "say.s",
+       "scan": "says"
+      },
+      {
+       "text_layer": "Petrcea",
+       "scan": "Petræa"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     8
+    ],
+    [
+     230,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "Its south-eastern breeding limit appears to be the Caucasus.",
+     "text": "Its south-eastern breeding limit appears to be the Caucasus.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     9
+    ],
+    [
+     230,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "The nest is seldom placed far from the ground, and is generally in hedge-rows and in tangled bushes, or among heaps of dry sticks ] less frequently in ivy.",
+     "text": "The nest is seldom placed far from the ground, and is generally in hedge-rows and in tangled bushes, or among heaps of dry sticks; less frequently in ivy.",
+     "differences": [
+      {
+       "text_layer": "sticks ] less",
+       "scan": "sticks; less"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     13
+    ],
+    [
+     230,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "Roots and green moss, with hair and wool for the lining, are the materials employed; and the 4-6 blue eggs, measuring about 78 by '56 in., may frequently be found early in March; two. and sometimes three broods being reared in the season.",
+     "text": "Roots and green moss, with hair and wool for the lining, are the materials employed; and the 4–6 blue eggs, measuring about ·78 by ·56 in., may frequently be found early in March; two, and sometimes three broods being reared in the season.",
+     "differences": [
+      {
+       "text_layer": "78 by '56 in.",
+       "scan": "·78 by ·56 in."
+      },
+      {
+       "text_layer": "two. and",
+       "scan": "two, and"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     17
+    ],
+    [
+     230,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "An old and popular belief, alluded to by Chaucer, and, long after, by Shakespeare, is that the Hedge- Sparrow is usually selected by the Cuckoo as a foster-parent for its young; while the observations of Jenner and others on the behaviour of nestling Cuckoos, have tended to strengthen the idea, for, owing to the situations adopted, the nests of the Hedge-Sparrow are easily found and watched; yet it may be doubted whether the nests of the Meadow-Pipit and Pied Wagtail are not greater favourites.",
+     "text": "An old and popular belief, alluded to by Chaucer, and, long after, by Shakespeare, is that the Hedge-Sparrow is usually selected by the Cuckoo as a foster-parent for its young; while the observations of Jenner and others on the behaviour of nestling Cuckoos, have tended to strengthen the idea, for, owing to the situations adopted, the nests of the Hedge-Sparrow are easily found and watched; yet it may be doubted whether the nests of the Meadow-Pipit and Pied Wagtail are not greater favourites.",
+     "differences": [
+      {
+       "text_layer": "Hedge- Sparrow",
+       "scan": "Hedge-Sparrow"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     24
+    ],
+    [
+     230,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "The food consists of spiders, small beetles and other insects, worms, seeds, and, in severe weather, any crumbs and sweepings obtainable in the neighbourhood of habitations.",
+     "text": "The food consists of spiders, small beetles and other insects, worms, seeds, and, in severe weather, any crumbs and sweepings obtainable in the neighbourhood of habitations.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     27
+    ],
+    [
+     230,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "The short song of the Hedge-Sparrow is commenced, even in our islands, as early as February, and in the south of Europe it may be heard all through the winter.",
+     "text": "The short song of the Hedge-Sparrow is commenced, even in our islands, as early as February, and in the south of Europe it may be heard all through the winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     30
+    ],
+    [
+     230,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "The adult male has the head and nape slate-grey, streaked with brown; ear-coverts brown; back and wings rufous-brown, with umber streaks; the lower wing-coverts with buffish-white tips, which form a narrow but distinct bar; quills and tail dusky brown; chin, throat and upper breast slate-grey; belly dull white; sides and flanks pale reddish-brown, with dark streaks; bill brown, lighter at the base; legs and feet yellowish-brown.",
+     "text": "The adult male has the head and nape slate-grey, streaked with brown; ear-coverts brown; back and wings rufous-brown, with umber streaks; the lower wing-coverts with buffish-white tips, which form a narrow but distinct bar; quills and tail dusky brown; chin, throat and upper breast slate-grey; belly dull white; sides and flanks pale reddish-brown, with dark streaks; bill brown, lighter at the base; legs and feet yellowish-brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     36
+    ],
+    [
+     230,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "Length, 5*5 in.; wing to the tips of 3rd-5th and longest primaries 275 in.",
+     "text": "Length, 5·5 in.; wing to the tips of 3rd–5th and longest primaries 2·75 in.",
+     "differences": [
+      {
+       "text_layer": "5*5",
+       "scan": "5·5"
+      },
+      {
+       "text_layer": "3rd-5th",
+       "scan": "3rd–5th"
+      },
+      {
+       "text_layer": "275 in.",
+       "scan": "2·75 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 230,
+   "page": "94",
+   "lines": [
+    [
+     230,
+     36
+    ],
+    [
+     230,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "94",
+     "text_layer": "Length, 5*5 in.",
+     "text": "Length, 5·5 in.",
+     "differences": [
+      {
+       "text_layer": "5*5",
+       "scan": "5·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n229/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "name1",
+     "voice1",
+     "habitat1",
+     "nest1",
+     "habitat2",
+     "nest2",
+     "nest3",
+     "size1",
+     "nest4",
+     "food2",
+     "voice2",
+     "size2",
+     "size3",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 229,
+   "parts": [
+    [
+     "In Sutherland and",
+     "is attainable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 229,
+   "parts": [
+    [
+     "On the east coast",
+     "in spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "name1",
+  "voice1",
+  "habitat1",
+  "nest1",
+  "habitat2",
+  "nest2",
+  "nest3",
+  "size1",
+  "nest4",
+  "food2",
+  "voice2",
+  "size2",
+  "size3",
+  "number1"
+ ]
+}

@@ -1,0 +1,897 @@
+{
+ "bird": "Clanga clanga",
+ "slug": "greater-spotted-eagle",
+ "name": "Greater Spotted Eagle",
+ "sources": {
+  "wikipedia": "Greater_spotted_eagle",
+  "wikidata": "Q21090684"
+ },
+ "why": [
+  "The lead is the wet country: the article’s opening and the 1895 book both set the bird by water, and that is what parts it from the eagles nearest to it. The packet names no figure of the book, so the page has no picture and opens with its lead; the rulers of Size and look follow.",
+  "The book’s account is short (Blanford, 1895, seven passages): its older name, a male’s length in inches, the frogs of India and the single egg stand as the book’s. The map is the book’s India and Myanmar with six places from sentences of the article; Conservation sets pairs then and now on one ruler."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "An eagle of wet places",
+   "tiles": [
+    {
+     "line": {
+      "id": "wet1",
+      "say": "Most other booted eagles, the eagles of its own group, favour drier places than this one does. It likes best the land along rivers, and ponds, lakes, bogs and other waters with woods around them.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "wet2",
+      "say": "An 1895 book has an older name for this bird: the Large Spotted Eagle, Aquila maculata. It calls the bird common throughout India and Northern Burma, in “damp tracts near water”.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wet3",
+      "say": "It breeds mainly on land that rivers flood, above all where the water rises high.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "59–74",
+        "unit": "cm",
+        "as": "59 to 74 cm",
+        "on": [
+         "wp:Size/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1895 book gives a male’s length as",
+        "stat": {
+         "id": "len-book",
+         "word": "size2",
+         "from": "about 26 inches",
+         "to": "about 26 inches"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "A male’s wingspan, as reported",
+        "stat": {
+         "id": "span-m",
+         "fig": "155–177",
+         "unit": "cm",
+         "as": "155–177 cm",
+         "on": [
+          "wp:Size/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "A female’s wingspan",
+        "stat": {
+         "id": "span-f",
+         "fig": "167–185",
+         "unit": "cm",
+         "as": "167–185 cm",
+         "on": [
+          "wp:Size/p1/s6"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight, as reported",
+        "stat": {
+         "id": "wt-m",
+         "fig": "1,537–2,000",
+         "unit": "g",
+         "as": "1,537 to 2,000 g",
+         "on": [
+          "wp:Size/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "stat": {
+         "id": "wt-f",
+         "fig": "1,820–3,250",
+         "unit": "g",
+         "as": "1,820 to 3,250 g",
+         "on": [
+          "wp:Size/p1/s7"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are generally an even dark to blackish brown, with a yellow beak. Young birds are generally black-brown as well, but they carry drop-shaped spots, whitish to yellowish.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p6/s1",
+       "wp:Description/p6/s10"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The feathers of male and female look much alike, but she is the bigger bird: she can weigh up to twice as much as he does.",
+      "on": [
+       "wp:Size/p1/s2",
+       "wp:Size/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Found from the level of the sea up to",
+        "stat": {
+         "id": "alt-usual",
+         "fig": "300",
+         "unit": "m",
+         "as": "typically found from sea level to 300 m",
+         "on": [
+          "wp:Habitat/p4/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Recorded in northern Iran",
+        "stat": {
+         "id": "alt-iran",
+         "fig": "4,000",
+         "unit": "m",
+         "as": "up to 4,000 m",
+         "on": [
+          "wp:Habitat/p4/s2"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "One on migration, in Ladakh",
+        "stat": {
+         "id": "alt-ladakh",
+         "fig": "4,370",
+         "unit": "m",
+         "as": "4,370 m",
+         "on": [
+          "wp:Habitat/p4/s3"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Heights above the level of the sea. The article calls it a lowland bird."
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In winter too it is usually found in wetter country than most other eagles: marshes, lake shores, mangrove forests and the wooded mouths of rivers.",
+      "on": [
+       "wp:Habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Dietary_biology/p1/s2",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Dietary_biology/p3/s3",
+        "from": "waterfowl"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Dietary_biology/p1/s4",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals” and a frog for “amphibians”."
+    },
+    {
+     "line": {
+      "id": "eats1",
+      "say": "Its food tends to be mostly small mammals. It also takes birds, and sometimes amphibians and reptiles, mainly snakes of small to middle size; now and then small fish and insects.",
+      "on": [
+       "wp:Dietary_biology/p1/s2",
+       "wp:Dietary_biology/p1/s3",
+       "wp:Dietary_biology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eats2",
+      "say": "An 1895 book calls it a sluggish bird that in India lives chiefly on frogs, but occasionally preys on small mammals, lizards and the like.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eats3",
+      "say": "It hunts mainly in flight: to and fro over fairly open ground, a little as a harrier does, or soaring high and then dropping or diving steeply once it has seen its prey.",
+      "on": [
+       "wp:Dietary_biology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "one to three eggs",
+        "on": [
+         "wp:lead/p5/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs, by most sources",
+       "stat": {
+        "id": "incub",
+        "fig": "42–44",
+        "unit": "days",
+        "as": "42–44 days",
+        "on": [
+         "wp:Development_of_young/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "label": "Days old at first flight",
+        "stat": {
+         "id": "fledge",
+         "fig": "60–67",
+         "unit": "days",
+         "as": "60–67 days",
+         "on": [
+          "wp:Development_of_young/p6/s3"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-a",
+      "say": "The nest is a big heap of sticks. Its place is normally a tree: usually the main fork, a big side branch or the crown of a large broad-leaved tree just inside the forest.",
+      "on": [
+       "wp:Nests/p1/s1",
+       "wp:Nests/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs-a",
+      "say": "The eggs are broad and greyish white, and often plain; sometimes a few spots or blotches of dark brown may show. Two is the usual number.",
+      "on": [
+       "wp:Development_of_young/p1/s3",
+       "wp:Development_of_young/p1/s4",
+       "wp:Development_of_young/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs-b",
+      "say": "An 1895 book says that in Northern India it appears to lay a single greyish-white egg, thickly spotted and blotched with yellowish brown, and that elsewhere two to three eggs are said to be laid.",
+      "on": [
+       "size3",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In winter it is a practised pirate. It often robs other birds of prey: ospreys, black kites, marsh harriers, and other eagles too, even some of larger kinds than itself.",
+      "on": [
+       "wp:Interspecific_predatory_relationships/p4/s2",
+       "wp:Interspecific_predatory_relationships/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It tends to strike in the air, just as its victim takes off with prey and is still finding its balance.",
+      "on": [
+       "wp:Interspecific_predatory_relationships/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is quite a noisy bird at breeding time, and often calls a great deal in winter too. Its commonest call is a whistle of one syllable: soft, yet piercing, high and urgent.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s2",
+      "from": "variously transcribed as kyack, kluh, tyuck, or dyip"
+     },
+     "lead_in": "That call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Among the chicks the oldest is far bigger than the rest, and often it attacks and kills them. A pair seldom brings up more than one young bird in a year.",
+      "on": [
+       "wp:lead/p5/s4",
+       "wp:lead/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "IND",
+       "MMR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Common throughout India and Northern Burma",
+       "to": "Common throughout India and Northern Burma"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "not found in Ceylon",
+       "to": "not found in Ceylon"
+      },
+      "why": "the book says the bird is missing there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "Throughout the greater part of the Palæarctic region",
+       "to": "Throughout the greater part of the Palæarctic region"
+      },
+      "why": "a region of the animal world and no single land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "size3",
+       "from": "as far south as the Tapti",
+       "to": "as far south as the Tapti"
+      },
+      "why": "a limit (“as far south as”), and a river"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India and Myanmar are filled whole, though of Myanmar the book names only the north, as “Northern Burma”. Ceylon, today’s Sri Lanka, is left plain: the book says the bird is not found there. Tenasserim, where the book calls the bird rare, has no fill of its own; the Palæarctic region and the Tapti are not drawn.",
+    "on": [
+     "range1",
+     "range2",
+     "size3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUE",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Status_and_conservation/p6/s1",
+      "from": "European Russia"
+     }
+    },
+    {
+     "area": "su-RUA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Development_of_young/p6/s6",
+      "from": "Western Siberia"
+     }
+    },
+    {
+     "area": "BLR",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Breeding_range/p1/s3",
+      "from": "Belarus"
+     }
+    },
+    {
+     "area": "KAZ",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Breeding_range/p1/s8",
+      "from": "Kazakhstan"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Wintering_range/p1/s6",
+      "from": "Iran"
+     }
+    },
+    {
+     "area": "CN-region-east-china",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Migration/p2/s5",
+      "from": "East China"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India and Myanmar are filled from a book of 1895; the places marked “Wikipedia”, from sentences of the article. Russia in Asia is filled whole for “Western Siberia”, Belarus whole for its middle, Kazakhstan whole mainly for its north, and Iran whole for its west, north and east. The winter regions named below (the Middle East, East Africa, the upper Mediterranean, South and Southeast Asia) are not filled as wholes. Poland and Zambia, the two ends of the journey under Fun facts, are left plain.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands form a wide band from Europe’s Baltic Sea east to the Pacific Ocean: 9 million square kilometres at the least. Even so the birds are spread extremely thinly.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Nearly all of these eagles migrate. For the winter they go mainly to the Middle East, parts of East Africa, the upper basin of the Mediterranean, South Asia and Southeast Asia.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "European Russia, 1960s estimate",
+        "stat": {
+         "id": "pop-60s",
+         "fig": "1,000",
+         "unit": "pairs",
+         "as": "around 1,000 breeding pairs",
+         "on": [
+          "wp:Status_and_conservation/p6/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "European Russia, estimated to remain: fewer than",
+        "stat": {
+         "id": "pop-left",
+         "fig": "700",
+         "unit": "pairs",
+         "as": "fewer than 700 pairs",
+         "on": [
+          "wp:Status_and_conservation/p6/s1"
+         ]
+        }
+       },
+       {
+        "label": "Belarus",
+        "stat": {
+         "id": "pop-blr",
+         "fig": "150–200",
+         "unit": "pairs",
+         "as": "as many as 150–200 breeding pairs",
+         "on": [
+          "wp:Status_and_conservation/p5/s3"
+         ],
+         "q": "up to"
+        },
+        "other": true
+       }
+      ],
+      "note": "Counts of pairs. Both figures for European Russia are estimates."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the past its numbers were thought rather poorly studied, yet a strong downward trend has been found. BirdLife’s more recent estimate for the whole world is no more than 3,800 to 13,200 grown birds.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its main threats are damage to the places it lives in, and their loss. It seems very sensitive to change there, above all to wetlands being drained and to more intensive farming.",
+      "on": [
+       "wp:Threats_and_conservation_efforts/p1/s1",
+       "wp:Threats_and_conservation_efforts/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The farthest south that one of these eagles is known to have migrated is Zambia, in southern Africa: it had flown 9,270 km from a national park in Poland.",
+      "on": [
+       "wp:Migration/p7/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When it calls again and again, the sound all together has been likened to a small hound.",
+      "on": [
+       "wp:Vocalizations/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It tends to build its nest with fresh branches that still have their leaves or green needles on. That is unusual: most other birds of its family prefer sparse or leafless ones.",
+      "on": [
+       "wp:Nests/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A second name for it is the spotted eagle. Scientists once put it in the group, or genus, Aquila; now it is in a separate one, Clanga, together with the two other spotted eagles.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its group, the Aquilinae, is commonly known as the “booted eagles”: the legs of all of them are covered with feathers. Of all living birds the lesser spotted eagle is its nearest relative.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Taxonomy_and_etymology/p1/s2",
+       "wp:Taxonomy_and_etymology/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The name Clanga may come from an Ancient Greek word for “scream”, or from klangos, a Greek word that Aristotle has for some eagle.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p3/s7"
+   ],
+   "why": "stood under Its names and was read true; taken out because the checker does not find this sentence in the pinned bytes as plain words (it holds a word in Greek letters and a gloss), and a line may not rest on it"
+  },
+  {
+   "say": "Its nearest relative has a range that overlaps its own, and the two are known to pair often; the mixed pairs and their young are bad for the population of this bird, the rarer of the two.",
+   "on": [
+    "wp:lead/p6/s1",
+    "wp:lead/p6/s2"
+   ],
+   "why": "one of the dangers the article’s opening names; written and then taken out for the page’s length, as a thing hard to tell a child of ten in one line"
+  },
+  {
+   "say": "The nest can be 70 to 110 cm wide and as much as 100 cm deep.",
+   "on": [
+    "wp:Nests/p1/s1"
+   ],
+   "why": "a plain figure; the line on the nest was long without it"
+  },
+  {
+   "say": "On migration it commonly flies about 150 km in a day and can manage as much as 350 km.",
+   "on": [
+    "wp:Migration/p3/s1"
+   ],
+   "why": "a good pair of figures; left out for the page’s length (its words on the face are many), the long journey to Zambia stands under Fun facts"
+  },
+  {
+   "say": "One eagle that bred in Estonia was followed by satellite and wintered on the same stretch of the coast of Catalonia seven years running.",
+   "on": [
+    "wp:Migration/p5/s2"
+   ],
+   "why": "a fine story, but it names two more lands the map leaves plain; one journey is told already"
+  },
+  {
+   "say": "An eagle caught near Mecca in late October was followed by radio to Yemen and back to its breeding place in Siberia near Omsk.",
+   "on": [
+    "wp:Migration/p5/s1"
+   ],
+   "why": "four figures in one long sentence and six lands; too much for one line"
+  },
+  {
+   "say": "In Asia in winter it is not rare on rice fields, and sometimes it turns up at rubbish dumps.",
+   "on": [
+    "wp:Habitat/p3/s6"
+   ],
+   "why": "Habitat keeps to the heights and one line on winter; the page was at its length"
+  },
+  {
+   "say": "Grass fires and swarms of locusts often draw it in outside the breeding season.",
+   "on": [
+    "wp:Dietary_biology/p3/s8"
+   ],
+   "why": "weighed as a fun fact; the hound and the green branches are more its own"
+  },
+  {
+   "say": "At a colony of herons it often hovers to stir the birds up and then drops onto one nest for a nestling.",
+   "on": [
+    "wp:Dietary_biology/p14/s9"
+   ],
+   "why": "told of one place in India (Bharatpur); a hard scene for a child of ten"
+  },
+  {
+   "say": "In a study in a Polish national park the male’s hunts in the breeding season succeeded about one time in three, more often than those of three other eagles.",
+   "on": [
+    "wp:Dietary_biology/p4/s5",
+    "wp:Dietary_biology/p4/s6"
+   ],
+   "why": "one study; the figures need the other eagles beside them to mean anything"
+  },
+  {
+   "say": "In several Russian studies the European water vole was the main prey.",
+   "on": [
+    "wp:Dietary_biology/p11/s2",
+    "wp:Dietary_biology/p12/s2",
+    "wp:Dietary_biology/p13/s2"
+   ],
+   "why": "a fact of single studies; the food pictures and the first line of Food say what it eats in general"
+  },
+  {
+   "say": "Two later writers, quoted in the article, found the bird not very active and yet not really sluggish.",
+   "on": [
+    "wp:Dietary_biology/p3/s2"
+   ],
+   "why": "it answers the 1895 book’s word “sluggish”; kept in the notes, as the page was at its length"
+  },
+  {
+   "say": "In an experiment in Poland the younger chick was taken out of a nest, raised by people and put back when it was ready to fly; it became independent.",
+   "on": [
+    "wp:Development_of_young/p5/s1",
+    "wp:Development_of_young/p5/s5"
+   ],
+   "why": "one experiment, told over five sentences; the line on the chicks says what happens as a rule"
+  },
+  {
+   "say": "The young depend on their parents for 30 days more after they fledge.",
+   "on": [
+    "wp:Development_of_young/p7/s1"
+   ],
+   "why": "a third row for the ruler of days; left out for the page’s length"
+  },
+  {
+   "say": "The 1895 book measures a female at 27·5 in length, a male’s wing at 19·5 and a female’s at 20·5, and an egg at about 2·65 by 1·98.",
+   "on": [
+    "size2",
+    "size3"
+   ],
+   "why": "the wing is the folded wing and would be taken for the wingspan; the egg’s measure names no unit in its sentence; the male’s length stands on the face"
+  },
+  {
+   "say": "The 1895 book says it breeds on trees from April to June in Northern India.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article says breeding in the Indian subcontinent may be a thing of the past; the book’s egg is told as the book’s, the months are left out"
+  },
+  {
+   "say": "Poison, mostly not meant for it, and crashes into things people built, electric wires above all, are further dangers.",
+   "on": [
+    "wp:Threats_and_conservation_efforts/p3/s2"
+   ],
+   "why": "Conservation was full; the first dangers stand"
+  },
+  {
+   "say": "The article dates the parting of this bird and its nearest relative in two ways.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p2/s3",
+    "wp:Taxonomy_and_etymology/p2/s5"
+   ],
+   "why": "the two sentences do not agree on the time (see doubts); no date is shown"
+  },
+  {
+   "say": "Wikidata gives a clutch of 2 with a reference of its own.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the article has the clutch as a figure with a span, and the line on the eggs says that two is usual"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article’s opening gives one to three eggs, and its body says two is typical. The 1895 book says the bird appears to lay a single egg in Northern India and that elsewhere two to three are said to be laid. The article’s span stands as the figure; the book’s words stand under the line on the eggs, as the book’s. Wikidata’s 2 is not shown.",
+  "The egg’s look: the article has the eggs often unmarked, with a few dark brown marks at times; the 1895 book has an egg thickly spotted and blotched with yellowish brown. Both are told, each with its source.",
+  "The length: the article’s 59 to 74 cm stands on the face; the book’s male of about 26 inches (about 66 cm) and its female of 27·5 lie inside that span. Only the male’s length is shown, in the book’s words.",
+  "The weight and the wingspan are the article’s, for males and females apart. Wikidata’s only mass is 110 gram, marked “birth weight”, and is not shown; its wingspan of 167.5 names the Handbook of the Birds of the World as its source, a work this site links and never copies, and is not shown either. The card prints 171 cm.",
+  "“Sluggish”: the 1895 book calls it a sluggish bird; the article quotes two later writers who do not quite agree. The book’s word stands as the book’s, in Food.",
+  "When this bird and its nearest relative parted: one sentence of the article puts it about 3.6 million years back, another, three sentences on, nearly 2 million. The page gives no date.",
+  "The first flight: the article says fledging comes at 60 to 67 days; the page names the row “Days old at first flight”, a plainer word for the same thing.",
+  "The map, the book’s part: India and Myanmar are filled as “Lives” for the book’s words; the article has northern India as winter range and says that breeding in the subcontinent may be a thing of the past, while the book has it breed in Northern India. “Lives” is the word that both carry. The book’s India of 1895 was a wider land than today’s; only the area of that name is filled. Ceylon is left plain (the book says the bird is not found there). Tenasserim, rare in the book’s word, has no area of the set and lies in Myanmar, which is filled. Its entry in the list of places not drawn was doubted in three wordings (a reader is not given the map’s set and cannot check it) and is dropped; the line under the legend says that Tenasserim has no fill of its own.",
+  "The map, the article’s part: six places, each a land a sentence names. Breeds: Russia in Europe (named), Russia in Asia for Western Siberia (a part; the row “Siberia” of the rulings of 7 Dec 2026), Belarus (a part: its middle), Kazakhstan (a part: mostly its north). Winters: Iran (the sentence names three sides of it; a part), East China (named, the set’s region of that name). Many more lands are named in the article’s parts on the range; the guide keeps a map to about six, and the line under the map says what is left plain.",
+  "Belarus: one sentence lists it among lands of small separate breeding pockets, the next has its middle in the more continuous range, and a third gives it up to 150–200 breeding pairs and calls it the chief breeding area outside Russia. Two clauses meet; the land is filled whole by the narrower one that still fills it (“part”, for the second sentence), and the line under the map says that the fill is for its middle. Kazakhstan likewise: one sentence names it outright and gives its pairs, another has the bird in much of its north, with separate areas in the east and the south; it is filled whole by the clause “part”.",
+  "East China: one sentence names it outright as a main winter site; another gives the winter range inside China by provinces, as the ends of a stretch. The region is filled for the first.",
+  "Not filled though a sentence names them: lands of small separate pockets (Poland, Ukraine and others), lands named with a hedge (Finland, Spain, France, Italy, Greece and others), lands of strays (Zambia and others), and the many winter lands of which a sentence names a part.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. Two sentences of the article say the same and name no year; a third speaks of lands where the bird no longer breeds, which is no status."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p6/s3",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p4/s2",
+   "why": "no Red List status: it lists lands where the bird no longer breeds"
+  }
+ ]
+}

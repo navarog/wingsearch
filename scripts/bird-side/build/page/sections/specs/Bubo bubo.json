@@ -1,0 +1,888 @@
+{
+ "bird": "Bubo bubo",
+ "slug": "eurasian-eagle-owl",
+ "name": "Eurasian Eagle-Owl",
+ "sources": {
+  "wikipedia": "Eurasian_eagle-owl",
+  "wikidata": "Q130933"
+ },
+ "why": [
+  "The article opens with the bird’s size: it counts among the largest owls there are. So the lead is its size, with the bird measured against its own wings on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is very long (377 sentences), so the page is a choice: rulers where it gives numbers (length and wings, weights), Gould’s book of 1873 beside it where the book says something of its own (the largest of its kind, the food, the chick one day old, the scarce bird of the British Isles), and a map from the book’s four lands with six places added from sentences."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A giant among owls",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This owl ranks among the largest kinds of owl there are. Its great size, its upright ear tufts and its orange eyes set it apart.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distinguishing_from_other_species/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "56–75",
+         "unit": "cm",
+         "as": "from 56 to 75 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "131–188",
+         "unit": "cm",
+         "as": "typically has a wingspan of 131–188 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ],
+         "q": "usually"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "big-book",
+      "say": "An 1873 book calls it “unquestionably the largest and finest species” among the birds then named Bubo.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female can weigh",
+        "stat": {
+         "id": "w-f",
+         "fig": "1.75–4.6",
+         "unit": "kg",
+         "as": "from 1.75 to 4.6 kg",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "A male can weigh",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "1.2–3.2",
+         "unit": "kg",
+         "as": "from 1.2 to 3.2 kg",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "The female is the larger bird; in other ways the sexes look much alike.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "An 1873 book, though, says “the female is somewhat smaller than the male”.",
+      "on": [
+       "size21"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage is mottled blackish and tawny above, buff with darker streaks below.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:lead/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of country, mostly among mountains and rocks, often near woodland edges and scrubby ground with openings or wetland.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Conifer forest, steppe and remote places hold it too, and now and then farmland or a park-like corner of a city.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:lead/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p4/s2",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts mostly small mammals such as rabbits, but birds and bigger mammals too.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1873 book lists “fawns, hares, grouse, and other birds”, seized on the ground with its feet.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "2–4 eggs typically",
+        "on": [
+         "wp:lead/p5/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days to first hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "31–36",
+        "unit": "days",
+        "as": "31 to 36 days",
+        "on": [
+         "wp:Eggs_and_offspring_development/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds no nest. The eggs lie in a scrape, typically on a cliff ledge, among rocks or in a gully.",
+      "on": [
+       "wp:Nests/p1/s4",
+       "wp:lead/p5/s1",
+       "wp:lead/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Only the female sits on the white eggs, while her mate brings food to the nest.",
+      "on": [
+       "wp:Eggs_and_offspring_development/p1/s1",
+       "wp:Eggs_and_offspring_development/p1/s3",
+       "wp:Eggs_and_offspring_development/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Elsewhere the article says: usually one or two eggs, rarely three or four.",
+      "on": [
+       "wp:Eggs_and_offspring_development/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "By 5 or 6 weeks old the young have left the nest; both parents care for them for about five months.",
+      "on": [
+       "wp:Eggs_and_offspring_development/p4/s5",
+       "wp:lead/p5/s5"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "An 1873 book gives a chick one day old a “body covered with buffy white down”.",
+      "on": [
+       "size7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is active largely by night, above all for a few hours after the sun sets and a few before it rises.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The male’s territorial song, a deep and resonant “ooh-hu”, carries a great distance; the female’s “uh-hu” is pitched higher.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is considered a bird that never migrates: a grown bird normally holds one territory all its adult life.",
+      "on": [
+       "wp:Behaviour/p4/s1",
+       "wp:Behaviour/p3/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-NOR",
+       "SWE",
+       "su-RUE",
+       "su-RUA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Norway, Sweden, Russia, and Siberia",
+       "to": "Norway, Sweden, Russia, and Siberia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "Central Europe",
+       "to": "Central Europe"
+      },
+      "why": "a region of Europe; the words name no single land of it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "as far as the Amoor land",
+       "to": "as far as the Amoor land"
+      },
+      "why": "a limit (“as far as”): the book says how far the bird’s range reaches"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "a native of the northern regions of the Old World",
+       "to": "a native of the northern regions of the Old World"
+      },
+      "why": "a part of the world, told by a direction; the words name no single land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range21",
+       "from": "In England, Ireland, and Scotland",
+       "to": "purely accidental"
+      },
+      "why": "the book says the bird’s presence there is “purely accidental”: a straggler, not a bird that lives there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Norway’s main part, Sweden and Russia are filled whole, though the book speaks only of their “forest- or mountain-districts”. Its “Siberia” is drawn as Russia in Asia.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ESX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Spain"
+     }
+    },
+    {
+     "area": "DEU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s6",
+      "from": "Germany"
+     }
+    },
+    {
+     "area": [
+      "CHE",
+      "AUT"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s8",
+      "from": "Switzerland and Austria"
+     }
+    },
+    {
+     "area": "FIN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s12",
+      "from": "Finland"
+     }
+    },
+    {
+     "area": "sub-central-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution/p2/s3",
+      "from": "Central Asia"
+     }
+    },
+    {
+     "area": [
+      "MNG",
+      "CHN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution/p2/s7",
+      "from": "Mongolia, almost the entirety of China"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from an 1873 book: Norway’s main part, Sweden and Russia. Sentences of Wikipedia’s fill the other lands whole, though they give the bird most of Spain, Finland and China, and of Germany mostly the south and centre. Europe and Asia are not filled whole: the bird is missing from parts. England, Ireland and Scotland are not filled: the book calls its presence there “purely accidental”, and many say Britain’s pairs of today escaped from captivity. The book’s “Central Europe” and “northern regions of the Old World” are not drawn: they name no single land. Nor is its “Amoor land”, a limit of the range.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It counts among the most widespread of all owls, and lives over a large part of both Europe and Asia.",
+      "on": [
+       "wp:lead/p6/s1",
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is missing from the high Arctic tundra and from Southeast Asia’s humid rainforest.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1873 book warns that a traveller hoping to meet it in Norway or Switzerland “would probably be disappointed; for nowhere is the bird abundant”.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Today some pairs breed in Britain; many authorities say Britain’s eagle-owls escaped from captivity.",
+      "on": [
+       "wp:Occurrence_in_Great_Britain/p1/s6",
+       "wp:Occurrence_in_Great_Britain/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Europe is estimated to hold between 19,000 and 38,000 breeding pairs; numbers are thought to be falling.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The chief causes of death are of people’s making: shooting, traffic accidents and electric shocks frequently kill these owls.",
+      "on": [
+       "wp:Longevity/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "By the 1960s, after heavy persecution, it was deemed extinct in Germany as a breeding bird; large programmes then set owls free there.",
+      "on": [
+       "wp:Conservation_and_reintroductions/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An eagle-owl landed in Helsinki’s crowded Olympic Stadium during a football match in June 2007, and play stopped for six minutes.",
+      "on": [
+       "wp:Habitat/p3/s6",
+       "wp:Habitat/p3/s7"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Finland’s football team has been nicknamed Huuhkajat ever since: Finnish for these owls.",
+      "on": [
+       "wp:Habitat/p3/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A wild bird’s life can last as long as 20 years. In zoos, some may have survived as long as 68 years.",
+      "on": [
+       "wp:Longevity/p1/s2",
+       "wp:Longevity/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, formally described it in 1758.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Germany and some other parts of Europe it is widely called “uhu”, after its song.",
+      "on": [
+       "wp:Behaviour/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account “Eagle Owl”, with the scientific name Bubo maximus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p6/s2",
+   "why": "the same status as Wikidata’s (least concern), given as the IUCN’s; the sentence names no year for it"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (least concern), given as the IUCN’s; the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s6",
+   "why": "a listing in an appendix of the treaty on trade in wild species (CITES): not a Red List status, and no year"
+  },
+  {
+   "on": "wp:Effect_on_conservation-dependent_species/p1/s3",
+   "why": "speaks of the rare animals this owl preys on: no status of the owl itself"
+  },
+  {
+   "on": "wp:Effect_on_conservation-dependent_species/p1/s4",
+   "why": "the statuses it names are those of the animals the owl hunts, not the owl’s own"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The very largest birds possibly reach 2 m across the wings.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a “possibly” on top of the ruler’s span; left out for length"
+  },
+  {
+   "say": "People sometimes speak of it as the largest owl in the world; yet on average Blakiston’s fish owl weighs a little more, and the great grey owl is a little longer.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a comparison with two other owls; the lead says what the article’s opening says, and the page had to be cut by half"
+  },
+  {
+   "say": "The male’s ear tufts are reported to stand more upright than the female’s.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a report, and a small thing; left out for length"
+  },
+  {
+   "say": "Feathers cover the legs and feet almost down to the talons; the wings and the tail are barred.",
+   "on": [
+    "wp:Description/p3/s8",
+    "wp:lead/p2/s5"
+   ],
+   "why": "left out for length; Size and look keeps the colours"
+  },
+  {
+   "say": "The bird can be found as high as 2,100 m (Alps), 4,500 m (Himalayas) and 4,700 m (Tibetan Plateau); it lives down at sea level too.",
+   "on": [
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ],
+   "why": "a ruler of three heights was written and taken out again before the first round: it cost three statements and some forty words, and its names are mountains the map cannot show"
+  },
+  {
+   "say": "An 1873 book places the bird in the forest or mountain districts of the lands it names.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the map’s legend and the line under it already rest on this passage"
+  },
+  {
+   "say": "Fish, amphibians, reptiles, large insects and other invertebrates are its lesser prey.",
+   "on": [
+    "wp:lead/p4/s3"
+   ],
+   "why": "left out for length; the first Food line gives the main prey"
+  },
+  {
+   "say": "It takes almost any prey of a fitting size that it meets, most often whatever is common nearby, rats, mice and pigeons among them.",
+   "on": [
+    "wp:Effect_on_conservation-dependent_species/p1/s1",
+    "wp:Effect_on_conservation-dependent_species/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It hunts by sight first and by ear second.",
+   "on": [
+    "wp:Standard_measurements_and_physiology/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book reckons that a pair must range over a wide area and need a great deal of food.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s own guess (“must be”), with no figure"
+  },
+  {
+   "say": "In thick forest its nests have often been found on the ground; an 1873 book, too, says it does not always breed on rocks.",
+   "on": [
+    "wp:Nests/p1/s8",
+    "nest21"
+   ],
+   "why": "left out for length; the first Nesting line gives the usual places"
+  },
+  {
+   "say": "Three days normally pass between one egg and the next, and the first chick hatches a day or two before the second.",
+   "on": [
+    "wp:Eggs_and_offspring_development/p1/s1",
+    "wp:Eggs_and_offspring_development/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "At about 7 or 8 weeks the young typically manage weak flights of a few metres; their eyes open four days after hatching.",
+   "on": [
+    "wp:Eggs_and_offspring_development/p4/s5",
+    "wp:Eggs_and_offspring_development/p3/s4"
+   ],
+   "why": "left out for length; the article gives several spans for the young that do not quite agree"
+  },
+  {
+   "say": "An 1873 book says that no person in England had bred the bird so successfully as Mr. Edward Fountaine, who told its writer he had reared thirty-five birds out of forty-six eggs.",
+   "on": [
+    "nest9"
+   ],
+   "why": "a breeder’s tally of 1873, of birds he kept, not of wild ones; it stood under a fun fact and was cut for length. England is named there for the man, not as a place of the wild bird"
+  },
+  {
+   "say": "In the north of its range, where midsummer has almost no night, it has been recorded hunting in daylight.",
+   "on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "More often than not a pair stays together for life.",
+   "on": [
+    "wp:Territoriality/p1/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its flight is strong and direct, usually shallow wingbeats and long, fast glides.",
+   "on": [
+    "wp:Behaviour/p3/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "When cornered, grown birds and nestlings alike may now and then raise their wings in a half-circle, puff up and snap their bills.",
+   "on": [
+    "wp:Parental_behaviour/p1/s9"
+   ],
+   "why": "a fourth tile of Behaviour; left out for length"
+  },
+  {
+   "say": "In guarding a territory the white throat patch counts nearly as much as the voice: males often attacked stuffed owls whose white throat was flared.",
+   "on": [
+    "wp:Territoriality/p1/s5",
+    "wp:Territoriality/p1/s6"
+   ],
+   "why": "a third fun fact, written and cut for length"
+  },
+  {
+   "say": "One ringed wild bird was met again at an age of 27 years 9 months.",
+   "on": [
+    "wp:Longevity/p1/s5"
+   ],
+   "why": "the fun fact keeps the two round figures: 20 years for wild birds, 68 for zoo birds"
+  },
+  {
+   "say": "In Russia its range is enormous and stops only around the tree line.",
+   "on": [
+    "wp:Distribution/p2/s1"
+   ],
+   "why": "left out for length; Russia is filled on the map from the book"
+  },
+  {
+   "say": "The article names many more lands singly: Portugal, France, the Low Countries, Italy, the Balkans, Turkey, Iran, Pakistan, Korea, Japan and others.",
+   "on": [
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s8"
+   ],
+   "why": "the guide asks for about six places from sentences; the six chosen are those the page’s own lines lean on, and the west-to-east breadth"
+  },
+  {
+   "say": "In 25 published studies, electric shocks made up 38.2% of reported deaths on average.",
+   "on": [
+    "wp:Anthropogenic_mortality/p1/s1"
+   ],
+   "why": "left out for length; the second Conservation line names the causes"
+  },
+  {
+   "say": "The largest release, in the Eifel region between the 1970s and the 1990s, set free more than a thousand owls; whether it succeeded is disputed.",
+   "on": [
+    "wp:Conservation_and_reintroductions/p3/s2",
+    "wp:Conservation_and_reintroductions/p3/s3"
+   ],
+   "why": "left out for length; the third Conservation line tells of the programmes"
+  },
+  {
+   "say": "The whole population is put at 100,000 to 500,000 birds in one place of the article and at 250,000 to 2,500,000 in another.",
+   "on": [
+    "wp:lead/p6/s2",
+    "wp:Status/p1/s2"
+   ],
+   "why": "two counts in one article that do not agree; the page shows Europe’s pairs only"
+  },
+  {
+   "say": "The trade convention CITES has it in its second appendix.",
+   "on": [
+    "wp:Status/p1/s6"
+   ],
+   "why": "a treaty’s list, not a status; named in status_read"
+  },
+  {
+   "say": "Tame birds have now and then been used to scare gulls and other big birds off places where they would nest.",
+   "on": [
+    "wp:lead/p6/s5"
+   ],
+   "why": "a fourth fun fact; left out for length"
+  },
+  {
+   "say": "Its genus, Bubo, dates from 1805 and from André Duméril.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book also speaks of it as the Great Horned or Eagle Owl.",
+   "on": [
+    "range1"
+   ],
+   "why": "the heading’s name stands; “great horned owl” is today the name of the American bird, which the same passage names as another species"
+  },
+  {
+   "say": "Wikidata has a grown male at 2.38 kg and a grown female at 2.992 kg.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside the article’s spans, which stand on the ruler; the item does not say what kind of figures they are"
+  },
+  {
+   "say": "Wikidata has a weight of 80 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching, only an egg weight of 75–80 g or so"
+  },
+  {
+   "say": "Wikidata calls the bird nocturnal.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the first Behaviour line says so from the article, with its hedge"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "Length: the first draft had 72 statements and 1,619 words on the face. It was cut before the first round to 52 statements and 895 words (now 51 and 899); thirty-two facts stand under candidates. Range takes about 285 of the words: the legend, the line under it and the line under the map.",
+  "Which sex is larger: the article says the female (and gives weights that show it); Gould’s book of 1873 says the female is somewhat smaller than the male. Both are shown, the book’s in its own words under the article’s line.",
+  "The clutch: the article’s opening gives 2 to 4 eggs as typical; its part on eggs gives a smaller clutch as usual (one or two), with three or four as rare and six as an exception; elsewhere it gives means between about 1.6 and 2.7. Wikidata’s “litter size” is 2.8, a figure with a fraction, which a page may not show as a count. The opening’s span is the figure; the other sentence is told in a small line under the line on the eggs.",
+  "Days on the eggs: the article gives 31–36 days of sitting before the first chick is out; the figure’s name says “to first hatching”.",
+  "The young: the article gives several spans (leaving the nest at 5–6 weeks, or 5–7 weeks from a high nest, or 22–25 days from one on the ground; cared for about five months, or 20 to 24 weeks). The page keeps the plainest pair.",
+  "The wingspan: the article’s opening gives 188 cm for females, its description 131–188 cm as typical, with 2 m as a possible extreme; the game card has 174 cm; Wikidata’s 174 cm cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown.",
+  "The size of the range: one place of the article gives it as about 51.4 million and another as about 32 million, both written as lengths in km with square miles in brackets: the unit is plainly garbled, and neither is used.",
+  "Wikidata’s “endemic to: Namdapha National Park” cannot be meant of a bird of two continents, and is not shown.",
+  "The binomial of 1758: the article writes it with a spelling that looks like a slip, so the Names line gives the describer and the year and not the name.",
+  "The map, the book’s part. Passage habitat1 names Central Europe, Norway, Sweden, Russia and Siberia, as far as the Amoor land. Filled: Norway as its main part (ruling 1), Sweden, Russia beside Siberia as Russia in Europe, Siberia as Russia in Asia (ruling 3’s row). One legend entry holds the four names in the book’s own row of words. Not drawn: Central Europe (a region, no single land), the Amoor land (a limit), and range1’s northern regions of the Old World.",
+  "The map, England, Ireland and Scotland: the book (range21) calls the bird extremely scarce there and its presence purely accidental, which is a straggler in so many words: not filled, under not_drawn. The article has some pairs breeding in Britain today and says that many authorities hold them to be escaped birds, with the bird arguably not native: a few pairs, cut off by the sea and of doubtful origin, so I did not fill the United Kingdom for a sentence either. The line under the map says both. The builder left this to me; it can be ruled the other way.",
+  "The map, Switzerland: the book (nest1) names it only as a land where a traveller hopes to meet the bird and would probably be disappointed. The fill rests on a sentence of the article that names Switzerland and Austria outright, so the land is in the legend as Wikipedia’s and the book’s words are not used for it.",
+  "The map, places from sentences: Spain (as its main part, ruling 1), Germany, Switzerland with Austria, Finland, Central Asia (an area of the set by that name, five lands) and Mongolia with China. Spain, Finland and China are given by their sentences in most or nearly all of the land, Germany mostly in its south and centre; each is filled whole and the line under the map says so. They were chosen because lines of the page lean on them (the stadium in Helsinki, the releases in Germany, the book’s Switzerland) and for the breadth from west to east. Every other land the article names is left unfilled.",
+  "The map, Europe and Asia: the article gives the bird a large part of each and names them as wholes. Neither is filled whole: the bird is missing from parts of both (a Range line says which), and a fill of Europe would also lie over the book’s Norway, Sweden and Russia. Southeast Asia and the Arctic tundra are named in that Range line as places the bird is missing from; the line under the map does not name them again.",
+  "S3: five sentences are found by the generator’s words. Two give the IUCN’s status as Wikidata has it and no year; one names an appendix of CITES; two speak of the statuses of animals the owl preys on. None is shown beside the status; all are in status_read. A sentence on the bird being deemed extinct in Germany as a breeding bird by the 1960s is told in a Conservation line: it is no listing.",
+  "Food pictures: “rodents” under the rat was read before (a stand-in, named under the pictures); no new pair, so nothing waits for the reader of pictures. A rabbit under “rabbits” was tried and taken out: that pair has been read for another bird’s page only. Rabbits and birds are said in the line."
+ ]
+}

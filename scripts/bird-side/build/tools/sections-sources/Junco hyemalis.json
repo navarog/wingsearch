@@ -1,0 +1,26 @@
+{
+ "bird": "Junco hyemalis",
+ "files": {
+  "sections/wikipedia/Dark-eyed_junco.html": {
+   "url": "https://en.wikipedia.org/wiki/Dark-eyed_junco",
+   "fetched": "2026-12-08T00:09:32Z",
+   "bytes": 276101,
+   "sha256": "3dffd7f196ccdbc74dc83de989d875f9b90e0f6055cf014d96e656ceb189848c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q525818.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q525818.json",
+   "fetched": "2026-12-05T02:40:52Z",
+   "bytes": 160945,
+   "sha256": "10f110c82ae642e24b4b2b0b21cda177313f8fdb98abe90364a20a898d3489ca",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q525818.html": {
+   "url": "https://www.wikidata.org/wiki/Q525818",
+   "fetched": "2026-12-08T00:09:43Z",
+   "bytes": 599779,
+   "sha256": "890368d403e88ed82b949ae64ab2aba95eab7e69975ec1f79f659f92e04cc52e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

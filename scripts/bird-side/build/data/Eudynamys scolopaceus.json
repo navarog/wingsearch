@@ -1,0 +1,1375 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eudynamys scolopaceus",
+ "common": "Asian Koel",
+ "card": {
+  "id": 359,
+  "common": "Asian Koel",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 62,
+  "egg_limit": 0.0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Male koels may distract a bird from its nest so their partner can lay eggs there.",
+  "power": "When another player takes the “lay eggs” action, this bird lays 1 [egg] on another bird with a [platform] nest. You may go 3 over its egg limit while using this power.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 333,
+   "page": "251",
+   "lines": [
+    [
+     333,
+     6
+    ],
+    [
+     333,
+     7
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "251",
+     "text_layer": "EUDYNAMYS HONORATA. (THE INDIAN KOEL.)",
+     "text": "EUDYNAMYS HONORATA. (THE INDIAN KOEL.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Eudynamys honorata, “The Indian Koel”: the card's bird under its older name",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n332/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 333,
+   "page": "251",
+   "lines": [
+    [
+     333,
+     31
+    ],
+    [
+     333,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "251",
+     "text_layer": "Iris crimson; bill pale bluish green, blackish or dusky round the nostrils; legs and feet leaden blue.",
+     "text": "Iris crimson; bill pale bluish green, blackish or dusky round the nostrils; legs and feet leaden blue.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 334,
+   "page": "252",
+   "lines": [
+    [
+     334,
+     19
+    ],
+    [
+     334,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "252",
+     "text_layer": "The several species of Koel which inhabit the region to the east of the Bay of Bengal and the Malayan archipelago are closely allied, the males being black, and the chief specific difference lying in the coloration of the females.",
+     "text": "The several species of Koel which inhabit the region to the east of the Bay of Bengal and the Malayan archipelago are closely allied, the males being black, and the chief specific difference lying in the coloration of the females.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 334,
+   "page": "252",
+   "lines": [
+    [
+     334,
+     30
+    ],
+    [
+     334,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "252",
+     "text_layer": "Distribution —The Koel is found all over the low country.",
+     "text": "Distribution.—The Koel is found all over the low country.",
+     "differences": [
+      {
+       "text_layer": "Distribution —The",
+       "scan": "Distribution.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 334,
+   "page": "252",
+   "lines": [
+    [
+     334,
+     30
+    ],
+    [
+     334,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "252",
+     "text_layer": "It is equally common in the northern and southern portions of the island, including the Jaffna peninsula.",
+     "text": "It is equally common in the northern and southern portions of the island, including the Jaffna peninsula.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 334,
+   "page": "252",
+   "lines": [
+    [
+     334,
+     40
+    ],
+    [
+     334,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "252",
+     "text_layer": "On the continent this noisy bird is very common in most parts of the Indian peninsula.",
+     "text": "On the continent this noisy bird is very common in most parts of the Indian peninsula.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 334,
+   "page": "252",
+   "lines": [
+    [
+     334,
+     40
+    ],
+    [
+     334,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "252",
+     "text_layer": "It is abundant in Ramisserum Island and on the south coast of India; in the Palani hills it likewise occurs; in the Deccan it is common and widely distributed.",
+     "text": "It is abundant in Ramisserum Island and on the south coast of India; in the Palani hills it likewise occurs; in the Deccan it is common and widely distributed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 334,
+   "page": "252",
+   "lines": [
+    [
+     334,
+     50
+    ],
+    [
+     335,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "252",
+     "text_layer": "Habits.—This is one of the noisiest birds in Ceylon, making the woods and paddy-fields ring with its",
+     "text": "Habits.—This is one of the noisiest birds in Ceylon, making the woods and paddy-fields ring with its",
+     "differences": []
+    },
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "peculiar scale-like call.",
+     "text": "peculiar scale-like call.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n333/mode/1up",
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     1
+    ],
+    [
+     335,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "It frequents groves of trees, compounds, wooded knolls in paddy-fields, and jungle near water or bordering open ground.",
+     "text": "It frequents groves of trees, compounds, wooded knolls in paddy-fields, and jungle near water or bordering open ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     2
+    ],
+    [
+     335,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "It is a skulking bird, loving concealment in thick trees and tangled bushes, and delighting in the shady foliage of trees which are matted at the top with creepers.",
+     "text": "It is a skulking bird, loving concealment in thick trees and tangled bushes, and delighting in the shady foliage of trees which are matted at the top with creepers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     5
+    ],
+    [
+     335,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "It is the male which utters the peculiar note kw-il, ku-il, or koyo koyo, which mounts each time higher and higher and increases in vigour until it fairly rings through the woods; he is usually perched in some thick tree, and when he has finished his vociferation one or two females may be seen issuing from their places of concealment and flying towards him.",
+     "text": "It is the male which utters the peculiar note ku-il, ku-il, or koyo koyo, which mounts each time higher and higher and increases in vigour until it fairly rings through the woods; he is usually perched in some thick tree, and when he has finished his vociferation one or two females may be seen issuing from their places of concealment and flying towards him.",
+     "differences": [
+      {
+       "text_layer": "kw-il",
+       "scan": "ku-il"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     9
+    ],
+    [
+     335,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "This cry may often be heard at night.",
+     "text": "This cry may often be heard at night.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     12
+    ],
+    [
+     335,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "The Koel is almost exclusively a fruit-eating species, and feeds greedily on all sorts of luscious seeds and berries; from the stomach of a male I once took two entire nuts of the Kitool-palm: it is fond of the banyanfruit, but in Ceylon does not much affect localities in which this tree grows.",
+     "text": "The Koel is almost exclusively a fruit-eating species, and feeds greedily on all sorts of luscious seeds and berries; from the stomach of a male I once took two entire nuts of the Kitool-palm: it is fond of the banyan-fruit, but in Ceylon does not much affect localities in which this tree grows.",
+     "differences": [
+      {
+       "text_layer": "banyanfruit",
+       "scan": "banyan-fruit"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     14
+    ],
+    [
+     335,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "Blyth states that it ejects the large seeds of any fruit that it has eaten by the mouth: he syllabizes another note uttered by the male as ho-whu-ho; but I have not heard this.",
+     "text": "Blyth states that it ejects the large seeds of any fruit that it has eaten by the mouth: he syllabizes another note uttered by the male as ho-whu-ho; but I have not heard this.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     16
+    ],
+    [
+     335,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "Both sexes are much more noisy in May and June than at other times as this is the breeding-season in Ceylon.",
+     "text": "Both sexes are much more noisy in May and June than at other times, as this is the breeding-season in Ceylon.",
+     "differences": [
+      {
+       "text_layer": "other times as",
+       "scan": "other times, as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     18
+    ],
+    [
+     335,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "Layard remarks that the natives so much admire the note of this bird, that their poets compare it to the voices of their mistresses, which, however, as he aptly continues, cannot be very soft, for the Koel can be heard a mile away!",
+     "text": "Layard remarks that the natives so much admire the note of this bird, that their poets compare it to the voices of their mistresses, which, however, as he aptly continues, cannot be very soft, for the Koel can be heard a mile away!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     21
+    ],
+    [
+     335,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "Nidification—In the Western Province this parasitic Cuckoo breeds in May and June, laying nearly always in the nest of Corvus levaillanti (the Black Crow), and not in that of the smaller citizen species, as in India, for the simple reason that the latter does not inhabit the jungle to which the Koel resorts to rear its young.",
+     "text": "Nidification.—In the Western Province this parasitic Cuckoo breeds in May and June, laying nearly always in the nest of Corvus levaillanti (the Black Crow), and not in that of the smaller citizen species, as in India, for the simple reason that the latter does not inhabit the jungle to which the Koel resorts to rear its young.",
+     "differences": [
+      {
+       "text_layer": "Nidification—In",
+       "scan": "Nidification.—In"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size14",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 335,
+   "page": "253",
+   "lines": [
+    [
+     335,
+     46
+    ],
+    [
+     335,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "253",
+     "text_layer": "The average size of these eggs was 1°31 by 0°95 inch.",
+     "text": "The average size of these eggs was 1·31 by 0·95 inch.",
+     "differences": [
+      {
+       "text_layer": "1°31",
+       "scan": "1·31"
+      },
+      {
+       "text_layer": "0°95",
+       "scan": "0·95"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size15",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 333,
+   "page": "251",
+   "lines": [
+    [
+     333,
+     29
+    ],
+    [
+     333,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "251",
+     "text_layer": "Adult male. Length 15:0 to 15:3 inches; wing 7:0 to 7-4; tail 7-0 to 7-5; tarsus 1-15 to 1:2; outer anterior toe 1:25, its claw (straight) 0-45; bill to gape 1°55.",
+     "text": "Adult male. Length 15·0 to 15·3 inches; wing 7·0 to 7·4; tail 7·0 to 7·5; tarsus 1·15 to 1·2; outer anterior toe 1·25, its claw (straight) 0·45; bill to gape 1·55.",
+     "differences": [
+      {
+       "text_layer": "15:0",
+       "scan": "15·0"
+      },
+      {
+       "text_layer": "15:3",
+       "scan": "15·3"
+      },
+      {
+       "text_layer": "7:0",
+       "scan": "7·0"
+      },
+      {
+       "text_layer": "7-4",
+       "scan": "7·4"
+      },
+      {
+       "text_layer": "7-0",
+       "scan": "7·0"
+      },
+      {
+       "text_layer": "7-5",
+       "scan": "7·5"
+      },
+      {
+       "text_layer": "1-15",
+       "scan": "1·15"
+      },
+      {
+       "text_layer": "1:2;",
+       "scan": "1·2;"
+      },
+      {
+       "text_layer": "1:25",
+       "scan": "1·25"
+      },
+      {
+       "text_layer": "0-45",
+       "scan": "0·45"
+      },
+      {
+       "text_layer": "1°55",
+       "scan": "1·55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 11 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size16",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 333,
+   "page": "251",
+   "lines": [
+    [
+     333,
+     34
+    ],
+    [
+     333,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "251",
+     "text_layer": "Adult female. Length 15:5 to 16:5 inches; wing 7-3 to 7°75; tail 7-8; tarsus 1:25; outer anterior toe 1-3, claw (straight) 0°45.",
+     "text": "Adult female. Length 15·5 to 16·5 inches; wing 7·3 to 7·75; tail 7·8; tarsus 1·25; outer anterior toe 1·3, claw (straight) 0·45.",
+     "differences": [
+      {
+       "text_layer": "15:5",
+       "scan": "15·5"
+      },
+      {
+       "text_layer": "16:5",
+       "scan": "16·5"
+      },
+      {
+       "text_layer": "7-3",
+       "scan": "7·3"
+      },
+      {
+       "text_layer": "7°75",
+       "scan": "7·75"
+      },
+      {
+       "text_layer": "7-8",
+       "scan": "7·8"
+      },
+      {
+       "text_layer": "1:25",
+       "scan": "1·25"
+      },
+      {
+       "text_layer": "1-3",
+       "scan": "1·3"
+      },
+      {
+       "text_layer": "0°45",
+       "scan": "0·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "range2",
+     "range3",
+     "range7",
+     "range8",
+     "voice1",
+     "habitat1",
+     "habitat2",
+     "voice2",
+     "voice3",
+     "food1",
+     "food2",
+     "nest3",
+     "voice4",
+     "nest4",
+     "size14",
+     "size15",
+     "size16"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 333,
+   "parts": [
+    "Nat. i. p. 169 (female) (1766); Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 333,
+   "parts": [
+    "Nat. i. p. 170. no. 12 (male) (1766)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 333,
+   "parts": [
+    [
+     "A. S. B. p. 73",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 333,
+   "parts": [
+    "Hist. 1854, xiii. p. 451; Horsf. & Moore, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 333,
+   "parts": [
+    [
+     "E. I. Co. p.",
+     "1874, p. 16."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 333,
+   "parts": [
+    [
+     "Eudynamys honorata, Walden,",
+     "Ball, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 333,
+   "parts": [
+    [
+     "Feath. 1874, p.",
+     "Hume, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 333,
+   "parts": [
+    [
+     "Birds, p. 58",
+     "Bengal, Daubent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 333,
+   "parts": [
+    [
+     "Above metallic brownish",
+     "tail 2x2"
+    ],
+    {
+     "leaf": 334,
+     "p": [
+      "barred with white,",
+      "with fulyous."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 334,
+   "parts": [
+    [
+     "Males in nestling",
+     "feet plumbeous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 334,
+   "parts": [
+    [
+     "A male from Madras",
+     "7:8 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 334,
+   "parts": [
+    "wing 7-2 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 334,
+   "parts": [
+    [
+     "I have measured",
+     "8-0 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 334,
+   "parts": [
+    [
+     "E. ransomi, from",
+     "£. orientalis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 334,
+   "parts": [
+    [
+     "An example, male,",
+     "with black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 334,
+   "parts": [
+    "wing 8-1 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 334,
+   "parts": [
+    [
+     "On the east side",
+     "the north-east."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 334,
+   "parts": [
+    [
+     "It is numerous",
+     "of Trincomalie."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 334,
+   "parts": [
+    [
+     "In the interior",
+     "distribution there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 334,
+   "parts": [
+    [
+     "Mr. Ball says",
+     "jungly districts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 334,
+   "parts": [
+    [
+     "Further to the",
+     "until October."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 334,
+   "parts": [
+    [
+     "Adam remarks that",
+     "the year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 334,
+   "parts": [
+    [
+     "Mr. Hume found",
+     "their eggs.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 335,
+   "parts": [
+    [
+     "Iam indebted to",
+     "of Keesbawa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 335,
+   "parts": [
+    [
+     "The following are",
+     "4: Koel’s."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 335,
+   "parts": [
+    [
+     "Two were of a",
+     "0:9 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 335,
+   "parts": [
+    [
+     "The other two",
+     "3 Koel’s."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 335,
+   "parts": [
+    [
+     "Ground-colour olivaceous green,",
+     "4 Koel’s."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 335,
+   "parts": [
+    [
+     "The other two were of a greenish",
+     "2 Koel’s."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 335,
+   "parts": [
+    "Dimensions, 1:18 by 0-92 inch and 1:15 by 0°95 inch."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 335,
+   "parts": [
+    [
+     "In India the",
+     "the Koel."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 336,
+   "parts": [
+    "that this is why the nest of the Common Grey Crow is chosen."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 336,
+   "parts": [
+    [
+     "These clever birds",
+     "the breeding-season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 336,
+   "parts": [
+    [
+     "When the female",
+     "the male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 336,
+   "parts": [
+    [
+     "It is supposed",
+     "Cuckoo thriving.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "range2",
+  "range3",
+  "range7",
+  "range8",
+  "voice1",
+  "habitat1",
+  "habitat2",
+  "voice2",
+  "voice3",
+  "food1",
+  "food2",
+  "nest3",
+  "voice4",
+  "nest4",
+  "size14",
+  "size15",
+  "size16"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Tringa semipalmata",
+ "files": {
+  "sections/wikipedia/Willet.html": {
+   "url": "https://en.wikipedia.org/wiki/Willet",
+   "fetched": "2026-12-07T12:57:12Z",
+   "bytes": 240649,
+   "sha256": "4de62c54aeb2c7fee57524b618650e841fff53568aa52d292e14d2bdd7e458a0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q831611.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q831611.json",
+   "fetched": "2026-12-05T02:48:52Z",
+   "bytes": 147263,
+   "sha256": "1ea00764462d09abc6ae4e2933a784639faaa62fc2d33a8e061a63fbfdfbdce9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q831611.html": {
+   "url": "https://www.wikidata.org/wiki/Q831611",
+   "fetched": "2026-12-07T12:57:43Z",
+   "bytes": 529271,
+   "sha256": "3532daed6ba8e1202f7891b15081060152287ea0eb9e388a561614c224ce45c5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

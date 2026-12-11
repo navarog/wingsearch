@@ -1,0 +1,752 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anthochaera carunculata",
+ "common": "Red Wattlebird",
+ "card": {
+  "id": 329,
+  "common": "Red Wattlebird",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 49,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "nectar": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These noisy, aggressive birds will drive off smaller birds from a good nectar source.",
+  "power": "Gain 1 [nectar] from the supply for each bird with a wingspan less than 49cm in your [forest].",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     0
+    ],
+    [
+     233,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "ANTHOCHARA CARUNCULATA. Wattled Honey-eater.",
+     "text": "ANTHOCHÆRA CARUNCULATA. Wattled Honey-eater.",
+     "differences": [
+      {
+       "text_layer": "ANTHOCHARA",
+       "scan": "ANTHOCHÆRA"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Anthochæra carunculata”, “Wattled Honey-eater”: the card’s bird, the Red Wattlebird, under Gould’s English name for it",
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     11
+    ],
+    [
+     233,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "Djung-gung, Aborigines of Western Australia.",
+     "text": "Djung-gung, Aborigines of Western Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name8",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     12
+    ],
+    [
+     233,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "Wattle Bird of the Colonists.",
+     "text": "Wattle Bird of the Colonists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     13
+    ],
+    [
+     233,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "Tuis, the true Merops curunculatus of the older writers, enjoys an unusually wide range of habitat, extending as it does over the whole of the southern portion of the continent, being equally as abundant in Southern and Western Australia as in New South Wales; how far it may extend to the northward has not yet been ascertained; it does not inhabit Van Diemen’s Land.",
+     "text": "This, the true Merops carunculatus of the older writers, enjoys an unusually wide range of habitat, extending as it does over the whole of the southern portion of the continent, being equally as abundant in Southern and Western Australia as in New South Wales; how far it may extend to the northward has not yet been ascertained; it does not inhabit Van Diemen’s Land.",
+     "differences": [
+      {
+       "text_layer": "Tuis, the",
+       "scan": "This, the"
+      },
+      {
+       "text_layer": "curunculatus",
+       "scan": "carunculatus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     16
+    ],
+    [
+     233,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "I observed it to be very numerous in all the high gum-trees around Adelaide, in most parts of the interior, and in all the apple-tree flats and forests of Eucalypti of New South Wales.",
+     "text": "I observed it to be very numerous in all the high gum-trees around Adelaide, in most parts of the interior, and in all the apple-tree flats and forests of Eucalypti of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     19
+    ],
+    [
+     233,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "It is a showy active bird, constantly engaged in flying from tree to tree and searching among the flowers for its food, which consists of honey, insects, and occasionally berries.",
+     "text": "It is a showy active bird, constantly engaged in flying from tree to tree and searching among the flowers for its food, which consists of honey, insects, and occasionally berries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     21
+    ],
+    [
+     233,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "In disposition it is generally shy and wary, but at times is confident and bold: it is usually seen in pairs, and the males are very pugnacious.",
+     "text": "In disposition it is generally shy and wary, but at times is confident and bold: it is usually seen in pairs, and the males are very pugnacious.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     22
+    ],
+    [
+     233,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "Its habits and manners, in fact, closely resemble those of the 4. inauris, and like that bird, it utters with distended throat a harsh disagreeable note.",
+     "text": "Its habits and manners, in fact, closely resemble those of the A. inauris, and like that bird, it utters with distended throat a harsh disagreeable note.",
+     "differences": [
+      {
+       "text_layer": "the 4. inauris",
+       "scan": "the A. inauris"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     25
+    ],
+    [
+     233,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "Its flight is slow and uneven, and rarely extends to any great distance.",
+     "text": "Its flight is slow and uneven, and rarely extends to any great distance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     26
+    ],
+    [
+     233,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "It breeds in September and October.",
+     "text": "It breeds in September and October.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     26
+    ],
+    [
+     233,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "The nests observed by myself in the Upper Hunter district were placed on the horizontal branches of the 4ngophore, and were of a large rounded form, composed of small sticks and lined with fine grasses; those found by Mr. Gilbert in Western Australia were formed of dried sticks, without any kind of lining, and were placed in the open bushes.",
+     "text": "The nests observed by myself in the Upper Hunter district were placed on the horizontal branches of the Angophoræ, and were of a large rounded form, composed of small sticks and lined with fine grasses; those found by Mr. Gilbert in Western Australia were formed of dried sticks, without any kind of lining, and were placed in the open bushes.",
+     "differences": [
+      {
+       "text_layer": "4ngophore,",
+       "scan": "Angophoræ,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     29
+    ],
+    [
+     233,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "The eges are two or three in number, one inch and three lines long by ten lines and a half broad; their ground colour is reddish buff, very thickly dotted with distinct markings of deep chestnut and umber and reddish brown, interspersed with a number of indistinct marks of blackish grey, which appear as if beneath the surface of the shell: eges taken in New South Wales are somewhat larger than those from Western Australia, and have markings of a blotched rather than of a dotted form, and principally at the larger end.",
+     "text": "The eggs are two or three in number, one inch and three lines long by ten lines and a half broad; their ground colour is reddish buff, very thickly dotted with distinct markings of deep chestnut and umber and reddish brown, interspersed with a number of indistinct marks of blackish grey, which appear as if beneath the surface of the shell: eggs taken in New South Wales are somewhat larger than those from Western Australia, and have markings of a blotched rather than of a dotted form, and principally at the larger end.",
+     "differences": [
+      {
+       "text_layer": "The eges",
+       "scan": "The eggs"
+      },
+      {
+       "text_layer": "shell: eges",
+       "scan": "shell: eggs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     35
+    ],
+    [
+     233,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "The sexes are only distinguishable by the smaller size of the female.",
+     "text": "The sexes are only distinguishable by the smaller size of the female.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     36
+    ],
+    [
+     233,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "Crown of the head, a line running from the base of the bill beneath the eye and the ear-coverts blackish brown; space under the eye silvery white, bounded behind by an oblong naked flesh-coloured spot, below which is a short pendulous wattle of a pinky blood-red colour; back of the neck and all the upper surface greyish brown, each feather having a stripe of white down the centre; upper tail-coverts greyish brown, broadly margined with grey; primaries and secondaries deep blackish brown, the former slightly and the latter broadly edged with grey; all the primaries tipped with white; two middle tail-feathers greyish brown, the remainder deep blackish brown, the whole largely tipped with white; throat, breast and flanks grey, the centre of each feather being lighter; middle of the abdomen yellow; irides bright hazel-red; legs brownish flesh-colour; inside of the mouth yellow.",
+     "text": "Crown of the head, a line running from the base of the bill beneath the eye and the ear-coverts blackish brown; space under the eye silvery white, bounded behind by an oblong naked flesh-coloured spot, below which is a short pendulous wattle of a pinky blood-red colour; back of the neck and all the upper surface greyish brown, each feather having a stripe of white down the centre; upper tail-coverts greyish brown, broadly margined with grey; primaries and secondaries deep blackish brown, the former slightly and the latter broadly edged with grey; all the primaries tipped with white; two middle tail-feathers greyish brown, the remainder deep blackish brown, the whole largely tipped with white; throat, breast and flanks grey, the centre of each feather being lighter; middle of the abdomen yellow; irides bright hazel-red; legs brownish flesh-colour; inside of the mouth yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "name8",
+     "habits1",
+     "habitat1",
+     "food1",
+     "habits2",
+     "voice2",
+     "habits3",
+     "range3",
+     "nest1",
+     "size1",
+     "size2",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 233,
+   "parts": [
+    "Orn., tom. ii. p. 246. pl. 16."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 233,
+   "parts": [
+    "Supp., vol. ii. p. 150.—Phil."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 233,
+   "parts": [
+    [
+     "Bay, pl. in p.",
+     "144.—Shaw, Gen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 233,
+   "parts": [
+    "Zool., vol. viii. p. 173.—Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 233,
+   "parts": [
+    "Trans., vol. xv. p. 322, note-—Gould in Syn."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 233,
+   "parts": [
+    "Birds of Australia, Part I.—Swains."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 233,
+   "parts": [
+    "Class. of Birds, vol. ii. p. 326.—G."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 233,
+   "parts": [
+    "R. Gray, List of Gen. of Birds, 2nd edit., p. 20."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 233,
+   "parts": [
+    [
+     "Mr. Gilbert’s notes",
+     "York district."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "name8",
+  "habits1",
+  "habitat1",
+  "food1",
+  "habits2",
+  "voice2",
+  "habits3",
+  "range3",
+  "nest1",
+  "size1",
+  "size2",
+  "look1"
+ ]
+}

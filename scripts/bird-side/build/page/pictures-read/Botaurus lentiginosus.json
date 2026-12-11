@@ -1,0 +1,25 @@
+{
+ "bird": "Botaurus lentiginosus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf623",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a long-necked bird walking to the right over open ground with tufts of grass. Its long, pointed bill is raised, a dark stripe runs down the side of its streaked neck, and its toes are long.",
+   "agrees": true,
+   "remark": "The figure is a black line engraving of a bittern in side view facing right, in mid-stride: one foot is planted flat with long, clawed toes spread, and the other leg crosses it with the foot lifted. The long neck is stretched up with the long pointed bill aimed obliquely upward, a broad black stripe runs down the side of the neck from below the cheek, the front of the neck is streaked, and the ground has tufts of grass, so everything the line says can be seen and nothing in it is absent. It leaves out the dark, finely barred and mottled back and wings, the pale streaked underparts, the small leafy plant in the right foreground, and the background of low distant hills under a clouded sky.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "saunders1899-leaf623",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 385, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head ARDEIDAE and the printed number 385 at the right, and the figure fills the upper half of the page, above the heading THE AMERICAN BITTERN, so the page number and the place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only marks that could be taken for lettering are the engraver's ground scribbles in the lower-left corner, which form no letters and match the texture scribbles along the rest of the lower edge. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

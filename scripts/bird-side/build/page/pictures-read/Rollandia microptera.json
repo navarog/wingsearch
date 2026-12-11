@@ -1,0 +1,25 @@
+{
+ "bird": "Rollandia microptera",
+ "readings": [
+  {
+   "figure": "sclater1869-sclater1869-leaf391",
+   "kind": "alt",
+   "text": "A black-and-white engraving of a bird’s head seen from the side, facing right. The bill is long and pointed, the eye is round with a pale ring, and the feathers at the back of the head are drawn as a dark, shaggy tuft.",
+   "agrees": true,
+   "remark": "The figure is a black line engraving on cream paper of a bird's head alone, in profile, facing right, with a long pointed bill, a round eye with a pale ring around a dark pupil, and a dark shaggy tuft of feathers at the back of the head. Everything the line says can be seen and it says nothing that is not there. It leaves out that a dark band runs from the base of the bill through the eye back into the tuft, that the crown and the throat are left blank as outline only, that the tip of the bill bends slightly downwards, and that the head ends in a single thin line for the throat with no body drawn.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "606"
+  },
+  {
+   "figure": "sclater1869-sclater1869-leaf391",
+   "kind": "credit",
+   "text": "From P. L. Sclater and Osbert Salvin, 1869, p. 189, in the middle of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries no printed number (the strip shows only blank paper and the binding); the number is printed at the foot of the page in square brackets and reads [189] on the whole-page picture, which is the number the credit gives. The figure stands in the middle of the page, between the quoted note of Mr. Forbes and the paragraph that begins 'The general size of this bird', so the place is right. I searched the four quarters and found no name, initials, monogram or title on the figure, so 'no maker's name was read' holds. The authors Sclater and Salvin and the year 1869 cannot be seen on these pictures (the page shows only 'Plate XCV. Centropelma micropterum (Little-winged Grebe)' and a citation of Gould, P.Z.S. 1868), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "606"
+  }
+ ]
+}

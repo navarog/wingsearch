@@ -1,0 +1,939 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ortalis vetula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is loud and harsh. Often several birds give it together, as a chorus with a rhythm.",
+   "key_sha256": "38a4e5adbda9efd0126a91d210d9d6fceaa14fc413a5c88e5162023788c6224b",
+   "note": "\"loud, raucous\" and \"often by several […]\" carry the line, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book knew this bird from Texas and Mexico and called it the Texan Guan, or Chachalaca. It says the bird is very noisy in the breeding season, April to June.",
+   "key_sha256": "d5bc4a4bc01973e1b4059941f53c2df4147b140fabf2719c4663e42701d2368e",
+   "note": "The 1903 book gives \"Texan Guan. Chachalaca.\" under the subspecies heading \"O. vetula maccalli\", not the species as a whole, so \"called it\" can be read to say more. The range \"Mexico to Texas\" and \"Very noisy in the breeding season, April–June\" match.",
+   "rests_on": [
+    "H:s",
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early mornings and evenings are the main times for the chorus. The birds usually call from high in the trees.",
+   "key_sha256": "8098e6e573de554dc6b8cb0763f0f19c5280b7276a2e2ef5d6ed379f96e5e545",
+   "note": "\"especially in early […]\" carries \"main times\" and keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 48–58 cm",
+   "key_sha256": "a3a6b550b336af8c0dfcb110bebfb13bbad42fcb4a70cbdbf764cd7d021109dd",
+   "note": "\"It measures 48 […]\" gives the same figure, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 468–794 g",
+   "key_sha256": "364ed7fd266ce2345a65e101c657da176d159f950b5fe9ff82f2292aef410cbb",
+   "note": "\"468–794 g […]\" gives the same figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 439–707 g",
+   "key_sha256": "91407dede05f45d6e039b235ae46d99fd83f7530574400aa0ab8fbdf83e93cdb",
+   "note": "\"439–707 g […]\" gives the same figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is roughly as big as a common pheasant, with a long neck and a small head.",
+   "key_sha256": "2a3b69cb68b80716f34f421f815593f995280cd2b7b274530020869e61e218ed",
+   "note": "\"around the size […]\" and \"long-necked with […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A patch of bare skin on its throat turns deep red in the breeding season, in males and females alike.",
+   "key_sha256": "ab47b0e6e5d228f2e9c1a2eae5713826a30d6e212ef831d7c9e805b40ca13759",
+   "note": "\"bare throat patch […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are greyish on the head and neck, and dull olive-brown on the body and wings.",
+   "key_sha256": "749ca448229a5a1a7aca00161171ec5dcf305fd25245cdead6b0ca3c2406d7ce",
+   "note": "\"Adults have a […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of the bird of Texas and Mexico that its tail is lustrous green, tipped with greyish white except on the middle pair of feathers.",
+   "key_sha256": "1415d4591124e33b937d57ef1df7589cf3072be7b3fabea51604f4fc28150c1a",
+   "note": "\"tail lustrous green, tipped with grayish-white except on middle pair of feathers\" and \"Mexico to Texas\" match the 1903 book (Coues, Key to North American Birds).",
+   "rests_on": [
+    "size1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forests, dry ones and moist ones, especially where scrub and savanna are mixed in.",
+   "key_sha256": "824dc6a28e822918604372f37c5ebe4e883149fcd9e4484bf1bfafc1b4981c04",
+   "note": "The grounds say \"frequents dry and […]\". The line keeps \"especially\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives where people have changed the land: in orchards, in croplands, and in the parks and gardens of suburbs.",
+   "key_sha256": "c9fc5db33b5bdeedaf9410a872504a1df4edd9462e848fff78889ec053659f5d",
+   "note": "The grounds say \"also found in […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike other birds of its family, it can adapt to the scrub that grows up once tropical rainforest has been cleared.",
+   "key_sha256": "da51e0fc3307ecd5834f91813f59676542fb78ac7dd614702e02d28bb6f33d63",
+   "note": "The grounds say \"Unlike other cracids […]\", and the family is Cracidae, so \"other birds of its family\" fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found as high as: 1,850 m",
+   "key_sha256": "552676e476d144e48ca2dd413e3f7be3908cb9bbdf51f679111958e6a925e549",
+   "note": "The grounds say \"from sea-level […]\". The upper limit of 1,850 m is given correctly as the highest point.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats fruit, figs and the fruit of palms among them, and also seeds, leaves and flowers. It feeds up in the trees or down on the ground.",
+   "key_sha256": "6e96ac8262a6a340c699c730b2c5f77acec46b2e27914601a92a26ff977c3c4e",
+   "note": "The grounds say \"feeds in trees […]\". Leaving out Sapotaceae is not a fault.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The food found most often was buds and small fruits of pigeon-berry. Berries of anacua and of coyotillo came next.",
+   "key_sha256": "33706aff18ff93e72208757e721e04ecbe7d0c4c616b338560261a67a0d85eeb",
+   "note": "The grounds say \"most frequent items […]\". The line matches.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where crops such as cucumbers and tomatoes grow, it is a pest at times.",
+   "key_sha256": "e5a8ea9536a8428bc45207686b9cb32960bc442048c09778ad5a89df8b14beb1",
+   "note": "The grounds say \"sometimes a pest […]\". \"At times\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "3c5af1f5a55851ba4c24ad39264a00350a1ef79cbb31d3a6a2335e741301fad6",
+   "note": "The grounds say \"two to four […]\". The line gives 2–4.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A whole nest across, on average: 22 cm",
+   "key_sha256": "72c7197a0561b58121e78db6d2fc4f8a3918d65713e6655f2f58364b5698ec74",
+   "note": "The grounds say \"the whole nest […]\". The figure, the unit and the \"on average\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lines its nest with leaves. The nest itself is a shallow saucer, made out of plant fibres and twigs and set in thick growth.",
+   "key_sha256": "b26bc491da3f7f237ec302bcd39da8d14fad16d1c2a4b4b491c8b78b1cabc1bc",
+   "note": "The grounds say \"shallow saucer of […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests sit in trees, big shrubs or vines, between 5 and 35 feet up.",
+   "key_sha256": "df69e88cfa130c99e6fb0e5ed8e840b3b94e08ef18e49a30f26009400046e6da",
+   "note": "The grounds say \"Nests are in […]\"; the line keeps the places and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white to cream in colour, and their shells are rough.",
+   "key_sha256": "2f55cbe8f801c663546cbae09b483afa9d588e7a56d456bc8b4e8b646244d1a0",
+   "note": "The grounds say \"rough-shelled white […]\". The line leaves out the clutch size, which is allowed.",
+   "rests_on": [
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of the bird of Texas and Mexico: the nest is a slight structure, in bushes; the eggs are large for the bird, with a thick and very hard shell like a Guinea Fowl’s.",
+   "key_sha256": "35919b6f5cae779dff7a942acb43bc925ccf4b65ad8cdc53a7ac6752b2401993",
+   "note": "Coues's Key, 1903, says \"Nest in bushes, a slight structure\" and \"thick, granular, and very hard shell, like a Guinea Fowl’s … large for the bird\". The range \"Mexico to Texas\" carries \"of Texas and Mexico\".",
+   "rests_on": [
+    "nest2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The early wet season is typically its time for breeding.",
+   "key_sha256": "7937cd8e9bf2c76068f2ef9b9353fcccb5493da1906726b531b87f00d28f7c52",
+   "note": "The grounds say \"typically breeds in […]\", and the line keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually lives in groups, of 15 birds at the most. It is secretive and wary.",
+   "key_sha256": "28ce8075a40b3aa522bb3d8998d6584bb143023074add32dcaa299c01d6c2ae1",
+   "note": "The line's \"usually\" and \"15 birds at the most\" match the source's \"Usually found in […]\". \"Secretive and wary\" renders \"furtive and wary\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When in danger it prefers to run fast along the ground, or to leap and glide through tangles of brush.",
+   "key_sha256": "e345e08b31d54bd22beaba4521583358e4ca2e35c0dec83466d727fd690289f1",
+   "note": "The grounds say \"prefers to escape […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly active by day, above all in the evening and on cool mornings. While the day is hot it is mostly inactive.",
+   "key_sha256": "ea79d99b885f233687a357271fc1ad9328927ea361389489c9a20458fce4d386",
+   "note": "The grounds say \"mostly diurnal … most active in […]\" and \"mostly inactive during […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides the loud call, it has peeping whistles and cackles too.",
+   "key_sha256": "c2a694968f1cdfb2b91a16db093d7fb2f626b86f17ea29644bf86cc868f591ae",
+   "note": "The grounds give \"a loud, raucous\" call and say \"It also produces […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico and Texas are filled whole. Of Texas the book names only the Lower Rio Grande Valley, which is not drawn by itself.",
+   "key_sha256": "499a5b66ad967854f2f21023c1d86d42e3e4b28b6c643c50b9a27085c2bdeaf2",
+   "note": "The legend fills Mexico and Texas for the book's words. The map text says \"Named in the book, not drawn: the Lower Rio Grande Valley\", and the book names only that part of Texas.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from the north of Honduras and of Guatemala, through Belize and the Yucatán Peninsula, up Mexico’s eastern coast to the lower Rio Grande in Texas. It also just gets into Nicaragua, in the north.",
+   "key_sha256": "de75175a91fd2b836caf7ad78c1254924ac22c3f3f33b95f20197aec0657cb92",
+   "note": "The grounds say \"from Texas, in […]\". The line leaves out Costa Rica, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One small group lives apart from the rest, on the Nicoya Peninsula in the north of Costa Rica.",
+   "key_sha256": "90833468bb57754b83971a128c706f4afdb7fcdb02e5b38672d0d759d340e678",
+   "note": "The grounds say \"a small population […]\" and \"a separate population… disjunct\", which carries \"one small group lives apart from the rest\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People brought it to three islands on Georgia’s coast and to San Patricio County, Texas. It is established there now.",
+   "key_sha256": "e7c138523cc571d02811f1c360bb26caf6218fae36be51847d4f0dc6670575f2",
+   "note": "The grounds say \"introduced and established […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Red List of 2006 gave its numbers as 500,000 to 5,000,000 birds.",
+   "key_sha256": "6a0d51aafd673ff834a6bdba35ad69016fc5b5720bee948ad5127825ba3f5284",
+   "note": "The grounds say \"population is 500,000 […])\". The figure, the span and the year all match.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People hunt it only for subsistence, that is, for their own food. The Mayan people of southern Mexico do so, for example.",
+   "key_sha256": "71b5483e8e95ecd87867d01980aa4951b2b0c3901a05dd7428a928f86a869e88",
+   "note": "\"Restricted to subsistence hunting\" carries \"only for subsistence\", and \"for example by […]\" is kept as an example.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies of Útila Island has sometimes been put on lists as extinct. Surveys done recently confirmed that it is still there.",
+   "key_sha256": "5f10c0022f3b246378bac9f1337d344387ad224e93037366d93e8a5d35e559a5",
+   "note": "The grounds say \"has sometimes been […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some people describe the calls of chachalacas as irritating noise, like a group of men having an argument.",
+   "key_sha256": "34931fea4932056127df9b25ee13c43e395746e177e2eecc203a2ad5d7d76c74",
+   "note": "\"Others describe chachalaca […]\" is fairly rendered as \"some people\" and \"like a group of men having an argument\".",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair or a family group roosts together in a tree. The birds usually sit on a branch, often so close that they touch, all facing one way.",
+   "key_sha256": "c929a41bbff19d0e31e286fe830e595c6cc467cfbd21a546a46003fc3f750e0e",
+   "note": "The grounds say \"Pairs or family […]\". The hedges \"usually\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So a 1903 book on North American birds puts it. The same book says the bird is easily domesticated, and is said to be used as a game fowl.",
+   "key_sha256": "8d8ce5a6f523dee165a8f39c2133ea15b9b6aba13299fa2ebccdd52085ac0c2d",
+   "note": "Coues, Key to North American Birds, 1903, says \"Easily domesticated, said to be used as a game fowl\", and the hedge \"said to be\" is kept. \"So … puts it\" refers to a line not given, presumably \"A notable bird, unlike anything else in this country\" from the same passage.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains the second word of its scientific name: vetula is Latin for “a little old woman”.",
+   "key_sha256": "1872334c31267cc8eb7280cd8461d75631796e58fec8a5c51ba30db9de1fc969",
+   "note": "The 1903 book (Coues) says \"Lat. vetula, a little old woman\", and vetula is the second word of Ortalis vetula.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to one family with the other chachalacas, the guans and the curassows: the Cracidae.",
+   "key_sha256": "98f904c25251c251b54dba8cbeeeff32f4f3b1ce1afca70e6ca7fdfdd7be4b54",
+   "note": "The grounds say \"a large bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white-bellied chachalaca is a relative, and so is the West Mexican chachalaca. Both were once counted as subspecies of the plain one; today all major authorities treat them as species of their own.",
+   "key_sha256": "31104b5fa7cc51dbf26b64fc700f18f13f00f1ffe6f22513b787bfe91c78bb6a",
+   "note": "The grounds say both 'were formerly considered […]' and 'Today all major […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are larger on average, but the two spans overlap, and male and female look the same. The last row is a single figure of Wikidata’s.",
+   "key_sha256": "516eb1f7327761fbd319a774561bbd27bed8285d2c9b931983fed62a6bd747c5",
+   "note": "The grounds say 'Males are on […].' The last row is Wikidata's single 'mass: 55 gram' birth weight.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "2315275a37a11bef10ebafcfeb39ef436f6bbc9b325e7c23d34a20878d96e6e4",
+   "note": "The cherry picture was judged a 'stand-in' for 'fruits', and 'stands for' presents it as no more than that.",
+   "rests_on": [
+    "wp:Behavior/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Lower Rio Grande Valley”, and the map does not draw it: the valley of a river; no area of the map’s set has that name, and Texas, where the book places the valley, is filled whole.",
+   "key_sha256": "f907c6cb62ee85ff0e022824116d297e1af9a9b03e582791408ab26a2ef72195",
+   "note": "The book's words are 'Texas in the […] Valley'. A river valley is not an area of the set, and the map lists Texas under Lives, filled whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico and Texas are filled from a book of 1903; Belize, Guatemala and Honduras for a sentence of Wikipedia’s. That sentence names only the north of Guatemala and of Honduras, and of Mexico only the eastern coast and the Yucatán Peninsula. Not filled: Nicaragua, which the range just enters in the north; Costa Rica, where one small group lives apart; Georgia, where the bird was brought to three islands.",
+   "key_sha256": "d0216130ba51344cf35779ab5186a63e5cf17682c5a2cc4b2698c38f8d216220",
+   "note": "This matches the Coues 1903 entry and the Wikipedia sentence naming 'eastern coast of […]'. It also matches the 'small population' in Costa Rica and the introduction to 'three islands … on the coast […]'.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mexico to Texas in the Lower Rio Grande Valley, abounding in some localities”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e3c9108f8813023b3524e47004a2e9e5cc53da74fd37def3a2f5617e690ea4d8",
+   "note": "'Mexico to Texas …' gives the bird's range as starting in Mexico, so the book says it is found there. The book likely means only part of Mexico, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mexico to Texas in the Lower Rio Grande Valley, abounding in some localities”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ac6835ac4ea5c600b652102456dc8c9763b93d60f286dc496051a17e7ac37af1",
+   "note": "'Texas in the […] Valley, abounding in some localities' says the bird is found in Texas. Only the valley is meant, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9f2af5a3def5d6a749871cc8a3f0a4b91b7eb3c33af212509943f96b35abc125",
+   "note": "'is found from … Belize' names Belize plainly as part of the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Guatemala”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "623440f97c40c21cd7026ad1f3308ef05caeae9f23159e613ef1715d227265e9",
+   "note": "'is found … northern Guatemala' says the bird lives there. Only the north is meant, and the rule fills the land whole for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Honduras”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bf568fb788c21daf5c48dadc72fa4f449f1e7e470e008a95c1d547356f61362a",
+   "note": "'is found … northern Honduras' says the bird lives there. Only the north is meant, and the rule fills the land whole for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bca59078c3aa962e7a05132d53627a847ae4a1fb408febd655899e5da003e87d",
+   "note": "The sentence gives only a population figure, '500,000–5,000,000 (2006 […])'. It names no Red List status, and 2006 is older than 2021.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "77e6a9ba1cd83852e3612b60aabdd960f275ce888cd0f0708faee10e92492d94",
+   "note": "'It is not threatened' names no other Red List category and no year, and it does not go against 'least concern'.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "efaa575331bf91fab66b6ddbaf3bcef06d120270db9e3881739f4b730f70175a",
+   "note": "'Has sometimes been […]' is said of the subspecies O. v. deschauenseei alone, so it is not a status of the bird.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call, as Wikipedia writes it",
+   "key_sha256": "1f531a4984f7f911d2851af809ae77f79dd77230eb4258491fefec6abe760119",
+   "note": "What stands under the title is Wikipedia's own rendering, 'RAW-pa-haw […]'.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The loud chorus",
+   "key_sha256": "085d77eed9477f564dcda7316c7fe9d2203c7a250bcf6575fd1b101f2d6eb977",
+   "note": "The grounds say 'a loud, raucous' call 'often by several […]'. The part under the title keeps the hedge 'often', and the plain title claims no more.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "H:s",
+    "range1",
+    "nest1",
+    "nest1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, of the bird of Texas and Mexico, naming no unit:",
+   "key_sha256": "6c3de96f30e42c46bd92521b55c8bd041b86eb800c200f0552468e15f87ac409",
+   "note": "Coues 1903 gives 'Length 22.00–24.00' with no unit, and gives the range 'Mexico to Texas in the […] Valley'.",
+   "rests_on": [
+    "size2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s birth weight",
+   "key_sha256": "2bc95774d2049abe6e95d5d7788540b72c7176d419615a94e2b441df9f0f4ebd",
+   "note": "Wikidata gives 'mass: 55 gram' with the role 'birth weight'.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "831ef1677f0661643903ee18bccd4a1bb470d638246d9e99df26904e729ff830",
+   "note": "What stands under the title is length, weights and appearance ('greyish head and neck', the throat patch, the tail colour), which fits 'Size and look'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size2",
+    "range1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, of the bird of Texas and Mexico:",
+   "key_sha256": "6d3e89af5d93ba21c82a121f41881f605d4ef2cf860cc9f8a34a8b2f14782287",
+   "note": "Coues 1903 says 'eggs 3–4, rarely 5' and gives the range 'Mexico to Texas'.",
+   "rests_on": [
+    "nest2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book wrote of one form of this bird, found from Mexico to Texas, and called that form the Texan Guan, or Chachalaca. It says the form is very noisy in the breeding season, April to June.",
+   "key_sha256": "4645a2e073a4e1b5848ba3739faa4831db49a56b9608ac186873fa22c688c8a0",
+   "note": "The 1903 Coues Key names the form O. vetula maccalli 'Texan Guan. Chachalaca.', gives its range as 'Mexico to Texas in the […] Valley' and says it is 'Very noisy in the breeding season, April–June'. The line only leaves out the valley and the abundance.",
+   "rests_on": [
+    "H:s",
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The loud chorus",
+   "key_sha256": "413da3a966cc9068269957e72a20e0936bbfe5162e9ae6a442ba3c669515aab9",
+   "note": "'The call is […]' carries a title naming a loud chorus. The text under it keeps the 'often' hedge.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "H:s",
+    "range1",
+    "nest1",
+    "nest1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book says the tail of its Texan Guan is lustrous green, tipped with greyish white except on the middle pair of feathers.",
+   "key_sha256": "7b0e70a941ab7a64b9b34052a3cb30472959a8ff6d3ca7c15e73e93dbd2f7de1",
+   "note": "The book (Coues, Key to North American Birds, 1903) says of O. vetula maccalli, Texan Guan: \"tail lustrous green, tipped with grayish-white except on middle pair of feathers\". The line matches.",
+   "rests_on": [
+    "size1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book says of its Texan Guan: the nest is a slight structure, in bushes; the eggs are large for the bird, with a thick and very hard shell like a Guinea Fowl’s.",
+   "key_sha256": "9ab7a44511059762aba3af27d253e1738b0c82bd89027bb637d1c7acb225d41c",
+   "note": "The book says \"Nest in bushes, a slight structure\" and \"a thick, granular, and very hard shell, like a Guinea Fowl’s … large for the bird\". The line leaves out other words but adds nothing.",
+   "rests_on": [
+    "nest2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book, of its Texan Guan, with no unit named:",
+   "key_sha256": "55457ce9bcfc45a2bd33eb4eda55858a237591d901f8c21886d440d5d90b1d1d",
+   "note": "The 1903 Coues text, under Texan Guan, gives \"Length 22.00–24.00\" and names no unit, as the label says.",
+   "rests_on": [
+    "size2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4fedb1d1bc97eeb36c9a30701dc2c90b7f167be5878dd3b752f9d1329ef93d4a",
+   "note": "Everything under the title is about size or look: length, the weights of males and females, Wikidata's 55 g mass (birth weight), \"around the size […]\", the throat patch, the plumage and the 1903 tail description. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size2",
+    "H:s",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ortalis vetula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book, of its Texan Guan:",
+   "key_sha256": "ee9af70b0d9b3b7a82033dc1c31e06ed10e0d503835b2732dae35b7b81a132d9",
+   "note": "The quotation \"eggs 3–4, rarely 5\" is from Coues 1903, p. 721, under O. vetula maccalli, Texan Guan. The label is accurate.",
+   "rests_on": [
+    "nest2",
+    "H:s"
+   ]
+  }
+ ]
+}

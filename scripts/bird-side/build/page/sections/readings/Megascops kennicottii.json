@@ -1,0 +1,853 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small owl looks quite like two other screech owls, the eastern and the whiskered. It is best told from them by its calls.",
+   "key_sha256": "3beaf76d98c7c1235564ce828afe1aad88cb5ec5ad4213971a360a339879564c",
+   "note": "Rests on \"quite similar to […]\". \"Small\" comes from \"is a small owl\".",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call is a row of short whistles that speed up, or a short trill and then a long one that drops a little at the end.",
+   "key_sha256": "f72e918a5a5db024fadcb54a72643ce320cd4ee8b0a6667830b19dfed65d2f65",
+   "note": "Matches \"The primary call […].\"",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two main songs are called the bounce and the double trill.",
+   "key_sha256": "6d3b860c4acec640a1688692498009afe948257b68b0105b1f71d9d141dc2362",
+   "note": "Matches \"The two primary songs ... are the bounce […].\"",
+   "rests_on": [
+    "wp:Call/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "lower",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average, a male’s bounce song is lower than a female’s by roughly: 30%",
+   "key_sha256": "948b5df959f9c67a18a77643c61bb32a773e4d7d674bb7623d94bc81e5b39055",
+   "note": "\"On average, male […]\". The line keeps both \"on average\" and \"roughly\".",
+   "rests_on": [
+    "wp:Call/p2/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, on average: 22 cm",
+   "key_sha256": "f3893b66114da0f0dba3d60f7ffe6aeaf9f905565ee40da4c14ba916b0671637",
+   "note": "\"Length averages 22 cm\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, on average: 55 cm",
+   "key_sha256": "80eb02ca64391da96ebab7cc77125be89a39fffe432a294e595053a82abaa8b6",
+   "note": "\"wingspan 55 cm\", and \"averages\" covers the series, so \"on average\" is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 88–220 g",
+   "key_sha256": "8d92d31274392f0a03ae424f1c78ed5eb8fce903b2e0b34d791428c1d24f6b0a",
+   "note": "\"Weight ranges from […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are bigger than males. Owls of the north are notably bigger than those of the south.",
+   "key_sha256": "72b220cff5dfee1cdddc9df8f75cd3a880da9b351a60e981bc94745178fd93ec",
+   "note": "\"Females are larger […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its round head has ear tufts, its eyes are yellow and its bill is yellowish. The feathers are brown or dark grey with streaks below, never red.",
+   "key_sha256": "762b98741fa9cca5b15c94250091ea9ed422e835a3fa5b65da72296135712687",
+   "note": "\"round head with […]\" and \"brown or dark […]\". \"Never red\" restates \"There is no […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "tuft",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book counts among its most distinctive marks one that is concealed: a tuft of white feathers just above the ears.",
+   "key_sha256": "818deb06f576012ee11304fe8ff178e39dda609bfc2b9fc1a4a8e1bfe651e9e1",
+   "note": "The 1869 Elliot book says \"one of its most distinctive characters being a concealed tuft of white feathers just above the ears\". The source kind and year are right.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its homes include deserts and shrubland, fields in the countryside, temperate forests, mountain forests of the tropics and subtropics, even the parks and gardens of suburbs.",
+   "key_sha256": "96abb4d3cc5b00762853050287a59bcddfc5085ac532bcef43b6f16d626b5b28",
+   "note": "Every habitat in the line is in 'temperate forests, subtropical […]', and 'includes' is kept.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "camo1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its streaky colouring of brown and grey lets it match the trees, and so stay hidden from predators.",
+   "key_sha256": "af44761484f803fa2225bf2e41b6e4a4b952e30e0f52b751d47fddb7335ba30a",
+   "note": "Matches 'brown and gray […].'",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats small mammals (rats, mice, bats or flying squirrels, for example), birds, and large insects like cicadas.",
+   "key_sha256": "4dea120b0230fe8d15b384c784bb929b64ed426b0eeded62b378a5a3eaff8cc0",
+   "note": "'Mostly' keeps 'consists mainly of', and the examples given (mice, rats, flying […], cicadas) are all named in the sentence.",
+   "rests_on": [
+    "wp:Hunting_and_prey/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an opportunist, though: it will even take crayfish, scorpions, worms, small trout, amphibians, reptiles and smaller birds.",
+   "key_sha256": "ff6ad3eccfa3659a6a213e0d959d373c5ec16b77228a35816222e1b2fc7836d5",
+   "note": "Matches 'opportunistic predators, even […]'. 'Worms' is a plainer word for 'annelid worms'.",
+   "rests_on": [
+    "wp:Hunting_and_prey/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its young hatch when birds are on their spring migration. Once the migrants have passed, the owls catch the fledglings of local birds.",
+   "key_sha256": "ae35ae9944af0253f33669aeae46ed91cf14c4e0e987c129b3a86d8d75ada2de",
+   "note": "Restates 'Hatching of their […].'",
+   "rests_on": [
+    "wp:Hunting_and_prey/p2/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–7 eggs",
+   "key_sha256": "afefd19d1dbffbc712c60e189e17bba0fb4e6446fe021151eb6da88f4585ee8e",
+   "note": "'a clutch of […]' gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "stay",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the mother first stays with her young: 3 weeks",
+   "key_sha256": "a6cfd440d107f33c510115f3c5f57589c452ab92393a408e5fca0bd73173f64b",
+   "note": "'inseparable from her […]' carries the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "hunt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks she then hunts with the father: 2 weeks",
+   "key_sha256": "84e9c0ed653030e1669a343658c014cfb056bf1276da120590e950e9d2e9e2b4",
+   "note": "'afterwards she joins […]' carries the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives not in a nest of the usual kind but in a hole in a tree, a bank or a cliff. The trees include cottonwoods, willows, oaks and cacti.",
+   "key_sha256": "2ea225a5592f71c5efe8985fd8adc84a04000f27f339bfb59312daf395a8c8ce",
+   "note": "Matches 'reside in cavities […]' and 'include, but are […]'. 'Include' keeps the list open.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2",
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More often than not the male finds the hole. Nature made it, or another animal such as a woodpecker.",
+   "key_sha256": "621230ded893bbacb01b9beb5ea7a7cd25ceac80440acb685ac45729357de371",
+   "note": "Matches 'More often than […]', and the hedge 'More often than not' is kept.",
+   "rests_on": [
+    "wp:Nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the female sits on the eggs the male brings her food. After they hatch he still brings food, and she feeds the owlets.",
+   "key_sha256": "b22b91c9557c3830d7e448fd647af4d52dafb85347fde63fb3492817b27e736a",
+   "note": "Grounds: \"The male delivers […].\" Here \"broods\" is set before the hatching, so \"sits on the eggs\" is carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents guard the tree hole against dangers such as crows, jays and snakes.",
+   "key_sha256": "e37f03a86a873a5031ac97de1ae8e1184589fa7e88f6576083a373f9ad0ae223",
+   "note": "Grounds: \"Both mates then […].\" The line keeps \"such as\" and the same three dangers.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By night it waits on a perch, then swoops down on prey that does not expect it. It may catch insects in the air too.",
+   "key_sha256": "861070c24f3f580d5b111b93c69a1911f44504643605c335fd2dc9623efe48e0",
+   "note": "Grounds: \"These nocturnal birds […].\" \"Nocturnal\" carries \"by night\", and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Hunting_and_prey/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds prey by its excellent hearing and its night vision, and is out near dusk, at night or at dawn.",
+   "key_sha256": "1f9e95ff7150b45f4f3b95f4d31003d80400320a6ab9f73c6af2f858ee3d9298",
+   "note": "Grounds: \"They are active […].\" The line matches.",
+   "rests_on": [
+    "wp:Hunting_and_prey/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To attract a female, a male carries food to her and makes a string of clicking sounds.",
+   "key_sha256": "d390feb96d0aac770e67e22a80d85bb8f360955dfeaa87a9ed21be816f4238f2",
+   "note": "Grounds: \"When attracting a […].\" The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A courting pair sing duets, and each bird preens the other’s feathers.",
+   "key_sha256": "1b83a4b036381d948be23c8201001dc6e110817085478aab2f5c1dfd1750c6d7",
+   "note": "Grounds: \"During courtship, the […].\" The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It barks and chuckles too, like its eastern relative, and gives a high-pitched screech.",
+   "key_sha256": "7fb563a5adc02ee1d5ed5ba7f213067249404d3aece42f084cf523071c0fbb14",
+   "note": "Grounds: \"barking and chuckling […]\" and \"They also make […].\" \"Eastern relative\" is carried by \"closely related to […]\".",
+   "rests_on": [
+    "wp:Call/p1/s2",
+    "wp:Call/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the eight lands the sentence names is filled whole; for the 1869 book nothing is filled.",
+   "key_sha256": "02f931e9c7ae2587070c0392a4c1fa61ff93cc5980590d647cb3e99e7ae900d7",
+   "note": "The legend fills the eight lands of \"native to Canada […]\". The 1869 book's Sitka is listed as \"named in the book, not drawn\", so nothing is filled from the book, and the year 1869 matches the ground.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is North and Central America: Canada, the United States, Mexico, Costa Rica, El Salvador, Guatemala, Honduras and Nicaragua.",
+   "key_sha256": "11aa18d0eb07132f32281a1c0955727a87dfcefb30da2a54e92a7474b5e71bc9",
+   "note": "Grounds: \"native to North […]\" and the list of eight countries. The line has the same eight, in a different order.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These owls are permanent residents: they stay the whole year.",
+   "key_sha256": "365ac94a9238aeb019d0e1d98fcbc4e55db789bf2e40c6219becfa25797a2ca3",
+   "note": "Grounds: \"Western screech owls […].\" Dropping the region leaves the claim out but does not widen it, and \"permanent residents\" carries \"stay the whole year\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book knew a single specimen, obtained in Sitka by naturalists of an expedition that was stretching telegraph lines to join America and Asia.",
+   "key_sha256": "5a6644b1cc4931fb7baf246e671ad0c80c2cc977315bb70d06a7d01b6c814013",
+   "note": "The grounds say it was \"obtained in Sitka by the naturalists attached to the expedition engaged in stretching the lines\" that join \"America and Asia\". They also call it \"the single specimen sent to us\", and both passages are from the 1869 Elliot book.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Pacific Northwest it is slowly declining. Still, the species is held to be of low concern: it is active by night and can generally live beside people, in the trees around them.",
+   "key_sha256": "e940dc6d85cc51c1826c59c9d3c340c38765309b4b2c7173d554890d7ca90901",
+   "note": "The grounds say \"slowly declining in […]\" and \"of low conservation concern\". The reasons match too: \"nocturnality and general […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A database of conservation scores for birds puts its numbers at an estimated 180,000.",
+   "key_sha256": "e6e688aaf6851ee83aecbd193ce875fb6a99ba002d15226ccfe6978ad0714a56",
+   "note": "The grounds say \"estimated to be […]\". The line keeps the hedge \"estimated\" and only describes the source in plainer words.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where people live close together, their noise can disturb the owls’ making of nest holes, and people’s destruction of forests harms their habitat.",
+   "key_sha256": "56e6e1dbd49e73451709ea547f3a19abf833fc1355d27d8080ef727fd2ac2524",
+   "note": "The grounds say \"human noise can […]\". The line keeps the hedge \"can\" and the condition \"areas densely populated\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have tried to give them man-made shelter, nest boxes for example, and the owls have proved willing to take it.",
+   "key_sha256": "4f0e64a06e0a94096d5e2c33e713a29646ecfc60b15a8efa85ac9135e75674ac",
+   "note": "The grounds say \"made efforts to […]\" and \"The owls have […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5",
+    "wp:Conservation_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book says that nothing was known of this owl: a single specimen was the only evidence that it existed.",
+   "key_sha256": "3f8dba0a2f5815a8b87acf9492f77e9d718c3bbcaa8f9fa4005674f87685f87f",
+   "note": "The 1869 Elliot book says \"Nothing is known regarding this bird, the single specimen sent to us being the only evidence we have of its existence\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The specimen was kept at the Chicago Academy of Natural Sciences, which lent it for its portrait in the book.",
+   "key_sha256": "58e1e22706a518480054e97a696c16c65f72649cfe508190a435ff0552c0261f",
+   "note": "The grounds say the specimen \"forms one of the attractions of the Chicago Academy of Natural Sciences, and was kindly loaned to me, for the purpose of being introduced into this work\". Its portrait is the one shown in the book.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small owl is known to hunt cottontail rabbits and mallard ducks now and then.",
+   "key_sha256": "baece560a00fda4c54fece2ac88be8e4eae6e9265f2d654c07b88803fe66d1ef",
+   "note": "The grounds say \"known to hunt […]\" and \"is a small owl\". The line keeps \"occasionally\" as \"now and then\".",
+   "rests_on": [
+    "wp:Hunting_and_prey/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cameras set off by movement have photographed these owls eagerly feeding on an opossum killed on a road.",
+   "key_sha256": "7de575e431e792dd667613ef71008c8fba454f53e6e292063b0d740c5740a0e5",
+   "note": "The grounds say \"Motion-activated cameras […]\".",
+   "rests_on": [
+    "wp:Hunting_and_prey/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name honours Robert Kennicott, an American naturalist.",
+   "key_sha256": "9a5f251beedc501315c1e92f3de76e6bca6d5f64b9b2a946309f77a00a82a530",
+   "note": "The grounds say \"The scientific name […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book calls it Kennicott’s Screech-Owl, with the scientific name Scops kennicotti.",
+   "key_sha256": "36cbd4a787a38880f37b6e465212cd9d6262ff9a3dcc5bc0f7fa66475457397e",
+   "note": "The heading reads \"SCOPS KENNICOTTI. KENNICOTT’S SCREECH-OWL.\" and the ground gives the book as Elliot's, 1869. The line matches both.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says why: to honour a man who twice went into the far north for his science, and who died young on the banks of the Yukon.",
+   "key_sha256": "6f5f771eacb1f45c5fcee897d1272e8e21076b18af0696b3267368104219107b",
+   "note": "\"twice penetrated the forbidding cheerless districts of the far north, in order to extend the knowledge of his favorite science\" and \"perished in his early manhood … on the banks of the Yukon\" carry the line in plainer words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This owl and the eastern screech owl, a close relative, were once held to be one species.",
+   "key_sha256": "a34780a96ae532233a9829dcc2cc842b131c4602a774f0724396896bb9460f8a",
+   "note": "\"previously considered to […]\" and \"closely related to […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a beetle for “large insects”: Wikipedia’s words.",
+   "key_sha256": "5128d140b48dfa90d93a24c07e302a5ac6352d350231dacdeec9cdd162397ea2",
+   "note": "Both \"small mammals\" and \"large insects\" are the sentence's words. The rat is one of the named examples, and both pictures are judged stand-ins for the words.",
+   "rests_on": [
+    "wp:Hunting_and_prey/p1/s3",
+    "wp:Hunting_and_prey/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Sitka”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "455b2c90de3a077f6455d638f3847b6eb0c841e0d4eefaf20c9b80e97dbdaa29",
+   "note": "The book says the bird \"was obtained in Sitka\", and Sitka is a town, not an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the two great continents of America and Asia”, and the map does not draw it: named in passing: the continents that a telegraph line was to join, not a place the book gives for the bird.",
+   "key_sha256": "50675719c5b8d641533ad35f19ae92ebcc4c4af3104f21ff9f491f2f72cc1365",
+   "note": "\"to place in telegraphic communication the two great continents of America and Asia\" is said of the expedition's lines, not of the bird.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the banks of the Yukon”, and the map does not draw it: named in passing: where the man the owl is named after died, by a river; not a place the book gives for the bird.",
+   "key_sha256": "7b57f73caecbd348c7fcc47690ef45e197c64a2661230ef9ba7ab5d31cc81072",
+   "note": "\"perished … on the banks of the Yukon\" is said of Robert Kennicott's death, not of the bird's range.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, for the eight lands it names; neither North America nor Central America is filled whole. Sitka, an 1869 book’s one place for the bird, is no area of the map. America, Asia and the Yukon stand in that book for a telegraph line and a man’s death; nothing is filled for them.",
+   "key_sha256": "a48c94a96122bca2e8a36f3c5b7b0262a6e42b5c8a6683f36275cf7d767366ca",
+   "note": "The sentence names exactly the eight lands that the map fills, and the book's only place for the bird is Sitka (\"obtained in Sitka\"). America, Asia and the Yukon are named for the telegraph line and for Kennicott's death.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "range1",
+    "range1",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Canada”, “United States of America”, “Mexico”, “Guatemala”, “El Salvador”, “Honduras”, “Costa Rica” and “Nicaragua” are filled and listed under “Lives”, for these words of Wikipedia’s: “Canada, United States, Mexico, Guatemala, El Salvador, Honduras, Costa Rica, and Nicaragua”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b7d865cced0113c1c7491975f0e71fdf36b3b6a492959b8a26b4b72daaf03671",
+   "note": "\"native to Canada […]\" names each land as the bird's home, with no hedge.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "54d2a8d7b8c40fe535c0da82782a3754be55d0fd89d96bcad872656a0d6ac926",
+   "note": "\"considered 'of low […]'\" names no other Red List category and gives no year. \"slowly declining in […]\" is no status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Known by its voice",
+   "key_sha256": "c6fa3a9e772dc44210eea468348a55eab28be93e088513dd088f572ea2364447",
+   "note": "The grounds say \"it is best […]\", and the rest under the title is about its calls and songs. So \"Known by its voice\" claims no more than they do.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:Call/p1/s1",
+    "wp:Call/p2/s1",
+    "wp:Call/p2/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata says:",
+   "key_sha256": "5cb319c5e4c417d23a5f4f9a1221e5c2bac9caaf3ad79b6e039b6d570275b947",
+   "note": "What stands under it is Wikidata's statement \"wingspan: 0.6 metre\" for Q1264818, so the words before it are right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, on average",
+   "key_sha256": "db83a51fa4bbd34be56300c92cdadb00258aedf80ed31b8fc2e9649e202d1835",
+   "note": "The sentence reads \"Length averages 22 cm\", which matches the row name \"Its length, on average\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, on average",
+   "key_sha256": "6b5b87c6e0213b630233ab4a2b606ef16e70bc4771a6d2b4966884742ec44bd7",
+   "note": "The sentence reads \"wingspan 55 cm\", which falls under \"averages\", so \"Its wings spread, on average\" is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2fb7dbcfd65901d23fd35325a9f619e7467cae862f1755b9dc9e18799c158253",
+   "note": "Everything under the title is size (length, wingspan, weight, sex and north-south differences) or look (head, tufts, eyes, bill, plumage, the concealed tuft). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Habitat and hiding",
+   "key_sha256": "a6228036e3e27f4f06e6d488d3ceeec94cf94fd54d9d359a122e96435d3f794d",
+   "note": "Under the title stand \"Its habitat includes…\" and \"camouflage with trees […]\". Both habitat and hiding are carried.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "which",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Each of the eight lands the sentence names is filled whole; for the 1869 book nothing is filled.",
+   "key_sha256": "fbd63aa97cf4440876b1c66d756063ce7118a86d7ed74bbbe7127c8f2bad4d5d",
+   "note": "The legend fills under Lives exactly the eight lands of \"native to Canada […]\". The 1869 book's words name only Sitka, and the map shows nothing filled for them.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, for the eight lands it names; neither North America nor Central America is filled whole. Sitka, an 1869 book’s one place for the bird, is no area of the map. America, Asia and the Yukon stand in that book for a telegraph line and a man’s death; nothing is filled for them.",
+   "key_sha256": "99bb678d945745e83acd95fbac169eaf2be2d43b4290ee1f6c562fce8562a95f",
+   "note": "The map lists only the eight lands of the \"native to\" sentence, so neither continent is filled whole. The book's only place for the bird is \"obtained in Sitka\", and it names America and Asia only for the telegraph lines and the Yukon only for where Kennicott \"perished\".",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "range1",
+    "voice1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "630",
+   "verdict": "true",
+   "line": "On the map the areas “Canada”, “Costa Rica”, “El Salvador”, “Guatemala”, “Honduras”, “Mexico”, “Nicaragua” and “United States of America” are filled and listed under “Lives”, for these words of Wikipedia’s: “Canada, United States, Mexico, Guatemala, El Salvador, Honduras, Costa Rica, and Nicaragua”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ce19d82a301b93490b0259d568aaaab9b761b7b6f71a859725492faac667eff1",
+   "note": "\"The western screech […]\" names each land as a place of the bird, with no hedge, which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "con3",
+   "kind": "say",
+   "round": "650",
+   "verdict": "doubt",
+   "line": "Where people live close together, their noise can disturb the owls’ nesting, and people’s destruction of forests harms their habitat.",
+   "key_sha256": "512e5e819747ed5986b6003043f51ddc2c51236b4f15fd98e2580795cca63680",
+   "note": "The grounds say human noise can disturb \"their creation of […]\". The line widens this to \"the owls' nesting\", which can be read to cover more of nesting than making the cavity. The rest (\"densely populated\", \"can be\", \"devastation of forests […]\") is carried.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops kennicottii",
+   "fact": "con3",
+   "kind": "say",
+   "round": "651",
+   "verdict": "true",
+   "line": "Where people live close together, their destruction of forests harms the owls’ habitat.",
+   "key_sha256": "102d34cc2335e6cb5adab5b3b43ce15e7651e40fd48b9a2203f7c83a2cf1769c",
+   "note": "The grounds say \"In areas densely […]\"; the line keeps this and leaves out the part on noise.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "bird": "Dryocopus pileatus",
+ "files": {
+  "sections/wikipedia/Pileated_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Pileated_woodpecker",
+   "fetched": "2026-12-07T20:33:25Z",
+   "bytes": 293291,
+   "sha256": "16cfb3776a6b2effd82829739f3a7ac464874ed7cc523f7ac672174713234bca",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q930712.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q930712.json",
+   "fetched": "2026-12-05T02:44:50Z",
+   "bytes": 127008,
+   "sha256": "00af1d9f758636b8df66d612b488cd5d21c1ec4df1b76637f19e75725dab4996",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q930712.html": {
+   "url": "https://www.wikidata.org/wiki/Q930712",
+   "fetched": "2026-12-07T20:33:30Z",
+   "bytes": 471227,
+   "sha256": "2e65b8d7cd5a27100654d4eadbb73d90137ec8bd59877a4c5203bb2ea41fa790",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28065662.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28065662.json",
+   "fetched": "2026-12-06T13:15:29Z",
+   "bytes": 10535,
+   "sha256": "2cb7f1ad80a48f62766920af2b212c2ff9fa8710b09138cd6b728a75aa34562a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28065662.html": {
+   "url": "https://www.wikidata.org/wiki/Q28065662",
+   "fetched": "2026-12-07T20:33:35Z",
+   "bytes": 84691,
+   "sha256": "e05ccfe5c5d9e719ca2919cb7f64f80f720df4f4b50eed28a7e92c112e5c02d5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28065561.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28065561.json",
+   "fetched": "2026-12-06T13:17:31Z",
+   "bytes": 16999,
+   "sha256": "d237ebdafd9385292b8011813b0ddbce22c19fb0e37dbcb75c914bd706576ca7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28065561.html": {
+   "url": "https://www.wikidata.org/wiki/Q28065561",
+   "fetched": "2026-12-07T20:33:40Z",
+   "bytes": 103623,
+   "sha256": "affe426da03e8f3d3f604ed713dfddf43668a2c3730bda01666399e90cf3c0a7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

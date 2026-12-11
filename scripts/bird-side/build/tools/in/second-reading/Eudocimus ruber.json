@@ -1,0 +1,32 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The printed letters and points agree ('IBIS RUBRA' in capitals and small capitals, 'Linn.' in italics). A thin grey cross '+' stands directly before 'IBIS RUBRA' and is not in the words; it is thinner and paler than the type, looks drawn by hand, and the line is centred without it, so I take it for a reader's pencil mark and not print, but I cannot be certain. A thin, slightly wavy line also runs under 'SCARLET IBIS.' (a rule or a pencil stroke, no text).",
+   "words": "SCARLET IBIS. IBIS RUBRA, Linn."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A speck stands above 'erroneous' between 'n' and 'e'; a blemish, not a mark.",
+   "words": "This opinion, however, is quite erroneous, and I have found the Scarlet Ibis less numerous than even the Glossy Ibis; indeed I have not met with more than three individuals in a state of liberty, in the whole range of the United States."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is said that the habits of this bird are very similar to those of the White Ibis, of which I give you a long account; but, as I have not had opportunities of observing them, I judge it better to abstain from offering any remarks on this subject."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'except-ing' is divided at the line end.",
+   "words": "Bill, feet, and bare parts of head, pale lake; plumage bright scarlet, excepting the quills, which are white, and the terminal portion of the outer four primaries, which are bluish-black."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Young in first plumage with the bill and feet brownish-grey, the bare parts of the head pale flesh-colour; plumage of head, neck, and upper parts, brownish-grey, of lower, white."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Accidental. Three specimens seen by me in Louisiana."
+  }
+ }
+}

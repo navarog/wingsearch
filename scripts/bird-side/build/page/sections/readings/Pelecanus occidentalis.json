@@ -1,0 +1,843 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "This pelican fishes by diving. Bill-first it goes in, as a kingfisher does, and often the whole bird is under water for a moment while it snaps up its prey.",
+   "key_sha256": "c89a1b172a97e1a698fb7c2b086f36913c49ce9cae7ed0fdda12c22196b94aa0",
+   "note": "Matches 'dives bill-first […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "height",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its greatest flying height, over the sea: 18–21 m",
+   "key_sha256": "c860cdcde473427cb3900ce545a9038ef496691d16b7bfdf0ad90605a2001ad8",
+   "note": "Matches 'flies at a […] … above the ocean'. The number, unit, span and name all agree.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Back at the surface, it lets the water run out of its throat pouch before it swallows the catch.",
+   "key_sha256": "ba5734d8049ccae6bd936a1b45c0afae8fbeb60424dbd8e1057222653dd3abf8",
+   "note": "Matches 'Upon surfacing, it […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Only this pelican and the Peruvian pelican, its sister species, feed mainly by diving. All other living pelicans just float on the water to feed.",
+   "key_sha256": "87277169fb1582e2efabb57db0a35dfca1450cc21d4caefda8e3673a02a3065f",
+   "note": "Matches 'Besides its sister […]' and 'all other extant […]'. 'Mainly' keeps 'primarily', and 'living' renders 'extant'.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book: it plunges for its prey like a gannet, and does not scoop it up while swimming, as the White Pelican does.",
+   "key_sha256": "f686b9e7d8cb8f71c0e2bcec162be191ee77fe6075a0c93b632cae4bd5e5953f",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book, so the source kind and year are right. The line renders 'plunges for its prey like a Gannet, not scooping it up swimming like the White Pelican' faithfully.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "How long: 1–1.52 m",
+   "key_sha256": "9b2517ec6fbdc9fe55cb5a70c7434a164c5ff6e987d8f53ccc8a57c99e78bea1",
+   "note": "Matches 'measures 1 to […] … in length'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wings spread: 2.03–2.28 m",
+   "key_sha256": "794cfed5d029c84e399d6d1485bfcb96bf2860e6582cffac066593e00c11eeef",
+   "note": "Matches 'has a wingspan […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "What adults can weigh: 2–5 kg",
+   "key_sha256": "46d6bb5bc5f0a368a2bd24f02a6a87242f4bd3a70e8462b14b3fa4b867f26d6c",
+   "note": "Matches 'The weight of […]'. The hedge 'can' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its bill: 280–348 mm",
+   "key_sha256": "afd4a6ef52849e774f468c85495655ed5a0447cdcfbeee93f267dc84b76e177e",
+   "note": "Matches 'a very long […] … in length'. The figure is the bill's length.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In breeding dress, the head of the first-named subspecies is white, tinted yellowish on the crown; nape and neck are a dark maroon-brown.",
+   "key_sha256": "07d9a92bb5272c62265b48264f0b180184a47f165c814407ca7e6a188fa378c9",
+   "note": "Matches 'nominate subspecies in […]' and 'nape and neck […]'. 'First-named subspecies' is a loose plain gloss of 'nominate' but adds no fact.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It is strictly a bird of the sea, and likes shallow water best, above all close to beaches and salty bays.",
+   "key_sha256": "3c00403c8b51fb7adfd3eb4c2ad7af4ed5c91df97d3204e0dc1520e5b5a23424",
+   "note": "The grounds say \"a strictly marine species\" that \"prefers shallow waters […]\". The line keeps both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It shuns the open sea, and is seldom found beyond 20 miles off the coast.",
+   "key_sha256": "6d1083c3e373b9025e9da41e79707cb73601996c44f8d66e4441aaa8ab4309ca",
+   "note": "The grounds say \"avoids the open […]\". The line keeps the hedge \"seldom\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Fish are its main food. Now and then it also eats crustaceans (prawns above all), amphibians, and birds’ eggs and nestlings, even those of its own kind.",
+   "key_sha256": "2a8f45035e1d891e9d582bf32168ef41e948772aa6f388179ff646c16ea3c657",
+   "note": "The grounds say \"mainly feeds on […]\". They also say \"crustaceans, especially prawns\" and name \"its own species\". The line carries all of this with the hedges kept.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "menh",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Menhaden may make up: 90%",
+   "key_sha256": "7d258b85b10ee25491c0282f1ee9f32bd895c3526c130527743a9dd470a1d169",
+   "note": "The grounds say \"Menhaden may account […]\". The hedge \"may\" and the figure are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "sard",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Pacific sardine, Southern California: up to 26%",
+   "key_sha256": "9eff6b5c72b07fa3960da737f063f0ddb900694e6e26e9f36a482df5223e941d",
+   "note": "The grounds say pelicans \"residing in […] on Pacific sardine, which \"can compose […]\". The place, the hedge and the figure match.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "fed",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Fish fed to the young while they are cared for: about 70 kg",
+   "key_sha256": "02bf7e6b0804269a93b913d42ca99a416febd2fc10c8e0098ea46ce1f44ebebb",
+   "note": "The grounds say \"around 70 kg […]\" is fed \"in the 8 […] line's \"about 70 kg\" and \"while they are cared for\" match.",
+   "rests_on": [
+    "wp:Breeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Eggs are sat on: 28–30 days",
+   "key_sha256": "6c9738c394d3122096314d05636334cb0cec507428ad4f21816173df3ec82fe6",
+   "note": "The grounds say \"Incubation takes 28 […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "walk",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Young leave the nest on foot: about 35 days",
+   "key_sha256": "c6452f3daad905d6423cb2b86fca5b4902bc24f3efc8b15d9fc47c8aa6154b61",
+   "note": "The grounds say \"After about 35 […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "First flight, counted from hatching: about 71–88 days",
+   "key_sha256": "ec80110b0d396ba3324bc4e9a906fcfb065d82cbce625c8e494fdf55a2e585ac",
+   "note": "The grounds say \"start flying about […]\". The span, the hedge and the point it is counted from all match.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "nest0",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Colonies nest in out-of-the-way places: often islands, or mangroves, thickets of trees and shrubs, and plant-covered ground among sand dunes.",
+   "key_sha256": "75841d85a7cfa488af2082c6cc4b1a91050972d40da8f1652900a1e26ba17b34",
+   "note": "The grounds say \"nests in colonies […]\". The line keeps \"often\" before the same list, only reordered.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "nestb",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book: it breeds in colonies, on the ground or on bushes and low trees alike.",
+   "key_sha256": "bae244a7e957d319b967e2f59321492ae53bcca28abc609617988c14063a7cc1",
+   "note": "The line matches the source's \"Breeds in colonies, indifferently on the ground or on bushes and low trees.\" The source is the 1903 Coues Key, as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The eggs are oval and chalky white. An egg can be about 76 mm long and 51 mm across.",
+   "key_sha256": "fec366dea4b70c417bb9a6d247f41b180dbd6398077817115f9f71427f73a0cb",
+   "note": "\"oval eggs\", \"chalky white\" and […]\" all appear in the grounds. The line keeps both \"can\" and \"about\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It is very sociable: all year round it lives in flocks, males and females together.",
+   "key_sha256": "95df21bf43e5c5429b848660c8883e6f77ebe212a197f1e62a81803c4e36ef73",
+   "note": "The line restates \"a very gregarious […]\" in plainer words.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A flying group may form a V, but usually makes a regular line or goes in single file, often low above the water.",
+   "key_sha256": "e931eac60bfc2ef762a324918af4920e6b06d134ee73c7fb9ec630c7539792f6",
+   "note": "\"In level flight […]\" and \"may fly in […]\" carry the line. The hedges \"may\", \"usually\" and \"often\" are all kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It floats exceptionally well, thanks to air sacs inside its bones and under its skin.",
+   "key_sha256": "04effb4b6551e0af8f75107028fc8f242365a32b1e5507da561bb37022545954",
+   "note": "\"exceptionally buoyant due […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s19"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It can drink salt water: its salt glands get rid of the salt very well.",
+   "key_sha256": "c91076775203c147aaae1e0cef1f1404749ab2451fb6cc0a1996abe88ba76231",
+   "note": "\"capable of drinking […]\" carries the line; the plainer wording adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the sentences place the bird along coasts. The Caribbean is drawn for “the West Indies”.",
+   "key_sha256": "1874d63aaf803198749ed9c28d6a335a8dbe340acdae40be4e16014d0d4c961a",
+   "note": "The sentences place the bird \"along the coast\", \"Along the Gulf […]\", yet the map fills each land whole, as the line admits. The legend shows \"the West Indies\" drawn as Caribbean.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p1/s9",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It lives along the Pacific, Gulf and Atlantic coasts of the Americas: from New Jersey south to where the Amazon meets the sea, and from British Columbia south to northern Peru and the Galapagos Islands.",
+   "key_sha256": "4dedffac0e5d332ff6ac12ba6c92816eb00aa647a7eb836203278012e8e9aabb",
+   "note": "The grounds say \"Atlantic, Gulf, and […]\". The line says no more than these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Most populations do not migrate. Once nesting is over, birds of North America move farther north along the coasts in flocks, and are back in warmer waters for the winter.",
+   "key_sha256": "c8838c6d0a29fb9346e49f5f773c00fbc1e105b968ab00ae77004a8fc3f8604c",
+   "note": "\"Most brown pelican […]\" carry the line. Leaving out \"dispersive\" is an allowed omission.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book places it on the Atlantic coast of America, from tropical regions to North Carolina, and only casually inland, as in Wyoming.",
+   "key_sha256": "998c7b9e4212a23e0d928d9d2e1e9aeaa5bcf1c950b5dc552c0daefcb9d389cb",
+   "note": "The source is the 1903 Coues Key, as the line says. Its words are \"inhabiting the Atlantic coast of America from tropical regions to North Carolina, and only casually occurring inland, as in Wyoming\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "least concern on the Red List since 1988, for its large range and its growing numbers.",
+   "key_sha256": "0fc03c1c0baf3085973f14af13fe097cdfd547dadbaefe62225246b4b5569c18",
+   "note": "The source says 'Since 1988 … least concern on […]', which the line follows.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "To protect it from hunters, Theodore Roosevelt made Pelican Island in Florida a refuge in 1903: the first of the National Wildlife Refuges.",
+   "key_sha256": "23a9dccefe1a6d518bbe8c1a83bb36a2746ae072603f0c9caf34e5738fa78f51",
+   "note": "The source says 'In 1903, Theodore […]'.",
+   "rests_on": [
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "From the 1940s, when pesticides such as DDT came into wide use, its numbers fell drastically: too few young were raised.",
+   "key_sha256": "01f75dcb39b6d82d52fc6c14f9a004193aa12e1990f0656a9419ef4624b224cd",
+   "note": "The source says 'Starting in the […]'. 'Too few young were raised' is a plain rewording of 'lack of breeding success'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Researchers in Tampa Bay found that DDT made the eggshells too thin to carry the unhatched young until fully grown.",
+   "key_sha256": "23dae1a887a1bf4f1be2e1d0bc60d8659d0f81b8e295d64414c3c6add62cac48",
+   "note": "The source says a 'research group […] shells 'too thin to […]'. The line rewords this faithfully.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "DDT was banned in the United States in 1972. Since then the eggs have held less of such chemicals, and nesting has gone better.",
+   "key_sha256": "312cfed0e53f948c619ba5c078afe0c8c46282e197549db5273287e6db1d159e",
+   "note": "The source says the USEPA 'banned DDT […]' in 1972. It also says 'a decline in […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s5",
+    "wp:Status_and_conservation/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Both parents warm the eggs with their feet, holding them on the webbed feet or under them.",
+   "key_sha256": "913a66a2836ba274f2c9d05aed3fb29195961b09333f1cc7c7e9c2833ff47912",
+   "note": "The source says 'both sexes sharing […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "“The Pelican State” is one nickname of Louisiana, whose official state bird this is.",
+   "key_sha256": "aa511fe53a378c53744f2d080db0dbc079b16e88f12e0895409e232583210857",
+   "note": "The source says 'One of Louisiana's […]'.",
+   "rests_on": [
+    "wp:Depictions_in_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Yet in 1963 the bird died out in Louisiana. A programme of the state brought it back between 1968 and 1980.",
+   "key_sha256": "083be09fa06cc8add76375eac3945ab577dc17c8f4d60130b3301b9ca182f11d",
+   "note": "The sources say 'It became extinct […]' and 'Between 1968 and […]'. That department is the state programme the line names.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s7",
+    "wp:Status_and_conservation/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Nigel, the friendly talking pelican of the 2003 film Finding Nemo, is a brown pelican.",
+   "key_sha256": "ddcf133649eb207362af0b4e9ae979ee8879a0d79ad68982fb91ec88d28abe8a",
+   "note": "The source says 'In the 2003 […]'.",
+   "rests_on": [
+    "wp:Depictions_in_culture/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1766 and named it Pelecanus occidentalis.",
+   "key_sha256": "1bf2a223acff3cc3a355dc6d86db18e69c63c1c84676bbff4742821825842f29",
+   "note": "The source says 'described by … Carl Linnaeus in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book calls it the American Brown Pelican, P. fuscus, and notes that fuscus is Latin for brown.",
+   "key_sha256": "4808bec4621fd0ae809d69ec8a27955f0b87df2f0bc68b5bc033d5f52cf76f73",
+   "note": "Coues 1903 prints \"P. fus'cus. (Lat. fuscus, brown.) American Brown Pelican\", which matches the line's book, year, name and gloss.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Each fish’s part of its food.",
+   "key_sha256": "6221e25ff43d89dcc35a9bef5a542879ba42e67cffdf1ac64fddef8c878ace0d",
+   "note": "The rows beneath it are the shares of menhaden (\"may account […]%\") and of Pacific sardine (\"up to 26%\", Southern California). They keep their hedges, and the title claims only each fish's part of the diet.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Filled from sentences of Wikipedia’s alone, which name the coasts of these lands. The Americas, named below for their coasts alone, are not filled whole, and the United States only in the nine states named. New Jersey, British Columbia and Peru, ends of the range in the first line below, are not filled, for each would stand apart from the other fills; nor is Wyoming, where a 1903 book knew only stray birds.",
+   "key_sha256": "f39ccab3d0da580e287eab3a7bcd94a2a13b175049ff03048e4a12864643898c",
+   "note": "The fills match the map's list, including nine US states (NC, CA, SC, GA, TX, AL, MS, FL, LA), and the sentences name coasts (\"along the coast of\", \"Along the Gulf Coast\", \"Along the Pacific Coast\"). New Jersey, British Columbia and Peru are range ends and unfilled, and \"only casually occurring inland, as in Wyoming\" supports \"stray birds\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p1/s9",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “North Carolina”, “California” and “South Carolina” are filled and listed under “Lives”, for these words of Wikipedia’s: “California, South Carolina, North Carolina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9cad29a3c42211f317d2d387c9b30e057f882d38d7ecdd5a89af273cf4270bb5",
+   "note": "\"It is fairly […]\" says the bird lives there. The coast is a part of each land, which the rule's part clause allows to fill the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Georgia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "28279c09025695e8fcb975005899f8d346f87859c0032c3ee20102da298f8cd9",
+   "note": "\"fairly common along […] ... Georgia\" names Georgia, among US states, as a place where the bird lives. The coast is a part, filled whole under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Lives”, for these words of Wikipedia’s: “the West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "39c18ffd5fe4f24e5c139009b759684533dd7db30f373d6c0d31060b012c4172",
+   "note": "\"fairly common along […] ... the West Indies\" names the West Indies, the same land as the Caribbean islands, as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Texas”, “Alabama”, “Mississippi”, “Florida”, “Mexico” and “Louisiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “Alabama, Texas, Florida, Mississippi, Louisiana, and Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6f8e07eed446a31c9f982a35f4624c0da1fec8f2973b4b1cbe0a329063c610a9",
+   "note": "\"Along the Gulf […]\" says the bird lives in each. The Gulf Coast is a part, filled whole under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Galapagos Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Galapagos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ad7edbb70a16a1a97df6c3c671ae693e4a9ab0fc350fec72ecf6e5d585c2f420",
+   "note": "\"it is found […]\" names the Galapagos as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0d05c60ecee752f6b838195cea1e9051683af6b49e882fb62fb8b2aa1380d178",
+   "note": "\"rated as a […]\" states the same status and gives no year, so no newer year.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "925782543dbf47237c833cbf188a4d2fcc509e16035517a38b47cc409f6d9fd2",
+   "note": "The sentence speaks of listing under the US Endangered Species Act […]. That is a country's law, not a Red List status, so no other Red List status or year is stated.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fe66cbd4259261e3b40fd5722233349d45ea92e5dbc5b1d1650010e71873815e",
+   "note": "The sentence speaks only of a listing under the United […]. That is a national law's listing, not a Red List status, and it gives no newer Red List year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "23d7fdab87af41086a8726747f1fa6a70db80fba51e95e77c799484365fa35ea",
+   "note": "Removal \"from the Endangered […]\" by 1985 is a United States listing, not an IUCN Red List status. The sentence states no other Red List status or year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s9"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bcb8a57373590b984ad2f316e0b9a79bfe5a4eeaec82da14d4f7c0997a7c379a",
+   "note": "\"Still listed as […] parts of the United States refers to a national listing for regional populations, not to the bird's Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s11"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0909c8e046012a355cbb364ac8ebf38b96cd9291fa63bdc589533eca1085d05c",
+   "note": "\"Still listed as endangered\" for the Louisiana and Texas populations is a United States listing of regional populations, not a Red List status. The year 2009 is for a population estimate, not a Red List assessment.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s12"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "From the air it can spot fish in schools.",
+   "key_sha256": "13f85b43a6643481045cc726ed5653f0456eb7022d10309260033c4129edcd81",
+   "note": "The grounds say that \"as the brown […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The plunge",
+   "key_sha256": "a81e83c91d29fd57535c722b661926e853b79bf48d7d5826c17e83c93dc4c03b",
+   "note": "The title fits what stands under it. The grounds say \"it dives bill-first\", \"primarily forage via diving\" and, in the 1903 book, \"It plunges for its prey like a Gannet\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its length, in a 1903 book",
+   "key_sha256": "b0faa74ff5818908207276ea701543c30a84ddd1bccfc802bce67da14846a062",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says \"Length about 4.50 feet\". So \"Its length, in a 1903 book\" names the right kind of source and year, and the page keeps \"about\" for 137.2 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its wings spread, same book",
+   "key_sha256": "0026d669bc4c763f866b5ccfbcfb6bf1786d4437fec92ac8dfdd6fd69748b875",
+   "note": "The same 1903 Coues book gives \"extent 6.50 feet\", the spread of the wings, which is 198.1 cm. \"Same book\" refers back correctly to the row above.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7ea9dcfc521996a781f739c9e10fc7d81653afc305d4469c18633265714a58e7",
+   "note": "Under the title stand the length, wingspan, weight and bill measurements and a plumage description (\"white head with […]\"). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "number2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "3aa8a4b286fac9c112a125f1ac006b323912d7c98ac989401de3b2b2e376449a",
+   "note": "The grounds say \"There are usually […]\". The name matches what the figure is.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "a2882fb673f2197a237bc37bf02eeb61cc2b46621c0df8608802332c2a3bd6d5",
+   "note": "The ground cites Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 959, a book of 1903, and the words under the label, \"Eggs 2–3 commonly\", are its own words with the hedge \"commonly\" kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pelecanus occidentalis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under the label, which claims no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

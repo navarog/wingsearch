@@ -1,0 +1,143 @@
+{
+ "bird": "Anser anser",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "at present confined to the northern part of Scotland, the Hebrides",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "England",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "Iceland, Norway, Sweden, Denmark, Finland, the Baltic States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Iceland, Norway, Sweden, Denmark, Finland, the Baltic States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Iceland, Norway, Sweden, Denmark, Finland, the Baltic States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "breeds",
+   "words": "Iceland, Norway, Sweden, Denmark, Finland, the Baltic States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "Iceland, Norway, Sweden, Denmark, Finland, the Baltic States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "EST",
+   "kind": "breeds",
+   "words": "Iceland, Norway, Sweden, Denmark, Finland, the Baltic States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LVA",
+   "kind": "breeds",
+   "words": "Iceland, Norway, Sweden, Denmark, Finland, the Baltic States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LTU",
+   "kind": "breeds",
+   "words": "Iceland, Norway, Sweden, Denmark, Finland, the Baltic States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "POL",
+   "kind": "breeds",
+   "words": "Poland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ROU",
+   "kind": "breeds",
+   "words": "Romania, Germany and the Netherlands",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "Romania, Germany and the Netherlands",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "breeds",
+   "words": "Romania, Germany and the Netherlands",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "breeds",
+   "words": "Turkey, and Russia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "Turkey, and Russia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in the British Islands in former times",
+   "why": "the book speaks here of former times, not of its own day",
+   "fact": "nd1"
+  },
+  {
+   "words": "the temperate and northern regions of the Old World; as yet it has not been found in any portion of the New",
+   "why": "parts of the world, told by climate and direction, that name no single land; and the book says the bird has not been found in the New World",
+   "fact": "nd2"
+  },
+  {
+   "words": "Lochs Shin and Merkland, as well as several parts of the Reay Forest",
+   "why": "lochs and a forest, which are not lands; no area of the map’s set has these names",
+   "fact": "nd3"
+  },
+  {
+   "words": "all along the shores of the Gulf of Bothnia up to Tornea",
+   "why": "the shores of a gulf, and a limit (“up to”); the words name no land",
+   "fact": "nd4"
+  },
+  {
+   "words": "may be sparingly seen in Ireland",
+   "why": "the book hedges (“may be sparingly seen”): it does not plainly say that the bird lives there",
+   "fact": "nd5"
+  }
+ ]
+}

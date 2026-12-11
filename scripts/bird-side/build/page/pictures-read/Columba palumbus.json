@@ -1,0 +1,25 @@
+{
+ "bird": "Columba palumbus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf753",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one pigeon standing on a rough tree stump, seen from the side and facing left. It has a patch of pale, scale-like feathers on the side of its neck; behind it are trees and, far off at the left, a house.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving on cream paper of a single pigeon standing with both feet on a gnarled, broken stump, its body in side view and its head in profile to the left, with a patch of pale scale-shaped feathers on the side of the neck. Trees stand behind it at the upper right and right, and far off at the lower left is a gabled building with a small tower, which reads as a house. Everything the line says can be seen and it adds nothing that is not there. It leaves out the long tail slanting down to the lower right behind the stump, the folded wing with dark flight feathers and a pale strip along its edge, the pale-ringed eye, and that the figure has no frame or caption of its own.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "saunders1899-leaf753",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 479, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page is 479, beside the running head COLUMBIDÆ, and the figure fills the upper half of the page above the heading THE RING-DOVE OR WOOD-PIGEON, so the page number and the place on the page are right. I searched all four quarters and read no name, initials or monogram; the only marks at the foot of the stump, lower left and lower right, are loose squiggles of ground and bark that do not form letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

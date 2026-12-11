@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anous minutus",
+ "common": "Black Noddy",
+ "card": {
+  "id": 273,
+  "common": "Black Noddy",
+  "set": "oceania",
+  "points": 9.0,
+  "wingspan_cm": 69,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "A large shoal of fish may attract a flock of 5,000 or more noddies.",
+  "power": "Reset the birdfeeder and gain all [fish], if there are any. You may discard any of these [fish] to tuck that many [card] from the deck behind this bird instead.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Anous minutus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 57,
+  "volumes_not_searched": 0,
+  "headings_found": 35,
+  "lines_to_read": 64,
+  "read_by_a_person": "Read on the text layer, 8 Dec 2026, every leaf the look names, and the Noddies of Gould’s two books of the birds of Australia. The headings the look names carry the species word of other birds (a curlew, an owl, a stint and others). The bird stands in Gould under an older name of his own, “ANOUS LEUCOCAPILLUS, Gould. White-capped Tern.” (The Birds of Australia, vol. 7, 1848, leaf 153) and “Sp. 615. ANOUS LEUCOCAPILLUS, Gould. White-capped Noddy.” (Handbook, vol. 2, 1865, leaves 431 and 432). What stands under it is a short entry: the older names, where the specimens came from (Raine’s Islet), which tern it is near to, the plumage and the measures; of its habits Gould says only that all he wrote of the Noddy Tern holds for it too. That is an entry of a catalogue’s kind (older names, plumage, measures, a line of where the bird is found) and no account of how this bird lives: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

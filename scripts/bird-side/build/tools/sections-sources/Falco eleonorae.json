@@ -1,0 +1,26 @@
+{
+ "bird": "Falco eleonorae",
+ "files": {
+  "sections/wikipedia/Eleonora%27s_falcon.html": {
+   "url": "https://en.wikipedia.org/wiki/Eleonora%27s_falcon",
+   "fetched": "2026-12-08T00:10:40Z",
+   "bytes": 170159,
+   "sha256": "3bf28dad9953b130352ddc87ea95112f9956a2709f74965499f480ec909e5db9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q212243.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q212243.json",
+   "fetched": "2026-12-08T00:11:01Z",
+   "bytes": 176813,
+   "sha256": "4fe14deb960935fc2fdf8c9a1af5e4c8ae58259cc2bf54269b7f0cb66aeec83a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q212243.html": {
+   "url": "https://www.wikidata.org/wiki/Q212243",
+   "fetched": "2026-12-08T00:10:50Z",
+   "bytes": 626313,
+   "sha256": "15bd6c2a8a22c6cc3a17da6292ab9d2f003767d3dedccae11584fcfbd388c7cb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

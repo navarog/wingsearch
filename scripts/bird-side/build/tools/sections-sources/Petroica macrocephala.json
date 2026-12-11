@@ -1,0 +1,26 @@
+{
+ "bird": "Petroica macrocephala",
+ "files": {
+  "sections/wikipedia/Tomtit.html": {
+   "url": "https://en.wikipedia.org/wiki/Tomtit",
+   "fetched": "2026-12-07T15:11:21Z",
+   "bytes": 225982,
+   "sha256": "6d6da3b3fa4106725491f7c4dacc96fbed4672d106378f22a9c3f9b7afd5264f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q139526.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q139526.json",
+   "fetched": "2026-12-07T15:11:43Z",
+   "bytes": 121354,
+   "sha256": "ef73df826607bd12762718a5275ab5e9a0dacbb536f9f353ab6563a4d9ec2633",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q139526.html": {
+   "url": "https://www.wikidata.org/wiki/Q139526",
+   "fetched": "2026-12-07T15:11:32Z",
+   "bytes": 440111,
+   "sha256": "e1a60db60b2ff0de22797a15cde7339826faef37eb68ac29b5e3fc6fed5f21ff",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Streptopelia turtur",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf761",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two doves perched on branches, one above the other. The upper dove is seen from the side and has a patch of dark and light stripes on its neck and scale-like marks on its wing; the lower one looks back over its shoulder, and a large house stands in the distance.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving of two doves on a forked branch: the upper one in side view facing left, with a patch of curved dark and light stripes on the side of its neck and scale-like feathers on its wing; the lower one with its breast to the right and its head turned back to the left over its shoulder; a many-gabled house with chimneys stands far off at the left. Everything the line says can be seen, and it names nothing that is not there. It leaves out that the lower dove has no neck patch and only faint scaling, that both birds have long tails, that a twig with a few leaves and a bare twig spring from the branch, and that flat ground or water and a post among reeds lie behind the lower bird.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "saunders1899-leaf761",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 485, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head COLUMBIDAE and the printed number 485, and the figure fills the upper part of the page, above the heading THE TURTLE-DOVE and the text. I searched all four quarters and found no name, initials or monogram on the figure; a short row of small upright strokes at the lower right, near the post, reads as reeds at a water's edge and not as letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page shows only the family name, the bird's English name and Turtur communis, Selby), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}

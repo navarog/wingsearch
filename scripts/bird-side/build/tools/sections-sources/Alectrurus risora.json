@@ -1,0 +1,26 @@
+{
+ "bird": "Alectrurus risora",
+ "files": {
+  "sections/wikipedia/Strange-tailed_tyrant.html": {
+   "url": "https://en.wikipedia.org/wiki/Strange-tailed_tyrant",
+   "fetched": "2026-12-07T15:08:50Z",
+   "bytes": 150658,
+   "sha256": "1555e129e26a811a55f4dc0024a61204a8e9d9f58a62942aada10a27768921f4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1272664.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1272664.json",
+   "fetched": "2026-12-05T05:36:19Z",
+   "bytes": 119773,
+   "sha256": "1ba6f49fad72c0854b44d8ebd3a31befe0b534fe67be2efeee209aef7cef66e5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1272664.html": {
+   "url": "https://www.wikidata.org/wiki/Q1272664",
+   "fetched": "2026-12-07T15:08:55Z",
+   "bytes": 435622,
+   "sha256": "f0c796e208fd9318e0cbcaa1c2ae7e7d03e23f94102f8782bc906456f3fb854d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

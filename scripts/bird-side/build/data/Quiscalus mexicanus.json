@@ -1,0 +1,453 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Quiscalus mexicanus",
+ "common": "Great-Tailed Grackle",
+ "card": {
+  "id": 632,
+  "common": "Great-Tailed Grackle",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 53,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This bird’s range was almost entirely south of the US in 1900; by 2020 it extended into Canada.",
+  "power": "Either tuck 1 from the deck behind this bird, or tuck up to 3 from your hand behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     11
+    ],
+    [
+     538,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Q. macru'rus.",
+     "text": "Q. macru'rus.",
+     "differences": []
+    },
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Fan-tailed Crow Blackbird. Texas Grackle.",
+     "text": "Fan-tailed Crow Blackbird. Texas Grackle.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Q. macrurus, “Fan-tailed Crow Blackbird”, “Texas Grackle”: the card's bird under its older name",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “macru” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book that the build holds; nothing was corrected (the heading has no possessive)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "macru'rus",
+        "picture_has": "macru′rus",
+        "class": "quotes"
+       }
+      ],
+      "note": "Letters, capital Q and both full stops agree, and the stress mark stands in the same place (after the u). Only its form differs: the print has a short slanted stroke like a prime or acute stress mark, the words have a straight upright apostrophe. Heading is in bold type.",
+      "words": "Q. macru'rus.",
+      "then": "kept: the mark after “macru” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book that the build holds; nothing was corrected (the heading has no possessive)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     14
+    ],
+    [
+     538,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Length 17.00-20.00, averaging about 18.50; extent 23.00-24.00; wing 7.50-8.00; tail about 9.00, graduated 2.50-3..50; bill 1.75.",
+     "text": "Length 17.00–20.00, averaging about 18.50; extent 23.00–24.00; wing 7.50–8.00; tail about 9.00, graduated 2.50–3.50; bill 1.75.",
+     "differences": [
+      {
+       "text_layer": "3..50",
+       "scan": "3.50"
+      },
+      {
+       "text_layer": "17.00-20.00",
+       "scan": "17.00–20.00"
+      },
+      {
+       "text_layer": "23.00-24.00",
+       "scan": "23.00–24.00"
+      },
+      {
+       "text_layer": "7.50-8.00",
+       "scan": "7.50–8.00"
+      },
+      {
+       "text_layer": "2.50-3.50",
+       "scan": "2.50–3.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     16
+    ],
+    [
+     538,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Length 11.50-13.50; extent 18.00-19.00; wing 5.50-6.50; tail about the same; bill 1.30.",
+     "text": "Length 11.50–13.50; extent 18.00–19.00; wing 5.50–6.50; tail about the same; bill 1.30.",
+     "differences": [
+      {
+       "text_layer": "11.50-13.50",
+       "scan": "11.50–13.50"
+      },
+      {
+       "text_layer": "18.00-19.00",
+       "scan": "18.00–19.00"
+      },
+      {
+       "text_layer": "5.50-6.50",
+       "scan": "5.50–6.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     18
+    ],
+    [
+     538,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Lower Rio Grande of Texas and S. through Mexico to Nicaragua, very abundant, swarming in towns, where conspicuous by its curious antics as well as great size and numbers.",
+     "text": "Lower Rio Grande of Texas and S. through Mexico to Nicaragua, very abundant, swarming in towns, where conspicuous by its curious antics as well as great size and numbers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     20
+    ],
+    [
+     538,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Breeds in colcjnies, either in reedy marshes, when the nest is placed in the rushes over water, or anywhere about settlements in trees away from water; sometimes there are many nests in one tree, some at an altitude of 30 or 40 feet.",
+     "text": "Breeds in colonies, either in reedy marshes, when the nest is placed in the rushes over water, or anywhere about settlements in trees away from water; sometimes there are many nests in one tree, some at an altitude of 30 or 40 feet.",
+     "differences": [
+      {
+       "text_layer": "colcjnies",
+       "scan": "colonies"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     22
+    ],
+    [
+     538,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Nests built of any trash, usually with mud.",
+     "text": "Nests built of any trash, usually with mud.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     23
+    ],
+    [
+     538,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Eggs in April, May, and June, usually 3, often 4, rarely 5",
+     "text": "Eggs in April, May, and June, usually 3, often 4, rarely 5",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     24
+    ],
+    [
+     538,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "averaging 1.25X0.85; greenish- or purplish- white, clouded ofteuer over smaller end than at the other, irregularly spotted, veined, and scratched with dark brown, blackish, and neutral tints.",
+     "text": "averaging 1.25 × 0.85; greenish- or purplish-white, clouded oftener over smaller end than at the other, irregularly spotted, veined, and scratched with dark brown, blackish, and neutral tints.",
+     "differences": [
+      {
+       "text_layer": "1.25X0.85",
+       "scan": "1.25 × 0.85"
+      },
+      {
+       "text_layer": "purplish- white",
+       "scan": "purplish-white"
+      },
+      {
+       "text_layer": "ofteuer",
+       "scan": "oftener"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "range1",
+     "size3",
+     "nest1",
+     "nest2",
+     "nest3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "size2",
+  "range1",
+  "size3",
+  "nest1",
+  "nest2",
+  "nest3"
+ ]
+}

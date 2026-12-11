@@ -1,0 +1,118 @@
+{
+ "bird": "Phalacrocorax auritus",
+ "fills": [
+  {
+   "area": "CA-NL",
+   "kind": "breeds",
+   "words": "Breeds in Newfoundland and Labrador",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AK",
+   "kind": "lives",
+   "words": "Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "British Columbia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "lives",
+   "words": "Alberta",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NS",
+   "kind": "lives",
+   "words": "Nova Scotia",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-FL",
+   "kind": "all-year",
+   "words": "Florida, Cuba",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUB",
+   "kind": "all-year",
+   "words": "Florida, Cuba",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-YUC",
+   "kind": "all-year",
+   "words": "Yucatán Peninsula",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-CAM",
+   "kind": "all-year",
+   "words": "Yucatán Peninsula",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-ROO",
+   "kind": "all-year",
+   "words": "Yucatán Peninsula",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BHS",
+   "kind": "winters",
+   "words": "the Bahamas",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "on our eastern coasts, but it rarely proceeds farther south than the Capes of North Carolina",
+   "why": "“our eastern coasts” gives no name that an area of the map’s set has, and the capes are a limit: the book says the bird rarely goes farther south",
+   "fact": "nd1"
+  },
+  {
+   "words": "along the Middle Districts",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Seal Islands off the Bay of Fundy, but the greater part return to Labrador and Baffin’s Bay",
+   "why": "islands and two bays; no area of the map’s set has their names. Labrador, named between them, is drawn",
+   "fact": "nd3"
+  },
+  {
+   "words": "the Harbour of Whapatiguan",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "as far south as the coast of Maryland",
+   "why": "a limit (“as far south as”): the book says how far south the bird is common in winter",
+   "fact": "nd5"
+  },
+  {
+   "words": "on the Saskatchewan",
+   "why": "the book says “on the Saskatchewan”, as of a river; a river is not filled, though a province of the map’s set has the name",
+   "fact": "nd6"
+  },
+  {
+   "words": "by Cape Breton Island, and the shores of Nova Scotia, scarcely any remaining on the coast of the first during winter, when indeed not many are seen farther east than the Bay of Halifax",
+   "why": "a way the birds take southward in August, and a bay given as a limit in winter (“not many … farther east than”)",
+   "fact": "nd7"
+  }
+ ]
+}

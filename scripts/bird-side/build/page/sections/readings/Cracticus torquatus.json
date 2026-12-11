@@ -1,0 +1,911 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird tends to catch more than it needs. It has a habit of storing food where a branch forks, to be eaten later.",
+   "key_sha256": "4ce99bca84b8585c23d3f80a9e0e85472662c1d7e052403b64b05e0dfd739acc",
+   "note": "The grounds say \"have a tendency […]\"; the line keeps the tendency hedge.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food too big for it, and food it has left uneaten, may be impaled (spiked) or stored for later as well.",
+   "key_sha256": "ca02e154d56070c67675c372fd15fa1abcb0ec283a5c645fa4c84807b6fd942e",
+   "note": "The grounds say \"Uneaten food and […]\"; the line keeps \"may\", and \"too big\" renders \"over-sized\".",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says that at times it goes to another tree with its catch and impales it there, the way true shrikes do.",
+   "key_sha256": "066cc72ead56d4a791d5a3da9bb41dbe09f6b6bb3e51c14090bede02d9168509",
+   "note": "Gould's Handbook (1865), a book, says \"at times will resort to other trees and impale its victim after the manner of the true Shrikes\"; the line keeps \"at times\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 27–30 cm",
+   "key_sha256": "396ec82412f396f171ebba0ceb0b1522e4e1cf7d0f43bd8b882b62f292c373bb",
+   "note": "The grounds give \"a body length […]\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 37–43 cm",
+   "key_sha256": "ca9926bc8972cf578e0489ca6acc5386e5034b3d25d3814ed5999c333cce1162",
+   "note": "The grounds give \"a wing span […]\"; this is the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 90 g",
+   "key_sha256": "0ffbd61880966b6cb878952cf2c0afb12929364f6b0accf5b44eccd6a9f8c647",
+   "note": "The grounds give \"a weight of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is grey, black and white: black on the head, white on the chin and throat, and mostly dark grey on the upper body.",
+   "key_sha256": "15682abbf7d5211c53a7e5665c264ee7a13035cd6e53cc63d28d5a62a32730e8",
+   "note": "The grounds give \"grey, black and […]\", \"adult ... has a black head\", \"white chin and throat\" and \"upperbody is mostly […]\"; the line keeps \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beak ends in a slight downward hook.",
+   "key_sha256": "558616c04179fff969ed94fdf5f32524e3063bf7cd2954c4360764aecfbf6a25",
+   "note": "The grounds say \"The tip of […].\"",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look much the same, though she is slightly smaller.",
+   "key_sha256": "6ed063048f539763e82e605391567afcc6cc6cf3943bcb14cb67fe48102a5767",
+   "note": "The grounds say male and female \"are similar in […].\"",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in many kinds of country: eucalypt forest and woodland, shrubland of mallee and acacia, rainforest, the plants along rivers, and also urban areas and townships.",
+   "key_sha256": "63edce18d4ed3b4adedd600a060d1656f2bdbf90ce7fbaf1906c37709071d15b",
+   "note": "The grounds list \"eucalypt forests and […]\"; \"plants along rivers\" is a plain rendering of \"riparian vegetation\".",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inland, it tends to favour forests that are denser.",
+   "key_sha256": "2faaf6d823f257433ed5562ae43e26cae51ad2184911d2764067c35619224cb6",
+   "note": "The ground says 'The denser forests […]'. The line keeps the hedge 'tend to'.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book places it at the edges of brushy lands near the coast, on hillsides, and in the belts of trees of more open country.",
+   "key_sha256": "b0b112e506fe2ea7fed9ea202deeb97d6ae5538aced79c58058bb7e31050e1d2",
+   "note": "Gould's 1865 Handbook says 'margins of the brushy lands near the coast, the sides of hills, and the belts of trees which occur in the more open parts of the country'. The line leaves out NSW/SA, which is allowed.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats animals without backbones, insects mainly, and small animals with backbones, such as lizards, small birds and nestlings. Occasionally it takes fruit and small seeds as well.",
+   "key_sha256": "d315be687f93caa421236afaba77ee656f1ae812fba89a1b9fa1154e75772380",
+   "note": "The ground says 'invertebrates, mainly insects […]'. The hedges 'mainly' and 'occasionally' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1865 book counts mice and large stick insects, which it calls Phasmiæ, in its ordinary diet.",
+   "key_sha256": "8b2512d6df12785394019ef49611a0e824bfe6ab677151d31f737542f0055d4a",
+   "note": "The book says 'mice, small birds, and large Phasmiæ come within the list of its ordinary diet'. The gloss 'stick insects' for Phasmiæ is not given in the grounds and rests on outside knowledge.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts from a perch: it sits on a branch, waits, and pounces on prey on the ground.",
+   "key_sha256": "cb5078d9b1638bf3d216bfd56990f8c0e6555d2989184f4967837d1593f22670",
+   "note": "The grounds say 'sit in branches […]' and 'sally-pouncing the […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p2/s1",
+    "wp:Behaviour_and_diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "hunt2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can also catch insects and small birds in the air.",
+   "key_sha256": "9ad4f4272e633cefbf8faf66cf8ca874c9f61773cf5d2347d6671355152bb20e",
+   "note": "The ground says 'Small birds and […]', which matches 'can also catch… in the air'.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "hunt2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ambushes birds that are feeding on the ground, usually coming at them from behind.",
+   "key_sha256": "23e2be16b83a1ae59954d4fb05f27feb9053c5a346617d874ce1ec7736891199",
+   "note": "The ground says 'ambushes the foraging […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest is normally no higher than: 10 m",
+   "key_sha256": "33e2e77f4071d08b9fbae561b643317046839de6e1d43c176195dac3e88b5b9c",
+   "note": "The ground says 'Nests are normally […]'. The line has the same figure and unit and keeps the hedge 'normally'.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it builds a shallow bowl out of twigs and sticks, lined with soft fibres such as grasses.",
+   "key_sha256": "29fb1353ba6b7796d2ffb41ad2562961f7e1ae1c6d22273d98838f0a82352d40",
+   "note": "The grounds say 'shallow, bowl-shaped […]' and 'lined with grasses […]'.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s4",
+    "wp:Breeding_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the nest large and cup-shaped, neatly formed of sticks, some beautifully lined with Casuarina shoots and fibrous roots.",
+   "key_sha256": "da6816ea37e57b8095647f4af34703621a38b39ab013d3d6d7def582c80ff11d",
+   "note": "Gould's 1865 Handbook says 'large and cup-shaped, is neatly formed of sticks, and in some instances beautifully lined with the shoots of the Casuarina and fibrous roots'. 'Some' keeps the hedge 'in some instances'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. Both parents feed the young, as nestlings and as fledglings.",
+   "key_sha256": "cfb15e530aad7cd136660dd2a27ebe9f143eb79538426d37973c88af81316170",
+   "note": "\"The female incubates […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found the eggs to differ much in colour: some dark yellowish brown with darker blotches, others much lighter with redder marks.",
+   "key_sha256": "59f39484fb4430e5a720b5f407ae66833dc576ae03549128a42eddb767eb33c6",
+   "note": "\"Considerable difference … dark yellowish brown, with obscure blotches and marks of a darker hue … in others the ground colour is much lighter and the darker markings are more inclined to red\" carries the line. The grounds show the book as Gould's Handbook, 1865.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually breeds as single pairs, each holding a territory, from July to January.",
+   "key_sha256": "24beb0ce454f9ecd45f66740e705cd0d4b1d239b606ac73067f49a8db488f27b",
+   "note": "\"usually breed in […]\": the hedge and the months are kept.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is loud and rollicking, partly musical and partly harsh. Every member of the group that holds a territory joins in.",
+   "key_sha256": "71a324b41add18c9023817cb64a36146a6d0fa17ecc598a912b6215987fced0e",
+   "note": "\"All members of […].\"",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird can sing it alone, but more often two sing it as a duet, or a group sings.",
+   "key_sha256": "998d69eb9c264c6a408769f93bc2f860836a47ac7c7dbc97c4abaf671f95ea40",
+   "note": "\"can be sung […]\".",
+   "rests_on": [
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "song2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Most songs have more than one part, and the singers take turns: different members of the group sing different parts one after another, at times overlapping a little.",
+   "key_sha256": "edbc51691b65c41c10eb3f6a9e98f2434c695e9f3e19d58b28422a060f37be2d",
+   "note": "The grounds say \"sometimes there are […]\". The line's \"overlapping a little\" sets a small amount, which the source does not state. The rest (\"Most songs … more than one phase … antiphonally\", \"sequentially\") is carried.",
+   "rests_on": [
+    "wp:Song/p1/s4",
+    "wp:Song/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "song2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some duets sung in turns, a listener cannot easily tell that two birds or more are singing.",
+   "key_sha256": "7ce0a2b1a74dd6a28af61bf18fcdffe5721c132e2625b938e9351c8543ea0299",
+   "note": "\"Some duets are […].\"",
+   "rests_on": [
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "voice-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says its extraordinary note gives the bird away at all times.",
+   "key_sha256": "23a8f5539fbcca41a195fe157e8b6e022453658c9a8879ca0a763feee6bcbc61",
+   "note": "\"Its presence is at all times betrayed by its extraordinary note\" (Gould, 1865).",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both states are filled whole, as the book names them; nothing else of Australia is filled. Swan River, which the book gives only in a name for the bird, is not drawn.",
+   "key_sha256": "66b740cfc54d9f4ba1947c793905f893d1735248c7a31e8aa50e5b55a54da736",
+   "note": "The legend and the map fill only New South Wales and South Australia, under All year, for \"a permanent resident in New South Wales and South Australia\". Swan River appears only in the name \"Butcher-Bird of the Colonists of Swan River\" and is listed as not drawn.",
+   "rests_on": [
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Australia and nowhere else, and it is widely spread there: across the south. It is missing from the monsoon tropics of the north and from the deserts in the centre of the country.",
+   "key_sha256": "10335fc813747c0cce7bb5c5a1731312191dd48ade3d3456d9070105818b2343",
+   "note": "\"widely distributed species […]\" and \"found across southern […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many of Australia’s cities have it in their suburbs: Sydney, Melbourne, Brisbane, Perth and Hobart are among them.",
+   "key_sha256": "5764025608a68bec8968608f8bd5a58aaf7fd959d1206e465c92dd2945345d62",
+   "note": "Grounds: \"can be encountered […]\". The line names the same five cities and keeps \"among them\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a widely spread bird, and it seems to be taking well to living in cities.",
+   "key_sha256": "9b97bb880cbebdb7ce091a5a92859c6960337060569934aa8c37318fe906dc25",
+   "note": "Grounds: \"a widely distributed species\" and \"It appears to […]\". The line's \"seems\" keeps the hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book scarcely knew of any Australian bird so generally dispersed.",
+   "key_sha256": "03bcda69891289953efabbfccd65cf1d23d5fae4c9d86ba15916a929d39d705e",
+   "note": "Gould's Handbook, 1865: \"I scarcely know of any Australian bird so generally dispersed.\"",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book caught a young bird and put it in his pocket. Its cries drew a butcherbird, which followed him through the woods for more than an hour.",
+   "key_sha256": "4b64057fd8a9f885cdd4c1856c0a0bf0567aac49529b947e15ec5efd9fe856ec",
+   "note": "Grounds: \"having caught a young Eöpsaltria and placed it in my pocket, the cries of the little captive attracted ... one of these birds, and it continued to follow me through the woods for more than an hour\". \"A young bird\" only leaves out the genus.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the little captive got out and flitted away, the butcherbird pounced down within two yards of his face and carried it off.",
+   "key_sha256": "8d92561672dfd2e1a4bb03ba4061c76bead74405c4d01d2d6434b0980ac398dc",
+   "note": "Grounds: \"effected its escape and flitted away before me ... the Crow-Shrike ... pounced down within two yards of my face and bore off the poor bird\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People commonly take a young grey butcherbird for a small kingfisher.",
+   "key_sha256": "80376f2a85f4639959f5b41551c604d0b34609ef59178ef6ae4a0d501acde991",
+   "note": "Grounds: \"The juvenile grey […].\"",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song can be long: some are known to have gone on for up to 15 minutes.",
+   "key_sha256": "c0303cd78317ce1c8d057835348207f325f7757a0046dfa3876caf7ad720f22b",
+   "note": "Grounds: \"Some songs have […].\" The line keeps both \"some\" and \"up to\".",
+   "rests_on": [
+    "wp:Song/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, was the first to describe it, in 1801. He named it Lanius torquatus.",
+   "key_sha256": "1594913c9bbaadb1730d3bcdbf528967073294497cfd515f850c0cf5bed95947",
+   "note": "Grounds: \"first described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Collared Crow-Shrike”, and gives “Butcher-Bird” as the name used by the colonists of Swan River.",
+   "key_sha256": "ca3cf91c567ad2de23e889806f120ad69a5c9063f8245c7aea0a9d127920e673",
+   "note": "Gould 1865, p. 184: \"CRACTICUS TORQUATUS. Collared Crow-Shrike.\" and \"Butcher-Bird of the Colonists of Swan River.\"",
+   "rests_on": [
+    "H:s",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The currawongs, the woodswallows and the Australian magpie are of the same family, and so are the other butcherbirds.",
+   "key_sha256": "60d11d1a37ed1fc659e38de596b97dbd6c78d4124a424651c7b52ab8bb8e5db9",
+   "note": "Grounds: \"Other birds in […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Grey butcherbird”, the revision of 12 October 2026: no sentence speaks of either. Wikidata, item Q974220, as it stood on 14 November 2026: the status alone. Gould, 1865, vol. 1, pp. 184–186: nothing on either.",
+   "key_sha256": "25bee97cd598aff0e8e43a813a70b84aff5f108abb79c5f0905496b2860e061a",
+   "note": "No sentence, list, caption or box row of the article speaks of a threat or of numbers rising or falling. The box gives only \"Least Concern (IUCN 3.1)\", and Wikidata gives only P141 least concern. Gould's passages have nothing on either; the bird shot in voice2 is a single bird. The page range 184–186 cannot be checked, since the passages cite pp. 184–185."
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The top row is Wikipedia’s figure, the other two are Wikidata’s. Wikipedia’s weight is greater than Wikidata’s for a grown bird.",
+   "key_sha256": "c56180b8211afe899ba5ba7fe300afd258e24251254de2a8526e554d0ad6da59",
+   "note": "Wikipedia gives \"a weight of […]\" and Wikidata gives \"79 gram\" marked adult weight and \"7.8 gram\" marked birth weight, so 90 g is greater than 79 g.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, Wikipedia’s word. “Mice” is an 1865 book’s word.",
+   "key_sha256": "21774d09c02c35fbe7946792e414f012d4c4e8910ed09390e786823d8ad1b4cf",
+   "note": "Wikipedia's words are \"mainly insects\". Gould 1865 p. 185 has \"mice, small birds, and large Phasmiæ come within the list of its ordinary diet\".",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Colonists of Swan River”, and the map does not draw it: the book gives here a name that colonists used for the bird, which is a name and not a place; and Swan River is a river, for which the map’s set has no area.",
+   "key_sha256": "359a06d3b048f95e8c8be2f4ab9e8218d2938b1f79af55aeeab6f1397b5810c3",
+   "note": "\"Butcher-Bird of the Colonists of Swan River\" is a name the colonists gave the bird, not a range statement. Under the page's rule a river is not filled; the map's set is not given in the grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865, which names two states: Australia is filled in those two parts only. The rest of southern Australia, named in the first line below, is not filled. Nor are the five cities of the second line drawn: no area of the map’s set is a city.",
+   "key_sha256": "337ee97e8833d013814024d34a0168f2c8eee727e10487b91c50de2fbd6953de",
+   "note": "Gould's words are \"a permanent resident in New South Wales and South Australia\", and the map fills only those two as All year. The rest of \"across southern Australia\" and the five cities in \"Brisbane, Melbourne, Perth […]\" are not drawn. In 1865 these were colonies; the note follows the map set's word \"states\".",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a permanent resident in New South Wales and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d86bcb1cb9fccaa1c2c21c2356d0c565bc14f714e9e04a34713242a7ec9c4a3b",
+   "note": "\"a permanent resident in New South Wales\" names the area and says the bird stays there the whole year, which matches All year.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a permanent resident in New South Wales and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cfbcfc7c732ad6ca7f4f27ac45372fd28d6f442592b233ef3f696aa61a2db716",
+   "note": "\"a permanent resident in ... South Australia\" names the area and says the bird stays there the whole year, which matches All year.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The food store in a tree",
+   "key_sha256": "807992eba037575e60003fc4d631bf132ee3fe68bdb84e82fbd3fbf9a8aea834",
+   "note": "The rows below say \"store food in […]\" and \"impaled or stored […]\". Gould says it is \"nearly always on the trees\" and impales its victim on other trees.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s2",
+    "wp:Behaviour_and_diet/p1/s3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird, on Wikidata",
+   "key_sha256": "fe72894fe870488da8b087f8d58a13efda40600eed5c230816f54c5c43eed2ba",
+   "note": "The 79 g row is the Wikidata statement \"mass: 79 gram\" marked \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, on Wikidata",
+   "key_sha256": "81cc960abdc1488e29f416e7d37c2a9d16d7285623d95765dadb9364ee4afed0",
+   "note": "The 7.8 g row is the Wikidata statement \"mass: 7.8 gram\" marked \"birth weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f36215427ae4add415a709d0f906546bbddf453d6bcc3ab0b1abee7b6a34bad8",
+   "note": "The title stands over body length, wingspan, weights (adult, and birth weight from Wikidata) and plumage and beak descriptions. All of these are size or look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and hunting",
+   "key_sha256": "7e0e7be9ad1c8544ef7728a2340c76762ea9bd65d246b3cfa70bd0be4ec423af",
+   "note": "Everything under it is diet ('feed on invertebrates […]…', Gould's 'ordinary diet') or ways of catching prey ('sally-pouncing', 'sally-striking', 'ambushes').",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s1",
+    "food1",
+    "wp:Behaviour_and_diet/p1/s1",
+    "food1",
+    "wp:Behaviour_and_diet/p2/s1",
+    "wp:Behaviour_and_diet/p2/s2",
+    "wp:Behaviour_and_diet/p2/s3",
+    "wp:Behaviour_and_diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "7d761ec23ea75086c041848adba2597cff13b4a4436c5501a1bab7fe49129511",
+   "note": "Gould's 'the eggs are generally three in number' speaks of the eggs laid together, which is a clutch. The figure keeps the hedge 'generally'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book’s words.",
+   "key_sha256": "4b8ba97b5c45fe73390f90c7951fb157ea5edd9cf9f0f2161973c4be71fabe18",
+   "note": "The words are quoted from John Gould, Handbook to the Birds of Australia, vol. 1, 1865, p. 185, so 'An 1865 book' is the right kind of source and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song",
+   "key_sha256": "ce659cb21da5d51b4e6c76bfcceaf70321448003320d65130372d3bc30054703",
+   "note": "All lines under it describe the territorial song, duets and antiphonal singing, or Gould's 'extraordinary note'. These are its song and voice.",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Song/p1/s4",
+    "wp:Song/p1/s5",
+    "wp:Song/p1/s3",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book counts mice and small birds in its ordinary diet.",
+   "key_sha256": "073c1381ff93ab7f72bfc585aec61f86e7a8eb6f8d41f4c2c51a1ae9bef7a66d",
+   "note": "Gould's 1865 Handbook says \"mice, small birds, and large Phasmiæ come within the list of its ordinary diet\". The line names two of these and the right kind of source and year.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "song2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Most songs have more than one part, and the singers take turns: different members of the group sing different parts one after another, though sometimes they overlap.",
+   "key_sha256": "0612b517fdbe50cd81fd69c37a58758d7b46874dc38e4fca01036d4d0a78d311",
+   "note": "The grounds say \"Most songs are […]\", with \"different group members […]\". Taking turns is a plain rendering of antiphonal singing.",
+   "rests_on": [
+    "wp:Song/p1/s4",
+    "wp:Song/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Food and hunting",
+   "key_sha256": "a7cd51d5606ae565debbbc4bb2c5eacad27f11053b00ad42220c7ac50cc8757f",
+   "note": "Everything under the title is about what the bird eats (insects, small vertebrates, fruit, seeds, mice) or how it catches prey (waiting on branches, sally-pouncing, sally-striking, ambushing). \"Food and hunting\" claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s1",
+    "food1",
+    "wp:Behaviour_and_diet/p1/s1",
+    "food1",
+    "wp:Behaviour_and_diet/p2/s1",
+    "wp:Behaviour_and_diet/p2/s2",
+    "wp:Behaviour_and_diet/p2/s3",
+    "wp:Behaviour_and_diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its song",
+   "key_sha256": "a30516f7c2be05174f00aa0824497a3bed2c90a370be4696feb82d5835181302",
+   "note": "Every line under the title is about the bird's territorial song, its duets and antiphonal singing, or Gould's description of its note. \"Its song\" claims nothing beyond that.",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Song/p1/s4",
+    "wp:Song/p1/s5",
+    "wp:Song/p1/s3",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1865, which names two states: Australia is filled in those two parts only. The rest of southern Australia, named in the first line below, is not filled. Nor are the five cities of the second line drawn, nor Swan River, of the book’s name for the bird: the map’s set has no area for any of them.",
+   "key_sha256": "7313d3c55f467f587989dfdcc1d9bddb80860cefa0bc8730f19090a366d957ec",
+   "note": "The 1865 Gould text does say 'a permanent resident in New South Wales and South Australia', and the map fills only those two as All year. But the claim that 'the map's set has no area for any of them' cannot be checked, because the set is not among the grounds, and Swan River lies in a land the set may well hold; calling the two places 'states' in an 1865 book is also more than the text shows.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865, which names New South Wales and South Australia: Australia is filled in those two parts only. The rest of southern Australia, named in the first line below, is not filled. The five cities of the second line are not drawn, and neither is Swan River, which the book gives in a name for the bird.",
+   "key_sha256": "6e9889f0de854d1d5dbdf364c1a75629119fd9cdb94f168050e6a1d3b0a355ff",
+   "note": "The map lists \"All year: New South Wales, South Australia\", which rests on the 1865 book's \"a permanent resident in New South Wales and South Australia\". It also lists \"Colonists of Swan River\" as named in the book but not drawn, a name for the bird (\"Butcher-Bird of the Colonists of Swan River\"). The southern Australia of the first line and the five cities of the second line are not among the filled areas.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Both states are filled whole, as the book names them. Swan River, which the book gives only in a name for the bird, is not drawn.",
+   "key_sha256": "e044655147596f4469096ecd0a24ea474b9867509d772d54add09f836cda9b09",
+   "note": "The map fills New South Wales and South Australia under All year, from the book's words \"a permanent resident in New South Wales and South Australia\". The book names Swan River only in \"Butcher-Bird of the Colonists of Swan River\", a name for the bird, and the map lists it as \"Named in the book, not drawn\". \"Filled whole\" describes the map, not a claim that the book says the bird lives across every part of both states.",
+   "rests_on": [
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, Wikipedia’s word. “Mice” is an 1865 book’s word.",
+   "key_sha256": "d9268e7d85e975f9a87bbd875317d550410e0ad9bca95cffb742a015ef9d2587",
+   "note": "Wikipedia's sentence has the word \"insects\", and the picture under it is a scarab beetle, a stand-in, so \"a beetle stands for\" fits. \"Mice\" is in Gould's Handbook to the Birds of Australia, 1865 (\"mice, small birds, and large Phasmiæ come within the list of its ordinary diet\"), so \"an 1865 book's word\" is right.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cracticus torquatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "811",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, Wikipedia’s word, and a rat for “mice”, an 1865 book’s word.",
+   "key_sha256": "86a492b30a0d38f168fbadbb42daa64ff960ac07baeea4748d74861fff6cece9",
+   "note": "Wikipedia's sentence has the word \"insects\" (\"mainly insects\"), and Gould's 1865 Handbook has \"mice\" in \"mice, small birds, and large Phasmiæ\". The note claims only that a beetle and a rat stand in for those words, which the pictures (a scarab beetle, a rat or mouse) fit.",
+   "rests_on": [
+    "wp:Behaviour_and_diet/p1/s1",
+    "food1"
+   ]
+  }
+ ]
+}

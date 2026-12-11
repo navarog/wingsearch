@@ -1,0 +1,44 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines: LEAST WATER RAIL. in full capitals; Ortygometra in capital and small capitals, jamaicensis wholly in small capitals (no larger first letter, so a small j), Briss. in italics; PLATE CCCVIII. in capitals, a dash, Male, Female, and Young. in capitals and small capitals. A hand-drawn cross stands before Ortygometra; it is not print.",
+   "words": "LEAST WATER RAIL. Ortygometra jamaicensis, Briss. PLATE CCCVIII.—Male, Female, and Young."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "fresh-water with a hyphen, as in the words.",
+   "words": "From Louisiana to New Jersey, in fresh-water meadows and marshes, difficult of access."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Two semicolons (over; black;), yellowish-green with a hyphen, as in the words.",
+   "words": "While yet covered with down, the young is black all over; the bill bright yellow, with the point of the upper mandible, and a band across the middle of the lower, black; the feet dull yellowish-green, the claws dusky."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Trudeau is set in capitals and small capitals (type style); M. D., with a space between the letters, as in the words. number is divided at a line end (num-ber), one word.",
+   "words": "Since the above was written, I have received a letter from my friend J. Trudeau, M. D., in which he says that his father shot a considerable number of these Rails last winter in the vicinity of New Orleans."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Titian Peale is set in capitals and small capitals (type style). The quotation ends letter:— with a colon and a dash, as in the words.",
+   "words": "My knowledge of this pretty little species is altogether derived from Titian Peale, Esq., of Philadelphia, by whom, in October, 1836, I was favoured with the following letter:—"
+  },
+  "size5-1": {
+   "same": true,
+   "words": "Bill black. Iris red. Feet bright yellowish-green, claws dusky."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "tail-coverts, greyish-black, Wing-coverts, reddish-brown (twice) and tail-feathers with hyphens; no comma after dusky before and marked; all as in the words.",
+   "words": "The hind neck and fore part of the back dark chestnut; the rest of the back and tail-coverts greyish-black, transversely barred with white. Wing-coverts and inner secondaries reddish-brown, with white spots; the other quills more dusky. The tail-feathers also reddish-brown, barred with dusky and marked with white spots."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The print goes on after inches with a semicolon and further measures; these are after the last word given and were not compared.",
+   "words": "Length to end of tail 6 inches"
+  }
+ }
+}

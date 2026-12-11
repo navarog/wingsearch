@@ -1,0 +1,23 @@
+{
+ "bird": "Urocissa ornata",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a sitting frog seen from the front: two bulging eyes on top of the head, a broad body, front legs between bent hind legs, webbed toes (could also be: a toad (frog is likelier: smooth outline, long bent hind legs))",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front, which is exactly the thing the word names.",
+   "round": "607"
+  },
+  {
+   "icon": "delapouite/cherry",
+   "word": "fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries hanging on long thin stalks that meet at the top, with one leaf at the joint; round fruits with a small dent where the stalk enters (could also be: other small round stalked fruit or berries (cherries is much likelier))",
+   "verdict": "fits",
+   "note": "The picture shows cherries on stalks with a leaf, a plain and familiar example of the group the word names.",
+   "round": "607"
+  }
+ ]
+}

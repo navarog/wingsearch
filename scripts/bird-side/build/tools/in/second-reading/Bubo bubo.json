@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines read BUBO MAXIMUS, Sibb. / Eagle Owl. ('Sibb.' in small italic after the comma).",
+   "words": "BUBO MAXIMUS, Sibb. Eagle Owl."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Bubo' and 'Bubo Virginianus' are in italics; 'Virginianus' has a capital V, as given.",
+   "words": "The Great Horned or Eagle Owl, which is unquestionably the largest and finest species of the birds for which the generic term of Bubo is now employed, is a native of the northern regions of the Old World, and is represented in the New by the Bubo Virginianus."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The letters read as given, with 'forest- or mountain-districts' hyphened as given. Not certain: in 'Amoor' a small dark mark stands above the first stroke of the m, between the A and the m. It looks like a blot or a damaged piece of type and not like an accent (it sits over a consonant), but at this size it cannot be told for certain; the words have a plain 'Amoor'.",
+   "words": "The regions of the Old World in which the present bird dwells are the forest- or mountain-districts of Central Europe, Norway, Sweden, Russia, and Siberia, as far as the Amoor land."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'forest-tree' and 'sky-line' are hyphened within the line, as given; semicolon after 'disappointed' as given.",
+   "words": "In fact, should the traveller consider that if he made a journey to the European continent, whether it be to Norway or Switzerland, he would meet with this noble bird, and see its great fiery eyes blazing from the branch of a forest-tree, or its egrets standing erect in the sky-line when surmounting a rock, or hear its hollow hooting from a gully, he would probably be disappointed; for nowhere is the bird abundant, and it is only in some favoured locality, far from the abode of man, that it takes up its quarters for the purpose of breeding."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "A thin slanting hair-line stands just before the r of 'range'; it looks like a scratch or a mark of the scan, not a letter or a point.",
+   "words": "The areas over which the mated pairs range must be of considerable extent, and the amount of food necessary for their existence commensurately great."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The food of this powerful Owl consists of fawns, hares, grouse, and other birds, which are pounced upon on the ground and seized with its feet, the head being rarely advanced towards the prey until its struggles are over."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "The letters read as given, with the long dash after 'eggs'. Not certain: a small dark mark stands above the h of 'he' in 'that he has reared'; it looks like a speck on the paper, not a printed mark.",
+   "words": "No person in England has been so successful in breeding this bird as Mr. Edward Fountaine, who informs me that he has reared thirty-five birds out of forty-six eggs—a fact of considerable interest."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "The letters and points read as given (colon after 'follows', semicolons after 'point' and 'down', 'flesh-colour' hyphened). Not certain: a faint speck stands above the a of 'an' in 'of an inch'; it looks like a blemish, not an accent.",
+   "words": "The colouring of the soft parts of the young at one day old is as follows: cere and bill purplish blue, with a distinct white projecting knob about an eighth of an inch from the point; body covered with buffy white down; soles of the feet flesh-colour."
+  },
+  "range21-1": {
+   "same": true,
+   "words": "In England, Ireland, and Scotland it is extremely scarce, and its presence, when it does occur therein, must be regarded as purely accidental."
+  },
+  "nest21-1": {
+   "same": true,
+   "words": "The Eagle Owl, however, does not always breed on rocks."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "Semicolon after 'colour' as given.",
+   "words": "The sexes are alike in colour; but the female is somewhat smaller than the male."
+  }
+ }
+}

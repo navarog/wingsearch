@@ -1,0 +1,26 @@
+{
+ "bird": "Loddigesia mirabilis",
+ "files": {
+  "sections/wikipedia/Marvelous_spatuletail.html": {
+   "url": "https://en.wikipedia.org/wiki/Marvelous_spatuletail",
+   "fetched": "2026-12-07T15:14:18Z",
+   "bytes": 219100,
+   "sha256": "f5cb444cfb076f488b29e49eddeb8d763d69d6423c8c43f31be300b9fe3a5ac4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q544000.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q544000.json",
+   "fetched": "2026-12-05T05:39:24Z",
+   "bytes": 120242,
+   "sha256": "ad0bee0374900c2399842eb56d5943d2262aab5528eb78e9a2adad1fd0e8913e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q544000.html": {
+   "url": "https://www.wikidata.org/wiki/Q544000",
+   "fetched": "2026-12-07T15:14:29Z",
+   "bytes": 433825,
+   "sha256": "72108940672e04582bfe483f19a197afb6a014bda7acb92cd8521e3226d66b6a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

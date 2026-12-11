@@ -1,0 +1,78 @@
+{
+ "bird": "Pelecanus erythrorhynchos",
+ "fills": [
+  {
+   "area": "US-KY",
+   "kind": "lives",
+   "words": "Kentucky, Pelicans of this species were frequently seen",
+   "fact": "map1"
+  },
+  {
+   "area": "CA-MB",
+   "kind": "breeds",
+   "words": "Manitoba",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "breeds",
+   "words": "southeastern Ontario and western Nevada",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NV",
+   "kind": "breeds",
+   "words": "southeastern Ontario and western Nevada",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "winters",
+   "words": "central California",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MN",
+   "kind": "winters",
+   "words": "St. Paul, Minnesota",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Texas to South Carolina",
+   "why": "a limit (“from … to”): the book tells its winter range by the two ends and does not name the lands between them",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Missouri, Mississippi, and Ohio",
+   "why": "rivers: the book speaks of the lakes and rivers that adjoin them, not of the states of those names",
+   "fact": "nd2"
+  },
+  {
+   "words": "from California northward to lat. 61°",
+   "why": "a limit and a direction (“from … northward to”), and the far end is a line of latitude",
+   "fact": "nd3"
+  },
+  {
+   "words": "Accidental in the Middle Atlantic Districts",
+   "why": "the book calls the bird accidental there, which is a straggler",
+   "fact": "nd4"
+  },
+  {
+   "words": "East Florida, one of them chanced to pass",
+   "why": "the book tells there of a single bird that chanced to pass, in a story about its food; it does not say that the bird is found in that land",
+   "fact": "nd5"
+  },
+  {
+   "words": "that found in Europe",
+   "why": "the book speaks there of another bird: it says the white pelican of Europe is not this one",
+   "fact": "nd6"
+  }
+ ]
+}

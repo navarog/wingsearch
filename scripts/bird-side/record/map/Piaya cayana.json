@@ -1,0 +1,42 @@
+{
+ "bird": "Piaya cayana",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map1",
+   "why": "“This is a widely-spread form of Cuckoo in Central and South America”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Central",
+   "why": "Central America, the first of the two regions of the book’s line: the book gives the region’s name and no single land inside it, and leaves open whether Mexico is meant too",
+   "fact": "nd0"
+  },
+  {
+   "words": "reaches the northern territories of the Argentine Republic",
+   "why": "a limit (“reaches”): the book says how far the bird’s range goes; these territories are not marked by themselves",
+   "fact": "nd1"
+  },
+  {
+   "words": "obtained by Durnford near Tucuman",
+   "why": "the neighbourhood of one place where a collector got the bird (“near”), not a land; the map marks no such place by itself",
+   "fact": "nd2"
+  },
+  {
+   "words": "by White in Misiones",
+   "why": "a place in those northern territories where a collector got the bird; the map marks no such place by itself",
+   "fact": "nd3"
+  }
+ ]
+}

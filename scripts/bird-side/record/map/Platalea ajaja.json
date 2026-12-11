@@ -1,0 +1,38 @@
+{
+ "bird": "Platalea ajaja",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "North and South America",
+   "fact": "map1",
+   "why": "“is found in both Americas”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "North and South America",
+   "fact": "map1",
+   "why": "“is found in both Americas”",
+   "why_fact": "map1w"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "ranges south to the Straits of Magellan",
+   "why": "a limit (“south to”), and the limit is a strait: the book says how far south the bird goes",
+   "fact": "nd1"
+  },
+  {
+   "words": "in Patagonia it is, I think, rare, for on the Rio Negro I did not meet with it",
+   "why": "the map marks no place named Patagonia by itself, and the Rio Negro is a river; the book thinks the bird rare there, which is not missing",
+   "fact": "nd2"
+  },
+  {
+   "words": "On the pampas it is abundant",
+   "why": "plains, which the map does not mark by themselves",
+   "fact": "nd3"
+  }
+ ]
+}

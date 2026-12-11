@@ -1,0 +1,52 @@
+{
+ "bird": "Lophochroa leadbeateri",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "a wide range over the southern portions of the Australian continent",
+   "fact": "map3"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "it annually visits the Toodyay district of Western Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "breeds",
+   "words": "it annually breeds at Gawler in South Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "breeds",
+   "words": "Victoria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "on the banks of the rivers Darling and Murray",
+   "why": "the banks of two rivers, not a land; no area of the map’s set has either name",
+   "fact": "nd2"
+  },
+  {
+   "words": "most of the interior districts between New South Wales and Adelaide",
+   "why": "districts told only by the two places they lie between: the two are the ends of a stretch, not places the book gives the bird, and Adelaide is no area of the map’s set",
+   "fact": "nd3"
+  },
+  {
+   "words": "either from the north or north-west coasts",
+   "why": "the book says that no specimen had yet come from these coasts; and a coast told by a direction is no area of the map’s set",
+   "fact": "nd4"
+  },
+  {
+   "words": "Colonists of Swan River",
+   "why": "the line gives a name the bird had among those colonists, not a place where it lives; and no area of the map’s set has that name",
+   "fact": "nd5"
+  }
+ ]
+}

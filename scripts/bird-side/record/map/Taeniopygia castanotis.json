@@ -1,0 +1,28 @@
+{
+ "bird": "Taeniopygia castanotis",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "appears to be almost peculiar to the interior of Australia",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the large plains to the north of the Liverpool range, and is particularly abundant about Brezi and the banks of the river Mokai",
+   "why": "plains told by a range of mountains, one place, and the banks of a river: not lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "Mr. Coxen’s Garden at Yarrundi on the Upper Hunter",
+   "why": "one garden at one place, where the writer killed five birds: not a land",
+   "fact": "nd2"
+  },
+  {
+   "words": "found, though very sparingly, at Swan River, and a specimen is contained in the collection formed by Mr. Bynoe at Port Essington",
+   "why": "by their names a river and a port, not lands",
+   "fact": "nd3"
+  }
+ ]
+}

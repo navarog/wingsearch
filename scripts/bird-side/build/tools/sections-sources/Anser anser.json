@@ -1,0 +1,26 @@
+{
+ "bird": "Anser anser",
+ "files": {
+  "sections/wikipedia/Greylag_goose.html": {
+   "url": "https://en.wikipedia.org/wiki/Greylag_goose",
+   "fetched": "2026-12-07T16:35:29Z",
+   "bytes": 328697,
+   "sha256": "7fac8fd3b3e36a28ff0511678f243d3d7118a58c77583c26dc5e757d941d0dd9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25882.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25882.json",
+   "fetched": "2026-12-05T02:53:31Z",
+   "bytes": 225983,
+   "sha256": "224d90d28bee29d7628aa9e36632e687ac24a72b26664d06001ae0bc68022724",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25882.html": {
+   "url": "https://www.wikidata.org/wiki/Q25882",
+   "fetched": "2026-12-07T16:35:40Z",
+   "bytes": 819064,
+   "sha256": "951be0657a3b8f7d7e72de711863336414ccb79ae4cb477d8a3f4fcc9e8293b5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

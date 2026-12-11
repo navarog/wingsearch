@@ -1,0 +1,62 @@
+{
+ "bird": "Chrysococcyx basalis",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the southern portion of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "this species from South Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PNG",
+   "kind": "lives",
+   "words": "Papua New Guinea",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Indonesia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Malaysia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Moreton Bay",
+   "why": "a bay, not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "it is the Common Bronze Cuckoo of Tasmania, but of this I am not certain",
+   "why": "a belief of the book’s writer, who says himself that he is not certain of it",
+   "fact": "nd2"
+  },
+  {
+   "words": "identical with the Javan species",
+   "why": "the sentence is about which name belongs to which bird: it names Java as the home of the bird that Horsfield named, not as a place where the book’s writer found this one",
+   "fact": "nd3"
+  }
+ ]
+}
