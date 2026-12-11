@@ -27,6 +27,9 @@ export const pageKind = (url: string): PageKind =>
       : /^\/card\/[^/?#]+(?:[?#]|$)/.test(url || '') ? 'card'
         : 'list'
 
+/** The list's own address as the router writes it, and the two names its file is served under. */
+const HOME = ['', '/', '/index', '/index.html']
+
 /**
  * Whether an address of the app, as the router writes it, names a page the app has: the list's
  * own address, a card the card data has, Birdle, and the address of the rules question page,
@@ -36,7 +39,7 @@ export const pageKind = (url: string): PageKind =>
  */
 export const knownAddress = (url: string): boolean => {
   const path = (url || '').replace(/[?#].*$/s, '')
-  return path === '' || path === '/' || isDailyUrl(path) || path === `/${RULINGS_PATH}`
+  return HOME.includes(path) || isDailyUrl(path) || path === `/${RULINGS_PATH}`
     || (pageKind(path) === 'card' && !!cardOf(cardNumber(path)))
 }
 
@@ -248,8 +251,12 @@ enum Turn { Pressed, Drawn, Which, Shown, Met }
  * (`view-list`, `view-card-bird`): the list `VIEW_NAMES`. And one for which of the site's own
  * things it was, where the control or the screen has a family (count-families.ts): the food of
  * the row of foods (`filter-food-fish`), the card whose page is drawn, by its number
- * (`view-card-bird-182`), the language the site is shown in (`language-shown-de`). No name holds
- * anything typed, a value of a slider, a ruling, a bird or a number of Birdle, or a day.
+ * (`view-card-bird-182`), the language the site is shown in (`language-shown-de`). And one for
+ * what a page met without a press, the first time after a page has loaded: a bird's page with a
+ * historical plate or without one, a list that shows no card, an address the app has no page for,
+ * a file that did not arrive, by its kind, an error the app did not catch (`STATE_NAMES` and the
+ * three families beside it). No name holds anything typed, a value of a slider, a ruling, a bird
+ * or a number of Birdle, a day, an error's text or an address.
  * With a views address set, one more for each page that is opened (`wingsearch-view-list`,
  * `-card`, `-rulings`, `-birdle`), which goes to that address and is all that does.
  *
@@ -257,10 +264,13 @@ enum Turn { Pressed, Drawn, Which, Shown, Met }
  * from the site's own lists. The service is never handed an address or a title: of a page it is
  * handed its kind and, for a card's, the card's number, of a game the number of a guess, whether
  * it solved the puzzle and how a game ended otherwise, of a control its name, one of the list's,
- * and with it a value of the site's data, which is sent only if the data has it. Of the
+ * and with it a value of the site's data, which is sent only if the data has it. Of what a page
+ * met it is handed one of its own names or a member of a family, and of an error nothing at
+ * all: the handler that hears of one hands over that there was one. Of the
  * page's own address it reads the host name and the origin, to tell the published site from a
  * build somewhere else, and of the page the visitor came from it keeps the host, and reads
- * whether it was this site's Birdle, which it neither keeps nor sends. It sets no
+ * whether it was this site's Birdle, which it neither keeps nor sends. Of the window it also
+ * asks whether the page is shown by the installed app, a yes or a no. It sets no
  * cookie and writes nothing in the browser, and the
  * request is made so that the browser sends no cookie with it, keeps none from the answer, and
  * names no page in a `Referer` header. What the browser adds by itself is the internet address
@@ -780,8 +790,9 @@ export class CountService {
  * `views` and `puzzle` since the question became one line: that part of README.md says them, word
  * for word, and test/count.test.mjs holds it to them.
  * What this count is told of use (the controls that are used, which choice of a filter it was,
- * the screens that are drawn, the language the site is shown in and the cards whose pages are
- * drawn, by their numbers) has no sentence here and is no row of the sheets: that part of
+ * the screens that are drawn, the language the site is shown in, the cards whose pages are
+ * drawn, by their numbers, and what a page met: an error, a visit from the installed app) has
+ * no sentence here and is no row of the sheets: that part of
  * README.md says it in a sentence of its own, which test/count.test.mjs holds it to as well.
  * A change to what is sent makes one of these untrue; change the two together.
  */

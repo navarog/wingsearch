@@ -1,27 +1,44 @@
-import { HttpInterceptorFn, withInterceptors } from '@angular/common/http'
+import { HttpErrorResponse, HttpInterceptorFn, withInterceptors } from '@angular/common/http'
 import { ErrorHandler, Injectable, Provider, inject } from '@angular/core'
 import { tap } from 'rxjs/operators'
 import { fileKind } from './count-families'
 import { CountService } from './count.service'
 
+/** The router's own number for its error at an address it has no route for (NG04002). */
+const NO_ROUTE = 4002
+
+/**
+ * Whether an error is one the count has another name for: a request that failed, which is
+ * counted by the kind of file it was for (`countMissingFiles`), and the router's error at an
+ * address the app has no page for, which the shell counts as `address-unknown`. Read of the
+ * error: what kind of object it is and the router's number, never its text.
+ */
+export const countedElsewhere = (error: unknown): boolean => {
+  // A promise nobody waited for hands its reason over inside another error.
+  const cause = (error as { rejection?: unknown } | null)?.rejection ?? error
+  return cause instanceof HttpErrorResponse || (cause as { code?: unknown } | null)?.code === NO_ROUTE
+}
+
 /**
  * Tells the count without cookies that the app met an error it did not catch: `error-app`, once
- * for a page load, whatever the error and however many there are. Nothing of the error is read:
- * not its text, not where it was thrown. The error then goes where it always went, to the
- * console.
+ * for a page load, whatever the error and however many there are. Nothing of the error is sent
+ * and nothing of it is kept: not its text, not where it was thrown. The error then goes where it
+ * always went, to the console.
  *
  * This is Angular's own place for such an error, so it hears what Angular hears: an error thrown
  * while a page is drawn or in a handler of a template, in a timer, in a promise nobody waits
- * for, and one that a stream of the store hands on (a language's file that could not be fetched
- * is such an error: the effect that asks for it does not catch it). An error thrown outside
- * Angular's zone ends at the window, where the count's service listens for it by itself.
+ * for, and one that a stream of the store hands on. Two of those are not counted here, because
+ * each has a name of its own (`countedElsewhere`): a language's file that could not be fetched,
+ * which the effect that asks for it hands on, and an address without a route. An error thrown
+ * outside Angular's zone ends at the window, where the count's service listens for it by itself.
  */
 @Injectable()
 export class CountedErrors extends ErrorHandler {
   private count = inject(CountService)
 
   override handleError(error: unknown) {
-    this.count.met('error-app')
+    if (!countedElsewhere(error))
+      this.count.met('error-app')
     super.handleError(error)
   }
 }
@@ -38,7 +55,8 @@ export class CountedErrors extends ErrorHandler {
 export const countMissingFiles: HttpInterceptorFn = (request, next) => {
   const count = inject(CountService)
   const kind = fileKind(request.url)
-  return kind ? next(request).pipe(tap({ error: () => count.met('error-file', kind) })) : next(request)
+  const failed = () => count.met('error-file', kind)
+  return kind ? next(request).pipe(tap({ error: failed })) : next(request)
 }
 
 /**

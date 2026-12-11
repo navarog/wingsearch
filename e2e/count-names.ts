@@ -2,11 +2,12 @@ import { readFileSync, readdirSync } from 'node:fs'
 
 // The names the count without cookies is told of the use of the site, as the source has them.
 //
-// The fixed names are two lists of src/app/count.service.ts: the controls (`CONTROL_NAMES`) and
-// the screens (`VIEW_NAMES`). Beside a fixed name a second one can say which one of the site's
-// own things it was, a member of a family: the families are the lists of
-// src/app/count-families.ts, and their members are read here from the same data that file reads
-// them from. The browser tests read all of it as text, as test/count.test.mjs does: the service
+// The fixed names are three lists of src/app/count.service.ts: the controls (`CONTROL_NAMES`),
+// the screens (`VIEW_NAMES`) and what a page can meet without a press (`STATE_NAMES`). Beside a
+// fixed name a second one can say which one of the site's own things it was, a member of a
+// family: the families are the lists of src/app/count-families.ts, and their members are read
+// here from the same data that file reads them from, or written here once more where they are
+// fixed words of the code. The browser tests read all of it as text, as test/count.test.mjs does: the service
 // itself is a part of the app and is not loaded by a test's own code. A name added to a list, a
 // card added to the data, is known here without a line of a test changing.
 
@@ -23,6 +24,8 @@ const listOf = (name: string): string[] => {
 export const CONTROL_NAMES: string[] = listOf('CONTROL_NAMES')
 /** Every name of a screen that is drawn, in the list's order. */
 export const VIEW_NAMES: string[] = listOf('VIEW_NAMES')
+/** Every fixed name of what a page can meet without a press, in the list's order. */
+export const STATE_NAMES: string[] = listOf('STATE_NAMES')
 
 /** Whether a name a request carries (its field `p`) is a control's fixed name. */
 export const isControl = (name: string) => CONTROL_NAMES.includes(name)
@@ -54,11 +57,26 @@ const VALUES: Record<string, (string | number)[]> = {
   'bird-part-box': SECTIONS,
   'bird-map-switched': ['seen', 'range'],
   'search-typed': ['text', 'names', 'sentence', 'nothing'],
+  'bird-display': ['silhouette', 'robbie', 'plates'],
+  'language-picked': json('i18n/languages.json').map((language: { code: string }) => language.code),
+  'first-visit-way': ['english', 'kept', 'taken'],
+  'rulings-asked': ['found', 'nothing'],
+  'bird-page-form': ['propose', 'correct'],
+  'link-footer': ['author', 'data', 'cardenio-modern', 'jost', 'open-sans', 'pangolin', 'amatic-sc', 'yellowtail', 'what-is-counted'],
+  'link-species': ['ebird', 'all-about-birds', 'wikipedia'],
+  'link-source': ['ruling', 'scan', 'licence', 'fan-art', 'bird-part'],
+  'birdle-share': ['sheet', 'copied', 'failed'],
+  'birdle-sheet': ['how-to-play', 'results', 'your-results'],
   'view-card-bird': ids('src/assets/data/master.json'),
   'view-card-hummingbird': ids('src/assets/data/hummingbirds.json'),
   'view-card-bonus': ids('src/assets/data/bonus.json'),
   'language-shown': json('i18n/languages.json').map((language: { code: string }) => language.code),
+  'first-visit-line': ['shown', 'offered'],
+  'view-bird-maps': ['both', 'range', 'sightings', 'none'],
+  'error-file': ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'],
 }
+/** The families of what a page met without a press: their members are sent alone, like the fixed names of `STATE_NAMES`. */
+export const MET_FAMILIES = ['first-visit-line', 'view-bird-maps', 'error-file']
 const listed = [.../const VALUES: [^\n]*= \{([\s\S]*?)\n\}/.exec(read('src/app/count-families.ts'))[1].matchAll(/^\s*'([a-z-]+)': \(\) =>/gm)]
   .map(([, family]) => family)
 if (listed.join() !== Object.keys(VALUES).join())
@@ -96,5 +114,12 @@ export const cardOf = (number: number): Drawn => {
 /** Every card of a kind, in the data's order. */
 export const cardsOf = (kind: Drawn['kind']): Drawn[] => [...CARDS.values()].filter(card => card.kind === kind)
 
-/** Whether a name a request carries is a name of use: a control's, a screen's or a member's. */
-export const isUse = (name: string) => isControl(name) || isView(name) || isMember(name)
+/**
+ * Whether a name says what a page met without a press: a plate on a bird's page, an empty list,
+ * a file that did not arrive. A fixed name of `STATE_NAMES`, or a member of one of the three
+ * families beside it.
+ */
+export const isMet = (name: string) => STATE_NAMES.includes(name) || MET_FAMILIES.includes(MEMBERS.get(name) ?? '')
+
+/** Whether a name a request carries is a name of use: a control's, a screen's, a member's or one of what a page met. */
+export const isUse = (name: string) => isControl(name) || isView(name) || isMember(name) || isMet(name)

@@ -12,7 +12,7 @@
     <p>
       {{pack.note}}
       @for (link of pack.links; track link.href) {
-        <br/><a [href]="link.href" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="fan-art">{{link.text}}</a>
+        <br/><a [href]="link.href" target="_blank" rel="noopener noreferrer">{{link.text}}</a>
       }
     </p>
   }
