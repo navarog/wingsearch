@@ -4040,7 +4040,7 @@
     "Wildlife Gardener":"X",
     "id":607,
     "Native name":null,
-    "Note":null,
+    "Note":"These birds do not remove a food from the birdfeeder; they simply cache\/gain from the supply if a food is present.<br>Look at the food that was available in the birdfeeder immediately after the dice were rolled. If the active player gains food after resetting the birdfeeder, it does not prevent you from also caching that food type.<br>Cache no more than 1 food token per activation, no matter how many matching food tokens are in the bird feeder.<br>In the rare case that the active player resets the birdfeeder and rolls all one type of food, this bird\u2019s power cannot force the dice to be rerolled.",
     "CardType":"Bird",
     "rulings":[
 
@@ -7852,7 +7852,7 @@
     "Wildlife Gardener":null,
     "id":613,
     "Native name":null,
-    "Note":null,
+    "Note":"If you draw a card with both [seed] and [fruit] in its cost, you only gain one food, but you may choose which one.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -15536,7 +15536,7 @@
     "Wildlife Gardener":null,
     "id":622,
     "Native name":null,
-    "Note":null,
+    "Note":"The second bird that you play must go into a space that is a legal placement; you may not leave an empty space in the row.",
     "CardType":"Bird",
     "rulings":[
 
@@ -25200,7 +25200,7 @@
     "Wildlife Gardener":null,
     "id":633,
     "Native name":null,
-    "Note":null,
+    "Note":"Adjacent birds are those immediately to the left or right and those immediately above or below. Do not count diagonals.",
     "CardType":"Bird",
     "rulings":[
 
@@ -37074,7 +37074,7 @@
     "Wildlife Gardener":null,
     "id":657,
     "Native name":null,
-    "Note":null,
+    "Note":"Adjacent birds are those immediately to the left or right and those immediately above or below. Do not count diagonals.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -37719,7 +37719,7 @@
     "Wildlife Gardener":"X",
     "id":658,
     "Native name":null,
-    "Note":null,
+    "Note":"These birds do not remove a food from the birdfeeder; they simply cache\/gain from the supply if a food is present.<br>Look at the food that was available in the birdfeeder immediately after the dice were rolled. If the active player gains food after resetting the birdfeeder, it does not prevent you from also caching that food type.<br>Cache no more than 1 food token per activation, no matter how many matching food tokens are in the bird feeder.<br>In the rare case that the active player resets the birdfeeder and rolls all one type of food, this bird\u2019s power cannot force the dice to be rerolled.",
     "CardType":"Bird",
     "rulings":[
 
@@ -38040,7 +38040,7 @@
     "Wildlife Gardener":"X",
     "id":659,
     "Native name":null,
-    "Note":null,
+    "Note":"Adjacent birds are those immediately to the left or right and those immediately above or below. Do not count diagonals.",
     "CardType":"Bird",
     "rulings":[
 
@@ -39009,7 +39009,7 @@
     "Wildlife Gardener":null,
     "id":660,
     "Native name":null,
-    "Note":null,
+    "Note":"These birds do not remove a food from the birdfeeder; they simply cache\/gain from the supply if a food is present.<br>Look at the food that was available in the birdfeeder immediately after the dice were rolled. If the active player gains food after resetting the birdfeeder, it does not prevent you from also caching that food type.<br>Cache no more than 1 food token per activation, no matter how many matching food tokens are in the bird feeder.<br>In the rare case that the active player resets the birdfeeder and rolls all one type of food, this bird\u2019s power cannot force the dice to be rerolled.",
     "CardType":"Bird",
     "rulings":[
 
@@ -41530,7 +41530,7 @@
     "Wildlife Gardener":"X",
     "id":663,
     "Native name":null,
-    "Note":null,
+    "Note":"The second bird that you play must go into a space that is a legal placement; you may not leave an empty space in the row.",
     "CardType":"Bird",
     "rulings":[
 
@@ -44250,7 +44250,7 @@
     "Wildlife Gardener":null,
     "id":668,
     "Native name":null,
-    "Note":null,
+    "Note":"Rerolling all dice for any reason counts as a reset\u2014this may be triggered by a bird power, by choosing to reroll the dice when taking food, or when all dice are rerolled because the feeder is empty.",
     "CardType":"Bird",
     "rulings":[
 
@@ -44658,7 +44658,7 @@
     "Wildlife Gardener":"X",
     "id":670,
     "Native name":null,
-    "Note":null,
+    "Note":"These eggs are placeholders; they do not count as eggs in your preserve for any other purpose. The spaces are still empty for purposes of bird powers that count empty spaces.<br>If one of the moving birds would move into a spot where the Rufous Hornero has left an egg and you have another empty spot in that habitat, you may move the egg to the next spot to make room for the bird to move there.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -47256,7 +47256,7 @@
     "Wildlife Gardener":null,
     "id":678,
     "Native name":null,
-    "Note":null,
+    "Note":"Adjacent birds are those immediately to the left or right and those immediately above or below. Do not count diagonals.",
     "CardType":"Bird",
     "rulings":[
 
@@ -52790,7 +52790,7 @@
     "Wildlife Gardener":"X",
     "id":697,
     "Native name":null,
-    "Note":null,
+    "Note":"The second bird that you play must go into a space that is a legal placement; you may not leave an empty space in the row.",
     "CardType":"Bird",
     "rulings":[
 
@@ -57905,7 +57905,7 @@
     "Wildlife Gardener":null,
     "id":708,
     "Native name":null,
-    "Note":null,
+    "Note":"Rerolling all dice for any reason counts as a reset\u2014this may be triggered by a bird power, by choosing to reroll the dice when taking food, or when all dice are rerolled because the feeder is empty.<br><br>These birds do not remove a food from the birdfeeder; they simply cache\/gain from the supply if a food is present.<br>Look at the food that was available in the birdfeeder immediately after the dice were rolled. If the active player gains food after resetting the birdfeeder, it does not prevent you from also caching that food type.<br>Cache no more than 1 food token per activation, no matter how many matching food tokens are in the bird feeder.<br>In the rare case that the active player resets the birdfeeder and rolls all one type of food, this bird\u2019s power cannot force the dice to be rerolled.",
     "CardType":"Bird",
     "rulings":[
 

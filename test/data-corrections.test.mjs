@@ -8,6 +8,7 @@
 // and not on Mourning Dove: the publisher's appendix was not read for it.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 
 const data = new URL('../src/assets/data/', import.meta.url)
@@ -410,8 +411,10 @@ for (const [language, name] of Object.entries({ da: 'Danish', fr: 'French', lt: 
 
 // The tests from here to the one about raw line breaks hold appendix entries to the printed
 // appendix of their box: the base game's, the European expansion's, the Oceania expansion's and
-// Asia's. The entries of the birds of those four boxes were held against it in December 2026,
-// word for word, and each test says which box and which page its entries were read on. No other
+// Asia's, and after them the Americas expansion's. The entries of the birds of the first four
+// boxes were held against it in December 2026, word for word, and each test says which box and
+// which page its entries were read on. The birds of the Americas expansion showed no entry until
+// then, and the comment over their tests says what they carry. No other
 // printing of the appendix was read. An entry is the field Note of a bird; a symbol of the print
 // is the site's word in square brackets. Each bird is found by its name and not by its id, for
 // the reason given at the Bushlark's test. Whoever reads another word in the printed appendix
@@ -641,6 +644,100 @@ test('the French appendix entry about resetting the birdfeeder is on White-Backe
   assert.ok(row('White-Backed Woodpecker')?.Note, 'the French White-Backed Woodpecker has no appendix entry again, as until December 2026')
   assert.ok(!birdNamed('American Redstart').Note, 'the English American Redstart has an appendix entry, which this test takes it not to have')
   assert.ok(birdNamed('White-Backed Woodpecker').Note, 'the English White-Backed Woodpecker has no appendix entry, which this test takes it to have')
+})
+
+// The Americas expansion. Until December 2026 no bird of the box showed an appendix entry. Its
+// printed appendix (pp. 9 and 10) explains some of the box's birds, a cell for the birds it names
+// together, and each of those birds carries the words of its cell, as they were read in the print
+// in December 2026. No other printing was read. The print's two general paragraphs of p. 9, on the
+// powers at a round's end and at the game's end, stand on no card, and every other bird of the box
+// has no entry.
+// - The birds named over one cell carry one text. A cell of at most 26 words stands here whole. A
+//   longer one is held by its count of words and of paragraphs, by its first and its last six
+//   words and by the SHA-256 of its text, not by a second copy of the passage. The paragraphs of a
+//   cell were read off the short lines of the print's text and are joined with <br>.
+// - A bird that is named over two cells carries both passages, in printed order, joined with
+//   <br><br>: Yellow-Headed Caracara the passage about a reset (p. 9) and then the passage of the
+//   birds that watch the birdfeeder (p. 10).
+// - Blue-Headed Parrot's cell has two symbols, between "both" and "and" and between "and" and "in".
+//   They are written as the seed and the fruit of the bird's own power, "If it has [seed] or [fruit]
+//   in its food cost", in the power's order: the words were taken from the power, and the symbols
+//   themselves were not looked at as pictures.
+// - The print's own spellings stand: "the bird feeder" in two words once, beside "birdfeeder", in
+//   the passage of the birds that watch the birdfeeder, and "the feeder" in the passage about a
+//   reset.
+// The cells, in printed order. `about` is this file's own word for a cell, for a test's name.
+const AMERICAS_APPENDIX = [
+  { page: 9, about: 'a drawn card that costs both foods', birds: ['Blue-Headed Parrot'],
+    whole: 'If you draw a card with both [seed] and [fruit] in its cost, you only gain one food, but you may choose which one.',
+    ground: () => assert.ok(birdNamed('Blue-Headed Parrot')['Power text'].includes('If it has [seed] or [fruit] in its food cost'),
+      'Blue-Headed Parrot\'s power no longer speaks of a seed and then a fruit, which the two symbols of its entry were taken from') },
+  { page: 9, about: 'what counts as a reset of the birdfeeder', birds: ['Ruddy Ground Dove', 'Yellow-Headed Caracara'],
+    words: 37, paragraphs: 1, begins: 'Rerolling all dice for any reason', ends: 'rerolled because the feeder is empty.',
+    sha256: '18cdb2042dfa4a096f6cca69ad02a0d90c0fa5339370c025367a89b35a503da1' },
+  { page: 9, about: 'the eggs it places on empty slots', birds: ['Rufous Hornero'],
+    words: 77, paragraphs: 2, begins: 'These eggs are placeholders; they do', ends: 'for the bird to move there.',
+    sha256: 'fd2378845c38ba1b0aee88b67b3d4fa716c7a6e2dc0d843ef95cec1c96068eca' },
+  { page: 9, about: 'which birds are adjacent', birds: ['Greater Rhea', 'Orinoco Goose', 'Peruvian Sierra-Finch', 'Smooth-Billed Ani'],
+    whole: 'Adjacent birds are those immediately to the left or right and those immediately above or below. Do not count diagonals.' },
+  { page: 10, about: 'the food in the birdfeeder after another player resets it',
+    birds: ['Yellow-Headed Caracara', 'Plain Chachalaca', 'Barred Antshrike', 'Paradise Tanager'],
+    words: 107, paragraphs: 4, begins: 'These birds do not remove a', ends: 'force the dice to be rerolled.',
+    sha256: 'bd873c30aa62a8ae7a08d4d690ef01e12faa1a6507f694d685edaadaefafaa1c' },
+  { page: 10, about: 'where the second bird is played', birds: ['Correndera Pipit', 'Red-Crested Cardinal', 'Ultramarine Grosbeak'],
+    whole: 'The second bird that you play must go into a space that is a legal placement; you may not leave an empty space in the row.' },
+]
+const americasBirds = [...new Set(AMERICAS_APPENDIX.flatMap(cell => cell.birds))]
+const americasCellsOf = name => AMERICAS_APPENDIX.filter(cell => cell.birds.includes(name))
+// The passage of a cell, as the site has it: the one text of the cell's birds that are named over no other cell.
+const passageOf = cell => {
+  const alone = cell.birds.filter(name => americasCellsOf(name).length === 1)
+  assert.ok(alone.length > 0, `every bird of the cell about ${cell.about} is named over another cell too: this test has no bird to read the passage from`)
+  return oneText(alone)
+}
+const sha256 = text => createHash('sha256').update(text).digest('hex')
+
+test('the birds that the printed appendix of the Americas expansion explains have an appendix entry, and no other bird of the box has one', () => {
+  for (const name of americasBirds) {
+    assert.equal(birdNamed(name).Set, 'americas', `${name} is not a bird of the Americas expansion`)
+  }
+  const withEntry = birds.filter(bird => bird.Set === 'americas' && bird.Note).map(bird => bird['Common name']).sort()
+  assert.deepEqual(withEntry, [...americasBirds].sort(),
+    'the birds of the Americas expansion with an appendix entry are not the birds that the box\'s printed appendix names over a cell')
+})
+
+for (const cell of AMERICAS_APPENDIX) {
+  test(`${cell.birds.join(', ')}: the appendix entry is the passage of the Americas expansion's printed appendix (p. ${cell.page}) about ${cell.about}`, () => {
+    const passage = passageOf(cell)
+    assert.ok(!passage.includes('<br><br>'), 'the passage of one cell has an empty line in it, which is what parts two cells on a bird of two')
+    if (cell.whole) {
+      assert.equal(passage, cell.whole)
+    } else {
+      const paragraphs = passage.split('<br>')
+      const words = paragraphs.flatMap(paragraph => paragraph.split(' ')).filter(Boolean)
+      assert.equal(paragraphs.length, cell.paragraphs, `the passage about ${cell.about} does not have the ${cell.paragraphs} paragraph(s) that were read in the print`)
+      assert.equal(words.length, cell.words, `the passage about ${cell.about} is not the ${cell.words} words of the printed passage`)
+      assert.equal(words.slice(0, 6).join(' '), cell.begins)
+      assert.equal(words.slice(-6).join(' '), cell.ends)
+      assert.equal(sha256(passage), cell.sha256,
+        `a word of the passage about ${cell.about} is not the word that was read in the printed appendix. Whoever reads the print again writes the new sum here`)
+    }
+    // Every bird of the cell carries the passage, at the cell's place among the bird's cells.
+    for (const name of cell.birds) {
+      const cells = americasCellsOf(name)
+      const parts = entryOf(name).split('<br><br>')
+      assert.equal(parts.length, cells.length, `${name} is named over ${cells.length} cell(s) of the printed appendix and its entry has ${parts.length} part(s)`)
+      assert.equal(parts[cells.indexOf(cell)], passage,
+        `${name} does not carry the passage about ${cell.about}${cells.length > 1 ? ` as part ${cells.indexOf(cell) + 1} of its entry, in printed order` : ''}`)
+    }
+    cell.ground?.()
+  })
+}
+
+test('a bird that the printed appendix of the Americas expansion names over two cells carries both passages, in printed order', () => {
+  assert.deepEqual(americasBirds.filter(name => americasCellsOf(name).length > 1).sort(), ['Yellow-Headed Caracara'])
+  assert.equal(entryOf('Yellow-Headed Caracara'), `${entryOf('Ruddy Ground Dove')}<br><br>${entryOf('Plain Chachalaca')}`,
+    'Yellow-Headed Caracara\'s entry is not Ruddy Ground Dove\'s (p. 9), an empty line, and then Plain Chachalaca\'s (p. 10)')
 })
 
 test('no English card text has a raw line break (the app needs <br>)', () => {
