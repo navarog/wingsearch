@@ -35,6 +35,14 @@ const RECORD = JSON.parse(readFileSync(join('scripts', 'fonts', 'script-faces.js
 const JAPANESE = RECORD.faces.find(face => face.languages.includes('ja'))
 const SCRIPT_FILES = RECORD.faces.map(face => face.file)
 const NAMES = RECORD.names
+// The files of the faces that src/_fonts.scss declares for the family Jost, which the rows of the
+// picker are set in. A file of Jost's need not be named after Jost: the family has no Greek letter,
+// and where the site has a language in Greek letters, Jost's face for them is Open Sans' Greek file.
+const familyOf = (rule: string) => rule.split(/[;{]/).map(part => part.split(':'))
+  .find(([name]) => /^\s*font-family\s*$/.test(name))?.[1]?.trim().replace(/^['"]|['"]$/g, '')
+const JOST_FILES = [...readFileSync(join('src', '_fonts.scss'), 'utf8').matchAll(/@font-face\s*\{[^}]*\}/g)]
+  .filter(([rule]) => familyOf(rule) === 'Jost')
+  .flatMap(([rule]) => [...rule.matchAll(/url\(['"]?[^'")]*?([^/'")]+\.woff2)['"]?\)/g)].map(found => found[1]))
 const RANGE = JAPANESE.range.split(',').map(range => range.trim().replace(/^U\+/i, '').split('-').map(end => parseInt(end, 16)))
 const inScript = (character: string) => RANGE.some(([low, high = low]) => character.codePointAt(0) >= low && character.codePointAt(0) <= high)
 // The letters a visitor types Japanese in, which the family's file holds whole (the record's
@@ -299,13 +307,24 @@ test.describe('loading', () => {
     const added = fontFiles(guard).filter(file => !before.includes(file))
     expect(added, 'the font of the names').toContain(NAMES.file)
     expect(added.filter(file => SCRIPT_FILES.includes(file)), 'a script\'s font').toEqual([])
-    // What else the names ask for is Jost's, for the letters of the names in Latin and Cyrillic letters.
-    expect(added.filter(file => file !== NAMES.file && !file.startsWith('jost-')), 'another font').toEqual([])
+    // What else the names ask for is Jost's, for the letters of the names in Latin, Cyrillic and
+    // Greek letters: a file of a face that the stylesheet declares for the family Jost.
+    expect(JOST_FILES, 'the files of Jost\'s faces, read from src/_fonts.scss').toContain('jost-latin-wght-normal.woff2')
+    expect(added.filter(file => file !== NAMES.file && !JOST_FILES.includes(file)), 'another font').toEqual([])
+    expect(added.filter(file => !file.startsWith('jost-') && file !== NAMES.file).every(file => /-greek-/.test(file)),
+      'a file of Jost\'s that is not named after Jost is its face for Greek letters').toBe(true)
 
     // The Japanese name in its row is drawn by that font, whole.
     const rows = await drawn(page, 'app-language-picker .panel.shown .row .own[lang="ja"]')
     expect(rows.map(row => row.text)).toEqual(['日本語'])
     expect(rows[0].fonts).toEqual([{ family: NAMES.family, own: true, glyphs: 3 }])
+
+    // A name in Greek letters, where the list has one, is drawn whole by a font the site served: no
+    // letter of it is left to a font of the device.
+    for (const row of await drawn(page, 'app-language-picker .panel.shown .row .own[lang="el"]')) {
+      expect(row.fonts.filter(font => !font.own), `${row.text}: a font of the device`).toEqual([])
+      expect(row.fonts.reduce((sum, font) => sum + font.glyphs, 0), `${row.text}: its letters`).toBe([...row.text].length)
+    }
   })
 
   test('a button that names Japanese on a page that is still English is drawn by the font of the names, and no script\'s font is asked for', async ({ page, guard }) => {

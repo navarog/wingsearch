@@ -8922,6 +8922,9 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   and fails when a file of one of the three families has a Greek letter itself,
   which is the day the face can go;
   `e2e/greek-letters.spec.ts` asks a browser which font drew the letters.
+  **So a file that Jost asks for need not be named after Jost.**
+  The open language picker draws the Greek name in Jost and asks for Open Sans' Greek file.
+  `e2e/script-fonts.spec.ts` holds what the open picker adds to the files of Jost's faces as `src/_fonts.scss` declares them, and the Greek name to being drawn whole by a font the site served.
 - **Jost's two `latin` faces leave two marks out of Google's range: U+0304, the bar over a long vowel, and U+0308, the two dots.**
   A reader of the Kea's page saw "Maōri" where the text says "Māori".
   Jost's `latin` file has no `ā`; it has an `a`, and it has the bar as a glyph of its own.
