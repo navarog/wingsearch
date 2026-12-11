@@ -193,6 +193,27 @@ the counts standing in the header from the width the row holds them at and insid
 and the rows of filter buttons,
 with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
+It holds the rulings switch to being a button with a name and to saying whether it is on,
+a food to the line that describes each of its three states,
+and the form to telling a press on a food or on a habitat's count,
+once,
+in the language's name for it and a line that says it is English,
+and to telling nothing of it any more after Back or Forward,
+the bonus cards field to saying whether the keyboard works it,
+and the cross of that field to handing the keyboard to the field when a key pressed it,
+once the chosen card is gone,
+to giving the field no focus of its own for a pointer,
+and to an Enter that is held on it choosing no bonus card,
+whether the field held a chosen card,
+a card and a text or only a text,
+with the Enter after it a press of its own.
+`src/app/stats/stats.component.spec.ts` holds the six counts of the list to being buttons named by their count and their picture,
+a count of a kind of card to saying whether it is pressed,
+a habitat's count to its three states,
+its name in the third,
+which leaves its number out,
+and the line of each,
+and a click and a held Enter on a count to being the count's alone (see "Every control of the panel takes the keyboard").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
 the request,
@@ -203,7 +224,8 @@ the names of a guess of a game of Birdle and of a game's end,
 everything that can ever be sent as a list made from the game's limit of guesses,
 the names of a page view,
 the limit of four requests a second,
-and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
+and the sentences about the count,
+as they are put together with each of the two addresses set and empty (see "The count without cookies").
 `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
 and among it what the page tells the count of a game:
 a guess once,
@@ -242,7 +264,7 @@ the line about the beak of a Fan Art Pack card,
 the chips of a search read as a sentence with their notes,
 the "Fan art" part,
 the note beside a ruling,
-the lines about the count without cookies,
+the cookie question's one line,
 the power in words under a card's fold,
 the name of a ruling's source in a bonus card's dialog and in the list's panel,
 and the line about a plate's upscaled picture under the plate and in the list of credits (see "Internationalization").
@@ -815,10 +837,16 @@ that no script comes from another host,
 what the service's code reads of the page and that it names no cookie and no store,
 the sentences about the count,
 which are rows of every language file and keep their names in every translation,
-that none of them promises a count of every guess,
+that the cookie question's one line names the counter without cookies in no language,
+and that its template draws that line,
+the two choices and nothing else,
+that none of the sentences promises a count of every guess,
 that a sentence the site shows no more is in no language file and in no translation memory,
 the notes that `i18n/README.md` has for translators about those rows,
-and that no browser test writes the cookie question's heading itself (see "The count without cookies").
+that no browser test writes the cookie question's heading itself,
+that the footer's link leads to the part of the README that has the link's words as its heading,
+and that this part says everything the question and the footer said before they were short,
+each once (see "The count without cookies").
 `test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
 the card's entry in the German appendix is its `Note`,
 character for character,
@@ -942,6 +970,11 @@ because it reads no scan,
 and the edit tool's check is what holds such a picture to its edit.
 The larger picture of a plate that was edited after the cut is pinned like any other, comes from the scan alone, and is in the credits.
 It names the edited plates whose larger picture a look kept out, fails on a larger picture of one of them, and holds the folder's README to the same plates.
+It counts the edited plates that have no larger picture and that no look kept out,
+whose scan gives none worth its file,
+and holds the folder's README and this file to that number,
+the README to their cards,
+and both to the number of edited plates that were looked at.
 It names the 49 plates of which an enlarged picture was made and kept out by a look, and fails on an enlarged picture of one of them.
 With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan,
 on an edited plate's record that pins the cutter's own cut-out,
@@ -1362,6 +1395,19 @@ at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
 the rows of filter buttons (`e2e/filter-buttons.spec.ts`: a newcomer's clicks against the card data, every row, the way back, the keyboard, what a screen reader is told, old addresses),
+the search bar and the filter panel with the keyboard alone (`e2e/filters-keyboard.spec.ts`:
+Tab to every control in the order of the screen,
+the six counts in the search row or inside the open filters as the window's width says,
+each whole in the window and taking a press at its middle at six widths on either side of that width,
+Space and Enter on it and the list's counts before and after,
+the three states of a food and of a habitat's count,
+said and told,
+the ring read from the pixels,
+the ring on the option the keyboard is on in an open list and none after a press with a pointer,
+the keyboard in the field after the cross that cleared it,
+an Enter held on that cross,
+which chooses no bonus card and adds nothing to the address or the history,
+on a first visit and with the cookie question answered),
 and the view in the address (a reload,
 a copied address in a second browser,
 Back and Forward through filters,
@@ -1954,7 +2000,11 @@ and with the cookie question unanswered the button,
 the beaks and the Expansions field beside it and every part of the open picker taking a press at its middle at three sizes.
 `e2e/language-in-filters.spec.ts` holds the build as it is to the picker's place (see "The language picker"):
 the header of the filter panel holding the search field,
-that field's own button and the arrow and nothing of the language,
+that field's own button,
+on the desk the six counts,
+which are buttons,
+and the arrow,
+and nothing of the language,
 twenty presses in a row at the arrow and at three more places of the header outside the search field each opening or closing the filters,
 with a mouse and with a finger,
 the picker after the beaks and before the Expansions field,
@@ -2153,7 +2203,7 @@ a bird's page (the line about the pack card's beak, the power in words, the "Fan
 a German bonus card of the Asia expansion,
 the newer lines of a plate's credit under the plate and in the list,
 the sentence about a book's name for a plate's bird and the list's second paragraph (as German has them, and with their rows emptied),
-the lines about the count without cookies,
+the cookie question's line and the footer's line about the count with its link,
 the buttons of the filter rows in the open panel (a food that must not be there and the way back of a row among them),
 and the line about an upscaled picture on a screen with two device pixels to a CSS pixel;
 a text the language has carries no mark and one it lacks says `lang="en" dir="ltr"`.
@@ -2209,6 +2259,32 @@ and the words about the count and the question's place on a first visit (see "Th
 `e2e/count-lines.ts` reads the two count lines of the build under test, once, and says what a build with those lines sends and says.
 Every browser test that finds the cookie question by its heading asks it for the heading (`QUESTION`), and the tests of the build as it is ask it for the requests and the sentences.
 So no browser test changes when a line does, as none changes with the flag of the Fan Art Pack filter, and a build with either line changed is held to its own state by the same tests.
+`e2e/consent-one-line.spec.ts` holds the cookie question to one line and two buttons (see "Cookies, consent, and preferences"):
+its box on a first visit no taller than 72px at 1280×800,
+with the line and both buttons in one row,
+in every language of the site;
+in a window 1100 and 1000px wide,
+in every language,
+the line on one row with the buttons beside it or under it,
+in a box no wider than half the window and 10px;
+no taller than 120px at 390×844,
+with the English line on one row and the buttons under it or beside it;
+nothing of it cut off and nothing out of the window at 320×568;
+no element with words but the line and the two buttons,
+no picture and not the counter's name;
+the two buttons one size,
+a finger's height and side by side;
+in every language of `i18n/languages.json`,
+at 390 and at 320px,
+the line in the language's words on two rows at the most,
+in a box no taller than 150px;
+the footer's one line about the count with its link,
+where the link leads and how it opens,
+read and never followed;
+and on a first visit at 1280,
+1000 and 390px that the link,
+"Cookie settings" and the question's two buttons each take a press at their middle,
+with no cookie written.
 `e2e/daily.spec.ts` holds what the count is told of a game of Birdle:
 a game won,
 a game lost at the limit and a game given up,
@@ -3079,44 +3155,71 @@ and the list starts below all of them;
 from 850px the links and the first card are where they were before the chips appeared,
 also with the links made to stand one under the other.
 They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
-The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, its place in the grid of a first visit and the `room-opens` keyframes.
+The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, and its place in the grid of a first visit.
 They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
-The form's stylesheet keeps how tall the room is (`--room-below`) and the grid (`.below-panel`); a rule for the row that has to know the form's state says so with `:host-context()`.
+The form's stylesheet keeps how tall the room is (`--room-below`),
+the grid (`.below-panel`) and that box's least height on a first visit,
+which is what slides with the panel there;
+a rule for the row that has to know the form's state says so with `:host-context()`.
 
 **On a first visit the row shares that room with the cookie question, and the two are columns of one grid.**
 `AppComponent` hands the unanswered question to `app-search` as its content and sets `with-question` on it;
 the form renders it in `.below-panel`,
 after the row (see "Cookies, consent, and preferences").
 From 850px, with the panel closed, `.below-panel` is then a grid: the panel's left margin, the panel's column (the row's), what is left over, and a column as wide as the question.
-So the row is as wide as the question's column leaves it (302px on a window 850px wide, 517px at 1280px, the panel's whole 700px from 1646px) and wraps its chips sooner;
+So the row is as wide as the question's column leaves it (beside the English question 331px on a window 850px wide, 546px at 1280px, the panel's whole 700px from 1588px) and wraps its chips sooner;
 no chip,
 cross or note can be under the question,
 however many there are and however long,
 because they are not in its column.
+The question never leaves the row less than 327px:
+there its box is at most half the window and 10px wide,
+and a line that has no room beside its buttons has them under it (see "Cookies, consent, and preferences").
 Nothing moves when the first chip appears:
-the room is as tall as the question there,
-the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
-and only a row taller than the question pushes the links and the cards down.
-The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-Without a views address the question is 254px tall there,
-in every language of the site (see "Cookies, consent, and preferences" for its size),
-so the cards of a first visit start 670px down the page at 1280×800 and those of a visitor who has answered 616px.
-Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
-It was 234px while that line was the sentence about visits alone, before the sentence about Birdle came after it.
-With a views address the question has a sentence more and is 274px tall, 254px in Danish, Spanish and Portuguese, and the cards of a first visit start that much lower.
+the grid is as tall as the room is for everyone else,
+less the links' 64px (the `min-height` of `.below-panel`),
+the row of links follows the form in the flow (it is not pulled up while the form holds the question, which a link pulled up could lie on where the question is tall),
+and only a row or a question taller than that pushes the links and the cards down.
+The room for everyone else is 300px, which has 200px for a question with its margin and the links' 64px.
+The question is one row of 56px there,
+and 84px where its buttons stand under its line (see "Cookies, consent, and preferences" for its size),
+so the cards of a first visit start where those of a visitor who has answered start:
+616px down the page at 1280×800.
+While the question had a paragraph about the count without cookies and one about Google Analytics it was 274px tall there with a views address (254px without one),
+more than the room has for it,
+and the cards of a first visit started 74px lower,
+690px down the page at 1280×800 (54px lower without a views address).
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
-and the cards are where every other visitor has them in one step:
-54px further up,
-in every language,
-or with a views address 74px and in Danish,
-Spanish and Portuguese 54px.
+and the cards are where they were.
+A question taller than the 200px would put the cards lower by what it is taller, and they would go up by that in one step.
 Only the panel's opening and closing slide the room.
-That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
+That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not a length: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
-The one slide the keyword costs,
-the room growing from nothing to 100px while the panel opens on a first visit,
-is the `room-opens` keyframes beside that rule;
-they are outside the width's media query so that a window made wider cannot start them.
+**On a first visit what slides with the panel is the least height of `.below-panel`**,
+the box that holds the row and the question,
+which has one in both states and a transition between them (`search.component.scss`).
+With the panel closed it is the grid's 236px.
+With the panel open it is 177px: the row's 100px and under it the question of one row with its margins (77px), which is what the box holds there.
+So the list goes with the panel both ways, and the room under the panel is in step with it in every frame.
+For a time the opening alone slid, by keyframes on the row that began at 159px (the 236px less those 77px).
+The closing did not: the closed panel's 236px were there in its first frame, 59px more than the box had held, and the list stepped down by that and then went up with the panel.
+**The 177px are made for a question of one row.**
+A question whose buttons stand under its line,
+which a long translation's do in a narrow window,
+is 28px taller,
+and the list goes up by those 28px in the first frame of the closing,
+which is with the panel;
+the opening is smooth for it too.
+The transition is the box's only while the form holds the question,
+so nothing slides when the question leaves,
+and a window made wider cannot start it:
+there the least height comes from none,
+and nothing slides from none.
+**Answering while the filters are open is another matter and is as it was**:
+the question's room goes in one step,
+and the list then slides up by 63px more,
+which is the row's own least height going from its 100px to what it is over the links' foot;
+on `master` before the one-line question it did the same (measured at 1280×800 and 1000×800 on 11 Dec 2026).
 With the panel open, below 850px, and for the row of a visitor who has answered, `.below-panel` is a plain block and the question follows the row.
 A chip is at most as wide as the row and a long word in a label or a note breaks (`overflow-wrap: anywhere`), so nothing reaches out of the row sideways either.
 The question reopened from the footer floats over the corner of the window, as it does over the cards, and is not part of this.
@@ -3136,7 +3239,18 @@ with nothing typed and with six chips,
 at 1280×800,
 1024×768 and 1920×1080 and on a phone,
 and on the German site.
-The list goes up by what the question was taller than the 200px the room has for it: it may be where it was or where it rests and nowhere between, and nothing on the row may be animating.
+The list goes up by what the question is taller than the 200px the room has for it,
+which for a question of one row is nothing:
+it may be where it was or where it rests and nowhere between,
+and nothing on the row or on the box that holds it may be animating.
+It also opens and closes the filters with the question still in the form,
+at the three wide sizes and on the German site at 1000×800,
+and reads where the list starts and where the panel ends in every frame:
+the list never goes against the panel,
+the room under the panel stays between what it was and what it comes to,
+but for what a question is taller than one row in the closing's first frame,
+with a question of one row the room is within 2px of where the panel's own progress puts it,
+and the list ends where it began.
 
 `sentence-search.eval.spec.ts` measures all of this through the reducer on the 398 queries of `sentence-search.fixture.json`,
 each with the cards that answer it by grade,
@@ -3488,7 +3602,8 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   That rule asks for a form that holds no question,
   because on a first visit the cookie question is in that space,
   as content of the form (see "Cookies, consent, and preferences");
-  a link pulled up behind the question would lie on the question on a screen 850 to 1500px wide (on its Accept button, up to about 1000px, while the question was 347px wide).
+  a link pulled up behind the question can lie on the question where the question is tall (it did on a screen 850 to 1500px wide while the question was a box of 200px and more,
+  on its Accept button up to about 1000px).
   With the question there the link follows the form,
   and so the question,
   in the flow,
@@ -4821,7 +4936,9 @@ or the card before this one.
   With Control, Alt or Meta held Enter clicks nothing in Chromium and the card stays; the rule is made for such an Enter all the same, and ends when Enter is let go.
   Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
   From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
-  No other button of the site has the rule.
+  One other button of the site has the rule,
+  the cross of the bonus cards field in the filter panel,
+  and there the repeats are heard by nothing as well (see "Every control of the panel takes the keyboard").
   What the rule for a multiple press costs: every press that a system counts together with the one before it (within half a second of it, on most) does nothing.
   So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
 - **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
@@ -5031,11 +5148,11 @@ A bonus card keeps its dialog.
   at the end of the page,
   or before the bird side on a page that has one.
   That is some way down:
-  on the 509 pages that have a plate,
+  on the 525 pages that have a plate,
   as they open,
-  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.8 on the middle one),
-  0.8 to 2.8 at 768×1024 (1.8) and 1.1 to 3.7 at 1000×800 (2.5),
-  measured on 8 Dec 2026.
+  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.9 on the middle one),
+  0.8 to 3.0 at 768×1024 (1.9) and 1.1 to 3.9 at 1000×800 (2.5),
+  measured on 10 Dec 2026.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
     A file that fails at once, as it does without a connection, takes the place away before the page is shown.
@@ -5095,7 +5212,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (391 of the 509; see "The larger picture" under "The historical plates"):
+    where the plate has one (406 of the 525; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -6234,9 +6351,10 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  The question is 54px taller than the room has for it (with a views address 74px, and 54px in Danish, Spanish and Portuguese),
-  so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
-  and go up by it in one step at the answer (see "Reading a search as a sentence").
+  The question is one line and two buttons,
+  and the room has more than enough for it,
+  so in a window from 850px wide the cards start on a first visit where they start once the question is answered,
+  and do not move at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
   `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
   with the question unanswered the two links,
@@ -6558,8 +6676,12 @@ because a click on that empty space is how the panel is opened,
 so each control stops its own:
 the field's `mat-form-field` in the template,
 the count chips in `StatsComponent`.
-The chips cannot take the keyboard focus; a click on one leaves the focus on the header, as a click on the header does.
-So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves.
+The chips are buttons (see "Every control of the panel takes the keyboard"):
+the browser clicks one at Enter and at Space,
+so the key that stops at the title is not cancelled there,
+or the chip would not be pressed.
+A chip that was clicked with a mouse has the focus, in a browser that gives a clicked button the focus, so an Enter or Space after that click presses the chip again.
+While the chips could not take the focus it stayed on the header, and that key opened the panel.
 **A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
 And it takes its room from what opens the panel: the language picker's button was such a control, and is among the filters for that reason.
 **The counts stand in the header only where it has room for them**,
@@ -6661,12 +6783,11 @@ So:
 - **The ground is not always the panel's.**
   The panel's header is `#dbdcd8` while the keyboard is on it, which it is after the panel was opened from the keyboard, and an option of a select is `#e4e4e4` while it is the one the keyboard is on.
   `#666666` is 4.17 to 1 on that header, which is why the counts are `#606060`.
-- **Not held to the line:**
-  the faces of the cards,
-  which follow the printed cards,
-  and text on a picture,
-  with one exception that the spec measures from the pixels of a screenshot taken with the letters hidden:
-  the cookie question.
+- **Not held to the line:** the faces of the cards, which follow the printed cards, and text on a picture.
+  The cookie question stood on a picture until it became one line,
+  and the spec then measured it from the pixels of a screenshot taken with the letters hidden;
+  its ground is one plain colour now,
+  and it is held to the line like any other text.
   The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
   One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
@@ -6848,6 +6969,163 @@ the lists a newcomer's clicks give;
 `search.component.spec.ts` renders the rows;
 `e2e/filter-buttons.spec.ts` makes the clicks in a browser (see [e2e/README.md](e2e/README.md)).
 
+### Every control of the panel takes the keyboard
+
+The search bar and the open panel hold 49 controls before anything is filtered:
+the panel's header,
+the two text fields,
+the six counts of the list,
+the 27 buttons of the rows,
+the eight handles of the sliders,
+the rulings switch,
+the language picker's button,
+the list of expansions,
+the "Bird display" list and Reset.
+The Fan Art Pack's switch is one more, between the promo packs and the "Bird display" list, while the site has that filter (see "The Fan Art Pack").
+Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
+Seven were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`) and the rulings switch.
+Tab passed them by, and a screen reader was told a number and nothing else.
+
+- **Those seven are `<button type="button">`.**
+  A browser gives a button the keyboard, clicks it at Enter and at Space and says that it is a button, so none of them has a `tabindex`, a `role="button"` or a handler that clicks.
+  The one handler for a key is `enterOnce()` in [src/app/search/three-states.ts](src/app/search/three-states.ts):
+  a browser clicks a button again at every repeat of an Enter that is held,
+  and the repeats are cancelled,
+  as they are on the buttons of the rows.
+  What a button looks like by itself is taken off in the stylesheet (`appearance`, padding, border, ground and the font),
+  so each stands and looks as the element it was:
+  with the keyboard nowhere,
+  pictures of the panel from before and after differ in no pixel,
+  closed and open at 1280x800 and 390x844 and on a first visit at 1280,
+  1000 and 390px wide.
+- **Names.**
+  A count is named by what it holds, its number and its picture's `alt`: "707 birds", "403 forest birds".
+  The rulings switch is its count and "Official rulings", in a span that is not drawn.
+  The cross of a chosen bonus card's chip is "Remove"; it was "cancel", the name of its icon.
+  Every one of those words is a row the sheets had.
+- **States.**
+  A count of a kind of card says `aria-pressed`, and is pressed while that kind is in the list.
+  The rulings switch is `role="switch"` with `aria-checked`.
+  It does not say "pressed":
+  `search.component.spec.ts` holds the form to nothing but the buttons of the rows saying that,
+  which is how it holds the Fan Art Pack's switch to being gone while that filter is hidden.
+  The tooltip of each ("Filter out all birds", "Show official rulings") says what the next press does, and is its description for a screen reader, because Material describes an element by its tooltip.
+- **A food and a habitat's count have three states, and `aria-pressed` has two values.**
+  Not a filter (0), only the birds that have it (1), only the birds that do not (2): a click, a tap, Space or Enter goes one state further, and from the third to the first.
+  The way back of the foods' row and Reset put it at 0 from anywhere.
+  A mouse reaches each state as it always did, and so does a finger.
+  The button says "pressed" in states 1 and 2,
+  its name says "excluded" in state 2 ("fish excluded", "forest birds excluded": the row `{food} excluded`, with the name of the count's picture in the food's place),
+  and it is described by the line of its state (`aria-describedby`, to one of three elements that are not drawn),
+  which also says what the next press does (`THREE_STATES` in `three-states.ts`):
+  the second says that the button keeps only the birds that match,
+  and that a press leaves those birds out instead.
+  A screen reader does not read a description again when it changes,
+  so a press is told:
+  the form has a line with `role="status"` (`.three-state-told`),
+  which says the button's name as it is now and the line of its new state.
+  **A habitat's count in state 2 is named without its number.**
+  The list has no bird of that habitat then, so the number is 0, and "0 forest birds excluded" says that no forest bird is left out.
+  The number is still drawn, and the button's name is what the line told: "forest birds excluded".
+  What the line says is made anew at every press, so that two presses that lead to the same words are two announcements, and is taken away by any other change of the form (`onQueryChange()`).
+  Back and Forward take it away as well (`onMoved()`): they put another view into the form, and the line would go on saying a press that was just undone.
+  The line is outside the panel, which a habitat's count is pressed without opening, and after the row of chips, which follows the panel directly.
+  The counts' own three lines are in `StatsComponent`, with ids of their own for each place the counts are drawn in.
+- **The three lines are English in every language, and say so** (`appEnglish`).
+  They are rows of no translators' sheet: rows were being added to every workbook by another change when they were written, and a workbook cannot be merged.
+  `NOT_WORDS` in `test/interface-words.test.mjs` names the three with that reason.
+  **On the day they get rows**,
+  add them by a script as the other parts add theirs,
+  say them through the lookup (`words()` in the two components),
+  mark each element by `english()` of its text,
+  and take the three entries out of `NOT_WORDS`,
+  which fails on an entry that fits nothing.
+- **The ring is one for the whole form**: `src/app/search/keyboard.scss`, 2px of `#555555`, under `:focus-visible` alone, so that a press with a pointer draws none.
+  It is 6.9 to 1 on the panel.
+  On a faint button of a row it is black:
+  `opacity: 0.5` is on the button itself there (`e2e/filter-buttons.spec.ts` reads it on the button),
+  so the ring is at half strength too,
+  and black at half strength is 3.9 to 1 (a browser draws it `#797a77` or `#7a7b78` on the panel, 3.98 or 3.92 to 1).
+  The header's ring is inside its edge, because the panel cuts off what reaches out of it.
+  The panel's header,
+  Reset and the two crosses that clear a field used to show a shade of their own ground (1.3 to 1.4 to 1),
+  and the buttons of the rows the browser's own ring,
+  which is another ring in every browser.
+  A text field and a list keep the line Material draws under them, 8 to 1 on the panel.
+  The counts' ring is in `stats.component.scss`.
+  **Up to 460px a rule of `search.component.scss` sets `margin-top` on every `button` of the right-hand column.**
+  It was written for Reset and reaches the rulings switch now that it is a button; `keyboard.scss` puts it back where it stood.
+  The rules are in a file of their own because `search.component.scss` is at the size at which the build warns.
+- **In an open list the option the keyboard is on has the ring too, and only while the keyboard works the list.**
+  Material shows that option by a shade of its ground, 1.27 to 1 beside the options around it, whether a key or a pointer opened the list.
+  The rule for a list of the form (Expansions and "Bird display") asks whether the list's field shows the keyboard (`mat-select:focus-visible`), which it does not after a press with a pointer.
+  The bonus cards field is a text field, and a text field shows the keyboard however it was reached.
+  So the form says on that field whether the keyboard works it (the class `by-keys`, `bonusByKeys` in `search.component.ts`):
+  when a key brought the focus to it and from the first key pressed in it,
+  and not after a press with a pointer,
+  whose list looks as it always did.
+  A press on the field's label gives the field the focus with no press on the field itself,
+  so what brought the focus is read from what the visitor last used on the page,
+  a key or a pointer,
+  which the CDK keeps (`InputModalityDetector`).
+  A list is drawn outside the form, in a layer of the page's own, so the two rules begin at the page (`html:has(…)`, under `::ng-deep` in `keyboard.scss`).
+- **The cross of the bonus cards field hands the keyboard to the field, when it was pressed from the keyboard.**
+  The cross is gone with what it clears.
+  Material's field gives the focus to the first chosen card at a click inside the field,
+  and the cross has just taken that card away:
+  the keyboard was then on nothing (`document.activeElement` was the page's body),
+  and a screen reader had lost its place.
+  `backToField()` in `search.component.ts` gives the field the focus once the form is drawn again,
+  when the click came from a key,
+  which a browser says by a click that counts no press (`MouseEvent.detail` of 0).
+  The suggestions open then, as they do when Tab comes to the field.
+  A pointer's press is left as it was: with a chosen card it leaves the focus on nothing, and a text field with the focus opens a phone's keyboard over the list.
+  With a text and no chosen card Material's field puts the focus in the field itself, for a key and for a pointer, and so it does for the cross of the search box.
+  **An Enter that pressed the cross chooses nothing while it is held.**
+  A browser clicks the cross when Enter goes down, and the key is still down when the keyboard is in the field, where the first suggestion is marked and Enter chooses the marked card.
+  A held Enter cleared the field and then chose the first bonus card of the list, with a chosen card through the form's hand-over and with only a text through Material's own.
+  So the cross hands its keys to `enterPressesOnce()` (`crossKey()` in `search.component.ts`; see "Leaving a card"),
+  with the repeats `'unheard'`:
+  they are cancelled and end at the window,
+  before anything in the page hears them,
+  until Enter is let go.
+  Cancelled alone is not enough there: Material's list chooses at an Enter whether or not the key was cancelled.
+  Space clicks when it is let go and is left alone, and the Enter after the one that was let go is a press of its own, which chooses the marked card as it does when Tab came to the field.
+- **A press on a count in the header is the count's.**
+  The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.
+- **Where the counts stand follows the window's width.**
+  They stand in the search row from the width at which the row holds them, and inside the open panel in a narrower window (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, `canFitStats`).
+  "The search field sits inside the filter panel's header" has the width and how it was measured.
+  The counts are made anew when a window crosses that width.
+  Either way they are the six stops of Tab after the search field: in the row they follow the field, and in the panel they stand above the bonus cards field.
+  **No count that Tab stops on is out of sight.**
+  While the counts stood in the row from 600px,
+  a part of each habitat's count was cut off at the row's end in a window up to 671px wide,
+  and a count that is a button is a stop of Tab whether it can be seen or not.
+  `e2e/filters-keyboard.spec.ts` walks the counts at six widths on either side of that width and holds each to standing where the width says,
+  whole in the window,
+  with nothing cut off,
+  a press at its middle its own,
+  and the search field where it stood,
+  because a browser moves a row sideways when the keyboard comes to a control that the row cuts off.
+  The keyboard's place on a count is lost at that crossing, as it is on any element that leaves the page.
+  A picture of the whole page makes the headless browser of the tests report a window of 1 by 1 for a moment,
+  which is such a crossing:
+  a test that takes one loses its counts,
+  so `e2e/filters-keyboard.spec.ts` takes pictures of the window only.
+- **The language picker's button is a stop of the walk, and the picker's own in everything else** (see "The language picker").
+  It stands among the filters, after the beaks and before the list of expansions, and is the stop between them at every width.
+  It shows the keyboard by a ring of its own, 2px of the picker's ink.
+  `controls()` holds it to its place in the order of the screen, to its role and name and to showing the keyboard; what it opens is held by the picker's tests.
+- **A control added to the panel** is a real button or input where the markup allows,
+  is named by a row of the sheets,
+  says its state,
+  and goes into `controls()` of `e2e/filters-keyboard.spec.ts` at its place in the order of the screen,
+  where the walk fails until it has the keyboard and a ring.
+  That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
+  and no test of the file names how many controls there are,
+  so a build with the flag set is held to its own panel by the same tests.
+
 ### Cookies, consent, and preferences
 
 `CookiesService.setCookie` is a no-op until the cookie banner has been answered, either way: `hasConsent()` is true for a `consent` cookie of `granted`, `denied`, or the old banner's `1`.
@@ -6898,54 +7176,50 @@ The things worth knowing before touching it:
   and reopens the banner at the end of the full list;
   floating the first-visit banner again turns it red.
   `e2e/chips-first-visit.spec.ts` does the same for the chips of a sentence (see "Reading a search as a sentence").
-  **The question is 460px wide at most** (`mat-card.counting` in `consent.component.scss`).
-  It was 347px until it had a line of its own about the count without cookies (see "The count without cookies").
-  On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
-  Everything below is about the question with its line.
-  At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line without a views address is three lines in every language of the site,
-  the sentence about visits and after it the sentence about Birdle,
-  and the sentence under it at most four,
-  so from 850px the question is then one height in all of them:
-  254px,
-  where it was 200px in English and up to 240px in translation.
-  (With the sentence about visits alone the line was two lines and the question 234px.)
-  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 254 to 310px tall by the language,
-  where it was 200 to 240px;
-  on a screen 320px wide it is 330 to 390px,
-  where it was 220 to 280px.
-  With a views address it has one sentence more: 274px from 850px (254px in Danish, Spanish and Portuguese), 274 to 330px on a screen of 390px and 350 to 410px on one of 320px.
-  **The two choices are `#005a00` and not `darkgreen`.**
-  The picture the question stands on has a darker patch at its lower left,
-  where the choices are,
-  and how much of it shows follows the question's size:
-  on the wider question `darkgreen` on it was 4.47 to 1.
-  `#005a00` is 4.5 to 1 and more on the darkest place of the picture that is as large as a choice's word, at every size the picture is drawn in.
-  `e2e/count.spec.ts` holds every text of the question to the pixels under it at 1280×800, 1000×800 and 390×844, in English and German, with a views address and without.
+  **The question is one line and two buttons, and its box is no larger than that takes.**
+  Asked on 10 Dec 2026: a much smaller cookie question.
+  It is the line "May Google Analytics count your visit?"
+  (`COUNT_WORDS.heading`; "May we count your visit?" on a site that counts nothing without cookies), then "Accept" and "Decline", on a plain ground of the search panel's colour.
+  It has no paragraph, no list and no picture, and it names the counter without cookies in no language.
+  What is counted, and what an answer changes, is said by the part "What is counted" of the README, which the footer's line about the count leads to (see "The count without cookies").
+  Until then it was a heading,
+  a paragraph about the count,
+  a paragraph about Google Analytics and the two choices,
+  on a picture with a falcon in its corner:
+  460 by 254px from 850px wide (274px with a views address),
+  385px wide and 254 to 310px tall on a phone 390px wide,
+  and 330 to 390px tall on one of 320px.
+  The box is a row that wraps (`consent.component.scss`): the line and the two buttons in one row where it has the room, and the buttons under the line where it has not.
+  From 850px it is 56px tall and as wide as its words take, 431px in English and 590px in Japanese, whose line is the longest: one row in every language of the site at 1280×800.
+  It is at most 640px wide, and in the search form from 850px at most half the window and 10px, which leaves the row of chips beside it 327px (see "Reading a search as a sentence").
+  In a window too narrow for a line beside its buttons the buttons stand under the line and the box is 84px tall:
+  at 1100px the Japanese question,
+  at 1000px the German,
+  the Polish and the Ukrainian too;
+  the English one is one row from 850px.
+  Which languages those are follows the letters of the device the page is drawn on, because the question is set in a font of the device: these were read in the tests' browser on one machine.
+  On a phone 390px wide it is as wide as the screen leaves it (385px) and 84px tall, the line and under it the buttons, and 104px in Japanese, whose line takes two rows there.
+  On a screen 320px wide it is 84px tall, and 104px in German, French, Japanese, Polish and Ukrainian.
+  **The two buttons are one size and a finger's height**: each is as wide as the longer of the two words needs (`grid-auto-columns: 1fr`), 44px tall on every screen, and its word stays on one row.
+  They are `#005a00` on the box's `#f5f6f1`, 7.8 to 1 by the two colours; `e2e/count.spec.ts` and `e2e/readable-text.spec.ts` hold every text of the question to its ground.
+  While the question stood on a picture those tests read the pixels under its texts, and the choices were `#005a00` and not `darkgreen` for the picture's darkest patch.
+  The picture's two files are still in `src/assets` and are drawn by nothing.
   **Answering it takes it out of the form, and so does opening Cookie settings before answering.**
-  From 850px the room under the closed panel is then the 300px it is for every other visitor,
-  with the two links in its foot,
-  which has 200px for the question;
-  the question is 254px tall there in every language without a views address,
-  and the list goes up by those 54px,
-  or with one by 74px and in Danish,
-  Spanish and Portuguese by 54px;
-  the list is at its place in one step,
-  as it was when the question was a sibling of the form.
-  On a phone the links and the list go up to the panel in one step.
+  From 850px the room under the closed panel is as tall with the question in it as without (see "Reading a search as a sentence"), so the list does not move.
+  On a phone the question stands in the flow between the panel and the two links,
+  and the links and the list go up by it in one step:
+  by 105px at 390×844,
+  where the first card of a first visit starts 305px down the page and that of a visitor who has answered 200px (495px while the question was the tall box).
   The room slides only with the panel (that section says how the row's `min-height` sees to it),
   and `e2e/question-leaves.spec.ts` reads the list's place in every frame after the answer and after the footer's link.
+  `e2e/consent-one-line.spec.ts` holds the box to its sizes and to holding its line, its two buttons and nothing else, in every language of the site.
   **A control added under the panel goes into `.below-panel`**, where the form's layout keeps it clear of the question, and gets a test of that kind with the question unanswered.
   The row of the two links is the one thing under the panel that is not in there:
   it follows the form,
   pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
 - The lookup that `TranslatePipe` reads is kept in signals.
   The banner is usually on screen before the language file arrives.
-  Its heading,
-  its line about the count and its sentence call `transform()` from a method,
-  and its two choices are written by `appWords`,
-  whose effect runs again when the lookup changes;
-  a plain field left the banner in English.
+  Its line calls `transform()` from a method, and its two choices are written by `appWords`, whose effect runs again when the lookup changes; a plain field left the banner in English.
 
 ### The count without cookies
 
@@ -7107,30 +7381,49 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   address and headers (measured in `e2e/count.spec.ts`, where the first load's count comes from the page and the second's from the worker).
   Behind the worker a counter that cannot be reached is a 504 the worker answers the page with, which is again one console line.
 - **The words follow the two lines, not the host.**
-  With a visits address the cookie question is about Google Analytics alone, and its heading says so: "May Google Analytics count your visit too?".
-  Its first paragraph is what is counted either way (`COUNT_WORDS.visits`), and the footer has the same sentence for good, above "Cookie settings", because the question is gone once it is answered.
-  The footer's sentence is a little longer than the footer's text is wide,
-  so its lines are made alike in length (`text-wrap: balance`):
-  broken where the width ends,
-  its last line was the one word "country.".
-  A second sentence follows in both places, about Birdle (`COUNT_WORDS.puzzle`): a visit to it, a game's guesses and how it ends are counted too.
-  With a views address the sentence about kinds of pages stands between the two (`COUNT_WORDS.views`).
+  With a visits address the cookie question is about Google Analytics alone, and its one line says so: "May Google Analytics count your visit?".
+  It says nothing of the count without cookies, which nobody is asked about (see "Cookies, consent, and preferences").
+  The footer says it, for good, above "Cookie settings": one short line, "Visits are counted with GoatCounter, no cookies."
+  (`COUNT_WORDS.footer`), and after it in the same line the link "What is counted" (`COUNT_WORDS.more`).
+  The link leads to the part of that name in the README on GitHub,
+  `https://github.com/navarog/wingsearch#what-is-counted`,
+  and opens as the footer's other links to GitHub do:
+  a tab of its own,
+  with `rel="noopener noreferrer"`.
+  Its address is written in the footer's template and nowhere else in the app.
+  It has a dotted underline, like the button under it: the footer's other links are told by their place in a sentence, and this one stands after a sentence.
+  It sends no event.
+  The line is one row in a window from 1000px wide, and two rows at 720px and on a phone, where the rows are made alike in length (`text-wrap: balance`).
+  **The README's part "What is counted" says what the question and the footer said until they were made short** (asked on 10 Dec 2026):
+  the three sentences about the count,
+  word for word (`COUNT_WORDS.visits`, `.views` and `.puzzle`, the last with Birdle's name),
+  what Google Analytics counts after a yes,
+  that nothing is requested from Google before an answer or after a no,
+  and that the language and expansion settings are kept in cookies either way.
+  It says each once, and after them what exactly is sent.
+  `test/count.test.mjs` holds the part to those sentences, and the link's address to the part's heading.
+  **The three sentences are still in `count.service.ts`, with `countLines()`, which puts them together by what a build counts, and no page draws them.**
+  The change to that file was kept to the two new texts, and the README's part is held to the sentences as the file has them.
+  Their rows stay in the translators' sheets, each with a note that no page shows it at present.
+  So does the row of the paragraph about Google Analytics that the question had (`If you accept, …`).
   Birdle's how-to-play and results sheets have a sentence of their own wherever visits are counted (`countedAll` in `daily-words.ts`):
   a guess's number and result,
   how a game ended,
   no bird and nothing typed.
-  **Each sentence of the line is an element of its own** (`countLines()`),
-  in the question and in the footer,
+  **The footer's sentence and its link are an element each**,
+  written by `appWords`,
   so that each says for itself whether it is English:
-  nine languages have the sentence about visits and none has the two others,
-  and a mark on the whole line would call the translated sentence English,
-  or the English ones the language's.
-  With no visits address the question has the heading it always had, and its size (see "Cookies, consent, and preferences"), and no page speaks of a count.
+  a language can have one and lack the other,
+  and a mark on the whole line would speak for both.
+  With no visits address the question has the line it always had, the footer has no line about a count, and no page speaks of a count.
   **A visitor must never read that something is counted while it is not, nor the reverse.**
-  So no sentence about kinds of pages is drawn while `count-views` is empty, none about Birdle while `count-visits` is, and a sentence that is drawn says only what the service sends.
+  So the footer's line is drawn only while `count-visits` holds an address, and it says only that visits are counted.
+  The README's part is a document and cannot follow the two lines as a page does.
+  It is written for the site with both lines set, names the two switches, and says that where a line is empty, what it switches is not counted, whatever its list says.
+  So it is true of a build with a line emptied, nothing holds it to the state of the lines, and either line is still the whole change.
   A local build, which sends nothing, shows what the published site says, because it is the same build.
   No page links to the counter, and no sentence offers a look at the numbers: the counts are the owner's.
-  The five sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
+  The seven texts are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
   **A sentence that is reworded gets a new key**,
   and its old key is listed under `retired` in `strings.json` with why:
   the script takes its row out of the template and of every language's workbook,
@@ -7139,6 +7432,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the sentence about page views,
   which also spoke of games started and finished and which nine languages had translated,
   and Birdle's sentence about a game's start and end with the puzzle's number.
+  A third went when the question became one line: the heading it had, "May Google Analytics count your visit too?", whose `too` spoke of the paragraph about the count that stood under it.
   `i18n/README.md` tells translators about the rows:
   a note for each,
   where Birdle's sentence stands and the five things it says,
@@ -7147,22 +7441,20 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and nothing of who can see the counts.
   The script does not write that file.
   **A merge that takes the workbooks and the language files from `master` takes those 23 files and not the folder**, or the notes go with it, as they did once; `test/count.test.mjs` fails then.
-  The heading and the sentence about visits are translated in the nine languages that have the rest of the question translated,
-  by machine,
-  read by no native speaker;
-  Lithuanian and Turkish show them in English,
-  as they show the question's other paragraph.
-  The sentence about kinds of pages and the sentence about Birdle are English in every language, and say so, until a translator has their rows.
+  The question's line, the footer's line and the words of its link are translated in the nine languages that have the question's two choices translated, by machine, read by no native speaker.
+  The question's line is each language's translation of the heading it took the place of, with its word for `too` taken out and nothing else changed; the other two were made new.
+  Lithuanian and Turkish show all three in English, as they show "Accept" and "Decline".
+  The three sentences that no page draws keep the translations they had: nine languages have the sentence about visits, and none has the two others.
   Birdle's sentence in its sheets is English in every language, like every sentence of Birdle.
   It is two lines of the how-to-play sheet on a phone 390px wide, and with them the sheet still shows all it says on a screen 844px tall.
   A third line, which a longer sentence was, cut the sheet's last sentence off behind its button there; on a smaller phone the sheet scrolls with or without the sentence.
-  The question and the footer read them through a method (`heading()`, `counted()`), not `| translate`, because both are on screen before the language file arrives.
+  The question reads its line through a method (`heading()`) and the footer's line is written by `appWords`, neither through `| translate`, because both are on screen before the language file arrives.
   The sentence about Birdle names it,
   and Birdle's name is no row of the sheets (see "The daily puzzle"):
   its row has the place `{name}`,
   `countLines()` puts the name in after the translation,
   and a translation that has lost the place is not used.
-  `test/count.test.mjs` holds each translation to the names of its sentence (Google Analytics, GoatCounter, the place of Birdle's name).
+  `test/count.test.mjs` holds each translation to the names of its sentence (Google Analytics, GoatCounter, the place of Birdle's name), and the question's line to naming the counter in no language.
 
 ### Cards size their own typography with container queries
 
@@ -7749,6 +8041,7 @@ Two consequences that have already bitten once each:
 37 fonts (722,064 bytes),
 which have no copy under `assets/` because of the exclusion above,
 and 10 pictures that only stylesheets reference (268,264 bytes).
+Two of the ten were the cookie question's, which draws no picture since it became one line, so `media/` no longer has them (111,684 bytes less).
 The pictures' `assets/` twins still ship,
 unrequested;
 that is ~270 kB of artifact and no download,
@@ -8005,7 +8298,6 @@ Two things keep the pictures now, the same two as for the fonts:
   the worker keeps them as a data group of their own,
   and a visitor keeps those of the pages they have read.
   The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
-  The cookie question's two pictures (112 kB): only a visitor who has not answered sees them.
   The icons of the installed app (`assets/icons/pwa/`):
   no page draws them,
   a phone asks for them when the site is installed,
@@ -8013,7 +8305,7 @@ Two things keep the pictures now, the same two as for the fonts:
   And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
 - **What the page has loaded is handed to the worker**:
   [src/app/offline-files.ts](src/app/offline-files.ts) asks again for every file under `assets/` and `media/` that the page loaded before the worker took control.
-  That is how the worker comes by the birds of the cards on screen, the language file of a visitor who reads the site in another language, and the cookie question's pictures.
+  That is how the worker comes by the birds of the cards on screen and the language file of a visitor who reads the site in another language.
   It costs no download, and only works while the page is open and the browser's cache still has the files, which is why the symbols are not left to it.
   A file that is still arriving when the worker takes control is asked for again once it has arrived:
   the page asked for it before the worker was there,
@@ -8561,7 +8853,8 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
   and the list asks for their 18 pictures as it did before:
   460 kB where the silhouettes were 26 kB,
   15 of them plates.
-  At 390×844 it asks for 10 pictures (226 kB) and for 4 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
+  At 390×844 it asks for 10 pictures (226 kB) and for 6 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
+  The scroll at 390×844 brought 4 more while the cookie question was the tall box, under which the list started 190px lower.
   Without the wait each of the three sizes asked for all 18.
   With the worker, a second load inside the ten minutes for which a browser may keep a file of Pages asks the server for no picture.
   After them the worker asks the server again for each plate the list shows, because the plates are a `freshness` group, and is answered with a 304; a silhouette it has kept is not asked for again.
@@ -8655,15 +8948,15 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-509 public-domain plates from old bird books (473 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-14.6 MB,
+525 public-domain plates from old bird books (489 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+15.0 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 509 of the 747 bird and hummingbird cards (68.1%).
-391 of the 509 plates have a larger picture for a card's page as well,
+a plate for 525 of the 747 bird and hummingbird cards (70.3%).
+406 of the 525 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-31.6 MB,
+32.4 MB,
 which no list names and only that page asks for ("The larger picture" below).
-423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+439 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 22 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
@@ -8730,10 +9023,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (176 kB, 16 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (184 kB, 17 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (44 of the 509 show no work,
+  artist · work · year (44 of the 525 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -8769,7 +9062,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 276 of the 509),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 289 of the 525),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -8941,7 +9234,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 36 were found later by the bird's name,
+  The other 52 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -9237,13 +9530,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  391 of the 509 plates have a larger picture: 391 from the scan's own pixels and none enlarged by an upscaler.
-  118 keep the card's picture:
+  406 of the 525 plates have a larger picture: 406 from the scan's own pixels and none enlarged by an upscaler.
+  119 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and 103 that were edited after the cut and have no larger picture of their edit.
+  and 104 that were edited after the cut and have no larger picture of their edit.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 31.6 MB, 81 kB a plate and 220 kB at the most.
+  Together they are 32.4 MB, 80 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -9271,9 +9564,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    37 of the 140 plates that were edited after the cut have the larger picture of their edit.
-    7 have a scan that gives none worth its file.
-    **Each of the other 133 was looked at before it came in**,
+    52 of the 156 plates that were edited after the cut have the larger picture of their edit.
+    8 have a scan that gives none worth its file.
+    **Each of the other 148 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -9530,7 +9823,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   were fetched on 4 December 2026 (five files on 5 December:
   the Red Avadavat's rendition,
   the file page and the rendition of the American Bittern's wider scan,
-  and of the files found after the first nineteen the Amazon Kingfisher's and the Willow Tit's renditions),
+  and of the files found after the first nineteen the Amazon Kingfisher's and the Willow Tit's renditions;
+  and on 9 December the file pages of the 16 files that came into the pack that day,
+  which were fetched again to be read as they stood then),
   each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
@@ -9539,7 +9834,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   on 6 December,
   and those of the files found after these 20,
   16 in all,
-  on 7 December),
+  on 7 December,
+  and those of the 16 files that came on 9 December on that day),
   the leaves and records of the books at the Internet Archive from 4 to 8 December,
   the last two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   and `scripts/plates/fetched.tsv` lists every file with its address,
@@ -9594,7 +9890,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Seventy-four plates of that kind have had their scene taken away since (the American White Pelican's,
+  Ninety plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -9613,8 +9909,25 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Magenta Petrel's,
   the Mute Swan's,
   the Philippine Eagle's and the Sandwich Tern's,
-  and the Amazon Kingfisher's;
-  five of the seventy-four had no painted scene,
+  and the Amazon Kingfisher's,
+  and sixteen that came on 9 December 2026,
+  the Brahminy Starling's,
+  the Brazilian Merganser's,
+  the Eurasian Coot's,
+  the Great Eared Nightjar's,
+  the Great Kiskadee's,
+  the Greater Rhea's,
+  the Inca Tern's,
+  the Italian Sparrow's,
+  the Large-Billed Crow's,
+  the Olive-Backed Sunbird's,
+  the Paradise Tanager's,
+  the Pheasant Coucal's,
+  the Red-Vented Bulbul's,
+  the Sunbittern's,
+  the Wattled Jacana's and the Zebra Dove's,
+  twelve of which had no painted scene either;
+  five of the first seventy-four had no painted scene,
   the Red-Crowned Crane's,
   which stood on bare paper,
   the Least Seedsnipe's,
