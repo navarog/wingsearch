@@ -101,8 +101,11 @@ async function firstVisit(page: Page, language = 'en') {
   await page.goto(language === 'en' ? './' : `./?lang=${language}`)
   await expect(tiles(page)).toHaveCount(18)
   await expect(box(page)).toBeVisible()
-  // The page says which language its words are in once that language's file is here.
+  // The page says which language its words are in once that language's file is here, and draws the
+  // words in its next pass: two frames in the page, which that pass comes before, and then the fonts
+  // that the words ask for.
   await expect(page.locator('html')).toHaveAttribute('lang', language)
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
   await page.evaluate(() => document.fonts.ready)
 }
 
