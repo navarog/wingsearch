@@ -48,7 +48,11 @@
 // the command.
 //
 // The workflow follows a fixed layout (two-space indents, jobs under `jobs:`, steps as `- ` items
-// six spaces in), so a small line reader is enough, as in ci-workflow.test.mjs.
+// six spaces in), so a small line reader is enough, as in ci-workflow.test.mjs. A key of a job or
+// of a step is read as YAML may write it, plain or in quotes and with or without a space before
+// its colon: `if : …` and `"if": …` are the key `if` to YAML, and a check that knew `if:` alone
+// would pass a condition written that way on the step that runs the tests, or on a job the
+// shards wait for.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
@@ -62,6 +66,9 @@ const literal = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 const COMMAND = new RegExp(`^npm run test:e2e -- ${literal(SHARD)}/(${literal(TOTAL)}|\\d+)$`)
 
 const indentOf = line => line.match(/^ */)[0].length
+// A key as YAML may write it, up to its colon: plain, or in quotes, with or without spaces before
+// the colon.
+const keyed = name => `(?:${name}|"${name}"|'${name}')\\s*:`
 
 /** The jobs of a workflow by name: what each needs, its matrix, and its steps as texts. */
 function jobsOf(text) {
@@ -77,13 +84,13 @@ function jobsOf(text) {
   return Object.fromEntries(Object.entries(jobs).map(([job, own]) => {
     // The lines under a key of the job, up to the next line that is no further in than the key.
     const under = (key, indent) => {
-      const at = own.findIndex(line => new RegExp(`^ {${indent}}${key}:`).test(line))
+      const at = own.findIndex(line => new RegExp(`^ {${indent}}${keyed(key)}`).test(line))
       if (at < 0) return []
       const end = own.findIndex((line, i) => i > at && indentOf(line) <= indent)
       return own.slice(at + 1, end < 0 ? own.length : end)
     }
     // What stands on the line of a key of the job, after the key; undefined without the key.
-    const value = key => own.find(line => new RegExp(`^ {4}${key}:`).test(line))?.replace(/^ {4}[\w-]+:\s*/, '')
+    const value = key => own.find(line => new RegExp(`^ {4}${keyed(key)}`).test(line))?.replace(new RegExp(`^ {4}${keyed(key)}\\s*`), '')
     const list = value => value.replace(/^\[|\]$/g, '').split(',').map(item => item.trim()).filter(Boolean)
     const needs = value('needs')
     const steps = []
@@ -99,7 +106,7 @@ function jobsOf(text) {
       if: [value('if') || '', ...under('if', 4)].join(' ').trim(),
       continueOnError: value('continue-on-error'),
       matrix,
-      failFast: under('strategy', 4).find(line => /^ {6}fail-fast:/.test(line))?.split(':')[1].trim(),
+      failFast: under('strategy', 4).find(line => new RegExp(`^ {6}${keyed('fail-fast')}`).test(line))?.split(':')[1].trim(),
       steps,
       text: own.join('\n'),
     }]
@@ -132,8 +139,8 @@ function waitedFor(jobs, name, found = []) {
 }
 
 // A key of the step itself (`- uses:` or, further down, `  if:`), and an input under its `with:`.
-const key = (step, name) => step.match(new RegExp(`^ {6}(?:- | {2})${name}:\\s*(.+?)\\s*$`, 'm'))?.[1]
-const input = (step, name) => step.match(new RegExp(`^ {10}${name}:\\s*(.+?)\\s*$`, 'm'))?.[1]
+const key = (step, name) => step.match(new RegExp(`^ {6}(?:- | {2})${keyed(name)}\\s*(.+?)\\s*$`, 'm'))?.[1]
+const input = (step, name) => step.match(new RegExp(`^ {10}${keyed(name)}\\s*(.+?)\\s*$`, 'm'))?.[1]
 const uses = (step, action) => (key(step, 'uses') || '').startsWith(`${action}@`)
 // A step that runs the browser tests, by the script or by Playwright's own command.
 const RUNS_THE_TESTS = /\btest:e2e\b|\bplaywright\s+test\b/
@@ -141,7 +148,7 @@ const RUNS_THE_TESTS = /\btest:e2e\b|\bplaywright\s+test\b/
 // a command without running it).
 const commands = step => {
   const lines = step.split('\n')
-  const at = lines.findIndex(line => /^ {6}(?:- | {2})run:/.test(line))
+  const at = lines.findIndex(line => new RegExp(`^ {6}(?:- | {2})${keyed('run')}`).test(line))
   return at < 0 ? '' : lines.slice(at).filter(line => !/^\s*echo\b/.test(line)).join('\n')
 }
 const runsTheTests = step => RUNS_THE_TESTS.test(commands(step))
@@ -302,6 +309,15 @@ test('the line reader finds the jobs, what they need and their steps', () => {
   // The jobs a job waits for, through the jobs it needs; a condition written over several lines.
   const chain = jobsOf('jobs:\n  a:\n    steps:\n      - run: x\n  b:\n    needs: a\n    if: >-\n      one &&\n      two\n    steps:\n      - run: y\n  c:\n    needs: [b, a]\n    steps:\n      - run: z\n')
   assert.deepEqual([waitedFor(chain, 'c'), waitedFor(chain, 'b'), waitedFor(chain, 'a'), chain.b.if.split(/\s+/)], [['b', 'a'], ['a'], [], ['>-', 'one', '&&', 'two']])
+  // A key in quotes, and a key with a space before its colon, are the key: of a job and of a step.
+  const spelt = jobsOf('jobs:\n  a:\n    "if" : one\n    \'needs\': b\n    continue-on-error : true\n    steps:\n      - run : x\n        "if": two\n        \'continue-on-error\' : true\n  b:\n    steps :\n      - \'run\': y\n')
+  assert.deepEqual([spelt.a.if, spelt.a.needs, spelt.a.continueOnError, spelt.a.steps.length, spelt.b.steps],
+    ['one', ['b'], 'true', 1, ["      - 'run': y"]])
+  assert.deepEqual([key(spelt.a.steps[0], 'if'), key(spelt.a.steps[0], 'continue-on-error'), key(spelt.a.steps[0], 'run'), commands(spelt.b.steps[0])],
+    ['two', 'true', 'x', "      - 'run': y"])
+  // A key that only begins or ends with the name is another key.
+  const near = jobsOf('jobs:\n  a:\n    if-not: one\n    needs-more: b\n    steps:\n      - run: x\n        iffy: two\n')
+  assert.deepEqual([near.a.if, near.a.needs, key(near.a.steps[0], 'if')], ['', [], undefined])
   // The events: what stands on an event's line and beneath it, comments left out; none without `on:`.
   assert.deepEqual(eventsOf('on:\n  push:\n    branches: [master]\n  pull_request:\n    # every one\n    paths-ignore:\n      - docs/**\n  workflow_dispatch:\n\njobs:\n  a:\n    steps:\n      - run: x\n'),
     { push: ['branches: [master]'], pull_request: ['paths-ignore:', '- docs/**'], workflow_dispatch: [] })
@@ -393,6 +409,7 @@ test('the check on the shards finds what it is there for', () => {
   // A build of the shard's own in place of the downloaded one; another folder for the tests,
   // named on the step, on the job, or for the whole workflow.
   one(tests, `      - name: Build again\n        run: npm run build-pages\n\n${tests}`, /must not build the site/)
+  one(tests, `      - name: Build again\n        run : npm run build-pages\n\n${tests}`, /must not build the site/)
   one(tests, under(tests, 'env:\n          E2E_SITE: somewhere-else'), /must not set E2E_SITE/)
   one(/^( {2}browser-tests:\n)/m, '$1    env:\n      E2E_SITE: somewhere-else\n', /must not set E2E_SITE/)
   one(/^(jobs:\n)/m, 'env:\n  E2E_SITE: somewhere-else\n\n$1', /must not set E2E_SITE/)
@@ -404,6 +421,13 @@ test('the check on the shards finds what it is there for', () => {
   one(tests, under(tests, 'if: matrix.shard != 3'), /must not have an "if"/)
   one(tests, under(tests, 'if: >-\n          matrix.shard != 3'), /must not have an "if"/)
   one(tests, tests.replace('- name:', "- if: github.event_name == 'pull_request'\n        name:"), /must not have an "if"/)
+  // The same keys as YAML may also write them, with a space before the colon or in quotes: to
+  // YAML they are the keys, so they are to this check.
+  one(tests, under(tests, 'if : matrix.shard != 3'), /must not have an "if"/)
+  one(tests, under(tests, '"if": matrix.shard != 3'), /must not have an "if"/)
+  one(tests, under(tests, "'if' : github.event_name != 'pull_request'"), /must not have an "if"/)
+  one(tests, under(tests, 'continue-on-error : true'), /the step that runs the tests must not have "continue-on-error"/)
+  one(/^( {2}browser-tests:\n)/m, '$1    "continue-on-error": true\n', /"browser-tests" must not have "continue-on-error"/)
   // Written out as what it is without the line, it changes nothing.
   assert.deepEqual(changed(tests, under(tests, 'continue-on-error: false')), [])
 
@@ -424,6 +448,9 @@ test('the check on the shards finds what it is there for', () => {
   one(only, '$1false', /"browser-tests" must have the "if"/)
   // The same condition written another way is another condition to this check: word for word.
   one(only, "$1${{ github.event_name != 'push' }}", /"browser-tests" must have the "if"/)
+  // The key written another way is the same key, to YAML and to this check.
+  assert.deepEqual(changed(/^ {4}if: (github\.event_name != 'push')$/m, '    if : $1'), [])
+  assert.deepEqual(changed(/^ {4}if: (github\.event_name != 'push')$/m, '    "if": $1'), [])
 
   // The events: a pull request that a filter leaves out has no run, and a push runs no browser
   // test, so its change lands with none run on it. A comment beneath the event is no filter.
@@ -461,6 +488,9 @@ test('the check on the shards finds what it is there for', () => {
   alone(workflow.replace(/^ {4}needs: build\n/m, '    needs: [build, gate]\n') + gate('build', "    if: github.event_name == 'workflow_dispatch'\n"),
     /^"browser-tests" must not wait for "gate"/)
   one(/^( {2}build:\n)/m, "$1    if: github.ref == 'refs/heads/master'\n", /^"browser-tests" and "deploy" must not wait for "build"/)
+  // The condition's key with a space before its colon, and in quotes.
+  one(/^( {2}build:\n)/m, "$1    if : github.event_name == 'push'\n", /^"browser-tests" and "deploy" must not wait for "build"/)
+  one(/^( {2}bird-pages:\n)/m, '$1    "if": github.event_name != \'pull_request\'\n', /^"deploy" must not wait for "bird-pages"/)
   assert.deepEqual(problems(workflow.replace(/^ {4}needs: build\n/m, '    needs: [build, gate]\n') + gate('build')), [])
   // Without the build job a site that was not checked is published, and without the bird pages'
   // job a page that does not hold to its record.
