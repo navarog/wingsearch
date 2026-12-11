@@ -4427,7 +4427,10 @@ The job has `if: github.event_name != 'push'`,
 so a push to master skips it,
 and the deploy job needs the build job and the job `bird-pages` and no shard:
 a red browser test is red in the checks of its pull request,
-and nothing runs it again after the merge.
+and nothing runs it again after the merge,
+so a pull request that is merged with a red shard,
+or before its shards have ended,
+is deployed all the same.
 A pull request's checks run on its head merged with master,
 and the repository squashes,
 so the tree that lands is the tree the shards ran on when the pull request is merged on a head that holds master as it then stands.

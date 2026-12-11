@@ -3395,7 +3395,8 @@ so a deploy that needed the shards would never run.
 On master the `deploy` job runs as soon as those two jobs have passed,
 so **a push to master goes live some minutes later** (the job `bird-pages`, which is the longer of the two, then the deploy):
 nothing in the workflow waits for an approval.
-**The browser tests of a change are those of its pull request, and a pull request is merged on a head that holds master.**
+**The browser tests of a change are those of its pull request, and a pull request is merged when they are green, on a head that holds master.**
+Nothing after the merge runs a browser test: a pull request that is merged with a red shard, or before its shards have ended, is deployed all the same.
 A pull request's checks run on its head merged with master,
 and the repository squashes:
 when the head holds master as it stands when the pull request is merged,

@@ -189,7 +189,9 @@ jobs:
   # comes to about 12 minutes, which no run of the workflow has timed.
   #
   # So the browser tests of a change are those of its pull request, and a pull request is
-  # merged on a head that holds master. A push straight to master deploys a tree that no
+  # merged when they are green, on a head that holds master. Nothing after the merge runs a
+  # browser test: a pull request that is merged with a red shard, or before its shards have
+  # ended, is deployed all the same. A push straight to master deploys a tree that no
   # browser test ran on, and so can a pull request that is merged on a head that does not
   # hold master: its checks ran on the merge with master as it stood then. Then run the suite
   # by hand on the tree that landed (npm run build-pages && npm run test:e2e), or start this
