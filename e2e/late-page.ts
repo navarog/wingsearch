@@ -8,12 +8,15 @@ import { Browser, BrowserContext } from '@playwright/test'
 // the press, is green while its read comes after that pass and red when it comes before it, and which
 // of the two it is goes by the speed of the machine.
 //
-// On a late page it does not go by luck. Every timer and every frame's callback of the page runs some
-// tens of milliseconds later than it was asked for, so the pass that draws a press comes that much
-// later than the press, and a read that does not wait comes before it every time. A read that waits
-// (`expect.poll`, an assertion on a locator) is as green there as on the page as built.
+// On a late page that goes by luck far less. Every timer and every frame's callback of the page runs
+// some tens of milliseconds later than it was asked for, so the pass that draws a press comes that much
+// later than the press. A read that is sent straight after the press comes before it: every time, in
+// the runs that were counted. A read that waits (`expect.poll`, an assertion on a locator) is as green
+// there as on the page as built. A key or a press that does not wait for what the step before it
+// draws, and a read behind a wait that holds nothing, are early there far more often than on the page
+// as built and not every time, so one green run does not clear a test: repeat it.
 //
-//   E2E_LATE_MS=100 npx playwright test e2e/<file>.spec.ts --trace=off
+//   E2E_LATE_MS=100 npx playwright test e2e/<file>.spec.ts --trace=off --repeat-each=8
 //
 // The suite does not set the variable and neither does the workflow: without it no page is touched.
 // With it, every context of a test that takes its `test` from fixtures.ts is late, the ones a test

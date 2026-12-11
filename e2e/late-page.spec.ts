@@ -3,10 +3,11 @@ import { test, expect } from './fixtures'
 import { LATE_MS, lateContexts, latePage, latePagesOf } from './late-page'
 
 // The late page (late-page.ts) is a tool for whoever writes a browser test: on it a page draws a
-// press late, so a read that does not wait for the press comes too early every time. These tests
-// hold the tool itself, on a page of their own that draws a press as the site does: in its next
-// pass, which it asks for through a timer and a frame at once. Nothing here is measured against a
-// clock from outside the page: a late timer can only be later still, so every number is a least one.
+// press late, so a read that is sent straight after the press comes before the page has drawn it.
+// These tests hold the tool itself, on a page of their own that draws a press as the site does: in
+// its next pass, which it asks for through a timer and a frame at once. Nothing here is measured
+// against a clock from outside the page: a late timer can only be later still, so every number is a
+// least one.
 //
 // All but one run in every run of the suite. The one that does not is the last: that a run with
 // E2E_LATE_MS set is a late one. The suite and the workflow never set the variable, so that test is

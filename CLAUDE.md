@@ -2472,7 +2472,7 @@ What reads the page once is `textContent()`,
 `evaluate()`,
 `evaluateAll()` and `page.url()`,
 and every helper of a spec file that is built of them.
-Such a read stood behind four waits that held nothing:
+Such a read stood behind waits that held nothing:
 a wait for the address,
 which is written inside the click,
 while the list that goes with it is drawn in the next pass;
@@ -2481,25 +2481,40 @@ which are shown and put away inside the click,
 while the tint and the panel's rows are drawn in the next pass;
 a wait that was true before the step,
 as a list of one tile is after a search when the search before it found one tile too;
-and a wait for a card's name,
-which is in the page before the card's page is shown.
+a wait for a card's name,
+which is in the page before the card's page is shown;
+a wait for no page to be held back,
+which is true before a card's page is drawn (`drawsCard()` of `e2e/fixtures.ts` waits for the pass that draws the card);
+a wait for `<html lang>`,
+which is written when a language's file arrives,
+while the page is drawn in that language in its next pass;
+and a wait for the network to rest (`networkidle`),
+which is over at once on a page that has rested once,
+while a card of the list that a scroll brings near asks for its picture in the next pass.
 A key and a press wait as a read does:
 the suggestions of the bonus cards field hear a key only once they are drawn,
 Enter chooses a suggestion only once it is marked,
 Tab comes to the cross that clears a field only once the cross is drawn,
 Escape leaves a card only once the card that Enter opens is in the page,
-and the layer behind an open list takes a press only once it is shown.
+the layer behind an open list takes a press only once it is shown,
+and a picture of the bonus cards field is a picture of its suggestions until they are at their place.
 **A press that must change nothing cannot be waited for**: an assertion that is true before the press is true at once.
 Such a test waits first for something else that the same press changes,
 or,
 where the press draws nothing,
 for the page's pass itself (two frames in the page, which the pass comes before),
 and reads after that.
-**A late page finds a read, a key or a press that does not wait, without luck.**
-`E2E_LATE_MS=100 npx playwright test e2e/<file>.spec.ts --trace=off` runs the tests on pages whose timers and frames come 100 ms later than they were asked for (`e2e/late-page.ts`),
-so the pass that draws a step comes that much later than the step:
-what does not wait for it comes before it every time,
-and what waits is as green as on the page as built.
+**A late page finds a test that does not wait, with far less luck than the page as built.**
+`E2E_LATE_MS=100 npx playwright test e2e/<file>.spec.ts --trace=off --repeat-each=8` runs the tests on pages whose timers and frames come 100 ms later than they were asked for (`e2e/late-page.ts`),
+so the pass that draws a step comes that much later than the step,
+and what waits for it is as green as on the page as built.
+**A read that is sent straight after a press was early there every time it was counted**:
+the read after "Hide the English text" was red in each of 48 runs on a page 100 ms late and in each of 16 on a page 300 ms late (11 Dec 2026, on one busy machine).
+**A key or a press that comes too early, and a read behind a wait that holds nothing, are early there often and not every time.**
+Six such tests of `master` at `95ab10da4`, run eight times each on both screens on the same machine, were red in 41 of 128 runs on a page 100 ms late and in 91 of 128 on a page 300 ms late.
+One of the six was red in none of those runs, and had been red once in the suite's run.
+Why such a test is not early every time was not measured.
+So one green run on a late page does not clear a test.
 The suite and the workflow never set the variable, and without it no page is touched.
 `e2e/late-page.spec.ts` holds the tool:
 that a timer,
@@ -2507,16 +2522,25 @@ an interval and a frame are that late,
 that what was cancelled never runs,
 that a press is handled inside its click and drawn late,
 that without the variable the timers and the frames are the browser's own,
-and that with it every context is late,
-one that a test makes itself too.
-On `master` at `5f91aa270` (11 Dec 2026) the whole suite was run that way once, and every test that was red there and green on the page as built was read.
+that the fixtures hand every worker's browser to the tool,
+and that a browser which is handed over with a number makes late contexts.
+One of its tests runs only in a run with the variable set,
+which no run of the suite or of the workflow is:
+that the pages of such a run are late,
+the page of a context that a test makes itself among them.
+On `master` at `5f91aa270` (11 Dec 2026) the whole suite was run once on a page 100 ms late, and every test that was red there and green on the page as built was read.
+With those tests mended it was run once more, on a page 300 ms late, with `--timeout=120000`, and that run found tests that the first had not: they wait now too.
+**Each run is a sample**: a test whose key, press or read is early only now and then can have been green in both.
 A late page cannot find a test that holds a press to changing nothing, which is as green early as late: those were found by a search of the spec files and by reading.
-Three kinds of test are red on a late page without being wrong,
+Some kinds of test are red on a late page without being wrong,
 and `e2e/README.md` ("After a press a test waits") names them:
 a test that counts frames or waits for frames of its own,
+a test that holds a time of the page,
 presses in a row with a locator's `click()`,
-and an event that the test sends the page by hand.
-**Run a new browser test once with `E2E_LATE_MS=100` before it is handed over.**
+an event that the test sends the page by hand,
+and a file that a late page asks for a second time.
+On a page 300 ms late the tests of `e2e/bird-side.spec.ts` run out of their time, so that run says nothing of their reads.
+**Run a new browser test on a late page several times before it is handed over (`--repeat-each=8`), and its keys and presses on a later page as well (`E2E_LATE_MS=300`).**
 `e2e/count.spec.ts` shows the build under the published name,
 with the site's files answered from the local server and the counter by a stand-in (`e2e/count-stand-in.ts`),
 and holds the count:
