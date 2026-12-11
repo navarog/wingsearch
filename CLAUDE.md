@@ -1793,7 +1793,8 @@ where the row's names carry the card's address and not the puzzle's;
 when a picture and the lands of the map are asked for,
 and a map whose lands come late;
 that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels,
-in a test for every five birds;
+in a test for every five birds,
+and for every four at the phone's size;
 that the measure of a map's pixels sees a land a shade off its colour,
 and the look at a map's lines an area that is given a stroke;
 another language of the site;

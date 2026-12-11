@@ -3108,7 +3108,8 @@ The site's sheet takes 28px more of the window than a passed page's own,
 which is what the part's break points are moved by;
 `passedWidth()` in the spec says which window of a passed page stands for a window of the site.
 One test changes a statement's letter spacing to see the comparison find it, and makes a statement reach out of the sheet and be cut to see the look at the sheet find both.
-One test starts a browser of its own with the reader's text size at 20px (`--blink-settings=defaultFontSize`, which a page cannot set) and holds the same comparison there, and a box inside the window.
+A test for each of the three starts a browser of its own with the reader's text size at 20px (`--blink-settings=defaultFontSize`, which a page cannot set) and holds the same comparison there,
+and a box inside the window.
 From the keyboard,
 Enter and Space on an "i" must open the box named after its statement,
 Tab must go to "Close" and to the box's links,
@@ -3154,9 +3155,9 @@ on the site's own page**:
 for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
 and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
 by which no pixel may have another colour than it must have along the edges two areas share and away from them.
-That is a test for every five birds,
+That is a test for every five birds at the desktop's size and for every four at the phone's,
 in the order of the part's index,
-with the maps dealt evenly over the tests (four or five maps a test),
+with the maps dealt evenly over the tests of a size (four or five maps a test at the desktop's size, three or four at the phone's),
 so a bird that gets the part makes no test longer:
 the measure is most of a test's time,
 a second or two a picture.
@@ -3173,11 +3174,21 @@ Of the 392 maps of 8 December 2026 twenty-five were under a floor alone at the d
 and of the tests the one that came nearest had 1.28 times what its floor asks.
 Of the 568 maps of 10 December 2026 forty are under a floor alone there,
 and the test that comes nearest (Black Noddy to Jamaican Mango) has 1.01 times what its floor asks;
-at the phone's size nineteen maps are under a floor alone and the nearest test has 5.3 times what its floor asks.
+at the phone's size nineteen maps are under a floor alone and the nearest test,
+of four maps there (Lewin's Honeyeater to Lincoln's Sparrow),
+has 4.7 times what its floor asks.
 The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
 **A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
-Of the orders the 568 birds could stand in, about one in ten has such a test at the desktop's size, and one in ten thousand at the phone's, where a map has five times the pixels.
+Of the orders the 568 birds could stand in, about one in ten has such a test at the desktop's size, and one in a thousand at the phone's, where a map has five times the pixels and a test four maps.
 More maps a test make that rarer and every such test longer: with seven a test it is one order in a hundred, and with eight three in a thousand.
+Fewer make it commoner: with four a test at the desktop's size it is one order in three.
+**The two sizes have a number of maps a test each, because they pull apart.**
+At the phone's size a picture has about five times the pixels and the measure takes that much longer:
+with five maps a test the phone's 114 tests took 15 to 29 s in one run and 18 to 32 s in the next,
+three of them half a minute and more (10 and 11 Dec 2026, a busy machine at four workers),
+where the desktop's took 10 to 23 s.
+So the phone has four maps a test, 142 tests that took 13 to 27 s on that machine and 18 in the middle, and the desktop, where the floors are near, keeps five.
+Both sizes' tests are in the list of either screen, and a test is skipped on the screen it is not for.
 The maps are dealt evenly so that no test is what the fives leave over.
 Cut into plain fives, the last test held the last one, two or three maps of the index, and the index ends with the Silvereye's map, which has a third of a floor alone.
 With 193 birds that test had 1.10 times what its floor asks, and with any one bird but the Silvereye taken out of the list it was two maps under a floor, with no pixel wrong.
@@ -3229,6 +3240,10 @@ Every text of the part,
 and of every box behind a small "i",
 must reach the line the page's own text is held to (4.5 to 1 against its ground, 3 to 1 for large type; `contrast.ts`),
 and none may stand on a picture.
+That is a test for each of the three birds,
+as the reader's text at 20px is:
+one test for the three took 22 to 29 s on a busy machine at four workers (10 and 11 Dec 2026),
+which is too near the half minute a test may take there.
 For paper every picture and the lands must be asked for when the browser says that the page is about to be printed,
 and in `print` media the page must be let go of its scroller,
 so that a printer has all of it.

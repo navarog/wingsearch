@@ -27,10 +27,10 @@ import { type Shift, watchThePage } from './page-watch'
 // The birds are taken from the list the site ships, so a bird that is added is tested without a
 // line here. What is held on every bird is held in a test a bird, so that no test grows with the
 // list: the page whole against its record, every picture, every box, the fonts and the way out.
-// The maps are held in a test for every five birds, and the late credit of a plate in a test a
-// bird that has a plate. Three birds that differ stand for the others where a test is
-// long: a long page of a bird of North America (Trumpeter Swan), a bird of another continent that
-// has a historical plate (Red Junglefowl) and a short page (Sri Lanka Frogmouth).
+// The maps are held in a test for every five birds (for every four at the phone's size), and the
+// late credit of a plate in a test a bird that has a plate. Three birds that differ stand for the
+// others where a test is long: a long page of a bird of North America (Trumpeter Swan), a bird of
+// another continent that has a historical plate (Red Junglefowl) and a short page (Sri Lanka Frogmouth).
 
 const ROOT = join(__dirname, '..')
 const repo = (file: string) => readFileSync(join(ROOT, file), 'utf8')
@@ -429,8 +429,8 @@ async function leaves(page: Page, way: WayOut, path: string) {
 }
 
 // One page is opened for a bird at each size, and everything that is held on every bird but its map is looked at
-// on it. (The map is held by the tests of the maps further down, a test for every five birds: the measure of a
-// map's pixels takes a second or two a picture.) A bird's page is opened at its card's
+// on it. (The map is held by the tests of the maps further down, a test for every five birds or four: the measure
+// of a map's pixels takes a second or two a picture.) A bird's page is opened at its card's
 // own address, as a link opens it, or over the list that is there, as a press on a tile opens it: the birds take
 // the two roads in turn.
 //
@@ -680,7 +680,10 @@ test('the comparison with the passed page finds a statement that is set another 
   expect((await layoutFaults(page)).join('\n')).toMatch(/is cut at its side/)
 })
 
-test('with the reader’s text at 20px the part is still the passed page, and nothing reaches past the sheet', async ({ baseURL, isMobile }) => {
+// A test for each of the three birds, each in a browser of its own: one test for the three took 23 to 29 s on a
+// busy machine at four workers (10 and 11 Dec 2026), which is too near the half minute a test may take there.
+// A bird's test took 6 to 8 s on that machine.
+for (const { slug, id, name } of THREE) test(`with the reader’s text at 20px the part is still the passed page, and nothing reaches past the sheet (${name})`, async ({ baseURL, isMobile }) => {
   test.setTimeout(300_000)
   const size = 20
   const { height } = test.info().project.use.viewport
@@ -696,22 +699,20 @@ test('with the reader’s text at 20px the part is still the passed page, and no
     const page = await context.newPage()
     const errors: string[] = []
     page.on('pageerror', error => errors.push(error.message))
-    for (const { slug, id, name } of THREE) {
-      const two = await sideBySide(browser, page, slug, id, { isMobile, text: size })
-      expect(await page.evaluate(() => getComputedStyle(document.documentElement).fontSize), 'the text size took').toBe(`${size}px`)
-      for (const width of widths) {
-        const at = `${name} at ${width}px, text ${size}px`
-        expect(await two.at(width), `${at}: against the passed page at ${passedWidth(width, size)}px`).toEqual([])
-        expect(await layoutFaults(page), `${at}: the part inside the site’s page`).toEqual([])
-      }
-      // A box at that size is whole inside the window.
-      await page.setViewportSize({ width: widths[0], height })
-      const button = side(page).locator('button.i').first()
-      await button.evaluate((el: HTMLElement) => el.click())
-      expect(await openBoxFaults(page), `${name}: a box at ${widths[0]}px, text ${size}px`).toEqual([])
-      await page.keyboard.press('Escape')
-      await two.close()
+    const two = await sideBySide(browser, page, slug, id, { isMobile, text: size })
+    expect(await page.evaluate(() => getComputedStyle(document.documentElement).fontSize), 'the text size took').toBe(`${size}px`)
+    for (const width of widths) {
+      const at = `${name} at ${width}px, text ${size}px`
+      expect(await two.at(width), `${at}: against the passed page at ${passedWidth(width, size)}px`).toEqual([])
+      expect(await layoutFaults(page), `${at}: the part inside the site’s page`).toEqual([])
     }
+    // A box at that size is whole inside the window.
+    await page.setViewportSize({ width: widths[0], height })
+    const button = side(page).locator('button.i').first()
+    await button.evaluate((el: HTMLElement) => el.click())
+    expect(await openBoxFaults(page), `${name}: a box at ${widths[0]}px, text ${size}px`).toEqual([])
+    await page.keyboard.press('Escape')
+    await two.close()
     expect(errors).toEqual([])
   } finally {
     await browser.close()
@@ -1152,14 +1153,26 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)'
   }
 })
 
-// A test for every five birds, in the order of the part's index, with the maps dealt evenly over the
-// tests: four or five maps a test from sixteen birds on. A bird that gets the part adds a map to a test
-// or a test, and no test grows with the list. The measure is most of the time: it
+// A test for every five birds at the desktop's size and for every four at the phone's, in the order of
+// the part's index, with the maps dealt evenly over the tests of a size: four or five maps a test at the
+// desktop's size from sixteen birds on, and three or four at the phone's. A bird that gets the part adds
+// a map to a test or a test, and no test grows with the list. The measure is most of the time: it
 // takes a second or two a picture, most for a map of the whole world, where a bird's page and the
 // picture of its map take a second. (What is to be compared on a map is worked out by the build's
 // tool from the page's own rules. scripts/bird-side/site-maps.py answers the one question that was
 // nearly all of that work sooner, and the same: as the build asks it, a map of the whole world took
 // 12 to 16 s, and the longest tests of five of today's maps would take 43 to 55 s.)
+//
+// The two sizes have a number of their own because they pull apart. At the phone's size a picture has
+// about five times the pixels, and the measure takes that much longer: with five maps a test, the
+// phone's 114 tests took 15 to 29 s in one run and 18 to 32 s in the next, three of them half a minute
+// and more (10 and 11 Dec 2026, a busy machine at four workers), where the desktop's took 10 to 23 s.
+// With four maps a test the phone's 142 tests took 13 to 27 s, 18 in the middle where five took 21 and
+// 24 (11 Dec 2026, the same machine). The floors below are the desktop's matter, where a map has a
+// fifth of the pixels, and there fewer maps a test would cost more than they save: of the orders the
+// birds could stand in, one in ten has a test under a floor with five maps a test and one in three with
+// four. At the phone's size it is one order in a thousand with four maps a test.
+// Both sizes' tests are in the list of either screen, and a test is skipped on the screen it is not for.
 //
 // Each test hands the measure its own pictures, so the measure's floors (so many pixels compared
 // for each picture, on the sum) hold for the maps of each test together, where they held for the
@@ -1176,20 +1189,26 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)'
 // (Black Noddy to Jamaican Mango) has 1.01 times what its floor asks; with any one bird taken out no
 // test is under a floor. The tests follow the index, so a bird that gets the part moves the birds after
 // it from test to test: of the orders those birds could stand in, about one in ten has a test under a
-// floor at the desktop's size, and one in ten thousand at the phone's, where a map has five times the
-// pixels and the nearest test has five times what its floor asks. A test that falls under a floor with
-// no pixel wrong has small maps that came to stand together; it says nothing against a map.
+// floor at the desktop's size, and one in a thousand at the phone's, where a map has five times the
+// pixels and the nearest test, of four maps, has 4.7 times what its floor asks. A test that falls under
+// a floor with no pixel wrong has small maps that came to stand together; it says nothing against a map.
 //
 // A test loads its first bird from the card's address, and the page then goes on to each next bird
 // (e2e/open-page.ts). The pictures of all the maps were the same, byte for byte, taken either way
 // (7 Dec 2026, at both sizes of the window).
-const MAPS_A_TEST = 5
-const MAPS_TESTS = Math.ceil(BIRDS.length / MAPS_A_TEST)
-for (let k = 0; k < MAPS_TESTS; k++) {
-  const birds = BIRDS.slice(Math.floor(k * BIRDS.length / MAPS_TESTS), Math.floor((k + 1) * BIRDS.length / MAPS_TESTS))
+const MAPS_A_TEST = { desktop: 5, phone: 4 }
+const MAPS_TESTS = Object.entries(MAPS_A_TEST).flatMap(([screen, aTest]) => {
+  const tests = Math.ceil(BIRDS.length / aTest)
+  return Array.from({ length: tests }, (_, k) => ({
+    onPhone: screen === 'phone',
+    birds: BIRDS.slice(Math.floor(k * BIRDS.length / tests), Math.floor((k + 1) * BIRDS.length / tests)),
+  }))
+})
+for (const { onPhone, birds } of MAPS_TESTS) {
   const which = birds.length > 1 ? `${birds[0].name} to ${birds.at(-1).name}` : birds[0].name
-  const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${which})`
-  test(title, async ({ page, context, baseURL }) => {
+  const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${onPhone ? 'on a phone: ' : ''}${which})`
+  test(title, async ({ page, context, baseURL, isMobile }) => {
+    test.skip(!!isMobile !== onPhone, onPhone ? 'a phone’s test: four maps a test there' : 'a wide window’s test: five maps a test there')
     // 40 s for the first page and for the measure to begin, and 20 s a map. On 7 and 8 Dec 2026 a test of five took
     // 9 to 20 s at the desktop's size and 13 to 23 s at the phone's, on a busy machine at four workers; in the
     // workflow the one test of all the maps took 0.8 to 1.3 times what it took on that machine, when twenty birds
@@ -2013,31 +2032,31 @@ test('when the part arrives after its page is shown, nothing that was drawn is a
 // the views it opens to that, and the bird's page it opens has no part about the bird. So the part is
 // held to the same line here: every text of it, and every text of every box behind a small "i".
 // None of them stands on a picture, where the measure would have nothing to say.
-test('every text of the part stands out from its ground as the page’s own text has to', async ({ page, context, baseURL }) => {
+// A test for each of the three birds: one test for the three took 22 to 29 s on a busy machine at four workers
+// (10 and 11 Dec 2026), which is too near the half minute a test may take there. A bird's test took 6 to 10 s.
+for (const { id, name } of THREE) test(`every text of the part stands out from its ground as the page’s own text has to (${name})`, async ({ page, context, baseURL }) => {
   test.setTimeout(300_000)
   await visitor(context, baseURL)
   const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
     + `${text.ratio?.toFixed(2)} to 1, and ${text.size}px needs ${text.line}`
-  for (const { id, name } of THREE) {
-    await open(page, id)
-    await allArrives(page)
-    // A text half-way through a fade measures fainter than it is.
-    await expect.poll(() => page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running').length)).toBe(0)
-    const texts = await paintedTexts(page, { root: 'app-bird-side main.bird' })
-    expect(texts.length, `${name}: texts of the part`).toBeGreaterThan(100)
+  await open(page, id)
+  await allArrives(page)
+  // A text half-way through a fade measures fainter than it is.
+  await expect.poll(() => page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running').length)).toBe(0)
+  const texts = await paintedTexts(page, { root: 'app-bird-side main.bird' })
+  expect(texts.length, `${name}: texts of the part`).toBeGreaterThan(100)
 
-    const ids = await side(page).locator('[popover]').evaluateAll(all => all.map(box => box.id))
-    const boxes: PaintedText[] = []
-    for (const id of ids) {
-      await showBox(page, id)
-      boxes.push(...await paintedTexts(page, { root: `[id="${id}"]` }))
-      await hideBox(page, id)
-    }
-    expect(boxes.length, `${name}: texts of the boxes`).toBeGreaterThan(ids.length * 3)
+  const ids = await side(page).locator('[popover]').evaluateAll(all => all.map(box => box.id))
+  const boxes: PaintedText[] = []
+  for (const id of ids) {
+    await showBox(page, id)
+    boxes.push(...await paintedTexts(page, { root: `[id="${id}"]` }))
+    await hideBox(page, id)
+  }
+  expect(boxes.length, `${name}: texts of the boxes`).toBeGreaterThan(ids.length * 3)
 
-    for (const [what, read] of [['the part', texts], ['the boxes', boxes]] as const) {
-      expect(read.filter(text => text.ratio === null).map(say), `${name}: texts of ${what} that stand on a picture`).toEqual([])
-      expect(read.filter(text => text.ratio < text.line).map(say), `${name}: texts of ${what} that are under their line`).toEqual([])
-    }
+  for (const [what, read] of [['the part', texts], ['the boxes', boxes]] as const) {
+    expect(read.filter(text => text.ratio === null).map(say), `${name}: texts of ${what} that stand on a picture`).toEqual([])
+    expect(read.filter(text => text.ratio < text.line).map(say), `${name}: texts of ${what} that are under their line`).toEqual([])
   }
 })
