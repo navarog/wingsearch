@@ -232,6 +232,14 @@ const MET_NAMES: ReadonlySet<string> = new Set<Met>(['address-unknown', 'error-a
 /** What `holds` takes of a card's page: that its "Fan art" part has a picture, and which maps the page has. */
 type Held = 'view-fan-art' | 'view-bird-maps'
 const HELD_NAMES: ReadonlySet<string> = new Set<Held>(['view-fan-art', 'view-bird-maps'])
+/**
+ * How many names of what a page met a page load says before a control was used on it. The page
+ * of a bird in the installed app has four (a plate or none, a picture of fan art, its maps, the
+ * installed app), and so has an unknown address in the installed app on a first visit whose list
+ * is empty. So nothing that works is lost to the limit: what it holds back is a fifth name of a
+ * page where files fail one after the other, which would otherwise be a request for each.
+ */
+export const MOST_UNPRESSED = 4
 
 /**
  * The five lists a request can wait in for its turn (`inTurn`), in the order they are sent from:
@@ -331,6 +339,9 @@ export class CountService {
   private bare = false
   /** What the page of a card holds, as the parts of that page said it: told while the router is at that card. */
   private held: { card: number, names: Set<string> } | null = null
+  /** A control was used since the page loaded, and how many names of what the page met were sent before that. */
+  private pressed = false
+  private unpressed = 0
 
   /**
    * When the last requests left, the ones that wait for their turn, and the timer that will send
@@ -370,9 +381,9 @@ export class CountService {
       this.tellDrawn()
       this.tellWords()
       if (this.installed())
-        this.once('visit-installed', Turn.Met)
+        this.meets('visit-installed')
       for (const name of this.kept)
-        this.once(name, Turn.Met)
+        this.meets(name)
       this.kept.clear()
     }
     document.addEventListener('visibilitychange', seen)
@@ -450,7 +461,10 @@ export class CountService {
    * (`CountDirective` is how a template says it: `appCount="filter-nest" [countOf]="button.nest"`.)
    */
   used<Control extends ControlName>(control: Control, member?: Control extends Family ? Members[Control] : never) {
-    if (!CONTROLS.has(control) || !this.once(control))
+    if (!CONTROLS.has(control))
+      return
+    this.pressed = true
+    if (!this.once(control))
       return
     const name = isFamily(control) ? memberName(control, member) : undefined
     if (name)
@@ -512,6 +526,8 @@ export class CountService {
    * that is no such name, and a member its family does not have, send nothing: no other name
    * of the service's is sent this way, whatever is handed over. What is met before the page was
    * seen is told when it is seen, and nothing is kept for it but the name.
+   * Before a control was used on the page, a page load says at most `MOST_UNPRESSED` names of
+   * what it met.
    *
    * What is true of one card's page (a plate, a picture of fan art, the maps) is not told here
    * but by `holds`, which knows the card: such a name is sent only where the card's own is.
@@ -525,9 +541,23 @@ export class CountService {
     if (!name)
       return
     if (this.seen)
-      this.once(name, Turn.Met)
+      this.meets(name)
     else if (this.visits)
       this.kept.add(name)
+  }
+
+  /**
+   * Sends a name of what the page met, once for a page load, behind everything else that waits.
+   * A page load says at most `MOST_UNPRESSED` such names before a control was used on it: what
+   * it meets beyond them while nothing was pressed is not told, and is not kept to be told later.
+   * So a page that is loaded sends at most that many requests more than it sent before a page
+   * said what it met, whatever fails on it.
+   */
+  private meets(name: string) {
+    if (this.counted.has(name) || !this.pressed && this.unpressed >= MOST_UNPRESSED)
+      return
+    if (this.once(name, Turn.Met) && !this.pressed)
+      this.unpressed++
   }
 
   /**
@@ -593,12 +623,12 @@ export class CountService {
     const { kind, card, own } = this.at
     const named = kind === 'card' ? cardOf(card) : undefined
     if (named && named.kind !== 'bonus' && own) {
-      this.once(named.plate ? 'view-plate' : 'view-no-plate', Turn.Met)
+      this.meets(named.plate ? 'view-plate' : 'view-no-plate')
       if (this.held?.card === card)
         for (const name of this.held.names)
-          this.once(name, Turn.Met)
+          this.meets(name)
     } else if (!named && (kind === 'list' || kind === 'card') && this.bare) {
-      this.once('list-empty', Turn.Met)
+      this.meets('list-empty')
     }
   }
 
@@ -624,7 +654,7 @@ export class CountService {
   /**
    * Sends a name of use unless it was sent since the page loaded. A name that could not be sent
    * (the page was not seen yet, or too many wait for their turn) is not held against it: the next
-   * use, or the next drawing, is counted. `turn` says which of the four lists it waits in.
+   * use, or the next drawing, is counted. `turn` says which of the five lists it waits in.
    * Answers whether the name is counted for this page load, now or before.
    */
   private once(name: string | undefined, turn = Turn.Pressed): boolean {

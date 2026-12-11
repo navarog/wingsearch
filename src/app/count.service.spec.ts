@@ -3,7 +3,8 @@ import BonusCards from '../assets/data/bonus.json'
 import HummingbirdCards from '../assets/data/hummingbirds.json'
 import { FAMILIES, Family, MET, SHOWN_IN, cardOf, familyNames, isFamily } from './count-families'
 import {
-  CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, PageKind, STATE_NAMES, VIEW_NAMES,
+  CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, MOST_UNPRESSED, PageKind,
+  STATE_NAMES, VIEW_NAMES,
   countLines, knownAddress, pageKind,
 } from './count.service'
 import { birdCards } from './store/card-data'
@@ -219,7 +220,9 @@ const CONTROLS = [
   'plate-credits', 'bird-page-form', 'link-footer', 'link-translations', 'link-mail',
 ]
 /** The fixed names of what a page can meet without a press, written out as the controls' are. */
-const STATES = ['list-empty', 'address-unknown', 'error-app', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', 'view-fan-art']
+const STATES = [
+  'list-empty', 'address-unknown', 'error-app', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', 'view-fan-art',
+]
 /** Whether a name says what a page met: one of those, or a member of one of the three families that are sent alone as they are. */
 const isMet = (name: string) => STATES.includes(name) || /^(first-visit-line|view-bird-maps|error-file)-[a-z-]+$/.test(name)
 const EVERY_NAME = ['/', '/birdle', ...TRIES, ...ENDS, ...CONTROLS]
@@ -1952,7 +1955,8 @@ describe('CountService', () => {
     /** The pattern a member's name has, by its family: a number where the family is of cards, a code where it is of languages. */
     const pattern = (family: Family): RegExp => /^(bonus-filter|view-card-(bird|hummingbird|bonus))$/.test(family)
       ? new RegExp(`^${family}-[1-9][0-9]{0,3}$`)
-      : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}$`) : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
+      : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}$`)
+        : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
 
     it('is a fixed name of three lists, or a member\'s name of one of thirty families, and each stands once', () => {
       expect(VIEW_NAMES as readonly string[]).toEqual([
@@ -2011,7 +2015,8 @@ describe('CountService', () => {
         'silhouette', 'robbie', 'plates', 'english', 'kept', 'taken', 'found', 'propose', 'correct',
         'author', 'data', 'cardenio-modern', 'jost', 'open-sans', 'pangolin', 'amatic-sc', 'yellowtail', 'what-is-counted',
         'ebird', 'all-about-birds', 'wikipedia', 'ruling', 'scan', 'licence', 'fan-art', 'bird-part', 'sheet', 'copied', 'failed',
-        'how-to-play', 'results', 'your-results', 'shown', 'offered', 'both', 'sightings', 'none', 'language', 'species', 'rulings', 'birdle',
+        'how-to-play', 'results', 'your-results', 'shown', 'offered', 'both', 'sightings', 'none', 'language', 'species', 'rulings',
+        'birdle',
         ...(NO_MEMBERS as (string | number)[]),
       ])]
       for (const control of [...CONTROL_NAMES, ...VIEW_NAMES, ...FAMILIES, ...NO_CONTROLS])
@@ -2041,7 +2046,10 @@ describe('CountService', () => {
         count.listShows(nothing)
         settle()
       }
-      for (const card of [A.birdWithPart, A.birdWithout, A.hummingbirdWithPart, A.hummingbirdWithout, A.bonus, A.withPlate, A.withoutPlate, 0, 9999]) {
+      const cards = [
+        A.birdWithPart, A.birdWithout, A.hummingbirdWithPart, A.hummingbirdWithout, A.bonus, A.withPlate, A.withoutPlate, 0, 9999,
+      ]
+      for (const card of cards) {
         count.drawn('card', card)
         for (const state of [...STATE_NAMES, ...FAMILIES, WORD])
           for (const value of [undefined, 'both', 'range', 'sightings', 'none', 'fish', WORD]) {
@@ -2173,16 +2181,65 @@ describe('CountService', () => {
       expect(said()).toEqual([visit, told('error-app'), told('address-unknown'), told('error-file-language')])
     })
 
-    it('is a file that did not arrive by the kind of file, a first visit\'s line by its kind, and nothing for a word that is neither', () => {
+    it('is at most four names for a page load before a control is used: a fifth is not sent, and is not kept to be sent', () => {
+      expect(MOST_UNPRESSED).toBe(4)
+      const { count, sent, pass, hear } = browseAll({ installed: true })
+      count.visit('card')
+      count.drawn('card', A.withPlate)
+      count.holds(A.withPlate, 'view-fan-art')
+      count.holds(A.withPlate, 'view-bird-maps', 'range')
+      // The page of a bird in the installed app has its four. Whatever fails on it now is a fifth.
+      for (const kind of ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const)
+        count.met('error-file', kind)
+      count.met('error-app')
+      count.met('address-unknown')
+      hear('error')
+      hear('appinstalled')
+      pass(60000)
+      expect(states(sent)).toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range'])
+
+      // Nothing waited: a control that is used brings none of them, and the page says what it meets from then on.
+      count.used('card-words-fold')
+      pass(60000)
+      expect(states(sent)).toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range'])
+      count.met('error-file', 'species')
+      count.met('error-app')
+      pass(60000)
+      expect(states(sent))
+        .toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range', 'error-file-species', 'error-app'])
+    })
+
+    it('counts toward the four only what was sent: a name that is met again, and a string that is no name, take no place', () => {
+      const { count, sent, pass } = browseAll()
+      count.visit('list')
+      for (let times = 0; times < 10; times++) {
+        count.met('error-app')
+        met(count)('error-file', WORD)
+        met(count)(WORD)
+      }
+      count.met('error-file', 'language')
+      count.met('error-file', 'plates')
+      count.met('address-unknown')
+      count.met('error-file', 'species')
+      pass(60000)
+
+      expect(states(sent)).toEqual(['error-app', 'error-file-language', 'error-file-plates', 'address-unknown'])
+    })
+
+    it('is a file that did not arrive by the kind of file, a first visit\'s '
+      + 'line by its kind, and nothing for a word that is neither', () => {
       const { count, sent, pass, trespasses } = browseAll()
       count.visit('list')
+      // A control was used: a page load says no more than four such names before that (below).
+      count.used('filters-opened')
 
       for (const kind of ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const)
         count.met('error-file', kind)
       for (const kind of ['shown', 'offered'] as const)
         count.met('first-visit-line', kind)
       pass(20000)
-      for (const no of [WORD, '', 'Language', 'assets/data/i18n/de.json', `https://navarog.github.io/wingsearch/assets/data/i18n/${WORD}.json`,
+      for (const no of [WORD, '', 'Language', 'assets/data/i18n/de.json',
+        `https://navarog.github.io/wingsearch/assets/data/i18n/${WORD}.json`,
         'de', 404, 'TypeError', 'Failed to fetch', null, undefined, {}, ['language'], 'constructor', '__proto__'])
         for (const family of ['error-file', 'first-visit-line'])
           met(count)(family, no)
@@ -2192,11 +2249,12 @@ describe('CountService', () => {
         'error-file-language', 'error-file-bird-part', 'error-file-sightings', 'error-file-plates', 'error-file-fan-art',
         'error-file-species', 'error-file-rulings', 'error-file-birdle', 'first-visit-line-shown', 'first-visit-line-offered',
       ])
-      expect(names(sent).length).toBe(11)
+      expect(names(sent).length).toBe(12)
       expect(trespasses).toEqual([])
     })
 
-    it('sends no other name of the service\'s, whatever it is handed: not a control\'s, a screen\'s, a card\'s or a member of another family', () => {
+    it('sends no other name of the service\'s, whatever it is handed: not a '
+      + 'control\'s, a screen\'s, a card\'s or a member of another family', () => {
       const { count, said, pass } = browseAll()
       count.visit('list')
 
@@ -2211,7 +2269,8 @@ describe('CountService', () => {
       expect(said()).toEqual([visit])
     })
 
-    it('waits behind everything else: a visit, a control, a screen, a card and the language leave before it, as they left without it', () => {
+    it('waits behind everything else: a visit, a control, a screen, a card and '
+      + 'the language leave before it, as they left without it', () => {
       const { count, sent, pass } = browseAll({ views: VIEWS })
       count.shownIn('en')
       count.met('address-unknown')
@@ -2244,7 +2303,8 @@ describe('CountService', () => {
       show()
       pass(10000)
       // The list's own first, with the screen, and then what was met while nobody looked, in the order it was met.
-      expect(said()).toEqual([visit, told('view-list'), told('list-empty'), told('address-unknown'), told('error-file-plates'), told('error-app')])
+      expect(said())
+        .toEqual([visit, told('view-list'), told('list-empty'), told('address-unknown'), told('error-file-plates'), told('error-app')])
     })
 
     it('is told nothing of before the page has loaded, where no visits are counted, from another host or in a frame', () => {
@@ -2277,6 +2337,7 @@ describe('CountService', () => {
       const { count, sent, pass, hear } = browseAll({ views: VIEWS, installed: true })
       count.visit('card')
       count.drawn('card', A.withPlate)
+      count.used('card-words-fold')
       count.holds(A.withPlate, 'view-fan-art')
       count.holds(A.withPlate, 'view-bird-maps', 'both')
       count.met('error-app')
@@ -2374,7 +2435,8 @@ describe('CountService', () => {
         expect(said()).toEqual([visit, told('view-list'), told('list-empty')])
       })
 
-      it('is not counted behind a card\'s page, behind the rules question page or under Birdle, and is when the list is seen empty after them', () => {
+      it('is not counted behind a card\'s page, behind the rules question page or '
+        + 'under Birdle, and is when the list is seen empty after them', () => {
         for (const [kind, card] of [['card', A.withPlate], ['card', A.bonus], ['rulings', undefined], ['birdle', undefined]] as const) {
           const { count, sent, pass } = browseAll()
           count.visit(kind)
@@ -2389,7 +2451,8 @@ describe('CountService', () => {
         }
       })
 
-      it('is counted at an address that names no card, which shows the list, and is not when the list has cards again by the time it is seen', () => {
+      it('is counted at an address that names no card, which shows the list, and is '
+        + 'not when the list has cards again by the time it is seen', () => {
         const unknown = browseAll()
         unknown.count.visit('card')
         unknown.count.drawn('card', 9999)
@@ -2476,7 +2539,8 @@ describe('CountService', () => {
         expect(states(sent)).toEqual(['view-no-plate'])
       })
 
-      it('is kept for the card it was said of: a part that speaks before the router arrives is counted when it does, and never for another card', () => {
+      it('is kept for the card it was said of: a part that speaks before the router '
+        + 'arrives is counted when it does, and never for another card', () => {
         const { count, sent, pass } = browseAll()
         count.visit('list')
         count.drawn('list')
@@ -2510,7 +2574,8 @@ describe('CountService', () => {
         expect(said()).toEqual([visit, puzzle, told('birdle-card')])
       })
 
-      it('is not counted for a card that is reached from Birdle, which is counted by its kind alone, until the list was on the screen', () => {
+      it('is not counted for a card that is reached from Birdle, which is '
+        + 'counted by its kind alone, until the list was on the screen', () => {
         const { count, sent, pass } = browseAll()
         count.visit('birdle')
         count.drawn('birdle')
@@ -2557,12 +2622,13 @@ describe('CountService', () => {
         count.visit('list')
         count.drawn('list')
         count.shownIn('en')
-        // Ten things met in one moment, and then four controls and a card.
+        // A control, after which a page load says everything it meets; ten things met in one moment; and then three controls and a card.
+        count.used('filter-reset')
         for (const kind of ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const)
           count.met('error-file', kind)
         count.met('error-app')
         count.met('address-unknown')
-        for (const control of ['filter-reset', 'filters-opened', 'filter-rulings', 'language-opened'] as const)
+        for (const control of ['filters-opened', 'filter-rulings', 'language-opened'] as const)
           count.used(control)
         count.used('filter-food', 'fish')
         count.drawn('card', A.withPlate)
@@ -2607,7 +2673,8 @@ describe('CountService', () => {
   })
 
   describe('what it reads and writes', () => {
-    it('touches nothing of the browser but the host, the origin, the referrer, whether the page is seen, whether it is a robot and whether it is the installed app', () => {
+    it('touches nothing of the browser but the host, the origin, the referrer, whether the '
+      + 'page is seen, whether it is a robot and whether it is the installed app', () => {
       const { count, reads, trespasses, pass, show, hear, asked, heard } = browse({
         visible: false, views: VIEWS,
         address: WORDY,
@@ -2649,7 +2716,8 @@ describe('CountService', () => {
       ])
       // One question about how the page is shown, and three things heard at the window, each once.
       expect(asked).toEqual(['(display-mode: standalone)'])
-      expect([...heard].map(([type, listeners]) => `${type} ${listeners.length}`)).toEqual(['appinstalled 1', 'error 1', 'unhandledrejection 1'])
+      expect([...heard].map(([type, listeners]) => `${type} ${listeners.length}`))
+        .toEqual(['appinstalled 1', 'error 1', 'unhandledrejection 1'])
     })
 
     it('sends nothing of the page\'s address or of the page the visitor came from but that page\'s host', () => {

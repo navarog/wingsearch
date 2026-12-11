@@ -16,7 +16,8 @@ const WORD = 'zzyzxq'
 // The families of names the count without cookies can be told: each family's members are read
 // from where the site keeps them, and a name is made of a member only if the list has it.
 describe('the families of the count without cookies', () => {
-  it('are thirty, each with the members the site\'s own data has for it, in the data\'s order, or the fixed words the code has for it', () => {
+  it('are thirty, each with the members the site\'s own data has for it, in '
+    + 'the data\'s order, or the fixed words the code has for it', () => {
     const query = defaultQuery()
     const members = (family: string) => familyNames(family as never).map(name => name.slice(family.length + 1))
 
@@ -103,7 +104,8 @@ describe('the families of the count without cookies', () => {
     expect(isFamily('constructor')).toBeFalse()
   })
 
-  it('know every card by its number: its kind, whether its page ends with the part about the bird, and whether the pack has a plate for it', () => {
+  it('know every card by its number: its kind, whether its page ends with the '
+    + 'part about the bird, and whether the pack has a plate for it', () => {
     const withPart = [...birdCards, ...HummingbirdCards].filter(card => Object.hasOwn(Sides.birds, card['Scientific name']))
     expect(withPart.length).toBe(Object.keys(Sides.birds).length)
     // The plates' list in the bundle, by card id: what a card of the list is painted from.
@@ -111,7 +113,8 @@ describe('the families of the count without cookies', () => {
     for (const card of birdCards)
       expect(cardOf(card.id)).toEqual({ kind: 'bird', part: Object.hasOwn(Sides.birds, card['Scientific name']), plate: plate(card.id) })
     for (const card of HummingbirdCards)
-      expect(cardOf(card.id)).toEqual({ kind: 'hummingbird', part: Object.hasOwn(Sides.birds, card['Scientific name']), plate: plate(card.id) })
+      expect(cardOf(card.id))
+        .toEqual({ kind: 'hummingbird', part: Object.hasOwn(Sides.birds, card['Scientific name']), plate: plate(card.id) })
     for (const card of BonusCards)
       expect(cardOf(card.id)).toEqual({ kind: 'bonus', part: false, plate: false })
     const plates = [...birdCards, ...HummingbirdCards].filter(card => cardOf(card.id).plate)
@@ -168,7 +171,8 @@ describe('the families of the count without cookies', () => {
     expect(speciesSite('Wikipedia')).toBe('wikipedia')
     // The English article on a page in another language.
     expect(speciesSite('Wikipedia (English)')).toBe('wikipedia')
-    for (const other of ['', ' ', WORD, 'Bird', 'https://ebird.org/species/osprey', 'ebird.org', 'all about', 'wiki', 'About All Birds', null, undefined])
+    for (const other of ['', ' ', WORD, 'Bird', 'https://ebird.org/species/osprey', 'ebird.org', 'all about', 'wiki', 'About All Birds',
+      null, undefined])
       expect(speciesSite(other)).withContext(String(other)).toBeUndefined()
   })
 
@@ -187,7 +191,8 @@ describe('the families of the count without cookies', () => {
     expect(new Set([...FILE_KINDS].filter(kind => kind !== 'birdle'))).toEqual(new Set([
       'language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings',
     ]))
-    for (const other of ['', WORD, 'translations/de.xlsx', 'assets/cards/birds/2.webp', 'assets/data/master.json', '/assets/data/i18n/de.json',
+    for (const other of ['', WORD, 'translations/de.xlsx', 'assets/cards/birds/2.webp', 'assets/data/master.json',
+      '/assets/data/i18n/de.json',
       `https://${WORD}.invalid/assets/data/i18n/de.json`, 'assets/data/i18n', 'i18n/de.json', null, undefined, 12, {}])
       expect(fileKind(other as string)).withContext(String(other)).toBeUndefined()
   })

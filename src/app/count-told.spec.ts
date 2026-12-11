@@ -81,9 +81,11 @@ describe('an error, to the count without cookies', () => {
     expect(heard.told).toEqual(Array(7).fill(['met', 'error-app']))
   })
 
-  it('is not told for a request that failed, which is counted by the kind of file, nor for an address without a route, which is counted as one', () => {
+  it('is not told for a request that failed, which is counted by the kind of file, '
+    + 'nor for an address without a route, which is counted as one', () => {
     const handler = TestBed.inject(ErrorHandler)
-    const failed = new HttpErrorResponse({ status: 404, statusText: 'Not Found', url: `https://navarog.github.io/wingsearch/assets/data/i18n/${WORD}.json` })
+    const url = `https://navarog.github.io/wingsearch/assets/data/i18n/${WORD}.json`
+    const failed = new HttpErrorResponse({ status: 404, statusText: 'Not Found', url })
     // The router's own error for an address it has no route for, as Angular makes it.
     const noRoute = Object.assign(new Error(`NG04002: '${WORD}'`), { code: 4002 })
 
@@ -110,7 +112,8 @@ describe('a file of the site that does not arrive, to the count without cookies'
   let server: HttpTestingController
   /** One address of each kind of file, as the code that asks for it writes it. */
   const FILES: [string, string][] = [
-    ['assets/data/i18n/de.json', 'language'], ['assets/data/bird-side/osprey.json', 'bird-part'], ['assets/bird-side/map-base.svg', 'bird-part'],
+    ['assets/data/i18n/de.json', 'language'], ['assets/data/bird-side/osprey.json', 'bird-part'],
+    ['assets/bird-side/map-base.svg', 'bird-part'],
     ['assets/data/bird-sightings/index.json', 'sightings'], ['assets/data/bird-sightings/osprey.json', 'sightings'],
     ['assets/data/plates.json', 'plates'], ['assets/data/plate-boxes.json', 'plates'], ['assets/data/community-art.json', 'fan-art'],
     ['assets/data/species/en.json', 'species'], ['assets/data/rulings/de.json', 'rulings'],
@@ -168,7 +171,8 @@ describe('a file of the site that does not arrive, to the count without cookies'
       server.expectOne(file).flush('{}')
     }
     // The spreadsheet of a language's texts, a card's picture, a file of another host, and an address a visitor could have made.
-    for (const other of ['translations/de.xlsx', 'assets/cards/birds/2.webp', 'assets/data/master.json', `https://${WORD}.invalid/assets/data/i18n/de.json`,
+    for (const other of ['translations/de.xlsx', 'assets/cards/birds/2.webp', 'assets/data/master.json',
+      `https://${WORD}.invalid/assets/data/i18n/de.json`,
       `/assets/data/i18n/${WORD}.json`, `card/182?find=${WORD}`]) {
       http.get(other, { responseType: 'text' }).subscribe({ error: () => undefined })
       server.expectOne(other).flush('', { status: 404, statusText: 'Not Found' })
@@ -268,7 +272,8 @@ describe('a list that shows no card, to the count without cookies', () => {
     expect(heard.told).toEqual(Array(4).fill(['listShows', false]))
   }))
 
-  it('is told for a list that starts empty, as an address can leave it, and hands over a yes or a no and nothing of the search', fakeAsync(() => {
+  it('is told for a list that starts empty, as an address can leave it, and '
+    + 'hands over a yes or a no and nothing of the search', fakeAsync(() => {
     store.setState({ app: { displayedCards: [], query: { main: WORD }, suggestionsFor: WORD } })
     TestBed.inject(CountList).follow()
     tick(LIST_RESTS)
@@ -300,7 +305,10 @@ describe('a first visit\'s line about its language, to the count without cookies
         provideMockStore({ initialState: { app: { language: inUse, translatedContent: {}, displayedCards: [], query: {} } } }),
         TranslatePipe,
         { provide: SITE_LANGUAGES, useValue: LIST },
-        { provide: ViewAddressService, useValue: { visitor: visitorOf({ list: LIST, browser, answered: false, stored: null }), saidLanguage: signal(said) } },
+        {
+          provide: ViewAddressService,
+          useValue: { visitor: visitorOf({ list: LIST, browser, answered: false, stored: null }), saidLanguage: signal(said) },
+        },
         { provide: CountService, useValue: heard.count },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -333,7 +341,8 @@ describe('a first visit\'s line about its language, to the count without cookies
     expect(JSON.stringify(heard.told)).not.toMatch(/"fi"|Finnish|suomi/)
   })
 
-  it('is told nothing of where no line is drawn: a browser set to English, a language that is only listed, a visitor who has said which language they want', () => {
+  it('is told nothing of where no line is drawn: a browser set to English, a language '
+    + 'that is only listed, a visitor who has said which language they want', () => {
     for (const [browser, inUse, said] of [[['en-GB'], 'en', false], [['pl'], 'en', false], [['de'], 'de', true]] as const) {
       TestBed.resetTestingModule()
       const el = show([...browser], inUse, said)
@@ -512,7 +521,8 @@ describe('a picture of fan art, to the count without cookies', () => {
     return fixture
   }
 
-  it('is told of the card whose page has one, by one fixed name and the card\'s number, which the service sends only where the card\'s own name is', () => {
+  it('is told of the card whose page has one, by one fixed name and the card\'s '
+    + 'number, which the service sends only where the card\'s own name is', () => {
     const fixture = show(withDrawing)
     fixture.detectChanges()
 

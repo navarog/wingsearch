@@ -341,7 +341,8 @@ describe('AppComponent and the count without cookies', () => {
   function startAt(path: string, countsVisits = true, countsViews = false, language = 'en', translated: Record<string, string> = {}) {
     const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
     // `met` and `listShows` are what the shell tells of an address it has no page for and of a list that shows no card.
-    const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn', 'guessed', 'ended', 'met', 'listShows'], { countsVisits, countsViews })
+    const methods = ['visit', 'page', 'drawn', 'guessed', 'ended', 'met', 'listShows']
+    const count = jasmine.createSpyObj('CountService', methods, { countsVisits, countsViews })
     const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
     Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({

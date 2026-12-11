@@ -547,3 +547,88 @@ describe('CountDirective, with the service and a member', () => {
     fixture.destroy()
   })
 })
+
+// The links of the footer and the links to a source say which link it was by a fixed word that is
+// written beside the name in the template (count-families.ts, `FOOTER_LINKS` and `SOURCE_KINDS`).
+// A link that is added later without such a word, or with a word the code does not have, is still
+// counted: by the fixed name alone, and never by a word of its own.
+describe('CountDirective, with the service and a link that has no word of the code', () => {
+  @Component({
+    standalone: false,
+    template: `
+      <a id="plain" appCount="link-footer" href="https://example.org/${WORD}">a link that was added without a word</a>
+      <a id="worded" appCount="link-footer" countOf="${WORD}" href="https://example.org/">a link with a word the code does not have</a>
+      <a id="titled" appCount="link-footer" countOf="Jost" href="https://example.org/">a word written as the page shows it</a>
+      <a id="author" appCount="link-footer" countOf="author" href="https://example.org/">a link with its word</a>
+      <a id="source" appCount="link-source" href="https://example.org/${WORD}">a source that was added without a word</a>
+      <a id="other" appCount="link-source" countOf="author" href="https://example.org/">a source with the word of another family</a>
+      <a id="scan" appCount="link-source" countOf="scan" href="https://example.org/">a source with its word</a>
+    `,
+  })
+  class LinksComponent {}
+
+  /** The service with a stand-in browser that writes down the names it sends, and the links, kept from being followed. */
+  function links() {
+    const sent: string[] = []
+    const later: (() => void)[] = []
+    const window = {
+      location: { hostname: LIVE_HOST, origin: `https://${LIVE_HOST}` },
+      document: { referrer: '', visibilityState: 'visible', addEventListener: () => {}, removeEventListener: () => {} },
+      navigator: { webdriver: false },
+      performance: { now: () => 1000 + sent.length * 2000 },
+      setTimeout: (run: () => void) => later.push(run),
+      fetch: (url: string) => {
+        sent.push(new URL(url).searchParams.get('p'))
+        return Promise.resolve(new Response(null))
+      },
+    } as unknown as Window
+    Object.defineProperty(window, 'parent', { value: window })
+    TestBed.configureTestingModule({
+      imports: [CountDirective],
+      declarations: [LinksComponent],
+      providers: [
+        { provide: COUNT_WINDOW, useValue: window },
+        { provide: COUNT_ADDRESSES, useValue: { visits: 'https://visits.count.invalid/count', views: '' } },
+      ],
+    })
+    const fixture = TestBed.createComponent(LinksComponent)
+    fixture.detectChanges()
+    const page = fixture.nativeElement as HTMLElement
+    page.addEventListener('click', event => event.preventDefault())
+    TestBed.inject(CountService).visit('list')
+    const press = (id: string) => page.querySelector<HTMLElement>(id).click()
+    const rest = () => {
+      while (later.length)
+        later.shift()()
+    }
+    return { sent, press, rest, fixture }
+  }
+
+  it('sends the fixed name alone for a link without a word, and for a word the code does not have', () => {
+    const { sent, press, rest, fixture } = links()
+
+    for (const id of ['#plain', '#worded', '#titled', '#plain'])
+      press(id)
+    rest()
+    expect(sent).toEqual(['/', 'link-footer'])
+
+    for (const id of ['#source', '#other'])
+      press(id)
+    rest()
+    expect(sent).toEqual(['/', 'link-footer', 'link-source'])
+    // No word of the link, of its address or of what was written beside the name is in what was sent.
+    expect(sent.join(' ')).not.toContain(WORD)
+    fixture.destroy()
+  })
+
+  it('sends which link it was after the fixed name where the link has a word of the code, once, also after links without one', () => {
+    const { sent, press, rest, fixture } = links()
+
+    for (const id of ['#plain', '#author', '#worded', '#author', '#source', '#scan', '#scan'])
+      press(id)
+    rest()
+
+    expect(sent).toEqual(['/', 'link-footer', 'link-source', 'link-footer-author', 'link-source-scan'])
+    fixture.destroy()
+  })
+})

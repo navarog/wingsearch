@@ -151,7 +151,9 @@ describe('what the count is told of the part about the bird beyond a press', () 
   })
 
   it('says which maps a bird\'s page has from the two answers the page draws the part with', () => {
-    const withMap = { part: '<main><section class="part sx-part sx-range" id="range"><div class="sx-map"><svg></svg></div></section></main>' }
+    const withMap = {
+      part: '<main><section class="part sx-part sx-range" id="range"><div class="sx-map"><svg></svg></div></section></main>',
+    }
     const without = { part: '<main><section class="part sx-part sx-range" id="range"><p>Nowhere.</p></section></main>' }
 
     expect(mapsOf(withMap, { piece: '<div class="seen"></div>' })).toBe('both')
