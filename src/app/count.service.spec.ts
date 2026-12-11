@@ -1047,7 +1047,10 @@ describe('where the counts go', () => {
   })
 })
 
-describe('what the pages say about the count', () => {
+// The sentences about the count, and how they are put together by what a build counts. No page
+// draws them at present: the footer has one short line, and the part of the README that line leads
+// to says each of them word for word (test/count.test.mjs holds it to that).
+describe('the sentences about the count', () => {
   const said = (countsVisits: boolean, countsViews: boolean, translate = (text: string) => `<${text}>`) =>
     countLines({ countsVisits, countsViews } as CountService, translate)
   const texts = (countsVisits: boolean, countsViews: boolean, translate?: (text: string) => string) =>
@@ -1092,10 +1095,12 @@ describe('what the pages say about the count', () => {
 
   it('holds the sentences whole', () => {
     expect(COUNT_WORDS).toEqual({
-      heading: 'May Google Analytics count your visit too?',
+      heading: 'May Google Analytics count your visit?',
       visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
       views: 'It also counts the kind of page you open.',
       puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
+      footer: 'Visits are counted with GoatCounter, no cookies.',
+      more: 'What is counted',
     })
   })
 

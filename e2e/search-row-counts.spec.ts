@@ -125,7 +125,10 @@ test.describe('for a visitor who has answered the cookie question', () => {
     await start(page)
     const counts = header(page).locator('.stats-entry')
     await expect(counts).toHaveCount(6)
-    const states = () => counts.evaluateAll(els => els.map(el => el.className.replace('stats-entry', '').trim()))
+    // A count's state is in its classes. A count is a button, and the one that was pressed has the
+    // focus, which the CDK marks with classes of its own: those say nothing of the count's state.
+    const states = () => counts.evaluateAll(els => els.map(el =>
+      Array.from(el.classList).filter(name => name !== 'stats-entry' && !/^cdk-(\w+-)?focused$/.test(name)).join(' ')))
     const before = await states()
     for (let i = 0; i < 6; i++) {
       const box = await counts.nth(i).boundingBox()

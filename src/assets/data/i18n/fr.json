@@ -6264,9 +6264,6 @@
     "\u00d7": {
       "Translated": null
     },
-    "May Google Analytics count your visit too?": {
-      "Translated": "Google Analytics peut-il aussi compter votre visite ?"
-    },
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "Chaque visite est compt\u00e9e sans cookies par GoatCounter : le site d'o\u00f9 vous venez et votre pays."
     },
@@ -7103,6 +7100,15 @@
     },
     "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
+    },
+    "May Google Analytics count your visit?": {
+      "Translated": "Google Analytics peut-il compter votre visite ?"
+    },
+    "Visits are counted with GoatCounter, no cookies.": {
+      "Translated": "Les visites sont compt\u00e9es avec GoatCounter, sans cookies."
+    },
+    "What is counted": {
+      "Translated": "Ce qui est compt\u00e9"
     },
     "All texts in this language as a spreadsheet": {
       "Translated": null
