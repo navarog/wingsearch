@@ -8152,10 +8152,11 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   where a pack that only a local build has says the list's name alone;
   of the language picker that something typed into its field found a language (`language-searched`, and never what was typed),
   the way to the dialog about helping with a language (`language-help`) with the two links in it,
-  and a pick,
+  and a language that the visitor picks,
+  in the picker or by a button of a first visit's line,
   by which language it was (`language-picked-de`);
   a button of a first visit's line about its language (`first-visit-way`),
-  by which of the three buttons it was and never by the language;
+  by which of the three buttons it was;
   the mark "About this translation" on a card's texts that are not printed,
   "Show the English text",
   "English original" under a ruling that is shown in translation,
@@ -8338,12 +8339,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   one a visitor has chosen,
   or the browser's when the list is seen in a page view that held it back (below).
   The family's members are the codes of `i18n/languages.json`, which is the list the language picker shows.
-  **A pick in the picker has a name of its own beside it** (`language-picked`, and after it `language-picked-<code>`):
-  it says that a visitor picked that language,
-  where `language-shown-<code>` says that a page was shown in it,
-  whoever chose.
-  A button of a first visit's line about its language is counted by which button it was (`first-visit-way-english`, `-kept`, `-taken`) and never by the language:
-  what is told of such a choice by its language is the language the site is then shown in.
+  **A language that the visitor picks has a name of its own beside it** (`language-picked`, and after it `language-picked-<code>`):
+  a row of the picker,
+  or a button of a first visit's line about its language,
+  which reaches the form by the same road.
+  It says that a visitor picked that language, where `language-shown-<code>` says that a page was shown in it, whoever chose.
+  A button of a first visit's line also says which button it was, by a fixed word (`first-visit-way-english`, `-kept`, `-taken`).
   That the picker was opened is `language-opened`, by its button.
   Where a visit starts in another language than English nothing is told until that language's file is there, so English is not counted for the moment before it.
   A language whose file cannot be fetched is not told, and neither is the English the page then stays in.
@@ -8428,8 +8429,15 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   an error the app catches itself (the puzzle's code that did not arrive, a share that failed);
   a picture or a font that does not arrive,
   of which no handler is told;
-  and an error before the app has started,
-  when nothing listens yet.
+  an error before the app has started,
+  when nothing listens yet;
+  and a promise of zone.js's own that is refused outside Angular's zone with nobody waiting.
+  `Promise` is zone.js's on this site.
+  Inside Angular's zone such a refusal reaches Angular's handler of errors and is counted.
+  Outside it zone.js writes the refusal to the console and then fails to tell the window's listeners:
+  it makes the event without its promise,
+  which the browser refuses (read in zone.js 0.15 and measured on the built site, 11 Dec 2026).
+  A promise of the browser's own that is refused with nobody waiting is the window's `unhandledrejection`, and is counted.
   **A file of the site's data that does not arrive is counted by its kind, `error-file-<kind>`, once for a kind and a page load.**
   A hearer of the app's own requests (`countMissingFiles` in `count-errors.ts`, an interceptor of `HttpClient`) is told every request that ends in an error:
   no connection,
@@ -8463,7 +8471,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   So the two counts together say how many visitors came with a browser that asks first for a shipped language of the site other than English and had made no choice,
   and each says how far that language is.
   They do not say which language.
-  A page that is `-shown` also says `language-shown-<code>`, as every page load does, and nothing says the language that was offered.
+  A page that is `-shown` also says `language-shown-<code>`,
+  as every page load does,
+  and nothing says the language that was offered until its button is pressed,
+  which is a pick like any other (`language-picked-<code>`).
   They say nothing of a browser whose language the site only lists or does not have: such a visit draws no line.
   **No language has shipped but English today, so no page draws a line and neither name is sent.**
   **`visit-installed`** is sent with the visit where the page is shown by the installed app:
@@ -8641,7 +8652,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `birdle-results-cleared` | "Yes, clear", which clears the results | The results sheet of Birdle | `src/app/daily/daily-stats.component.html` |
 | `birdle-to-list` | The link back to the list | Birdle | `src/app/daily/daily-page.component.html` |
 | `bird-display` | A display picked in the "Bird display" list | The filter panel | `src/app/search/search.component.html` |
-| `language-picked` | A language picked in the language picker | The language picker | `src/app/search/search.component.ts` |
+| `language-picked` | A language picked by the visitor: a row of the language picker, or a button of a first visit's line | The language picker, and under the search panel | `src/app/search/search.component.ts` |
 | `language-searched` | Something typed into the picker's field that finds a language | The language picker | `src/app/language-picker/language-picker.component.ts` |
 | `language-help` | The way to the dialog about helping with a language | The foot of the language picker | `src/app/language-picker/language-picker.component.html` |
 | `first-visit-way` | A button of a first visit's line about its language, which no page of the site as it is draws | Under the search panel | `src/app/first-visit/first-visit.component.html` |

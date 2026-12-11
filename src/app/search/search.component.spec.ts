@@ -349,19 +349,19 @@ describe('SearchComponent', () => {
       expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de'])
     })
 
-    // The count without cookies is told a pick in the picker, by the site's code for the language. A button of
-    // a first visit's line reaches the form by the same road, and is told by the line itself: never by the language.
-    it('picked in the picker is told to the count as a pick, by its code, and a choice by the first visit\'s line is not', () => {
+    // The count without cookies is told a language that the visitor picks, by the site's code for it: a row of the
+    // picker and a button of a first visit's line reach the form by one road, and each is a pick.
+    it('picked by the visitor is told to the count as a pick, by its code, at every pick', () => {
       cookieJar = { consent: 'denied' }
       open()
       const used = spyOn(TestBed.inject(CountService), 'used')
 
       component.languageChange('de')
-      expect(used).not.toHaveBeenCalled()
+      component.languageChange('en')
+      // "Keep German", and a pick of the language in use, are picks that show nothing new.
+      component.languageChange('en')
 
-      component.languagePicked('fr')
-      expect(used.calls.allArgs()).toEqual([['language-picked', 'fr']])
-      expect(component.language).toBe('fr')
+      expect(used.calls.allArgs()).toEqual([['language-picked', 'de'], ['language-picked', 'en'], ['language-picked', 'en']])
     })
 
     // English used to be stored as no cookie. Since the site can follow the browser's language,

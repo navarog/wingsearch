@@ -92,8 +92,7 @@ const noLetters = (told: Counted) => told.context.addInitScript(() => addEventLi
  */
 const asInstalled = (told: Counted) => told.context.addInitScript(() => {
   const ask = window.matchMedia.bind(window)
-  window.matchMedia = (query: string) => query !== '(display-mode: standalone)' ? ask(query)
-    : Object.assign(ask('all'), { media: query }) as MediaQueryList
+  window.matchMedia = (query: string) => ask(query === '(display-mode: standalone)' ? 'all' : query)
 })
 
 /** The links of the footer, each by the word the code has for it and by its address, in the order of the page. */
@@ -205,10 +204,13 @@ for (const [consent, who] of WHO) {
       // The three displays, each picked from the list: the list's name once, and each display by the word the code has for it.
       const list = page.locator('.assetPack-select mat-select')
       for (const name of ['Silhouettes', 'Robbie\'s birds', 'Historical plates']) {
+        // (The list of the pick before is gone before the field is pressed again: a press while it closes opens nothing.)
+        await expect(page.getByRole('option')).toHaveCount(0)
         await list.click()
         const option = page.getByRole('option', { name, exact: true })
-        await expect(option).toHaveCount(1)
+        await expect(option).toBeVisible()
         await option.click()
+        await expect(page.getByRole('option')).toHaveCount(0)
         if (name !== 'Robbie\'s birds') continue
         // The note of Robbie's birds: the link to the one who drew them is a source of fan art.
         const note = sheet(page).filter({ has: page.locator('app-asset-pack-dialog') })
@@ -303,6 +305,8 @@ for (const [consent, who] of WHO) {
       await expect(species).toHaveCount(3)
       for (const link of [0, 1, 2]) await species.nth(link).click()
       // Five kinds of source: a ruling's, the plate's scan, the scan's licence, the credit of a picture of fan art, and a source of the part.
+      // (On a phone the rulings a card shares with others are under a fold, which is a control with a name of its own.)
+      const fold = isMobile ? ['related-rulings-fold'] : []
       if (isMobile) await sheet(page).locator('details.related > summary').click()
       await sheet(page).locator('.rulings .ruling').first().locator('.marks > a[target="_blank"]').click()
       await credit.locator('.source a').click()
@@ -314,7 +318,7 @@ for (const [consent, who] of WHO) {
       await expect(part.locator('app-correct-page a')).toHaveCount(1)
       await part.locator('app-correct-page a').click()
 
-      await expect.poll(() => pressed(told), soon).toEqual(['plate-credits', 'link-species', 'link-source', 'bird-page-form'])
+      await expect.poll(() => pressed(told), soon).toEqual(['plate-credits', 'link-species', ...fold, 'link-source', 'bird-page-form'])
       const kinds = [
         ...membersOf('link-species'), ...['ruling', 'scan', 'licence', 'fan-art', 'bird-part'].map(kind => member('link-source', kind)),
         member('bird-page-form', 'correct'),
@@ -473,21 +477,32 @@ for (const [consent, who] of WHO) {
       await loaded(told, './')
       await page.evaluate(word => { setTimeout(() => { throw new Error(`${word} thrown`) }) }, WORD)
       await expect.poll(() => met(told), soon).toEqual(['error-app'])
-      await page.evaluate(word => { void Promise.reject(new Error(`${word} refused`)) }, WORD)
+      await page.evaluate(word => { void (async () => { throw new Error(`${word} refused`) })() }, WORD)
       await page.evaluate(word => { setTimeout(() => { throw new TypeError(`${word} again`) }) }, WORD)
       await page.waitForTimeout(2000)
       expect(met(told), 'once for a page load, whatever the error').toEqual(['error-app'])
-      // (Playwright writes down what was thrown, and not a promise that was refused.)
-      expect(told.errors, 'the errors this test threw').toEqual([`${WORD} thrown`, `${WORD} again`])
-      // A promise that is refused with a text, on a page of its own: the same name.
+      expect(told.errors, 'the errors this test threw').toEqual([`${WORD} thrown`, `${WORD} refused`, `${WORD} again`])
+      // A promise of the browser's own that is refused with nobody waiting, on a page of its own: the same name.
+      // (The promise of an `async` function that the page is handed as it is written is the browser's own.)
       await loaded(told, './')
-      await page.evaluate(word => { void Promise.reject(`${word} a text that was refused`) }, WORD)
+      await page.evaluate(word => { void (async () => { throw new Error(`${word} refused alone`) })() }, WORD)
       await expect.poll(() => met(told), soon).toEqual(['error-app'])
+      expect(told.errors).toEqual([`${WORD} thrown`, `${WORD} refused`, `${WORD} again`, `${WORD} refused alone`])
       told.errors.length = 0
+      // Known, and held to what it is: a promise of zone.js's making that is refused outside Angular's zone is counted
+      // by nothing. `Promise` is zone.js's on this site; such a refusal is written to the console by zone.js, which then
+      // fails to tell the window's listeners (it makes the event without its promise, which the browser refuses). Inside
+      // Angular's zone the same refusal reaches Angular's handler of errors, which the specs hold.
+      await loaded(told, './')
+      await page.evaluate(word => { void Promise.reject(new Error(`${word} refused outside`)) }, WORD)
+      await page.waitForTimeout(1500)
+      expect(met(told), 'a refusal that zone.js keeps from every listener').toEqual([])
+      expect(told.consoleErrors.join(' '), 'zone.js writes it to the console').toContain(`${WORD} refused outside`)
+      told.consoleErrors.length = 0
 
       expect(told.controls()).toEqual([])
       for (const count of told.counts)
-        expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(new RegExp(`${WORD}|thrown|refused|again|Error|i18n|json|tr\\b`))
+        expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(new RegExp(`${WORD}|thrown|refused|again|alone|outside|Error|i18n|json|tr\\b`))
       await over(told)
     })
 
@@ -640,7 +655,7 @@ test.describe('a first visit\'s line about its language', () => {
   }
 
   test('each button of a first visit\'s line says that a button of the line was pressed, and after it which; the line itself says by which '
-    + 'of its two kinds it is drawn, and never the language', async ({ browser, baseURL }) => {
++ 'of its two kinds it is drawn, and never by the language', async ({ browser, baseURL }) => {
     // The browser's language is shown by itself: the line says so and has two ways.
     const { told, load } = await arrives(browser, baseURL, ['de-DE', 'de', 'en'])
     const { page } = told
@@ -650,13 +665,16 @@ test.describe('a first visit\'s line about its language', () => {
     await expect.poll(() => met(told), soon).toEqual(['first-visit-line-shown'])
     await line(page).getByRole('button', { name: 'English', exact: true }).click()
     await expect(line(page)).toHaveCount(0)
-    await expect.poll(() => [...pressed(told), ...which(told)], soon).toEqual(['first-visit-way', 'first-visit-way-english'])
+    // A button of the line is a pick of a language too, and is told as every pick is: by the site's code for the language.
+    await expect.poll(() => [...pressed(told), ...which(told)], soon)
+      .toEqual(['first-visit-way', 'language-picked', 'first-visit-way-english', 'language-picked-en'])
     // Nothing is kept for a visitor who has not answered: the plain address shows the line again.
     await load()
     await expect.poll(() => met(told), soon).toEqual(['first-visit-line-shown'])
     await line(page).getByRole('button', { name: 'Keep German', exact: true }).click()
     await expect(line(page)).toHaveCount(0)
-    await expect.poll(() => [...pressed(told), ...which(told)], soon).toEqual(['first-visit-way', 'first-visit-way-kept'])
+    await expect.poll(() => [...pressed(told), ...which(told)], soon)
+      .toEqual(['first-visit-way', 'language-picked', 'first-visit-way-kept', 'language-picked-de'])
     await page.waitForTimeout(1500)
     expect(met(told), 'the line, once').toEqual(['first-visit-line-shown'])
     await expectOnlyNames(told)
@@ -670,7 +688,9 @@ test.describe('a first visit\'s line about its language', () => {
     await expect.poll(() => met(offered.told), soon).toEqual(['first-visit-line-offered'])
     await line(offered.told.page).getByRole('button').click()
     await expect(line(offered.told.page)).toHaveCount(0)
-    await expect.poll(() => [...pressed(offered.told), ...which(offered.told)], soon).toEqual(['first-visit-way', 'first-visit-way-taken'])
+    // (Finnish is a language of this test's list alone: the pick is told by its code, which the tests' own list of names does not have.)
+    await expect.poll(() => [...pressed(offered.told), ...which(offered.told)], soon).toEqual(['first-visit-way', 'language-picked', 'first-visit-way-taken'])
+    await expect.poll(() => sinceLoad(offered.told), soon).toContain('language-picked-fi')
     await offered.told.page.waitForTimeout(1500)
     expect(met(offered.told)).toEqual(['first-visit-line-offered'])
 
@@ -736,13 +756,16 @@ test('a card\'s texts that are not printed and a ruling shown in translation: th
   await page.keyboard.press('Escape')
   // "English original" under the ruling that is shown in translation.
   const original = sheet(page).locator('app-ruling-original button.toggle')
-  if (await sheet(page).locator('details.related').count()) await sheet(page).locator('details.related > summary').click()
+  // (On a phone the ruling is under the fold of the related rulings, which is a control with a name of its own.)
+  const folded = await sheet(page).locator('details.related').count() > 0
+  if (folded) await sheet(page).locator('details.related > summary').click()
   await expect(original).toHaveCount(1)
   await original.click()
 
-  await expect.poll(() => pressed(told), soon).toEqual(MORE_CONTROLS.translated)
+  const names = MORE_CONTROLS.translated.flatMap(name => folded && name === 'ruling-original' ? ['related-rulings-fold', name] : [name])
+  await expect.poll(() => pressed(told), soon).toEqual(names)
   await page.waitForTimeout(1500)
-  expect(pressed(told)).toEqual(MORE_CONTROLS.translated)
+  expect(pressed(told)).toEqual(names)
   expect(which(told)).toEqual([])
   // The form was asked for once, by the page's own way of opening a tab, and nothing of its address is in any request to the counter.
   const asked = await tabs(page)

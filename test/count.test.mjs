@@ -788,13 +788,12 @@ test('what a page met is told by a few calls, each with a name written out and a
     'src/app/fan-art/fan-art.component.ts: this.card.id, \'view-fan-art\'',
   ])
   assert.deepEqual(calls('listShows'), ['src/app/count-list.ts: false', 'src/app/count-list.ts: true'])
-  // A pick in the language picker is told by the language, and a button of a first visit's line never is:
-  // the two reach the form by one road, and only the picker's goes through the function that tells the count.
+  // A language that the visitor picks is told by its code wherever it is picked: a row of the picker and a button
+  // of a first visit's line reach the form by one road, which tells the count.
   const form = read('src/app/search/search.component.html')
-  assert.match(form, /<app-language-picker [^>]*\(pick\)="languagePicked\(\$event\)"/)
+  assert.match(form, /<app-language-picker [^>]*\(pick\)="languageChange\(\$event\)"/)
   assert.match(form, /<app-first-visit \(pick\)="languageChange\(\$event\)"/)
-  assert.match(read('src/app/search/search.component.ts'),
-    /languagePicked\(language: string\) \{\n\s+this\.count\.used\('language-picked', language\)\n\s+this\.languageChange\(language\)\n\s+\}/)
+  assert.match(read('src/app/search/search.component.ts'), /languageChange\(language: string\) \{\n[\s\S]*?\n {4}this\.count\.used\('language-picked', language\)\n/)
   // Every fixed name of the list is told by one of them or by the service itself, which knows a
   // card's plate from the pack's list in the bundle, hears the window and asks how the page is shown.
   const told = new Set([...calls('met'), ...calls('holds')].flatMap(call => [...call.matchAll(/'([a-z-]+)'/g)].map(([, name]) => name)))
