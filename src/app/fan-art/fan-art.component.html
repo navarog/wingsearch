@@ -29,17 +29,17 @@
                 <!-- A player's picture. The name is its sender's text and is shown as text; the link
                      is in an `href` and nowhere else. -->
                 <span class="by" [appEnglish]="english(playerWords)">{{player[0]}}@if (picture.link) {<a [href]="picture.link" target="_blank"
-                  rel="noopener noreferrer nofollow ugc" appCount="link-source">{{picture.record.name}}<mat-icon svgIcon="externalLink"
+                  rel="noopener noreferrer nofollow ugc" appCount="link-source" countOf="fan-art">{{picture.record.name}}<mat-icon svgIcon="externalLink"
                     aria-hidden="true"></mat-icon></a>} @else {<span class="name">{{picture.record.name}}</span>}{{player[1]}}</span>
                 <!-- Under a licence the credit names it, with a link to its text. A picture that is
                      shown by its artist's permission has no licence: no name of one is printed, and
                      the credit says whose the picture is. -->
                 <span class="terms" [appEnglish]="termsEnglish(picture)">@if (picture.licence) {<a [href]="picture.licence.href" target="_blank"
-                  rel="noopener noreferrer license" appCount="link-source">{{picture.licence.name}}<mat-icon svgIcon="externalLink"
+                  rel="noopener noreferrer license" appCount="link-source" countOf="licence">{{picture.licence.name}}<mat-icon svgIcon="externalLink"
                     aria-hidden="true"></mat-icon></a>} @else {<span class="permission">{{permission}}</span>}
                   · {{words('adapted to fit the card')}}</span>
               } @else {
-                <span class="by" [appEnglish]="english(robbieWords)">{{robbie[0]}}<a [href]="helper.href" target="_blank" rel="noopener noreferrer" appCount="link-source"
+                <span class="by" [appEnglish]="english(robbieWords)">{{robbie[0]}}<a [href]="helper.href" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="fan-art"
                   >{{helper.name}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{robbie[1]}}</span>
               }
             </figcaption>

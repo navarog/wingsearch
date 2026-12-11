@@ -13,6 +13,7 @@ import ExtraAssets from '../../assets/data/extra-assets.json'
 import { AnalyticsService } from '../analytics.service'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
+import { ShareWay } from '../count-families'
 import { CountService } from '../count.service'
 import { AppState, BirdCard, englishOnly } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
@@ -328,6 +329,9 @@ export class DailyPageComponent {
   showCard(id: number, fromReveal = false) {
     if (this.card || !this.shown(id))
       return
+    // The count is told that a card was opened over the puzzle, by one fixed name: never which
+    // card, which would say a guessed bird or the day's.
+    this.cookieless.used('birdle-card')
     this.location.go(this.location.path(true), '', { [CARD_MARK]: id, ...(fromReveal ? { [FROM_REVEAL]: true } : {}) })
     this.followEntry()
   }
@@ -750,10 +754,13 @@ export class DailyPageComponent {
     const navigator = this.document.defaultView.navigator
     this.shareFallback.set('')
     let note = ''
+    // How the result went out, for the count: one of three words, and nothing of the result.
+    let way: ShareWay = 'failed'
     try {
       if (typeof navigator.share === 'function' && (!navigator.canShare || navigator.canShare({ text }))) {
         await navigator.share({ text })
         note = WORDS.sharedDone
+        way = 'sheet'
       }
     } catch (error) {
       // The visitor closed the share sheet: nothing was shared and nothing needs saying.
@@ -764,13 +771,16 @@ export class DailyPageComponent {
       try {
         await navigator.clipboard.writeText(text)
         note = WORDS.copied
+        way = 'copied'
       } catch {
+        this.cookieless.used('birdle-share', way)
         this.shareSays(WORDS.shareFailed)
         this.shareFallback.set(text)
         return
       }
     }
     this.shareSays(note)
+    this.cookieless.used('birdle-share', way)
     if (this.counted())
       this.count(SENT.share, 'puzzle_share')
   }

@@ -1,9 +1,9 @@
 import { DOCUMENT } from '@angular/common'
 import { Injectable, InjectionToken, inject } from '@angular/core'
-import { Family, Members, SHOWN_IN, cardOf, isFamily, memberName } from './count-families'
+import { Family, Members, MetFamily, SHOWN_IN, cardNumber, cardOf, isFamily, memberName } from './count-families'
 import { GUESS_LIMIT } from './daily/daily-limit'
 import { DAILY_NAME, isDailyUrl } from './daily/daily-route'
-import { isRulingsUrl } from './store/router'
+import { RULINGS_PATH, isRulingsUrl } from './store/router'
 
 /** The published site's host. Under any other name (a local build, a preview, a copy somebody else publishes) nothing is sent. */
 export const LIVE_HOST = 'navarog.github.io'
@@ -26,6 +26,19 @@ export const pageKind = (url: string): PageKind =>
     : isRulingsUrl(url) ? 'rulings'
       : /^\/card\/[^/?#]+(?:[?#]|$)/.test(url || '') ? 'card'
         : 'list'
+
+/**
+ * Whether an address of the app, as the router writes it, names a page the app has: the list's
+ * own address, a card the card data has, Birdle, and the address of the rules question page,
+ * which shows the list while the site has no such page. At any other address the app shows the
+ * list too (an address nobody ever had, a card's number that no card has): that is what
+ * `address-unknown` counts, by that name alone. The answer is yes or no whatever the address holds.
+ */
+export const knownAddress = (url: string): boolean => {
+  const path = (url || '').replace(/[?#].*$/s, '')
+  return path === '' || path === '/' || isDailyUrl(path) || path === `/${RULINGS_PATH}`
+    || (pageKind(path) === 'card' && !!cardOf(cardNumber(path)))
+}
 
 /**
  * Where the counts go. Both are lines of `src/index.html`, and nowhere else:
@@ -136,6 +149,33 @@ export const CONTROL_NAMES = [
   'birdle-sheet',
   'birdle-hint',
   'birdle-share',
+  'birdle-card',
+  'birdle-results-cleared',
+  'birdle-to-list',
+  // The display of the birds, and the language: the picker's rows, its field and its help, and a first visit's line.
+  'bird-display',
+  'language-picked',
+  'language-searched',
+  'language-help',
+  'first-visit-way',
+  // The cookie question's two answers, and the footer's way back to the question.
+  'consent-accepted',
+  'consent-declined',
+  'cookie-settings',
+  // The rules question page.
+  'rulings-asked',
+  'rulings-example',
+  // A card's texts that are not the printed ones, and a ruling that is shown in translation.
+  'translation-note',
+  'translation-english',
+  'ruling-original',
+  'correction-link',
+  // The list of plate credits, the forms for a bird's page, and the other links that leave the site.
+  'plate-credits',
+  'bird-page-form',
+  'link-footer',
+  'link-translations',
+  'link-mail',
 ] as const
 export type ControlName = typeof CONTROL_NAMES[number]
 const CONTROLS: ReadonlySet<string> = new Set(CONTROL_NAMES)
@@ -160,12 +200,39 @@ export const VIEW_NAMES = [
 export type ViewName = typeof VIEW_NAMES[number]
 
 /**
- * The four lists a request can wait in for its turn (`inTurn`), in the order they are sent from:
+ * What a page met without a press, each by a fixed name: a list that shows no card, an address
+ * the app has no page for, an error the app did not catch, the site installed as an app and a
+ * visit from the installed app. And of the page of a bird or a hummingbird: that it has a
+ * historical plate or has none, and that its "Fan art" part holds a picture.
+ *
+ * Three families stand beside them, whose members are sent without a fixed name before them
+ * (count-families.ts, `MET`): the kind of a first visit's line, the maps a bird's page has, and
+ * the kind of a file that did not arrive.
+ *
+ * None of them takes the place of anything in the turns: they wait behind everything that says
+ * a visit, a control, a screen, which one it was or the language (`Turn.Met`).
+ */
+export const STATE_NAMES = [
+  'list-empty',
+  'address-unknown',
+  'error-app',
+  'app-installed',
+  'visit-installed',
+  'view-plate',
+  'view-no-plate',
+  'view-fan-art',
+] as const
+export type StateName = typeof STATE_NAMES[number]
+const STATES: ReadonlySet<string> = new Set(STATE_NAMES)
+
+/**
+ * The five lists a request can wait in for its turn (`inTurn`), in the order they are sent from:
  * what the count was told before a name said which screen or which one (the visit, Birdle's line,
  * a game's names, a control's name, a view by kind), then a screen's fixed name, then which one
- * it was (a card's own name, the food of the row of foods), then the language.
+ * it was (a card's own name, the food of the row of foods), then the language, and last what a
+ * page met without a press (`STATE_NAMES` and the three families beside them).
  */
-enum Turn { Pressed, Drawn, Which, Shown }
+enum Turn { Pressed, Drawn, Which, Shown, Met }
 
 /**
  * Counts visits without cookies, for every visitor, whatever they answered about Google Analytics.
@@ -243,6 +310,12 @@ export class CountService {
    */
   private fromPuzzle = this.cameFromPuzzle()
   private words: string | null = null
+  /** What was met while the page had not been seen: told when it is. */
+  private kept = new Set<string>()
+  /** The list shows no card, as the list's own watcher last said (count-list.ts). */
+  private bare = false
+  /** What the page of a card holds, as the parts of that page said it: told while the router is at that card. */
+  private held: { card: number, names: Set<string> } | null = null
 
   /**
    * When the last requests left, the ones that wait for their turn, and the timer that will send
@@ -250,7 +323,7 @@ export class CountService {
    * when the lists before it are empty.
    */
   private left: number[] = []
-  private waiting: (() => void)[][] = [[], [], [], []]
+  private waiting: (() => void)[][] = [[], [], [], [], []]
   private timer: number | null = null
 
   /**
@@ -281,9 +354,21 @@ export class CountService {
       this.view(this.shown)
       this.tellDrawn()
       this.tellWords()
+      if (this.installed())
+        this.once('visit-installed', Turn.Met)
+      for (const name of this.kept)
+        this.once(name, Turn.Met)
+      this.kept.clear()
     }
     document.addEventListener('visibilitychange', seen)
     seen()
+    // The site was installed as an app, and an error that nothing caught: the browser says both.
+    // Neither listener reads what it is handed.
+    const installed: StateName = 'app-installed'
+    const failed: StateName = 'error-app'
+    this.window.addEventListener('appinstalled', () => this.state(installed))
+    this.window.addEventListener('error', () => this.state(failed))
+    this.window.addEventListener('unhandledrejection', () => this.state(failed))
   }
 
   /**
@@ -404,6 +489,60 @@ export class CountService {
       this.tellWords()
   }
 
+  /**
+   * The page met something without a press: a state of the list `STATE_NAMES` (an error the app
+   * did not catch, an address the app has no page for), or a member of one of the three families
+   * beside it (a first visit's line by its kind, a file that did not arrive by its kind). Each
+   * name is sent once for a page load, behind everything else that waits for its turn. A string
+   * that is no such name, and a member its family does not have, send nothing. What is met
+   * before the page was seen is told when it is seen, and nothing is kept for it but the name.
+   *
+   * What is true of one card's page (a plate, a picture of fan art, the maps) is not told here
+   * but by `holds`, which knows the card: such a name is sent only where the card's own is.
+   */
+  met<Met extends 'address-unknown' | 'error-app' | MetFamily>(state: Met, member?: Met extends Family ? Members[Met] : never) {
+    this.state(isFamily(state) ? memberName(state, member) : STATES.has(state) ? state : undefined)
+  }
+
+  private state(name: string | undefined) {
+    if (!name)
+      return
+    if (this.seen)
+      this.once(name, Turn.Met)
+    else if (this.visits)
+      this.kept.add(name)
+  }
+
+  /**
+   * The list shows no card, or shows some again: what the list's own watcher says once the list
+   * has rested (count-list.ts). `list-empty` is sent while the list is what is drawn, once for a
+   * page load: an empty list behind a card's page or behind Birdle is counted when it is seen.
+   */
+  listShows(nothing: boolean) {
+    this.bare = nothing === true
+    if (this.seen)
+      this.tellStates()
+  }
+
+  /**
+   * What the page of a card holds, said by the part of the page that knows it: that its "Fan art"
+   * part holds a picture, or which maps the page has (a member of the family `view-bird-maps`).
+   * It is sent only while the router is at that card, and only where the card's own name is: not
+   * for a card that is open over Birdle, where the router is at Birdle, and not for a card that
+   * was reached from there. So no such name says anything of a guessed bird or of the day's.
+   * Once for a page load each, like every name.
+   */
+  holds<Held extends 'view-fan-art' | 'view-bird-maps'>(card: number, state: Held, member?: Held extends Family ? Members[Held] : never) {
+    const name = isFamily(state) ? memberName(state, member) : STATES.has(state) ? state : undefined
+    if (!name || !cardOf(card))
+      return
+    if (this.held?.card !== card)
+      this.held = { card, names: new Set() }
+    this.held.names.add(name)
+    if (this.seen)
+      this.tellStates()
+  }
+
   private tellDrawn() {
     if (!this.at)
       return
@@ -420,6 +559,41 @@ export class CountService {
       this.once('view-rulings', Turn.Drawn)
     } else if (kind !== 'birdle') {
       this.once('view-list', Turn.Drawn)
+    }
+    this.tellStates()
+  }
+
+  /**
+   * What is true of the screen the router is at, beyond its name: of the list, that it shows no
+   * card; of the page of a bird or a hummingbird, that it has a historical plate or none (by the
+   * pack's list in the bundle) and what its parts have said of it (`holds`). A card's are told
+   * only where the card's own name is told.
+   */
+  private tellStates() {
+    if (!this.at)
+      return
+    const { kind, card, own } = this.at
+    const named = kind === 'card' ? cardOf(card) : undefined
+    if (named && named.kind !== 'bonus' && own) {
+      this.once(named.plate ? 'view-plate' : 'view-no-plate', Turn.Met)
+      if (this.held?.card === card)
+        for (const name of this.held.names)
+          this.once(name, Turn.Met)
+    } else if (!named && (kind === 'list' || kind === 'card') && this.bare) {
+      this.once('list-empty', Turn.Met)
+    }
+  }
+
+  /**
+   * Whether the page is shown by the installed app: in a window of its own, as the site's
+   * manifest asks for it, which a browser says by a media query and iOS by a mark of its own.
+   */
+  private installed(): boolean {
+    const w = this.window as Window & { navigator: { standalone?: boolean } }
+    try {
+      return w.matchMedia('(display-mode: standalone)').matches || w.navigator.standalone === true
+    } catch {
+      return false
     }
   }
 
@@ -538,7 +712,7 @@ export class CountService {
    * four requests leave in any second and a tenth. A visitor who opens five cards in a second
    * would otherwise have the fifth view refused. Nothing is kept for this but the times in memory.
    *
-   * What waits, waits in one of four lists (`Turn`), sixteen in each at the most, and what finds
+   * What waits, waits in one of five lists (`Turn`), sixteen in each at the most, and what finds
    * no room in its list is dropped. A list is sent from only when the lists before it are empty,
    * and only the first in the task that brought the name: the others wait for the next task, so
    * that a control pressed in the same moment goes first. (The router can arrive at a card
@@ -552,6 +726,11 @@ export class CountService {
    * and for as many of the cards as the limit let through, the first sixteen that waited. A name
    * that found no room is not held to be sent: its card is counted the next time its page is
    * drawn, its button the next time it is pressed.
+   *
+   * The fifth is what a page met without a press (a plate on a bird's page, an empty list, a
+   * file that did not arrive): it is sent from when nothing else waits, so none of it takes a
+   * turn from a visit, a control, a screen, a card or the language, and each of those leaves
+   * when it left before there was a fifth list.
    *
    * With a views address the view of every card that is opened is a request of the first list,
    * as it was before a screen had a name. In such a hurry the views then take the turns: sixteen
