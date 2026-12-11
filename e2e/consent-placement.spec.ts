@@ -86,8 +86,9 @@ async function expectEveryControlReachable(page: Page) {
   expect(scrolled.checked, 'controls checked after scrolling to each').toBeGreaterThan(40)
   expect(scrolled.misses, 'controls a tap would miss once scrolled to the bottom of the screen').toEqual([])
 
-  // The question is still there to answer.
-  await expect(banner(page)).toHaveCount(1)
+  // The question is still in the form, to be answered: in sight beside the filters, and out of sight
+  // with the list where the filters stand in the list's place (the next test answers it there).
+  await expect(page.locator('app-search app-consent')).toHaveCount(1)
 }
 
 test('with the question unanswered, every control of the open filters takes its own taps', async ({ page }) => {

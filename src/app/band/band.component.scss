@@ -89,11 +89,13 @@
 // A door that the shell hands in is a part of its own with a link in it (the link to Birdle, the
 // link to the rules question page): its element takes a door's share of the row, and its link is
 // drawn as the band's own door is. `::ng-deep` because the link is in that part's template.
-// Its share is the share of the band's own door, so that every door is as wide as the next.
+// Its share is the share of the band's own door, so that every door is as wide as the next: a door
+// is never narrower than its own two side paddings, which is where its share begins, so the
+// element's begins there too.
 .doors ::ng-deep > app-daily-link,
 .doors ::ng-deep > app-ruling-finder-link {
     display: flex;
-    flex: 1 1 0;
+    flex: 1 1 20px;
     min-width: 0;
 }
 
