@@ -4075,6 +4075,14 @@ and a shape in a map is held to the map and not to the sheet,
 because a map is a drawing that cuts what reaches out of its box and its lands are the whole world's (the map itself is held to the sheet like every other box,
 and a drawing that cuts nothing has every shape held).
 Without that the lands of a map that had come near the screen were named as reaching past the sheet, on the pages that are short enough for it.
+In `count-usage.spec.ts` the test of the part's sections presses,
+in each section,
+the first small "i" that the page shows:
+the frame of a bird's two maps opens with the sightings,
+and the small "i" of the range map,
+which are the first of the Range section,
+are not drawn until the frame is turned.
+That test does not turn the frame, because a turn is told to the count; `count-controls.spec.ts` holds a turn, with a map of its own making.
 **A test that needs a page without a map answers the request for the list of sightings with an empty list**, for the loads it needs it for, and says so where it does.
 **A test that goes by the part's list to know how a page ends has to go by the list of sightings too.**
 
