@@ -2231,6 +2231,30 @@ with that sentence,
 and a test without the guard and one whose handler asked for something that is no address to failing as before,
 without it.
 `test/own-server.test.mjs` holds the server to keeping a connection that has had nothing to do for seven seconds, and the browser tests to no `route.fetch` outside the helper.
+**After a press, a browser test waits for what the press changes: it does not read the page once.**
+A press is not drawn inside its click:
+the click's handler runs,
+and the page draws what the press changed in its next pass,
+which Angular asks for through a timer and an animation frame at once and runs at whichever comes first.
+After a real press,
+a finger's or a mouse's,
+a pressed count of the search row had its class written inside a frame's callback in each of 480 presses that were measured for it on `master` at `589229a1e` (11 Dec 2026, on one busy machine),
+0.5 to 25 ms after the handler had returned and about 2 ms in the middle press;
+after a click that a script makes it was written inside a timer's callback in 179 of 240.
+A read that lands between the handler and the frame sees the address the press wrote and the classes from before it.
+`e2e/search-row-counts.spec.ts` read a pressed count's classes once, straight after the press, and was red that way on that commit in the workflow, at the sixth count.
+On the busy machine the test was red in none of 100 runs with the trace recorded,
+which is how the tests are run,
+and in 74 of 100 without the trace,
+which brings the read forward:
+in 67 at that read,
+and in 7 at the single reads that followed the presses which put a count back.
+No read came before the click itself, in 1,920 presses.
+So after `touchscreen.tap`,
+`mouse.click` or a locator's `click()`,
+wait with `expect.poll` or with an assertion on a locator,
+and read once only what is changed inside the click:
+by the browser (a `<details>` that opens) or by a listener that writes to the page itself.
 `e2e/count.spec.ts` shows the build under the published name,
 with the site's files answered from the local server and the counter by a stand-in (`e2e/count-stand-in.ts`),
 and holds the count:
