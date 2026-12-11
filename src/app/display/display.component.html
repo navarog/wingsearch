@@ -16,13 +16,13 @@
         @if (isBirdCard(card)) {
           <mat-card appAnalyticsEvent="Bird detail" [eventLabel]="card['Common name']" appCount="card-opened-bird"
             class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Common name']">
-            <app-bird-card [card]="card"></app-bird-card>
+            <app-bird-card [card]="card" [artWhenNear]="true"></app-bird-card>
           </mat-card>
         }
         @if (isHummingbirdCard(card)) {
           <mat-card appAnalyticsEvent="Hummingbird detail" [eventLabel]="card['Common name']" appCount="card-opened-hummingbird"
             class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Common name']">
-            <app-hummingbird-card [card]="card"></app-hummingbird-card>
+            <app-hummingbird-card [card]="card" [artWhenNear]="true"></app-hummingbird-card>
           </mat-card>
         }
         @if (isBonusCard(card)) {

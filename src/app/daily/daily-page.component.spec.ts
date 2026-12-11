@@ -15,7 +15,7 @@ import { CardPageData, cardPageDialog } from '../bird-card/card-page-dialog'
 import { IconizePipe } from '../iconize.pipe'
 import { BirdCard, isBirdCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
-import { DEFAULT_ASSET_PACK, PLATES, hasPlate } from '../store/asset-packs'
+import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, hasPlate } from '../store/asset-packs'
 import { birdCards } from '../store/card-data'
 import { TranslatePipe } from '../translate.pipe'
 import { NOWHERE_AFTER } from '../way-back.service'
@@ -290,9 +290,9 @@ describe('DailyPageComponent', () => {
     expect(card.querySelector('.scientific').textContent).toBe(bird['Scientific name'])
     expect(card.querySelector('.wingspan-value').textContent).toBe(`${bird.Wingspan}cm`)
     expect(card.querySelectorAll('.egg').length).toBe(bird['Egg limit'])
-    // The day's bird has a historical plate, and this visitor has not chosen the plates.
+    // The day's bird has a historical plate, which a visitor who chose nothing is shown.
     expect(hasPlate(bird.id)).toBe(true)
-    expect(paintedWith(card)).toBe(`url("assets/cards/birds/${bird.id}.webp")`)
+    expect(paintedWith(card)).toBe(`url("assets/cards/birds-plates/${bird.id}.webp")`)
     // The card is the one way to the bird's page: the reveal has no link, and so nothing with an address in it.
     expect(reveal.querySelector('a')).toBeNull()
     expect(reveal.querySelectorAll('button, [role=button]').length).toBe(3)
@@ -302,8 +302,8 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('.said').textContent).toContain(`Solved in 3! Today's bird: ${bird['Common name']}.`)
   })
 
-  // The plates are a display a visitor chooses, and the reveal's card shows what a card of the list shows.
-  it('reveals the bird as its plate to a visitor who chose the plates, and as a silhouette to one who chose none', () => {
+  // The plates are the display a visitor starts with, and the reveal's card shows what a card of the list shows.
+  it('reveals the bird as its plate to a visitor who chose nothing, and as a silhouette to one who chose the silhouettes', () => {
     const bird = answer()
     const [withPlate, withoutPlate] = [true, false].map(has => wrong(400).find(card => hasPlate(card.id) === has))
     const drawn = () => [
@@ -311,7 +311,8 @@ describe('DailyPageComponent', () => {
       ...[...element.querySelectorAll('app-daily-row img.thumb')].map(picture => picture.getAttribute('src')),
     ]
 
-    open({ display: PLATES })
+    expect(DEFAULT_ASSET_PACK).toBe(PLATES)
+    open()
     guess(withPlate, withoutPlate, bird)
     // The reveal, then the rows, newest first: a plate for each bird that has one.
     expect(drawn()).toEqual([
@@ -322,7 +323,7 @@ describe('DailyPageComponent', () => {
     ])
 
     localStorage.removeItem(STORAGE_KEY)
-    open()
+    open({ display: SILHOUETTES })
     guess(withPlate, withoutPlate, bird)
     expect(drawn()).toEqual([bird.id, bird.id, withoutPlate.id, withPlate.id].map(id => `assets/cards/birds/${id}.webp`))
   })

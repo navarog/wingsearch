@@ -328,7 +328,7 @@ for (const { kind, what, order: parts, expects, ...named } of EACH) {
       const under: Record<string, Awaited<ReturnType<typeof drawn>>> = {}
       for (const choice of ['silhouette', 'robbie', 'plates']) {
         await context.clearCookies()
-        await returning(context, baseURL, choice === 'silhouette' ? {} : { assetPack: choice })
+        await returning(context, baseURL, { assetPack: choice })
         await open(page, card)
         // The choice is in force: the card at the top is painted with the chosen pack's picture where the pack has one.
         expect(await cardArt(page), `the card's picture with ${choice} chosen`).toBe(art[choice])
@@ -367,14 +367,16 @@ test('the part stays as it is when the choice is changed in the "Bird display" l
   }
   await page.goto('')
   const before = await visit()
-  expect(before.art).toBe('assets/cards/birds/10.webp')
+  // Nothing is chosen yet: the card is painted with the bird's plate.
+  expect(before.art).toBe(paintedWith(REDSTART).plates)
+  expect(before.art).toBe('assets/cards/birds-plates/10.webp')
 
-  await searchBox(page).fill('images')
+  await searchBox(page).fill('')
   await openFilters(page)
   await page.locator('.assetPack-select mat-select').click()
   await expect(page.getByRole('option', { name: 'Robbie\'s birds', exact: true })).toHaveCount(1)
   await page.getByRole('option', { name: 'Robbie\'s birds', exact: true }).click()
-  const note = dialog(page).filter({ hasText: 'You just selected a hidden asset pack!' })
+  const note = dialog(page).filter({ hasText: 'This fan art is drawn by Robbie' })
   await expect(note.getByRole('button', { name: 'Close' })).toHaveCount(1)
   await note.getByRole('button', { name: 'Close' }).click()
   await expect(note).toHaveCount(0)
@@ -697,7 +699,7 @@ for (const width of [320, 390, 768, 1280, 1920]) {
     ]
     for (const [card, choice, parts] of cases) {
       await context.clearCookies()
-      await returning(context, baseURL, choice === 'silhouette' ? {} : { assetPack: choice })
+      await returning(context, baseURL, { assetPack: choice })
       await open(page, card)
       // The part about the bird itself is put in when its file has come, which can be after the page is shown.
       if (parts.includes(BIRD_SIDE)) await expect(sheet(page).locator('> app-bird-side')).toHaveCount(1)
@@ -750,12 +752,12 @@ const shifts = (page: Page) => page.evaluate(() => (window as unknown as { shift
 test('nothing on the page moves when the part\'s pictures arrive', async ({ page, context, baseURL }, testInfo) => {
   const card = PICK.withoutTheBird
   test.skip(!card, noneOf('withoutTheBird'))
-  await returning(context, baseURL)
+  await returning(context, baseURL, { assetPack: 'silhouette' })
   await page.addInitScript(watchThePage)
   await page.route(FILE, route => route.fulfill({ json: { pictures: { [card.id]: record(card) } } }))
   // Both pictures are held back until the test lets them go: Robbie's drawing, which is a file of
-  // the site, and the player's, which is made up. The silhouettes are chosen, so the card at the
-  // top is painted with neither.
+  // the site, and the player's, which is made up. The visitor chose the silhouettes, so the card
+  // at the top is painted with neither.
   let release: () => void
   const released = new Promise<void>(done => release = done)
   const asked: string[] = []
