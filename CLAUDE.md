@@ -5781,6 +5781,12 @@ On the English site nothing is different: the part's files are the same byte for
   and "The English texts were checked against their sources;
   the translation was checked against the English only,
   by machines."
+  **The second sentence is about the texts that can have a line and have none** (`rest` of the bird's file).
+  It is not there for what stays as the part has it by rule: the sources' own words, the figures, and the site's fixed words in a part, which are rows of the `Other` sheet.
+  No language has those rows translated,
+  so a part with a line for every text still shows its sections' names in English,
+  and the box does not say so:
+  those rows are for a translator to have before a language gets its first pages memory.
   Under them is a button that shows the English texts in place, and back.
   Nothing is asked for then: the English text is the part's own.
   Beside it is the button to the form for a better translation,

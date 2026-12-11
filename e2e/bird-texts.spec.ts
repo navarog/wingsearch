@@ -215,7 +215,8 @@ for (const { slug, id, name } of THREE) {
 // reader finds on the page (`pages.mjs --marked`); the made-up language has a line for every one of them
 // that can have a line; and the page has to show each of those in the language, and every other marked
 // text as the part has it. The readers read a part the same on every screen, so these run on the desktop
-// alone, some birds a test, each bird's page loaded once.
+// alone, some birds a test: the first bird's page is loaded, and the others follow inside the open page,
+// as a link in a page leads to them.
 const BIRDS_A_TEST = 14
 for (let from = 0; from < BIRDS.length; from += BIRDS_A_TEST) {
   const some = BIRDS.slice(from, from + BIRDS_A_TEST)
@@ -228,30 +229,33 @@ for (let from = 0; from < BIRDS.length; from += BIRDS_A_TEST) {
     const marked = markedTexts(slugs)
     await answered(context, baseURL)
     await reads(context, baseURL, built)
-    const wrong: string[] = []
+    const written = (text: Text) => `${text.mark} “${text.markup}”${text.lang ? ` in ${text.lang} ${text.dir}` : ''}`
     let translated = 0
     for (const { slug, id, name } of some) {
       const file: TextsFile = JSON.parse(built.files.get(slug))
-      const written = (text: Text) => `${text.mark} “${text.markup}”${text.lang ? ` in ${text.lang} ${text.dir}` : ''}`
       const expected = marked.get(slug).map(({ mark, en, line }): Text => {
         const has = line ? file.texts[mark]?.[en] : undefined
-        if (line !== !!has) wrong.push(`${name}: a line ${line ? 'can' : 'cannot'} be written for ${mark} “${en}”, and the bird’s file ${has ? 'has' : 'lacks'} it`)
+        expect(!!has, `${name}: a line ${line ? 'can' : 'cannot'} be written for ${mark} “${en}”`).toBe(line)
         return has ? { mark, markup: has.t, lang: IN_PLACE_OF, dir: 'ltr' } : { mark, markup: en, lang: null, dir: null }
       })
       translated += expected.filter(text => text.lang).length
-      await open(page, id)
-      // What the page shows against what the builder read, as two heaps of texts: the boxes stand elsewhere in a drawn page.
-      const left = new Map<string, number>()
-      for (const text of expected) left.set(written(text), (left.get(written(text)) ?? 0) + 1)
-      const shown = await texts(page)
-      for (const text of shown) {
-        if (left.get(written(text))) left.set(written(text), left.get(written(text)) - 1)
-        else wrong.push(`${name}: the page shows ${written(text)}, which the builder did not read so`)
+      if (slug === slugs[0]) await open(page, id)
+      else await goOn(page, id)
+      // What the page shows against what the builder read, as two heaps of texts: the boxes stand elsewhere in a
+      // drawn page. Asked until the two are alike, because the part of the bird before stands there for a moment.
+      const unlike = async () => {
+        const left = new Map<string, number>()
+        for (const text of expected) left.set(written(text), (left.get(written(text)) ?? 0) + 1)
+        const wrong: string[] = []
+        for (const text of await texts(page).catch((): Text[] => [])) {
+          if (left.get(written(text))) left.set(written(text), left.get(written(text)) - 1)
+          else wrong.push(`the page shows ${written(text)}, which the builder did not read so`)
+        }
+        for (const [text, times] of left) if (times) wrong.push(`the builder read ${text}${times > 1 ? `, ${times} times` : ''}, which the page does not show so`)
+        return wrong.slice(0, 8)
       }
-      for (const [text, times] of left) if (times) wrong.push(`${name}: the builder read ${text}${times > 1 ? `, ${times} times` : ''}, which the page does not show so`)
-      expect(shown.length, name).toBe(expected.length)
+      await expect.poll(unlike, { timeout: 10_000, message: `${name}: texts that the two readers do not read alike` }).toEqual([])
     }
-    expect(wrong.slice(0, 12), `${wrong.length} texts that the two readers do not read alike`).toEqual([])
     // Most of what a part says in words can have a line: the look above is of texts in the language.
     expect(translated).toBeGreaterThan(80 * some.length)
   })
