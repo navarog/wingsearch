@@ -253,6 +253,28 @@ test('a new list with an id that is no card\'s, or a name that is not the card\'
   assert.throws(() => taken(tsv([['', some[0].bird, '', '']]), tree), /line 2: "" is no bird's or hummingbird's card/)
 })
 
+test('a new list without the line that names its columns, or without a row, is refused whole', () => {
+  const some = list.slice(0, 3)
+  const ids = some.map(entry => entry.id)
+
+  // The first line is never read as a row: taken for the columns' names, its card was left out without a word.
+  assert.throws(() => taken(`${ids.join('\n')}\n`, tree),
+    new RegExp(`nothing was written:\\n  line 1: "${ids[0]}" is a card's id, and a list's first line names its columns`))
+  assert.throws(() => taken(some.map(entry => rowOf(entry).join('\t')).join('\n') + '\n', tree),
+    new RegExp(`line 1: "${ids[0]}" is a card's id`), 'with the names beside the ids')
+  assert.throws(() => taken(`${ids[0]}\n`, tree), new RegExp(`line 1: "${ids[0]}" is a card's id`), 'one id and nothing else')
+  // The same ids under such a line are the list.
+  assert.deepEqual(taken(`card_id\n${ids.join('\n')}\n`, tree).entries, some)
+
+  // No row: an empty file, a line of names alone, and lines that hold nothing.
+  for (const text of ['', '\n', 'card_id\tname\n', 'card_id\tname\n\n\t\n'])
+    assert.throws(() => taken(text, tree), /nothing was written:\n  the list has no row/, JSON.stringify(text))
+  // A list whose every card has a plate has rows: it is taken, and says of each card why it is left out.
+  const plated = taken(tsv([rowOf(said(withPlate))]), tree)
+  assert.deepEqual(plated.entries, [])
+  assert.equal(plated.notes.length, 1)
+})
+
 test('the command writes the list from a new one, and leaves the list alone when it refuses one', () => {
   const folder = copy()
   try {
@@ -271,6 +293,18 @@ test('the command writes the list from a new one, and leaves the list alone when
     const refused = start(folder, file)
     assert.equal(refused.status, 1)
     assert.match(refused.stderr, /nothing was written/)
+    assert.equal(listIn(folder), written(some))
+
+    // A list of ids without the line that names the columns, and an empty file.
+    fs.writeFileSync(file, some.slice(0, 2).map(entry => entry.id).join('\n') + '\n')
+    const headless = start(folder, file)
+    assert.equal(headless.status, 1)
+    assert.match(headless.stderr, new RegExp(`nothing was written:\\n  line 1: "${some[0].id}" is a card's id`))
+    assert.equal(listIn(folder), written(some))
+    fs.writeFileSync(file, '')
+    const empty = start(folder, file)
+    assert.equal(empty.status, 1)
+    assert.match(empty.stderr, /the list has no row/)
     assert.equal(listIn(folder), written(some))
 
     const missing = start(folder, path.join(folder, 'no-such-file.tsv'))
@@ -358,7 +392,7 @@ test('the sign is drawn by the list and by a bird\'s page, beside the card and n
   // On a bird's page it follows the card in the card's place: the card stays the first thing there,
   // which is what the pictures of the link previews are copied from (tools/card-pages/card-previews.mjs).
   const page = markup(read('src/app/bird-card/bird-card-detail/bird-card-detail.component.html'))
-  const place = page.slice(page.indexOf('<div class="card-content">'), page.indexOf('<app-species-links'))
+  const place = page.slice(page.indexOf('<div class="card-content"'), page.indexOf('<app-species-links'))
   assert.ok(place.indexOf('<app-art-wanted') > place.indexOf('<app-bird-card') && place.indexOf('<app-bird-card') > 0)
   assert.ok(place.indexOf('<app-art-wanted') > place.indexOf('<app-hummingbird-card') && place.indexOf('<app-hummingbird-card') > 0)
 })

@@ -22,7 +22,9 @@
 // column `card_id` holds the card's id (without that name, the first column does). A column `name`,
 // where there is one, has to hold the card's English name: a list that was made against other card
 // data is refused. Every other column is left unread. A card of the new list that has a plate is
-// left out, and the script says which.
+// left out, and the script says which. A list whose first line is a card's row, and a list with
+// no row under its first line, are refused too: read as the columns' names, a first row would be
+// left out without a word.
 //
 // `--mend` takes out what has a plate, writes an id that stands twice once, and moves an entry
 // whose name is another card's to that card's id. It stops at what it cannot know: a name that no
@@ -158,7 +160,8 @@ export function carrying(entries, { names, plates }) {
 /**
  * The entries of a new list (a text with tabs between its columns and a first line that names
  * them), and what the script says of it. Throws, naming every such row, where a row's id is no
- * card's or its name is not that card's.
+ * card's or its name is not that card's, where the first line is a row itself, and where the
+ * list has no row.
  */
 export function taken(text, { names, plates }) {
   const rows = text.split(/\r?\n/).map(line => line.split('\t'))
@@ -168,8 +171,14 @@ export function taken(text, { names, plates }) {
   const wrong = []
   const notes = []
   const kept = new Map()
+  // The first line is never read as a row, so one that holds a card's id would lose its card.
+  const first = head[idAt] ?? ''
+  if (/^\d+$/.test(first))
+    wrong.push(`line 1: "${first}" is a card's id, and a list's first line names its columns (card_id, and name where the list has one)`)
+  let read = 0
   rows.slice(1).forEach((row, at) => {
     if (row.every(cell => !cell.trim())) return
+    read += 1
     const line = at + 2
     const cell = (row[idAt] ?? '').trim()
     const id = /^\d+$/.test(cell) ? Number(cell) : NaN
@@ -181,6 +190,8 @@ export function taken(text, { names, plates }) {
     if (plates.has(id)) return notes.push(`card ${id} (${name}) has a historical plate: left out`)
     kept.set(id, { id, bird: name })
   })
+  if (!wrong.length && !read)
+    wrong.push('the list has no row: a card stands a line, under the line that names the columns')
   if (wrong.length)
     throw new Error(`The new list is not taken, and nothing was written:\n  ${wrong.join('\n  ')}`)
   return { entries: [...kept.values()].sort((a, b) => a.id - b.id), notes }

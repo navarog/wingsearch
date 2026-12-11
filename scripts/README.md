@@ -463,9 +463,10 @@ writes no translation. `--check` writes nothing.
 free painted plate was found: the cards' ids, and each card's English name by its id. A card of the list
 that has no historical plate carries a sign on its silhouette that asks for hand-made art, and the
 list's ids are part of the site's bundle. With a file, `node scripts/art-wanted/art-wanted.mjs <list.tsv>`,
-it takes a new list (tabs between the columns, the ids in the column `card_id`, and in a column
-`name`, where there is one, each card's English name): it refuses an id that is no bird's or
-hummingbird's card and a name that is not the card's, and leaves out a card that has a plate.
+it takes a new list (tabs between the columns, a first line that names them, the ids in the
+column `card_id`, and in a column `name`, where there is one, each card's English name): it
+refuses an id that is no bird's or hummingbird's card, a name that is not the card's, a list
+whose first line is a card's row and a list with no row, and leaves out a card that has a plate.
 `--mend` writes the list again as the tree stands, after an import of plates or after card data
 was made again: without the cards that have a plate, and with an entry whose name is another
 card's now moved to that card. `--check` writes nothing and names each fault, and `--count`
