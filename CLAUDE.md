@@ -2358,6 +2358,39 @@ each asked for once,
 and moving no card;
 a visitor who chose the silhouettes asked to wait the same way and sent no plate;
 and a page on its way to paper painting every card that still waits.
+`e2e/look-list.spec.ts` holds the list's look on the build (see "The list on the page's ground"):
+the page on a plain ground in the page's ink and on no picture;
+a card with its edge on that ground and a tile with no fill and no shadow of its own;
+a tile's name,
+its ring for the keyboard,
+and Enter and Space opening its card;
+the cards in a row at sixteen widths of window,
+with the gaps of a narrow and of a wide list,
+and at five widths with the class that says the filters stand beside the list;
+the name under a bird's,
+a hummingbird's and a bonus card's tile on a narrow screen and none on a wide one,
+in English,
+German and Japanese,
+as the name the tile says,
+hidden from a screen reader and part of what a press opens;
+an Automa card's name in words;
+the line over the window's foot that says how many of the cards are shown,
+which takes no press,
+is told to no screen reader and goes on with the list;
+the line after the last card,
+for many cards and for one,
+and neither line for a list without a card;
+both lines counting cards and never rulings;
+a ruling's panel and the note of a guess on the page's surface;
+the last row whole after no,
+one and two scrolls at six sizes of window,
+made whole when the window's width changes how many cards stand in a row,
+and holding what is left at the list's end;
+and on a first visit at 1280,
+1000 and 390px,
+with the cookie question unanswered and the line about the browser's language on the page,
+the line over the window's foot apart from every control above the list and from the footer's,
+and the question that is asked again from the footer taking its presses over it.
 `e2e/languages.spec.ts` is about the languages:
 `<html lang>` and `<html dir>` at the start and after a switch,
 the mark on what is English inside another language and none on the English site,
@@ -3489,6 +3522,7 @@ An exact name match (an English name on a translated site) is shown without the 
 Pagination is manual: `SLICE_WINDOW = 18`.
 Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest);
 `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across,
+made up to a whole row of the list (see "The list on the page's ground"),
 and `scrollDisabled` flips true when the hidden list empties.
 **The list listens for a scroll only while it has cards it does not show.**
 `applySearch` sets `scrollDisabled` by the same rule as `scroll` does, so a result that fits the first page, an empty one among them, is not armed.
@@ -5822,7 +5856,7 @@ A bonus card keeps its dialog.
 
 - **It is still the dialog.**
   `DisplayComponent.openPage()` opens `BirdCardDetailComponent` (one component for both kinds; the hummingbird's own is gone) with `MatDialog` at the overlay's size,
-  panel classes `card-detail-panel card-page-panel` and the site's background as its backdrop (`.card-page-backdrop`, the picture `body` already has).
+  panel classes `card-detail-panel card-page-panel` and the site's background as its backdrop (`.card-page-backdrop`, the picture `body` had until the page got a plain ground).
   So the address, Back and Forward, `closeAll()`, the page pinned behind it, the return of the focus to the tile and the tab title are the code they were, and their tests did not change.
   The size is `100%`, the overlay's.
   **While a page is open the window has one scrollbar, the page's.**
@@ -7651,7 +7685,7 @@ So:
   and it is held to the line like any other text.
   The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
-  One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
+  The site's name was under 3 to 1 over the picture the page stood on; it is in the page's ink on the page's plain ground now, and is read like any other text.
 - **The cross that closes a bonus card has a ground of its own, because the dialog has none.**
   A bonus card's dialog has no surface,
   so its cross stands on whatever lies behind the dialog:
@@ -8975,14 +9009,17 @@ The page keeps the `flex-shrink: 0` on its card for the same reason.
 
 The grid is plain CSS grid for the same reason.
 `mat-grid-list` positioned every tile from JavaScript — `ngAfterContentChecked` ran `_layoutTiles()` over the whole tile list on every change detection pass — so scrolling the full 808-card result in re-measured 808 tiles per pass.
-`.card-grid` is `display: grid` with `gap: 16px` and a `repeat(n, minmax(0, 1fr))` per breakpoint,
+`.card-grid` is `display: grid` with a gap and a `repeat(n, minmax(0, 1fr))` per breakpoint,
 the breakpoints being exactly `min(floor(innerWidth / 165), 6)` (a media query and `window.innerWidth` both measure the viewport including its scrollbar, so the column counts are unchanged).
-`.card-tile` is `aspect-ratio: 28 / 43`,
+The card's place in a tile,
+`.card-face`,
+is `aspect-ratio: 28 / 43`,
 which is 2.1% shorter than `rowHeight="28:43"` actually produced:
 Material derived the height from the un-guttered column width and then subtracted the gutter share,
 so a 218.33px-wide tile came out 342.44px instead of 335.29px.
-Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 183px at 5 columns to 150px at 6.
+Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 185px at 5 columns to 152px at 6.
 That quirk is preserved, not fixed.
+The gaps, what a tile is and what stands under a card on a narrow screen are in "The list on the page's ground".
 
 One caveat on comparisons:
 the old measured heights were integer `offsetHeight`,
@@ -10419,6 +10456,91 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
 - **Not done.**
   The list behind an open card's page is painted like any list: its cards near the window are covered by the page and ask for their pictures all the same, on a card's own address too.
   On a first visit that starts on a card's own address those were 18 pictures at 1280×800 (460 kB, where the silhouettes were 26 kB) and 10 at 390×844 (226 kB), in the same measure.
+
+### The list on the page's ground
+
+The list of cards stands on the page's plain ground: each card with a fine edge, and nothing else of a tile's own around it.
+Its rules are `src/app/display/display.component.scss`, and every colour, corner and shadow in them is a token of `src/_tokens.scss` (`--ws-…`): none is written out there.
+
+- **The page has a ground and an ink, and no picture.**
+  `body` in `src/styles.scss` is `--ws-ground` with the text colour `--ws-ink`, which is 10.8 to 1 on it.
+  Until then the page stood on a picture, `assets/background.webp`, in the browser's own black.
+  The file is still there: the backdrop of a card's page draws it, and the footer has a picture of its own.
+  **A text that names no colour of its own takes the page's ink now**, wherever it stands on the page: the footer's plain words do, which were black.
+  The cards do not (next point).
+  The site's name above the search panel is in the ink as well: it was the search panel's pale colour, which is 1.1 to 1 on the ground.
+- **A tile paints nothing of its own.**
+  A tile is still the `mat-card` that a press opens, with its `routerLink`, `appPressToOpen`, its name for a screen reader, `appCount` and `appAnalyticsEvent` (see "Routing and card detail").
+  It has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
+  It holds the card's place, `.card-face`, and under that the card's name, `.card-name`.
+  **The card's place gives the card what the `mat-card` gave it**:
+  the card's paper (`--ws-print-paper`),
+  the card's corners (`--ws-r-card`),
+  and a box of its own,
+  against which the card places its wingspan's symbol.
+  The card's own wrapper has neither paper nor corners.
+  The place is 28 wide for every 43 tall, and the card fills it.
+  The card used to be 2px less tall than its tile: in a window 1280px wide it is 200 by 307.14px, where it was 198.33 by 302.56px.
+  **The page's ink stops at the card's place** (`color: initial`).
+  A card takes the colour of some of its texts from what is around it (its name, its power, its flavour text, a bonus card's condition), and on the list that was the browser's black.
+  It stays that, so a card is drawn as it was.
+  The edge is a `::after` of the card's place, `1.5px solid var(--ws-ink-3)`, drawn over the card: it takes no room and no press.
+  It is 5.5 to 1 on the ground and 6.1 to 1 on the card's paper.
+  A browser draws a border in whole pixels of its own: in the tests' browser the edge is 1px wide at one, two and three device pixels to a CSS pixel.
+  What a phone's own browser makes of the 1.5px was not looked at.
+  The keyboard's ring is `3px solid var(--ws-focus)`, 2px off the tile, under `:focus-visible` alone.
+  It was drawn inside the card, in a blue of its own, while the tile cut off what reached out of it.
+- **How many cards stand in a row goes by the window's width,
+  as it did**:
+  one under 330px,
+  two from 330px,
+  three from 495px,
+  four from 660px,
+  five from 825px and six from 990px,
+  in a list 1400px wide at the most.
+  Between two rows are 12px and between two cards of a row 10px in a window under 660px, and 16px and 14px from 660px; they were 16px everywhere.
+  The narrowest card is 151.66px wide, at 990px, and the first card starts where it started (616px down the page at 1280×800, 257px at 390×844).
+  **With the class `beside-filters` on the list's element, `app-display`, four cards stand in a row** with 18px and 16px between them, and five in a window from 1400px.
+  It is for a list that is narrower than its window because the filters stand beside it.
+  Nothing sets the class today: whatever sets the filters there says so with it.
+- **Under 660px a card's name stands under the card**, in the page's text face at 15px and weight 600, centred, and broken anywhere where a word is wider than the card.
+  There a card's own print is small: the name printed on a card 185px wide, on a phone 390px wide, is set at 11.9px in a narrow face.
+  It is the name the tile says to a screen reader (`name()` in the component), so it is hidden from one (`aria-hidden`), and it is inside the `mat-card`, so a press on it opens the card.
+  A name the language lacks is the English one and says so (`[appEnglish]`), under the card as on it.
+  A row is as tall as its tallest tile: a name of one line makes a tile 24px taller than its card, and one of two lines 42px.
+  The longest names of the card data take two lines under a card 185px wide and three under one 155px wide, in English, and no more than two in German and Japanese.
+  From 660px the name is not drawn (`display: none`).
+  **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, under the card and to a screen reader.
+  The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile used to say to a screen reader letter for letter.
+- **Two lines say how much of the list is shown**, both from `count$` of the component: the cards on the page and the cards found, rulings left out of both.
+  `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
+  It is `position: sticky` in the list's own box, so it never lies over what stands above the list or under it.
+  It lies over the cards and takes no press (`pointer-events: none`): the card under it does.
+  The cookie question that is asked again from the footer floats over it, and takes its own presses.
+  It is for the eye alone (`aria-hidden`).
+  `.list-end` follows the last card once every card found is on the page: "All 12 cards are shown.", a plain paragraph.
+  A list of one card says "The one card is shown." and "1 of 1 card", and a list without a card has neither line.
+  While a list has drawn only rulings and its cards are still to come, the pill says "0 of 808 cards".
+  **Nothing is said aloud when the list takes its next cards**, as nothing was: no part of the list is a live region.
+  How many cards a search found is what the counts of the three kinds of card say, which are buttons named by their count ("707 birds"; see "Every control of the panel takes the keyboard").
+  In a window too narrow for them in the search row they stand inside the filters, and are told once those are open.
+  The four texts go through the lookup like every text of the site, the two with a number as `{n} of {m} cards` and `All {n} cards are shown.`.
+  Neither line is what the browser holds the page by (`overflow-anchor: none`): both stand under the cards the list takes next (see "One reducer does everything").
+- **The last row is whole while cards are still to come.**
+  The list says with `scroll` how many cards stand in a row of it (`across`), which it reads from the grid as the browser laid it out, and the reducer takes its 18 made up to the next whole row.
+  That is 18 where two, three or six cards stand in a row and 20 where four or five do.
+  When the window's width changes how many stand in a row, or the list is drawn anew with a last row that is not whole, the list asks for what the row lacks and no more (`rowOnly`).
+  It hears of the width from a `ResizeObserver` on the grid.
+  Such a make-up is no page of cards and is not told to Analytics as `Scroll cards`.
+  At the list's end the last row holds what is left.
+  **A ruling is no card of a row**: it spans the list, and the rulings come before the cards.
+  So "whole" is said of the cards: a page that holds the last rulings and the first cards is made up until its cards fill their rows.
+  Without `across` the reducer takes 18, as it did.
+  In the windows of `e2e/list-end.spec.ts`, two and six cards in a row, a page of cards is the 18 it was.
+- **A ruling's panel and the note of a guess are panels of the page**: on `--ws-surface`, in the page's ink, with an edge of `--ws-edge` and the corners `--ws-r-panel`.
+  Their words, their place and the note's `role="status"` are what they were.
+- **A browser test that waits for the list's first page waits for 18 cards, or for 20 in a window 660 to 989px wide.**
+  `e2e/look-list.spec.ts` holds all of this on the build, and `display.component.spec.ts` and `app.reducer.spec.ts` what the component and the reducer do for it.
 
 ### The AI-made pack is for a local build only
 
