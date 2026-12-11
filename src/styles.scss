@@ -480,14 +480,6 @@ mat-form-field.mat-mdc-form-field {
     color: rgba(0, 0, 0, 0.6);
 }
 
-// The panel header was `subheading-1` (15px/400) in v9 and is `subtitle-2` (14px/500) now, and the
-// main search field inherits its size from it. Changing the level itself would drag the chips and
-// the table headers along with it, so it is set here.
-html {
-    --mat-expansion-header-text-size: 15px;
-    --mat-expansion-header-text-weight: 400;
-}
-
 strong[applink] {
     cursor: pointer;
 }

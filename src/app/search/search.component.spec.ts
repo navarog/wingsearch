@@ -8,7 +8,6 @@ import { NoopAnimationsModule } from '@angular/platform-browser/animations'
 import { MatAutocompleteModule } from '@angular/material/autocomplete'
 import { MatButtonModule } from '@angular/material/button'
 import { MatChipsModule } from '@angular/material/chips'
-import { MatExpansionModule } from '@angular/material/expansion'
 import { MatFormFieldModule } from '@angular/material/form-field'
 import { MatInputModule } from '@angular/material/input'
 import { MatIconModule } from '@angular/material/icon'
@@ -20,11 +19,14 @@ import { WORDS } from '../words.directive'
 import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { SearchComponent } from './search.component'
-import { STATS_IN_THE_ROW } from './stats-in-the-row'
+import { FILTERS_BESIDE } from './filters-beside'
 import { UnderstoodComponent } from './understood/understood.component'
 import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
 import { AnalyticsEventDirective } from '../analytics-event.directive'
+import { CountDirective } from '../count.directive'
+import { CountSearch } from '../count-search'
+import { CountService } from '../count.service'
 import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { tryFanArtFilter } from '../store/fan-art-filter'
@@ -723,10 +725,44 @@ describe('SearchComponent', () => {
   })
 })
 
-// What the page hands to the search form: the question of a first visit.
+/**
+ * The window's width as the form asks the browser for it: whether the window is wide enough for the
+ * filters to stand beside the list. A spec says the width before the form is made (`is`) and changes
+ * it under a form that is drawn (`becomes`), which tells the form as a browser does. Every other
+ * question to the browser is answered by the browser.
+ */
+function windowWidth() {
+  const ask = window.matchMedia.bind(window)
+  const asked = `(min-width: ${FILTERS_BESIDE}px)`
+  const listening = new Set<(now: MediaQueryListEvent) => void>()
+  const answer = {
+    matches: false,
+    media: asked,
+    addEventListener: (_change: string, listener: (now: MediaQueryListEvent) => void) => listening.add(listener),
+    removeEventListener: (_change: string, listener: (now: MediaQueryListEvent) => void) => listening.delete(listener),
+  }
+  spyOn(window, 'matchMedia').and.callFake((query: string) => query === asked ? answer as unknown as MediaQueryList : ask(query))
+  return {
+    is(wide: boolean) {
+      answer.matches = wide
+    },
+    becomes(wide: boolean) {
+      answer.matches = wide
+      listening.forEach(listener => listener({ matches: wide, media: asked } as MediaQueryListEvent))
+    },
+    /** How many forms listen for a change of the width. */
+    listeners: () => listening.size,
+  }
+}
+
+// What the page hands to the search form: the question of a first visit, and the list.
 @Component({
   selector: 'app-page-with-question',
-  template: '<app-search class="with-question"><section class="handed-in">May we count your visit?</section></app-search>',
+  template: `
+    <app-search class="with-question">
+      <app-consent class="handed-in">May we count your visit?</app-consent>
+      <app-display class="handed-in"></app-display>
+    </app-search>`,
   standalone: false,
 })
 class PageWithQuestionComponent {}
@@ -745,7 +781,7 @@ describe('SearchComponent template', () => {
     TestBed.configureTestingModule({
       imports: [
         NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatButtonModule,
-        MatChipsModule, MatExpansionModule, MatFormFieldModule, MatInputModule, MatIconModule,
+        MatChipsModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule,
       ],
       declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, PageWithQuestionComponent, AnalyticsEventDirective, ...WORDS],
@@ -770,6 +806,29 @@ describe('SearchComponent template', () => {
   })
 
   afterEach(() => tryFanArtFilter())
+
+  /** Whether an element is the last thing of the filters' form: nothing follows it there, in its column or after it. */
+  const endsTheForm = (element: Element) => {
+    for (let at = element; !at.classList.contains('filters-form'); at = at.parentElement) {
+      if (at.nextElementSibling) {
+        return false
+      }
+    }
+    return true
+  }
+  /** The foot of the filters, which follows the form: its buttons, each by its name for a screen reader or else by its class. */
+  const footOfTheFilters = () =>
+    Array.from(fixture.nativeElement.querySelectorAll('aside.filters > .filters-form + .dock > button') as NodeListOf<HTMLElement>)
+      .map(button => button.getAttribute('aria-label') ?? button.classList.item(button.classList.length - 1))
+  /** Whether the filters are open, as the button that shows and hides them says it. */
+  const filtersOpen = () => fixture.nativeElement.querySelector('.filters-toggle').getAttribute('aria-expanded') === 'true'
+  /** Shows the filters, as a press on their button does, where they are closed: what is not drawn takes no focus. */
+  const showFilters = () => {
+    if (!filtersOpen()) {
+      fixture.nativeElement.querySelector('.filters-toggle').click()
+      fixture.detectChanges()
+    }
+  }
 
   /** The form drawn anew, with the Fan Art Pack filter shown or hidden (store/fan-art-filter.ts). */
   const drawnWithFilter = (shown: boolean) => {
@@ -822,12 +881,14 @@ describe('SearchComponent template', () => {
       expect(event.defaultPrevented).toBe(true)
     })
 
-    it('stands between the promo packs and the "Bird display" select, which Reset follows, and is a stop for Tab', () => {
+    // Reset stands in the foot of the filters, which follows the form: the select is the form's last control.
+    it('stands between the promo packs and the "Bird display" select, which ends the form above Reset, and is a stop for Tab', () => {
       const wrapper: HTMLElement = fixture.nativeElement.querySelector('.fan-art-wrapper')
 
       expect(wrapper.previousElementSibling.querySelector('[aria-label="Birds of U.S.A. promo pack"]')).not.toBeNull()
       expect(wrapper.nextElementSibling.classList).toContain('assetPack-wrapper')
-      expect(wrapper.nextElementSibling.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
+      expect(endsTheForm(wrapper.nextElementSibling)).toBe(true)
+      expect(fixture.nativeElement.querySelector('.filters-form + .dock button[aria-label="Reset all filters"]')).not.toBeNull()
       expect(toggle.tabIndex).toBe(0)
     })
 
@@ -879,12 +940,13 @@ describe('SearchComponent template', () => {
     })
 
     // The "Bird display" select is the one thing between them: where the switch stood there is nothing.
-    it('has the "Bird display" select and then Reset after the promo packs, and nothing else', () => {
+    // Reset is in the foot of the filters, which follows the form, after the button that shows the list.
+    it('has the "Bird display" select after the promo packs and then, in the foot of the filters, Reset, and nothing else', () => {
       const packs: HTMLElement = form().querySelector('[aria-label="Birds of U.S.A. promo pack"]').closest('div')
-      const reset: HTMLElement = form().querySelector('button[aria-label="Reset all filters"]')
 
       expect(packs.nextElementSibling.classList).toContain('assetPack-wrapper')
-      expect(packs.nextElementSibling.nextElementSibling).toBe(reset)
+      expect(endsTheForm(packs.nextElementSibling)).toBe(true)
+      expect(footOfTheFilters()).toEqual(['show-cards', 'Reset all filters'])
       // The six packs are buttons, each a stop for Tab. Their row holds no other stop.
       const stops = Array.from(packs.querySelectorAll('[tabindex], button, a, input, select'))
       expect(stops.map(stop => stop.getAttribute('aria-label'))).toEqual([
@@ -894,20 +956,21 @@ describe('SearchComponent template', () => {
     })
 
     // The language's button stands among the filters, in the column that ends with the "Bird
-    // display" select and Reset. From the beaks down the column holds the language, the sets, the
-    // promo packs, the bird display and Reset, and the panel's header holds neither of the two.
-    it('holds the language\'s button, the Expansions list, the promo packs, the "Bird display" select and Reset in that order', () => {
+    // display" select. From the beaks down the column holds the language, the sets, the promo packs
+    // and the bird display, and Reset follows in the foot of the filters. The search row and the row
+    // under it hold neither the language nor the bird display.
+    it('holds the language\'s button, the Expansions list, the promo packs and the "Bird display" select in that order, then Reset', () => {
       const column: HTMLElement = form().querySelector('.assetPack-wrapper').parentElement
       const part = (child: Element) => child.tagName.toLowerCase() === 'app-language-picker' ? 'language'
         : child.classList.contains('expansion-wrapper') ? 'expansions'
         : child.classList.contains('packs') ? 'promo packs'
-        : child.classList.contains('assetPack-wrapper') ? 'bird display'
-        : child.getAttribute('aria-label') === 'Reset all filters' ? 'reset' : null
+        : child.classList.contains('assetPack-wrapper') ? 'bird display' : null
 
-      expect(Array.from(column.children).map(part).filter(Boolean))
-        .toEqual(['language', 'expansions', 'promo packs', 'bird display', 'reset'])
-      expect(form().querySelector('mat-expansion-panel-header app-language-picker, mat-expansion-panel-header .assetPack-wrapper'))
-        .toBeNull()
+      expect(Array.from(column.children).map(part).filter(Boolean)).toEqual(['language', 'expansions', 'promo packs', 'bird display'])
+      expect(endsTheForm(column)).toBe(true)
+      expect(footOfTheFilters()).toEqual(['show-cards', 'Reset all filters'])
+      expect(form().querySelectorAll('.fieldrow app-language-picker, .fieldrow .assetPack-wrapper').length).toBe(0)
+      expect(form().querySelectorAll('.found app-language-picker, .found .assetPack-wrapper').length).toBe(0)
     })
 
     // The select used to be drawn only while the search text was `images`. That word is a search
@@ -915,15 +978,15 @@ describe('SearchComponent template', () => {
     it('keeps the "Bird display" select between the promo packs and Reset whatever the search text is', () => {
       const between = () => {
         const packs: HTMLElement = form().querySelector('[aria-label="Birds of U.S.A. promo pack"]').closest('div')
-        return [packs.nextElementSibling.className, packs.nextElementSibling.nextElementSibling.getAttribute('aria-label')]
+        return [packs.nextElementSibling.className, endsTheForm(packs.nextElementSibling), ...footOfTheFilters()]
       }
-      const input: HTMLInputElement = form().querySelector('mat-panel-title input')
+      const input: HTMLInputElement = form().querySelector('input.main-field')
 
       for (const typed of ['images', 'heron', '']) {
         input.value = typed
         input.dispatchEvent(new Event('input'))
         fixture.detectChanges()
-        expect(between()).withContext(`"${typed}"`).toEqual(['assetPack-wrapper', 'Reset all filters'])
+        expect(between()).withContext(`"${typed}"`).toEqual(['assetPack-wrapper', true, 'show-cards', 'Reset all filters'])
       }
     })
   })
@@ -933,7 +996,7 @@ describe('SearchComponent template', () => {
   describe('the bird display select', () => {
     const select = () => fixture.nativeElement.querySelector('.assetPack-select') as HTMLElement
     const type = (text: string) => {
-      const input: HTMLInputElement = fixture.nativeElement.querySelector('mat-panel-title input')
+      const input: HTMLInputElement = fixture.nativeElement.querySelector('input.main-field')
       input.value = text
       input.dispatchEvent(new Event('input'))
       fixture.detectChanges()
@@ -1057,63 +1120,41 @@ describe('SearchComponent template', () => {
     })
   })
 
-  // The search field and its clear button are inside the panel's header, and the header opens or
-  // closes the panel on every Enter and Space keydown that reaches it, cancelling the key as it
-  // does. A cancelled key is one the browser does nothing with: no space typed, no button pressed.
-  // The counts stand in the panel's header only in a window wide enough for the header to hold them.
-  // stats-in-the-row.ts has the width and its sum, and e2e/search-row-counts.spec.ts measures the
-  // row on a build; this holds the form to going by that width, when it is made and when the window
-  // changes.
+  // The six counts of the list stand in one row at the head of the filters' form, in every window.
+  // The search row is no button and holds none of them.
   describe('the counts', () => {
     const counts = () => ({
-      header: fixture.nativeElement.querySelectorAll('mat-panel-title app-stats').length,
-      panel: fixture.nativeElement.querySelectorAll('.mat-expansion-panel-body app-stats').length,
-    })
-    let wide: jasmine.Spy<() => number>
-    const windowIs = (width: number) => {
-      wide.and.returnValue(width)
-      window.dispatchEvent(new Event('resize'))
-      fixture.detectChanges()
-    }
-
-    beforeEach(() => {
-      wide = spyOnProperty(window, 'innerWidth').and.returnValue(STATS_IN_THE_ROW)
+      atTheHead: fixture.nativeElement.querySelectorAll('aside.filters > .filters-form > .counts-row:first-child > app-stats').length,
+      inAll: fixture.nativeElement.querySelectorAll('app-stats').length,
     })
 
-    it('stand in the header from the width the row holds them at, and inside the panel in a narrower window', () => {
-      windowIs(STATS_IN_THE_ROW)
-      expect(counts()).toEqual({ header: 1, panel: 0 })
-
-      windowIs(STATS_IN_THE_ROW - 1)
-      expect(counts()).toEqual({ header: 0, panel: 1 })
-
-      // 600px is where they used to come into the header, which holds them only from 674px.
-      for (const width of [600, 640, 673, 320]) {
-        windowIs(width)
-        expect(counts()).withContext(`${width}px`).toEqual({ header: 0, panel: 1 })
-      }
-
-      windowIs(1280)
-      expect(counts()).toEqual({ header: 1, panel: 0 })
-    })
-
-    it('stand where the window\'s width puts them in a form that is made at that width', () => {
-      const made = [[STATS_IN_THE_ROW - 1, { header: 0, panel: 1 }], [STATS_IN_THE_ROW, { header: 1, panel: 0 }]] as const
-      for (const [width, where] of made) {
-        wide.and.returnValue(width)
+    it('stand once, at the head of the filters, in a form that is made in a wide window and in one that is made in a narrow one', () => {
+      const width = windowWidth()
+      for (const wide of [true, false]) {
+        width.is(wide)
         fixture.destroy()
         fixture = TestBed.createComponent(SearchComponent)
         fixture.detectChanges()
-        expect(counts()).withContext(`${width}px`).toEqual(where)
+        expect(counts()).withContext(wide ? 'wide' : 'narrow').toEqual({ atTheHead: 1, inAll: 1 })
+        expect(fixture.nativeElement.querySelector('.fieldrow app-stats, .found app-stats'))
+          .withContext(wide ? 'wide' : 'narrow').toBeNull()
+
+        // A window that changes its width leaves them where they are.
+        width.becomes(!wide)
+        fixture.detectChanges()
+        expect(counts()).withContext(wide ? 'wide, then narrow' : 'narrow, then wide').toEqual({ atTheHead: 1, inAll: 1 })
       }
     })
   })
 
-  describe('keys in the panel header', () => {
-    let header: HTMLElement
+  // The search field stands in a row of its own, which is no button: no key and no click in the row
+  // shows or hides the filters, and no key there is cancelled, so the field types it and a button
+  // of the row is pressed by it. While the field stood in the header of a panel, the header took
+  // every Enter and Space that reached it, opened or closed the panel and cancelled the key.
+  describe('keys in the search row', () => {
     let input: HTMLInputElement
 
-    // With the keyCode a browser sends, because that is what the header reads.
+    // With the keyCode a browser sends, because that is how an Enter of an input method is told.
     const keydown = (target: HTMLElement, key: 'Enter' | ' ', init: KeyboardEventInit = {}) => {
       const event = new KeyboardEvent('keydown', {
         key, keyCode: key === 'Enter' ? 13 : 32, cancelable: true, bubbles: true, ...init
@@ -1122,12 +1163,11 @@ describe('SearchComponent template', () => {
       fixture.detectChanges()
       return event
     }
-    const expanded = () => header.getAttribute('aria-expanded')
     const clearButton = () => {
       input.value = 'osprey'
       input.dispatchEvent(new Event('input'))
       fixture.detectChanges()
-      return fixture.nativeElement.querySelector('mat-panel-title button[aria-label="Clear"]') as HTMLElement
+      return fixture.nativeElement.querySelector('.fieldrow button.fieldbtn') as HTMLElement
     }
     // What the component asks to tell a phone from a desktop, answered here and not by the
     // machine the specs run on.
@@ -1136,73 +1176,96 @@ describe('SearchComponent template', () => {
       spyOn(window, 'matchMedia').and.callFake((query: string) =>
         query === '(pointer: coarse)' ? { matches: pointer === 'finger' } as MediaQueryList : matchMedia(query))
     }
+    /** The filters shown or hidden, as a press on their button leaves them. */
+    const filtersAre = (open: boolean) => {
+      if (filtersOpen() !== open) {
+        fixture.nativeElement.querySelector('.filters-toggle').click()
+        fixture.detectChanges()
+      }
+      expect(filtersOpen()).toBe(open)
+    }
 
     beforeEach(() => {
-      header = fixture.nativeElement.querySelector('mat-expansion-panel-header')
-      input = fixture.nativeElement.querySelector('mat-panel-title input')
+      input = fixture.nativeElement.querySelector('.fieldrow input.main-field')
     })
 
-    it('leaves the panel closed on Enter in the search field', () => {
+    it('leaves the filters closed on Enter in the search field', () => {
+      filtersAre(false)
       const event = keydown(input, 'Enter')
 
-      expect(expanded()).toBe('false')
+      expect(filtersOpen()).toBe(false)
       expect(event.defaultPrevented).toBe(false)
     })
 
-    it('leaves the panel open on Enter in the search field', () => {
-      header.click()
-      fixture.detectChanges()
-      expect(expanded()).toBe('true')
+    it('leaves the filters open on Enter in the search field', () => {
+      filtersAre(true)
 
-      keydown(input, 'Enter')
+      const event = keydown(input, 'Enter')
 
-      expect(expanded()).toBe('true')
+      expect(filtersOpen()).toBe(true)
+      expect(event.defaultPrevented).toBe(false)
     })
 
     it('leaves Space in the search field to type a space', () => {
-      const event = keydown(input, ' ')
+      for (const open of [false, true]) {
+        filtersAre(open)
+        const event = keydown(input, ' ')
 
-      expect(expanded()).toBe('false')
-      expect(event.defaultPrevented).toBe(false)
+        expect(filtersOpen()).toBe(open)
+        expect(event.defaultPrevented).toBe(false)
+      }
     })
 
     it('leaves Enter and Space on the clear button to press the button', () => {
       const clear = clearButton()
 
-      for (const key of ['Enter', ' '] as const) {
-        const event = keydown(clear, key)
+      for (const open of [false, true]) {
+        filtersAre(open)
+        for (const key of ['Enter', ' '] as const) {
+          const event = keydown(clear, key)
 
-        expect(expanded()).toBe('false')
-        expect(event.defaultPrevented).toBe(false)
+          expect(filtersOpen()).toBe(open)
+          expect(event.defaultPrevented).toBe(false)
+        }
       }
     })
 
     // The count chips are buttons, which take the focus and which the browser clicks at Enter and at
-    // Space by itself (stats.component.spec.ts). The keys stop at the header's title, so a press on
-    // a chip does not open the panel as well, and they are not cancelled, or the chip would not be
-    // pressed.
-    it('keeps Enter and Space from anywhere else in the title away from the header', () => {
-      const stats = fixture.nativeElement.querySelector('mat-panel-title app-stats') as HTMLElement
-      expect(stats).withContext('the count chips are in the header in a window as wide as the specs\' browser\'s').not.toBeNull()
+    // Space by itself (stats.component.spec.ts). They stand at the head of the filters, where a key
+    // on one is the count's alone: it hides nothing, and it is not cancelled, or the chip would not
+    // be pressed.
+    it('leaves Enter and Space on a count to press the count, and the filters as they are', () => {
+      const stats = fixture.nativeElement.querySelector('aside.filters .counts-row app-stats') as HTMLElement
+      expect(stats).not.toBeNull()
+      filtersAre(true)
 
       for (const key of ['Enter', ' '] as const) {
         const event = keydown(stats, key)
 
-        expect(expanded()).toBe('false')
+        expect(filtersOpen()).toBe(true)
         expect(event.defaultPrevented).toBe(false)
       }
     })
 
-    it('still opens and closes the panel on Enter, on Space and on a click on the header itself', () => {
-      expect(keydown(header, 'Enter').defaultPrevented).toBe(true)
-      expect(expanded()).toBe('true')
+    // The row is no button. Only the two buttons that say "Filters" show and hide the filters.
+    it('shows and hides nothing on a click, on Enter or on Space in the row itself, around the field or on it', () => {
+      const places = ['.fieldrow', '.fieldrow-in', '.perch', '.typed', 'input.main-field', '.hintrow', '.hint']
+        .map(place => fixture.nativeElement.querySelector(place) as HTMLElement)
+      expect(places.every(Boolean)).toBe(true)
+      expect(fixture.nativeElement.querySelector('.fieldrow').closest('button, [role="button"], [tabindex]')).toBeNull()
 
-      expect(keydown(header, ' ').defaultPrevented).toBe(true)
-      expect(expanded()).toBe('false')
-
-      header.click()
-      fixture.detectChanges()
-      expect(expanded()).toBe('true')
+      for (const open of [false, true]) {
+        filtersAre(open)
+        for (const place of places) {
+          place.click()
+          fixture.detectChanges()
+          expect(filtersOpen()).withContext(`a click on ${place.className}`).toBe(open)
+          for (const key of ['Enter', ' '] as const) {
+            expect(keydown(place, key).defaultPrevented).withContext(`${key} on ${place.className}`).toBe(false)
+            expect(filtersOpen()).withContext(`${key} on ${place.className}`).toBe(open)
+          }
+        }
+      }
     })
 
     it('keeps the focus in the field on Enter where the main pointer is a mouse', () => {
@@ -1215,12 +1278,14 @@ describe('SearchComponent template', () => {
 
     // A phone: giving up the focus is what puts the on-screen keyboard away.
     it('gives up the focus on Enter where the main pointer is a finger', () => {
+      filtersAre(false)
       mainPointerIs('finger')
       input.focus()
+      expect(document.activeElement).toBe(input)
       keydown(input, 'Enter')
 
       expect(document.activeElement).not.toBe(input)
-      expect(expanded()).toBe('false')
+      expect(filtersOpen()).toBe(false)
     })
 
     it('keeps the focus on Space, and on an Enter that belongs to an input method', () => {
@@ -1237,9 +1302,10 @@ describe('SearchComponent template', () => {
       expect(document.activeElement).toBe(input)
     })
 
-    // The header never acted on Enter with a modifier held, so such an Enter did nothing before
-    // and does nothing now. Only a hardware keyboard can send one.
+    // Such an Enter does nothing, as it did nothing while the field stood in a header that never
+    // acted on Enter with a modifier held. Only a hardware keyboard can send one.
     it('keeps the focus on Enter with Shift, Ctrl, Alt or Meta held', () => {
+      filtersAre(false)
       mainPointerIs('finger')
       input.focus()
 
@@ -1247,7 +1313,7 @@ describe('SearchComponent template', () => {
         keydown(input, 'Enter', { [modifier]: true })
 
         expect(document.activeElement).withContext(modifier).toBe(input)
-        expect(expanded()).withContext(modifier).toBe('false')
+        expect(filtersOpen()).withContext(modifier).toBe(false)
       }
     })
 
@@ -1419,9 +1485,8 @@ describe('SearchComponent template', () => {
     })
 
     it('put the focus on the row\'s first button when the way back is used, since that button goes', () => {
-      // Nothing in a closed panel can take the focus.
-      fixture.nativeElement.querySelector('mat-expansion-panel-header').click()
-      fixture.detectChanges()
+      // The filters are not drawn while they are closed, and what is not drawn takes no focus.
+      showFilters()
       click('teal power')
       const back = wayBack('Show all power colors')
       back.focus()
@@ -1810,9 +1875,14 @@ describe('SearchComponent template', () => {
       expect(told()).toBe(`fish. ${THREE_STATES[0]}`)
     })
 
-    it('is out of sight, and outside the panel, which a habitat\'s count is pressed without opening', () => {
+    // The filters are not drawn while they are closed, and a line that is not drawn tells nothing:
+    // the last press before they were hidden is still told. The line stands before the list as well,
+    // so that nothing but the list's own cards is under the list.
+    it('is out of sight, and outside the filters, which are not drawn while they are closed, and before the list', () => {
       expect(status().classList.contains('visually-hidden')).toBe(true)
-      expect(status().closest('mat-expansion-panel')).toBeNull()
+      expect(status().closest('aside.filters')).toBeNull()
+      expect(status().closest('.results')).toBeNull()
+      expect(status().compareDocumentPosition(fixture.nativeElement.querySelector('.lay')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
     })
 
     // A status line is told when it changes. Two presses on two foods lead to lines that differ by
@@ -2193,9 +2263,10 @@ describe('SearchComponent template', () => {
       expect(chips().length).toBe(2)
     })
 
-    // The page pulls the two links that follow the form up into the room the form keeps under its
-    // panel, and that room is the row's too. The page's stylesheet cannot see into the form, so the
-    // form says on itself whether its row shows anything, and the links follow it in the flow then.
+    // The line of a first visit about its language stands above the chips in the row's box, and is
+    // no lower edge of that box while the row shows anything under it (first-visit.component.scss).
+    // That line's stylesheet cannot see into the row, so the form says on itself whether its row
+    // shows anything.
     it('are told of on the form itself, for as long as the row shows anything', () => {
       const form: HTMLElement = fixture.nativeElement
       expect(form.classList).not.toContain('with-chips')
@@ -2226,11 +2297,13 @@ describe('SearchComponent template', () => {
       expect(form.querySelector('app-understood .understood')).toBeNull()
     })
 
-    it('sit outside the panel header, which is a button itself', () => {
+    // Above the list and across its width, so that they are in view with the filters closed.
+    it('sit above the list, outside the search row and outside the filters', () => {
       show([CHEAP, WETLAND])
 
-      expect(chips()[0].closest('mat-expansion-panel-header')).toBeNull()
-      expect(chips()[0].closest('mat-expansion-panel')).toBeNull()
+      expect(chips()[0].closest('.fieldrow')).toBeNull()
+      expect(chips()[0].closest('aside.filters')).toBeNull()
+      expect(chips()[0].closest('section.results > .below-panel')).not.toBeNull()
     })
 
     it('turn their words into plain text when removed', () => {
@@ -2259,7 +2332,7 @@ describe('SearchComponent template', () => {
       await remove(0, null)
 
       expect(chips()).toEqual([])
-      expect(document.activeElement).toBe(fixture.nativeElement.querySelector('mat-panel-title input'))
+      expect(document.activeElement).toBe(fixture.nativeElement.querySelector('input.main-field'))
     })
 
     it('leave the search box alone when a finger removed the last one: a phone would open its keyboard', async () => {
@@ -2272,7 +2345,7 @@ describe('SearchComponent template', () => {
 
       expect(chips()).toEqual([])
       expect(fixture.componentInstance.query.asText).toEqual(['wetland'])
-      expect(document.activeElement).not.toBe(fixture.nativeElement.querySelector('mat-panel-title input'))
+      expect(document.activeElement).not.toBe(fixture.nativeElement.querySelector('input.main-field'))
     })
 
     it('still pass the focus to the next chip after a tap', async () => {
@@ -2287,10 +2360,10 @@ describe('SearchComponent template', () => {
     })
   })
 
-  // On a first visit the page hands the form its question about counting the visit. Laid out by the
-  // page it stood over the right end of the row of chips and took the clicks meant for a chip there.
-  // The form gives both their place under the panel, so they have to be children of one box, in the
-  // order they are read in: the row, then the question.
+  // The page hands the form the list, and on a first visit its question about counting the visit.
+  // The form lays both out: the question above the list, in one box with the row of chips and after
+  // it, so that the two can never share room, and the list under that box, beside the filters or in
+  // their place.
   describe('what the page hands to the form', () => {
     let page: ComponentFixture<PageWithQuestionComponent>
     let below: HTMLElement
@@ -2298,26 +2371,897 @@ describe('SearchComponent template', () => {
     beforeEach(() => {
       page = TestBed.createComponent(PageWithQuestionComponent)
       page.detectChanges()
-      below = page.nativeElement.querySelector('.search-area > .below-panel')
+      below = page.nativeElement.querySelector('section.results > .below-panel')
     })
 
-    it('stands under the panel, in one box with the row of chips and after it', () => {
+    it('stands above the list, in one box with the row of chips and after it', () => {
       expect(below).toBeTruthy()
-      expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood', 'section'])
-      expect(below.previousElementSibling.tagName.toLowerCase()).toBe('mat-expansion-panel')
+      expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood', 'app-consent'])
+      expect(below.querySelector('app-consent').textContent).toBe('May we count your visit?')
+      // The list follows the box, as the last thing of the results.
+      expect(Array.from(below.parentElement.children).map(el => el.tagName.toLowerCase())).toEqual(['div', 'app-display'])
+      expect(page.nativeElement.querySelectorAll('app-consent, app-display').length).toBe(2)
     })
 
-    it('is outside the panel and its header, which is a button itself', () => {
-      const handedIn = page.nativeElement.querySelector('.handed-in')
-
-      expect(handedIn.closest('mat-expansion-panel')).toBeNull()
-      expect(handedIn.closest('mat-expansion-panel-header')).toBeNull()
+    it('is outside the search row and outside the filters', () => {
+      for (const handedIn of page.nativeElement.querySelectorAll('.handed-in')) {
+        expect(handedIn.closest('.fieldrow')).toBeNull()
+        expect(handedIn.closest('aside.filters')).toBeNull()
+      }
+      expect(page.nativeElement.querySelectorAll('.handed-in').length).toBe(2)
     })
 
     it('leaves the box holding only the row when the page hands in nothing', () => {
-      const own: HTMLElement = fixture.nativeElement.querySelector('.search-area > .below-panel')
+      const own: HTMLElement = fixture.nativeElement.querySelector('section.results > .below-panel')
 
       expect(Array.from(own.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood'])
+      expect(own.nextElementSibling).toBeNull()
+    })
+  })
+})
+
+// The observer the form watches the end of the band with, in the spec's hands.
+class BandWatcher {
+  static made: BandWatcher[] = []
+  watched: Element[] = []
+  constructor(private told: (entries: Partial<IntersectionObserverEntry>[]) => void) {
+    BandWatcher.made.push(this)
+  }
+  observe(element: Element) { this.watched.push(element) }
+  disconnect() { this.watched = [] }
+  /** The line that ends the band is in the window, or has left it at `top` px from the window's top. */
+  sees(inTheWindow: boolean, top: number) {
+    this.told([{ isIntersecting: inTheWindow, boundingClientRect: { top } as DOMRectReadOnly }])
+  }
+}
+
+// The filters' frame. The filters are a region of the page, which two buttons show and hide: one in
+// the row under the search row and one in the search row. In a window from FILTERS_BESIDE px wide
+// they stand beside the list and are open when the page opens; in a narrower one they stand in the
+// list's place and are closed when it opens. The row under the search row also holds the page's
+// heading, which says how many cards the list holds, and a Reset.
+//
+// Drawn with the directive that hands the count the name of a control that is used, and with a
+// count that writes down what it is handed.
+describe('SearchComponent, the filters\' frame', () => {
+  let fixture: ComponentFixture<SearchComponent>
+  let used: jasmine.Spy
+  let sendEvent: jasmine.Spy
+  let width: ReturnType<typeof windowWidth>
+  let scrollTo: jasmine.Spy
+  const observer = window.IntersectionObserver
+
+  const COUNTS = { birdCards: 707, hummingbirdCards: 40, bonusCards: 61, rulingCards: 0, fanArtCards: 255 }
+  const state = (displayedStats: object = COUNTS, more: object = {}) =>
+    ({ app: { activeBonusCards: [], bonusCards: [], translatedContent: {}, displayedStats, ...more } })
+  const rows = (translated: { [text: string]: string }) =>
+    Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
+  const show = (app: ReturnType<typeof state>) => {
+    TestBed.inject(MockStore).setState(app)
+    fixture.detectChanges()
+  }
+
+  /** The form, made in a window that is wide enough for the filters beside the list, or in one that is not. */
+  const made = (wide: boolean) => {
+    width.is(wide)
+    fixture = TestBed.createComponent(SearchComponent)
+    fixture.detectChanges()
+    return fixture.componentInstance
+  }
+  const one = <T extends HTMLElement = HTMLElement>(selector: string) => fixture.nativeElement.querySelector(selector) as T
+  /** The button in the row under the search row, and the button in the search row. */
+  const rowButton = () => one<HTMLButtonElement>('.found > button.filters-toggle')
+  const searchRowButton = () => one<HTMLButtonElement>('.fieldrow button.dockbtn')
+  const filters = () => one('aside.filters')
+  const open = () => one('.lay').classList.contains('is-open')
+  const drawn = (element: HTMLElement) => getComputedStyle(element).display !== 'none'
+  /** What the count was handed since the last look, call by call. */
+  const handed = () => {
+    const calls = used.calls.allArgs()
+    used.calls.reset()
+    return calls
+  }
+  /** A press on a button, and the page as it is once the form has drawn what the press changed. */
+  const press = async (button: HTMLElement) => {
+    button.click()
+    fixture.detectChanges()
+    await fixture.whenStable()
+    fixture.detectChanges()
+  }
+  /** Escape, pressed on what has the keyboard. */
+  const escape = async (on: HTMLElement) => {
+    const key = new KeyboardEvent('keydown', { key: 'Escape', keyCode: 27, bubbles: true, cancelable: true })
+    on.dispatchEvent(key)
+    fixture.detectChanges()
+    await fixture.whenStable()
+    fixture.detectChanges()
+    return key
+  }
+  const type = (field: HTMLInputElement, text: string) => {
+    field.value = text
+    field.dispatchEvent(new Event('input'))
+    fixture.detectChanges()
+  }
+
+  beforeEach(() => {
+    BandWatcher.made = []
+    window.IntersectionObserver = BandWatcher as unknown as typeof IntersectionObserver
+    used = jasmine.createSpy('used')
+    sendEvent = jasmine.createSpy('sendEvent')
+    const cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
+    cookies.getCookie.and.returnValue('')
+    TestBed.configureTestingModule({
+      imports: [
+        NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatButtonModule,
+        MatChipsModule, MatFormFieldModule, MatInputModule, MatIconModule,
+        MatSelectModule, MatTooltipModule, NgxSliderModule, CountDirective,
+      ],
+      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, AnalyticsEventDirective, ...WORDS],
+      providers: [
+        TranslatePipe,
+        provideMockStore({ initialState: state() }),
+        { provide: CookiesService, useValue: cookies },
+        { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open']) },
+        { provide: AnalyticsService, useValue: { pageAddress: () => {}, sendEvent } },
+        { provide: CountService, useValue: { used } },
+        // What a typed search came to is told a second after the typing, which no spec here waits for.
+        { provide: CountSearch, useValue: { typed: () => {} } },
+        { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
+        { provide: Router, useValue: { events: NEVER } },
+      ],
+      // app-stats and the language picker are not under test.
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    width = windowWidth()
+    // The page the specs run in stays where it is.
+    scrollTo = spyOn(window, 'scrollTo')
+  })
+
+  afterEach(() => {
+    fixture?.destroy()
+    window.IntersectionObserver = observer
+  })
+
+  describe('open or closed', () => {
+    it('are open when the form is made in a wide window, and closed when it is made in a narrow one', () => {
+      const wide = made(true)
+      expect([wide.filtersOpen(), wide.wide(), open()]).toEqual([true, true, true])
+      expect(rowButton().getAttribute('aria-expanded')).toBe('true')
+      fixture.destroy()
+
+      const narrow = made(false)
+      expect([narrow.filtersOpen(), narrow.wide(), open()]).toEqual([false, false, false])
+      expect(rowButton().getAttribute('aria-expanded')).toBe('false')
+    })
+
+    // A control of the closed filters is still read: by the form itself, and by whoever asks what
+    // a filter is set to. It is not drawn, and so takes no press and no keyboard.
+    it('are in the page while they are closed too, and are not drawn then', async () => {
+      made(false)
+      expect(filters()).not.toBeNull()
+      expect(filters().querySelectorAll('[role="button"][aria-label="bowl nest"]').length).toBe(1)
+      expect(drawn(filters())).toBe(false)
+
+      await press(rowButton())
+      expect(drawn(filters())).toBe(true)
+
+      await press(rowButton())
+      expect(drawn(filters())).toBe(false)
+      expect(filters().querySelectorAll('[role="button"][aria-label="bowl nest"]').length).toBe(1)
+    })
+
+    it('open when the window becomes wide enough for them beside the list, and close when it becomes narrower', async () => {
+      const form = made(false)
+
+      width.becomes(true)
+      fixture.detectChanges()
+      expect([form.filtersOpen(), form.wide(), form.beside(), open()]).toEqual([true, true, true, true])
+
+      width.becomes(false)
+      fixture.detectChanges()
+      expect([form.filtersOpen(), form.wide(), form.beside(), open()]).toEqual([false, false, false, false])
+
+      // Whatever a press left them as: opened in the narrow window, they close when it has been wide and is narrow again,
+      await press(rowButton())
+      expect(open()).toBe(true)
+      width.becomes(true)
+      width.becomes(false)
+      fixture.detectChanges()
+      expect(open()).toBe(false)
+
+      // and hidden in the wide window, they open when it has been narrow and is wide again.
+      width.becomes(true)
+      fixture.detectChanges()
+      await press(rowButton())
+      expect(open()).toBe(false)
+      width.becomes(false)
+      width.becomes(true)
+      fixture.detectChanges()
+      expect(open()).toBe(true)
+    })
+
+    // The page's shell reads this to tell the list that it has less of the window's width.
+    it('stand beside the list exactly while they are open in a wide window', async () => {
+      const wide = made(true)
+      expect(wide.beside()).withContext('wide, open').toBe(true)
+      await press(rowButton())
+      expect(wide.beside()).withContext('wide, hidden by the button').toBe(false)
+      await press(rowButton())
+      expect(wide.beside()).withContext('wide, shown again by the button').toBe(true)
+      fixture.destroy()
+
+      const narrow = made(false)
+      expect(narrow.beside()).withContext('narrow, closed').toBe(false)
+      await press(rowButton())
+      expect(narrow.filtersOpen()).toBe(true)
+      expect(narrow.beside()).withContext('narrow, opened by the button').toBe(false)
+    })
+
+    it('are told of a change of the window\'s width for as long as the form is there, and no longer', () => {
+      made(false)
+      expect(width.listeners()).toBe(1)
+
+      fixture.destroy()
+      expect(width.listeners()).toBe(0)
+    })
+  })
+
+  describe('the two buttons that show and hide them', () => {
+    it('are buttons that name the filters they show, and say whether those are open', async () => {
+      made(false)
+
+      expect(filters().id).toBe('site-filters')
+      expect(fixture.nativeElement.querySelectorAll('#site-filters').length).toBe(1)
+      for (const button of [rowButton(), searchRowButton()]) {
+        expect(button.tagName).toBe('BUTTON')
+        expect(button.type).toBe('button')
+        expect(button.getAttribute('aria-controls')).toBe('site-filters')
+        expect(button.getAttribute('aria-expanded')).toBe('false')
+        expect(button.textContent).toBe('Filters')
+      }
+
+      await press(rowButton())
+      expect(rowButton().getAttribute('aria-expanded')).toBe('true')
+      expect(rowButton().textContent).toBe('Hide filters')
+
+      await press(rowButton())
+      expect(rowButton().getAttribute('aria-expanded')).toBe('false')
+      expect(rowButton().textContent).toBe('Filters')
+    })
+
+    it('name the filters as a region of the page, under a heading, and no dialog', () => {
+      made(true)
+
+      expect(filters().tagName).toBe('ASIDE')
+      expect(filters().getAttribute('aria-label')).toBe('Filters')
+      expect(filters().querySelector('.filters-head h2').textContent).toBe('Filters')
+      expect(filters().hasAttribute('role')).toBe(false)
+      expect(filters().hasAttribute('aria-modal')).toBe(false)
+    })
+
+    it('say their words in the language where it has them, and that they are English where not', async () => {
+      made(false)
+      const says = (element: Element) => [element.textContent, element.getAttribute('lang'), element.getAttribute('dir')]
+      const heading = () => filters().querySelector('.filters-head h2')
+
+      show(state(COUNTS, { language: 'de', translatedContent: rows({ 'Hide filters': 'Filter ausblenden' }) }))
+      expect(says(rowButton())).toEqual(['Filters', 'en', 'ltr'])
+      expect(says(searchRowButton())).toEqual(['Filters', 'en', 'ltr'])
+      expect(says(heading())).toEqual(['Filters', 'en', 'ltr'])
+      await press(rowButton())
+      expect(says(rowButton())).toEqual(['Filter ausblenden', null, null])
+
+      show(state(COUNTS, { language: 'de', translatedContent: rows({ Filters: 'Filter' }) }))
+      expect(says(rowButton())).toEqual(['Hide filters', 'en', 'ltr'])
+      expect(says(heading())).toEqual(['Filter', null, null])
+      // The region holds every control of the form, so its name cannot say a language.
+      expect(filters().getAttribute('aria-label')).toBe('Filter')
+      expect(filters().hasAttribute('lang')).toBe(false)
+      await press(rowButton())
+      expect(says(rowButton())).toEqual(['Filter', null, null])
+      expect(says(searchRowButton())).toEqual(['Filter', null, null])
+    })
+
+    it('show the filters at a press and hide them at the next, either of them', async () => {
+      made(false)
+
+      await press(rowButton())
+      expect(open()).toBe(true)
+      await press(rowButton())
+      expect(open()).toBe(false)
+
+      await press(searchRowButton())
+      expect(open()).toBe(true)
+      await press(rowButton())
+      expect(open()).toBe(false)
+    })
+
+    // The button of the search row is in the page all the time, so that the keyboard can be handed
+    // back to it. It is drawn while the band above the form has scrolled away, when the search row
+    // is all of the page's head that is in view, and the filters are closed.
+    it('have the one in the search row drawn only while the band has scrolled away and the filters are closed', async () => {
+      const form = made(false)
+      expect(drawn(searchRowButton())).toBe(false)
+
+      form.docked.set(true)
+      fixture.detectChanges()
+      expect(one('.fieldrow').classList.contains('is-docked')).toBe(true)
+      expect(drawn(searchRowButton())).toBe(true)
+
+      await press(searchRowButton())
+      expect(open()).toBe(true)
+      expect(drawn(searchRowButton())).toBe(false)
+      expect(searchRowButton()).not.toBeNull()
+
+      await press(rowButton())
+      expect(drawn(searchRowButton())).toBe(true)
+
+      form.docked.set(false)
+      fixture.detectChanges()
+      expect(drawn(searchRowButton())).toBe(false)
+    })
+
+    it('take the band for scrolled away when the line that ends it has left the window at its top', () => {
+      const form = made(false)
+      const [watcher] = BandWatcher.made
+      expect(BandWatcher.made.length).toBe(1)
+      expect(watcher.watched).toEqual([one('.band-end')])
+      // The line stands before the search row, as the first thing of the form.
+      expect(one('.band-end').nextElementSibling).toBe(one('.fieldrow'))
+      expect(form.docked()).toBe(false)
+
+      watcher.sees(false, -1)
+      expect(form.docked()).toBe(true)
+
+      watcher.sees(true, 0)
+      expect(form.docked()).toBe(false)
+
+      // Out of the window at its lower edge: the band is still to come, and has not scrolled away.
+      watcher.sees(false, 900)
+      expect(form.docked()).toBe(false)
+
+      fixture.destroy()
+      expect(watcher.watched).toEqual([])
+    })
+
+    it('hand the count that the filters were opened or hidden, once for each press', async () => {
+      made(false)
+      expect(handed()).toEqual([])
+
+      await press(rowButton())
+      expect(handed()).toEqual([['filters-opened']])
+      await press(rowButton())
+      expect(handed()).toEqual([['filters-hidden']])
+
+      await press(searchRowButton())
+      expect(handed()).toEqual([['filters-opened']])
+      await press(rowButton())
+      expect(handed()).toEqual([['filters-hidden']])
+
+      // In a wide window the first press hides them.
+      fixture.destroy()
+      made(true)
+      await press(rowButton())
+      expect(handed()).toEqual([['filters-hidden']])
+      await press(rowButton())
+      expect(handed()).toEqual([['filters-opened']])
+    })
+
+    // No visitor pressed anything: the page opened, or the window changed its width.
+    it('hand the count nothing when the form is made with the filters open, or when the window\'s width opens or closes them', () => {
+      made(true)
+      expect(open()).toBe(true)
+      expect(handed()).toEqual([])
+
+      width.becomes(false)
+      fixture.detectChanges()
+      expect(open()).toBe(false)
+      width.becomes(true)
+      fixture.detectChanges()
+      expect(open()).toBe(true)
+
+      expect(handed()).toEqual([])
+      expect(sendEvent).not.toHaveBeenCalled()
+    })
+  })
+
+  // In a narrow window the filters stand in the list's place: the page is brought to the row under
+  // the search row, which the filters then follow, and the keyboard is handed to the filters. In a
+  // wide window they stand beside the list, and a press on the row's button moves neither.
+  describe('the page and the keyboard when they open', () => {
+    /** How far under the search row's lower edge the row under it begins, with the page scrolled to `y`. */
+    const underTheSearchRow = (y: number) =>
+      window.scrollY + one('.found').getBoundingClientRect().top - y - one('.fieldrow').offsetHeight
+
+    it('hand the keyboard to the filters and bring the page to the row under the search row, in a narrow window', async () => {
+      made(false)
+      rowButton().focus()
+
+      await press(rowButton())
+
+      expect(document.activeElement).toBe(filters())
+      // No control, and no stop of the Tab key: the keyboard is only handed to it.
+      expect(filters().getAttribute('tabindex')).toBe('-1')
+      expect(scrollTo).toHaveBeenCalledTimes(1)
+      const [x, y] = scrollTo.calls.mostRecent().args
+      expect(x).toBe(0)
+      expect(underTheSearchRow(y)).toBeGreaterThanOrEqual(0)
+      expect(underTheSearchRow(y)).toBeLessThan(16)
+    })
+
+    it('leave the keyboard on the button and the page where it is, in a wide window', async () => {
+      made(true)
+      rowButton().focus()
+
+      await press(rowButton())
+      await press(rowButton())
+
+      expect(open()).toBe(true)
+      expect(document.activeElement).toBe(rowButton())
+      expect(scrollTo).not.toHaveBeenCalled()
+    })
+
+    // That button is not drawn while the filters are open, and a button that is gone keeps no keyboard.
+    it('hand the keyboard to the filters when the button of the search row opened them, in a wide window too', async () => {
+      const form = made(true)
+      await press(rowButton())
+      form.docked.set(true)
+      fixture.detectChanges()
+      searchRowButton().focus()
+
+      await press(searchRowButton())
+
+      expect(open()).toBe(true)
+      expect(document.activeElement).toBe(filters())
+      expect(scrollTo).not.toHaveBeenCalled()
+    })
+  })
+
+  // At the foot of the filters, which stays in view. In a window where the filters stand in the
+  // list's place it is the way to the list.
+  describe('the button that shows the cards', () => {
+    const showCards = () => one<HTMLButtonElement>('aside.filters > .dock > button.show-cards')
+
+    it('says how many cards it shows', () => {
+      made(false)
+      expect(showCards().textContent.trim()).toBe('Show 808 cards')
+      expect(showCards().type).toBe('button')
+
+      show(state({ ...COUNTS, birdCards: 1, hummingbirdCards: 0, bonusCards: 0 }))
+      expect(showCards().textContent.trim()).toBe('Show 1 card')
+
+      show(state({ ...COUNTS, birdCards: 0, hummingbirdCards: 0, bonusCards: 0 }))
+      expect(showCards().textContent.trim()).toBe('Show 0 cards')
+    })
+
+    it('closes the filters and hands the keyboard back to the button that opened them', async () => {
+      made(false)
+      await press(rowButton())
+      expect(open()).toBe(true)
+
+      await press(showCards())
+
+      expect(open()).toBe(false)
+      expect(document.activeElement).toBe(rowButton())
+    })
+
+    // It is counted by its own name, by the directive on it, and not as a press that hid the filters.
+    it('hands the count its own name, once, and not that the filters were hidden', async () => {
+      made(false)
+      await press(rowButton())
+      handed()
+
+      await press(showCards())
+
+      expect(handed()).toEqual([['filters-show-cards']])
+    })
+
+    it('says its words in the language where it has them, and that they are English where not', () => {
+      made(false)
+      const says = () => [showCards().textContent.trim(), showCards().getAttribute('lang'), showCards().getAttribute('dir')]
+
+      show(state(COUNTS, { language: 'de', translatedContent: {} }))
+      expect(says()).toEqual(['Show 808 cards', 'en', 'ltr'])
+
+      show(state(COUNTS, { language: 'de', translatedContent: rows({ 'Show {n} cards': '{n} Karten zeigen' }) }))
+      expect(says()).toEqual(['808 Karten zeigen', null, null])
+
+      // The sentence for one card is a row of its own.
+      show(state({ ...COUNTS, birdCards: 1, hummingbirdCards: 0, bonusCards: 0 },
+        { language: 'de', translatedContent: rows({ 'Show {n} cards': '{n} Karten zeigen' }) }))
+      expect(says()).toEqual(['Show 1 card', 'en', 'ltr'])
+    })
+  })
+
+  // Escape closes the filters where they stand in the list's place, and the keyboard goes back to
+  // the button that opened them. Where they stand beside the list they cover nothing, and stay.
+  describe('Escape', () => {
+    const nest = () => one('[role="button"][aria-label="bowl nest"]')
+
+    it('closes the filters in a narrow window and hands the keyboard to the button that opened them', async () => {
+      made(false)
+      await press(rowButton())
+      expect(document.activeElement).toBe(filters())
+
+      const key = await escape(nest())
+
+      expect(open()).toBe(false)
+      expect(document.activeElement).toBe(rowButton())
+      // Stopped by nobody: a dialog over the page would hear it too, and there is none.
+      expect(key.defaultPrevented).toBe(false)
+    })
+
+    it('hands the keyboard to the button of the search row when that one opened them and is drawn again', async () => {
+      const form = made(false)
+      form.docked.set(true)
+      fixture.detectChanges()
+      await press(searchRowButton())
+      expect(open()).toBe(true)
+
+      await escape(filters())
+
+      expect(open()).toBe(false)
+      expect(document.activeElement).toBe(searchRowButton())
+    })
+
+    // The band is back in view, so the button of the search row is not drawn: the keyboard goes to the row's.
+    it('hands the keyboard to the button of the row when the one that opened them is not drawn any more', async () => {
+      const form = made(false)
+      form.docked.set(true)
+      fixture.detectChanges()
+      await press(searchRowButton())
+      form.docked.set(false)
+      fixture.detectChanges()
+
+      await escape(filters())
+
+      expect(open()).toBe(false)
+      expect(document.activeElement).toBe(rowButton())
+    })
+
+    it('closes them from the button that hides them, which says that they are open', async () => {
+      made(false)
+      await press(rowButton())
+      rowButton().focus()
+
+      await escape(rowButton())
+
+      expect(open()).toBe(false)
+      expect(document.activeElement).toBe(rowButton())
+    })
+
+    it('does nothing in a wide window, where the filters stand beside the list', async () => {
+      made(true)
+      nest().focus()
+
+      await escape(nest())
+
+      expect(open()).toBe(true)
+      expect(document.activeElement).toBe(nest())
+    })
+
+    it('does nothing while the filters are closed', async () => {
+      made(false)
+      one('input.main-field').focus()
+
+      await escape(one('input.main-field'))
+
+      expect(open()).toBe(false)
+      expect(document.activeElement).toBe(one('input.main-field'))
+    })
+
+    // A list of choices that a control of the form has open takes the key for itself: the control
+    // says that it has one open. The next Escape is the filters'.
+    it('leaves the key to a control of the filters that has a list open, and closes the filters at the next', async () => {
+      made(false)
+      await press(rowButton())
+      const expansions = one('.expansion-wrapper mat-select')
+      await press(expansions.querySelector('.mat-mdc-select-trigger'))
+      expect(expansions.getAttribute('aria-expanded')).toBe('true')
+
+      await escape(expansions)
+
+      expect(expansions.getAttribute('aria-expanded')).toBe('false')
+      expect(open()).toBe(true)
+
+      await escape(expansions)
+
+      expect(open()).toBe(false)
+    })
+
+    it('is told to the count by no name, whatever it does', async () => {
+      made(false)
+      await press(rowButton())
+      handed()
+
+      await escape(nest())
+      await escape(one('input.main-field'))
+
+      expect(handed()).toEqual([])
+    })
+  })
+
+  // The page's heading says how many cards the list holds, and is told to a screen reader when the
+  // number changes.
+  describe('the page\'s heading', () => {
+    const heading = () => one('.found > h1.count')
+
+    it('says how many cards the list holds: its birds, hummingbirds and bonus cards, and no ruling among them', () => {
+      made(false)
+
+      expect(heading().textContent).toBe('808 cards')
+      expect(fixture.nativeElement.querySelectorAll('h1').length).toBe(1)
+
+      show(state({ birdCards: 12, hummingbirdCards: 3, bonusCards: 2, rulingCards: 57, fanArtCards: 5 }))
+      expect(heading().textContent).toBe('17 cards')
+
+      show(state({ ...COUNTS, birdCards: 0, hummingbirdCards: 0, bonusCards: 0 }))
+      expect(heading().textContent).toBe('0 cards')
+    })
+
+    it('says "1 card" for one, whichever kind of card it is', () => {
+      made(false)
+
+      for (const kind of ['birdCards', 'hummingbirdCards', 'bonusCards']) {
+        show(state({ ...COUNTS, birdCards: 0, hummingbirdCards: 0, bonusCards: 0, [kind]: 1 }))
+        expect(heading().textContent).withContext(kind).toBe('1 card')
+      }
+    })
+
+    it('is told to a screen reader when it changes, whole and without haste', () => {
+      made(false)
+
+      expect(heading().getAttribute('aria-live')).toBe('polite')
+      expect(heading().getAttribute('aria-atomic')).toBe('true')
+    })
+
+    it('stands between the button that shows the filters and Reset, in the row under the search row', () => {
+      made(false)
+
+      expect(Array.from(one('.found').children).map(child => child.className)).toEqual(['btn filters-toggle', 'count', 'textbtn row-reset'])
+      expect(one('.fieldrow').compareDocumentPosition(one('.found')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+    })
+
+    it('says its words in the language where it has them, and that they are English where not', () => {
+      made(false)
+      const says = () => [heading().textContent, heading().getAttribute('lang'), heading().getAttribute('dir')]
+      expect(says()).toEqual(['808 cards', null, null])
+
+      show(state(COUNTS, { language: 'de', translatedContent: {} }))
+      expect(says()).toEqual(['808 cards', 'en', 'ltr'])
+
+      show(state(COUNTS, { language: 'de', translatedContent: rows({ '{n} cards': '{n} Karten' }) }))
+      expect(says()).toEqual(['808 Karten', null, null])
+
+      // The sentence for one card is a row of its own.
+      const one$ = { ...COUNTS, birdCards: 1, hummingbirdCards: 0, bonusCards: 0 }
+      show(state(one$, { language: 'de', translatedContent: rows({ '{n} cards': '{n} Karten' }) }))
+      expect(says()).toEqual(['1 card', 'en', 'ltr'])
+
+      show(state(one$, { language: 'de', translatedContent: rows({ '{n} cards': '{n} Karten', '1 card': '1 Karte' }) }))
+      expect(says()).toEqual(['1 Karte', null, null])
+    })
+  })
+
+  // Two buttons reset the form: one in the row under the search row, which is in view with the
+  // filters closed, and the form's own in the foot of the filters.
+  describe('Reset', () => {
+    const RESETS: [string, string][] = [
+      ['in the row under the search row', '.found > button.row-reset'],
+      ['in the foot of the filters', 'aside.filters > .dock > button[aria-label="Reset all filters"]'],
+    ]
+    const bonusField = () => one<HTMLInputElement>('.long-field input')
+    const mainField = () => one<HTMLInputElement>('input.main-field')
+
+    for (const [where, selector] of RESETS) {
+      it(`${where} clears the search, the filters and what is typed into the bonus cards field, and keeps the sets`, async () => {
+        const form = made(true)
+        type(mainField(), 'heron')
+        one('[role="button"][aria-label="bowl nest"]').click()
+        one('[role="button"][aria-label="fish"]').click()
+        one('[role="button"][aria-label="British Birds promo pack"]').click()
+        one('.rulings-toggle').click()
+        type(bonusField(), 'anat')
+        fixture.detectChanges()
+        expect(form.query.main).toBe('heron')
+        expect(form.query.nest.cavity).toBe(false)
+        expect(form.bonusControl.value).toBe('anat')
+
+        await press(one(selector))
+
+        expect(form.query).toEqual({ ...defaultQuery(), promoPack: { ...defaultQuery().promoPack, promoUK: false } })
+        expect(mainField().value).toBe('')
+        expect(form.bonusControl.value).toBe('')
+        expect(bonusField().value).toBe('')
+        // The sets are the visitor's own from the press that switched one: the plain address stands for them.
+        expect((TestBed.inject(ADDRESS_BAR) as FakeAddressBar).search()).toBe('')
+      })
+
+      // Letters that the field holds and its control does not know: a pick from the suggestions
+      // empties the control and can leave what was typed in the field.
+      it(`${where} empties the bonus cards field of letters that only the field holds`, async () => {
+        const form = made(true)
+        bonusField().value = 'anat'
+        expect(form.bonusControl.value).toBeFalsy()
+
+        await press(one(selector))
+
+        expect(bonusField().value).toBe('')
+      })
+
+      it(`${where} hands the count the one name of Reset, and tells Analytics what Reset always told it`, async () => {
+        made(true)
+        expect(one(selector).getAttribute('appCount')).toBe('filter-reset')
+        handed()
+
+        await press(one(selector))
+
+        expect(handed()).toEqual([['filter-reset']])
+        expect(sendEvent.calls.allArgs().map(([name, parameters]) => `${name}/${parameters.event_label}`)).toEqual(['Reset filter/'])
+      })
+    }
+
+    it('is named "Reset" in the row, with its symbol kept from a screen reader', () => {
+      made(false)
+      const reset = one('.found > button.row-reset')
+
+      expect(reset.querySelector('span').textContent).toBe('Reset')
+      expect(reset.querySelector('mat-icon').getAttribute('aria-hidden')).toBe('true')
+      expect(reset.getAttribute('type')).toBe('button')
+    })
+  })
+
+  // A text field in a row of its own, which stays at the window's top. The line under the row
+  // says what the field searches.
+  describe('the search field', () => {
+    const field = () => one<HTMLInputElement>('.fieldrow input.main-field')
+    const hint = () => one('.hintrow > .hint')
+
+    it('is a text field named "Search birds and bonus cards", which it also says while it is empty', () => {
+      made(false)
+
+      expect(field().type).toBe('text')
+      expect(field().getAttribute('aria-label')).toBe('Search birds and bonus cards')
+      expect(field().getAttribute('placeholder')).toBe('Search birds and bonus cards')
+      expect(field().closest('[role="search"]')).toBe(one('.fieldrow .perch'))
+      // The one text field of the row, and the first of the form: a removed chip hands the keyboard to it.
+      expect(fixture.nativeElement.querySelector('input')).toBe(field())
+    })
+
+    it('is described by the line under the search row, which says what it searches', () => {
+      made(false)
+
+      expect(document.getElementById(field().getAttribute('aria-describedby'))).toBe(hint())
+      expect(hint().textContent).toBe('Name, scientific name or power text.')
+      expect(one('.fieldrow').nextElementSibling).toBe(hint().parentElement)
+    })
+
+    it('searches with what is typed, at every letter, and writes it to the address', () => {
+      const form = made(false)
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+
+      type(field(), 'h')
+      expect(form.query.main).toBe('h')
+      type(field(), 'heron')
+
+      expect(form.query.main).toBe('heron')
+      expect(bar.entries).toEqual(['', '?find=heron'])
+    })
+
+    it('tells Analytics of a press on the field or on the button that clears it what a press on the field always told it', () => {
+      made(false)
+
+      field().click()
+      type(field(), 'osprey')
+      one('.fieldrow button.fieldbtn').click()
+      expect(sendEvent.calls.allArgs().map(([name]) => name)).toEqual(['Main search', 'Main search'])
+
+      // The buttons that show the filters are no part of the field.
+      sendEvent.calls.reset()
+      searchRowButton().click()
+      rowButton().click()
+      expect(sendEvent).not.toHaveBeenCalled()
+    })
+
+    it('says its name and its line in the language where it has them, and the line says that it is English where not', () => {
+      made(false)
+      const says = () => [field().getAttribute('aria-label'), field().getAttribute('placeholder'), hint().textContent]
+      const mark = (element: Element) => [element.getAttribute('lang'), element.getAttribute('dir')]
+
+      show(state(COUNTS, { language: 'de', translatedContent: {} }))
+      expect(says()).toEqual(['Search birds and bonus cards', 'Search birds and bonus cards', 'Name, scientific name or power text.'])
+      expect(mark(hint())).toEqual(['en', 'ltr'])
+      // What is typed into the field is the visitor's, in whatever language: the field says none.
+      expect(mark(field())).toEqual([null, null])
+
+      show(state(COUNTS, { language: 'de', translatedContent: rows({
+        'Search birds and bonus cards': 'Vögel und Bonuskarten suchen',
+        'Name, scientific name or power text.': 'Name, wissenschaftlicher Name oder Fähigkeitstext.',
+      }) }))
+      expect(says())
+        .toEqual(['Vögel und Bonuskarten suchen', 'Vögel und Bonuskarten suchen', 'Name, wissenschaftlicher Name oder Fähigkeitstext.'])
+      expect(mark(hint())).toEqual([null, null])
+      expect(mark(field())).toEqual([null, null])
+    })
+  })
+
+  // In the search row, at the field's end, while there is something to clear.
+  describe('the button that clears the search field', () => {
+    const field = () => one<HTMLInputElement>('.fieldrow input.main-field')
+    const clear = () => one<HTMLButtonElement>('.fieldrow button.fieldbtn')
+
+    it('is there only while the field holds text', () => {
+      made(false)
+      expect(clear()).toBeNull()
+
+      type(field(), 'o')
+      expect(clear()).not.toBeNull()
+
+      type(field(), '')
+      expect(clear()).toBeNull()
+    })
+
+    it('is a button named "Clear", with its symbol kept from a screen reader', () => {
+      made(false)
+      type(field(), 'osprey')
+
+      expect(clear().type).toBe('button')
+      expect(clear().getAttribute('aria-label')).toBe('Clear')
+      expect(clear().querySelector('mat-icon').getAttribute('aria-hidden')).toBe('true')
+      expect(clear().hasAttribute('lang')).toBe(false)
+    })
+
+    it('clears the field, searches for everything again and hands the keyboard to the field', async () => {
+      const form = made(false)
+      const store = TestBed.inject(MockStore)
+      type(field(), 'osprey')
+      expect(form.query.main).toBe('osprey')
+      const dispatch: jasmine.Spy = spyOn(store, 'dispatch').and.callThrough()
+      clear().focus()
+
+      await press(clear())
+
+      expect(form.query.main).toBe('')
+      expect(field().value).toBe('')
+      expect(clear()).toBeNull()
+      expect(document.activeElement).toBe(field())
+      expect(dispatch.calls.allArgs().map(([action]) => action).filter(action => action.type === search.type))
+        .toEqual([{ ...defaultQuery(), type: search.type }])
+      expect((TestBed.inject(ADDRESS_BAR) as FakeAddressBar).search()).toBe('')
+    })
+
+    it('hands the count its own name, once', async () => {
+      made(false)
+      type(field(), 'osprey')
+      expect(handed()).toEqual([['search-typed']])
+
+      await press(clear())
+
+      expect(handed()).toEqual([['search-cleared']])
+    })
+
+    it('leaves the filters as they are', async () => {
+      made(false)
+      type(field(), 'osprey')
+      await press(clear())
+      expect(open()).toBe(false)
+
+      await press(rowButton())
+      type(field(), 'osprey')
+      await press(clear())
+      expect(open()).toBe(true)
+    })
+
+    it('is named in the language where it has the word, and says that its name is English where not', () => {
+      made(false)
+      type(field(), 'osprey')
+      const says = () => [clear().getAttribute('aria-label'), clear().getAttribute('lang'), clear().getAttribute('dir')]
+
+      show(state(COUNTS, { language: 'de', translatedContent: {} }))
+      expect(says()).toEqual(['Clear', 'en', 'ltr'])
+
+      show(state(COUNTS, { language: 'de', translatedContent: rows({ Clear: 'Leeren' }) }))
+      expect(says()).toEqual(['Leeren', null, null])
     })
   })
 })

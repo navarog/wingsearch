@@ -167,7 +167,7 @@ const ENDS = ['birdle-out-of-tries', 'birdle-gave-up']
  * one, so that a name added there is a line changed here, in a file whose name says what it is.
  */
 const CONTROLS = [
-  'search-typed', 'filters-opened', 'bonus-filter',
+  'search-typed', 'search-cleared', 'filters-opened', 'filters-hidden', 'filters-show-cards', 'bonus-filter',
   'filter-power', 'filter-food', 'filter-nest', 'filter-beak',
   'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost',
   'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-reset',
@@ -176,7 +176,7 @@ const CONTROLS = [
   'card-words-fold', 'related-rulings-fold', 'ruling-note',
   'bird-part-jump', 'bird-part-box', 'bird-map-switched',
   'link-species', 'link-source', 'fan-art-submit',
-  'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
+  'home-link', 'cards-link', 'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
 ]
 const EVERY_NAME = ['/', '/birdle', ...TRIES, ...ENDS, ...CONTROLS]
 /** What is no name of a control, each handed to the service as if it were one. */
@@ -1975,7 +1975,7 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(37)
+      expect(CONTROL_NAMES.length).toBe(42)
       expect(VIEW_NAMES.length).toBe(7)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))
     })

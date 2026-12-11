@@ -1,8 +1,7 @@
 @if (stats$ | async; as stats) {
   <div class="stats-container">
-    <!-- The rulings toggle used to live here, but at 71px it was what pushed the habitat
-         column out of the 652px panel header. It is in the search form's right-hand column
-         now (`.rulings-wrapper`), which had room. -->
+    <!-- The rulings toggle used to live here, among the counts. It is in the search form's
+         right-hand column (`.rulings-wrapper`), which had room for it. -->
     <!-- Each count is a button: the keyboard reaches it, Space and Enter press it, and a screen
          reader is told its count and its picture's name, and whether it is pressed. A count of a
          kind of card is pressed while that kind is in the list. Its tooltip says what the next

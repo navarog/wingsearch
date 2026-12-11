@@ -1,6 +1,6 @@
 import { Location } from '@angular/common'
 import { SpyLocation } from '@angular/common/testing'
-import { Component, NO_ERRORS_SCHEMA } from '@angular/core'
+import { Component, NO_ERRORS_SCHEMA, signal } from '@angular/core'
 import { TestBed } from '@angular/core/testing'
 import { Dialog } from '@angular/cdk/dialog'
 import { Title } from '@angular/platform-browser'
@@ -13,6 +13,7 @@ import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { routes } from './app-routing.module'
 import { AppComponent } from './app.component'
+import { BandComponent } from './band/band.component'
 import { CookiesService } from './cookies.service'
 import { cardNumber } from './count-families'
 import { COUNT_ADDRESSES, COUNT_WINDOW, CountService, LIVE_HOST, pageKind } from './count.service'
@@ -31,7 +32,7 @@ import { WORDS } from './words.directive'
 // whether the site has the page. These specs hold each door of the page in the app to that flag,
 // both ways, whatever the flag says today:
 //
-// - the link above the list, which is also the one thing that opens the page;
+// - the door to it in the band at the page's head, which is also the one thing that opens the page;
 // - the page's dialog;
 // - the page's address, with a question and without;
 // - what the count is told.
@@ -52,6 +53,15 @@ const addressToldOnly = () => ({ provide: ViewAddressService, useValue: jasmine.
 @Component({ standalone: false, template: '' })
 class PageComponent { }
 
+/**
+ * The search form as the shell needs it here, where the form is not under test: the shell asks it
+ * whether the filters stand beside the list, and it holds what the shell hands it.
+ */
+@Component({ standalone: false, selector: 'app-search', template: '<ng-content></ng-content>' })
+class SearchFormStandInComponent {
+  readonly beside = signal(false)
+}
+
 describe('the rules question page behind its flag', () => {
   afterEach(() => {
     tryRulesPage()
@@ -70,15 +80,15 @@ describe('the rules question page behind its flag', () => {
     describe(on ? 'with the page' : 'without the page', () => {
       beforeEach(() => tryRulesPage(on))
 
-      // ---- the link above the list ----
+      // ---- the door in the band ----
 
-      /** The shell, drawn with its own template; the parts it names are not built. */
+      /** The shell, drawn with its own template and with the band, which holds the doors; the other parts it names are not built. */
       function shell(path = ''): HTMLElement {
         const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
         Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
         TestBed.configureTestingModule({
           imports: [RouterTestingModule],
-          declarations: [AppComponent, ...WORDS],
+          declarations: [AppComponent, BandComponent, SearchFormStandInComponent, ...WORDS],
           providers: [
             { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
             { provide: AnalyticsService, useValue: analytics },
@@ -98,22 +108,44 @@ describe('the rules question page behind its flag', () => {
         return fixture.nativeElement
       }
 
-      it(on ? 'draws the link to it above the list, before the puzzle\'s' : 'draws no link to it: the puzzle\'s has the row alone', () => {
+      const doors = on
+        ? 'draws the door to it in the band, after the door to the cards and before the puzzle\'s'
+        : 'draws no door to it in the band: the doors to the cards and to the puzzle share the band, with no gap for a third'
+      it(doors, () => {
         const el = shell()
-        const row = Array.from(el.querySelector('.list-links').children, child => child.tagName.toLowerCase())
+        const band: HTMLElement = el.querySelector('app-site-band nav.doors')
+        const row = Array.from(band.children) as HTMLElement[]
 
-        expect(row).toEqual(on ? ['app-ruling-finder-link', 'app-daily-link'] : ['app-daily-link'])
+        expect(row.map(door => door.tagName.toLowerCase()))
+          .toEqual(on ? ['a', 'app-ruling-finder-link', 'app-daily-link'] : ['a', 'app-daily-link'])
+        expect(row[0].textContent).toBe('Cards')
         expect(el.querySelectorAll('app-ruling-finder-link').length).toBe(on ? 1 : 0)
-        // The row is where it was, between the search form and the list.
-        expect(Array.from(el.children, child => child.tagName.toLowerCase() + (child.className ? '.' + child.className : '')).slice(0, 3))
-          .toEqual(['app-search', 'div.list-links', 'app-display'])
+        // The doors fill the band's row between them, each beginning where the one before ends:
+        // no room is kept for a door that is not there.
+        const boxes = row.map(door => door.getBoundingClientRect())
+        const style = getComputedStyle(band)
+        const [left, right] = [band.getBoundingClientRect().left + parseFloat(style.borderLeftWidth) + parseFloat(style.paddingLeft),
+          band.getBoundingClientRect().right - parseFloat(style.borderRightWidth) - parseFloat(style.paddingRight)]
+        expect(right - left).toBeGreaterThan(100)
+        expect(boxes[0].left).toBeCloseTo(left, 0)
+        expect(boxes[boxes.length - 1].right).toBeCloseTo(right, 0)
+        for (const [at, box] of boxes.entries()) {
+          expect(box.width).withContext(`door ${at}`).toBeGreaterThan(44)
+          if (at > 0) {
+            expect(box.left).withContext(`door ${at}`).toBeCloseTo(boxes[at - 1].right, 0)
+          }
+        }
+        // The band is the first thing of the page, above the search form, and the form holds the list.
+        expect(Array.from(el.children, child => child.tagName.toLowerCase()).slice(0, 2)).toEqual(['app-site-band', 'app-search'])
+        expect(el.querySelector('app-search > app-display')).not.toBeNull()
       })
 
-      it(`${on ? 'draws the link' : 'draws no link'} on the address the page had, too`, () => {
+      it(`${on ? 'draws the door' : 'draws no door'} on the address the page had, too`, () => {
         const el = shell(`/${RULINGS_PATH}${PINK}`)
 
         expect(el.querySelectorAll('app-ruling-finder-link').length).toBe(on ? 1 : 0)
-        expect(el.querySelectorAll('.list-links app-daily-link').length).toBe(1)
+        expect(el.querySelectorAll('app-site-band nav.doors > app-daily-link').length).toBe(1)
+        expect(el.querySelectorAll('app-daily-link').length).toBe(1)
       })
 
       // ---- the dialog ----
@@ -317,7 +349,7 @@ describe('the rules question page behind its flag', () => {
         Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
         TestBed.configureTestingModule({
           imports: [RouterTestingModule],
-          declarations: [AppComponent],
+          declarations: [AppComponent, SearchFormStandInComponent],
           providers: [
             { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
             { provide: AnalyticsService, useValue: analytics },

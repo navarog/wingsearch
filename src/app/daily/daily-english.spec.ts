@@ -346,7 +346,7 @@ describe('DailyPageComponent in another language', () => {
   })
 })
 
-// The line on the list that leads to the puzzle: the name is a name, the words are rows.
+// The door of the band that leads to the puzzle: the name is a name, the words are rows.
 describe('DailyLinkComponent in another language', () => {
   @Component({ standalone: false, template: '<app-daily-link></app-daily-link>' })
   class HostComponent {}
@@ -370,7 +370,9 @@ describe('DailyLinkComponent in another language', () => {
 
   it('marks its words as English where the language lacks them, and follows a file that arrives late', () => {
     const { fixture, link, store } = draw({ app: { ...initialState, language: 'de', translatedContent: {} } })
-    const [name, what, action] = [...link.querySelectorAll('span span')]
+    // The name, and after it, in one element, what the puzzle is and the word that asks to play.
+    const [name, what, action] = [link.querySelector(':scope > .name'), ...link.querySelectorAll(':scope > .about > span')]
+    expect(action.classList).toContain('action')
     expect([unmarked(name), english(what), english(action)]).toEqual([true, true, true])
     store.setState({ app: { ...initialState, language: 'de', translatedContent: rows({ [SHELL_WORDS.play]: 'Spielen' }) } })
     fixture.detectChanges()
