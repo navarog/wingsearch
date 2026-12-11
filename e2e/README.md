@@ -307,6 +307,9 @@ The bar of a bird's page must draw none: its cross is a character of a font the 
 
 [logo.spec.ts](logo.spec.ts) is about the site's logo, which no page draws: it is the tab's icon and the icons of the installed app.
 Every file of it is made by `scripts/images/pwa-icons.mjs` from one drawing, `scripts/images/logo.svg`, and that script reads the drawing's shapes and draws them itself.
+The picture that a shared link shows holds the logo's mark as well and is no subject of this spec:
+`tools/card-pages/share-picture.test.mjs` holds it on the build,
+to a new run of the script that makes it.
 So the test takes each file of the build as this browser decodes it (each icon, and each of the three pictures of `favicon.ico` as a file of its own) and the drawing as this browser draws it,
 and compares the two pixel for pixel.
 A browser smooths an edge in coarse steps, so it draws the drawing eight times as wide and a pixel is the average of its finer pixels; no channel of any pixel may then be more than 24 of 255 away.
@@ -368,7 +371,11 @@ the first screen,
 the open filter panel and a card opened from the list must come back with no failed request,
 no picture without a width of its own (which is what the browser draws as a broken picture),
 no font that failed to load,
-and the birds of the first screen answered by the worker.
+and the birds of the first screen answered by the worker:
+the pictures of the cards near the first screen,
+which for the test's visitor,
+who has chosen nothing,
+are the historical plates of the birds that have one and the silhouettes of the others.
 The card that is opened is the first bird of the list that has no historical plate: the page of a bird that has one asks for more, and has tests of its own (below).
 With the panel open the tiles are below the screen, so the test scrolls to that one before it clicks, as a visitor has to.
 On the desktop screen that is far enough down for the list to make its next 18 cards ready, below the screen.
@@ -395,40 +402,50 @@ the file of the players' pictures and the list of the birds that have a map of r
 which a bird's page asks for when the first one of a visit opens,
 the worker's own look for a new version,
 and the birds:
-in the first test those of cards the visit did not show,
+in the first test the silhouettes of cards the visit did not show,
 in the second all of them.
+A historical plate is named by itself in both:
+for a plate the worker asks the network before it looks at what it keeps,
+so its own request fails for a plate it keeps as well,
+and what the page is answered for the plates of the first screen is read from its responses.
 A cut connection is checked, not assumed: a file the worker does not keep is asked for and must not arrive.
 
-Two tests are about the page of a bird that has a historical plate,
+Three tests are about the page of a bird that has a historical plate,
 which shows the plate to every visitor and asks for the file of credits,
 the file of boxes and,
 when the plate's place comes into view,
 the plate's picture.
 The worker fetches none of the three by itself, so what such a page is without a connection follows what the visitor has read.
-The visitor of both tests has chosen nothing for the cards, and each finds its birds on the first screen of the list by the credits file, so neither stands on a bird's name.
+Each finds its birds on the first screen of the list by the credits file, so none stands on a bird's name.
 After a visit to the list alone,
+by a visitor who has chosen nothing,
 the page of a bird that has a plate must ask for the two files,
 get neither,
 and be the page of a bird without a plate:
 no place for one,
 two columns at 1280px,
-no picture of the pack asked for and no picture broken.
+no larger picture asked for and no picture broken,
+beside a card that is painted with the plate,
+which the worker has from the list.
 After a visit that read one bird's page down to its plate,
 that page must be what it was with a connection:
 the same lines of credit and the same picture,
 which on the phone's screen is the plate's larger one.
-The page of a second bird,
-which the visit did not read,
-must have that plate's own credit under a frame that is empty:
+That is one test for a visitor who has chosen nothing and one for a visitor who chose the silhouettes, and the page of a second bird, which the visit did not read, is what tells them apart.
+For the visitor who has chosen nothing the worker has the picture that bird's card in the list was painted with,
+so the plate must be drawn from it,
+with its credit under it and no picture broken;
+on the phone the larger picture is asked for first and the worker answers 504 for it.
+For the visitor who chose the silhouettes that page must have that plate's own credit under a frame that is empty:
 the worker answers the page with 504 for the picture (on the phone for the larger one first, which the page gives up, and then for the card's),
 the `<img>` has no picture and keeps its words for a screen reader,
 and inside its border the frame is one colour,
 read from a screenshot,
 so nothing stands in the picture's place.
 That last page is pinned as it is today, and whether the place should be given up then is an open question.
-These two tests name more requests that may fail than the others do:
+These three tests name more requests that may fail than the others do:
 the two files in the first,
-and in the second the plates' pictures,
+and in all three the plates' pictures,
 because the worker asks the network for a plate's picture before it looks at what it keeps,
 and that request of its own fails for either bird.
 What the page itself is answered for a picture is read from its responses.
@@ -437,7 +454,7 @@ The next test is the daily puzzle with a worker that has only what it fetched by
 and without a connection `/birdle` must be answered by the worker with status 200,
 the tab must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
 and a game is played to its end.
-The pictures of the two guessed birds cannot arrive, and each must then not be drawn at all.
+The pictures of the two guessed birds, a plate or a silhouette, cannot arrive, and each must then not be drawn at all.
 The reveal's card is a card of the list: it must have every one of its symbols, which the worker fetched by itself, and the shape of a card, with no bird on it.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid,
@@ -609,7 +626,7 @@ The headings must come in order,
 a ruling's link must draw the next card anew,
 and the page of a bird that has a historical plate must hold the plate on its first screen at both sizes,
 in a third column beside what the card says,
-where the page of a bird without one has two columns ([display-and-plate.spec.ts](display-and-plate.spec.ts) holds that plate for a visitor who has not chosen the plates).
+where the page of a bird without one has two columns ([display-and-plate.spec.ts](display-and-plate.spec.ts) holds that plate for each visitor, by what they chose).
 
 [way-back.spec.ts](way-back.spec.ts) holds where a card leads when the visitor leaves it: back to where they came from.
 There is one test for each place a card is opened from,
@@ -946,10 +963,11 @@ the longest power and the longest appendix entry.
 The page of a card the site has a historical plate for has one part more on every one of these walks,
 whatever the visitor chose,
 and the page of a card without one must have no plate;
-the card on the page must be painted with a plate only for a visitor who chose the plates.
-Last,
-the same walk for a visitor who has chosen the historical plates,
-whose card on the page is painted with the plate as well:
+the card on the page of a bird that has a plate must be painted with the plate,
+as it is for a visitor who has chosen nothing,
+and with nothing of the pack on any other page.
+Then the same walk for a visitor who has chosen the silhouettes,
+whose card on the page is the silhouette beside the plate:
 the page of every card that has a plate,
 in English at both sizes,
 and the plates with the longest credits at 320,
@@ -1120,6 +1138,96 @@ and then at widths from 320px to 1400px,
 the middle of every button and of every way back must belong to it,
 and no way back may lie over the middle of another control.
 
+[filters-keyboard.spec.ts](filters-keyboard.spec.ts) walks the search bar and the filter panel with the keyboard alone,
+as a visitor without a mouse does,
+and makes every walk twice:
+on a first visit,
+with the cookie question unanswered,
+and with the question answered.
+Nothing in it moves the keyboard by a pointer or a script: `tabTo()` presses Tab, or Shift+Tab, until the keyboard is on a control.
+One test goes from the panel's header to Reset by Tab and holds every control (`controls()`) to its place in the order of the screen,
+to being found by its role and its name,
+to showing where the keyboard is and to saying its state where it has one.
+The list reads the flag of the Fan Art Pack filter and has that switch while the build draws it, and no test names how many controls there are.
+The language picker's button is one of the stops, among the filters, after the beaks and before the list of expansions.
+Nothing else of the picker is held here; [language-picker.spec.ts](language-picker.spec.ts) and [language-in-filters.spec.ts](language-in-filters.spec.ts) are its own.
+The "Bird display" list is the stop between the promo packs and Reset, for every visitor.
+The six counts are the stops after the search field: in the search row from the width of window at which the row holds them (`STATS_IN_THE_ROW`), and inside the open filters in a narrower window.
+The list says which for the window the page has, and the walk holds each count to standing there.
+**The counts at the row's narrow end** are walked at six widths on either side of that width,
+in the desktop project:
+at each,
+Tab comes from the search field to the six counts,
+and each is held to standing where the width says,
+to being whole in the window with nothing cut off,
+to a press at its middle being its own,
+and to the search field standing where it stood,
+because a browser moves a row sideways when the keyboard comes to a control that the row cuts off.
+No tooltip is hidden for that test: one that stayed on a count's middle would be found.
+The tooltip of the stop before is on its way out as Tab arrives, and inside the filters it can lie for a moment on the count under its own, so each look is taken again until the count rests.
+The others press:
+Space and Enter on the counts of the three kinds of card and on the rulings switch;
+a habitat's count and a food through their three states,
+each held to its name,
+to "pressed",
+to the line that describes it and to what the press told a screen reader;
+every button of the power colours,
+the nests,
+the beaks and the promo packs;
+the arrow keys on every handle of the sliders;
+the list of expansions,
+opened,
+with a set switched off and on in it;
+the "Bird display" list,
+opened and put away by Escape with the display left as it was;
+a search typed and cleared,
+with the keyboard in the search box after its cross;
+a bonus card chosen and taken away by the cross of its chip,
+which is named "Remove",
+and chosen again and taken away by the field's own cross,
+with the keyboard in the field after it;
+an Enter that is held on that cross,
+in a field that held a chosen card,
+a card and a text or only a text:
+the first Enter clears the field,
+the repeats come once the keyboard is in the field with its first suggestion marked,
+and afterwards no card is chosen,
+the address names no bonus card,
+the history has what one press makes,
+and the next Enter chooses the marked card;
+the way back of every row and Reset.
+Each press reads the list's counts, the six of the bar and the rulings switch's: they have to be other counts after the first press and the counts of before after the last.
+Space goes first on one control and Enter on the next, so each key makes each step somewhere.
+A key that is held presses a count and the switch once.
+**The ring is read from the pixels**:
+a picture of the control with the keyboard on it and one without,
+and the pixels that differ between the two by 3 to 1 or more,
+because what lay there before the ring is what lies around it.
+A control with a ring has such pixels on every side of its middle, two or more deep, and enough of them for a line around seven tenths of its box.
+A text field and a list are held to the line Material draws under them, as wide as the field.
+A slider's handle sits on its bar, which is as dark as the ring, so the sides are read in the deepest of the nine rows and columns nearest the middle.
+The measure is two tests, from the header to the foods and from the nests to Reset, so that neither is long.
+A press with the pointer on a count or on the rulings switch must leave no ring.
+**In an open list the option the keyboard is on has the ring**,
+which `ringedOptions()` reads from the option's own style:
+the list of expansions opened by Space,
+one arrow further and back,
+the "Bird display" list opened by Enter,
+on the display that is chosen and one arrow further,
+and the suggestions of the bonus cards field when the keyboard comes to it and after typing.
+A list that a pointer opened must show no ring on any option, the suggestions too, until a key is pressed in their field.
+**No picture in this file is of the whole page**:
+such a picture makes the headless browser report a window of 1 by 1 for a moment,
+the form then moves the counts out of the header and back,
+and the counts are other elements than the ones a test holds.
+The last group is the first visit of the seven buttons that were no buttons,
+the six counts and the rulings switch:
+at the two usual sizes and at 1000px wide,
+with the question unanswered,
+each takes a press at its middle and just inside either end,
+the counts in the header with the panel closed as well.
+**A control added to the panel goes into `controls()` at its place in the order of the screen**, and into the test that presses its kind.
+
 [fan-art-filter.spec.ts](fan-art-filter.spec.ts) is about the Fan Art Pack filter, which is hidden behind one flag (`FAN_ART_FILTER` in `src/app/store/fan-art-filter.ts`).
 The spec imports the flag and runs the tests of the state the build has; the tests of the other state are skipped.
 Hidden:
@@ -1131,15 +1239,16 @@ at 320,
 390,
 768,
 1280 and 1920px wide,
-and Reset follows the promo packs with no room between them;
+and the "Bird display" field follows the promo packs and Reset follows the field,
+with no room between them for a switch;
 at every fourth width from 320 to 460px,
 where the foot of the panel is a row that wraps,
 Reset stands at the right end of its line and takes a press at its middle,
-with nothing typed and with the "Bird display" field in the row,
+beside or under the "Bird display" field,
 which keeps its 144px;
 Tab from the Expansions list goes through the promo packs,
 which are buttons,
-to Reset (with the search text `images`, to the "Bird display" select and then to Reset),
+to the "Bird display" select and then to Reset,
 and stops at nothing else on the way;
 a link that asks for the filter opens as the same list as without it,
 and its address is put right where it stands,
@@ -1160,7 +1269,7 @@ every control of the panel's right-hand column and every slider handle takes a p
 at 1280x800,
 1000x800 and 390x844.
 Shown:
-the switch stands in the panel with the count 255 and is the Tab stop between the promo packs and Reset,
+the switch stands in the panel with the count 255 and is the Tab stop between the promo packs and the "Bird display" select,
 pressing it narrows the list to those birds and writes `fanart=on`,
 a reload keeps it and Reset clears it,
 and `fan art` typed is the filter under a chip that can be removed.
@@ -1413,8 +1522,8 @@ and of an expansion's name.
 What it does not judge.
 The tests hold only the views they open:
 not the rules question page,
-not the note of the historical plates' pack,
-which a visitor who chooses the plates is shown,
+not the note of a pack,
+which a visitor who chooses Robbie's birds is shown,
 and not the list of plate credits,
 which the page of every bird that has a plate opens.
 The bird's page they open is the Osprey's, which has a plate: the lines of the credit under it are read with the page, each on the sheet's paper.
@@ -1463,17 +1572,27 @@ The last measures the two other crosses that close a dialog, the rules question 
 [way-back.spec.ts](way-back.spec.ts) holds where the cross leads.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
-which are the last option of the "Bird display" select;
-the filter panel shows that select only while the search text is `images`,
-and has no other control for the plates.
+which are the last option of the "Bird display" select and what a visitor who has chosen nothing is shown;
+the select stands at the foot of the filter panel whatever the search text is,
+and the panel has no other control for the plates.
 With nothing chosen,
+every card of the list's first page whose bird has a plate is painted with it and prints its beak direction,
+and every other card keeps its silhouette;
+each picture is asked for once,
+no credits file and no larger picture is asked for by the list,
+nothing has opened,
+nothing is stored,
+and the "Bird display" field says "Historical plates".
+With the silhouettes chosen,
 four pages of the grid paint no card with a plate and request no plate picture and no credits file;
 the page of a bird that has a plate then shows the plate with its credit beside a card that is the silhouette,
 and of the pack asks for the credits once and for that one picture,
 and the page of a bird without a plate has none.
 With Robbie's pack chosen the list asks for nothing of the pack either,
-and the page of a bird that has a plate and one of Robbie's drawings shows the plate beside a card that is painted with the drawing.
-Chosen in the list,
+and the page of a bird that has a plate and one of Robbie's drawings shows the plate beside a card that is painted with the drawing;
+the pack's note opens when it is chosen,
+under the pack's name.
+With nothing chosen,
 in English and in German,
 the Common Grackle shows its plate (loaded from the site itself) with the printed beak direction beside it,
 and its page shows the plate whole in a place of its own with the credit under it:
@@ -1482,13 +1601,13 @@ whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
 Abbott's Booby, which has no plate, and the Black Vulture, whose plate is held back, keep their silhouettes and their pages have no plate.
-The note that opens when the plates are chosen says,
-in both languages,
-what the pictures are and how many birds have one,
-with the numbers the build's own data gives,
-and its button opens the credits list.
+No note opens when the plates or the silhouettes are picked in the list.
+The footer says in one line what the painted birds are,
+in both languages (in German the sentence in English, as the language file has it, before a button with the German name),
+and its button opens the credits list,
+which has a row for every plate of the build's own data.
 The select's names follow the language:
-after a German page is loaded again at the search for `images`,
+after a German page is loaded again,
 where the select is drawn before the language file is there,
 and after the language is changed in the open panel,
 the closed field and the list name the plates in that language.
@@ -1582,8 +1701,11 @@ The test waits until the page is shown before it hits anything: a page holds bac
 
 On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, the wingspan nor the power text.
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
-The choice survives a reload of the whole list both ways once the cookie question has been answered and lasts for the visit only before that,
-it changes no search result and Reset leaves it alone,
+A choice of the silhouettes is stored once the cookie question has been answered and is the next visit's display,
+the plates chosen again take the stored choice away,
+a stored choice of the plates or of Robbie's birds is kept and shown,
+and before the question is answered a choice lasts for the visit only;
+a choice changes no search result and Reset leaves it alone,
 the credits list says where the scans come from,
 what the credit of a scan under a licence holds and why a plate can be held back,
 and has a row for every plate in the manifest,
@@ -1601,12 +1723,12 @@ at 1280×800,
 the "Bird display" field with Reset beside it,
 the Fan Art toggle while the site has that filter (`FAN_ART_FILTER`; hidden, the walk requires that it is not in the panel),
 the three options,
-a pack's note with Close and "Plate credits",
-the list of credits with the links to the scans' pages in its first two rows,
-its first link to a licence's text and Close,
+the note of Robbie's birds with Close,
 the cards of the list's first page that show a plate and the printed-direction marker on each,
 the page's plate,
 the link to the scan's page and "Plate credits" under it,
+the list of credits that button opens with the links to the scans' pages in its first two rows,
+its first link to a licence's text and Close,
 the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit,
 and the question's own two buttons,
 under the open panel and again at the end.
@@ -1705,7 +1827,7 @@ at 1200 and 1424px:
 nothing may move,
 and the credit may not be taller than the room held for it.
 On a first visit,
-with the cookie question unanswered and the plates chosen in the "Bird display" list,
+with the cookie question unanswered and nothing chosen,
 at 1280,
 1000 and 390px,
 a press at the middle of the licence's link lands on it,
@@ -1754,23 +1876,31 @@ which is an edited plate's,
 is in [plates.spec.ts](plates.spec.ts),
 on the Acorn Woodpecker's plate.
 
-[display-and-plate.spec.ts](display-and-plate.spec.ts) is about the plate of a bird's page and the "Bird display" list, for the visitors who have not chosen the plates.
+[display-and-plate.spec.ts](display-and-plate.spec.ts) is about the plate of a bird's page and the "Bird display" list, by who the visitor is.
 The page of a card the site has a plate for shows the plate to every visitor, and the list says how the cards are painted and nothing else.
 A visitor who has not answered the cookie question,
 one who chose nothing,
+one who chose the silhouettes,
 one who chose Robbie's birds and one whose stored choice is a pack the site no longer has each open the American Robin's page by its address:
 the plate must be there with its credit,
 line for line as the build's file of credits gives it,
 with the link to the scan's page opening a tab of its own and the button "Plate credits";
-the card on the page must be painted as the visitor chose (the silhouette, or Robbie's drawing) without the printed beak a card has under a plate,
-and the plate must stand beside the card at 1280px and under it on a phone;
+the card on the page must be painted as the visitor's display has it,
+and the plate must stand beside the card at 1280px and under it on a phone.
+For the three whose display is the plates (the two who chose nothing and the one whose stored pack is gone) the card is painted with the plate and prints its beak direction,
+the list behind the page paints its cards with plates,
+and every picture of the pack that was asked for is the picture of a bird that has a plate.
+For the two who chose another display the card is the silhouette or Robbie's drawing without the printed beak a card has under a plate;
 of the pack the page must ask for the credits,
 the boxes and that one picture,
 and the list behind it must paint no card with a plate and ask for nothing more.
-Nothing may be kept for a visitor who has not answered, and nobody's choice may have changed.
-The page of Abbott's Booby and of a hummingbird card without a plate must have no plate, two columns at 1280px, and no request to the pack.
+Nothing may be kept for a visitor who has not answered, a stored choice of the silhouettes or of Robbie's birds must still be stored, and a stored pack that is gone must be taken away.
+The page of Abbott's Booby and of a hummingbird card without a plate must have no plate,
+two columns at 1280px,
+and no request to the pack for that page,
+for a visitor who chose nothing and for one who chose the silhouettes.
 With the file of credits answered with a 404 the Greater Roadrunner's page must be the page of a bird without a plate,
-with no picture of the pack asked for,
+with no picture of the pack asked for by a visitor who chose the silhouettes and no larger picture by one who chose nothing,
 and the next page must ask for the file again and show its plate.
 With the request for the credits failing only once the page is shown,
 a page that ends with its plate must first have the plate's place without a credit and then give it up:
@@ -1786,7 +1916,8 @@ At 390,
 1280,
 1424 and 1920px wide,
 once with the cookie question answered and once on a first visit,
-six pages are loaded with the file of credits and the file of boxes held back (the pages `plates.spec.ts` opens for a visitor who chose the plates:
+six pages are loaded with the file of credits and the file of boxes held back,
+for a visitor who chose the silhouettes and on a first visit (the pages `plates.spec.ts` opens for a visitor whose cards are painted with the plates:
 a short text beside the card,
 a long credit,
 a page that goes on with the part about the bird,
@@ -1800,6 +1931,7 @@ with no layout shift inside the page.
 For every sixth bird that has the part about the bird and a plate,
 read from the build,
 one test loads the page with the credits held back,
+for a visitor who chose the silhouettes,
 at a width that is another from bird to bird (the widths where the layout changes, 761 to 1440px on the desktop and 320 to 760px on the phone):
 every part of the sheet must begin where it began once the credit is there,
 the credit must fit the room held for it,
@@ -1819,20 +1951,24 @@ and the button is pressed and must open the list of credits with that bird's row
 the question must still be there at the end and no cookie may have been written.
 One test is about the sentence that ends a bird's credit, "The beak icon shows the printed direction."
 It opens the build's first bird with a plate that faces one way and the first that faces neither way,
-for a visitor who chose nothing:
+for a visitor who chose the silhouettes:
 the card of the first has its beak icon under the eggs,
 the card of the second has none,
 both credits say the sentence,
 and the second page says the direction under its fold,
 in words for a screen reader.
-With the plates chosen the second bird's card must print both icons, struck through, under its picture.
-The credit speaks of an icon that such a page does not draw: that is known, the sentence is a row of the translators' sheets, and the test pins what the page does until the site's owner has ruled.
+For a visitor who chose nothing the second bird's card must print both icons, struck through, under its picture.
+For a visitor who chose the silhouettes the credit speaks of an icon that such a page does not draw:
+that is known,
+the sentence is a row of the translators' sheets,
+and the test pins what the page does until the site's owner has ruled.
 The link leaves the site,
 so that test opens a browser profile of its own in which every address of another host is answered by the test,
 as the licence's link is followed in `plates-licence.spec.ts`:
 nothing reaches the scan's host.
 In each of the site's other languages (the test counts eleven in `i18n/languages.json`),
 at both sizes,
+for a visitor who chose the silhouettes,
 the Greater Roadrunner's page (the longest credit of a bird's page, of a plate that was edited after the cut) and the Ruff's (the longest of the plates whose painted scene was left out) are opened:
 the credit's lines must read as the language file has them,
 a line the language has no words for must say that it is English and no other line may,
@@ -1843,6 +1979,52 @@ no part of the sheet may lie on another,
 and every line,
 the link and the button must take a press at the middle.
 That is a test a language, with two pages loaded.
+
+[default-display.spec.ts](default-display.spec.ts) is a first visit to the display a visitor starts with,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844 (the two wide sizes in the desktop project, the phone's in the phone project).
+The first card must begin on the first screen, cards must be painted with plates, no dialog may have opened and no cookie may be written.
+The page counts every dialog that is put into it, from before its first script, so a note that opens while the page starts and is closed again by the first navigation fails the test too.
+Then the list is narrowed to one card,
+so that the footer is in reach:
+its line about the painted birds must read as one sentence and the button "Plate credits",
+inside the footer's text and the window,
+a press at the middle of each line of the sentence must land on the sentence,
+and a press at the middle of the button and 4px inside either end on the button.
+The button is then pressed,
+with a finger on the phone,
+and must open the list of plate credits,
+the one dialog of the visit;
+closed,
+the question must still be there with its two buttons,
+with no cookie written and nothing sent to an analytics host.
+With `E2E_PICTURES=<folder>` each size leaves a picture of the footer as it stands then.
+
+[near-screen.spec.ts](near-screen.spec.ts) is about when a card of the list asks for its bird's picture (`src/app/near-screen.ts`):
+when the card is within a window's height of the window,
+above or below.
+On a first visit,
+at 1280x800,
+1280x450,
+390x844 and 320x568,
+every card that is near must be painted,
+with the plate of a bird that has one,
+no card that is far may be,
+and the pictures that were asked for must be exactly the pictures of the painted cards,
+each once.
+A card that waits must be whole but for its bird, and a card must print its beak direction exactly where it shows or will show a plate.
+At 1280x800 every card of the first eighteen is near; the three other sizes have cards that are far.
+A card that stands within 40px of the line between near and far is asked nothing of, because the page settles while it loads.
+At 1280x450 and 390x844 the page is then scrolled by a screen and to the last of the first eighteen cards:
+the cards that come near must be painted,
+none that is still far,
+a painted card must keep its picture,
+no card may be at another place in the page than before,
+and no picture may be asked for twice.
+A visitor who chose the silhouettes must be asked to wait the same way and must be sent no plate.
+And a page that is told it goes to paper (`beforeprint`) must paint every card that still waits, without a scroll.
+A test of another spec that reads the picture of a tile brings the tile near first.
 
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
@@ -1957,7 +2139,6 @@ with the bird where it was to a twentieth of a pixel.
 That interface alone tells no media query list of the change, so the test makes the window a pixel narrower and wide again after it; a real zoom and a second monitor were not tried.
 With three device pixels to a CSS pixel the list,
 the card on its page,
-the pack's note,
 the list of credits and the daily puzzle must ask for the card's pictures only,
 and the list of credits must say "Upscaled for Wingsearch" in exactly the rows of the upscaled plates.
 On a first visit, with the cookie question unanswered, that line and every other line of such a credit take a tap at their middle at 1280x800, 1000x800 and 390x844.
@@ -2054,7 +2235,12 @@ with the chips following.
 Enter in the field leaves the chips, the list, the address and the filter panel as they were, and Space and Enter on a chip remove it without opening or closing the panel.
 A misspelt name alone is still guessed and gets no chips, from a link too, and beside a filter word the chip, the note and the card stand one above the other.
 A link with a sentence and panel filters shows the cards that fit both and sets no control, and a filter that contradicts the sentence leaves the list empty under the chips.
-The word `images` alone still shows the "Bird display" select and no chips.
+The word `images`,
+which used to draw the "Bird display" select,
+is a word like any other:
+alone it finds no card and gets no chips,
+in a sentence it is a word not used,
+and the select is in the panel either way.
 Two tests go from a sentence to the daily puzzle:
 by the link on the list,
 after a chip was removed,
@@ -2218,7 +2404,10 @@ the beaks and the Expansions field beside it and every part of the open picker t
 
 [language-in-filters.spec.ts](language-in-filters.spec.ts) is about where the picker stands, on the build as it is, with its own twelve languages.
 The header of the filter panel holds the search field,
-that field's own button to clear it and the arrow,
+that field's own button to clear it,
+at 1280x800 the six counts,
+which are buttons and are told by their own class,
+and the arrow,
 and nothing of the language;
 the picker stands after the beaks and before the Expansions field,
 with the flag and the name of the language in use on its button.
@@ -2283,6 +2472,7 @@ at 849,
 which number that is,
 it measures in the count's own font.
 A press on each of the six counts in the row has to change that count and leave the filters closed.
+A count's state is read from its classes without the ones the CDK puts on whatever has the focus: a count is a button, and the one that was pressed has the focus.
 At 640px and a pixel under that width the counts inside the filters have to take the same room,
 and every filter button under them the same place,
 under the whole list,
@@ -2468,15 +2658,17 @@ a day of 23 hours:
 the number changes at the visitor's midnight,
 which a count of 24-hour spans gets wrong for an hour.
 The list's link leads to the plain `/birdle` from a filtered list, the solved page's card opens the bird's page over the puzzle, and Back returns to each as it was left.
-The first day whose bird has a historical plate is played twice.
-By a visitor who chose no "Bird display":
+The first day whose bird has a historical plate is played three times.
+By a visitor who chose the silhouettes:
 the reveal and the guesses are silhouettes,
 and from the first load through the reveal nothing is asked for under `assets/cards/birds-plates/` and `assets/data/plates.json` is not asked for;
 the bird's own page,
 opened from the reveal's card,
 then shows the plate with its credit beside a card that is the silhouette,
 and asks for that one picture and the credits.
-By a visitor who chose the historical plates:
+By a visitor who chose nothing,
+and by one whose stored choice is the plates:
+the game asks for no file of the plates' credits,
 the reveal's card is painted with the plate's file,
 loaded,
 and prints the beak's direction under it as a tile of the list does,
@@ -2962,16 +3154,17 @@ so a word of the site's in it that German has (the test fills "Range" in) says `
 in the section's heading and in the row of names,
 while a word German lacks and the bird's own title say nothing and are English with the part.
 
-[ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows while the search text is `images`.
+[ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which stands at the foot of the filter panel.
 The public site offers the silhouettes, Robbie's hand-drawn birds and the historical plates there.
 It used to offer AI-made pictures too, and the public build no longer has them.
 The tests check that the select lists those three and that nothing on the page says "AI-made";
-that a visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand, on the list's folder as the select wrote it) sees silhouettes,
+that a visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand, on the list's folder as the select wrote it) sees what a visitor who chose nothing sees,
+the plate of a bird that has one and the silhouette of any other,
 with no request for a picture of the pack and the stored choice gone,
 from the list and from a card's address;
 that the daily puzzle,
 which draws its birds in the chosen display and does not draw the list,
-shows silhouettes and asks for no picture of the pack either,
+shows the same and asks for no picture of the pack either,
 with the stored choice gone once the visitor is at the list;
 and that the address the pictures had answers 404.
 One more test is for a local build that has the pack.

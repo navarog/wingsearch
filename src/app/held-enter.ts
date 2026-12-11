@@ -11,8 +11,14 @@
  * open the card again. So an Enter that pressed a cross presses nothing else while it is held: its
  * repeats are cancelled wherever they land, until Enter is let go. Space clicks once, when it is
  * let go, and is left alone.
+ *
+ * The cross of the bonus cards field of the filter panel hands its keys here as well. It goes with
+ * what it cleared, and the keyboard is then in the field, whose list of suggestions is open with
+ * its first card marked. That list chooses the marked card at an Enter whether or not the key was
+ * cancelled, so a cancelled repeat chose a bonus card that nobody asked for. For that cross the
+ * repeats are `'unheard'`: they end at the window, before anything in the page hears them.
  */
-export function enterPressesOnce(key: KeyboardEvent, view: Window) {
+export function enterPressesOnce(key: KeyboardEvent, view: Window, repeats: 'cancelled' | 'unheard' = 'cancelled') {
   if (key.key !== 'Enter')
     return
   if (key.repeat)
@@ -26,10 +32,11 @@ export function enterPressesOnce(key: KeyboardEvent, view: Window) {
   const spent = (later: KeyboardEvent) => {
     if (later.key !== 'Enter')
       return
-    if (later.repeat)
-      later.preventDefault()
-    else
-      over()
+    if (!later.repeat)
+      return over()
+    later.preventDefault()
+    if (repeats === 'unheard')
+      later.stopImmediatePropagation()
   }
   // Enter itself: a Shift that was held with it can be let go first, and Enter still repeats then.
   const letGo = (up: KeyboardEvent) => {

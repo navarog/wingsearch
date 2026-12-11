@@ -31,7 +31,7 @@
     <app-stats [mobile]="true" [statsControls]="query.stats" (statsChange)="onStatsChange($event)">
     </app-stats>
   }
-  <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field">
+  <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
     <mat-label>
       <picture>
         <img class="input-image" src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus background"
@@ -45,17 +45,21 @@
           <mat-chip-row class="custom-chip" [removable]="true"
             (removed)="removeBonus(bonus.id)">
             <span [appEnglish]="englishOnly(bonus, 'Bonus card')">{{ bonus['Bonus card'] }}</span>
-            <mat-icon matChipRemove>cancel</mat-icon>
+            <mat-icon matChipRemove appLabel="Remove">cancel</mat-icon>
           </mat-chip-row>
         }
       }
       <input #bonusInput [matChipInputFor]="chipList" type="text" matInput [formControl]="bonusControl"
         [attr.aria-label]="words('Search birds by applicable bonus cards')"
         [matAutocomplete]="auto" (matChipInputTokenEnd)="bonusControl.setValue(''); bonusInput.value = ''"
+        (focus)="bonusFocused()" (keydown)="bonusByKeys.set(true)" (pointerdown)="bonusByKeys.set(false)" (blur)="bonusByKeys.set(false)"
         (click)="openPanel()">
       @if (bonusControl.value || query.bonus.length) {
-        <button mat-icon-button matSuffix appLabel="Clear"
-          (click)="bonusControl.setValue(''); bonusInput.value = ''; query.bonus=[]; onBonusChange(); onQueryChange()">
+        <!-- The cross goes with what it clears. Pressed from the keyboard, it hands the keyboard to
+             the field (backToField); a pointer's press is left as it was. An Enter that pressed it
+             is still down when the keyboard is in the field, and chooses nothing there (crossKey). -->
+        <button mat-icon-button matSuffix appLabel="Clear" (keydown)="crossKey($event)"
+          (click)="bonusControl.setValue(''); bonusInput.value = ''; query.bonus=[]; onBonusChange(); onQueryChange(); backToField(bonusInput, $event)">
           <mat-icon>close</mat-icon>
         </button>
       }
@@ -115,7 +119,7 @@
       @for (button of offeredFoods(); track button.food) {
         <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0"
           [appLabel]="query.food[button.food] === 2 ? '{food} excluded' : button.name" [fill]="{ food: words(button.name) }"
-          [attr.aria-pressed]="query.food[button.food] !== 0"
+          [attr.aria-pressed]="query.food[button.food] !== 0" [attr.aria-describedby]="'food-state-' + query.food[button.food]"
           [ngClass]="{
             inactive: query.food[button.food] === 0,
             chosen: query.food[button.food] === 1,
@@ -219,13 +223,20 @@
       <!-- Adds rulings to the result list rather than filtering cards out, hence "Show"/"Hide"
            where the stats bar's card toggles count in and filter out. It was in that bar until
            its 71px was what pushed the habitat column out of the 652px panel header. -->
+      <!-- A button that is a switch: on while the rulings are in the list. Its name is its count
+           and "Official rulings" (the words are for a screen reader only: the gavel says it to
+           the eye), and its tooltip, which says what the next press does, is its description.
+           It says "on" and "off" and not "pressed": in this form only the buttons of the filter
+           rows say that (search.component.spec.ts holds the form to it). -->
       <div class="rulings-wrapper">
-        <span appAnalyticsEvent="Toggle rulings" class="pointer rulings-toggle"
-          [ngClass]="{inactive: !query.stats.rulings}" (click)="toggleRulings()"
+        <button type="button" role="switch" appAnalyticsEvent="Toggle rulings" class="pointer rulings-toggle"
+          [ngClass]="{inactive: !query.stats.rulings}" [attr.aria-checked]="!!query.stats.rulings"
+          (click)="toggleRulings()" (keydown.enter)="once($event)"
           [appTip]="query.stats.rulings ? 'Hide official rulings' : 'Show official rulings'">
           {{rulingCards | async}}
           <mat-icon>gavel</mat-icon>
-        </span>
+          <span class="visually-hidden" appWords="Official rulings"></span>
+        </button>
       </div>
       <div class="beak-wrapper filter-row">
         <!-- Before the beaks and not after them, because they stand at the panel's edge. -->
@@ -315,25 +326,25 @@
           </span>
         </div>
       }
-      @if (query.main.toLowerCase() === 'images') {
-        <div class="assetPack-wrapper">
-          <mat-form-field class="assetPack-select">
-            <mat-label appWords="Bird display"></mat-label>
-            <mat-select [(ngModel)]="assetPack" (ngModelChange)="assetPackChange($event)">
-              <!-- The name is the trigger's own text, with no element round it: the trigger lays its
-                   content out as a row (the flags of the two selects above), and a box in that row
-                   is not where a line of plain text is. -->
-              <mat-select-trigger [appWords]="currentAssetPackDisplay()"></mat-select-trigger>
-              @for (pack of assetPacks; track pack) {
-                <mat-option class="assetPack-option"
-                  [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value">
-                  <span [appWords]="pack.display"></span>
-                </mat-option>
-              }
-            </mat-select>
-          </mat-form-field>
-        </div>
-      }
+      <!-- What the cards are painted with. Always here, so that a visitor who wants another display
+           than the one the site starts with finds the choice without knowing a word to type. -->
+      <div class="assetPack-wrapper">
+        <mat-form-field class="assetPack-select">
+          <mat-label appWords="Bird display"></mat-label>
+          <mat-select [(ngModel)]="assetPack" (ngModelChange)="assetPackChange($event)">
+            <!-- The name is the trigger's own text, with no element round it: the trigger lays its
+                 content out as a row (the pictures of the Expansions select above), and a box in
+                 that row is not where a line of plain text is. -->
+            <mat-select-trigger [appWords]="currentAssetPackDisplay()"></mat-select-trigger>
+            @for (pack of assetPacks; track pack) {
+              <mat-option class="assetPack-option"
+                [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value">
+                <span [appWords]="pack.display"></span>
+              </mat-option>
+            }
+          </mat-select>
+        </mat-form-field>
+      </div>
       <button appAnalyticsEvent="Reset filter" mat-raised-button color="primary" [attr.aria-label]="words('Reset all filters')"
         (click)="clearFilter(); bonusInput.value = ''" appTip="Reset all filters (except expansions)">
         <!-- MDC's button template projects icons *before* the label unless they carry
@@ -356,4 +367,18 @@
        screen, after it everywhere else. -->
   <ng-content></ng-content>
 </div>
+<!-- For a screen reader, about the buttons of three states: a food, and a habitat among the counts
+     (three-states.ts). The three lines describe a food by its state and are not drawn. The status
+     line is told what a press changed: the button's name as it is now, and the line of its new
+     state. It is outside the panel, which a habitat's count can be pressed without opening, and it
+     is made anew at every press, so that the same words are told again. All of it stands after the
+     row of chips, which follows the panel directly. -->
+<span hidden id="food-state-0" appEnglish>{{ lineOf(0) }}</span>
+<span hidden id="food-state-1" appEnglish>{{ lineOf(1) }}</span>
+<span hidden id="food-state-2" appEnglish>{{ lineOf(2) }}</span>
+<p class="visually-hidden three-state-told" role="status">
+  @for (press of told(); track press) {
+    <span [appEnglish]="press.english">{{ press.name }}.</span>&ngsp;<span appEnglish>{{ lineOf(press.state) }}</span>
+  }
+</p>
 </div>
