@@ -60,7 +60,7 @@
       <div class="filters-form">
         <!-- The six counts of the list, in one row at the head of the form. -->
         <div class="counts-row">
-          <app-stats [mobile]="false" [statsControls]="query.stats" (statsChange)="onStatsChange($event)"></app-stats>
+          <app-stats [statsControls]="query.stats" (statsChange)="onStatsChange($event)"></app-stats>
         </div>
         <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
           <mat-label>

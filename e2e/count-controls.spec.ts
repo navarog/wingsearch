@@ -36,10 +36,14 @@ const visit = `${VISITS} p=/`
 const WORD = 'zzyzxq'
 
 /** The names the walk of each screen is to send, in the order of first use. Together they are the list. */
-const PANEL = [
-  'search-typed', 'filters-opened', 'bonus-filter', 'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs', 'filter-eggs',
+// The filters are open when a wide page opens, where they stand beside the list, so the walk hides
+// them there before it opens them. On a phone they open in the list's place, with a button at their
+// foot that shows the list again, and the walk hides them at its end.
+const PANEL = (phone: boolean) => [
+  'search-typed', 'search-cleared', ...(phone ? [] : ['filters-hidden']), 'filters-opened',
+  'bonus-filter', 'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs', 'filter-eggs',
   'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-card-kinds', 'filter-habitats', 'language-opened',
-  'filter-expansions', 'filter-reset',
+  'filter-expansions', 'filter-reset', ...(phone ? ['filters-show-cards', 'filters-hidden'] : []),
 ]
 // The list is loaded three times, once for each kind of card; the source of a ruling is pressed after the first and the third,
 // and after the first a link to a card under a ruling. The link to the rules question page is on the list, and is pressed,
@@ -49,7 +53,8 @@ const LIST = ['link-source', 'card-link', 'card-opened-bird', 'card-opened-hummi
 const NOT_ON_THE_SITE = RULES_PAGE ? [] : ['rules-link']
 const PAGE = (phone: boolean) => ['card-words-fold', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit']
 const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
-const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
+// The band's link to the list is drawn in a window from 1024px wide; its door "Cards" at every width.
+const BIRDLE = (phone: boolean) => [...(phone ? [] : ['home-link']), 'cards-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
 /** A name no walk sends: no bird of the build has the map of sightings yet, and the test of it makes its own. */
 const MAP = 'bird-map-switched'
 /** The other: the button to a language's spreadsheet is drawn on a page that is not English, and the walks are English. Its test picks a language. */
@@ -90,12 +95,15 @@ async function expectOnlyNames(told: Counted) {
 }
 
 test('the walks of this file send every name of the list between them, and the map\'s test and the spreadsheet\'s the last two', () => {
-  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP, SHEET])
+  const walks = (phone: boolean) => [...PANEL(phone), ...LIST, ...PAGE(phone), ...PART, ...BIRDLE(phone), MAP, SHEET]
+  const walked = new Set([...walks(true), ...walks(false)])
   // Every name of the list but one that no control of the site sends as it is (the link to a page the site does not have).
   expect([...walked].sort()).toEqual(CONTROL_NAMES.filter(name => !NOT_ON_THE_SITE.includes(name)).sort())
-  // The fold of the related rulings is a phone's: a wide page shows those rulings open.
-  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET]).has(name)))
-    .toEqual(['related-rulings-fold', ...NOT_ON_THE_SITE])
+  // The button that shows the list in the filters' place and the fold of the related rulings are a
+  // phone's: a wide page has the filters beside the list and shows those rulings open.
+  expect([...CONTROL_NAMES].filter(name => !walks(false).includes(name))).toEqual(['filters-show-cards', 'related-rulings-fold', ...NOT_ON_THE_SITE])
+  // The band's link to the list is a wide window's: a phone's band has the doors alone.
+  expect([...CONTROL_NAMES].filter(name => !walks(true).includes(name))).toEqual(['home-link', ...NOT_ON_THE_SITE])
 })
 
 // One walk through every control of a screen, as a visitor with a pointer makes it, two buttons of
@@ -119,12 +127,12 @@ for (const [consent, who] of WHO) {
   }
 
   test.describe(`a visitor who ${who}`, () => {
-    test('the search and the filter panel: each control\'s name, once', async ({ browser, baseURL }) => {
+    test('the search and the filters: each control\'s name, once', async ({ browser, baseURL, isMobile }) => {
       const told = await visitor(browser, baseURL)
       const said = listens()
       await panel(told.page, said)
-      expect(said.names).toEqual(PANEL)
-      await walked(told, PANEL)
+      expect(said.names).toEqual(PANEL(isMobile))
+      await walked(told, PANEL(isMobile))
     })
 
     test(`the list: a tile of each kind of card, a ruling's source${RULES_PAGE ? ', the link to the rules question page' : ''}`, async ({ browser, baseURL }) => {
@@ -154,12 +162,12 @@ for (const [consent, who] of WHO) {
       await walked(told, PART)
     })
 
-    test('Birdle: the link to it, its sheets, a hint and Share', async ({ browser, baseURL }) => {
+    test('the band and Birdle: the band\'s link and its door to the list, the link to Birdle, its sheets, a hint and Share', async ({ browser, baseURL, isMobile }) => {
       const told = await visitor(browser, baseURL, ZONE)
       const said = listens()
       await birdle(told.page, said)
-      expect(said.names).toEqual(BIRDLE)
-      await walked(told, BIRDLE)
+      expect(said.names).toEqual(BIRDLE(isMobile))
+      await walked(told, BIRDLE(isMobile))
     })
   })
 }

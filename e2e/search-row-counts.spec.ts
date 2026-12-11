@@ -1,21 +1,22 @@
 import { Page } from '@playwright/test'
 import { test, expect, tiles, openFilters, birdCount } from './fixtures'
 import { QUESTION } from './count-lines'
-import { faults, header, row, start, widen, widestNumbers } from './search-row'
-import { STATS_IN_THE_ROW } from '../src/app/search/stats-in-the-row'
+import { faults, row, start, toggle, widen, widestNumbers } from './search-row'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
-// The search row is the header of the filter panel: the search field, the six counts and the arrow.
-// The counts stand in it only in a window wide enough for the row to hold them
-// (src/app/search/stats-in-the-row.ts); in a narrower window they stand inside the open filters.
-// They used to stand in the row from 600px of window, where the row could not hold them: up to 671px
-// a part of each of the three habitat counts was cut off at the row's end, up to 643px none of the
-// three took a press at its middle, and up to 673px the last count lay under the arrow's drawing.
+// The search row holds the search field and stays at the window's top. The six counts of the list
+// are one row at the head of the filters' form, at every width of window: the three kinds of card,
+// and at the row's end the three habitats, one under the other. The form's inside is 288px wide
+// while the filters stand beside the list, which they do in a window from 1080px
+// (src/app/search/filters-beside.ts), and in a narrower window it is as wide as the page leaves it.
+// The counts used to stand in the header of a filter panel where that header had room for them,
+// and inside the panel, in two lines, where it had not.
 
 /** A width once, whatever the number is: a test's name has the width in it, and two tests of a file cannot have one name. */
 const each = (...widths: number[]) => [...new Set(widths)].sort((a, b) => a - b)
 
-/** The widths the row was broken at, the two beside the width the counts come into the row at, and some on either side. */
-const WIDTHS = each(599, 600, 620, 640, 655, 671, STATS_IN_THE_ROW - 1, STATS_IN_THE_ROW, 700, 1280)
+/** Phones, the widths on either side of the one the filters come to stand beside the list at, and a desk. */
+const WIDTHS = each(320, 360, 390, 599, 600, 700, FILTERS_BESIDE - 1, FILTERS_BESIDE, 1280, 1920)
 
 const answered = async ({ context, baseURL }) => {
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
@@ -24,87 +25,108 @@ const answered = async ({ context, baseURL }) => {
 /** A press at a point: a finger's tap on a phone, a mouse's click otherwise. */
 const press = (page: Page, isMobile: boolean, x: number, y: number) => isMobile ? page.touchscreen.tap(x, y) : page.mouse.click(x, y)
 
-/** The panel has finished opening or closing: what is in it stands where it will stay. */
-const rested = (page: Page) => expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
-  .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+/** The page has drawn what a press changed, and has brought itself to the row where the filters take the list's place. */
+const rested = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
+
+/** A press at the middle of the button that shows and hides the filters, where it stands now. */
+async function pressToggle(page: Page, isMobile: boolean, open: boolean) {
+  const at = (await row(page)).toggle
+  await press(page, isMobile, (at.left + at.right) / 2, (at.top + at.bottom) / 2)
+  await expect(toggle(page)).toHaveAttribute('aria-expanded', String(open))
+  await rested(page)
+}
 
 test.describe('for a visitor who has answered the cookie question', () => {
   test.beforeEach(answered)
 
   for (const width of WIDTHS) {
-    test(`at ${width}px of window no count is cut off, under the arrow or over the search field, the page is no wider than its window, and a press at the arrow opens and closes the filters`, async ({ page, isMobile }) => {
+    test(`at ${width}px of window the six counts are one row at the head of the filters with none cut off or outside the form, the search row holds its field, the page is no wider than its window, and a press at the button shows and hides the filters`, async ({ page, isMobile }) => {
       test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
       await page.setViewportSize({ width, height: 800 })
       await start(page)
-      const closed = await row(page)
-      expect(closed.window).toBe(width)
-      expect(faults(closed), 'with the filters closed').toEqual([])
+      const loaded = await row(page)
+      expect(loaded.window).toBe(width)
+      // Beside the list the filters are open when the page opens, and in a narrower window closed.
+      expect([loaded.open, loaded.beside], 'as the page opens').toEqual([width >= FILTERS_BESIDE, width >= FILTERS_BESIDE])
+      expect(faults(loaded), 'as the page opens').toEqual([])
 
-      const at = { x: (closed.arrow.left + closed.arrow.right) / 2, y: (closed.arrow.top + closed.arrow.bottom) / 2 }
-      await press(page, isMobile, at.x, at.y)
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
-      await rested(page)
-      const open = await row(page)
-      // Open, the counts that are not in the row are drawn in the panel, each whole and inside it.
-      expect(faults(open), 'with the filters open').toEqual([])
-      expect([open.arrow.left, open.arrow.right], 'the arrow stays where it was pressed').toEqual([closed.arrow.left, closed.arrow.right])
+      await pressToggle(page, isMobile, !loaded.open)
+      const pressed = await row(page)
+      expect(pressed.beside, 'the filters stand beside the list only in a wide window, and only while they are open').toBe(pressed.open && width >= FILTERS_BESIDE)
+      expect(faults(pressed), `with the filters ${pressed.open ? 'shown' : 'hidden'} by the button`).toEqual([])
+      expect([pressed.toggle.left, pressed.toggle.right], 'the button stays where it was pressed, from side to side').toEqual([loaded.toggle.left, loaded.toggle.right])
 
-      await press(page, isMobile, at.x, at.y)
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'false')
+      await pressToggle(page, isMobile, loaded.open)
+      const back = await row(page)
+      expect(faults(back), 'with the filters as the page opened them').toEqual([])
+      // Each of the two states showed the counts once: open, they are six, each whole.
+      expect((loaded.open ? loaded : pressed).counts.map(count => count.cut), 'the six counts while the filters are open').toEqual([0, 0, 0, 0, 0, 0])
     })
   }
 
-  test('the counts stand in the row from the width the row holds them at and inside the filters below it, and go with the window when its width changes', async ({ page }) => {
-    await page.setViewportSize({ width: STATS_IN_THE_ROW - 1, height: 800 })
+  test('the counts are one row at the head of the filters on a page that is loaded at any width and on one whose window changes', async ({ page }) => {
+    await page.setViewportSize({ width: FILTERS_BESIDE - 1, height: 800 })
     await start(page)
-    const where = async () => { const now = await row(page); return { row: now.inRow.length, panel: now.inPanel.length, faults: faults(now) } }
-    expect(await where(), `loaded at ${STATS_IN_THE_ROW - 1}px`).toEqual({ row: 0, panel: 6, faults: [] })
-    for (const [width, inRow] of [[STATS_IN_THE_ROW, true], [1280, true], [600, false], [671, false], [STATS_IN_THE_ROW - 1, false], [STATS_IN_THE_ROW, true], [320, false]] as const) {
+    const where = async () => { const now = await row(page); return { open: now.open, beside: now.beside, counts: now.counts.length, faults: faults(now) } }
+    expect(await where(), `loaded at ${FILTERS_BESIDE - 1}px`).toEqual({ open: false, beside: false, counts: 6, faults: [] })
+    await openFilters(page)
+    expect(await where(), `opened at ${FILTERS_BESIDE - 1}px`).toEqual({ open: true, beside: false, counts: 6, faults: [] })
+    // A window that becomes wide opens the filters beside the list, and one that becomes narrow closes them.
+    for (const [width, wide] of [[FILTERS_BESIDE, true], [1280, true], [600, false], [671, false], [FILTERS_BESIDE - 1, false], [FILTERS_BESIDE, true], [320, false]] as const) {
       await widen(page, width)
-      expect(await where(), `made ${width}px wide`).toEqual(inRow ? { row: 6, panel: 0, faults: [] } : { row: 0, panel: 6, faults: [] })
+      await expect(toggle(page), `made ${width}px wide`).toHaveAttribute('aria-expanded', String(wide))
+      expect(await where(), `made ${width}px wide`).toEqual({ open: wide, beside: wide, counts: 6, faults: [] })
+      if (!wide) {
+        await openFilters(page)
+        expect(await where(), `opened at ${width}px`).toEqual({ open: true, beside: false, counts: 6, faults: [] })
+      }
     }
     // And a page that is loaded at the width.
-    await page.setViewportSize({ width: STATS_IN_THE_ROW, height: 800 })
+    await page.setViewportSize({ width: FILTERS_BESIDE, height: 800 })
     await start(page)
-    expect(await where(), `loaded at ${STATS_IN_THE_ROW}px`).toEqual({ row: 6, panel: 0, faults: [] })
+    expect(await where(), `loaded at ${FILTERS_BESIDE}px`).toEqual({ open: true, beside: true, counts: 6, faults: [] })
   })
 
   // The numbers of the whole list are not the widest the counts can show: the counts' face draws 20
   // wider than 61 and 200 wider than 707, so a list that a search has made shorter can need more of
-  // the row. From 850px the panel is 700px wide, whatever the window.
-  for (const width of each(STATS_IN_THE_ROW, 849, 850, 1280)) {
-    test(`at ${width}px the row holds the counts with the widest numbers each of them can show`, async ({ page, isMobile }) => {
+  // the row. Beside the list the form's inside is 288px wide, whatever the window.
+  for (const width of each(320, 360, 390, FILTERS_BESIDE, 1280)) {
+    test(`at ${width}px the head of the filters holds the counts with the widest numbers each of them can show`, async ({ page, isMobile }) => {
       test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
       await page.setViewportSize({ width, height: 800 })
       await start(page)
+      await openFilters(page)
       const asLoaded = await row(page)
-      expect(asLoaded.inRow.map(count => count.text), 'the numbers of the whole list').toHaveLength(6)
+      expect(asLoaded.counts.map(count => count.text), 'the numbers of the whole list').toHaveLength(6)
+      if (width >= FILTERS_BESIDE) expect(Math.round(asLoaded.form.right - asLoaded.form.left), 'the form\'s inside beside the list').toBe(288)
       const widest = await widestNumbers(page)
       const now = await row(page)
-      expect(now.inRow.map(count => count.text)).toEqual(widest)
-      const end = (counts: { right: number }[]) => Math.max(...counts.map(count => count.right))
+      expect(now.counts.map(count => count.text)).toEqual(widest)
+      const wide = (counts: { left: number, right: number }[]) => counts.reduce((sum, count) => sum + count.right - count.left, 0)
       // The numbers that were put there are no narrower than the list's own, or this test tries nothing.
-      expect(end(now.inRow) - now.inRow[0].left, 'the counts with the widest numbers').toBeGreaterThanOrEqual(end(asLoaded.inRow) - asLoaded.inRow[0].left)
+      expect(wide(now.counts), 'the counts with the widest numbers').toBeGreaterThanOrEqual(wide(asLoaded.counts))
       expect(faults(now), `with ${widest.join(', ')}`).toEqual([])
     })
   }
 
-  // Inside the filters the counts take the same room whatever the list holds, so that no click moves
-  // the buttons under them: filter-buttons.spec.ts holds that from 320 to 599px, where the counts
-  // always stood there. These are widths at which they stand there since the row is held to its room.
-  for (const width of each(640, STATS_IN_THE_ROW - 1)) {
-    test(`at ${width}px the counts inside the filters take the same room under the whole list, a short one and one without a bird`, async ({ page }) => {
+  // The counts take the same room whatever the list holds, so that no click moves the buttons under
+  // them: filter-buttons.spec.ts holds that from 320 to 599px. These are a width between a phone's
+  // and a desk's, where the filters stand in the list's place, and a desk, where they stand beside it.
+  for (const width of each(640, 1280)) {
+    test(`at ${width}px the counts take the same room under the whole list, a short one and one without a bird`, async ({ page, isMobile }) => {
+      test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
       await page.setViewportSize({ width, height: 844 })
       await start(page)
       await openFilters(page)
       await page.evaluate(() => document.fonts.ready)
       const button = (name: string) => page.getByRole('button', { name, exact: true })
-      const places = () => page.locator('mat-expansion-panel').evaluate(panel =>
-        Array.from(panel.querySelectorAll('.filter-row [role="button"], .packs [role="button"]')).map(el => {
+      const places = () => page.locator('app-search aside.filters').evaluate(filters =>
+        Array.from(filters.querySelectorAll('.filter-row [role="button"], .packs [role="button"]')).map(el => {
           const box = el.getBoundingClientRect()
-          return `${el.getAttribute('aria-label')} ${box.left} ${box.top + scrollY}`
+          // Where a button stands in what scrolls it: the filters beside the list scroll by themselves.
+          return `${el.getAttribute('aria-label')} ${box.left} ${box.top + scrollY + filters.scrollTop}`
         }))
-      const room = () => page.locator('.mat-expansion-panel-body .stats-container').evaluate(el => el.getBoundingClientRect().height)
+      const room = () => page.locator('app-search .counts-row .stats-container').evaluate(el => el.getBoundingClientRect().height)
       const [before, height, whole] = [await places(), await room(), await birdCount(page)]
       expect(before.length).toBeGreaterThan(20)
 
@@ -120,10 +142,10 @@ test.describe('for a visitor who has answered the cookie question', () => {
     })
   }
 
-  test('in the row, a press on each count is that count\'s own and leaves the filters closed', async ({ page, isMobile }) => {
-    await page.setViewportSize({ width: STATS_IN_THE_ROW, height: 800 })
+  test('a press on each count is that count\'s own and leaves the filters open', async ({ page, isMobile }) => {
     await start(page)
-    const counts = header(page).locator('.stats-entry')
+    await openFilters(page)
+    const counts = page.locator('app-search aside.filters .stats-entry')
     await expect(counts).toHaveCount(6)
     // A count's state is in its classes. A count is a button, and the one that was pressed has the
     // focus, which the CDK marks with classes of its own: those say nothing of the count's state.
@@ -141,7 +163,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
       await press(page, isMobile, box.x + box.width / 2, box.y + box.height / 2)
       // The pressed count has changed, and it alone but for the habitats, which a kind of card switches off with itself.
       await changes(i, before[i], `count ${i + 1} after a press at its middle`)
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'false')
+      await expect(toggle(page)).toHaveAttribute('aria-expanded', 'true')
       // Back to what it was: a kind of card with one more press, a habitat with two.
       for (let again = 0; again < 3; again++) {
         const now = (await states())[i]
@@ -155,29 +177,33 @@ test.describe('for a visitor who has answered the cookie question', () => {
   })
 })
 
-// The counts are controls, and in a window narrower than the row needs they are among the filters,
-// where a visitor who has not answered the cookie question has the question under the panel.
-for (const width of [620, 700]) {
-  test(`on a first visit at ${width}px, with the cookie question unanswered, each count in the open filters takes a press at its middle, and so does the arrow`, async ({ page, context, isMobile }) => {
-    test.skip(width >= STATS_IN_THE_ROW, 'the counts stand in the row at this width')
+// The counts are controls among the filters. A visitor who has not answered the cookie question has
+// the question above the list: beside the open filters in a wide window, and out of sight with the
+// list while the filters stand in the list's place.
+for (const width of [620, 700, 1280]) {
+  test(`on a first visit at ${width}px, with the cookie question unanswered, each count in the open filters takes a press at its middle, and so does the button that shows the filters`, async ({ page, context, isMobile }) => {
+    test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
     await page.setViewportSize({ width, height: 800 })
     await start(page)
     const question = page.getByRole('region', { name: QUESTION })
     await expect(question).toBeVisible()
-    const closed = await row(page)
-    expect(faults(closed)).toEqual([])
-    await press(page, isMobile, (closed.arrow.left + closed.arrow.right) / 2, (closed.arrow.top + closed.arrow.bottom) / 2)
-    await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
-    await rested(page)
+    const loaded = await row(page)
+    expect(faults(loaded)).toEqual([])
+    if (!loaded.open) await pressToggle(page, isMobile, true)
     const open = await row(page)
-    expect(open.inPanel).toHaveLength(6)
+    expect(open.counts).toHaveLength(6)
     expect(faults(open)).toEqual([])
     // A real press on the first of them: the bonus cards are switched off, and the filters stay open.
-    const bonuses = page.locator('.mat-expansion-panel-body .stats-entry').first()
+    const bonuses = page.locator('app-search aside.filters .stats-entry').first()
     await expect(bonuses).not.toHaveClass(/inactive/)
-    await press(page, isMobile, (open.inPanel[0].left + open.inPanel[0].right) / 2, (open.inPanel[0].top + open.inPanel[0].bottom) / 2)
+    await press(page, isMobile, (open.counts[0].left + open.counts[0].right) / 2, (open.counts[0].top + open.counts[0].bottom) / 2)
     await expect(bonuses).toHaveClass(/inactive/)
-    await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
+    await expect(toggle(page)).toHaveAttribute('aria-expanded', 'true')
+    // In the list's place the filters are all there is under the row: the question is back with the list.
+    if (!open.beside) {
+      await expect(question).toBeHidden()
+      await pressToggle(page, isMobile, false)
+    }
     // The question is still there, with its two choices taking their own presses, and nothing was kept.
     await expect(question).toBeVisible()
     const choices = await question.getByRole('button').evaluateAll(buttons => buttons.map(button => {
