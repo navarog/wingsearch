@@ -66,7 +66,12 @@ test('every page names the tab\'s icon, the manifest, the Home Screen icon for i
   assert.deepEqual(wrong, [])
 })
 
-test('the service worker fetches the manifest with every version, and no icon of the installed app by itself', () => {
+// One icon of the installed app is also a picture of a page: the bar of a card's page shows the
+// logo's bird from it, in a window from 860px wide. A picture that a page draws is fetched by the
+// worker itself, so that the page has it without a connection (test/offline-pictures.test.mjs).
+const DRAWN_BY_A_PAGE = ['assets/icons/pwa/192-any-perch.png']
+
+test('the service worker fetches the manifest with every version, and of the installed app\'s icons only the one a page draws', () => {
   const worker = JSON.parse(readFileSync(join(dist, 'ngsw.json'), 'utf8'))
   const base = /<base href="([^"]*)">/.exec(readFileSync(join(dist, 'index.html'), 'utf8'))[1]
   const icons = [...manifest.icons.map(icon => icon.src), attribute(source[2], 'href')].map(src => base + src)
@@ -75,7 +80,8 @@ test('the service worker fetches the manifest with every version, and no icon of
   // The tab's icon keeps its address, so a visitor whose worker has the site is shown a changed one
   // only because the worker fetches the file of each version by its hash.
   assert.ok(fetched.includes(`${base}favicon.ico`), 'the tab\'s icon is no longer among the files the worker fetches by itself')
-  assert.deepEqual(icons.filter(icon => fetched.includes(icon)), [], 'every visitor\'s worker would download an icon that no page draws')
+  assert.deepEqual(icons.filter(icon => fetched.includes(icon)), DRAWN_BY_A_PAGE.map(src => base + src),
+    'of the icons, every visitor\'s worker downloads the one a card\'s page draws and no other: no page draws another')
   // Each is still a file the worker knows, so that it serves the one of its version once a phone has asked for it.
   const known = worker.assetGroups.flatMap(group => group.urls)
   assert.deepEqual(icons.filter(icon => !known.includes(icon)), [])

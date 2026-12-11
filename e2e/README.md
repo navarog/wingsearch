@@ -628,10 +628,11 @@ and reads the mark from where the two differ:
 in the line of the Kea's page that the fault was reported on,
 in a text in another language with the same mark (of the build's languages the one whose appendix entries hold the most letters with that mark, and its first card that has one),
 and in a text that a page sets in italics,
-the appendix entry in a bonus card's dialog (again the language whose bonus cards' entries hold the most such letters, and its first bonus card that has one).
+the explanatory text on the card of a bonus card's page (again the language whose bonus cards' explanatory texts hold the most such letters, and its first bonus card that has one).
+It was the appendix entry of a bonus card while the card's dialog set that entry in italics; a bonus card's page sets the entry upright, as a bird's page does.
 In italics a letter leans out of its box and its mark with it, and the page's measure does not take the lean out as the canvas does.
 In that entry the bar of a right letter stood 0.08 em right of its box's middle when the test was written, with all of its ink over the box, and the bar of a wrong one had all of its ink after it.
-The test fails, and says so, when the entry is no longer set in italics.
+The test fails, and says so, when the text is no longer set in italics.
 The browser must also say that it drew each of the three texts with no font of the device.
 One kind of letter is still drawn wrong, and the tests hold it to that: a letter and a mark that Unicode has no single character for, which is how some Ukrainian names are printed with their stress.
 No file can hold such a letter whole.
@@ -650,7 +651,7 @@ A second test looks at the icons where they are: the open filter panel with a se
 Each page draws the mark of the note beside each ruling and no other icon of the font.
 The bar of either page must draw none: its way out is the word "Back".
 
-[logo.spec.ts](logo.spec.ts) is about the site's logo, which no page draws: it is the tab's icon and the icons of the installed app.
+[logo.spec.ts](logo.spec.ts) is about the site's logo, which no page draws whole: it is the tab's icon and the icons of the installed app.
 Every file of it is made by `scripts/images/pwa-icons.mjs` from one drawing, `scripts/images/logo.svg`, and that script reads the drawing's shapes and draws them itself.
 The picture that a shared link shows holds the logo's mark as well and is no subject of this spec:
 `tools/card-pages/share-picture.test.mjs` holds it on the build,
@@ -768,7 +769,7 @@ the page of a bird that has a plate must ask for the two files,
 get neither,
 and be the page of a bird without a plate:
 no place for one,
-two columns at 1280px,
+the container "Bird" in one column at 1280px,
 no larger picture asked for and no picture broken,
 beside a card that is painted with the plate,
 which the worker has from the list.
@@ -1928,8 +1929,10 @@ the part of its card's height that the stylesheet asks for (5.2%, or 4.5% where 
 and the lines it had,
 so a change of the fit that moves an English condition fails there.
 **The record holds no px**, because the px of a condition are its card's, and a card's are its place's.
-On a bird's page at 1280px a card is 209px wide where the bird has a historical plate and 189px wide where it has none,
+On a bird's page at 1280px a card was 209px wide where the bird had a historical plate and 189px wide where it had none,
 and its condition 16.94 and 15.31px (read on 64 birds' pages, 9 Dec 2026; no card had other lines on the narrower page).
+That was while the plate had a column beside the card's texts.
+A card of that row is 196.8px wide there now, with a plate and without, and its condition 15.96px (read on four birds' pages, 11 Dec 2026).
 Held in px, a card's line was the px of the bird's page the test read it on first, and a plate more or less, or other birds read, made the test red with nothing of the fit changed.
 **When a test says that a condition is not drawn as its line of the record has it, the message says whose doing it is.**
 "Made ...px by the fit": the fit moved an English condition, which is what the record is there to find, and the fit is put right.
@@ -3687,7 +3690,8 @@ In a bonus card's dialog the button is held inside the note's line,
 with the card above the line and the rulings under it:
 at the project's size,
 and in a window 850px wide,
-where the button's words take two lines and the dialog's column is full (the test says of a bonus card's name that a machine wrote it).
+where the button's words are one line,
+as they are at every width on a bonus card's page (the test says of a bonus card's name that a machine wrote it).
 With the keyboard,
 Tab goes from the note's mark through the buttons of its open box to the button,
 and from the picker's search field through the rows to it;

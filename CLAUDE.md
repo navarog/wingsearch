@@ -1635,7 +1635,9 @@ every page of the build names the tab's icon,
 the manifest,
 the `apple-touch-icon` and the theme colour as `src/index.html` does,
 each at an address that is a file of the build under the page's own `<base href>`;
-the service worker fetches the manifest and the tab's icon with every version and no icon of the installed app by itself;
+the service worker fetches the manifest and the tab's icon with every version and,
+of the icons of the installed app,
+the one that a card's page draws and no other;
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
@@ -2622,10 +2624,10 @@ each a button and no link,
 each fetching one file at a press,
 which is the build's workbook byte for byte under a name that says where it is from;
 a press on the note's line closing a box that is open;
-the button inside the note's line in a bonus card's dialog,
-with nothing else of the dialog in that line,
+the button inside the note's line on a bonus card's page,
+with nothing else of the page in that line,
 at the project's size and in a window 850px wide,
-where its words take two lines and the dialog's column is full;
+where its words are one line as at every width;
 the keyboard in the note and in the picker;
 no button and no request on an English page;
 the line that says a file could not be fetched,
@@ -5617,10 +5619,12 @@ No language file of the site has such a text today, so no card of today's eleven
   The keyboard that goes on to it from the box has left the note, and a box that the keyboard showed closes.
   It is not in the box: the box is about the card's texts, and `e2e/translation-note.spec.ts` holds it to a button for each row and one more.
   On a bird's page the button is one line from 320px of window.
-  In a bonus card's dialog it takes two lines wherever the dialog's card is narrow, and the note's line is 39px tall there where it was 28px.
-  That is a window up to 390px wide and one of 600 to 900px; at 414 to 599px and from 999px it is one line (measured at fourteen widths from 320 to 1280px).
-  From 850px the line is an item of a column that is full there, and such an item is squeezed down to a least height that it names for itself.
-  So the line does not shrink (`flex-shrink: 0`): squeezed to its mark's 28px, it let the button's two lines reach 5px out of it above and below at 850 and 900px.
+  On a bonus card's page it is one line as well, at every width from 320 to 1100px (measured at seventeen widths, 11 Dec 2026).
+  While a bonus card opened in a dialog of its own the button took two lines wherever the dialog's card was narrow,
+  and from 850px the line was an item of a column that was full there:
+  squeezed to its mark's 28px,
+  the line let the button's two lines reach 5px out of it above and below at 850 and 900px.
+  So the line does not shrink (`flex-shrink: 0`), and the rule stays for a line whose button takes two lines again.
   The page's parts each name the site's face themselves, so the note's stylesheet has one variable for the face of its box and of this line.
 - **The footer has a sentence,
   in a language that has a machine's text and in no other** (`app-translation-footer`, `hasMachineText` in `machine-texts.ts`):
@@ -5875,7 +5879,9 @@ and tries that look on planted faults.
   The bird is no new picture:
   it is the bird's part of the installed app's icon `assets/icons/pwa/192-any-perch.png`,
   shown through a box of its size (`background-position`),
-  and `test/offline-pictures.test.mjs` leaves that file to the visit.
+  and the service worker fetches that file by itself,
+  as it fetches every picture a page draws,
+  so the bar has its bird without a connection (see "The icons of the installed app").
   **"Back" is a word, and it is what the cross was**: it tells the page that it was pressed (`left`), and the page leaves the card as "Leaving a card" says, by the same service.
   No card's page has a cross any more,
   and everything "Leaving a card" says of the cross is so of "Back":
@@ -9175,11 +9181,12 @@ It is the one picture of the public site that a model made (see "The AI-made pac
 Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
 
 - **Three places show it,
-  and no page draws it**:
+  and no page draws it whole**:
   the tab's icon,
   `src/favicon.ico`,
   the icons of the installed app (next section) and the picture that a shared link shows,
   `src/assets/ogimage.jpg` (the section after that).
+  One page draws a part of it: the bar of a card's page shows the bird of one of the installed app's icons, in a window from 860px wide (see "The look of a card's page").
   The head of every page names the first two, because every page of the build is a copy of the shell.
   The third is named by the head of the home page and of the two pages that have no picture of their own,
   the rules question page (the list's page under that name while the site has no such page) and Birdle;
@@ -9382,9 +9389,13 @@ What is here follows the documents, and they leave open which colour a given lau
   asked through its debugging interface,
   handed back no icon and held `no-acceptable-icon` against installing.
   In the load after it the five new icons answered 200 and it held nothing of the kind.
-- **The service worker fetches the manifest with every version and no icon by itself.**
+- **The service worker fetches the manifest with every version and, of the icons, the one that a page draws.**
   The manifest is a file of the `app` group.
-  The icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
+  `192-any-perch.png` is a line of the `first-screen-pictures` group:
+  the bar of a card's page shows the logo's bird from it,
+  and a picture that a page draws is fetched by the worker itself,
+  or a card opened without a connection asks for it in vain.
+  The other icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
   A browser that can offer the install asks for one on a plain visit as well, to see whether the site can be installed.
   Measured at the server, Chromium with a profile of its own asked for `192-any-perch.png` (11 kB) and for no other icon, and the tests' browser for none.
   When Safari asks for the `apple-touch-icon`, on a visit or when the site is added, is in no document that was read, and it was not measured.
@@ -9964,6 +9975,7 @@ Two things keep the pictures now, the same two as for the fonts:
   It holds every symbol under `assets/icons/` that something draws (food, nests, habitats, points, the expansion marks),
   the two card backs the filter panel shows,
   the footer's picture in both sizes,
+  the installed app's icon that the bar of a card's page shows the logo's bird from,
   and the stylesheets' pictures in `media/` (the page and footer backgrounds, the five power colours):
   115 files,
   769 kB,
@@ -9988,8 +10000,10 @@ Two things keep the pictures now, the same two as for the fonts:
   the worker keeps them as a data group of their own,
   and a visitor keeps those of the pages they have read.
   The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
-  The icons of the installed app (`assets/icons/pwa/`):
-  no page draws them,
+  The icons of the installed app (`assets/icons/pwa/`),
+  but for the one that the bar of a card's page shows the logo's bird from,
+  which is a line of the group:
+  no page draws the others,
   a phone asks for them when the site is installed,
   and a browser that can offer the install asks for one of them on a visit (see "The icons of the installed app").
   And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
@@ -10081,7 +10095,8 @@ So:
   800,000 bytes,
   and it is there to be noticed:
   the list was 768,777 bytes when it was written,
-  which leaves room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
+  which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
+  With the icon that the bar of a card's page shows the logo's bird from (10,688 bytes) it is 779,465 bytes, and the 20.5 kB that are left are less than such a pair of symbols takes.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
 - **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
   The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.
