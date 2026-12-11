@@ -61,14 +61,16 @@ test('the list is in order: cards under their own names, none with a plate, none
 test('the list holds ids and names and nothing of how a card came onto it', () => {
   const file = JSON.parse(read(LIST))
 
-  assert.deepEqual(Object.keys(file), ['about', 'cards'])
-  for (const entry of file.cards) assert.deepEqual(Object.keys(entry), ['id', 'bird'], `an entry holds an id and a name: ${JSON.stringify(entry)}`)
+  assert.deepEqual(Object.keys(file), ['about', 'ids', 'birds'])
+  assert.ok(file.ids.every(id => Number.isInteger(id)), 'the ids are whole numbers')
+  assert.deepEqual(Object.keys(file.birds), file.ids.map(String), 'a name for each id, in the ids\' order, and for no other')
+  assert.ok(Object.values(file.birds).every(name => typeof name === 'string' && name.trim() === name && name), 'each name is a text')
 })
 
 test('the number of cards that carry the sign is the cards of the list that have no plate', () => {
   // Counted here from the two files themselves, not by the script's function.
   const index = JSON.parse(read('src/assets/data/extra-assets.json')).plates
-  const counted = JSON.parse(read(LIST)).cards.filter(card => !index[card.id]).length
+  const counted = JSON.parse(read(LIST)).ids.filter(id => !index[id]).length
 
   assert.equal(carrying(list, tree).length, counted)
   const run = spawnSync('node', [SCRIPT, '--count'], { cwd: root, encoding: 'utf8' })
@@ -207,7 +209,8 @@ test('the command stops at a name that no card has, and writes nothing', () => {
 test('the command says so when the file is not written as it writes it', () => {
   const folder = copy()
   try {
-    fs.writeFileSync(path.join(folder, LIST), JSON.stringify({ about: ABOUT, cards: [...list].reverse() }))
+    const birds = Object.fromEntries(list.map(entry => [entry.id, entry.bird]))
+    fs.writeFileSync(path.join(folder, LIST), JSON.stringify({ about: ABOUT, ids: list.map(entry => entry.id).reverse(), birds }))
     const run = start(folder, '--check')
 
     assert.equal(run.status, 1)
@@ -284,8 +287,8 @@ const APP = 'src/app/art-wanted/art-wanted.ts'
 const app = code(read(APP))
 
 test('the app imports the list, and nothing fetches it', () => {
-  // By the name of its cards and not whole: the bundle then holds the cards and not what the file says of itself.
-  assert.match(app, /^import \{ cards \} from '\.\/art-wanted\.json'$/m, 'the list is imported, so it is part of the bundle')
+  // Its ids, by name, and not the file whole: the bundle then holds the ids, and not the birds' names or what the file says of itself.
+  assert.match(app, /^import \{ ids \} from '\.\/art-wanted\.json'$/m, 'the list\'s ids are imported, so they are part of the bundle')
   const sources = filesUnder('src').filter(file => /\.(ts|html)$/.test(file) && !/\.spec\.ts$/.test(file))
   const naming = sources.filter(file => /art-wanted\.json/.test(code(read(file))))
   assert.deepEqual(naming, [APP], 'one file reads the list, by an import')

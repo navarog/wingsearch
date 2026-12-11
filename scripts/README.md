@@ -437,9 +437,9 @@ writes no translation. `--check` writes nothing.
 ## [art-wanted/](art-wanted/) — the birds for which no free painted plate was found
 
 `art-wanted.mjs` writes `src/app/art-wanted/art-wanted.json`, the list of the cards for which no
-free painted plate was found: a card's id and, beside it, its English name. A card of the list
+free painted plate was found: the cards' ids, and each card's English name by its id. A card of the list
 that has no historical plate carries a sign on its silhouette that asks for hand-made art, and the
-list is part of the site's bundle. With a file, `node scripts/art-wanted/art-wanted.mjs <list.tsv>`,
+list's ids are part of the site's bundle. With a file, `node scripts/art-wanted/art-wanted.mjs <list.tsv>`,
 it takes a new list (tabs between the columns, the ids in the column `card_id`, and in a column
 `name`, where there is one, each card's English name): it refuses an id that is no bird's or
 hummingbird's card and a name that is not the card's, and leaves out a card that has a plate.

@@ -1895,7 +1895,7 @@ A bird without a plate that is not on the list and a bird with a plate must carr
 **For a bird of the list that has a plate the test brings a list of its own.**
 The build holds the list in its script and has no door for another,
 so the test answers the request for the site's script with the script as it was built but for the list (`withList()`),
-which it finds by the list's first entry as the build wrote it,
+which it finds by its ids as the build wrote them,
 and it fails where it does not find the list exactly once.
 The list it writes has one bird more that has a plate, which must carry no sign, and one bird more that has none, which must carry it: that the second does shows that the page went by the test's list.
 On a bird's page the sign must follow the card in the card's place, and the one other link to the form on the page must be the "Fan art" part's, to the same address.

@@ -1,4 +1,4 @@
-import { cards } from './art-wanted.json'
+import { ids } from './art-wanted.json'
 import { PLATES, hasPlate } from '../store/asset-packs'
 
 // The sign that asks for hand-made art, as plain functions: which cards carry it, and its words.
@@ -7,8 +7,9 @@ import { PLATES, hasPlate } from '../store/asset-packs'
 // free painted plate was found (art-wanted.json, beside this file, written by
 // scripts/art-wanted/art-wanted.mjs), and the historical plates have no picture of it. So a card
 // that gets a plate loses the sign by that alone, whatever the list says. The list is part of the
-// bundle, as the index of the picture packs is: nothing is fetched for it. Only its cards are
-// imported, by name, so that the bundle holds them and not what the file says of itself.
+// bundle, as the index of the picture packs is: nothing is fetched for it. Only its ids are
+// imported, by name, so that the bundle holds them and not the birds' names, which are in the
+// file for the script, or what the file says of itself.
 //
 // The sign is shown while the cards are painted with the historical plates, and with no other
 // display: there the cards that have a plate show it, and a silhouette among them is a card
@@ -17,7 +18,7 @@ import { PLATES, hasPlate } from '../store/asset-packs'
 /** What the sign says on a card. A key of the `Other` translation sheet. `Wingsearch` is the site's name. */
 export const SIGN_WORDS = 'Draw this bird for Wingsearch?'
 
-const LISTED: ReadonlySet<number> = new Set(cards.map(card => card.id))
+const LISTED: ReadonlySet<number> = new Set(ids)
 
 let listed = LISTED
 

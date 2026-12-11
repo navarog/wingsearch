@@ -2,14 +2,16 @@
 // The list of the cards for which no free painted plate was found, and the number of cards that
 // carry the sign that asks for hand-made art.
 //
-// The list is src/app/art-wanted/art-wanted.json: a card's id and, beside it, the card's English
-// name. It is part of the site's bundle, as the index of the picture packs is. A card carries the
-// sign where two things hold: its id is on the list, and the historical plates have no picture of
-// it (src/assets/data/extra-assets.json). So a card that gets a plate loses the sign by that
-// alone, and this script then takes it off the list.
+// The list is src/app/art-wanted/art-wanted.json: the cards' ids, under `ids`, and each card's
+// English name by its id, under `birds`. The ids are part of the site's bundle, as the index of
+// the picture packs is; the names are for this script. A card carries the sign where two things
+// hold: its id is on the list, and the historical plates have no picture of it
+// (src/assets/data/extra-assets.json). So a card that gets a plate loses the sign by that alone,
+// and this script then takes it off the list.
 //
 // Card ids are positions in the card data, and a regenerated card list can move them. The name
-// beside each id is what tells: an entry whose name is another card's now is moved to that card.
+// the file has for each id is what tells: an entry whose name is another card's now is moved to
+// that card.
 //
 //   node scripts/art-wanted/art-wanted.mjs <list.tsv>   # write the list from a new one
 //   node scripts/art-wanted/art-wanted.mjs --mend       # write the list again as the tree stands
@@ -46,7 +48,7 @@ export const COMMAND = 'node scripts/art-wanted/art-wanted.mjs'
 export const MEND = `${COMMAND} --mend`
 
 /** What the list's file says of itself. */
-export const ABOUT = 'The cards for which no free painted plate was found: each card\'s id and, beside it, its English name. '
+export const ABOUT = 'The cards for which no free painted plate was found: their ids, and each card\'s English name by its id. '
   + 'A card of this list that has no historical plate carries the sign that asks for hand-made art. '
   + `Written by ${COMMAND.replace('node ', '')}: do not edit it by hand.`
 
@@ -63,20 +65,28 @@ export function treeOf(root = REPOSITORY) {
   return { names, plates }
 }
 
-/** The list's entries as its file has them, in the file's order: `{ id, bird }` each. */
+/** The list's entries as its file has them, in the file's order: `{ id, bird }` each, the id with the name the file has for it. */
 export function listOf(root = REPOSITORY) {
   const file = join(root, LIST)
   if (!existsSync(file)) return []
-  const { cards } = JSON.parse(readFileSync(file, 'utf8'))
-  if (!Array.isArray(cards)) throw new Error(`${LIST} has no list under "cards"`)
-  return cards
+  const { ids, birds } = JSON.parse(readFileSync(file, 'utf8'))
+  if (!Array.isArray(ids) || !birds || typeof birds !== 'object') throw new Error(`${LIST} has no ids under "ids" or no names under "birds"`)
+  return ids.map(id => {
+    if (typeof birds[id] !== 'string') throw new Error(`${LIST} has no name under "birds" for card ${id}`)
+    return { id, bird: birds[id] }
+  })
 }
 
-/** The list's file as the script writes it: the entries by their ids, one a line. */
+/**
+ * The list's file as the script writes it: the ids in their order, one a line, and then each
+ * id's name, one a line. The app imports the ids alone, so the names are not in the bundle.
+ */
 export function written(entries) {
-  const lines = [...entries].sort((a, b) => a.id - b.id)
-    .map(entry => `    { "id": ${JSON.stringify(entry.id)}, "bird": ${JSON.stringify(entry.bird)} }`)
-  return `{\n  "about": ${JSON.stringify(ABOUT)},\n  "cards": [\n${lines.join(',\n')}\n  ]\n}\n`
+  const sorted = [...entries].sort((a, b) => a.id - b.id)
+  const ids = sorted.map(entry => `    ${JSON.stringify(entry.id)}`)
+  const birds = [...new Map(sorted.map(entry => [entry.id, entry.bird]))]
+    .map(([id, bird]) => `    ${JSON.stringify(String(id))}: ${JSON.stringify(bird)}`)
+  return `{\n  "about": ${JSON.stringify(ABOUT)},\n  "ids": [\n${ids.join(',\n')}\n  ],\n  "birds": {\n${birds.join(',\n')}\n  }\n}\n`
 }
 
 const said = entry => `${entry.id} (${entry.bird})`

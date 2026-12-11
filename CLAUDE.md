@@ -8624,11 +8624,13 @@ a link to the bird-art form with the bird filled in ([src/app/art-wanted/](src/a
 It is shown to a visitor whose display is the historical plates, in the list and on the bird's page, and nowhere else.
 
 - **Which birds: a list in the repository, and the plates.**
-  `src/app/art-wanted/art-wanted.json` lists the cards for which no free painted plate was found, each by its id and its English name.
+  `src/app/art-wanted/art-wanted.json` lists the cards for which no free painted plate was found: their ids, and each card's English name by its id.
   A card carries the sign where it is on the list and the historical plates have no picture of it (`artWanted()` in `art-wanted.ts`).
   So a card that gets a plate loses its sign by that alone.
   A bird without a plate that is not on the list has no sign: its plate is held back, or nobody has looked for one, and the site does not say of such a bird that no plate was found.
-  The name beside each id is there because ids are positions (see "Card IDs are positional and load-bearing"): card data that was made again and moves an id is seen by the name, and mended by it.
+  The name the file has for each id is there because ids are positions (see "Card IDs are positional and load-bearing"):
+  card data that was made again and moves an id is seen by the name,
+  and mended by it.
 - **The list is written by one command, never by hand**: `node scripts/art-wanted/art-wanted.mjs <list.tsv>` takes a new list.
   A new list is a text file with tabs between its columns: a column `card_id`, and where it has a column `name`, the card's English name in it.
   The command refuses a list with an id that is no bird's or hummingbird's card, or with a name that is not that card's, and then writes nothing; it leaves out a card that has a plate, and says which.
@@ -8641,8 +8643,9 @@ It is shown to a visitor whose display is the historical plates, in the list and
   `node scripts/art-wanted/art-wanted.mjs --count` prints how many cards carry the sign.
   The script is plain Node, with no package and no request.
 - **The list travels in the bundle, and a visit asks for nothing because of the sign.**
-  `art-wanted.ts` imports the list's cards by name,
-  so the site's script holds the ids and the names and not what the file says of itself,
+  `art-wanted.ts` imports the list's ids by name (`import { ids }`),
+  so the site's script holds the ids alone,
+  and neither the names nor what the file says of itself,
   and the first cards of the list have their signs when the page is first drawn.
   The sign is words in the site's own text face: it has no picture and no icon, which would be a file.
   **Do not move the list under `src/assets`, and do not fetch it.**

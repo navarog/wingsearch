@@ -33,10 +33,13 @@ const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${fi
 const ROWS: Row[] = [...data('master.json'), ...data('hummingbirds.json')].sort((a: Row, b: Row) => a.id - b.id)
 const PLATES: Record<string, unknown> = data('extra-assets.json').plates
 const cardOf = (row: Row): Card => ({ id: row.id, name: String(row['Common name']), hummingbird: row.CardType === 'Hummingbird' })
-/** The list as the repository has it: the build holds it in its script and nowhere else. */
-const LIST: { id: number, bird: string }[] =
-  JSON.parse(readFileSync(join(__dirname, '..', 'src', 'app', 'art-wanted', 'art-wanted.json'), 'utf8')).cards
-const LISTED = new Set(LIST.map(entry => entry.id))
+/** The list as the repository has it: its ids, which the build holds in its script and nowhere else, and each id's name. */
+const FILE: { ids: number[], birds: Record<string, string> } =
+  JSON.parse(readFileSync(join(__dirname, '..', 'src', 'app', 'art-wanted', 'art-wanted.json'), 'utf8'))
+const IDS = FILE.ids
+const LISTED = new Set(IDS)
+/** The list in the site's script, as the build wrote it. */
+const IN_SCRIPT = `[${IDS.join(',')}]`
 
 // The cards that carry the sign, and the cards the tests name. No test names a bird for being on
 // the list or for having no plate: each takes the first card of its kind by the list and by the
@@ -61,8 +64,8 @@ test('the cards the tests take are of their kinds, and the list has cards that c
   expect(BIRD && SECOND, 'two birds carry the sign').toBeTruthy()
   expect([OFF_THE_LIST.id in PLATES, LISTED.has(OFF_THE_LIST.id)]).toEqual([false, false])
   expect([WITH_PLATE.id in PLATES, LISTED.has(WITH_PLATE.id)]).toEqual([true, false])
-  // Every entry of the list is a card of the build under the name the list has for it.
-  for (const entry of LIST) expect(ROWS.find(row => row.id === entry.id)?.['Common name'], `card ${entry.id}`).toBe(entry.bird)
+  // Every id of the list is a card of the build under the name the list has for it.
+  for (const id of IDS) expect(ROWS.find(row => row.id === id)?.['Common name'], `card ${id}`).toBe(FILE.birds[id])
 })
 
 // ---- the list and the page ----
@@ -240,7 +243,7 @@ test.describe('for a visitor whose display is the historical plates', () => {
     // The list is in the site's script. The test answers the request for that script with the script
     // as it was built but for two more cards on the list: a bird that has a plate, and a bird that
     // has none, which shows that the list the page goes by is the one the test wrote.
-    const made = await withList(page, list => [...list, { id: WITH_PLATE.id, bird: WITH_PLATE.name }, { id: OFF_THE_LIST.id, bird: OFF_THE_LIST.name }])
+    const made = await withList(page, ids => [...ids, WITH_PLATE.id, OFF_THE_LIST.id])
 
     const plated = await find(page, WITH_PLATE)
     expect(made.times(), 'how often the list was found in the site\'s script').toBe(1)
@@ -332,22 +335,20 @@ async function choose(page: Page, name: string) {
 
 /**
  * Shows the build with another list of the cards for which no free painted plate was found:
- * `change` makes it of the list the build has. The list is found in the site's script by its first
- * entry, as the build wrote it, and a test fails where it is not found exactly once (`times`).
+ * `change` makes it of the ids the build has. The list is found in the site's script by its ids,
+ * as the build wrote them, and a test fails where it is not found exactly once (`times`).
  */
-async function withList(page: Page, change: (list: { id: number, bird: string }[]) => { id: number, bird: string }[]) {
-  const opening = `[{id:${LIST[0].id},bird:${JSON.stringify(LIST[0].bird)}}`
+async function withList(page: Page, change: (ids: number[]) => number[]) {
   let times = 0
   await page.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, async route => {
     const response = await fromOwnServer(route)
     if (!response) return
     const script = await response.text()
-    const start = script.indexOf(opening)
+    const start = script.indexOf(IN_SCRIPT)
     if (start < 0) return route.fulfill({ response, body: script })
-    if (script.indexOf(opening, start + 1) >= 0) throw new Error(`${route.request().url()} holds the list twice`)
+    if (script.indexOf(IN_SCRIPT, start + 1) >= 0) throw new Error(`${route.request().url()} holds the list twice`)
     times++
-    // The list is ids and names: no entry holds a bracket, so it ends at the first one that closes.
-    await route.fulfill({ response, body: script.slice(0, start) + JSON.stringify(change(LIST)) + script.slice(script.indexOf(']', start) + 1) })
+    await route.fulfill({ response, body: script.slice(0, start) + JSON.stringify(change(IDS)) + script.slice(start + IN_SCRIPT.length) })
   })
   return { times: () => times }
 }
@@ -668,11 +669,11 @@ test('the build has no file of the list: the list travels in the site\'s script'
   const files = readdirSync(SITE, { recursive: true }).map(String)
   expect(files.length).toBeGreaterThan(1000)
   expect(files.filter(file => /art-wanted/i.test(file))).toEqual([])
-  // The script holds the list once, and not what the list's file says of itself.
+  // The script holds the list's ids once, and neither the names the file has beside them nor what the file says of itself.
   const scripts = files.filter(file => /^[^/\\]+\.js$/.test(file)).map(file => readFileSync(join(SITE, file), 'utf8'))
-  const opening = `[{id:${LIST[0].id},bird:${JSON.stringify(LIST[0].bird)}}`
-  expect(scripts.filter(script => script.includes(opening))).toHaveLength(1)
+  expect(scripts.filter(script => script.includes(IN_SCRIPT))).toHaveLength(1)
   expect(scripts.filter(script => script.includes('scripts/art-wanted'))).toEqual([])
+  expect(scripts.filter(script => /"\d+":"[^"]+","\d+":"[^"]+"/.test(script) && script.includes(`"${IDS[0]}":${JSON.stringify(FILE.birds[IDS[0]])}`))).toEqual([])
   // No page written at build time holds the sign: it is the app's.
   expect(readFileSync(join(SITE, 'card', `${BIRD.id}.html`), 'utf8')).not.toContain('art-wanted')
 })
