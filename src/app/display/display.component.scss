@@ -1,19 +1,56 @@
-.fill-parent {
-    height: calc(100% - 2px);
-    width: 100%;
-    padding: 0px;
-    border-radius: 8px;
+// What a press opens: the card and, on a narrow screen, its name under it. The element is a
+// `mat-card` and takes nothing of Material's look: no fill, no shadow and no padding of its own.
+// The card stands on the page's ground.
+.opens {
+    --mat-card-elevated-container-color: transparent;
+    --mat-card-elevated-container-elevation: none;
+    display: block;
+    padding: 0;
+    border-radius: var(--ws-r-card);
     cursor: pointer;
-    background-color: #f5f6f1;
     outline: unset;
 
     // The tile is focusable and opens with Enter or Space, so show where the keyboard is. Only for
-    // keyboard focus: `:focus-visible` stays off when a click focuses the tile. Drawn inside the
-    // card, because `.card-tile` clips anything outside it.
+    // keyboard focus: `:focus-visible` stays off when a click focuses the tile. Drawn round the
+    // tile, in the gap between two tiles.
     &:focus-visible {
-        outline: 3px solid #33627a;
-        outline-offset: -3px;
+        outline: 3px solid var(--ws-focus);
+        outline-offset: 2px;
     }
+}
+
+// The card's place: 28 units wide for every 43 tall, with the card's corners and the card's paper.
+// The card's own parts are placed against it (the wingspan's symbol is), so it has a place of its
+// own. A card takes the colour of some of its texts from what is around it, and that was the
+// browser's own before the page had an ink: it stays that, so that a card is drawn as it was.
+.card-face {
+    position: relative;
+    aspect-ratio: 28 / 43;
+    border-radius: var(--ws-r-card);
+    background-color: var(--ws-print-paper);
+    color: initial;
+    overflow: hidden;
+
+    // A fine edge, drawn over the card: it takes no room, so the card is as large as its place.
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border: 1.5px solid var(--ws-ink-3);
+        border-radius: inherit;
+        pointer-events: none;
+    }
+}
+
+// The card's name under the card, in the page's type: on a narrow screen the card's own print is
+// too small to read. It is the name the tile already says to a screen reader.
+.card-name {
+    display: block;
+    padding: var(--ws-s1) 2px 2px;
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-small) / 1.2 var(--ws-f-text);
+    text-align: center;
+    overflow-wrap: anywhere;
 }
 
 // This was a `mat-grid-list`, which positions every tile from JavaScript: `ngAfterContentChecked`
@@ -26,15 +63,15 @@
     // `minmax(0, 1fr)` rather than `1fr`: an equal share of the row, and never wider because a card's
     // contents want more room.
     grid-template-columns: repeat(1, minmax(0, 1fr));
-    gap: 16px;
+    gap: var(--ws-s3) 10px;
     margin: 20px auto;
     max-width: 1400px;
 }
 
 // Exactly `min(floor(window.innerWidth / 165), 6)`, the formula `calculateColumns` used, so the
 // breakpoints are unchanged: a media query and `window.innerWidth` both measure the viewport
-// including its scrollbar. (The formula ignores the 16px gaps, so the cards are narrower than the
-// 165px it reads like -- and crossing 990px actually shrinks them, from 183px at 5 columns to 150px
+// including its scrollbar. (The formula ignores the gaps, so the cards are narrower than the
+// 165px it reads like -- and crossing 990px actually shrinks them, from 185px at 5 columns to 152px
 // at 6. Preserved here rather than fixed, since fixing it resizes cards at every width.)
 @media (min-width: 330px) {
     .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -44,8 +81,14 @@
     .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
+// From here a card is wide enough for its own print: no name stands under it, and the gaps are wider.
 @media (min-width: 660px) {
-    .card-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .card-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: var(--ws-s4) 14px;
+    }
+
+    .card-name { display: none; }
 }
 
 @media (min-width: 825px) {
@@ -56,29 +99,45 @@
     .card-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
 
+// Beside the filters the list is narrower than the window: four cards across, and five in a wide
+// window. Whatever sets the filters beside the list says so with this class on the list's element.
+:host(.beside-filters) .card-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px var(--ws-s4);
+}
+
+@media (min-width: 1400px) {
+    :host(.beside-filters) .card-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
 // Rulings come before the cards in the result list, so a run of them stacks as full-width panels above
 // the grid: the text needs the width, and a paragraph in a 150px-wide column would not be readable.
 // No aspect ratio -- the panel is as tall as its text -- which the implicit grid row sizes for free.
+// A panel of the page: its surface, its ink, its edge and its corners, which cut the ruling's own.
 .ruling-tile {
     grid-column: 1 / -1;
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-panel);
+    background-color: var(--ws-surface);
+    color: var(--ws-ink);
+    overflow: hidden;
 }
 
-// Spans the grid like a ruling, so it lines up with the cards under it. The same off-white as the cards
-// and the search panel, because it sits on the background illustration.
+// Spans the grid like a ruling, so it lines up with the cards under it. A panel of the page, like a
+// ruling's.
 .suggestion-note {
     grid-column: 1 / -1;
     margin: 0;
     padding: 10px 16px;
-    border-radius: 8px;
-    background-color: #f5f6f1;
-    box-shadow: 0 2px 1px -1px rgba(0, 0, 0, .2), 0 1px 1px 0 rgba(0, 0, 0, .14), 0 1px 3px 0 rgba(0, 0, 0, .12);
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-panel);
+    background-color: var(--ws-surface);
+    color: var(--ws-ink);
     font-size: 15px;
     line-height: 1.4;
 }
 
 .card-tile {
-    // `rowHeight="28:43"` -- 28 units wide for every 43 tall.
-    aspect-ratio: 28 / 43;
     // Never the element a reload restores the scroll position by. Chrome keeps the list in place by
     // the element at the top of the screen, and inside a card that is text the fit and the fonts
     // still move while the first cards are drawn: a list at 600px came back at 604px, 700px at 723px,
@@ -90,12 +149,49 @@
     // taller than the footer, nothing under the list may be the anchor either: see
     // `app-display ~ *` in app.component.scss (e2e/list-end.spec.ts).
     overflow-anchor: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
+}
+
+// The two lines under the list are as wide as the list. Neither is what the browser holds the page
+// by, for the reason above: both stand under the cards the list takes next.
+.list-end,
+.shown-pill {
+    overflow-anchor: none;
+    box-sizing: border-box;
+    color: var(--ws-ink);
+    font-family: var(--ws-f-text);
+    font-weight: 600;
+}
+
+// The list's end: every card that was found is on the page.
+.list-end {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--ws-s1) var(--ws-s2);
+    font-size: var(--ws-t-small);
+    line-height: 1.3;
+}
+
+// How many of the cards found are shown: a small line that stays in view over the window's foot
+// while the list's end is further down, and rests under the list's end once that is in view. It
+// lies over the cards and takes no press: what is under it does.
+.shown-pill {
+    position: sticky;
+    bottom: 10px;
+    z-index: 1;
+    width: max-content;
+    max-width: 100%;
+    margin: 0 auto var(--ws-s4);
+    padding: var(--ws-s2) var(--ws-s4);
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-pill);
+    background-color: var(--ws-surface);
+    box-shadow: var(--ws-shadow-drop);
+    font-size: var(--ws-t-fine);
+    line-height: 1.1;
+    pointer-events: none;
 }
 
 :host {
+    display: block;
     padding: 0 5px;
 }

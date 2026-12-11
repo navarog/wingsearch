@@ -1,4 +1,4 @@
-<div class="card-grid" infiniteScroll [infiniteScrollDistance]="3" [infiniteScrollThrottle]="50"
+<div class="card-grid" #grid infiniteScroll [infiniteScrollDistance]="3" [infiniteScrollThrottle]="50"
   [infiniteScrollDisabled]="scrollDisabled$ | async" (scrolled)="onScroll()">
   <!-- The query found nothing, so these cards are a guess at what it meant (see name-suggest.ts). Said
   above them rather than offered as a link, so the guess is visible without another tap. -->
@@ -12,26 +12,50 @@
         <app-ruling-card [card]="card"></app-ruling-card>
       </div>
     } @else {
+      <!-- A tile is what a press opens: the card in its place and, on a narrow screen, the card's name
+      under it in the page's type. The name is the tile's own name for a screen reader, so it is
+      said once: the one under the card is hidden from it. -->
       <div class="card-tile">
         @if (isBirdCard(card)) {
           <mat-card appAnalyticsEvent="Bird detail" [eventLabel]="card['Common name']" appCount="card-opened-bird"
-            class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Common name']">
-            <app-bird-card [card]="card" [artWhenNear]="true"></app-bird-card>
+            class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
+            <div class="card-face"><app-bird-card [card]="card" [artWhenNear]="true"></app-bird-card></div>
+            <span class="card-name" aria-hidden="true" [appEnglish]="nameInEnglish(card)">{{ name(card) }}</span>
           </mat-card>
         }
         @if (isHummingbirdCard(card)) {
           <mat-card appAnalyticsEvent="Hummingbird detail" [eventLabel]="card['Common name']" appCount="card-opened-hummingbird"
-            class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Common name']">
-            <app-hummingbird-card [card]="card" [artWhenNear]="true"></app-hummingbird-card>
+            class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
+            <div class="card-face"><app-hummingbird-card [card]="card" [artWhenNear]="true"></app-hummingbird-card></div>
+            <span class="card-name" aria-hidden="true" [appEnglish]="nameInEnglish(card)">{{ name(card) }}</span>
           </mat-card>
         }
         @if (isBonusCard(card)) {
           <mat-card appAnalyticsEvent="Bonus detail" [eventLabel]="card.CardType" appCount="card-opened-bonus"
-            class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Bonus card']">
-            <app-bonus-card [card]="card"></app-bonus-card>
+            class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
+            <div class="card-face"><app-bonus-card [card]="card"></app-bonus-card></div>
+            <span class="card-name" aria-hidden="true" [appEnglish]="nameInEnglish(card)">{{ name(card) }}</span>
           </mat-card>
         }
       </div>
     }
   }
 </div>
+<!-- Under the list: once every card that was found is on the page, a line that says so; and a small
+line that stays in view and says how many of the cards found are shown. They count cards, not
+rulings, and are not there when no card was found. Neither is read out as the list grows: the small
+line is hidden from a screen reader, and the end's line is read where it stands, after the last card. -->
+@if (count$ | async; as count) {
+  @if (count.shown === count.found) {
+    @if (count.found === 1) {
+      <p class="list-end" appWords="The one card is shown."></p>
+    } @else {
+      <p class="list-end" appWords="All {n} cards are shown." [fill]="{ n: count.found }"></p>
+    }
+  }
+  @if (count.found === 1) {
+    <p class="shown-pill" aria-hidden="true" appWords="1 of 1 card"></p>
+  } @else {
+    <p class="shown-pill" aria-hidden="true" appWords="{n} of {m} cards" [fill]="{ n: count.shown, m: count.found }"></p>
+  }
+}

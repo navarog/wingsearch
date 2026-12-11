@@ -1,12 +1,12 @@
-import { Component, DestroyRef, OnInit, inject } from '@angular/core'
+import { AfterViewInit, Component, DestroyRef, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
-  BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
+  BirdCard, BonusCard, RulingCard, englishOnly, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
 import { isRulingsUrl, selectCard, State } from '../store/router'
 import { Observable } from 'rxjs'
-import { filter } from 'rxjs/operators'
+import { distinctUntilChanged, filter, map } from 'rxjs/operators'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
@@ -22,13 +22,18 @@ import { TranslatePipe } from '../translate.pipe'
 // title instead; once the person moves off the card they landed on, the tab goes back to this.
 export const HOME_TITLE = 'Wingsearch - Wingspan cards search'
 
+/** The mark a bonus card of the Automa's own carries before its name. */
+const AUTOMA = /^\[automa\]\s*(.*)$/
+
+interface ListCount { shown: number, found: number }
+
 @Component({
   standalone: false,
   selector: 'app-display',
   templateUrl: './display.component.html',
   styleUrls: ['./display.component.scss']
 })
-export class DisplayComponent implements OnInit {
+export class DisplayComponent implements OnInit, AfterViewInit {
   private store = inject<Store<State>>(Store)
   dialog = inject(MatDialog)
   private analytics = inject(AnalyticsService)
@@ -43,6 +48,32 @@ export class DisplayComponent implements OnInit {
   selectedCard$: Observable<BirdCard | BonusCard>
   scrollDisabled$: Observable<boolean>
   suggestionsFor$: Observable<string | null>
+  /**
+   * How many cards the list shows and how many were found: cards, not rulings, which span the list
+   * and stand before the cards. Null where no card was found.
+   */
+  count$: Observable<ListCount | null>
+
+  @ViewChild('grid', { static: true })
+  private grid?: ElementRef<HTMLElement>
+  private count: ListCount | null = null
+
+  /**
+   * A card's name as its tile says it: to a screen reader, and under the card on a narrow screen.
+   * A bonus card of the Automa's own carries a mark in its name (`[automa]`), which the card draws
+   * as a picture: here it is a word.
+   */
+  name(card: BirdCard | BonusCard): string {
+    const name = isBonusCard(card) ? card['Bonus card'] : card['Common name']
+    const own = AUTOMA.exec(name)
+    return own ? this.translate.transform('Automa: {name}', { name: own[1] }) : name
+  }
+
+  /** Whether that name is English shown in another language: every part of it is. */
+  nameInEnglish(card: BirdCard | BonusCard): boolean {
+    const field = isBonusCard(card) ? 'Bonus card' : 'Common name'
+    return englishOnly(card, field) && (!AUTOMA.test(card[field]) || this.translate.inEnglish('Automa: {name}'))
+  }
 
   /**
    * The note above cards that are a guess at what was typed: two texts of the translators' sheet
@@ -69,6 +100,14 @@ export class DisplayComponent implements OnInit {
     this.cards$ = this.store.select(({ app }) => app.displayedCards)
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
     this.suggestionsFor$ = this.store.select(({ app }) => app.suggestionsFor)
+    this.count$ = this.store.select(({ app }) => app).pipe(
+      map(({ displayedCards, displayedCardsHidden }) => {
+        const shown = displayedCards.filter(card => !isRulingCard(card)).length
+        const found = shown + displayedCardsHidden.filter(card => !isRulingCard(card)).length
+        return found ? { shown, found } : null
+      }),
+      distinctUntilChanged((before, now) => before?.shown === now?.shown && before?.found === now?.found),
+    )
     this.selectedCard$ = this.store.select(selectCard)
     // While a dialog is open the page is pinned (MatDialog's block scroll strategy) and reads as
     // scrolled to the top, so the browser saves 0 for every card entry in the history. Left to
@@ -223,8 +262,39 @@ export class DisplayComponent implements OnInit {
     }))
   }
 
+  // While cards are still to come, the list's last row is whole: a short row would read as the
+  // list's end. The store shows a page of cards without knowing how many stand in a row, so the
+  // list looks whenever its cards or its columns change, and asks for what the last row lacks.
+  // The columns change with the window's width and with the filters beside the list, each of
+  // which changes the grid's box.
+  ngAfterViewInit(): void {
+    // Not while the view is first drawn, when the store answers at once: the watcher looks then.
+    let drawn = false
+    this.count$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(count => {
+      this.count = count
+      if (drawn) this.wholeRow()
+    })
+    drawn = true
+    if (typeof ResizeObserver === 'undefined') return
+    const rows = new ResizeObserver(() => this.wholeRow())
+    rows.observe(this.grid.nativeElement)
+    this.destroyRef.onDestroy(() => rows.disconnect())
+  }
+
+  /** How many cards stand in a row of the list: the columns its stylesheet gives it now (0 while it is not laid out). */
+  private across(): number {
+    const columns = getComputedStyle(this.grid.nativeElement).gridTemplateColumns.split(' ')
+    return columns.every(column => column.endsWith('px')) ? columns.length : 0
+  }
+
+  private wholeRow() {
+    const across = this.across()
+    if (this.count && across && this.count.shown < this.count.found && this.count.shown % across)
+      this.store.dispatch(scroll({ across, rowOnly: true }))
+  }
+
   onScroll() {
-    this.store.dispatch(scroll())
+    this.store.dispatch(scroll({ across: this.across() || 1 }))
     this.analytics.sendEvent('Scroll cards', { event_category: 'engagement' })
   }
 }

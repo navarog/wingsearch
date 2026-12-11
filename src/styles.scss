@@ -134,8 +134,9 @@ html, body, .flycatcher { height: 100%; }
 body { 
     margin: 0; 
     font-family: Roboto, "Helvetica Neue", var(--script-face, sans-serif), sans-serif;
-    background-image: url('assets/background.webp');
-    background-size: cover;
+    // The page stands on a plain ground, in the page's ink.
+    background-color: var(--ws-ground);
+    color: var(--ws-ink);
 }
 
 .flycatcher {
@@ -159,7 +160,8 @@ body {
     .wingsearch-title {
         display: unset;
         font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-        color: #f5f6f1;
+        // On the page's plain ground the name is in the page's ink: its light colour was made for the picture the page stood on.
+        color: var(--ws-ink);
         font-size: 140px;
         line-height: 140px;
         width: 100%;
