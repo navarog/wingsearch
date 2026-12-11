@@ -1,0 +1,26 @@
+{
+ "bird": "Toxostoma rufum",
+ "files": {
+  "sections/wikipedia/Brown_thrasher.html": {
+   "url": "https://en.wikipedia.org/wiki/Brown_thrasher",
+   "fetched": "2026-12-08T00:11:11Z",
+   "bytes": 433362,
+   "sha256": "5ac8c95d631cf1aec1c7e2f4840090d0c5baf6d18c361ae754e37fce539ba78a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q928134.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q928134.json",
+   "fetched": "2026-12-05T05:43:11Z",
+   "bytes": 144496,
+   "sha256": "a8b47c279ad92498e9535bf961323c4aa2e76aec784befc00da846e5cfe7b113",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q928134.html": {
+   "url": "https://www.wikidata.org/wiki/Q928134",
+   "fetched": "2026-12-08T00:11:21Z",
+   "bytes": 528095,
+   "sha256": "3895d1c84878240247f1b08f957f80ba3f4ca7afba9fb126b4aa11663337a430",
+   "licence": "CC0 1.0"
+  }
+ }
+}

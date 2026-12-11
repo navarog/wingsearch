@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals followed by a comma and 'Raff.' in italics (ff as one piece of type); second line 'Hooded Eurylaime.'",
+   "words": "EURYLAIMUS OCHROMALUS, Raff. Hooded Eurylaime."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "First word in small capitals (THIS) as type style; 'Javanicus' in italics; no comma between 'Java' and 'and Borneo', as given.",
+   "words": "This elegant species, like the Javanicus, is a typical Eurylaime, and moreover inhabits all the countries mentioned as the native haunts of that bird, namely, Tenasserim, Malacca, Java and Borneo."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The mark after 'band' at the start of the second line is small and close-set: it looks like a semicolon with a short tail, as given, but at this size a colon cannot be ruled out for certain. Everything else agrees ('Collection' with a capital, 'chest-mark' with hyphen).",
+   "words": "As in the E. Javanicus, I find some of the adults of this species with and others without a black pectoral band; the specimens in the latter state in my own Collection are marked as females, it therefore seems pretty certain that the black chest-mark is a characteristic of the opposite sex."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The delicate tint which pervades the breast and the contrasted black and yellow of the upper surface must render this species a most conspicuous object in its native woods."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' with the ligature æ, as given.",
+   "words": "Judging from the form of its bill, it would appear to feed upon berries and fruits, to which insects and their larvæ are doubtless added."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "All semicolons, commas and hyphens (sulphur-yellow, tail-coverts, tail-feathers, wing-coverts, flesh-colour) as given.",
+   "words": "The male has the head and chin, shoulders, collar across the breast, sides of the back, wings and tail black; around the neck, between the black chin and the black pectoral band, a band, broad in front and narrow behind, of a very delicate pinky white, the pinky hue increasing on the lower edge; down the centre of the back a series of sulphur-yellow feathers occasionally streaked with black; upper tail-coverts mingled black and yellow; scapularies streaked with black and yellow, the latter colour predominating; secondaries margined externally with yellow; at the bases of the primaries a spot of yellowish white; all the tail-feathers with a large spot of white on the inner side near the tip; under wing-coverts yellow, with a spot of black near the insertion of the primaries; breast vinaceous lilac, becoming gradually deeper on the abdomen; flanks, vent and under tail-coverts yellow; thighs black; upper mandible very dark green, merging into blue at the base and inclining to dark brown on the edge; under mandible blue; eye very pale yellowish; legs reddish flesh-colour."
+  },
+  "bill1-1": {
+   "same": true,
+   "note": "Semicolon after 'correct'; 'East India House' with capitals.",
+   "words": "The colouring of the soft parts is taken from a drawing at the East India House, which I believe to be correct; if so, it appears that the bill changes from green in the living bird to reddish in the preserved skin."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "'sur-face' is divided at a line end; semicolons after 'wanting' and 'surface'.",
+   "words": "In the female the black pectoral band is wanting; there is a smaller amount of yellow on the upper surface; and the spots on the tail-feathers are smaller and of a yellow hue."
+  },
+  "plate1-1": {
+   "same": true,
+   "words": "The figures are of the size of life."
+  }
+ }
+}

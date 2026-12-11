@@ -1,0 +1,766 @@
+{
+ "bird": "Cettia cetti",
+ "slug": "cettis-warbler",
+ "name": "Cetti's Warbler",
+ "sources": {
+  "wikipedia": "Cetti%27s_warbler",
+  "wikidata": "Q650114"
+ },
+ "why": [
+  "The lead is the loud song of a bird that keeps out of sight: the article says both, and an 1837 book adds how much the bird is like a wren. The book’s account has no figure among its text, so the page has no picture and opens with its lead.",
+  "Where the sources give numbers they are drawn: the male’s weight against the female’s on one ruler, the days of eggs and young, the pairs of Europe. The map is Wikipedia’s but for Sicily: the old book gives its wide regions only as what it is inclined to think, and it doubted England, where the article now counts thousands of males. Behaviour is short and Conservation has no ruler, because the page had run past a thousand words."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Loud, and often hard to see",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is often hard to see, because it skulks, keeping out of sight. A loud song tells that it is there.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The loud song comes in bursts and is a distinct one.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its structure is unique, and that allows these birds to keep from mating with birds of other species.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1837 book found that it strongly resembles the true wrens, both in its general outline and in its actions.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13–14",
+        "unit": "cm",
+        "as": "approximately 13–14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-male",
+         "fig": "15",
+         "unit": "g",
+         "as": "15 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-female",
+         "fig": "12",
+         "unit": "g",
+         "as": "12 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, it is dark reddish-brown or a rich chestnut; breast and throat are a pale grey-brown. A narrow stripe of pale grey arches over each black eye; the eyes stand out.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1837 book has it a deep rich brown above and greyish white below, with a faint line of greyish white over each eye.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female have similar plumage. He is heavier than she is by 26% to 32%, and his wing is longer than hers by 11.2% to 13%.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its usual home is thick, shrubby growth in damp places near rivers, marshes, lakes or ponds: close to them, but not in them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1837 book says that a M. Cantraine found it in the marshes of Ostia, on the borders of the Lake Castiglione, and generally in the neighbourhood of Rome.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "larvae"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “larvae” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect-eater. Its prey is arthropods: larvae, for example, and small insects with soft bodies.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Tiny insects are what it prefers, because it can digest those faster.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "4 to 5 eggs",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "16–17",
+        "unit": "days",
+        "as": "16 to 17 days",
+        "on": [
+         "wp:Breeding/p2/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "14–16",
+        "unit": "days",
+        "as": "14 to 16 days",
+        "on": [
+         "wp:Breeding/p2/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is an untidy cup of leaves and stems with a lining of hair, feathers and other fine stuff. It sits in thick, dense plants, usually about 30 to 45 cm above the ground.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1837 book says, after a Professor Savi, that in Tuscany it builds in large thickets near the ground; the nest is of the leaves and stems of dried grasses.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are chestnut red. One is laid each day, early in the morning.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The 1837 book, again after Savi, calls the eggs reddish brown, without spots.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The female alone builds the nest, and she sits on the eggs. Most of the feeding and brooding of the young is her work too.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s7",
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In summer, setting up their territories takes most of the males’ time. While at it, they give little time to caring for eggs or young.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "After that, more than one female is usually drawn into a male’s territory.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "For these warblers in Europe, two broods a year are normal. A bird first breeds at one year old.",
+      "on": [
+       "wp:Breeding/p2/s11",
+       "wp:Breeding/p2/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ITY",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "It is abundant in Sicily",
+       "to": "It is abundant in Sicily"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "it has been killed in England",
+       "to": "it has been killed in England"
+      },
+      "why": "the book itself doubts this report: it fears that Temminck was misinformed"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the southern and eastern portions of the European continent",
+       "to": "the northern regions of Africa"
+      },
+      "why": "parts of two continents, told by directions, and the book says no more than that it is inclined to consider the bird a native there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "the marshes of Ostia",
+       "to": "the neighbourhood of Rome generally"
+      },
+      "why": "marshes, the borders of a lake and the country round a city; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "a common species in Tuscany, where it breeds",
+       "to": "a common species in Tuscany, where it breeds"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "From the 1837 book the map fills Sicily alone. Tuscany and the book’s places near Rome are not drawn: no area of the map’s set has those names. Nor are its wide regions, which it is only inclined to give the bird, nor England, where it doubts a report.",
+    "on": [
+     "nest1",
+     "habitat1",
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ITX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Italy"
+     }
+    },
+    {
+     "area": "TUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Turkey"
+     }
+    },
+    {
+     "area": "GRC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Greece"
+     }
+    },
+    {
+     "area": [
+      "su-ENG",
+      "su-WLS"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s8",
+      "from": "England and Wales"
+     }
+    },
+    {
+     "area": "su-SCT",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s8",
+      "from": "Scotland"
+     }
+    },
+    {
+     "area": "IRL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p2/s9",
+      "from": "Ireland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sicily is filled from a book of 1837, every other land for a sentence of Wikipedia’s. Europe, which the first line below names, is not filled as a whole: only the lands that the legend lists are. The United Kingdom is filled in its named parts only; Scotland and Ireland are filled whole for a first breeding there (2023, 2022).",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Europe. Italy, Turkey and Greece each have a population of it.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The United Kingdom had its first record in 1961, and the first breeding there came in 1972–73. By 2016 the count of territorial males stood at 3,450, spread through most of Wales and England.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s6",
+       "wp:Distribution_and_habitat/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1837 book feared that a report of one killed in England was a mistake. It was inclined to consider the bird strictly a native of southern and eastern Europe and of northern Africa.",
+      "on": [
+       "range1",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Breeding pairs in Europe, by an estimate",
+       "stat": {
+        "id": "pairs",
+        "fig": "600,000–1,600,000",
+        "unit": "pairs",
+        "as": "about 600,000-1,600,000 breeding pairs",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across Europe its numbers have risen greatly since 1990.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Italy’s and Turkey’s populations are known to be holding steady or growing. Greece is the exception: between 1990 and 2000 its population went down slightly.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has ten tail feathers, where twelve is usual: that makes it unusual among passerine birds.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young bird looks much like an adult, but its plumage is fresh and its tongue has two spots, dark or dark grey.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its genus, Cettia, was set up in 1834 by Charles Lucien Bonaparte, a French ornithologist and a nephew of Napoleon.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name honours Francesco Cetti, an Italian zoologist of the 18th century.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Coenraad Jacob Temminck described it in 1820 and coined the name Sylvia cetti for it.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1837 book heads its account “Cetti Warbler” and writes the scientific name with a question mark: Salicaria? Cetti.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It could not settle to its satisfaction where the bird truly belongs, and placed it among the Reedlings, Salicariæ, for the time being.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A male’s wing measures over 60 mm, a female’s under 55 mm.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a measure for those who hold the bird in the hand; the two weights on the ruler show the difference between the sexes"
+  },
+  {
+   "say": "An egg measures roughly 18.0 mm by 13.9 mm.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the clutch stands as the figure; Nesting is full"
+  },
+  {
+   "say": "In Europe most laying falls in the second half of June.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; Behaviour keeps the two broods and the age of first breeding"
+  },
+  {
+   "say": "Its tail is longer and wider than the tail of many a warbler.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the fun fact keeps the count of the tail feathers"
+  },
+  {
+   "say": "Its head is rounded, and so are its short wings.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the line on the look keeps the colours and the stripe over the eye"
+  },
+  {
+   "say": "By 2016 the United Kingdom had 3,450 males holding territories.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ],
+   "why": "weighed as a figure of its own; it stands in a line of Range instead, because the page may show only 39 of the article’s own words and a figure spends three"
+  },
+  {
+   "say": "The first described specimens were collected in Sardinia by Alberto della Marmora.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; and the map leaves Sardinia plain, since the sentence names it only in passing, as the place the specimens came from"
+  },
+  {
+   "say": "The article counts three subspecies.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a count without the names behind it; Its names keeps to the bird’s own name"
+  },
+  {
+   "say": "An 1837 book: the sexes appear perfectly alike in the colouring of their plumage.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article says the same, and its sentence adds how much heavier the male is; the page ran long"
+  },
+  {
+   "say": "The 1837 book gives the bird a French name as well, in its heading.",
+   "on": [
+    "H:s"
+   ],
+   "why": "a name in French; the page keeps the English heading and the scientific name with its question mark"
+  },
+  {
+   "say": "The 1837 book: the brown passes into blackish brown on quills and tail-feathers, the flanks have a tinge of brown, beak and feet are brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "the small line on the book’s colours keeps to the upper side, the under side and the line over the eye"
+  },
+  {
+   "say": "Fledged young are fed by their parents for 15 days more at the least, and are independent by 30 days.",
+   "on": [
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10"
+   ],
+   "why": "the page ran long; the days until the young fledge stand as a figure"
+  },
+  {
+   "say": "In the United Kingdom numbers grew fast, lost more than a third from 1984 to 1986 after a severe winter, and soon recovered.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ],
+   "why": "the page ran long, and the sentence does not itself name the United Kingdom; Range tells how the bird came there"
+  },
+  {
+   "say": "Song has an important part in the males’ summer.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the sentence does not say in what; the lead tells of the song"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The weights: the article gives 15 g for the male and 12 g for the female, which is a quarter more, and in another sentence says the male is 26% to 32% heavier. The page shows both as the article has them (the ruler, and the line under it).",
+  "The length is the article’s (about 13–14 cm); the 1837 book gives no measure at all. The wingspan is Wikidata’s 17 cm (its source: the British Trust for Ornithology) and is named as Wikidata’s; the article has no wingspan, and the card prints 17.",
+  "Days until the eggs hatch: the article’s 16 to 17 stands on the face. Wikidata’s 16 days (the British Trust for Ornithology) lies inside it and is not shown.",
+  "The clutch is the article’s 4 to 5. Wikidata’s “litter size” of 4.5 is by its look a mean and is not shown.",
+  "The egg colour: chestnut red in the article, reddish brown without spots in the 1837 book, which has it from Savi. Both are shown, each with its source.",
+  "Where the bird belongs: the 1837 book put it among its Reedlings for the time being, with a question mark in the name; the article has it in Cettia, a genus set up in 1834, three years before the book. Both are shown (Its names, and the third fun fact).",
+  "England: the 1837 book doubted Temminck’s report of a bird killed there; the article dates the first record in the United Kingdom to 1961. The two do not disagree. The map fills England and Wales for the article’s sentence, not for the book.",
+  "The map, the book: Sicily alone is filled from it. Its sentence on the south and east of the European continent and the north of Africa is not drawn: the regions are told by directions, the book says only that it is inclined to think so, and the set’s areas of such names hold far more (Russia in Europe, the Atlantic islands of Spain and Portugal, Egypt and Sudan). This was a case between a hedge and a region named as a whole; the writer took it for a hedge and did not try the fill.",
+  "The article’s opening sentence gives the breeding range: the south and west of Europe, the northwest of Africa, and eastward through the Palearctic to Afghanistan and to Pakistan’s northwest. The build’s checker does not find that sentence as plain words in the pinned bytes, so no line may rest on it (second pass, 8 Dec 2026). The first line of Range now rests on the section about distribution and names Europe, Italy, Turkey and Greece; the page no longer tells of Africa or of the east, nor that the bird belongs to the family Cettiidae. Before that, in round 601, a fill for the south and west of Europe was tried once as the lands of those two regions (Western Europe and thirteen lands of the south, each in its main part where the set has one); the second reader doubted it, and it was taken out. Europe as a whole is not filled either, though four sentences say “in Europe” or “across Europe” of counts, trends and breeding: the opening sentence names the parts, and a land whose parts are named is not filled whole. The line under the map says that only lands named singly are filled.",
+  "The map, Scotland and Ireland: each is filled whole as “Breeds” for a sentence that gives a first breeding there (2023 and 2022) and no more. The rule of the named lands fills them, and the readers passed both; the line under the map says what they are filled for.",
+  "The map, the United Kingdom: one sentence names it alone, another names England, Wales and Scotland. It is filled in those parts only; Northern Ireland stays plain.",
+  "The map, Italy: filled as its main part for the article’s sentence. Sicily is the book’s; Sardinia, which the article names only as the place where the first described specimens were collected, is left plain as a land named in passing, and the page does not name it. Tuscany and the places near Rome that the book names lie inside the filled main part, but the book’s words do not hold the name Italy, so nothing is filled for them.",
+  "The map, the east: Afghanistan and Pakistan are the far end of the range in the article’s opening sentence; filled, they would stand apart from every other fill, so they are not. The east Palearctic has no area in the map’s set, and neither has the northwest of Africa. Since the second pass no line of the page names any of them.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names the Red List. One sentence calls the bird secure on the whole; it is named in status_read and not shown.",
+  "The fall by over a third in the middle of the 1980s, after a severe winter: the sentence stands between two on the United Kingdom but does not itself name a land, so the page leaves it out (candidates).",
+  "The article gives the main laying time in Europe as the second half of June and, a few sentences on, two broods a year as the normal thing there. The page keeps the broods and leaves the laying time among the candidates.",
+  "The title of the lead had no “often” at first; a second reader doubted it, since the article says the bird is often hard to see.",
+  "The picture under “larvae” (a maggot) was a new pair; a reader of pictures has since held it against its word and found that it fits. The beetle under “insects” was read before as a stand-in.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 55 statements and 959 words on the face after the second pass; the map with its legend and its two lines takes about 235 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p2/s5",
+   "why": "calls the bird secure on the whole, at the end of what the article tells of Europe; that is no category of the Red List, and the sentence names no year"
+  }
+ ]
+}

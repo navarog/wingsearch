@@ -1,0 +1,546 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Regulus calendula",
+ "common": "Ruby-Crowned Kinglet",
+ "card": {
+  "id": 211,
+  "common": "Ruby-Crowned Kinglet",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Kinglets' ruby-red crown feathers pop up when they are agitated.",
+  "power": "Play an additional bird in your [forest]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     28
+    ],
+    [
+     318,
+     31
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "R. (P.) calen'dula. (New Lat. calendula, dimin. of Ital. calandra, Fr. ccdandre, Eug. calender, a kind of Lark, Melanocorypha calandra; so called from Lat. caliendnim, a headdress of false hair, chignon, wig. In botany, calendula, a word of identical form but difi'erent derivation, is the name of the genus of marigolds.) Euby-Crowned Kinglet.",
+     "text": "R. (P.) calen'dula. (New Lat. calendula, dimin. of Ital. calandra, Fr. calandre, Eng. calender, a kind of Lark, Melanocorypha calandra; so called from Lat. caliendrum, a head-dress of false hair, chignon, wig. In botany, calendula, a word of identical form but different derivation, is the name of the genus of marigolds.) Ruby-Crowned Kinglet.",
+     "differences": [
+      {
+       "text_layer": "ccdandre",
+       "scan": "calandre"
+      },
+      {
+       "text_layer": "Eug.",
+       "scan": "Eng."
+      },
+      {
+       "text_layer": "caliendnim",
+       "scan": "caliendrum"
+      },
+      {
+       "text_layer": "headdress",
+       "scan": "head-dress"
+      },
+      {
+       "text_layer": "difi'erent",
+       "scan": "different"
+      },
+      {
+       "text_layer": "Euby-Crowned",
+       "scan": "Ruby-Crowned"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "R. (P.) calendula, “Ruby-Crowned Kinglet”: the card's bird under the name it has today",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     31
+    ],
+    [
+     318,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "^, adult: Bill and feet black. Upper parts greenish-olive, becoming more yellowish on the rump; wings and tail dusky, strongly edged with yellowish; whole under parts dull yellowish-white, or yellowish- or greenish-gray (very variable in tone); wings crossed with two whitish bars, and inner secondaries edged with the same.",
+     "text": "♂, adult: Bill and feet black. Upper parts greenish-olive, becoming more yellowish on the rump; wings and tail dusky, strongly edged with yellowish; whole under parts dull yellowish-white, or yellowish- or greenish-gray (very variable in tone); wings crossed with two whitish bars, and inner secondaries edged with the same.",
+     "differences": [
+      {
+       "text_layer": "^, adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     31
+    ],
+    [
+     318,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "^, adult:",
+     "text": "♂, adult:",
+     "differences": [
+      {
+       "text_layer": "^, adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "A rich scarlet patch, partially concealed, on the crown.",
+     "text": "A rich scarlet patch, partially concealed, on the crown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     36
+    ],
+    [
+     318,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "This beautiful ornament is apparently not gained until the 2d year, in some cases, as it is absent from some adult (J (J in the spring, or of a yellow instead of flaming color; but as a rule it is present in young ^ $ the first autumn.",
+     "text": "This beautiful ornament is apparently not gained until the 2d year, in some cases, as it is absent from some adult ♂ ♂ in the spring, or of a yellow instead of flaming color; but as a rule it is present in young ♂ ♂ the first autumn.",
+     "differences": [
+      {
+       "text_layer": "(J (J",
+       "scan": "♂ ♂"
+      },
+      {
+       "text_layer": "^ $",
+       "scan": "♂ ♂"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     39
+    ],
+    [
+     318,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "It is never present in the 9 , as a normal character, though possibly to be found in some individuals of that sex which have taken on the $ dress in consequence of age or sterility.",
+     "text": "It is never present in the ♀, as a normal character, though possibly to be found in some individuals of that sex which have taken on the ♂ dress in consequence of age or sterility.",
+     "differences": [
+      {
+       "text_layer": "the 9 ,",
+       "scan": "the ♀,"
+      },
+      {
+       "text_layer": "the $ dress",
+       "scan": "the ♂ dress"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     41
+    ],
+    [
+     318,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "Length 4.10-4.50; extent 6.66-7.33; wing 2.00-2.33; tail 1.75; bill 0.25; tarsus 0.75.",
+     "text": "Length 4.10–4.50; extent 6.66–7.33; wing 2.00–2.33; tail 1.75; bill 0.25; tarsus 0.75.",
+     "differences": [
+      {
+       "text_layer": "4.10-4.50",
+       "scan": "4.10–4.50"
+      },
+      {
+       "text_layer": "6.66-7.33",
+       "scan": "6.66–7.33"
+      },
+      {
+       "text_layer": "2.00-2.33",
+       "scan": "2.00–2.33"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     46
+    ],
+    [
+     318,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "N. Am. at large, breeding far N. and in mountains of the west to S. California and Arizona, wintering in tlie Southern States and beyond to Guatemala.",
+     "text": "N. Am. at large, breeding far N. and in mountains of the west to S. California and Arizona, wintering in the Southern States and beyond to Guatemala.",
+     "differences": [
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     48
+    ],
+    [
+     318,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "An exquisite little creature, famous for vocal power, abundant in wooded regions.",
+     "text": "An exquisite little creature, famous for vocal power, abundant in wooded regions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 318,
+   "page": "262",
+   "lines": [
+    [
+     318,
+     49
+    ],
+    [
+     319,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 318,
+     "page": "262",
+     "text_layer": "Nest a large mass of matted hair, feathers, moss, straws, etc., placed at or near the end of a",
+     "text": "Nest a large mass of matted hair, feathers, moss, straws, etc., placed at or near the end of a",
+     "differences": []
+    },
+    {
+     "leaf": 319,
+     "page": "263",
+     "text_layer": "bough, usually of a coniferous tree; eggs numerous, 0.54 X 0.42, creamy Avhite, sparsely speckled with brown, chiefly about the larger end.",
+     "text": "bough, usually of a coniferous tree; eggs numerous, 0.54 × 0.42, creamy white, sparsely speckled with brown, chiefly about the larger end.",
+     "differences": [
+      {
+       "text_layer": "0.54 X 0.42",
+       "scan": "0.54 × 0.42"
+      },
+      {
+       "text_layer": "Avhite",
+       "scan": "white"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n315/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n316/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "look2",
+     "look3",
+     "range1",
+     "size2",
+     "nest1",
+     "habitat1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 318,
+   "parts": [
+    [
+     "lender, a kind",
+     "chignon, wig."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 318,
+   "parts": [
+    [
+     "In botany, calendula,",
+     "of marigolds.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 318,
+   "parts": [
+    "Euby-Crowned Kinglet. ^, adult: Bill and feet black."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "look2",
+  "look3",
+  "range1",
+  "size2",
+  "nest1",
+  "habitat1",
+  "nest2"
+ ]
+}

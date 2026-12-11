@@ -925,7 +925,9 @@ class TheMadeUpSite(unittest.TestCase):
             self.assertEqual((birds[name]['view'], birds[name]['part']), (True, True), name)
             self.assertGreaterEqual(birds[name]['hexagons'], sightings_rule.MIN_HEXAGONS, name)
         self.assertEqual((birds['Wrybill']['view'], birds['Wrybill']['part'], birds['Wrybill']['slug']), (False, True, None))
-        self.assertEqual((birds['American Robin']['view'], birds['American Robin']['part']), (True, False))
+        # The card that is tried for the sightings alone. Whether the site has the part for it follows the site's list,
+        # like every bird's below: where it has, the browser test takes the card out of the list its page is answered with.
+        self.assertIs(birds['American Robin']['view'], True)
         self.assertEqual((birds['Trumpeter Swan']['view'], birds['Trumpeter Swan']['hexagons']), (True, sightings_rule.MIN_HEXAGONS))
         self.assertEqual((birds['Red Junglefowl']['view'], birds['Red Junglefowl']['hexagons']), (False, sightings_rule.MIN_HEXAGONS - 1))
         self.assertGreaterEqual(birds['Red Junglefowl']['records'], sightings_rule.MIN_RECORDS)   # it is the hexagons that it lacks

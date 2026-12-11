@@ -1,0 +1,845 @@
+{
+ "bird": "Aegolius acadicus",
+ "slug": "northern-saw-whet-owl",
+ "name": "Northern Saw-Whet Owl",
+ "sources": {
+  "wikipedia": "Northern_saw-whet_owl",
+  "wikidata": "Q638019"
+ },
+ "why": [
+  "The lead is the name: this owl is called after its call, which people likened to the whetting of a saw. Wikipedia tells it so, and the 1903 book says the bird is chiefly noted for those notes. The page has no picture, for no figure of the book is set for this bird; it opens with its lead.",
+  "Where the sources give numbers they are drawn: the owl’s weight beside an American robin’s, and the shares of prey that one study counted. The book’s own words stand in six places. The map is the 1903 book’s, with Alaska added from a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for a saw",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This little owl is named for its voice. Its calls reminded people of the rasp of a saw as it is sharpened on a whetstone.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Vocalisation/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The call itself is a whistled toot, given again and again.",
+      "on": [
+       "wp:Vocalisation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "voice1"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far off its call has been heard, through forest",
+       "stat": {
+        "id": "carry",
+        "fig": "300",
+        "unit": "m",
+        "as": "up to 300 meters",
+        "on": [
+         "wp:Vocalisation/p1/s5"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "17–22",
+        "unit": "cm",
+        "as": "17–22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "42–56.3",
+        "unit": "cm",
+        "as": "42–56.3 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "ext-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "54–151",
+        "unit": "g",
+        "as": "54 to 151 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "whose": "Around 80 g is the average."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "A saw-whet owl"
+       },
+       {
+        "label": "An American robin",
+        "other": true,
+        "stat": {
+         "id": "robin",
+         "fig": "78.5",
+         "unit": "g",
+         "as": "78.5 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Wikipedia’s article sets the owl beside the American robin: the two are similar in size."
+     }
+    },
+    {
+     "line": {
+      "id": "small1",
+      "say": "Among North America’s owls it is one of the smallest.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "small1q",
+      "quote": "range1",
+      "from": "This curious little Owl",
+      "to": "found in Eastern N. Am."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The round face is light and white, streaked with brown and cream; the beak is dark and the eyes are yellow. Above, the owl is reddish or brown and spotted with white; below it is pale, with areas shaded dark.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "sex1",
+      "say": "Males and females wear the same plumage, so they are often told apart by size. Females are the larger: on average one weighs 100 g, and a male 75 g.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in conifer forests across North America, and sometimes in deciduous or mixed woods.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1q",
+      "quote": "habitat1",
+      "from": "it is a wood Owl",
+      "to": "open country."
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For nesting, most choose thick conifer forest close to wetlands. In winter they prefer stands of conifers, or thickets of shrubs, near water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "It may be found in a dense thicket, often at the height of a person’s eyes, but also some 6.1 m up.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s7",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, which are Wikipedia’s words."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Mammals in what it ate, across ten studies",
+       "stat": {
+        "id": "mammals",
+        "fig": "88–100",
+        "unit": "%",
+        "as": "88% to 100%",
+        "on": [
+         "wp:Food_and_feeding/p1/s8"
+        ]
+       },
+       "whose": "Most of those mammals were rodents."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Deer mice, roughly, in one Wisconsin study",
+        "stat": {
+         "id": "mice",
+         "fig": "68",
+         "unit": "%",
+         "as": "~68%",
+         "on": [
+          "wp:Food_and_feeding/p1/s9"
+         ]
+        }
+       },
+       {
+        "label": "Voles, roughly, in that study",
+        "other": true,
+        "stat": {
+         "id": "voles",
+         "fig": "16",
+         "unit": "%",
+         "as": "~16%",
+         "on": [
+          "wp:Food_and_feeding/p1/s9"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of the prey caught, as that study counted them. Deer mice and voles were eaten most often, ahead of shrews."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Now and then it catches other mammals too: shrews, squirrels, moles, bats and other kinds of mice. Small birds add to its diet.",
+      "on": [
+       "wp:Food_and_feeding/p3/s1",
+       "wp:Food_and_feeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s1",
+        "from": "about four or six"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "3–6 or 7",
+         "to": "3–6 or 7"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes no nest hole of its own. It relies on holes that came about naturally or that other animals dug: it lays in natural hollows of trees or in woodpecker holes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1q",
+      "quote": "nest1",
+      "from": "The nest is usually made",
+      "to": "squirrel’s hole"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The mother sits on them and keeps watch, and the hunting falls to the father.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1q",
+      "quote": "nest3"
+     }
+    },
+    {
+     "line": {
+      "id": "fam1",
+      "say": "In one breeding season a female can lay more than one clutch, each with a different male. Once the young of her first nest have their feathers, she leaves them in their father’s care and goes to find another male.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It hunts at night. From a high perch it waits, then swoops down on its prey.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1q",
+      "quote": "habitat1",
+      "from": "it is shy and retiring",
+      "to": "casual observation"
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its two ears are set at different heights, and their openings differ in shape. A sound does not reach both ears at the same moment or with the same strength, and from that the owl can tell very exactly where its prey is. So it can hunt by hearing alone, even when it is completely dark.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The callers are usually males in search of a mate. So the call may be heard more often from January until the breeding season ends in early July, though the owls do call all year.",
+      "on": [
+       "wp:Vocalisation/p1/s3",
+       "wp:Vocalisation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Eastern N. Am.",
+       "to": "from Atlantic to Pacific"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "“Eastern N. Am.” names no land of the map’s set. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole. That is more land than the book means",
+       "on": [
+        "range1"
+       ]
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "S. into Mexico",
+       "to": "S. into Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "goes N. to lat. 52° in British Am.",
+       "to": "goes N. to lat. 52° in British Am."
+      },
+      "why": "a limit (“N. to”), given as a line of latitude; the map’s set has no area that ends at such a line"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "in regions E. of the Mississippi Valley",
+       "to": "in the Rocky Mts. ranges throughout"
+      },
+      "why": "parts told by a river’s valley, a half of a land and a range of mountains; no area of the map’s set has such a name; the United States, which these words name, is filled already"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book has the owl in the United States “from Atlantic to Pacific” and names “Eastern N. Am.”: for these words the map fills Canada and the United States (main part), each whole. That is more land than the book means: it has the owl go north only to latitude 52° in “British Am.”. Mexico is filled whole for “S. into Mexico”.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "southeastern and southcentral Alaska"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada, the United States (main part) and Mexico are filled from a book of 1903, each whole. Alaska is filled whole for a sentence of Wikipedia’s that names only its south-east and south-centre. The first line below says less than the map shows: of Canada it names the south, of Mexico the central mountains, and of the United States the greater part.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives over most of North America southward of the boreal forest: in Canada’s south, in the United States for the most part, in Alaska’s south-east and south-centre, and in the central mountains of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Some of these owls stay all year where they are. Others may go south when winter comes, or come down from high ground. The owl is a migrant, but one that follows no strict pattern.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "These owls can breed farther north than anyone had recorded before: beyond 50° N, a study found.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book has it go north to latitude 52° in “British Am.”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Partners in Flight estimates that 2 million of these owls breed in the world. It rates them 8 of a possible 20 by the Continental Concern Score, which points to a bird of low conservation concern.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "Even so, their numbers have probably fallen in past decades, because habitat was lost.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Where natural sites are lost, nest boxes can be used to ease the loss; the owl takes to them readily.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "A 1903 book already tells that the bird has sometimes moved into shelters people set up for it.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Shine ultraviolet light on the underside of its wing, and feathers there glow neon pink.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On November 16, 2020, while the Christmas tree of Rockefeller Center was being put up, workers found a grown female saw-whet owl among its wrapped branches, dehydrated and hungry.",
+      "on": [
+       "wp:Popular_culture/p1/s1",
+       "wp:Popular_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The workers had carried the spruce 274 km, from Oneonta to New York City, and she came through a road trip of three days. Named Rockefeller, or Rocky, she was nursed to full strength and released.",
+      "on": [
+       "wp:Popular_culture/p1/s2",
+       "wp:Popular_culture/p1/s3",
+       "wp:Popular_culture/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It can even take a bird as big as a rock dove, which typically weighs about 4 times as much as the owl itself.",
+      "on": [
+       "wp:Food_and_feeding/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "During his travels in the early 1800s, John James Audubon noted that people in Massachusetts already called it the saw-whet.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Acadicus, the second word of its scientific name, comes from “Acadia”: that was once a colony of France, in Nova Scotia.",
+      "on": [
+       "wp:Etymology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book heads its account “Acadian Owl. Saw-whet Owl.” and gives the Latin acadica as “of Acadia”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "At least 11 different sounds of its voice are on record, among them a whine, squeaks and a twitter; snapping the bill serves as a warning.",
+   "on": [
+    "wp:Vocalisation/p1/s6",
+    "wp:Vocalisation/p1/s7",
+    "wp:Vocalisation/p1/s9"
+   ],
+   "why": "the page ran long; the lead and one line of Behaviour already tell of the call"
+  },
+  {
+   "say": "Bigger birds of prey often endanger it: a saw-whet owl of any age may be caught by any larger kind of hawk or owl.",
+   "on": [
+    "wp:lead/p1/s5",
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the page ran long; Conservation keeps the count, the decline and the nest boxes"
+  },
+  {
+   "say": "Squirrels, starlings and boreal owls want the same nest holes; they may wreck a nest or eat the chicks, and so may martens.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the page ran long; Nesting has four tiles already"
+  },
+  {
+   "say": "Along the Pacific coast, frogs, crustaceans and water insects may be eaten too.",
+   "on": [
+    "wp:Food_and_feeding/p3/s4"
+   ],
+   "why": "a food of one coast, told with “may”; the page ran long"
+  },
+  {
+   "say": "The pink glow helps to estimate a grown bird’s age and its moult.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; the glow itself is the fun fact"
+  },
+  {
+   "say": "Today it is one of five species in the genus Aegolius; in Latin that name means a screech owl, and it goes back to a Greek word for an ill-omened bird.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Etymology/p2/s1"
+   ],
+   "why": "the page ran long; Its names keeps the English name and the word acadicus"
+  },
+  {
+   "say": "Johann Friedrich Gmelin gave the owl its formal description in 1788 and named it Strix acadicus; he worked from John Latham’s “Acadian owl” of 1781.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "names and years of naturalists: not for a child of ten"
+  },
+  {
+   "say": "One study put its possible hearing between 0.7 and 8.6 kHz.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "kilohertz mean little to a child; the line on its ears says what the hearing is good for"
+  },
+  {
+   "say": "A study in Montana found voles (60%) eaten more than any other mammal; one of 2015 found small mammals to be 89% of the prey.",
+   "on": [
+    "wp:Food_and_feeding/p1/s10",
+    "wp:Food_and_feeding/p1/s11"
+   ],
+   "why": "more studies’ figures; the ruler shows one study, so that its bars can be compared"
+  },
+  {
+   "say": "Two groups live all year in the east of the United States, half cut off from the rest: one on the Allegheny Plateau by West Virginia’s border, one above 1,200 m in the southern Appalachians.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "Range is full; both lie inside the filled United States, and a cut-off group gets no fill of its own"
+  },
+  {
+   "say": "One subspecies, brooksi, lives only on the Haida Gwaii islands of British Columbia and does not migrate; some would count it a species of its own.",
+   "on": [
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p2/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "A young owl’s head and wings are dark brown, and its breast and belly a tawny rust.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; Size and look has four tiles"
+  },
+  {
+   "say": "A white mark shaped like a Y lies between the eyes.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the article does not say plainly whether the mark is the young bird’s or every bird’s"
+  },
+  {
+   "say": "The owls are called common and widespread, yet so secretive that they are hard to spot and their numbers hard to follow.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the sentence passes on words of a Cornell Lab site, which this site links and never copies; the 1903 book says much the same and is quoted under Behaviour"
+  },
+  {
+   "say": "A 1903 book: the eggs are white, subglobular, about 1.18 × 1.00.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the book’s bare figures carry no unit; the colour of the eggs is told from the article"
+  },
+  {
+   "say": "A 1903 book: under parts white, streaked or dappled with a light, almost pinkish brown; bill black, claws dark, eyes yellow.",
+   "on": [
+    "look1",
+    "look2"
+   ],
+   "why": "the article’s line on the look says as much; Size and look is full"
+  },
+  {
+   "say": "A 1903 book gives wing, tail, tarsus, bill and middle toe as bare figures.",
+   "on": [
+    "size2"
+   ],
+   "why": "measures of a specimen’s parts, without a unit; the length and the extent are behind the “i” of the two figures"
+  },
+  {
+   "say": "In a few North Carolina counties it is listed as threatened, because habitat that suits it has shrunk; elsewhere too it does worse locally, as in South Dakota.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Description/p3/s3"
+   ],
+   "why": "a listing of counties in one state is no status of the species; it is named in status_read and not shown"
+  },
+  {
+   "say": "To attract a female, a male often sings at a nest site and stores food in such sites.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the mother’s second family"
+  },
+  {
+   "say": "In 2014 owls were found nesting in boxes in the south of the Appalachians, the most south-eastern breeding area known in the United States.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "Range is full"
+  },
+  {
+   "say": "It is an adaptable bird that gets on well in the cold, and can breed even in the far north.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the line on the study of 50° N says how far north; the page ran long"
+  },
+  {
+   "say": "A 1903 book calls it common and generally distributed, yet not very well known.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the quotation under Behaviour keeps the part of that sentence that says why"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 17–22 cm, the 1903 book 7.50–8.00 inches, which is 19.1–20.3 cm and lies inside Wikipedia’s span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia gives 42–56.3 cm; the book’s extent of 17.00–18.00 inches (43.2–45.7 cm) lies inside it and stands behind the “i”. Wikidata’s 0.5 metre (its source is a paper on wing loading in owls) lies inside it too and is not shown; the card prints 45.",
+  "The clutch: Wikipedia writes “about four or six”, which is no span, so its words stand as the figure; the 1903 book has 3–6 or 7. Both are shown.",
+  "The call: the article has a repeated whistled toot that some liken to the whetting of a saw; the 1903 book has shrill notes likened to filing a saw. Both are shown in the lead, each as its source’s.",
+  "The weights of male and female: the place Description, paragraph 1, sentence 5 holds two sentences as the reader tool cuts the article; the line rests only on the first.",
+  "The white Y between the eyes: the article’s sentence follows the one on young birds and does not say whose mark it is. Not shown; among the candidates.",
+  "The map, Canada: the book’s “Eastern N. Am.” stands in a clause on the owl’s size (the smallest species found there). The page takes it as the book saying that the owl is found there, and follows the ruling of 7 Dec 2026 for those words (Canada and the United States, main part). One fill holds both lands, on the stretch of the book’s words from “Eastern N. Am.” to “from Atlantic to Pacific”, so the United States also rests on “inhabits the U. S.”. Canada is filled whole, though the book has the owl go north only to latitude 52° in “British Am.”, which is not drawn (a limit).",
+  "“British Am.” is the book’s older name; no ground in the packet says which land it is today, so the page quotes it and does not explain it.",
+  "The map, Mexico: filled for the book’s “S. into Mexico”, as the accepted pages of this build fill it for the same words. The article names only the central mountains there; the line under the map says so.",
+  "The map, Alaska: filled whole for the article’s sentence, by the clause “part”. The sentence names only the south-east and the south-centre, which is a small share of the land; the line under the map says which part is named.",
+  "The map shows “Lives” everywhere: the article says that some owls stay all year and others may move south or downhill, and names no land for either.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states no Red List status; one sentence tells of a listing in a few counties of one state, North Carolina, and one of a concern score by Partners in Flight, which the page shows as that group’s.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: nocturnal”, whose source is given only as an item number; the 1903 book’s words on its nocturnal habits are quoted instead.",
+  "The book’s heading abbreviates the genus to “N.”; nothing in the packet spells it out, so the page tells only the English names of the heading and its note on the Latin word.",
+  "Rocky, the owl of the Christmas tree, is one bird’s story and no fact of the species; it stands among the fun facts as a thing that happened, with its date.",
+  "The article’s sentence on how common and how secretive the owls are passes on words of a Cornell Lab site; the page does not use it."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p3/s4",
+   "why": "a listing in some counties of one state, North Carolina: no Red List status of the species and no year; no line of the page shows it"
+  },
+  {
+   "on": "wp:Description/p3/s2",
+   "why": "a score by Partners in Flight, a group that counts birds: no Red List status and no year; the page tells it as that group’s"
+  }
+ ]
+}

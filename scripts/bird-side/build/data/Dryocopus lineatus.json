@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dryocopus lineatus",
+ "common": "Lineated Woodpecker",
+ "card": {
+  "id": 644,
+  "common": "Lineated Woodpecker",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 54,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Toucans, parrots, and tityras may use the nest cavities excavated by these woodpeckers.",
+  "power": "If this is the rightmost bird in its habitat, move it with the action cube to another habitat and continue your turn in the new habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Dryocopus lineatus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 30,
+  "lines_to_read": 44,
+  "read_by_a_person": "Ridgway’s Birds of North and Middle America (1914; the list of held books marks it as a catalogue) has entries of three forms on leaves 173 to 178, “Ceophloeus lineatus mesorhynchus”, “Ceophloeus lineatus similis” and “Ceophloeus lineatus scapularis”: plumage, measures, range and older names, a catalogue’s entries and no account. Sclater and Hudson’s Argentine Ornithology, volume 2, leaf 48, names “D. lineatus” in one sentence under the Red-faced Woodpecker’s entry (“which has been found in Paraguay”): no account. The other lines the look names carry the word “lineatus” or “lineata” under other birds’ names, or are lines of indexes."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

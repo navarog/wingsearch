@@ -1,0 +1,26 @@
+{
+ "bird": "Amazonetta brasiliensis",
+ "files": {
+  "sections/wikipedia/Brazilian_teal.html": {
+   "url": "https://en.wikipedia.org/wiki/Brazilian_teal",
+   "fetched": "2026-12-07T14:43:33Z",
+   "bytes": 146351,
+   "sha256": "486136316256ccbb6e9d1b796f5f1ca177fbb767e275dd8cfb7da662bbfe1e9b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q456423.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q456423.json",
+   "fetched": "2026-12-05T05:30:44Z",
+   "bytes": 128323,
+   "sha256": "9d5be921eb5d4ce1bc0635b7ef8db9ffcbbaa272e6324cbf5364fc372e3787c3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q456423.html": {
+   "url": "https://www.wikidata.org/wiki/Q456423",
+   "fetched": "2026-12-07T14:43:38Z",
+   "bytes": 460538,
+   "sha256": "2a9c43ae9d48fea8f2f7c2ffa59d0729fe411e1fa56ba3356560097c7cbd3d53",
+   "licence": "CC0 1.0"
+  }
+ }
+}

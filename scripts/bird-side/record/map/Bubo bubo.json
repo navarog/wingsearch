@@ -1,0 +1,107 @@
+{
+ "bird": "Bubo bubo",
+ "fills": [
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "Norway, Sweden, Russia, and Siberia",
+   "fact": "map1"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "Norway, Sweden, Russia, and Siberia",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Norway, Sweden, Russia, and Siberia",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "Norway, Sweden, Russia, and Siberia",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "Spain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "Germany",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHE",
+   "kind": "lives",
+   "words": "Switzerland and Austria",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AUT",
+   "kind": "lives",
+   "words": "Switzerland and Austria",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "Finland",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "lives",
+   "words": "Central Asia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MNG",
+   "kind": "lives",
+   "words": "Mongolia, almost the entirety of China",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "Mongolia, almost the entirety of China",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Central Europe",
+   "why": "a region of Europe; the words name no single land of it",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far as the Amoor land",
+   "why": "a limit (“as far as”): the book says how far the bird’s range reaches",
+   "fact": "nd2"
+  },
+  {
+   "words": "a native of the northern regions of the Old World",
+   "why": "a part of the world, told by a direction; the words name no single land",
+   "fact": "nd3"
+  },
+  {
+   "words": "In England, Ireland, and Scotland it is extremely scarce, and its presence, when it does occur therein, must be regarded as purely accidental",
+   "why": "the book says the bird’s presence there is “purely accidental”: a straggler, not a bird that lives there",
+   "fact": "nd4"
+  }
+ ]
+}

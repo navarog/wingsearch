@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Panterpe insignis",
+ "common": "Fiery-Throated Hummingbird",
+ "card": {
+  "id": 2003,
+  "common": "Fiery-Throated Hummingbird",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Panterpe insignis.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 50,
+  "lines_to_read": 56,
+  "read_by_a_person": "Read on the text layer, 8 Dec 2026, every leaf the look and the bird’s row name. No volume of the build has an account of this bird. Sclater and Salvin’s Exotic Ornithology (1869), leaf 139, names it once in passing, among the Humming-birds of Costa Rica and Veragua, in the account of another bird; leaf 415 is that book’s index. The headings with “throated” are other Humming-birds’ (the Ruby-throated in Audubon, the Purple-throated in Cassin, the Blue-throated and the Violet-throated in Coues, the White-throated and the Red-throated in Sclater and Hudson), and the headings with the species word “insignis” are birds of other families. An account of the bird (“PANTERPE.”, “1. Panterpe insignis”) stands in a held text that is no volume of the build, Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 2, leaves 292 and 293. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

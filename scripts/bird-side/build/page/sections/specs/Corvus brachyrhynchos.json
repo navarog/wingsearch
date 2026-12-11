@@ -1,0 +1,885 @@
+{
+ "bird": "Corvus brachyrhynchos",
+ "slug": "american-crow",
+ "name": "American Crow",
+ "sources": {
+  "wikipedia": "American_crow",
+  "wikidata": "Q267735"
+ },
+ "why": [
+  "The lead is the crow’s cleverness: the article calls the bird highly intelligent and tells of tools, of people it knows again and of a fish taken from an otter. The shy crow of the 1840–44 book stands right under the first line, as the other side of a life near people.",
+  "The packet sets no picture, so the numbers are drawn: length, wingspan and bill on one ruler, the two life spans on a second, the two shares of crows lost on a third. The map is the book’s United States with three lands from one sentence of the article. Habitat is short, two lines. The book’s measures in inches are kept in the notes and not shown."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The clever crow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The American crow is highly intelligent, as the other birds of its family are, and it can adapt to the places where people live.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A book of 1840–44 calls the crow an extremely shy bird: it had found that being familiar with man was in no way to its advantage.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Crows can remember people and know them again by their looks.",
+      "on": [
+       "wp:Description/p5/s5",
+       "wp:Description/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Brain weight set against body weight comes out the same for crows as for humans.",
+      "on": [
+       "wp:Description/p5/s2",
+       "wp:Description/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Only a few kinds of bird have been seen to use tools, and to alter them, to get at food. This crow belongs among them.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It is not born with the skill, unlike the Hawaiian crow and the New Caledonian crow. According to a study of 2023, female crows have been seen to be the better tool users.",
+      "on": [
+       "wp:Intelligence/p1/s4",
+       "wp:Intelligence/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40–53",
+        "unit": "cm",
+        "as": "40–53 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "85–100",
+        "unit": "cm",
+        "as": "85 to 100 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "316–620",
+        "unit": "g",
+        "as": "316 to 620 g",
+        "on": [
+         "wp:Description/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "3–5.5",
+         "unit": "cm",
+         "as": "3 to 5.5 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "How long the bill is varies strongly with the place."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are black all over, with a shimmer: the article calls them iridescent. Its bill, feet and legs are black too.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tell1",
+      "say": "Common ravens are distinctly larger. When one flies too far off for its size to be judged, its tail, shaped almost like a lozenge, and its larger-looking head give it away. Ravens also soar for long spells; a crow seldom keeps its wings still for longer than a few seconds.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in almost every kind of country: towns and big cities, parks, farmland, open woods and wilderness. Only the tundra is without it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Over the past hundred years more trees have grown across the Great Plains, because fires were kept down and trees were planted. That helped the crow to widen its range, as it helped other kinds of bird, the barred owl among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p3/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p3/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore. It will feed on fruit, seeds, grain of various kinds, nuts such as almonds and walnuts, eggs and nestlings, fish stranded on the shore, carrion (animals found dead), people’s food scraps, and animals without a backbone, of every type.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is an active hunter as well: it catches frogs, mice, young rabbits and other small animals. In autumn and winter it depends more on acorns and nuts.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of 1840–44 says it is as fond of snakes, frogs, lizards and other small reptiles as of fruits and seeds, and treats worms, grubs and insects as dainties; if hard pressed by hunger, it will even eat rotten carrion.",
+      "on": [
+       "food5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "Three to six eggs",
+        "on": [
+         "wp:Reproduction/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest8",
+         "from": "from four to six",
+         "to": "from four to six"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18",
+        "unit": "days",
+        "as": "18 days",
+        "on": [
+         "wp:Reproduction/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "After hatching, the young have usually fledged by",
+       "stat": {
+        "id": "fledge",
+        "fig": "36",
+        "unit": "days",
+        "as": "usually fledged by about 36 days",
+        "on": [
+         "wp:Reproduction/p2/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds a bulky nest of sticks. Nearly always the nest is in a tree: many kinds are used, large conifers too, but most often an oak. Sometimes it is in a big bush; a nest on the ground is very rare.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A book of 1840–44 describes the nest: dry sticks woven with grasses on the outside, a thick plaster of mud or clay inside, and a lining of fibrous roots and feathers.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A book of 1840–44 calls the eggs pale greenish, spotted and clouded with purplish-grey and brownish-green.",
+      "on": [
+       "nest8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Family life and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "fam1",
+      "say": "A mated pair and its young of several breeding seasons form a big family, of up to 15 birds, that stays together for many years. Young of an earlier nesting season usually stay to help raise the new nestlings.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "fam1b",
+      "say": "A crow is at least two years old before it can breed. Most wait four to five years before leaving the nest to breed.",
+      "on": [
+       "wp:Reproduction/p1/s4",
+       "wp:Reproduction/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A wild crow’s average life",
+        "stat": {
+         "id": "life-wild",
+         "fig": "7–8",
+         "unit": "years",
+         "as": "7–8 years",
+         "on": [
+          "wp:Description/p6/s1"
+         ]
+        }
+       },
+       {
+        "label": "Captive birds have reached",
+        "other": true,
+        "stat": {
+         "id": "life-captive",
+         "fig": "30",
+         "unit": "years",
+         "as": "up to 30 years",
+         "on": [
+          "wp:Description/p6/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s1",
+      "from": "a loud, short, and rapid",
+      "to": "caaw-caaw-caaw"
+     },
+     "lead_in": "Its most usual call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A book of 1840–44 writes the cry as “cāw, cāw, cāw”. It says the cry is like the distant bark of a small dog, and different from the European Carrion Crow’s.",
+      "on": [
+       "voice6"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "While giving its usual call, a crow usually thrusts its head up and down. It can make a wide range of other sounds, and sometimes copies noises of other animals: other birds too, such as barred owls.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range6",
+       "from": "They breed in almost every portion of the Union",
+       "to": "They breed in almost every portion of the Union"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range6",
+       "from": "from the Southern Cape of the Floridas",
+       "to": "the Pacific Ocean"
+      },
+      "why": "limits (“from … to”, “as far … as”), not lands of their own; the last is an ocean, and comes with a “probably”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat7",
+       "from": "Generally distributed from the Gulf of Mexico",
+       "to": "northward to lat. 55°"
+      },
+      "why": "limits and directions, with no land’s name: a gulf, a river, the interior, the coast and a line of latitude"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range10",
+       "from": "in the Southern and Western States during winter",
+       "to": "in the Southern and Western States during winter"
+      },
+      "why": "parts of the Union told by directions (“Southern”, “Western”), not the names of lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The map fills the main part of the United States whole, though the book says “almost every portion of the Union”. The Southern and Western States, where the book has the bird gathering in winter, get no fill of their own.",
+    "on": [
+     "range6",
+     "habitat7",
+     "range10"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "SPM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Saint-Pierre and Miquelon"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States, without Alaska and Hawaii, are filled from a book of 1840–44, which has the bird breeding in almost every part of “the Union”. Canada, Mexico and Saint-Pierre and Miquelon are filled for one sentence of Wikipedia’s, each whole, though that sentence names only the north of Mexico and the article has no crows on the tundra. North America as a whole is not filled: the article says “much of” it. Bermuda, where the first line below says only that the bird has been recorded, is not filled either. The winter gatherings of the last line have no fill of their own.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found across much of North America: in Canada from the Atlantic Ocean across to the Pacific, on Saint-Pierre and Miquelon (French islands), southward across the United States, and on into the north of Mexico. It has been recorded in Bermuda too, since 1876.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In most of the United States it stays the whole year. Most of Canada’s crows move some way south for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "When they are not nesting, these crows often gather for the night in big shared roosts: thousands of birds, or even millions.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A book of 1840–44: in winter it gathers in immense numbers in the Southern and Western States.",
+      "on": [
+       "range10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By an estimate of BirdLife International there were around 31 million American crows in 2012. Being intelligent and adaptable has shielded the bird from threats; it is counted as a pest of farming instead.",
+      "on": [
+       "wp:Status_and_management/p1/s2",
+       "wp:Status_and_management/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "People have killed crows in large numbers, for sport and in organised campaigns to wipe them out. One in Oklahoma dynamited 3.8 million birds between 1934 and 1945; it hardly changed crow numbers, did not lessen the damage to crops, and was stopped as useless.",
+      "on": [
+       "wp:Status_and_management/p2/s1",
+       "wp:Status_and_management/p2/s7",
+       "wp:Status_and_management/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "American crows die easily of the West Nile virus, a major killer of crows. The virus was brought to North America by accident in 1999.",
+      "on": [
+       "wp:West_Nile_virus/p1/s1",
+       "wp:Description/p6/s3",
+       "wp:West_Nile_virus/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A crow cannot pass the virus directly to a person.",
+      "on": [
+       "wp:West_Nile_virus/p1/s9"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimated fall in crow numbers since 1999",
+        "stat": {
+         "id": "wnv45",
+         "fig": "45",
+         "unit": "%",
+         "as": "up to 45%",
+         "on": [
+          "wp:West_Nile_virus/p1/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Local losses in one season",
+        "other": true,
+        "stat": {
+         "id": "wnv72",
+         "fig": "72",
+         "unit": "%",
+         "as": "up to 72%",
+         "on": [
+          "wp:West_Nile_virus/p1/s7"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In one example, a group of crows robbed a northern river otter of a fish: one bird drew the otter’s attention by pecking its tail, and others swooped down and made off with the fish.",
+      "on": [
+       "wp:Intelligence/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Play is another thing these crows are noted for. One example: snowboarding, with tree bark.",
+      "on": [
+       "wp:Intelligence/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1840–44 calls this the crow’s most remarkable feat: like the Jay, it pierces an egg neatly with its bill, so as to carry it off and eat it in safety.",
+      "on": [
+       "food11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name means “short-billed crow”. It comes from Ancient Greek: brachy- is “short” and rhynchos is “billed”. Christian Ludwig Brehm, a German ornithologist, described the bird in 1822.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1840–44 heads its account “The American Crow” and gives the scientific name Corvus americanus. The article’s is Corvus brachyrhynchos.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1840–44 measured one crow kept in spirits: 18¼ inches to the end of the tail, 35 across the spread wings.",
+   "on": [
+    "size2"
+   ],
+   "why": "one specimen, in inches; both measures lie inside the article’s spans, and the book’s figures are no numbers of the proved data"
+  },
+  {
+   "say": "A book of 1840–44 gives the egg’s size: an inch and five-eighths long, an inch and an eighth broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "a measure in inches that the page cannot turn into metric; Nesting is full"
+  },
+  {
+   "say": "A book of 1840–44: two broods a season in the Southern States, seldom more than one to the eastward.",
+   "on": [
+    "nest9"
+   ],
+   "why": "the article gives no number of broods to set beside it; Nesting is full"
+  },
+  {
+   "say": "Nesting starts early: by early April some birds are already sitting on eggs.",
+   "on": [
+    "wp:Reproduction/p2/s1"
+   ],
+   "why": "the page ran to 60 statements; the three figures of Nesting say more"
+  },
+  {
+   "say": "The tail (at most 19 cm) takes up about 40% of the bird’s length; the tarsus and the folded wing are measured too.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ],
+   "why": "measures of parts; the ruler keeps the bill, which the scientific name is about"
+  },
+  {
+   "say": "Males tend to be the larger sex.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "no figure for either sex; the page ran to 60 statements"
+  },
+  {
+   "say": "A fish crow is very hard to tell from it by eye; when it calls, a fish crow tends to hunch and fluff its throat feathers.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s6",
+    "wp:lead/p3/s2"
+   ],
+   "why": "the raven is the comparison a child is likelier to meet; one line of look-alikes is enough"
+  },
+  {
+   "say": "Snakes, raccoons, ravens and house cats often eat the eggs and nestlings; grown crows are attacked less often, by large owls, hawks, falcons and eagles.",
+   "on": [
+    "wp:Reproduction/p2/s6",
+    "wp:Reproduction/p2/s7"
+   ],
+   "why": "lists of other animals; the page ran to 60 statements"
+  },
+  {
+   "say": "Where there are crops, corn and wheat are favourites, which made people call the crow a nuisance; the insect pests it eats are suspected to make up for the harm.",
+   "on": [
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3",
+    "wp:Diet/p2/s4"
+   ],
+   "why": "Conservation says already that it is counted as a farm pest; Food has four tiles"
+  },
+  {
+   "say": "It scavenges at rubbish tips and now and then comes to bird feeders.",
+   "on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p1/s5"
+   ],
+   "why": "small beside the list of foods"
+  },
+  {
+   "say": "In data that run from 1917 until 1999, killing on purpose stood behind 68% of the bands recovered from dead crows.",
+   "on": [
+    "wp:Status_and_management/p2/s9"
+   ],
+   "why": "a third share on the ruler would be of another kind than the two losses; the line on the campaigns says the killing"
+  },
+  {
+   "say": "Canada does not protect crows, but for Quebec, where they may not be hunted while nesting; in the United States the hunting laws differ from state to state.",
+   "on": [
+    "wp:Status_and_management/p2/s2",
+    "wp:Status_and_management/p2/s3"
+   ],
+   "why": "law, not the bird; and a list of states"
+  },
+  {
+   "say": "Because the virus kills it so readily, the crow serves as a warning sign that West Nile virus is in an area.",
+   "on": [
+    "wp:West_Nile_virus/p1/s8",
+    "wp:lead/p4/s1"
+   ],
+   "why": "needs the idea of a sentinel species explained; Conservation has four tiles"
+  },
+  {
+   "say": "Some studies found crows to be self-aware, and found that the young spend time learning from tolerant parents.",
+   "on": [
+    "wp:Description/p5/s3"
+   ],
+   "why": "said of crows in general, and “self-aware” is hard to explain to a child of ten"
+  },
+  {
+   "say": "Authorities count three to five subspecies; the smallest birds live on the coast of the south and far out west.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s4"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Some cultures tie crows to thieves, death and ill luck; the folklore of Native Americans has them bring good luck.",
+   "on": [
+    "wp:Role_in_human_cultures/p1/s1",
+    "wp:Role_in_human_cultures/p1/s3"
+   ],
+   "why": "about people’s beliefs and about crows in general, not this bird"
+  },
+  {
+   "say": "It is the New World’s counterpart of Eurasia’s carrion crow and hooded crow.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "Its names keeps to the two names and what they mean"
+  },
+  {
+   "say": "In towns these crows were shown to be warier of disturbance.",
+   "on": [
+    "wp:Reproduction/p2/s9"
+   ],
+   "why": "one bare sentence, with nothing to say what was measured; the lead has the book’s shy crow"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s year: the build cites Audubon’s octavo Birds of America as of 1840–44; the volume with the crow, the fourth, came out in 1842. The page says “a book of 1840–44”, the year its citations show.",
+  "The book’s bird: Audubon’s “American Crow, Corvus americanus” is the card’s bird under an older scientific name. Its names gives both names, each with its source.",
+  "Shy or at home near people: the book of 1840–44 calls the crow extremely shy of man; the article calls it adaptable to human environments. Both stand in the lead, the book’s as the book’s.",
+  "The lines on memory and on the brain rest on a paragraph of the article that speaks of crows in general; the page says “crows” there, not “the American crow”.",
+  "The clutch: the article has three to six eggs, the book four to six. Both are shown.",
+  "Carrion: the article’s opening says the bird rarely feeds on carrion, its part on the diet lists carrion among the foods without a hedge, and the book has it eaten under hard hunger. The food line lists it as the diet sentence does; the book’s hedge stands in the book’s line.",
+  "The two shares under Conservation: neither sentence names the virus by itself; both stand in the article’s part on the West Nile virus. The rows are named for what each sentence says, and the line before the ruler tells of the virus and of 1999.",
+  "The count: one sentence gives 31 million as of 2012, another calls it an estimate of around 31 million made in 2012. The page keeps “estimate” and “around”.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too, in two sentences, and names no year.",
+  "The wingspan: the article’s 85 to 100 cm stands alone; the card prints 99, the book’s one specimen 35 inches. The weight and the length are the article’s; the book’s specimen (18¼ inches) lies inside the article’s span.",
+  "The map, the United States: the book’s “almost every portion of the Union” fills the United States as a breeding land. The main part is taken (without Alaska and Hawaii), as the first pages did for “U. S.”: the Union of the 1840s held neither, and no source names them. The article has the bird a resident of most of the country all year; a fill of Wikipedia’s may not paint over the whole of the book’s, so the map keeps “Breeds” and the line under the map tells the rest.",
+  "The map, the book’s limits: Florida and Maine (the ends of a stretch), the Pacific Ocean (with a “probably”), the Gulf of Mexico, the Columbia river, the interior, the coast and latitude 55° fill nothing. Read as a region of North America named as a whole, the last passage would be drawn as Canada and the United States; both are filled, Canada for the article’s sentence that names it, so the lands of the map are the same either way.",
+  "The map, the Southern and Western States: the book has the crow gathering there in winter. No winter fill is made: the book has it breeding in the Southern States too, a winter fill would hide that, and the Western States of the 1840s are not the West of the map’s set. The words are listed under “About this map”.",
+  "The map, from the article: Canada (named), Saint-Pierre and Miquelon (named) and Mexico (its north is named; filled whole, clause “part”), all three from one sentence and as “Lives”. Canada is filled whole though the article has no crows on the tundra. North America as a whole is not filled for “much of North America”: by the ruling on regions of North America those words are drawn as Canada and the United States.",
+  "The map, Bermuda: the article says the bird has been recorded there from 1876 on. “Recorded” is taken as a hedge like “reported”, and the island lies cut off from the other fills: not filled, and said in the line under the map.",
+  "The map, lands named in passing: Quebec, New Jersey and Oklahoma stand in sentences on hunting law and on a campaign, the Great Plains in one on trees. None has a fill of its own; all lie inside filled lands.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The food pictures: a beetle stands for “insects” (a pair already read); the frog under “frogs” is a new pair that a reader of pictures has yet to hold against its word. Nuts, mice and carrion are said in the lines; no stand-in was tried for them.",
+  "The book’s line on the nest begins “It is formed …”: that “it” is the nest by what follows (sticks, a plaster of mud, a lining), and the page says so.",
+  "The line under the map’s legend was read three times without a “true” (rounds 601 to 603: that the main part of the United States is more land than the Union of the book’s day; that the grounds show no “About this map” and do not say what the main part leaves out; that the book is not hedged about the west in its other passage). The map cannot be built without that line, so it was cut to the two things every reader had passed: the land is filled whole though the book says “almost every portion”, and the winter gatherings have no fill. Read true in round 604.",
+  "Length: 60 statements and about 1,400 words on the face, above the guide’s aim; the map with its legend and its two lines takes some 280 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:West_Nile_virus/p1/s5",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_management/p1/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

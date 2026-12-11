@@ -1,0 +1,65 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals RUTICILLA TITHYS. with full stop; second line Black Redstart. with full stop.",
+   "words": "RUTICILLA TITHYS. Black Redstart."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is set as a capital T followed by small capitals (THAT), the opening-word style of the page; taken as type style, not counted.",
+   "words": "That there are exceptions to all rules, applies to natural history as well as to other things, and we have an instance in point in the present species; for, whereas its ally, the Common Redstart, comes to us in spring for the purpose of spending the summer, the Black Redstart arrives in autumn, and takes its departure when the winter is over."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Redpole spelt so in the print. A small raised speck stands after 'suppose' on the paper; it is a blemish, not punctuation.",
+   "words": "The Bramble Finch and the Redpole are hard-billed birds, and mainly live on seeds; the Black Redstart, on the other hand, feeds exclusively on insects; and hence we might naturally suppose that, in common with all insectivorous migrants, it would cross the Mediterranean in autumn, and the greater number do really proceed in that direction; but a partial migration westward also takes place, and seldom do the months of October and November recur without this bird appearing in one or other of the southern and western counties, particularly those of Sussex, Devonshire, and Cornwall."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small speck stands after the semicolon following 'certain'; it is a blemish on the paper.",
+   "words": "That it proceeds still further west, and crosses the Irish Channel, is certain; for it is occasionally found in many parts of Ireland at the same season."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "A scratch on the paper runs slantwise just after 'France'; the mark there reads as the comma the words have, but the scratch touches it. The print begins a new paragraph at 'Although'. Saxicolinæ is printed with the ligature, followed by a long dash, then 'Wheatears, &c.'",
+   "words": "As the bird breeds in Belgium, the north of France, and the whole of southern Germany, we might readily believe that it would perform the same duty in the British Islands; but I have never heard of an authentic instance of its so doing. Although the habits and economy of the Ruticilla Tithys are very similar to those of the Redstart, still they differ in certain points. They are less arboreal than those of that bird, and present a striking resemblance to the habits of the more typical Saxicolinæ—Wheatears, &c."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The Black Redstart evinces a greater partiality for stony and rocky places; and although I have seen it nesting in the outhouse of a German garden, the nest is more frequently placed in a crevice of a stone wall or in the cleft of a rock."
+  },
+  "range12-1": {
+   "same": true,
+   "words": "Independently of the temperate and southern parts of Europe, this species ranges over the greater portion of North Africa."
+  },
+  "range13-1": {
+   "same": true,
+   "note": "Sélys is printed with the acute accent; single curly quotation marks round Faune Belge, with the comma inside the closing mark; figures 20th and 25th as in the words.",
+   "words": "The Baron de Sélys-Longchamps states, in his ‘Faune Belge,’ that the Black Redstart arrives in Belgium from the 20th to the 25th of March, and that it inhabits the large towns on the banks of the Meuse and Ourthe."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "It nests in the holes of walls and crevices of rocks; each couple selecting a hill or an edifice, whence they drive away all others of their species."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "The words begin in the middle of a printed sentence; the print before them reads 'The male, perchedup' (set without a space), which lies outside the words given and was not compared.",
+   "words": "on the summit of a church, upon a chimney, or top of a rock, pours out day and night its monotonous chant."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "According to M. Bailly, the nest is composed exteriorly of the fallen leaves of trees, moss, roots, straw, and small pieces of wool or cotton bound together, lined with hair, feathers, and grasses."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The eggs are from four to six in number, of a pure and shining white."
+  },
+  "eggs1-1": {
+   "same": true,
+   "note": "The three words run over a line end (Its eggs / are white.).",
+   "words": "Its eggs are white."
+  }
+ }
+}

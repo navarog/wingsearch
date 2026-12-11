@@ -1,0 +1,39 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines read ANSER FERUS. / Grey Lag Goose. / Anas anser, Linn. Faun. Suec., p. 40. A small raised speck stands just after the g of 'Lag' in the second line; it looks like a blemish of the paper, not a printed mark, but it cannot be told for certain at this size.",
+   "words": "ANSER FERUS. Grey Lag Goose. Anas anser, Linn. Faun. Suec., p. 40."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The first word is printed 'THE' with a large T and small capitals HE (opening of the article, type style); otherwise letter for letter as given, with the semicolon after 'Old World'.",
+   "words": "The true habitat of the Grey Lag Goose is the temperate and northern regions of the Old World; as yet it has not been found in any portion of the New."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "However general its distribution may have been in the British Islands in former times, it is at present confined to the northern part of Scotland, the Hebrides, and may be sparingly seen in Ireland."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The print goes on after 'British Islands' with a semicolon and more words; these lie after the last word given and were not compared.",
+   "words": "During a visit to Lochs Shin and Merkland, as well as several parts of the Reay Forest, in the autumn of 1867, I saw Grey Lags and their broods of young in sufficient numbers to convince me that they might be considered a common bird in those parts of the British Islands"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print has an opening double quotation mark before 'Note'; it stands before the first word given and was not compared. '15th, 1868.—One' reads with full stop and long dash as given.",
+   "words": "Note of two Irish Grey Lag Geese received from Lord Enniskillen, December 15th, 1868.—One, a male, weighed ten pounds; the other, a female, seven pounds and a half."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "'Tornea' is printed without any ring or accent over the a, as given.",
+   "words": "Mr. Dresser found the Grey Lag Goose breeding all along the shores of the Gulf of Bothnia up to Tornea, and procured the eggs at the end of May."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "The print has an opening double quotation mark before 'The' and a closing one after 'size.'; both lie outside the words given and were not compared.",
+   "words": "The female resembles the male in colour, but is destitute of the black markings on the chest, and the grey of the rump is not so pure; she is also conspicuously less in size."
+  }
+ }
+}

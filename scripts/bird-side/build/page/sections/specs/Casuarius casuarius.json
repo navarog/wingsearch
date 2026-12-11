@@ -1,0 +1,892 @@
+{
+ "bird": "Casuarius casuarius",
+ "slug": "southern-cassowary",
+ "name": "Southern Cassowary",
+ "sources": {
+  "wikipedia": "Southern_cassowary",
+  "wikidata": "Q375790"
+ },
+ "why": [
+  "The article opens with what the bird is: very large, unable to fly, heavier than every bird but the ostrich. So the lead is the giant that cannot fly, with the weights of male, female and the largest birds of today on one ruler, and its height beside its jump; the packet names no figure of the book, so the page has no picture.",
+  "The article carries the page and gives many numbers, which are drawn: weights, the parts of the head and the claw, the nest and the egg, the counts of birds. The book of 1865 (Gould) has one passage, written before any specimen had reached science: it stands as a quotation in Range, fills Australia on the map, and gives the old name once, under the map’s legend."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A giant that cannot fly",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is among the world’s largest birds, and it cannot fly. Only ostriches are heavier.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male",
+        "stat": {
+         "id": "w-m",
+         "fig": "29.2–55",
+         "unit": "kg",
+         "as": "29.2–55 kg",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "A grown female, up to",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "76",
+         "unit": "kg",
+         "as": "76 kg",
+         "on": [
+          "wp:Description/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "The largest of today, on record",
+        "stat": {
+         "id": "w-max",
+         "fig": "85",
+         "unit": "kg",
+         "as": "around 85 kg",
+         "on": [
+          "wp:Description/p2/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How tall it usually stands",
+       "stat": {
+        "id": "tall",
+        "fig": "1.5–1.8",
+        "unit": "m",
+        "as": "1.5–1.8 m",
+        "on": [
+         "wp:Description/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "How high it can jump",
+       "stat": {
+        "id": "jump",
+        "fig": "2",
+        "unit": "m",
+        "as": "nearly 2 m",
+        "on": [
+         "wp:Description/p3/s1"
+        ],
+        "q": "nearly"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "run",
+      "say": "Its legs are powerful: it can run as fast as 50 km/h. It is a strong swimmer too, able to cross rivers and streams.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "sex",
+      "say": "The female is the larger bird, and the dominant one; the weight of a grown female can start at 46.7 kg. Her casque is longer, her bill larger, and the bare parts of her body brighter in colour.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look",
+      "say": "A grown bird wears stiff, bristly black feathers. Its face is blue and its neck long; two red wattles hang at its throat, and a brown casque, like a horn, sits on top of its head.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "young",
+      "say": "For its first few months a young one wears soft, fuzzy, striped plumage. The casque and the grown bird’s plumage need around 4–5 years to develop fully.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its casque, in height",
+        "stat": {
+         "id": "casque",
+         "fig": "13–20",
+         "unit": "cm",
+         "as": "13 to 20 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "9.8–19",
+         "unit": "cm",
+         "as": "9.8 to 19 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A wattle, in length",
+        "stat": {
+         "id": "wattle",
+         "fig": "18",
+         "unit": "cm",
+         "as": "up to 18 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Its inner toe’s claw",
+        "other": true,
+        "stat": {
+         "id": "claw",
+         "fig": "12",
+         "unit": "cm",
+         "as": "up to 12 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly in tropical rainforest. It may also use savannah forest or mangrove stands close by.",
+      "on": [
+       "wp:Range_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers land that lies below a certain height: 1,100 m in Australia, 500 m in New Guinea.",
+      "on": [
+       "wp:Range_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "On the forest floor it looks for seeds and fruit that have fallen. Some fruits and seeds that are poisonous to other animals it can digest safely.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats fungi, some insects and other animals without a backbone, such as snails. Small animals such as frogs, fish, small birds and small mammals are eaten too, and so is carrion.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "When there is little to eat, cassowaries, wild ones and kept ones alike, have been watched swallowing earth. Perhaps they are after extra minerals.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "50",
+        "unit": "days",
+        "as": "around 50 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the male’s work: a mattress of plant stuff that he builds on the ground. Its thickness lets moisture drain off, away from the eggs.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The eggs are his to sit on as well, and he alone raises the chicks.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The nest, thick",
+        "stat": {
+         "id": "nest-t",
+         "fig": "5–10",
+         "unit": "cm",
+         "as": "5 to 10 centimetres",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "An egg, in length",
+        "other": true,
+        "stat": {
+         "id": "egg-l",
+         "fig": "11.8–15.8",
+         "unit": "cm",
+         "as": "11.8–15.8 cm",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "The nest, wide",
+        "stat": {
+         "id": "nest-w",
+         "fig": "100",
+         "unit": "cm",
+         "as": "up to 100 centimetres",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are bright pea-green at first, and the colour fades with age. Their surface is grainy.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Chicks hatch fully feathered. Within hours they can move about and explore.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a bird that lives alone. Pairs form only for the breeding season. That is in spring or late winter, though the time varies a great deal.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the mating season it gives a call like thunder. The rest of the time it hisses and rumbles.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It has a name for being dangerous to people and to other animals, and is often thought aggressive. It can kick with great force and leap quite high, and its claws are like blades.",
+      "on": [
+       "wp:Interaction_with_humans/p1/s1",
+       "wp:Interaction_with_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Yet it rarely ends in death: just two people are reported to have been killed since 1900.",
+      "on": [
+       "wp:Interaction_with_humans/p1/s3",
+       "wp:Interaction_with_humans/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "A 2003 study looked at 221 attacks by these birds; 150 were on people. Of those, 75% were by birds that people had fed.",
+      "on": [
+       "wp:Interaction_with_humans/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "a species of this form does really exist in the northern part of Australia",
+       "to": "a species of this form does really exist in the northern part of Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "New Guinea and the neighbouring islands",
+       "to": "New Guinea and the neighbouring islands"
+      },
+      "why": "the book names them as the home of a species described before, and leaves open whether this bird is the same: it does not say that this bird lives there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "An 1865 book, which calls this bird the Australian Cassowary (Casuarius australis), speaks only of the northern part of Australia; the map fills Australia whole. No land is filled for the book’s “New Guinea and the neighbouring islands”; “About this map” says why.",
+    "on": [
+     "range1",
+     "H:s"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range_and_habitat/p1/s1",
+      "from": "Indonesia"
+     }
+    },
+    {
+     "area": "PNG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range_and_habitat/p1/s1",
+      "from": "Papua New Guinea"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Australia is filled from a book of 1865: whole, though the book speaks of its northern part and Wikipedia’s article of the north-east alone. Indonesia and Papua New Guinea are filled whole for a sentence of Wikipedia’s, which names the two lands and no part of either.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Indonesia, in Papua New Guinea and in the north-east of Australia.",
+      "on": [
+       "wp:Range_and_habitat/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "When the 1865 book was written, no specimen of this bird had yet come before science. Its writer did not doubt, all the same, that such a bird lived in northern Australia:",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng2q",
+      "quote": "range1",
+      "from": "Although no specimen",
+      "to": "the northern part of Australia"
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "He left one question open: was this a species already described from New Guinea and the islands near it, or an entirely new one?",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In 2018 the IUCN rated the species Least Concern. Under Australia’s federal law, the birds of Australia are listed as Endangered.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p3/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "All of them, a 2002 study’s estimate",
+        "stat": {
+         "id": "pop-w",
+         "fig": "10,000–20,000",
+         "unit": "birds",
+         "as": "between 10,000 and 20,000 birds",
+         "on": [
+          "wp:Conservation/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "In Australia, estimated in June 2023",
+        "other": true,
+        "stat": {
+         "id": "pop-a",
+         "fig": "5,000",
+         "unit": "birds",
+         "as": "around 5,000 individuals",
+         "on": [
+          "wp:Conservation/p3/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The 2002 study put Australia’s share at 1,500 to 2,500 birds."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its habitat keeps shrinking, partly through logging, and in some areas it is hunted too much. Feral animals eat its eggs, and birds die on the roads. Road-building, hunting and feral animals are the worst of it.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "Feeding by people can draw cassowaries to places where people live. That raises the risk that a vehicle hits them, a major cause of death for this bird.",
+      "on": [
+       "wp:Interaction_with_humans/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A 2021 study showed that large reserves had let the species recover. In March 2023 the authors of another study judged that it no longer meets the EPBC Act’s criteria for a threatened species.",
+      "on": [
+       "wp:Conservation/p3/s5",
+       "wp:Conservation/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 2026 scientists found that its casque glows under ultraviolet light, in patterns unlike those of the northern cassowary.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An article of 2017 suggested that the bunyip of myth may go back to meetings between Aboriginal people and this bird.",
+      "on": [
+       "wp:Interaction_with_humans/p5/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Queensland’s road department has tried out a system that uses AI to notice these birds near a road, together with warning signs.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Deadly accidents may have dropped by up to a third. But a lower speed limit came in around the same time, and may have muddled the numbers.",
+      "on": [
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus was the first to describe it, in 1758, from a specimen that came from Seram; he named it Struthio casuarius. Casuarius comes from kesuari, what the bird is called in Malay.",
+      "on": [
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Other English names are double-wattled cassowary, two-wattled cassowary and Australian cassowary.",
+      "on": [
+       "wp:Taxonomy/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Three species of cassowary are alive today. The other two are the northern cassowary and the dwarf cassowary. Cassowaries and emus belong to one family.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "the listing of Australia’s birds under Australian law, federal and Queensland’s: no Red List status and no year; the federal listing stands beside the status, from the sentence of the Conservation section"
+  },
+  {
+   "on": "wp:Conservation/p3/s2",
+   "why": "a listing by the state of Queensland (its list of November 2022) for two populations inside the state: a state’s list, not the Red List"
+  },
+  {
+   "on": "wp:Conservation/p3/s4",
+   "why": "what a study of March 2023 concluded about the federal Act’s tests; it is no listing and not the Red List; a line of the part tells it as the study’s"
+  },
+  {
+   "on": "wp:Conservation/p3/s7",
+   "why": "says who led that study and which listed species it looked at; no status of this bird"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata lists it as active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the article says nothing of the time of day; left out to keep the page at 60 statements"
+  },
+  {
+   "say": "Wikidata gives forest and savanna as its habitats.",
+   "on": [
+    "wd:P2974"
+   ],
+   "why": "the article’s sentence on rainforest, savannah forest and mangroves says more, and stands"
+  },
+  {
+   "say": "Wikidata names fruit as its main food.",
+   "on": [
+    "wd:P1034"
+   ],
+   "why": "the source Wikidata names for it is a video; the article’s sentences carry the Food part"
+  },
+  {
+   "say": "Seen in its droppings: the fruits it eats most are of two named plants and of the palm, quandong, laurel and myrtle families.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "a list of plant families says little to a child; cut for length"
+  },
+  {
+   "say": "A beetle under the article’s word for insects, and a rat under its small mammals, as a third and a fourth food picture.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "both pairs were read before as stand-ins, but the line under the pictures already lists these foods; cut to keep the page at 60 statements"
+  },
+  {
+   "say": "Between 1870 and 1894 hunters in Queensland weighed birds far above the usual, from 76 to 119 kg; one of them thought his bird the biggest that had ever been shot.",
+   "on": [
+    "wp:Historical_claims_and_observations/p1/s1",
+    "wp:Historical_claims_and_observations/p1/s2",
+    "wp:Historical_claims_and_observations/p1/s3"
+   ],
+   "why": "claims of the 1800s, which the article keeps under that word; the same man later gave two other figures for his bird, so none is set on the ruler of weights"
+  },
+  {
+   "say": "In 1885 a man said he had seen a cassowary that was white, an albino as he thought, on a river in Queensland.",
+   "on": [
+    "wp:Historical_claims_and_observations/p3/s1"
+   ],
+   "why": "one man’s claim; it would be a fourth fun fact"
+  },
+  {
+   "say": "Old reports tell of a cassowary clearing a fence of about 2.4 m in one bound.",
+   "on": [
+    "wp:Historical_claims_and_observations/p2/s1"
+   ],
+   "why": "the sentence is hedged and words its figure unclearly; the jump of nearly 2 m stands on the lead’s ruler"
+  },
+  {
+   "say": "The first recorded death of a person was in April 1926, in Australia: a boy of 16 who, with his brother, had set upon the bird with clubs. The second was in 2019, in Florida: a man of 75 who kept the bird and had fallen.",
+   "on": [
+    "wp:Interaction_with_humans/p2/s1",
+    "wp:Interaction_with_humans/p2/s2",
+    "wp:Interaction_with_humans/p3/s1",
+    "wp:Interaction_with_humans/p3/s2"
+   ],
+   "why": "the count of two deaths since 1900 stands in Behaviour; the stories are grim for a page for children, and Florida is the home of a kept bird, not a land of the species"
+  },
+  {
+   "say": "At 9 to 12 months, as a rule, a young bird goes its own way.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "An egg is 8.2 to 10.2 cm wide; the article also gives a mass of roughly 567 to 634 g.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the egg’s length stands on the ruler; the sentence does not say plainly whether the mass is one egg’s"
+  },
+  {
+   "say": "Of the attacks in the 2003 study, 73% had to do with food the bird expected or snatched; in 15% it defended itself, in 7% its chicks or eggs, in 5% its natural food.",
+   "on": [
+    "wp:Interaction_with_humans/p1/s6"
+   ],
+   "why": "one line on the study is enough; a ruler of four shares would take the page past 60 statements"
+  },
+  {
+   "say": "In the same study the bird ran at the person, chasing or charging, in 71% of cases, and kicked in 15%.",
+   "on": [
+    "wp:Interaction_with_humans/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Chicks call the male with whistles and chirps, high-pitched and frequent.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "cut for length; the grown bird’s calls stand"
+  },
+  {
+   "say": "Most authorities now treat the species as one without subspecies, though several were named.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a point for specialists"
+  },
+  {
+   "say": "A ratite: its relatives include the kiwi, the rhea, the ostrich and the emu.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "Its names already says that cassowaries and emus are of one family; cut for length"
+  },
+  {
+   "say": "In June 2023 Australia’s government put out a draft of a recovery plan.",
+   "on": [
+    "wp:Conservation/p3/s3"
+   ],
+   "why": "the count of birds from the same sentence stands on the ruler; cut for length"
+  },
+  {
+   "say": "Zoos in many countries have bred it.",
+   "on": [
+    "wp:Conservation/p4/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1865 book heads its account with the number 494, the name Casuarius australis and the English name Australian Cassowary.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the old name is told once, under the map’s legend, where the page first quotes the book"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Southern cassowary”, the revision of 20 November 2026: no sentence gives one, nor does its box, a list, a table or a caption; the article calls the bird flightless. Wikidata, item Q375790, as it stood on 14 November 2026: no wingspan. Gould, 1865, p. 206: the one passage held gives no measure."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture file was opened.",
+  "The book (Gould, 1865) gives one passage, written before any specimen had reached science: its writer only holds that such a bird must live in the north of Australia. It is used three times and not stretched: its words fill Australia on the map, a part of it stands as a quotation in Range, and a line tells the question it leaves open. The book calls the bird the Australian Cassowary, Casuarius australis; this is said once, in the line under the map’s legend. The article still gives Australian cassowary as another English name, and has the book’s scientific name only in its list of synonyms (a list, which the page does not cite).",
+  "The map, Australia: filled whole for the book’s words about the northern part, by the rule of names (the area is the country, since the book names no far part of the land by itself; Tasmania is therefore filled too). The article has the bird in the north-east only. It names Queensland in several sentences, but each time in passing (weights of shot birds, a claimed white bird, a road trial, a state’s law), so Queensland is no place of its own; and a sentence may not name again a land the book already fills with the same kind. The line under the map says that the book speaks of the north and the article of the north-east.",
+  "The map, Indonesia and Papua New Guinea: added from one sentence of the article that names the two as lands of the bird (clause “named”), each filled whole as the rulings of 6 and 7 Dec 2026 say for a land named only as a land. The map therefore colours all of Indonesia, though the article’s table of populations (a table, not cited) has the bird there only on Seram and the Aru Islands, and in the south of New Guinea. No sentence names a part of Indonesia that the map’s set has.",
+  "The book’s New Guinea and neighbouring islands are not drawn for the book: it names them as the home of a species described earlier and leaves open whether the Australian bird is the same.",
+  "Height: the sentence begins with its hedge (typically), far before the figure, so the hedge stands in the name over the figure (usually) and not in the figure. The same sentence that gives the largest birds of today at around 85 kg adds 2 m of height; it is unclear whether its hedge covers the height too, so only the weight is shown.",
+  "Weights: the article has males at 29.2 to 55 kg, grown females from 46.7 to 76 kg, the largest birds of today at around 85 kg, and hunters’ reports of 1870 to 1894 from 76 to 119 kg. The first three stand on the lead’s ruler (the female’s lower end in a line of Size and look); the old reports are under candidates. The female’s span cannot stand as one figure, because the sentence sets pounds between its two ends.",
+  "The opening says flatly that only ostriches weigh more; the Description says the same with the words on average. The lead follows the opening and cites it.",
+  "Clutch: the article has three to five eggs. Wikidata’s litter size is 3.9, a number with a fraction and by its look a mean: by the rule it is not shown.",
+  "The egg’s mass (roughly 567 to 634 g) is not shown: the sentence speaks of the clutch and does not say plainly that the mass is one egg’s.",
+  "Counts of birds: a 2002 study estimated 10,000 to 20,000 in all and 1,500 to 2,500 in Australia; a sentence on June 2023 has about 5,000 in Australia; the article’s table (BirdLife, 2018; not cited) has other figures again. The ruler shows the first and the third, each named for its year, and the note under it gives the second.",
+  "The article gives the size of the range as a length in km with square miles in brackets: the unit is garbled, and the figure is not used.",
+  "S3: Wikidata has Least Concern from the Red List’s edition of 2021. One sentence of the article gives the same status with the year 2018: it stands beside the status as the article’s, with Australia’s federal listing of its own birds as Endangered, which is a country’s listing that stands today. Not shown and named in status_read: the opening’s sentence on federal and Queensland law, Queensland’s own list of 2022 (the two sentences do not agree on what Queensland lists), the 2023 study’s view, and the sentence on that study’s method. The 2023 study’s view and the 2021 study are told in a line of Conservation, as studies.",
+  "The two deaths of people (1926 in Australia, 2019 in Florida) are told only as a count; Florida, where a kept bird lived, is not named on the page.",
+  "Food pictures: “fruits” under the cherry (a stand-in) and “seeds” under the grain were both read before; the page adds no new pair.",
+  "Wingspan: none is given anywhere for this flightless bird; the game card prints an asterisk in its place. Said once, in the sources.",
+  "Length: 60 statements; the words on the face are above the 500 to 800 aimed at, as on the other pages with a map and four rulers. Nineteen further facts stand under candidates. A ruler of the bird’s height and its jump (both near 2 m) was tried and taken back: the shortest ruler ends at 10, so the two stand as figures side by side."
+ ]
+}

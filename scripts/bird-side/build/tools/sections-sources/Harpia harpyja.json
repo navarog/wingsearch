@@ -1,0 +1,26 @@
+{
+ "bird": "Harpia harpyja",
+ "files": {
+  "sections/wikipedia/Harpy_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Harpy_eagle",
+   "fetched": "2026-12-07T16:37:18Z",
+   "bytes": 571556,
+   "sha256": "fd331f69b8cc958cc397b4d29beb837101cf26f54bfe1d54be74f7ce5d384918",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q53745.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q53745.json",
+   "fetched": "2026-12-05T05:32:12Z",
+   "bytes": 156159,
+   "sha256": "d1dd087b5c0bd63f69d46db947c5e8d10b0ff6938f75800f1c64c973e579b50c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q53745.html": {
+   "url": "https://www.wikidata.org/wiki/Q53745",
+   "fetched": "2026-12-07T16:37:23Z",
+   "bytes": 561224,
+   "sha256": "92804313758b9ff41d25b8fc2351f2e50dfcf3c51b2a792310b7b8a867fcfa43",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "bird": "Picoides pubescens",
+ "files": {
+  "sections/wikipedia/Downy_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Downy_woodpecker",
+   "fetched": "2026-12-07T20:31:45Z",
+   "bytes": 231809,
+   "sha256": "094a5b2b22591f457f93419e1463868ef087df2a42951a09969b0ba61b72a5df",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27074911.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074911.json",
+   "fetched": "2026-12-05T03:11:57Z",
+   "bytes": 121912,
+   "sha256": "60cf9cb96685adb1156684cd2a34fe83aca7a126db2a2dd2e212369160cc8aab",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074911.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074911",
+   "fetched": "2026-12-07T20:31:56Z",
+   "bytes": 456142,
+   "sha256": "0f18a03f3cd9d9b8c7dc41d85ee24df50638c98ef715ce514d19c2cd7ba57897",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1265625.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1265625.json",
+   "fetched": "2026-12-05T02:40:57Z",
+   "bytes": 41441,
+   "sha256": "a604295311c6e23124e08cb73b017b0099a0765f79928527c16e2dea4adaa951",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1265625.html": {
+   "url": "https://www.wikidata.org/wiki/Q1265625",
+   "fetched": "2026-12-07T20:31:51Z",
+   "bytes": 204450,
+   "sha256": "c11fd6ef9928d213e0bc0bcca766c35fac3878b59fce8a0e9805f311c3a6e7cc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

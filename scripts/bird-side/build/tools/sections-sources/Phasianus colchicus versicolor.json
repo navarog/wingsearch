@@ -1,0 +1,26 @@
+{
+ "bird": "Phasianus colchicus versicolor",
+ "files": {
+  "sections/wikipedia/Green_pheasant.html": {
+   "url": "https://en.wikipedia.org/wiki/Green_pheasant",
+   "fetched": "2026-12-07T21:32:58Z",
+   "bytes": 221617,
+   "sha256": "a38282e7d96354431edbbca2485356778a4042d2bc61ce4e67b6f8abb94f1ac2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q425900.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q425900.json",
+   "fetched": "2026-12-06T13:14:33Z",
+   "bytes": 126931,
+   "sha256": "8ce04cb7820445e6aa373b5c0030a65a077127501ab35b3b3623748c8d65b74a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q425900.html": {
+   "url": "https://www.wikidata.org/wiki/Q425900",
+   "fetched": "2026-12-07T21:33:03Z",
+   "bytes": 453005,
+   "sha256": "d4db778d5e1add627c541f62fd47497ab368d3e5fe88597e4c9f723dd1d181f8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

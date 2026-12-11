@@ -1,0 +1,943 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Circus pygargus",
+ "common": "Montagu's Harrier",
+ "card": {
+  "id": 169,
+  "common": "Montagu's Harrier",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 113,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": true,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "During breeding season this species will perform aerial dances that are unique to each bird.",
+  "power": "Instead of paying any costs, you may play this bird on top of another bird on your player mat. Discard any eggs and food from that bird. It becomes a tucked card.",
+  "color": "white",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 533,
+   "page": "319",
+   "lines": [
+    [
+     533,
+     3
+    ],
+    [
+     533,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 533,
+     "page": "319",
+     "text_layer": "MONTAGU'S HARRIER. Circus cineraceus (Montagu).",
+     "text": "MONTAGU’S HARRIER. Circus cineráceus (Montagu).",
+     "differences": [
+      {
+       "text_layer": "MONTAGU'S",
+       "scan": "MONTAGU’S"
+      },
+      {
+       "text_layer": "cineraceus",
+       "scan": "cineráceus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Circus cineraceus (Montagu), “Montagu's Harrier”: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n532/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 533,
+   "page": "319",
+   "lines": [
+    [
+     533,
+     5
+    ],
+    [
+     533,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 533,
+     "page": "319",
+     "text_layer": "This species, first distinguished from the Hen-Harrier by Montagu, is smaller and more slender than that bird, with proportionately longer wings; and in any stage of plumage it may infallibly be recognized by the outer web of its 5th primary having no emargination.",
+     "text": "This species, first distinguished from the Hen-Harrier by Montagu, is smaller and more slender than that bird, with proportionately longer wings; and in any stage of plumage it may infallibly be recognized by the outer web of its 5th primary having no emargination.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n532/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n532/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     4
+    ],
+    [
+     534,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "The St. Petersburg district and the Gulf of Finland appear to mark the extreme northern breeding-limits of this Harrier; but it is abundant in summer in Central and Southern Russia, and on the steppes of the latter a few remain throughout the winter.",
+     "text": "The St. Petersburg district and the Gulf of Finland appear to mark the extreme northern breeding-limits of this Harrier; but it is abundant in summer in Central and Southern Russia, and on the steppes of the latter a few remain throughout the winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     7
+    ],
+    [
+     534,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "It seldom visits Heligoland, and is not numerous in Denmark or Northern Germany; but to the central and southern districts of the latter it is a regular visitor, arriving in March and leaving in October; while in Holland, Belgium, and many parts of France it is more or less common; large flocks often congregating at the time of migration.",
+     "text": "It seldom visits Heligoland, and is not numerous in Denmark or Northern Germany; but to the central and southern districts of the latter it is a regular visitor, arriving in March and leaving in October; while in Holland, Belgium, and many parts of France it is more or less common; large flocks often congregating at the time of migration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     13
+    ],
+    [
+     534,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "A considerable number breed in the Spanish Peninsula and other parts of the south of Europe, passing through in autumn and again in spring, and many are killed in Malta on their migrations to and from Africa.",
+     "text": "A considerable number breed in the Spanish Peninsula and other parts of the south of Europe, passing through in autumn and again in spring, and many are killed in Malta on their migrations to and from Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     16
+    ],
+    [
+     534,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "Montagu's Harrier also nests in Morocco and Algeria, while in winter it visits the Canaries and occurs in Africa as far south as Cape Colony.",
+     "text": "Montagu’s Harrier also nests in Morocco and Algeria, while in winter it visits the Canaries and occurs in Africa as far south as Cape Colony.",
+     "differences": [
+      {
+       "text_layer": "Montagu's",
+       "scan": "Montagu’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     18
+    ],
+    [
+     534,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "In Asia its range extends to Turkestan and the south-west of Siberia in summer, and to India, Ceylon and Burma in winter.",
+     "text": "In Asia its range extends to Turkestan and the south-west of Siberia in summer, and to India, Ceylon and Burma in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     21
+    ],
+    [
+     534,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "The nest is ofcen a mere hollow lined with dry grass and bordered with twigs, in the middle of a small clearing in gorse or heather, and, on the Continent, in a field of grain; but in the fens it is more substantially built of sedge.",
+     "text": "The nest is often a mere hollow lined with dry grass and bordered with twigs, in the middle of a small clearing in gorse or heather, and, on the Continent, in a field of grain; but in the fens it is more substantially built of sedge.",
+     "differences": [
+      {
+       "text_layer": "ofcen",
+       "scan": "often"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     24
+    ],
+    [
+     534,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "The 4-5 eggs, laid at intervals of two or three days, towards the end of May, are usually pale bluish-white, but sometimes spotted with reddish-brown: measurements, 1 7 by 1-3 in.",
+     "text": "The 4–5 eggs, laid at intervals of two or three days, towards the end of May, are usually pale bluish-white, but sometimes spotted with reddish-brown: measurements, 1·7 by 1·3 in.",
+     "differences": [
+      {
+       "text_layer": "1 7 by 1-3 in",
+       "scan": "1·7 by 1·3 in"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     27
+    ],
+    [
+     534,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "Like other Harriers, this species eats small mammals and birds, but its food consists principally of grass-snakes, vipers, lizards and other reptiles, large insects, such as grasshoppers and locusts, and, during the season, eggs of ground-nesting birds.",
+     "text": "Like other Harriers, this species eats small mammals and birds, but its food consists principally of grass-snakes, vipers, lizards and other reptiles, large insects, such as grasshoppers and locusts, and, during the season, eggs of ground-nesting birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     31
+    ],
+    [
+     534,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "From the crop of a male I once took two unbroken eggs of the Crested Lark, and the crushed remains of others.",
+     "text": "From the crop of a male I once took two unbroken eggs of the Crested Lark, and the crushed remains of others.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the mark after “took” is two faint grey points at the right-hand edge of the type, lighter than the ink of the letters; no colon can stand there in the sentence; it is a mark of the press or of the scan and no point of the text, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "I once took two unbroken",
+        "picture_has": "I once took: two unbroken (a small colon-like mark after 'took' at the line end)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. At the very end of the first line, close after 'took', the picture shows two small dots one above the other, like a colon. It may be a speck on the scan or a risen space that took ink rather than a point of the text (a colon makes no sense there), but it cannot be read for certain, so it is reported and not passed. All letters and the other points agree.",
+      "words": "From the crop of a male I once took two unbroken eggs of the Crested Lark, and the crushed remains of others.",
+      "then": "kept: enlarged to 300 %, the mark after “took” is two faint grey points at the right-hand edge of the type, lighter than the ink of the letters; no colon can stand there in the sentence; it is a mark of the press or of the scan and no point of the text, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     33
+    ],
+    [
+     534,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "The flight is very light and elegant.",
+     "text": "The flight is very light and elegant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     34
+    ],
+    [
+     534,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "The adult male has the upper parts slate-grey, with a black bar across the secondaries; tail-feathers greyish, with five dark bars, except on the middle pair; throat and breast ash-grey; lower parts white streaked with rufous.",
+     "text": "The adult male has the upper parts slate-grey, with a black bar across the secondaries; tail-feathers greyish, with five dark bars, except on the middle pair; throat and breast ash-grey; lower parts white streaked with rufous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     41
+    ],
+    [
+     534,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "Length: male about 18 in., wing 14 in.; female 19-25 in., wing 15-4 in.",
+     "text": "Length: male about 18 in., wing 14 in.; female 19·25 in., wing 15·4 in.",
+     "differences": [
+      {
+       "text_layer": "19-25 in.",
+       "scan": "19·25 in."
+      },
+      {
+       "text_layer": "15-4 in.",
+       "scan": "15·4 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     41
+    ],
+    [
+     534,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "wing 14 in.",
+     "text": "wing 14 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "14",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     42
+    ],
+    [
+     534,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "wing 15-4 in.",
+     "text": "wing 15·4 in.",
+     "differences": [
+      {
+       "text_layer": "15-4",
+       "scan": "15·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "label": "Wing, female",
+   "value": "15·4",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "39.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     41
+    ],
+    [
+     534,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "Length: male about 18 in.",
+     "text": "Length: male about 18 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "18",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "45.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number4",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 534,
+   "page": "320",
+   "lines": [
+    [
+     534,
+     41
+    ],
+    [
+     534,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "Length:",
+     "text": "Length:",
+     "differences": []
+    },
+    {
+     "leaf": 534,
+     "page": "320",
+     "text_layer": "female 19-25 in.",
+     "text": "female 19·25 in.",
+     "differences": [
+      {
+       "text_layer": "19-25",
+       "scan": "19·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n533/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "19·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "nest2",
+     "habits1",
+     "range4",
+     "nest3",
+     "range5",
+     "food1",
+     "nest4",
+     "food2",
+     "nest6",
+     "habits2",
+     "look1",
+     "size1",
+     "number3",
+     "number1",
+     "number4",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 533,
+   "parts": [
+    [
+     "Montagu's Harrier was",
+     "not extensive."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 533,
+   "parts": [
+    [
+     "To us it comes",
+     "is rare."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 533,
+   "parts": [
+    [
+     "In the Solway",
+     "are unfounded."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 534,
+   "parts": [
+    [
+     "Dublin southward; one",
+     "in autumn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 534,
+   "parts": [
+    "I never found the male bird on the nest."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "nest2",
+  "habits1",
+  "range4",
+  "nest3",
+  "range5",
+  "food1",
+  "nest4",
+  "food2",
+  "nest6",
+  "habits2",
+  "look1",
+  "size1",
+  "number3",
+  "number1",
+  "number4",
+  "number2"
+ ]
+}

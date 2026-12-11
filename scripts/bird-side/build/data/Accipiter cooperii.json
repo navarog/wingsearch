@@ -1,0 +1,467 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Accipiter cooperii",
+ "common": "Cooper's Hawk",
+ "card": {
+  "id": 95,
+  "common": "Cooper's Hawk",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 79,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Cooper's hawks hunt forest birds and mammals with great stealth.",
+  "power": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 139,
+   "page": "659",
+   "lines": [
+    [
+     139,
+     23
+    ],
+    [
+     139,
+     24
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "659",
+     "text_layer": "A. coo'pcri. (To Wm. Cooper. Figs. 452, 45.*}.) Cooper's Hawk. Chickkn Hawk (a name shaiid l)y species of 7?»/eo.) liio BurE Dautkk.",
+     "text": "A. coo'peri. (To Wm. Cooper. Figs. 452, 453.) Cooper’s Hawk. Chicken Hawk (a name shared by species of Buteo.) Big Blue Darter.",
+     "differences": [
+      {
+       "text_layer": "coo'pcri",
+       "scan": "coo'peri"
+      },
+      {
+       "text_layer": "45.*}.)",
+       "scan": "453.)"
+      },
+      {
+       "text_layer": "Chickkn",
+       "scan": "Chicken"
+      },
+      {
+       "text_layer": "shaiid l)y",
+       "scan": "shared by"
+      },
+      {
+       "text_layer": "7?»/eo.)",
+       "scan": "Buteo.)"
+      },
+      {
+       "text_layer": "liio BurE Dautkk.",
+       "scan": "Big Blue Darter."
+      },
+      {
+       "text_layer": "Cooper's",
+       "scan": "Cooper’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. cooperi, “Cooper's Hawk”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n138/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 140,
+   "page": "660",
+   "lines": [
+    [
+     140,
+     4
+    ],
+    [
+     140,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "660",
+     "text_layer": "In either species, the yellow of the cere and feet is often or usually obscured with greenish.",
+     "text": "In either species, the yellow of the cere and feet is often or usually obscured with greenish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n139/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 141,
+   "page": "661",
+   "lines": [
+    [
+     141,
+     2
+    ],
+    [
+     141,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "661",
+     "text_layer": "Temperate N. Am. at large, and southward; one of the common \"chicken\" Hawks, and a fellow of great audacity and prowess, preying on birds up to the size of Grouse and di>mestic })oultry.",
+     "text": "Temperate N. Am. at large, and southward; one of the common “chicken” Hawks, and a fellow of great audacity and prowess, preying on birds up to the size of Grouse and domestic poultry.",
+     "differences": [
+      {
+       "text_layer": "\"chicken\"",
+       "scan": "“chicken”"
+      },
+      {
+       "text_layer": "di>mestic })oultry",
+       "scan": "domestic poultry"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 141,
+   "page": "661",
+   "lines": [
+    [
+     141,
+     6
+    ],
+    [
+     141,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "661",
+     "text_layer": "Nesting substantially as described for velox, but the cht)ice of a site is more variable in ^Q^f^-^ ^' \"iJ^^BP ^S^-^ height and kind of tree, and the structure is relatively smaller; also, the nest of some other Hawk, or of a Crow, is often utilized.",
+     "text": "Nesting substantially as described for velox, but the choice of a site is more variable in height and kind of tree, and the structure is relatively smaller; also, the nest of some other Hawk, or of a Crow, is often utilized.",
+     "differences": [
+      {
+       "text_layer": "cht)ice",
+       "scan": "choice"
+      },
+      {
+       "text_layer": "in ^Q^f^-^ ^' \"iJ^^BP ^S^-^ height",
+       "scan": "in height"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 141,
+   "page": "661",
+   "lines": [
+    [
+     141,
+     31
+    ],
+    [
+     141,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "661",
+     "text_layer": "Tinee or four eggs are the usual nest-complement, but the number ranges from 2 to G; iu the Northern and Middle States they are laid iu May, in the Southern also in the latter part of April, and in some localities they are found fresh in June.",
+     "text": "Three or four eggs are the usual nest-complement, but the number ranges from 2 to 6; in the Northern and Middle States they are laid in May, in the Southern also in the latter part of April, and in some localities they are found fresh in June.",
+     "differences": [
+      {
+       "text_layer": "Tinee",
+       "scan": "Three"
+      },
+      {
+       "text_layer": "2 to G",
+       "scan": "2 to 6"
+      },
+      {
+       "text_layer": "iu the Northern",
+       "scan": "in the Northern"
+      },
+      {
+       "text_layer": "laid iu May",
+       "scan": "laid in May"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 139,
+   "page": "659",
+   "lines": [
+    [
+     139,
+     25
+    ],
+    [
+     140,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "659",
+     "text_layer": "The chief diffeicnces are: crown of adult usually ajipreciably darker slate than back; wliite scapular spots sm.iller, fewer, or w.nitini,'; in high plumage the upper parts clearer bluish, while the breast lias a tine glaucous bloom overlying the rufous and white ground-color; tail more decidedly",
+     "text": "The chief differences are: crown of adult usually appreciably darker slate than back; white scapular spots smaller, fewer, or wanting; in high plumage the upper parts clearer bluish, while the breast has a fine glaucous bloom overlying the rufous and white ground-color; tail more decidedly",
+     "differences": [
+      {
+       "text_layer": "diffeicnces",
+       "scan": "differences"
+      },
+      {
+       "text_layer": "ajipreciably",
+       "scan": "appreciably"
+      },
+      {
+       "text_layer": "wliite scapular",
+       "scan": "white scapular"
+      },
+      {
+       "text_layer": "sm.iller",
+       "scan": "smaller"
+      },
+      {
+       "text_layer": "w.nitini,'",
+       "scan": "wanting"
+      },
+      {
+       "text_layer": "lias a tine",
+       "scan": "has a fine"
+      }
+     ]
+    },
+    {
+     "leaf": 140,
+     "page": "660",
+     "text_layer": "white-tipped.",
+     "text": "white-tipped.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n138/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n138/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 141,
+   "page": "661",
+   "lines": [
+    [
+     141,
+     24
+    ],
+    [
+     141,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "661",
+     "text_layer": "The ground is bluisli-wliite, faintly tinted witli livid or greenish-gray, rarely quite greenish; if marked, it is usually with faint, sometimes almost obsolete, blotches of drab, liable to be overlooked without close inspection; but a good many specimens are found with decided, though still dull and sparse, spots and scrawls of ])ale brown.",
+     "text": "The ground is bluish-white, faintly tinted with livid or greenish-gray, rarely quite greenish; if marked, it is usually with faint, sometimes almost obsolete, blotches of drab, liable to be overlooked without close inspection; but a good many specimens are found with decided, though still dull and sparse, spots and scrawls of pale brown.",
+     "differences": [
+      {
+       "text_layer": "bluisli-wliite",
+       "scan": "bluish-white"
+      },
+      {
+       "text_layer": "witli",
+       "scan": "with"
+      },
+      {
+       "text_layer": "])ale",
+       "scan": "pale"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "size1",
+     "range1",
+     "nest1",
+     "eggs1",
+     "nest3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 141,
+   "parts": [
+    [
+     "Eggs I have examined",
+     "nat. size)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 141,
+   "parts": [
+    [
+     "They re.-;emble those",
+     "granulated shell."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "size1",
+  "range1",
+  "nest1",
+  "eggs1",
+  "nest3"
+ ]
+}

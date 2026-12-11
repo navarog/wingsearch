@@ -1,0 +1,761 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gavia arctica",
+ "common": "Black-Throated Diver",
+ "card": {
+  "id": 41,
+  "common": "Black-Throated Diver",
+  "set": "european",
+  "points": 5.0,
+  "wingspan_cm": 120,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "This northern species breeds on deep freshwater lakes within a yard of the water's edge.",
+  "power": "Discard all remaining face-up [card] and refill the tray. If you do, draw 1 of the new face-up [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 1071,
+   "page": "713",
+   "lines": [
+    [
+     1071,
+     2
+    ],
+    [
+     1071,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 1071,
+     "page": "713",
+     "text_layer": "THE BLACK-THROATED DIVER. CoLVMBUS ARCTicus, Liimjeus.",
+     "text": "THE BLACK-THROATED DIVER. Colymbus árcticus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "CoLVMBUS ARCTicus, Liimjeus",
+       "scan": "Colymbus árcticus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Black-throated Diver”, Colymbus arcticus, Linnæus: the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1068/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1071,
+   "page": "713",
+   "lines": [
+    [
+     1071,
+     4
+    ],
+    [
+     1071,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1071,
+     "page": "713",
+     "text_layer": "The Black-throated Diver is by far the rarest in winter of the three species which annually visit the coasts of England; and the examples obtained generally prove to be immature birds, although adults are sometimes met with as far south as the Channel, and westward to the estuary of the Dart in Devon, or occasionally in Wales.",
+     "text": "The Black-throated Diver is by far the rarest in winter of the three species which annually visit the coasts of England; and the examples obtained generally prove to be immature birds, although adults are sometimes met with as far south as the Channel, and westward to the estuary of the Dart in Devon, or occasionally in Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1068/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1068/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1071,
+   "page": "713",
+   "lines": [
+    [
+     1071,
+     13
+    ],
+    [
+     1071,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1071,
+     "page": "713",
+     "text_layer": "In Scotland, as long ago as 1834 this Diver was shown by Jardine and Selby to be a breeding-species in Sutherland, and it is now known to be widely though thinly scattered over the counties of the north and west; and a pair of birds — with their nest cut out from the soil, procured in Caithness by Col. L. H. L. Irby and Capt. S. G. Reid — fill an attractive case in the British Museum.",
+     "text": "In Scotland, as long ago as 1834 this Diver was shown by Jardine and Selby to be a breeding-species in Sutherland, and it is now known to be widely though thinly scattered over the counties of the north and west; and a pair of birds—with their nest cut out from the soil, procured in Caithness by Col. L. H. L. Irby and Capt. S. G. Reid—fill an attractive case in the British Museum.",
+     "differences": [
+      {
+       "text_layer": "birds — with",
+       "scan": "birds—with"
+      },
+      {
+       "text_layer": "Reid — fill",
+       "scan": "Reid—fill"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1068/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1068/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1071,
+   "page": "713",
+   "lines": [
+    [
+     1071,
+     19
+    ],
+    [
+     1071,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1071,
+     "page": "713",
+     "text_layer": "Several of the lochs of Inverness-shire, Perthshire, Ross and Argyll, as well as many in the Outer Hebrides, afford congenial summer-quarters, and Mr. T. E. Buckley observed birds during May, June and July on some of the lakes of Rousay in the Orkneys.",
+     "text": "Several of the lochs of Inverness-shire, Perthshire, Ross and Argyll, as well as many in the Outer Hebrides, afford congenial summer-quarters, and Mr. T. E. Buckley observed birds during May, June and July on some of the lakes of Rousay in the Orkneys.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1068/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1068/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     1
+    ],
+    [
+     1072,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "The Black-throated Diver has been recorded as an exceptional visitor to the Faeroes; while in winter it is met with on the coasts and inland waters of the Continent down to the Mediterranean, Black and Caspian Seas.",
+     "text": "The Black-throated Diver has been recorded as an exceptional visitor to the Færoes; while in winter it is met with on the coasts and inland waters of the Continent down to the Mediterranean, Black and Caspian Seas.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     4
+    ],
+    [
+     1072,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "In summer it is decidedly rare as a breeding-species to the southward of the German side of the Baltic, but northward and eastward it is very abundant on the lakes of Scandinavia, Finland and Russia; while, by way of Kolguev and the south island of Novaya Zemlya, it can be traced across Siberia to the Pacific.",
+     "text": "In summer it is decidedly rare as a breeding-species to the southward of the German side of the Baltic, but northward and eastward it is very abundant on the lakes of Scandinavia, Finland and Russia; while, by way of Kolguev and the south island of Novaya Zemlya, it can be traced across Siberia to the Pacific.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     9
+    ],
+    [
+     1072,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "In winter it visits Japan.",
+     "text": "In winter it visits Japan.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     14
+    ],
+    [
+     1072,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "In Scotland the margin of a green island in some fairly large fresh-water loch is usually selected; the 2 eggs being laid in May, often on a substantial mass of crushed vegetable matter; they vary in colour from olive- to russet-brown, with sparse spots of black or umber: measurements 3*25 by 2'i5 in.",
+     "text": "In Scotland the margin of a green island in some fairly large fresh-water loch is usually selected; the 2 eggs being laid in May, often on a substantial mass of crushed vegetable matter; they vary in colour from olive- to russet-brown, with sparse spots of black or umber: measurements 3·25 by 2·15 in.",
+     "differences": [
+      {
+       "text_layer": "3*25 by 2'i5 in",
+       "scan": "3·25 by 2·15 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     18
+    ],
+    [
+     1072,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "In the Petchora district Messrs. Harvie-Brown and Seebohm found a large floating nest, partially supported by aquatic plants.",
+     "text": "In the Petchora district Messrs. Harvie-Brown and Seebohm found a large floating nest, partially supported by aquatic plants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     23
+    ],
+    [
+     1072,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "Incubation lasts 28 days (W. Evans).",
+     "text": "Incubation lasts 28 days (W. Evans).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     24
+    ],
+    [
+     1072,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "The cry of this Diver is loud and discordant, the flight is said to be unusually rapid, and the food consists chiefly of fish.",
+     "text": "The cry of this Diver is loud and discordant, the flight is said to be unusually rapid, and the food consists chiefly of fish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     26
+    ],
+    [
+     1072,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "The adult in summer has the crown and hind-neck ash-grey; upper-parts nearly black, barred and spotted with white; chin and throat purplish-black, with an intermediate half-collar of short white streaks; sides of the neck striped with black and white; under-parts white; bill black; irides red; legs and feet brown.",
+     "text": "The adult in summer has the crown and hind-neck ash-grey; upper-parts nearly black, barred and spotted with white; chin and throat purplish-black, with an intermediate half-collar of short white streaks; sides of the neck striped with black and white; under-parts white; bill black; irides red; legs and feet brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     30
+    ],
+    [
+     1072,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "Length about 27 in.; wing 1175 in.",
+     "text": "Length about 27 in.; wing 11·75 in.",
+     "differences": [
+      {
+       "text_layer": "1175",
+       "scan": "11·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     30
+    ],
+    [
+     1072,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "Length about 27 in.",
+     "text": "Length about 27 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "label": "Length",
+   "value": "27",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "68.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1072,
+   "page": "714",
+   "lines": [
+    [
+     1072,
+     31
+    ],
+    [
+     1072,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1072,
+     "page": "714",
+     "text_layer": "wing 1175 in.",
+     "text": "wing 11·75 in.",
+     "differences": [
+      {
+       "text_layer": "1175",
+       "scan": "11·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1069/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "11·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "29.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest1",
+     "habitat1",
+     "range2",
+     "nest3",
+     "range3",
+     "nest4",
+     "nest5",
+     "nest7",
+     "food1",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 1071,
+   "parts": [
+    [
+     "Up to the present",
+     "that locality."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 1072,
+   "parts": [
+    [
+     "Arctic America, especially",
+     "eastern area."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 1072,
+   "parts": [
+    [
+     "Mr. S. Graham",
+     "and hatched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 1072,
+   "parts": [
+    [
+     "The young bird",
+     "decidedly smaller."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest1",
+  "habitat1",
+  "range2",
+  "nest3",
+  "range3",
+  "nest4",
+  "nest5",
+  "nest7",
+  "food1",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

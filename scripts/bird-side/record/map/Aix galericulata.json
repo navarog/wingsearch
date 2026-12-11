@@ -1,0 +1,62 @@
+{
+ "bird": "Aix galericulata",
+ "fills": [
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "whose native habitat is China and Japan",
+   "fact": "map1"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "whose native habitat is China and Japan",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "eastern Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "Great Britain",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "Great Britain",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "Great Britain",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "many examples of both sexes have lately been brought to Europe",
+   "why": "living birds were carried to Europe and bred there in a society’s gardens and in a menagerie; the book gives China and Japan as the bird’s native habitat",
+   "fact": "nd1"
+  },
+  {
+   "words": "the like success has attended their introduction into Holland",
+   "why": "birds introduced into Holland, where the book says they bred as they did in London; the native habitat it gives is China and Japan",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Aix sponsa of North America",
+   "why": "the home the book gives to another species, the Aix sponsa; this bird’s it gives as China and Japan",
+   "fact": "nd3"
+  }
+ ]
+}

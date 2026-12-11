@@ -1,0 +1,33 @@
+{
+ "bird": "Dromaius novaehollandiae",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "universally dispersed over the whole of the Australian continent",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Van Diemen’s Land",
+   "why": "the book says the bird is almost extirpated there, with a few left in the western part",
+   "fact": "nd1"
+  },
+  {
+   "words": "the islands in Bass’s Straits",
+   "why": "islands of a strait, where the book says the bird is almost extirpated; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "on the Liverpool Plains, in New South Wales, and probably on some of the low islands at the mouth of the Hunter",
+   "why": "plains, and islands of a river mouth with a “probably”: no area of the map’s set has either name; New South Wales, which the book names with them, lies inside the filled mainland",
+   "fact": "nd3"
+  },
+  {
+   "words": "from Moreton Bay to Port Essington, in the course of which, but more particularly between the head of the Gulf of Carpentaria and Port Essington",
+   "why": "the two ends of a traveller’s route and a stretch of it; no area of the map’s set has these names",
+   "fact": "nd4"
+  }
+ ]
+}

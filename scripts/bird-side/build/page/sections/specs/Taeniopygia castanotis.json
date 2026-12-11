@@ -1,0 +1,854 @@
+{
+ "bird": "Taeniopygia castanotis",
+ "slug": "australian-zebra-finch",
+ "name": "Australian Zebra Finch",
+ "sources": {
+  "wikipedia": "Australian_zebra_finch",
+  "wikidata": "Q55111699"
+ },
+ "why": [
+  "The article opens with what sets this finch apart: no bird of Australia is studied more, because it is so easy to keep. So the lead is the bird in science, with a ruler of the years it lives wild and caged; the page has no picture, because the packet names no figure of the book.",
+  "The article is very long (232 sentences) and much of it is laboratory work, so the page is a choice of what a visitor would ask of a bird: its dry country, its seeds, its nests, its song, its way with water and heat. The 1848 book stands beside it for the look of male and female, and the map is filled from the book’s words alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Australia’s most studied bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other bird of Australia has been studied so widely. The reason: it is easy to keep and to breed in captivity.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead2",
+      "say": "By 2010, among the world’s captive model passerines, it was the one studied most, by a wide margin.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A male picks up his song from what is around him. So scientists often take this finch as their model for how the brain learns and remembers.",
+      "on": [
+       "wp:Song_and_other_vocalisations/p4/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Years lived, wild",
+        "stat": {
+         "id": "age-wild",
+         "fig": "5",
+         "unit": "years",
+         "as": "up to five years",
+         "on": [
+          "wp:Life_cycle/p1/s2"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "In a cage, normally",
+        "other": true,
+        "stat": {
+         "id": "age-cage",
+         "fig": "5–9",
+         "unit": "years",
+         "as": "5 to 9 years",
+         "on": [
+          "wp:Life_cycle/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "An exceptional caged bird",
+        "other": true,
+        "stat": {
+         "id": "age-cage-top",
+         "fig": "14.5",
+         "unit": "years",
+         "as": "14.5 years",
+         "on": [
+          "wp:Life_cycle/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female are much alike in size. A mature male usually has cheeks of bright orange and a red beak; the female’s beak is orange.",
+      "on": [
+       "wp:Breeding/p9/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1848 book describes the male: cheeks and ear-coverts “reddish chestnut”, throat and chest grey with fine black lines across, chestnut flanks with small oval white spots, and a reddish orange bill.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The 1848 book calls it one of the smallest of its genus yet discovered in Australia, and one of the most beautiful.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is generally a bird of the more arid areas. There it settles near water, and where rain gathers after falling.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s1",
+       "wp:Habitat_and_distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its country there is grassland dotted with shrubs and trees, or woodland that is grassy or open.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1848 book says that on the plains it decidedly prefers spots where trees stand thinly and grass is plentiful.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "ants"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Grass seeds are its main food. Mostly it eats half-ripe and ripe ones, though it takes dry seeds too.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It generally hunts the ground for seeds and takes them singly. It may also jump up, seize a grass head with bill or feet, and bring it down.",
+      "on": [
+       "wp:Diet/p2/s1",
+       "wp:Diet/p2/s2",
+       "wp:Diet/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It adds insects, ants and termites in the main, caught on short flights from a perch.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–8",
+        "unit": "eggs",
+        "as": "from two to eight eggs",
+        "on": [
+         "wp:Breeding/p7/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14–16",
+        "unit": "days",
+        "as": "14 to 16 days",
+        "on": [
+         "wp:Breeding/p7/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "17–18",
+        "unit": "days",
+        "as": "about 17 to 18 days",
+        "on": [
+         "wp:Breeding/p8/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It generally breeds in a loose colony of no more than 50 nests, though it may nest alone. The nest usually sits in a thorny bush or tree.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A breeding nest is entered by a small opening and a tunnel, which hides what lies inside. A raised lip keeps the eggs from rolling out.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "It builds roosting nests too. Roosting in one costs a bird about 18% less energy than staying outside.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, or a pale greyish blue, and measure about 16 millimetres by 10. Five is the commonest number.",
+      "on": [
+       "wp:Breeding/p7/s1",
+       "wp:Breeding/p7/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a loud, boisterous singer. A male’s song starts with a few small beeps and leads into a rhythmic song; no two males sing alike.",
+      "on": [
+       "wp:Song_and_other_vocalisations/p1/s1",
+       "wp:Song_and_other_vocalisations/p1/s3",
+       "wp:Song_and_other_vocalisations/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Only males sing. Sons generally learn their father’s song, changing little.",
+      "on": [
+       "wp:Song_and_other_vocalisations/p3/s1",
+       "wp:Song_and_other_vocalisations/p2/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Song_and_other_vocalisations/p1/s2",
+      "from": "a loud beep",
+      "to": "a-ha!"
+     },
+     "lead_in": "Its calls, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It commonly feeds in flocks. Outside the breeding season a flock may number as many as 500 birds or so.",
+      "on": [
+       "wp:Diet/p3/s1",
+       "wp:Diet/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "appears to be almost peculiar to the interior of Australia",
+       "to": "appears to be almost peculiar to the interior of Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the large plains to the north of the Liverpool range",
+       "to": "the banks of the river Mokai"
+      },
+      "why": "plains told by a range of mountains, one place, and the banks of a river: not lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "Mr. Coxen’s Garden at Yarrundi on the Upper Hunter",
+       "to": "Mr. Coxen’s Garden at Yarrundi on the Upper Hunter"
+      },
+      "why": "one garden at one place, where the writer killed five birds: not a land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "food1",
+       "from": "found, though very sparingly, at Swan River",
+       "to": "at Port Essington"
+      },
+      "why": "by their names a river and a port, not lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of Australia is filled whole, though the book speaks only of its interior. Its plains, river and single places are not drawn.",
+    "on": [
+     "habitat1",
+     "food1"
+    ]
+   },
+   "map_note": {
+    "text": "The main part of Australia is filled from a book of 1848: the bird “appears to be almost peculiar to the interior of Australia”. Its plains north of “the Liverpool range”, Brezi, “the river Mokai”, Yarrundi, Swan River and Port Essington are not drawn: none is a land. Puerto Rico and Portugal are not filled: people brought the bird there.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "rng1",
+     "rng1b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of the Australian continent is its home: about 75% of the mainland. It avoids just the south, cool and humid, and parts of the far tropical north.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is generally missing from the coasts, apart from the arid edge in the west.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People have introduced it to Portugal and to Puerto Rico.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Mass die-offs happen in long spells of high heat. In January 1932, after 16 days at 47 to 52 °C in one part of Australia, at least tens of thousands of these finches died.",
+      "on": [
+       "wp:Temperature_regulation/p1/s8",
+       "wp:Temperature_regulation/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It drinks with the tip of its bill kept under water. Most birds lift the bill tip to swallow.",
+      "on": [
+       "wp:Drinking_and_bathing/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It can even drink upside down, from a cattle trough.",
+      "on": [
+       "wp:Drinking_and_bathing/p3/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It calls to its eggs: in hot weather, above 26 °C, and when they are close to hatching. The call changes how the chicks grow and behave.",
+      "on": [
+       "wp:Song_and_other_vocalisations/p5/s1",
+       "wp:Song_and_other_vocalisations/p5/s2",
+       "wp:Song_and_other_vocalisations/p5/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One experiment took all water away from the finches and ran for 513 days. More than half of the birds survived.",
+      "on": [
+       "wp:Drinking_and_bathing/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Gould described it in 1837, as Amadina castanotis.",
+      "on": [
+       "wp:Taxonomy_and_phylogeny/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1848 book by John Gould heads its account Amadina castanotis, and calls the bird the Chestnut-eared Finch.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "For more than 150 years this finch and the Sunda zebra finch counted as one species. BirdLife International and the IUCN Red List split them in 2016.",
+      "on": [
+       "wp:Taxonomy_and_phylogeny/p1/s2",
+       "wp:Taxonomy_and_phylogeny/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Taxonomy_and_phylogeny/p1/s3",
+   "why": "it names the Red List only as one of two bodies that split the two zebra finches in 2016: no status of the bird, and no year of a listing"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In 2008 the genome of the zebra finch was sequenced: the second of any bird, after the chicken’s.",
+   "on": [
+    "wp:Song_and_other_vocalisations/p4/s6"
+   ],
+   "why": "left out for length; the lead already says how much science uses the bird"
+  },
+  {
+   "say": "A young male learns in a sensitive period, by copying a grown male tutor; some 40 playbacks, 30 seconds in all, were enough in one study, and the song is fixed at an age of some 90 days.",
+   "on": [
+    "wp:Song_and_other_vocalisations/p2/s2",
+    "wp:Song_and_other_vocalisations/p2/s5",
+    "wp:Song_and_other_vocalisations/p2/s9"
+   ],
+   "why": "the lead and Behaviour tell of song learning already; the detail is the laboratory’s"
+  },
+  {
+   "say": "Traffic noise can delay the learning of the song.",
+   "on": [
+    "wp:Song_and_other_vocalisations/p2/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The parts of the brain that make and learn song (HVC, RA, Area X, LMAN) and the gene FoxP2, studied in this finch for what it may tell of human speech.",
+   "on": [
+    "wp:Song_and_other_vocalisations/p3/s4",
+    "wp:Song_and_other_vocalisations/p3/s9",
+    "wp:Song_and_other_vocalisations/p4/s2",
+    "wp:Song_and_other_vocalisations/p4/s5"
+   ],
+   "why": "laboratory detail that a visitor of a bird’s page does not ask for"
+  },
+  {
+   "say": "It hears details of timing inside its calls that are too fine for a human ear.",
+   "on": [
+    "wp:Song_and_other_vocalisations/p1/s5"
+   ],
+   "why": "a fourth fun fact"
+  },
+  {
+   "say": "Mates use calls to settle who looks after the nest; the article says no species was reported to do so before this one.",
+   "on": [
+    "wp:Song_and_other_vocalisations/p6/s1",
+    "wp:Song_and_other_vocalisations/p6/s3"
+   ],
+   "why": "a fourth fun fact"
+  },
+  {
+   "say": "The plants that grow near water, more than the water, are the likely reason why it settles there.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Rain starts its breeding, yet Klaus Immelmann proposed that long heavy rain harms it: the nest keeps no rain off eggs or chicks, and a clutch is sometimes given up after rain.",
+   "on": [
+    "wp:Habitat_and_distribution/p3/s1",
+    "wp:Habitat_and_distribution/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "At Wyndham the finches left when the first heavy rains of November 1959 fell and came back in April to breed; birds of some northern parts are thought to move inland for the wet months.",
+   "on": [
+    "wp:Habitat_and_distribution/p3/s3",
+    "wp:Habitat_and_distribution/p3/s4"
+   ],
+   "why": "one place and a hypothesis; left out for length"
+  },
+  {
+   "say": "It lives on farmed land such as rice fields; on islands it keeps to low ground by the coast, yet can go as high as 2,300 m where farmland and grass spread.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s5",
+    "wp:Habitat_and_distribution/p2/s6"
+   ],
+   "why": "the second sentence speaks of islands the bird lives on, and the article gives this bird the mainland of Australia: it reads as a sentence on the Sunda zebra finch, once counted with this one, and the sentence before it may be too. Not shown as this bird’s"
+  },
+  {
+   "say": "An 1848 book says it resorts much to the ground and feeds on the seeds of various grasses.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article says the same; left out for length"
+  },
+  {
+   "say": "It also eats from standing grass heads, pecking seeds out in flight or from a perch; in lean times it can dig for buried seed with its bill.",
+   "on": [
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3",
+    "wp:Diet/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One grass, Panicum decompositum, gave 74% of what it ate in 15 months at Sandringham in Queensland.",
+   "on": [
+    "wp:Diet/p1/s8"
+   ],
+   "why": "one place’s count; left out for length"
+  },
+  {
+   "say": "It feeds most early, in the hour after the sun rises, and again late, in the last hour but one before it sets.",
+   "on": [
+    "wp:Diet/p4/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "At 22 to 23 °C it generally drinks about 3 millilitres a day, 24% to 28% of what it weighs; at 40 °C it may drink 6 to 12 millilitres.",
+   "on": [
+    "wp:Drinking_and_bathing/p1/s1",
+    "wp:Drinking_and_bathing/p1/s2"
+   ],
+   "why": "the build has no unit for millilitres, so no ruler; Fun facts tell of its drinking already"
+  },
+  {
+   "say": "Drinking 1.5 millilitres takes it 3.6 seconds on average.",
+   "on": [
+    "wp:Drinking_and_bathing/p3/s1"
+   ],
+   "why": "left out for length; the fun fact tells how it drinks"
+  },
+  {
+   "say": "It draws water out of seeds, and can gain water as its body uses its food.",
+   "on": [
+    "wp:Drinking_and_bathing/p1/s3"
+   ],
+   "why": "left out for length; the 513 days stand in Fun facts"
+  },
+  {
+   "say": "Predators make a waterhole dangerous: the finches gather in a tree or bush nearby and go to drink only once the flock is large enough, and then for a few seconds only.",
+   "on": [
+    "wp:Drinking_and_bathing/p2/s5",
+    "wp:Drinking_and_bathing/p2/s6"
+   ],
+   "why": "a fourth line of Behaviour; left out for length"
+  },
+  {
+   "say": "A colony may hold up to about 230 birds in breeding time and around 350 outside it.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the line on the colonies gives their size in nests already"
+  },
+  {
+   "say": "Once water has come, breeding behaviour starts roughly one to three months later, so that the chicks hatch when their main food, seeds half-ripe or ripe, is there.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The measures of the breeding nest: some 12 to 24 cm long as a rule, a tunnel of up to 8 cm, an egg chamber 12 to 20 cm across from outside, walls 1 to 3 cm thick, a lining of wool and feathers.",
+   "on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "four measures of one long sentence, each with its own hedge; the line on the nest tells its build, and the page is long"
+  },
+  {
+   "say": "A pair stays together until one of the two dies; the bird left behind then pairs again.",
+   "on": [
+    "wp:Breeding/p4/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Some 5% to 11% of the young come from eggs laid in another pair’s nest, and late in incubation a female can tell her own eggs by their smell.",
+   "on": [
+    "wp:Breeding/p7/s4",
+    "wp:Breeding/p7/s12"
+   ],
+   "why": "a fourth fun fact; left out for length, with the rest of the article’s long account of mating and of eggs laid in other nests"
+  },
+  {
+   "say": "The young grow up fast: most first try to pair and breed when close to 80 days old.",
+   "on": [
+    "wp:Breeding/p8/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Many breed away from their birthplace: at one colony, in 1985–1989, only 24% of the ringed breeders had hatched there or close by.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "one colony’s count; left out for length"
+  },
+  {
+   "say": "Predators are likely a main reason for nesting in colonies: a nest inside the main colony is robbed less often than one farther off.",
+   "on": [
+    "wp:Breeding/p2/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its nests are robbed by snakes, lizards, crows and other birds, meat-eating marsupials, the black rat and the house mouse; barn owls take grown finches where they roost.",
+   "on": [
+    "wp:Predators/p1/s1",
+    "wp:Predators/p1/s2"
+   ],
+   "why": "left out for length; the heat of 1932 is the line of Conservation"
+  },
+  {
+   "say": "Given water to drink, it can bear a heat wave; in extreme heat it does less in the hottest hours, and eats and drinks ahead of them.",
+   "on": [
+    "wp:Temperature_regulation/p1/s10",
+    "wp:Temperature_regulation/p1/s12"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its body may be 38 to 44 °C warm; above 45 °C it can die within an hour. It cools itself by wetting its plumage, holding out its wings and panting.",
+   "on": [
+    "wp:Temperature_regulation/p1/s1",
+    "wp:Temperature_regulation/p1/s2",
+    "wp:Temperature_regulation/p1/s3",
+    "wp:Temperature_regulation/p1/s5"
+   ],
+   "why": "the build has no unit for °C, so no ruler; the heat of 1932 stands in Conservation"
+  },
+  {
+   "say": "In a cage its life may run to 12 years.",
+   "on": [
+    "wp:Life_cycle/p1/s3"
+   ],
+   "why": "it stood on the lead’s ruler as “up to 12 years”, and the first round’s reader doubted it: the same sentence has one bird of 14.5 years. That bird has the row now"
+  },
+  {
+   "say": "For captive zebra finches the article names cats and the loss of natural food as the greatest threats.",
+   "on": [
+    "wp:Life_cycle/p1/s4"
+   ],
+   "why": "the sentence speaks of captive birds and is not clear; not shown"
+  },
+  {
+   "say": "How to keep it: a cage of about 70 by 40 by 50 cm for a pair, a seed mixture with millet, a nest box.",
+   "on": [
+    "wp:Living_space/p1/s3",
+    "wp:Feeding/p1/s1",
+    "wp:Nesting/p1/s1"
+   ],
+   "why": "advice to keepers, not facts of the bird’s life"
+  },
+  {
+   "say": "The Sunda zebra finch probably descends from Australian birds carried out to sea by wind in the Pleistocene; this finch, it is thought likely, evolved first.",
+   "on": [
+    "wp:Taxonomy_and_phylogeny/p2/s1"
+   ],
+   "why": "left out for length; Its names tells of the two species"
+  },
+  {
+   "say": "The International Ornithological Congress split the two species in 2022, for their plumage, their mitochondrial DNA and their choice of mates in captivity.",
+   "on": [
+    "wp:Taxonomy_and_phylogeny/p1/s4"
+   ],
+   "why": "left out for length; the line on the split gives the first of the two years"
+  },
+  {
+   "say": "The Sunda zebra finch was described about twenty years before this one.",
+   "on": [
+    "wp:Taxonomy_and_phylogeny/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1848 book says the female has the lines across the face as in the male, but ear-coverts and flanks greyish brown, like the upper surface.",
+   "on": [
+    "size2"
+   ],
+   "why": "left out for length; the article’s line tells male from female"
+  },
+  {
+   "say": "An 1848 book says it lives on the large plains north of the Liverpool range, is particularly abundant about Brezi and along the river Mokai, and had been found, though very sparingly, at Swan River.",
+   "on": [
+    "habitat1",
+    "food1"
+   ],
+   "why": "the line under the map names these places already; said again as a line of Range it only made the part longer"
+  },
+  {
+   "say": "An 1848 book calls it nearly allied to the “Bengali moucheté” of a plate in a book of Vieillot’s.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a likeness to another bird’s picture in another book, which the page cannot show"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Australian zebra finch”, the revision of 16 October 2026: no sentence, list, table, caption or box gives one. John Gould, The Birds of Australia, vol. 3, 1848: none in the heading and the six passages held. Wikidata, item Q55111699, as it stood on 8 September 2026: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "Which bird a sentence speaks of: the article is this bird’s, and where it writes only “the zebra finch” the page takes the sentence as this bird’s. Two things are left out because they seem to belong to the Sunda zebra finch, once the same species: the sentence on islands and 2,300 m (and with it the one on rice fields before it), and the clause of the Diet’s second sentence that speaks of a nominate subspecies. Both stand under candidates or nowhere.",
+  "The map, the book’s fill: “appears to be almost peculiar to the interior of Australia” (habitat1) fills the area “Australia (main part)”, as the Wedge-tailed Eagle’s and the Spangled Drongo’s pages do for the same writer’s words. By the guide’s letter the whole land would be taken, since the book names no far part of Australia by itself; the main part was taken because the book gives the bird the interior, and the article gives it the mainland. The hedge “appears” is about the bird living almost nowhere else, not about its living there. The line under the map says which part the book names.",
+  "The map, places not drawn: the book’s plains north of the Liverpool range, Brezi, the river Mokai and Yarrundi on the Upper Hunter (habitat1), and Swan River and Port Essington (food1). Swan River was also the name of a colony, and the book has the bird there only very sparingly; the Wedge-tailed Eagle’s and the Magpie-lark’s pages leave the same two names undrawn, and both lie inside the main part that is filled.",
+  "The map, lands of the article not filled: Puerto Rico and Portugal. Their sentence says only that the bird was introduced there; whether it lives there in numbers today it does not say. A population brought by people stands cut off from the range, the guide does not fill a land named for a cut-off population, and the generator counts “introduced” among the words that ask for this choice. So neither is filled; the line under the map says so, and a line of Range tells the fact. Had Portugal been filled, it would have been as its main part.",
+  "The map, states: the article names Victoria (its north, twice) and Queensland (one station) only in passing, in sentences about food; neither is filled apart, and both lie inside the main part. No line of the page names them.",
+  "Size: no source in hand gives the bird’s length, weight or wingspan. A note of the kind “weight” was refused by the generator, which finds the word in sentences that give no weight of the bird (how much water it drinks as a share of its body weight; the mass of chicks, without a figure); the note was taken out and the fact stands here. The game card prints a wingspan of 22 cm, which a page does not show.",
+  "The heat of January 1932: the sentence places it in “northern Southern Australia”, which may be meant for the state of South Australia; the page says “one part of Australia” and no more.",
+  "The clutch: the Breeding part gives two to eight eggs with five the commonest; the part on keeping the bird gives five as the usual number a female lays. They agree; the span is the figure.",
+  "The years of life: one sentence gives 5 to 9 years in a cage, as long as 12, and one bird of 14.5; the part on keeping says 12 or more. They agree; the ruler shows the first sentence’s 5 to 9 years, under a row name that carries “normally”, and its one bird of 14.5 years, named as exceptional. The 12 years stood on the ruler as “up to 12 years” and were doubted in the first round, since one bird lived longer; they stand under candidates.",
+  "The young: one sentence says they are socially dependent from day 36 to day 50 after they hatch, the same sentence in the part on keeping says independent. Neither is shown.",
+  "S3: one sentence names the Red List, as one of two bodies that split the two zebra finches in 2016. It states no status; it is named in status_read, and a line of Its names rests on it.",
+  "Food pictures: “seeds” under the grain and “ants” under the ant were both read before as fitting; the sentence’s own words are “grass seeds”, said in the line beside the pictures. Termites, the other insect named, have no picture.",
+  "Length: the first build had 61 statements and 1,387 words on the face. Lines were cut and shortened before the first round, and 38 facts stand under candidates."
+ ]
+}

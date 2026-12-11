@@ -1,0 +1,805 @@
+{
+ "bird": "Sayornis saya",
+ "slug": "says-phoebe",
+ "name": "Say's Phoebe",
+ "sources": {
+  "wikipedia": "Say%27s_phoebe",
+  "wikidata": "Q204055"
+ },
+ "why": [
+  "The article’s opening and the 1903 book say the same of this bird: it is the flycatcher of dry, open country without woods, in the west. That is the lead, with the book’s own words for it. The packet names no figure of the book, so the page has no picture and the lead carries a ruler of the bird against its spread wings.",
+  "The article is short (49 sentences) and the book’s entry is seven passages, so the page keeps to what they carry and is not padded. Numbers are drawn where the sources give them: length and wings, and the adult’s weight beside Wikidata’s birth weight. The map fills Mexico for the book and, for two sentences of the article, Alaska, the west of Canada and four states; the book’s words on the west of the United States are not drawn, after a second reader’s doubt."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A flycatcher of dry, open country",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Say’s Phoebe is a tyrant flycatcher of western North America. The places it likes best are dry and desolate.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book, which knows the bird as “Say’s Pewit Flycatcher”, calls it “the principal Flycatcher of unwooded regions”: the chief flycatcher where no woods grow.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The book has it in “open or rocky country, where seen singly or in pairs”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "19",
+         "unit": "cm",
+         "as": "19 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "33",
+         "unit": "cm",
+         "as": "33 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of an adult",
+        "stat": {
+         "id": "weight",
+         "fig": "21",
+         "unit": "g",
+         "as": "21 g",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Wikidata’s “birth weight”",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "The first row is Wikipedia’s figure. The second is Wikidata’s, which it marks as a birth weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its upper side is grey-brown and its tail black. Its underside is a buffy cinnamon colour.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book has it “paler on throat and breast, then changing to cinnamon-brown on the rest of under parts”, and calls the tail “perfectly black”.",
+      "on": [
+       "look2",
+       "look3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It has a chest like a barrel, a head that looks squared off, and a long tail.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sizeb",
+      "say": "A 1903 book gives its length as “about 7.50”, the same number that Wikipedia’s article gives in inches, and calls its bill “narrow and slender for a Flycatcher”.",
+      "on": [
+       "size1",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open woodland, savanna and farmland are places where it can be found, usually near water.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "To breed, it likes open, arid country best.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”, and an insect that could as well be a grasshopper for “crickets”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects and almost nothing else: bees, beetles, crickets, flies and grasshoppers are among them. It is known to have eaten berries, too.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5",
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behaviour_and_ecology/p2/s5",
+        "from": "three to seven, but usually four or five"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "eggs 3–6, usually 4–5",
+         "to": "eggs 3–6, usually 4–5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female makes the nest. It is a cup of moss, grass and plant fibres, with a lining of hair and other fine stuff.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3",
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book’s list: “mud, straw, moss, feathers, etc.”",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Abandoned mine shafts, wells, canyon walls and the underside of bridges are places where it attaches its nest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "By nature it nests on rocks, says a 1903 book, “but soon adapts itself to buildings”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and mostly unmarked; some have red spots. They measure roughly 20 mm.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5",
+       "wp:Behaviour_and_ecology/p2/s6",
+       "wp:Behaviour_and_ecology/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "It has been found breeding at any time from late March to late August.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It darts out from a perch and catches insects in mid-air. It also pounces on insects that are on the ground.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It also hovers the way an American kestrel does. Perched, it dips its tail.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its song is described as starting out very loud in pitch, then settling little by little into a steadier one. That first peak sets it apart from the other Sayornis birds.",
+      "on": [
+       "wp:Communication/p1/s2",
+       "wp:Communication/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A 1903 book heard “a melancholy note of one syllable, or a tremulous twitter”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The singing is done by almost all males, and by a select few females as well.",
+      "on": [
+       "wp:Communication/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "voice1",
+       "from": "S. in Lower California and Mexico",
+       "to": "S. in Lower California and Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd4",
+       "word": "voice1",
+       "from": "Western U. S.",
+       "to": "Western U. S."
+      },
+      "why": "a part of a land, told by a direction; the whole land is not filled for it, because the book sets one state of that land apart: in Massachusetts the bird is only accidental"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "British Provinces",
+       "to": "British Provinces"
+      },
+      "why": "the words name no single land: they speak of provinces called British, and do not say which"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "N. to Arctic regions in Alaska",
+       "to": "E. to Kansas, Iowa, Wisconsin, etc."
+      },
+      "why": "limits (“N. to”, “E. to”): the book says how far north and how far east the bird goes"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice1",
+       "from": "accidental in Massachusetts",
+       "to": "accidental in Massachusetts"
+      },
+      "why": "the book says it is there only by accident, not that it lives there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Colorado and California are each filled whole, though the sentence names the west of the one and the south of the other. Of Canada only the set’s area “Western Canada” is filled, for the sentence’s words on its west and its south centre. Mexico is filled whole for the book’s “S. in Lower California and Mexico”. The book’s “Western U. S.” is listed in “About this map” as not drawn.",
+    "on": [
+     "voice1",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "CA-region-western-canada",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "western and south central Canada"
+     }
+    },
+    {
+     "area": "US-ND",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "North Dakota"
+     }
+    },
+    {
+     "area": "US-NM",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "New Mexico"
+     }
+    },
+    {
+     "area": "US-CO",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "western Colorado"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Mexico is filled from a book of 1903; every other fill is for a sentence of Wikipedia’s. Of the United States only Alaska and four states that a sentence names are filled: the rest of its west, which the book’s “Western U. S.” and the lines below take in, is not drawn. Texas is not filled: the lines below name only its western panhandle, for the whole year, and its south, for the winter. Of Canada only the west is filled. New England, Massachusetts and Nova Scotia, where the bird is only reported or accidental, are not filled; neither is the north of Central America, where its winter range ends.",
+    "of": [
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "nd4",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "All year round it is found in a stretch of country that runs from the west of Colorado south-west as far as southern California, east as far as Texas’s western panhandle, and south through the west of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It breeds over a very wide area: all through the west of North America, north to Arctic Alaska and south to central Mexico. In Canada that takes in the west and the south centre.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In winter it is found across Mexico, as far as the north of Central America, and from the desert south-west to southern Texas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "While migrating it can be met thousands of miles outside its range. Reports from New England and from Nova Scotia in Canada come regularly, in fall.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book has it “accidental in Massachusetts”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it a common bird across the west of North America. A 1903 book found it “common” too, in open or rocky country.",
+      "on": [
+       "wp:lead/p1/s2",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1903 book says of it: “no other bird of our country resembles this one”.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Wikipedia’s article likens it to the eastern phoebe, and says its wings seem pale when it flies, like a female mountain bluebird.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "This insect-eater has been seen to eat small fish as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5",
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Often it sings in the air, hovering above an open field.",
+      "on": [
+       "wp:Communication/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is named after Thomas Say, a naturalist from America. The word saya in its scientific name was chosen to honour him.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Charles Lucien Bonaparte, a naturalist from France, described it formally in 1825 and named it Muscicapa saya. The specimen he described it from had been collected near Pueblo, in Colorado.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1903 book’s heading has a second English name as well: “Sayan Phœbe”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A young bird looks like a grown one, apart from wingbars of buffy orange to whitish and a yellow gape.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "“wingbars” and “gape” are hard words for a child of ten, and the page cannot explain them from its sources"
+  },
+  {
+   "say": "Near the vent the underside is more orange.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "“vent” is a word the page cannot explain from its sources; the line on its colours stops at the cinnamon underside"
+  },
+  {
+   "say": "On a resting bird the long wing feathers end just beyond the rump.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a mark for someone with the bird close before him, not for a child"
+  },
+  {
+   "say": "People dispute whether honey bees really suit its diet.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the sentence does not say who disputes it or why; cut for length"
+  },
+  {
+   "say": "The young in the nest are fed more soft food than adults eat.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "It likes to feed low over water, too, just above the surface.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ],
+   "why": "cut for length when the map took more places"
+  },
+  {
+   "say": "Its breeding places lie at many heights: anything between 300 and 1,800 metres is included.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "it stood as a figure; the map’s places took the few words of Wikipedia’s that a page may show, and as a line it was cut for length"
+  },
+  {
+   "say": "It generally sings to answer other birds, to show itself while it patrols its territory, and early in the mating season.",
+   "on": [
+    "wp:Communication/p1/s4"
+   ],
+   "why": "cut for length; the lines on the song keep to how it sounds and who sings"
+  },
+  {
+   "say": "Displays that are like songs are said to be its main way of communicating, as with the other Sayornis species.",
+   "on": [
+    "wp:Communication/p1/s1"
+   ],
+   "why": "says little that a child can use"
+  },
+  {
+   "say": "It tends to arrive early in the western U.S. on migration.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the sentence gives no time of year that would make “early” mean something"
+  },
+  {
+   "say": "The Midwest, North Dakota and New Mexico are named along its breeding range.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the second half of that sentence is hard to follow; the line of the Range takes from it Canada alone, and the sum of the breeding grounds from the part on breeding"
+  },
+  {
+   "say": "Scientists count two subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the list of them is not among the article’s sentences; a bare count says little"
+  },
+  {
+   "say": "Its genus today is Sayornis; Bonaparte set that up in 1854.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "cut for length; Its names keeps the man it is named for, its first description and the book’s old names"
+  },
+  {
+   "say": "A 1903 book speaks of it “displaying the usual activity of its tribe”.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the book’s words say nothing of this bird alone"
+  },
+  {
+   "say": "A 1903 book puts it “in weedy, brushy places”.",
+   "on": [
+    "voice1"
+   ],
+   "why": "cut for length; the lead already quotes the book on the open or rocky country"
+  },
+  {
+   "say": "In a 1903 book the heading of its account notes: “To Thos. Say.”",
+   "on": [
+    "H:s"
+   ],
+   "why": "cut for length; the first line of Its names says for whom it is named"
+  },
+  {
+   "say": "A 1903 book gives more measures: “extent 11.00; wing 3.75–4.35; tail 3.25–3.50”, a tarsus of 0.80 and a middle toe and claw of 0.67.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit, and a child has no use for a tarsus; the length and the bill are shown"
+  },
+  {
+   "say": "A 1903 book gives the eggs as “0.80 × 0.60”.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage names no unit; the article’s rough 20 mm stands in the line on the eggs, and its figure in inches (0.8) agrees with the book’s first number"
+  },
+  {
+   "say": "Wikidata has an adult weight of 21.2 gram.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it agrees with Wikipedia’s 21 g, which stands on the ruler"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Say's phoebe”, the revision of 30 May 2026: no sentence speaks of either. Wikidata, item Q204055, as it stood on 14 November 2026: the status alone. Coues, 1903, vol. 1, p. 522: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture file was opened.",
+  "The old name: the 1903 book’s heading calls the bird “Say’s Pewit Flycatcher” and “Sayan Phœbe”. The first is said once in the lead, where the page first quotes the book; the second stands under Its names.",
+  "The wingspan: Wikipedia has 33 cm (13 in), and the game card prints 33 too; the 1903 book gives “extent 11.00”, with no unit named in the passage. If the book measures in inches, as its length (7.50, against the article’s 7.5 in) suggests, its spread is about 28 cm, less than the article’s. Wikipedia’s figure stands on the ruler; the book’s extent is among the candidates and is not shown.",
+  "The book’s measures: the passage names no unit. The page shows the length in the book’s own figure and says only that the article gives the same number in inches.",
+  "The weight: Wikipedia has 21 g; Wikidata has 21.2 g for an adult (not shown: it agrees) and 2.3 g marked as a birth weight, which stands on the ruler under Wikidata’s own word. Neither source says at what age that weight was taken.",
+  "The clutch: Wikipedia has three to seven, usually four or five; the 1903 book 3–6, usually 4–5. Both are shown, each in its source’s own words. Wikidata’s “litter size” is 4.5, a number with a fraction: by its look a mean, and not shown.",
+  "The egg: the article’s sentence gives one rough measure (20 mm) and does not say whether it is the length; the line says only that the eggs measure roughly that. The hedge stands too far before the metric figure for a figure of the page, so it is said in a line. The book’s “0.80 × 0.60” has no unit in the passage and is not shown.",
+  "The look: the 1903 book says that no other bird of the country resembles this one; the article likens it to the eastern phoebe and compares its wings in flight with a female mountain bluebird’s. Both stand in one fun fact, each as its source’s.",
+  "Who sings: the article’s sentence can be read two ways (that nearly every male sings, or that nearly all the singing is by males). The line keeps close to the sentence’s own terms so as to say no more than it does.",
+  "The breeding range: one sentence of the article runs it through the Midwest, with North Dakota and New Mexico named, in a way that is hard to follow. The page uses that sentence for Alaska and Canada only, and takes the sum of the breeding grounds from the part on breeding.",
+  "Central America: the article ends the winter range in the north of Central America and names no land there; the game card counts Central America among the bird’s continents.",
+  "The map, first form (round 601): the main part of the United States was filled as “Lives” for the book’s “Western U. S.”, by the row for these very words in the rulings of 7 Dec 2026 (drawn as: the United States; the main part, since the book names Alaska apart and the whole land of the set holds Hawaii). The second reader doubted it: the area holds Massachusetts, which the same passage sets apart as a place where the bird is accidental, and the reader of a book’s place is not given the row. The doubt is not argued with: the fill was taken out, the book’s words stand under “Named in the book, not drawn”, and a request is written.",
+  "The map as drawn: Mexico from the book (“Lives”, for “S. in Lower California and Mexico”: the book says the bird is in both, and Lower California lies inside Mexico). From two sentences of the article: Alaska (“Breeds”, clause “end”: the breeding range starts there, and it joins the west of Canada); the set’s region “Western Canada” (British Columbia, Alberta, Saskatchewan and Manitoba; “Breeds”, clause “named”, for the sentence’s words on the west and the south centre of Canada: a part that the set has is filled as that part); North Dakota (“Breeds”, clause “named”) and New Mexico (“Breeds”, clause “end”: it joins Colorado); Colorado and California (“All year”, clause “part”: the west of the one, the south of the other).",
+  "The map, Texas: one sentence has the bird all year as far east as a small part of Texas, its western panhandle, and another has it in winter as far as the south of Texas. Texas was filled as “Lives” (clause “part”) in round 602; the second reader doubted it (the sentence names Texas only as the eastern limit, and only a small part of it), and the fill was taken out. By the answer of 7 Dec 2026 a small part may be left unfilled, with the line under the map saying which: the line says so.",
+  "The map, parts and not the whole land: the article names states of the United States, which the set has, so by the rule of 6 Dec 2026 the land is filled in those parts and not whole, also though another sentence speaks of the west of the United States as a whole (as on the Western Tanager’s page). So the middle of the bird’s range shows a gap: Arizona, Nevada, Utah and the states north of them are named by no sentence and are plain. The line under the map says that the rest of the west is not drawn (ruling B of 7 Dec 2026: a map that shows less than the page’s words stays, with its line).",
+  "The map, not filled from sentences: the Midwest (the set has a region of that name, which reaches east to Ohio; the sentence names it in a list that is hard to follow, and twelve states marked as breeding land would say much more than it does: a writer’s choice, put as a question in the hand-back); Mexico for the winter or for the whole year (the book’s “Lives” stands); the north of Central America (a part the set does not have, and the end of the winter range: by the answer of 7 Dec 2026 a small part may be left unfilled, and seven lands filled for their north would say much more than the sentence does); New England and Nova Scotia (reports of birds far out of range: a hedge).",
+  "The map, not drawn for the book: “Western U. S.” (above); “British Provinces” (the book’s name for the lands north of the United States; it names no single land of the set, the Red-shouldered Hawk’s page leaves the same words undrawn, and a first reason, that no area has that name, was doubted because the reader cannot see the set); Alaska (“N. to”) and Kansas, Iowa and Wisconsin (“E. to”), which are limits; Massachusetts (accidental).",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. No sentence of the article speaks of a status, of a threat or of the bird’s numbers; the note in the sources says so, and Conservation holds only what the article and the book say of how common the bird is.",
+  "Food pictures: flies, crickets and beetles, each a pair that a reader of pictures has held before (the fly fits; the cricket and the scarab beetle are stand-ins, named under the pictures). Grasshoppers and bees have no picture of their own in the build and stand in the line. Berries, which the article gives only as something the bird has been known to eat, are said in a line and have no picture, so that the pictures show the main food alone.",
+  "Not used from Wikidata: the range map image (a file, with no source of its own).",
+  "Length: 58 statements; the words on the face (about 1,090) are above the guide’s 500 to 800, with the legend of seven places, the two lines of the map and the fixed lines of two rulers counted in. Nineteen facts were weighed and stand under candidates."
+ ]
+}

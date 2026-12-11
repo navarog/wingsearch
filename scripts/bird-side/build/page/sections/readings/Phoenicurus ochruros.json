@@ -1,0 +1,1198 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its first home was stony ground in the mountains, cliffs above all. Since about 1900 it has spread into towns and cities as well.",
+   "key_sha256": "34713aaa01b237d3b3338de88ea60168cdac86e13d35f9e19d06745b5f6a49a4",
+   "note": "The source says 'originally inhabited stony […]'. The line keeps the 'about' hedge, and 'towns and cities' is a plain word for 'urban habitats'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it favours there is bare ground and buildings that are like cliffs. Large industrial sites offer both.",
+   "key_sha256": "65d3b197333422ca7e19d1cd946e4349c1db83cebe824fc220d747ac06b3a8e9",
+   "note": "The source says 'large industrial complexes […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the Second World War and afterwards it also lived in places that had been bombed.",
+   "key_sha256": "0c16af6c58af8d5a9f2afdabc51afadaf586794675d6de66327d4e0f50f528db",
+   "note": "The source says it 'has expanded to […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Great Britain’s few breeding birds nest in industrial places like these.",
+   "key_sha256": "9acd3f09e4a6a7c27098bb74331b507261a13cca40223ab85c47b98e6e3ee9ff",
+   "note": "The source says 'in Great Britain […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1873 book reports it from towns too: in Belgium it lived in the large towns on the banks of two rivers, and it sang from the top of a church or a chimney.",
+   "key_sha256": "c7c160b20e27eda5ca95a6588e93f834a9b2dfcd2dc4b819f6fd0623d8f0ffac",
+   "note": "The Belgium part stands in the 1873 Gould passage, which cites Sélys-Longchamps: 'inhabits the large towns on the banks of the Meuse and Ourthe'. But the fragment 'on the summit of a church, upon a chimney... pours out day and night its monotonous chant' shows no subject and no place, so the grounds do not show that it speaks of this bird singing in those Belgian towns.",
+   "rests_on": [
+    "range13",
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13–14.5 cm",
+   "key_sha256": "b38fcf0d5a9a8188e4b2c7ab97884a45e13dc0c55920770168b295e52303bd0a",
+   "note": "The source says '13–14.5 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 12–20 g",
+   "key_sha256": "f1f345d0061ef3f773366e81667574c9cea3a85b4557e064e42a440d2dbdc6f9",
+   "note": "The source says '12–20 g […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has a black breast and upperparts of dark grey to black. Orange-red colours his tail and lower rump, but the tail’s two middle feathers are a dark red-brown.",
+   "key_sha256": "db7165d95550483ba610eaedd8cac6b5d07e222660c7961540313e9e8b210f7a",
+   "note": "The source says 'adult male is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the western subspecies the female is grey, in the eastern ones grey-brown. Her tail and lower rump are orange-red.",
+   "key_sha256": "03d7d2cad9934061f0dc26d4884c577eaf0b04ba3412115004e7d86357158b31",
+   "note": "The source says 'grey (western subspecies […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1873 book says it is fonder of stony and rocky places than the Redstart is, and keeps less to the trees.",
+   "key_sha256": "6f91d91dc894c3ed26f14c548f63eb9037fca72af760eb94ab998c88e53c842d",
+   "note": "'Less arboreal than those of that bird' is said against the Redstart. But 'evinces a greater partiality for stony and rocky places' names no bird it is compared with in the quoted words, so 'than the Redstart' is not plainly carried.",
+   "rests_on": [
+    "nest1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain in winter it is fairly common along the Welsh coast and the coasts of England’s west and south. A few are found inland too.",
+   "key_sha256": "ad0c247f92a13ee49edfc84638e57085b12b1ba7b9dc3ab8666c7a2d333a805a",
+   "note": "Grounds: 'fairly common ... in winter on […].' The 'fairly common' carries over from the passage clause to the winter clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will snatch an insect out of the air as it flies past.",
+   "key_sha256": "ca69cfefbdd0b877f8078d43b6fb4770ed3ef9749fe702e09b6bd5788c248adb",
+   "note": "Grounds: 'It will catch […].' The line says only this, in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Migrants often hunt on the coast, in the wrack the tide leaves behind, where they look for tiny crustaceans or flies.",
+   "key_sha256": "73800989147cd5e78b79e41d7108d6e0264b3e2a1552cd4ec424e46d897e971d",
+   "note": "Grounds: 'migrants often hunt […].' The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it feeds on insects and on nothing else.",
+   "key_sha256": "abb2284ad7f78a55f4e99e89ae8892b51dbd653681396ddf2952ada4be1c4f5d",
+   "note": "Gould, The Birds of Great Britain, 1873: 'the Black Redstart ... feeds exclusively on insects.' The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "9f7e71207c5bb4073a4589d481bb7de990bb2f5b6e1d42aeb09bd0c974144997",
+   "note": "Grounds: 'The clutch consists […].' The number, span and name match.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 13–17 days",
+   "key_sha256": "23a0342968b3827363f8a164c2c93257b7ec10163bfac2173584d8505947c98c",
+   "note": "Grounds: 'the eggs are […].' The figure and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days till the young fledge: 12–19 days",
+   "key_sha256": "3e56003f34bc8cca4f164a7ac543bee9a6b2527f59e14bfbab652aca52021ac5",
+   "note": "Grounds: 'fledge after 12 […].' The figure and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, a loose cup of stems and grass with a lining of feathers, wool and hair. Its usual place is a hole or crack in a wall or a rock, or a ledge on a building.",
+   "key_sha256": "d239b5db2991334137a0127d0ed0bbe30bb587ecf136ef6ee71af3cc66250bb3",
+   "note": "Grounds: 'built by the female', 'typically placed in […]', and 'loose cup of […]'. 'Usual' keeps the hedge 'typically'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1873 book had seen it nesting in the outhouse of a German garden.",
+   "key_sha256": "33a87b179aace72c9f4f887d2c62a33fe1b6c97405bf69cd6fd8452d5b37478d",
+   "note": "Gould, 1873: 'I have seen it nesting in the outhouse of a German garden.' The source kind and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white as a rule, though pale blue ones occur too. A new egg is laid each day.",
+   "key_sha256": "3dcf47112830e8c4b90003d6fd214a8cde3b946f8a3b2cea54e281ab1395d413",
+   "note": "Grounds: 'usually white but […]' and 'The eggs are […].' The hedge 'usually' is kept as 'as a rule'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often flicks its tail. It also ducks its head and body quickly, much as a robin does.",
+   "key_sha256": "4741eb602e99bd5da40b1877f81415cf8bc7d806f1de9bbd73f461799c799fd9",
+   "note": "The ground says \"its tail is […]\" and \"quick ducks of […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male sings a rattling song. His call is a “tick”.",
+   "key_sha256": "53847d78e42d523c1f92d4c6c910595e73a7258ec6e51aeb3954e9d7e0600693",
+   "note": "The ground says \"The male has […]\". Both the song and the call are the male's.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls the song a monotonous chant, poured out by day and by night.",
+   "key_sha256": "c510b9466b76c84e975fd204e107d47b7004e75babab119ef90c939f30cefc6c",
+   "note": "Gould, The Birds of Great Britain, 1873: \"pours out day and night its monotonous chant\". The kind of source and the year match.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black redstart usually has just one mate.",
+   "key_sha256": "2f960f4e9bc9123bb1445b97555a6c9f8039b26353fb91864c6f429098d20377",
+   "note": "The ground says \"usually monogamous\", and the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: each pair picks a hill or a building for itself and drives all other black redstarts away from it.",
+   "key_sha256": "a1e174db138816480476cdb6a5dbd0f5d11668b844af2a06712b65e8f196ae5e",
+   "note": "Gould 1873: \"each couple selecting a hill or an edifice, whence they drive away all others of their species\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Northern Africa are filled whole, though the 1873 book speaks of Europe’s temperate and southern parts and of the greater portion of North Africa; France’s main part and Germany whole, for the north of the one and the south of the other. Ireland is a winter land here, though the book finds the bird there only occasionally. The sea, the rivers and the counties it names are listed under “About this map”.",
+   "key_sha256": "28520e28a2c8b7c77cbcb9a984777ad8dcccd17b5675288a90d3f4f011282e6f",
+   "note": "The legend fills Europe and Northern Africa as Lives, France (main part) and Germany as Breeds, and Ireland as Winters, matching \"temperate and southern parts of Europe\", \"greater portion of North Africa\", \"north of France, and the whole of southern Germany\" and \"occasionally found in many parts of Ireland\". The Mediterranean, Irish Channel, the counties and the Meuse and Ourthe stand under \"Named in the book, not drawn\"; the grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "range12",
+    "habits1",
+    "range3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds widely across the south and middle of Europe and Asia, and in Africa’s north-west. The range runs from Ireland and Great Britain, where it is only local, southwards as far as Morocco and eastwards as far as central China.",
+   "key_sha256": "0cb690e3ff75bec6fd61fd979075895cba6f25ae965508ae1f0a8fd577fa0981",
+   "note": "The ground says \"widespread breeder in […]\". The line's \"only local\" is a fair reading of \"(where local)\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the climate is milder it stays all year. Birds of the north-east migrate: they winter in the south and west of Europe and Asia, and in North Africa.",
+   "key_sha256": "bf341c092fa029bb31e6f52b2cd0cb82d282f508d173d481f7098eec6c3787b9",
+   "note": "The ground says \"resident in the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Britain sees it mostly on passage and in winter. Migrants arrive in October or November; some move on and some stay for the winter, and in March or April they go back east.",
+   "key_sha256": "c3a33096b60d8244267974b5180e116390eb7f0c9b48fe764c06eac8049d9ed7",
+   "note": "The grounds say \"most common as […]\", and that migrants \"arrive in Britain […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only this many pairs breed in Britain: 20–50 pairs",
+   "key_sha256": "43bbd6bd3fddc43f944f9a33ac17f6cc58e5d6f0f8b4cc1be7771b2d70d78bf7",
+   "note": "The ground says \"with only 20 […]\" in Britain. The number, span and \"only\" match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1873 book had never heard of one sure case of it breeding in the British Islands.",
+   "key_sha256": "deaa7528681aa28051339039833b7e2f227d465cac4f327f9d4142a2cad5e31d",
+   "note": "Gould's 1873 'The Birds of Great Britain' says 'I have never heard of an authentic instance of its so doing', meaning breeding in the British Islands.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on Britain’s birds calls it an exception to the rule: its relative the Common Redstart comes in spring to spend the summer, but the Black Redstart arrives in autumn and leaves when winter is over.",
+   "key_sha256": "dd0114dd36f9679317b730d20dec3009a17e9dd13baa0e92e0c02eca264b9b09",
+   "note": "The book says 'there are exceptions to all rules… the Common Redstart, comes to us in spring for the purpose of spending the summer, the Black Redstart arrives in autumn, and takes its departure when the winter is over.' The book's title supports 'on Britain's birds'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is not a very close relative of the common redstart. Even so, the two can have young together, and these seem to be healthy and able to breed.",
+   "key_sha256": "129fd329a0c14cb8dd9ee4500854756b9cda51bc2647a4c48b1fe49e62aa7597",
+   "note": "'Not very closely related' is carried. But 'apparently fertile and […]' says the young are able to survive; 'healthy' claims somewhat more than 'viable'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Tibetan Plateau it has been studied at a site 4,300 m up. There, eggs were laid between early May and early July.",
+   "key_sha256": "a82634d8659931b9d5e71d1d0f92b99e8580a847e0f1f3f57f562e6d4f1642e7",
+   "note": "The ground says 'At a study […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is made of two Ancient Greek words, and each of them points at the tail’s colour.",
+   "key_sha256": "408d71833064491252c6c5d0b94fd81023a1154f7340b803da1ec3f311eb40e2",
+   "note": "The ground says 'Both parts of […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Phoenicurus means “red-tailed”. Ochruros joins a word for “pale yellow” to the same ending.",
+   "key_sha256": "2947af04040bbbcd1756ac21523697ee0d0bb1facfaeb632e02c450639488a12",
+   "note": "The ground gives phoinix 'red' + -ouros 'tailed', and okhros 'pale yellow' + -ouros; the line restates this.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Samuel Gottlieb Gmelin, a naturalist from Germany, described it first, in 1774, and called it Mottacilla ochruros.",
+   "key_sha256": "6d2f698174b6d1d671437c3d262cb901e63f4fdd6a7da4156f0a725357aafaf9",
+   "note": "The ground says 'first formal description… by the German […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Older English names that are no longer used: Tithys redstart, black redtail and blackstart. Today another species is known as the blackstart.",
+   "key_sha256": "49df2c4d3f75f472058b7e4c9213a544384835a185ad0364771f6493dc53cd9e",
+   "note": "The ground says 'Obsolete common names […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it Ruticilla tithys and, in English, the Black Redstart.",
+   "key_sha256": "2f2d1902cd9c74bd7bce094d592bcc26edd57d44a0aae99c183fc9e5119b3b3f",
+   "note": "The 1873 book's heading reads 'RUTICILLA TITHYS. Black Redstart.'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five to seven subspecies are recognised, depending on the authority. The main difference between them is the colour of the grown males’ underparts; some differ in their calls too.",
+   "key_sha256": "a2d55363fcfd381d74e50264d4706d0b6e24998c302a31be64361057491fa93b",
+   "note": "The ground says subspecies 'differ mainly in […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Black redstart”, the revision of 13 November 2026: no sentence names a threat or says how its numbers change; one gives the pairs that breed in Britain. Wikidata, item Q26755, as it stood on 7 December 2026: the status alone. Gould, 1873, vol. 2, the passages proved for this page: nothing on either.",
+   "key_sha256": "04f422500db1132eec2bd96d049237eea0c7f2cfc9f339a641985046b3c77fad",
+   "note": "The article names no threat and no trend in numbers. 'Since about 1900 […]' is about habitat, not numbers, and 'only 20–50 […]' is the British count. Wikidata gives only the status, and Gould's passages say nothing of either."
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1873 book’s word, and a shrimp for “tiny crustaceans”. “Flies” and “tiny crustaceans” are Wikipedia’s words.",
+   "key_sha256": "8da7e875f22cd68c7a1a084bfd88584eca562f634e7575b5f14c091c9a290982",
+   "note": "'Feeds exclusively on insects' is Gould's 1873 word, and 'flies or tiny crustaceans' is Wikipedia's. The pictures are delapouite/flying-beetle (read as a scarab beetle) and delapouite/shrimp, though the shrimp picture was not read.",
+   "rests_on": [
+    "food1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs, starting once the last one is laid. Both parents feed the young and look after them.",
+   "key_sha256": "f58b5523de9bbe54f0edd01a8c75d541551ec75ef96c2c3a335fc396ee7df190",
+   "note": "'Beginning after the […]' and 'cared for and […]' carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “cross the Mediterranean in autumn”, and the map does not draw it: a sea that the book has most of the birds cross in autumn; a direction of travel, not a land.",
+   "key_sha256": "42fd6f2e0dcc385abb03bc7940690b18407345c873db92e9035d13a7ded40775",
+   "note": "'It would cross the Mediterranean in autumn, and the greater number do really proceed in that direction' carries 'most of the birds cross in autumn'. It is a sea, not a land.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Sussex, Devonshire, and Cornwall”, and the map does not draw it: counties of England; no area of the map’s set has these names.",
+   "key_sha256": "7f4e4d86f0d8eda523cd6a09544069f57e0881db3ab212a43941123c1274e8a1",
+   "note": "The book says only 'the southern and western counties, particularly those of Sussex, Devonshire, and Cornwall'. It does not name England, so 'counties of England' adds a land the grounds do not name.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “crosses the Irish Channel”, and the map does not draw it: a stretch of sea, not a land; the land beyond it, Ireland, is drawn.",
+   "key_sha256": "889997d42913cb10550e628a206742fd7a058afaf6b2809b59d1775a8b2ff4d4",
+   "note": "'Crosses the Irish Channel' names a sea. 'Occasionally found in many parts of Ireland at the same season' names the land, and the map lists Ireland under Winters.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the banks of the Meuse and Ourthe”, and the map does not draw it: two rivers; the land the book names with them, Belgium, is drawn.",
+   "key_sha256": "484ba3f1cdedb9a24648bdfc2732101903d92b1d9529d21d53be896c5495f909",
+   "note": "'The banks of the Meuse and Ourthe' names two rivers. 'Arrives in Belgium' names the land, and the map lists Belgium under Breeds.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1873; sentences of Wikipedia’s add Morocco as a breeding land, and England and Wales as winter lands. Europe is painted whole, to its far north, though the lines below speak of its south, middle and west. Of Britain only England and Wales are marked for the winter; its few breeding pairs are not marked. Asia is not drawn: central China is named only as the range’s eastern end, far from every fill. The Tibetan Plateau of the last fun fact is no area of the map.",
+   "key_sha256": "2e62c6232c011002db36faa232269d41f5d36adfb681799331f754d250789d33",
+   "note": "The Morocco, England, Wales and Britain parts match the grounds. But 'central China is named only as the range's eastern end' reads as if Asia were named nowhere else. Wikipedia also says it breeds 'in south and […] winters 'in southern and […]', so the reason given for leaving Asia undrawn misleads.",
+   "rests_on": [
+    "range12",
+    "range12",
+    "habits1",
+    "range3",
+    "wp:Breeding/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “the temperate and southern parts of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "932daf4ea2833b3ee6e63c6238c2953ef062640644e652a6acf31ee26ebccf86",
+   "note": "'Independently of the temperate and southern parts of Europe, this species ranges over...' says the bird is found in Europe. The book means only its temperate and southern part, which the rule allows.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “the greater portion of North Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2503561e1a292507f44df4e96333a2a60ab7aeba012380b2f52385e82192a684",
+   "note": "'This species ranges over the greater portion of North Africa' says it is found there. The book means only part of the area, which the rule allows.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belgium” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in Belgium, the north of France, and the whole of southern Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8854493c91f431925d5853f7520b90a836eff313078fb3093ce034a949ae3312",
+   "note": "The book says \"the bird breeds in Belgium\", which names the whole area and carries \"Breeds\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in Belgium, the north of France, and the whole of southern Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "21ac5a853241240ca818f4906ac265276c675252f6a06663f3065825187eb926",
+   "note": "The book says it \"breeds in … the north of France\". This names France and says it nests there, though only in the north, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in Belgium, the north of France, and the whole of southern Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "31a1f7321bd45a74e6fddeb31c9741c38852e458fbc443b36d150d40ca7c90d3",
+   "note": "The book says it \"breeds in … the whole of southern Germany\". This names Germany as a breeding place, though only its south, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “occasionally found in many parts of Ireland”. The legend’s word rests on: “arrives in autumn, and takes its departure when the winter is over.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8abbe38da1f614b9d6984175a4d97942e963c258c095a3f1447cdb5f4d3fde65",
+   "note": "The book's \"occasionally found in many parts of Ireland at the same season\" is hedged and close to a straggler, which the rule does not fill. The grounds do not show which season is meant, and \"arrives in autumn … when the winter is over\" is said of Britain (\"comes to us\"), not of Ireland.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Morocco”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7aa1ac8d196c4e4011b4c70c0513e03bbb20a46002641b089e0c2bc84d444a9b",
+   "note": "\"in Morocco, it […]\" gives the breeding season in Morocco, so it says the bird breeds there.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” is filled and listed under “Winters”, for these words of Wikipedia’s: “England”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2cb186cebbf58071ab477b0425efd2bfd69252b9845c6fdfbcc6022dedc5c372",
+   "note": "\"in winter on […] … western and southern England\" names parts of England where it winters, and the rule lets a part fill the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” is filled and listed under “Winters”, for these words of Wikipedia’s: “Wales”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "48655a3393916fbaf0417728c06c08627a984b38ab9aff81c8fd672c4643c7ff",
+   "note": "\"in winter on […]\" names the Welsh coasts as a winter place, and the rule lets a part fill the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mountain bird in town",
+   "key_sha256": "eadc9d2b6729dc32a13e441dac8795d7b85fb7a403e94b029421ef91dca60741",
+   "note": "The article says it \"originally inhabited stony […]\", and the 1873 book has it in large towns. The title claims no more than this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range13",
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "610e7591050ecb9843575663cefd3b7d755de063f07fbb5634f91ab62f79ed60",
+   "note": "Wikidata gives \"wingspan: 25 centimetre\", and \"Wings spread\" is a plain name for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "5802b8a4b1ad558a43dcb2ea69b3d5349b5f3fef2798f678e24c945120d6ebea",
+   "note": "The 25 cm figure comes from Wikidata's item Q26755 (\"wingspan: 25 centimetre\"), so the line names its source rightly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "16d768691d0824d00c1adc3da700cd82715889b7c1081a8dbf63e7e3b0754574",
+   "note": "The sentence says \"13–14.5 cm […]\", so the row name \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "7de15f3885c201587e594a071a1a803a7093e4fe44b2486b6b6ba869a808a9a1",
+   "note": "Wikidata gives \"wingspan: 25 centimetre\", and \"Its wings, spread\" is a plain way of saying wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "eb3e5b36372a3186a6b64031de5ecda7afe4bad1a7de63e303151ef11ba1b3b9",
+   "note": "Under the title stand the length, the wingspan, the weight (\"12–20 g … in weight\") and the plumage of the male and female, which are all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "db00a074b3a38f2ce10f82b1d6ffa92daa51c7319d344bc83ea16b664e1500ac",
+   "note": "The ground is John Gould, The Birds of Great Britain, vol. 2, 1873: a book of 1873, and the quoted words \"from four to six in number\" are its own.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "69e88fdaee28df023929eac50d4150870a17805aa18d82f8f181fbd1c78f4df0",
+   "note": "Under the title stand tail flicking and ducking, the \"rattling song and […]\", the chant, being \"usually monogamous\" and pairs driving others away. These are behaviour and voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s4",
+    "habits3",
+    "wp:Breeding/p1/s1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1873 book reports it from towns too: in Belgium it lived in the large towns on the banks of two rivers.",
+   "key_sha256": "c83d3aeeb15f660deb5d0aaa5fd3bbbdbbf7a71d77ebb130de6e1a7553753ba8",
+   "note": "Gould's 1873 book cites Sélys-Longchamps: it \"inhabits the large towns on the banks of the Meuse and Ourthe\" in Belgium. The book reporting a cited source is still the book reporting.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1873 book says it has a greater liking for stony and rocky places, and keeps less to the trees than the Redstart does.",
+   "key_sha256": "cbec5e3b8a5ed64ea39d5f6f02debf3af5033a98e2769e74542ab8e035114fdb",
+   "note": "The book says it \"evinces a greater partiality for stony and rocky places\" and that its habits \"are less arboreal than those of that bird\", the Redstart.",
+   "rests_on": [
+    "nest1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1873 book calls the song a monotonous chant, poured out by day and by night from the top of a church, a chimney or a rock.",
+   "key_sha256": "abbdc28c77bc767ebbe45e3f7c920291d6c9ae7fdbf4df4982d93a6e9a80cbc6",
+   "note": "The book's words are \"on the summit of a church, upon a chimney, or top of a rock, pours out day and night its monotonous chant\"; the line follows them closely.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe and Northern Africa are filled whole, though the 1873 book speaks of Europe’s temperate and southern parts and of the greater portion of North Africa; France’s main part and Germany whole, for the north of the one and the south of the other. Ireland is marked for a sentence of Wikipedia’s; the book finds the bird there only occasionally. The sea, the rivers and the counties it names are listed under “About this map”.",
+   "key_sha256": "719306182718e4d37afd80c806a1923461065c4c51d7a9f77d5b6ed31f5aa8d2",
+   "note": "The line matches what stands under it. The legend fills Europe and Northern Africa from \"the temperate and southern parts of Europe\" and \"the greater portion of North Africa\", and fills France (main part) and Germany from \"the north of France\" and \"the whole of southern Germany\". Ireland stands for \"winter on the […]\", the book has it \"occasionally found\" there, and the Mediterranean, the Irish Channel, the rivers and the counties are listed as not drawn.",
+   "rests_on": [
+    "range12",
+    "habits1",
+    "range3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Some also spend the winter on Ireland’s south and east coasts.",
+   "key_sha256": "5fa22b9ac5afd925537a08c511aa51e14e18250a086fe7ec0528a0acc87c4fb2",
+   "note": "The ground says \"They also winter […]\"; the line's \"some\" only narrows that claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is not a very close relative of the common redstart. Even so, the two can have young together, and these young seem able to live and to breed.",
+   "key_sha256": "9f4edf46544ec84ae927c80b2aad674ff14c2b96e5696fc44c55a73bc8461ad5",
+   "note": "The grounds say it is \"not […]\" and that the two \"can produce apparently […]\"; \"seem able to live and to breed\" keeps the hedge of \"apparently\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Sussex, Devonshire, and Cornwall”, and the map does not draw it: names of counties; no area of the map’s set has these names.",
+   "key_sha256": "019bc2621e3bcd5a267730fda8324c77bc44e3e0ff1534716fb11f934fef7856",
+   "note": "The book names \"the southern and western counties, particularly those of Sussex, Devonshire, and Cornwall\", and the map lists them as named but not drawn. The map's full set of areas is not given here; the drawn areas shown (England, Wales, Ireland and others) are not these names.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; sentences of Wikipedia’s add Morocco as a breeding land, and England, Wales and Ireland as winter lands. Europe is painted whole, to its far north, though the lines below speak of its south, middle and west. Of Britain only England and Wales are marked for the winter; its few breeding pairs are not marked. Asia is not drawn: the lines below name it only as a continent, and of its lands only central China, the range’s eastern end, far from every fill. The Tibetan Plateau of the last fun fact is no area of the map.",
+   "key_sha256": "557df5a8e3754b12bc49da81e145ce93fb543393d3701ca78b8ca8103851d669",
+   "note": "The note agrees with its grounds. Europe is filled whole while the texts say \"temperate and southern\", \"south and central\" and \"southern and western\" Europe. Only England and Wales are marked for winter in Britain, the 20–50 breeding pairs are not marked, Asia is named as a continent with central China at its east end, and the Tibetan Plateau is not drawn.",
+   "rests_on": [
+    "range12",
+    "range12",
+    "habits1",
+    "wp:Breeding/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Winters”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c5fe31eca11e46ff1056bb5c83d73d1a8f8f6b8f739b1105146562e0603ad234",
+   "note": "The sentence \"They also winter […]\" names a part of Ireland as a winter place, which fills Ireland under \"Winters\" by the stated clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A mountain bird in town",
+   "key_sha256": "0fd950ad67f0ddbf304c170465bed7092653531b3a709355008ebc49f5d45e34",
+   "note": "The ground says it \"originally inhabited stony […]\"; the title claims no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range13"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d74d121b832cc2e57f7d9a211679e039c0d46bf2c6a3cc815c726e6faed3ce81",
+   "note": "Beneath the title stand behaviour (tail flicking, robin-like ducking, being 'usually monogamous', pairs driving others from 'a hill or an edifice') and voice ('rattling song and […]', the 'monotonous chant'). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s4",
+    "habits3",
+    "wp:Breeding/p1/s1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "604",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Black redstart”, the revision of 13 November 2026: no sentence names a threat or says how its numbers change; one gives the pairs that breed in Britain. Wikidata, item Q26755, as it stood on 13 November 2026: nothing on either beside the status. Gould, 1873, vol. 2, the passages proved for this page: nothing on either.",
+   "key_sha256": "c293378a3a8933dc39c21319a3381c7e2f933ee1b77c40284b3e52b66179c33c",
+   "note": "No sentence, list, caption or box row of the article names a threat or a rise or fall in numbers. \"Since about 1900 […]\" speaks of habitat, not numbers, and \"only 20–50 […]\" is the British count the line mentions. Wikidata has only the status, and the Gould passages say nothing of either."
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1873; sentences of Wikipedia’s add Morocco as a breeding land, and England, Wales and Ireland as winter lands. Europe is painted whole, with Iceland, the Faroe Islands and its far north, though the lines below speak of its south, middle and west. Of Britain only England and Wales are marked for the winter; its few breeding pairs are not marked. Asia is not drawn: the lines below name it only as a continent, and of its lands only central China, the range’s eastern end, far from every fill. The Tibetan Plateau of the last fun fact is no area of the map.",
+   "key_sha256": "16b359e0745d20a6b729881264c1a4f3a615091a4cdfa0c835acc5a655eda490",
+   "note": "Most of the note matches its grounds: the map gives \"Breeds: … Morocco\" and \"Winters: England, Wales, Ireland\" from Wikipedia's sentences, and the page's lines name only \"central China\" in Asia. But the grounds give only \"Lives: Europe\" and never say that the Europe area takes in Iceland, the Faroe Islands or the far north, so that part is not carried.",
+   "rests_on": [
+    "range12",
+    "range12",
+    "habits1",
+    "wp:Breeding/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; sentences of Wikipedia’s add Morocco as a breeding land, and England, Wales and Ireland as winter lands. Each of the three is filled whole for its coasts: the Welsh coast, England’s west and south, Ireland’s south and east. Of Britain only England and Wales are marked, and its few breeding pairs are not. Europe is painted whole, to its far north, though the lines below speak of its south, middle and west. Asia is not drawn: the lines below name it only as a continent, and of its lands only central China, the range’s eastern end, far from every fill. The Tibetan Plateau of the last fun fact is no area of the map.",
+   "key_sha256": "64f8ac8695f0a01f42129b3353ceba96b23c5715f6aa0712b6c415df545f46c1",
+   "note": "The map legend matches the note. It says Lives: Europe, Northern Africa (from Gould 1873), Breeds: Morocco (from 'in Morocco, it […]') and Winters: England, Wales, Ireland (from 'coasts of Wales […]' and 'south and east […]'). The note itself admits that whole Europe is filled though the sentences speak of 'south and central' and 'southern and western […] that Asia's only named land is 'central China'.",
+   "rests_on": [
+    "range12",
+    "range12",
+    "habits1",
+    "wp:Breeding/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1873 book’s word, and a shrimp for “tiny crustaceans”. “Flies” and “tiny crustaceans” are Wikipedia’s words.",
+   "key_sha256": "51cc830172e8963688d84fc305b18788355f95348c1970761bb26a51806af6cf",
+   "note": "Gould's 1873 book says the bird \"feeds exclusively on insects\", and the Wikipedia sentence says \"for flies or […]\". The beetle is only a stand-in for \"insects\", which the line's \"stands for\" allows, and the shrimp fits \"tiny crustaceans\".",
+   "rests_on": [
+    "food1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Yet a book printed in 1873, well before 1900, already reports it from towns: in Belgium it lived in the large towns on the banks of two rivers.",
+   "key_sha256": "e5133f1d742ccc6b8945c9047a67c15b50f829ca75e51eac013612b42dc72813",
+   "note": "Gould's 1873 book reports Sélys-Longchamps as saying the bird 'inhabits the large towns on the banks of the Meuse and Ourthe' in Belgium. 'Well before 1900' only sets 1873 against Wikipedia's 'since about 1900'.",
+   "rests_on": [
+    "range13",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Filled from a book of 1873; sentences of Wikipedia’s add Morocco as a breeding land, and England, Wales and Ireland as winter lands. Each of the three is filled whole for its coasts: the Welsh coast, England’s west and south, Ireland’s south and east. Of Britain only England and Wales are marked as winter lands; Scotland keeps the fill of Europe, and Britain’s few breeding pairs have no mark of their own. Europe is painted whole, to its far north, though the lines below speak of its south, middle and west. Asia is not drawn: the lines below name it only as a continent, and of its lands only central China, the range’s eastern end, far from every fill. The Tibetan Plateau of the last fun fact is no area of the map.",
+   "key_sha256": "1948c72d4f24bc6933c4a44af82d3c9b7ad5b3d61e8c68bb77345065bcc0bf4d",
+   "note": "The map lists Breeds: Morocco and Winters: England, Wales, Ireland, matching 'in Morocco, it […]' and 'south and east […]'. Lives: Europe covers Scotland, and the lines name Europe's 'temperate and southern' and 'southern and western' parts and Asia only as a continent plus 'central China'.",
+   "rests_on": [
+    "range12",
+    "range12",
+    "habits1",
+    "wp:Breeding/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus ochruros",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "A mountain bird in town",
+   "key_sha256": "0e9bc8d0bb47bbe27a9657df8e0eb9b70445a2bdf3f8aa63ebb4362349fabadb",
+   "note": "The grounds say it 'originally inhabited stony […]', which the title fairly sums up.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range13",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  }
+ ]
+}

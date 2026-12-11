@@ -1743,7 +1743,9 @@ Space in the field must type a space,
 Enter and Space on the field's clear button must clear the search and leave the panel alone,
 and the header itself must still open and close the panel from the keyboard (Tab to it, where it is tinted as the focused header always was, then Enter and Space) and on a click.
 
-[species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the links under the card art:
+[species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the links under the card art,
+which it asks for by their own element,
+because a page that ends with the part about the bird has a second row of links under the same name:
 eBird,
 All About Birds and Wikipedia,
 each with its exact address and `target="_blank"` with `rel="noopener"`,
@@ -3753,6 +3755,11 @@ The Eurasian Wryneck's box and the Willow Tit's also hold the address of an arch
 which is 316 and 327px wider than the box at 390px and 124 and 135px wider in a window 1280px wide:
 they are the boxes that are pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
 One pinned box is behind another statement, a habitat of Wikidata's on the Pheasant Coucal's page: its source is an address of the IUCN Red List, which is 47px wider than the box at 390px.
+The box behind the conservation status on the Baird's Sparrow's page and on the Neotropic Cormorant's is of that kind, 49 and 51px wider.
+A third kind is the box of a passage of a book that runs over two pages of its scan:
+the line under the passage that leads to the two pages is one run of text that does not break,
+85px wider than the box at 390px.
+One box of the Emu's page, two of the Twite's and one of the Green Pheasant's are such, and none of them scrolls in a window 1280px wide.
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
 Two tests plant what those looks are there for and require each to be named:
@@ -3781,7 +3788,8 @@ The site's sheet takes 28px more of the window than a passed page's own,
 which is what the part's break points are moved by;
 `passedWidth()` in the spec says which window of a passed page stands for a window of the site.
 One test changes a statement's letter spacing to see the comparison find it, and makes a statement reach out of the sheet and be cut to see the look at the sheet find both.
-One test starts a browser of its own with the reader's text size at 20px (`--blink-settings=defaultFontSize`, which a page cannot set) and holds the same comparison there, and a box inside the window.
+A test for each of the three starts a browser of its own with the reader's text size at 20px (`--blink-settings=defaultFontSize`, which a page cannot set) and holds the same comparison there,
+and a box inside the window.
 From the keyboard,
 Enter and Space on an "i" must open the box named after its statement,
 Tab must go to "Close" and to the box's links,
@@ -3835,9 +3843,9 @@ At two of three places a map can stand it then began a row before the map or a r
 the measure reckoned the coast a row from where the picture had it,
 and Kea's map had a pixel of the coast's line where the measure looks,
 once an appendix entry above the part had moved the map by a part of a pixel (`mapPicture()` in the spec has the numbers).
-That is a test for every five birds,
+That is a test for every five birds at the desktop's size and for every four at the phone's,
 in the order of the part's index,
-with the maps dealt evenly over the tests (four or five maps a test),
+with the maps dealt evenly over the tests of a size (four or five maps a test at the desktop's size, three or four at the phone's),
 so a bird that gets the part makes no test longer:
 the measure is most of a test's time,
 a second or two a picture.
@@ -3850,16 +3858,29 @@ the pictures of every map were the same,
 byte for byte,
 taken either way.
 The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
-Of the 392 maps of 8 December 2026 twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
-and of the tests the one that comes nearest has 1.28 times what its floor asks.
+Of the 392 maps of 8 December 2026 twenty-five were under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
+and of the tests the one that came nearest had 1.28 times what its floor asks.
+Of the 568 maps of 10 December 2026 forty are under a floor alone there,
+and the test that comes nearest (Black Noddy to Jamaican Mango) has 1.01 times what its floor asks;
+at the phone's size nineteen maps are under a floor alone and the nearest test,
+of four maps there (Lewin's Honeyeater to Lincoln's Sparrow),
+has 4.7 times what its floor asks.
 The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
 **A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
-Of the orders those birds could stand in, about one in nine has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
+Of the orders the 568 birds could stand in, about one in ten has such a test at the desktop's size, and one in a thousand at the phone's, where a map has five times the pixels and a test four maps.
 More maps a test make that rarer and every such test longer: with seven a test it is one order in a hundred, and with eight three in a thousand.
+Fewer make it commoner: with four a test at the desktop's size it is one order in three.
+**The two sizes have a number of maps a test each, because they pull apart.**
+At the phone's size a picture has about five times the pixels and the measure takes that much longer:
+with five maps a test the phone's tests took 15 to 29 s in one run and 18 to 32 s in the next,
+three of them half a minute and more (10 and 11 Dec 2026, a busy machine at four workers),
+where the desktop's took 10 to 23 s.
+So the phone has four maps a test, which took 13 to 27 s on that machine and 18 in the middle, and the desktop, where the floors are near, keeps five.
+Both sizes' tests are in the list of either screen, and a test is skipped on the screen it is not for.
 The maps are dealt evenly so that no test is what the fives leave over.
 Cut into plain fives, the last test held the last one, two or three maps of the index, and the index ends with the Silvereye's map, which has a third of a floor alone.
 With 193 birds that test had 1.10 times what its floor asks, and with any one bird but the Silvereye taken out of the list it was two maps under a floor, with no pixel wrong.
-Dealt evenly, no list with one of the 392 birds taken out has a test under a floor.
+Dealt evenly, no list with one of its birds taken out has a test under a floor, with 392 birds and with 568.
 A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 Another gives an area of a map a stroke that is as clear as glass, to see the look at the map's lines find it: it is asked of the styles alone, with nothing drawn.
 In another language of the site the page above the part must speak that language,
@@ -3907,6 +3928,10 @@ Every text of the part,
 and of every box behind a small "i",
 must reach the line the page's own text is held to (4.5 to 1 against its ground, 3 to 1 for large type; `contrast.ts`),
 and none may stand on a picture.
+That is a test for each of the three birds,
+as the reader's text at 20px is:
+one test for the three took 22 to 29 s on a busy machine at four workers (10 and 11 Dec 2026),
+which is too near the half minute a test may take there.
 For paper every picture and the lands must be asked for when the browser says that the page is about to be printed,
 and in `print` media the page must be let go of its scroller,
 so that a printer has all of it.
@@ -3952,8 +3977,14 @@ the Trumpeter Swan with exactly eight hexagons and the Red Junglefowl with seven
 which is the one number from both sides,
 the Wrybill with the range map alone,
 and the American Robin,
-which has no part "The bird",
+for a card without the part "The bird",
 with the sightings alone.
+The part has come to the Robin's page since,
+so every test that opens that card with the made-up maps shows the site without the Robin's entry in its list of the cards that have the part:
+`withoutItsPart()` answers the request for the site's script with the script as the build made it but for that entry,
+and a test fails where the entry is not found exactly once for a page that is loaded.
+Those are the test of a card without the part and the three that also look at that card's frame: the lines of its map, the two narrow widths, and the band over a made-up map.
+Each holds the frame to standing alone, with no chip, no arrow and no part around it.
 What is held:
 that a bird of eight hexagons has both views with the sightings first and one of seven or three has no chip,
 no arrow and no second map,
@@ -4131,6 +4162,70 @@ A bird whose sightings give no map must have the part of the page without sighti
 A card with neither must have the sheet it had, read down to its end, and ask for the same files (each counted once: a browser can ask for a font twice when two texts want it at one moment).
 The legend's line of a name that is joined for a region ("records filed under T. guttata, Australia only") must stand on that card's map, whole inside the window, and on no other bird's.
 On one machine the file took 26 s with four workers, both screens.
+
+[bird-texts.spec.ts](bird-texts.spec.ts) is about the part "The bird" in a language that has its texts (see "The part's texts in a language" in [CLAUDE.md](../CLAUDE.md)).
+No language of the build has such texts: a language gets them with a pages memory, and the repository has none.
+So the language of these tests is made up ([made-up-bird-texts.ts](made-up-bird-texts.ts)).
+Its lines are written when a test first asks,
+one for each text of three birds' pages as the repository's own builder lists them (`scripts/i18n/pages.mjs --texts`);
+the two builders,
+run as the commands they are on a folder of temporary files,
+make its language file and a file for each bird;
+and a test answers the requests for German's files with those.
+A made-up text is its English text with made-up words among its words,
+about a third longer,
+as a translation is,
+with letters of three alphabets:
+Latin letters with marks,
+Cyrillic letters with the ones Ukrainian adds,
+and Greek.
+What stands in a tag stays in its tag.
+A place of the map is a line by people, and every other line a machine's.
+The three birds are the three that `bird-side.spec.ts` takes for the others: a long page, a page with a plate and a short one.
+On the first two the citations have no line, so those parts show both languages and the mark's box says so; the third has a line for every text.
+A worker makes the language once, when its first test asks, in two or three seconds (the builder reads every bird's page), and needs Node and nothing else for it.
+**No test is a test a language**: a language more adds no test here.
+The tests of the texts read every marked text of the part the way a line of a pages memory has it,
+with the English texts in place and with the language's,
+and hold each to the bird's file:
+a text the file has is shown as its translation and says the language,
+and every other text is the passed one and says nothing.
+A text that the page sets between quotation marks has no line, because the builder gives it none, and the test of the three birds holds every statement between quotation marks to saying no language.
+**The site's reader of a part and the builder's are held to each other on every bird that has the part.**
+The builder reads a text in a part's markup and the site in the part's elements,
+and where the two find another text,
+the site looks a translation up under another English and the text stays English without a word.
+So the builder says which marked texts its reader finds on a bird's page and which of them can have a line (`scripts/i18n/pages.mjs --marked`),
+the made-up language of such a test has a line for each of those,
+and the page has to show exactly those texts in the language and every other marked text as the part has it.
+Those tests take fourteen birds each, in the order of the part's list, and run on the desktop alone: the two readers read a part the same on every screen.
+A test loads its first bird's page and reaches the others inside the open page ([open-page.ts](open-page.ts)),
+and ends with its first bird once more,
+reached that way,
+so that every run reads some birds on both roads.
+Before the tests took that road, every bird was read once with a load for each and once inside the open page, and no text differed (11 Dec 2026).
+With a load for every bird a test took 31 to 39 s, and on the road it takes 15 to 20 s, on four workers on a busy machine; with twenty-eight birds a test it took 28 to 33 s, so fourteen it is.
+The two builders' runs are about four of those seconds: each reads every bird's page.
+They stand together in the list, so in the workflow one shard or two hold them all: a little over seven minutes of tests on that machine, which no run of the workflow has timed.
+The test of the letters asks the browser which face drew each letter of the made-up words, in a statement and in a heading (`CSS.getPlatformFontsForNode`, as the part's own test of its fonts does).
+`READY_ALPHABETS` in `made-up-bird-texts.ts` is the list of the alphabets that the site's own faces draw in both places,
+and the test fails where the list says more than the browser and where it says less.
+The last test draws,
+on one page,
+every character that any bird's English part sets in the headings' faces,
+read from the repository's files with the selectors of the part's own style sheet,
+and fails when the file of the headings' second face is asked for:
+an English part asks for the fonts it asked for before that face joined the list,
+and a page a bird would be hundreds of loads.
+The whole file took 178 s on four workers on a busy machine on 11 Dec 2026, of which the tests of the two readers were about two minutes, and its longest other test 11 s.
+**With the first pages memory of a language of the build**,
+the tests of other files that open a bird's page in that language speak of a part that is English there,
+and none of them was tried against a part that is not:
+the part about the bird in German (`english-in-parts.spec.ts`),
+the late credit of a plate in every other language (`bird-side.spec.ts`),
+and the cards with the longest strings of each language (`every-card.spec.ts`).
+The German test of `bird-side.spec.ts` is not one of them: it answers German's file without the list of the birds whose part has texts, so it goes on holding a language that has none.
+[part-layout.ts](part-layout.ts) is the look for things of the part that reach past their box, which `bird-side.spec.ts` and this file share.
 
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site:
 it runs the maintainer's tool for bird pictures that players send,
@@ -4373,6 +4468,7 @@ There are two ways to keep such a test short, and those nine now go one of them 
   the credit's height and width and where the parts of the page begin,
   before the credit has come and after it.
   The pictures of the maps were the same too, byte for byte.
+  So were the texts of the part about the bird, each with what it says of its language, in a made-up language (`bird-texts.spec.ts`).
   What happens only while a page loads needs a load: the file of credits is fetched once a visit, so a credit arrives late only on a loaded page, and a test of that arrival loads its page.
   Before another test takes the road, measure it for what that test reads: once with a load for every look, once on the road, and compare.
 
@@ -4405,11 +4501,14 @@ Run it when a shard has become slow, after a pull request that adds a test with 
 
 In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
 The job runs as several copies at the same time,
-the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many: thirty-eight since 8 Dec 2026, nineteen from 7 Dec 2026 and six before).
+the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many:
+a hundred and forty for the list of 10 Dec 2026 with 568 birds,
+thirty-eight from 8 Dec 2026,
+nineteen from 7 Dec 2026 and six before).
 Each copy downloads the site the build job built and checked (the `wingsearch-site` artifact) into `dist/wingsearch` and runs its part of the tests on it, served as above:
 
 ```bash
-npm run test:e2e -- --shard=2/38   # the second of thirty-eight parts, as the second copy runs it
+npm run test:e2e -- --shard=2/140   # the second of a hundred and forty parts, as the second copy runs it
 ```
 
 Playwright cuts the list of tests into parts of about the same number of tests, so every test is in exactly one shard; a shard runs its tests two at a time, as the whole suite did.
@@ -4420,7 +4519,7 @@ To see that the shards together are the whole suite, list the tests of each and 
 
 ```bash
 npx playwright test --list | grep ' › ' | sort > all.txt
-for i in $(seq 38); do npx playwright test --list --shard=$i/38; done | grep ' › ' | sort > shards.txt
+for i in $(seq 140); do npx playwright test --list --shard=$i/140; done | grep ' › ' | sort > shards.txt
 cmp all.txt shards.txt && echo "$(wc -l < all.txt) tests, each in one shard"; rm all.txt shards.txt
 ```
 
@@ -4495,31 +4594,73 @@ One machine's times of a run of that list on 8 Dec 2026,
 laid on it and played the same way,
 made the slowest of nineteen shards 12.5 minutes of tests on that machine,
 and about 19 by the most the workflow's machines were measured to take.
-So the shards are thirty-eight since: by the same times the slowest of them took 8.9 minutes of tests on that machine and about 12 and a half by that most, with four more shards over 10 by it.
-The list of 9 Dec 2026 is about a tenth longer again, by the tests that other changes brought, and a test added anywhere moves every cut after it.
-In that list one of the thirty-eight shards holds every test of the maps on the phone and another every test of the maps on the desktop,
+So the shards were thirty-eight from then: by the same times the slowest of them took 8.9 minutes of tests on that machine and about 12 and a half by that most, with four more shards over 10 by it.
+The list of 9 Dec 2026 was about a tenth longer again, by the tests that other changes brought, and a test added anywhere moves every cut after it.
+In that list one of the thirty-eight shards held every test of the maps on the phone and another every test of the maps on the desktop,
 where the cuts of the day before had dealt each screen's over two shards.
 One machine's times of a run of that list,
 played the same way,
-make the first of the two the slowest:
+made the first of the two the slowest:
 12.8 minutes of tests on that machine and about 17 by that most,
 with three more shards over 10 by it.
-No run of the workflow has timed either list.
-Three of those four hold tests of `bird-side.spec.ts` and nothing else,
+No run of the workflow had timed either list when it was reckoned.
+Three of those four held tests of `bird-side.spec.ts` and nothing else,
 the tests of the maps on the phone,
 the tests of the maps on the desktop and the tests of the late credit in a language on the phone:
 short tests that stand together in the list by the hundred.
-The fourth holds the desktop tests of `plate-large.spec.ts` and of the files beside it in the list.
+The fourth held the desktop tests of `plate-large.spec.ts` and of the files beside it in the list.
 More shards make a shard of the first kind shorter only as the cuts fall:
-by the same times the slowest of forty-four takes about 13 and a half minutes by that most,
+by the same times the slowest of forty-four took about 13 and a half minutes by that most,
 of forty-eight 15,
 of fifty-two 11 and a half,
 of sixty 10 and a half and of seventy just under 10.
 Those tests standing apart in the list,
 a few among the tests a bird,
 would do more than more shards:
-by the same times the slowest of thirty-eight would then take about 13 minutes by that most,
+by the same times the slowest of thirty-eight would then have taken about 13 minutes by that most,
 of forty-eight 11 and of sixty 9 and a half.
+With 568 birds the list is a sixth longer again.
+The tests of `bird-side.spec.ts` on each screen are two fifths more in that list than they had been.
+One machine's times of a run of that list on 10 Dec 2026 (four at a time, on a busy machine) come to 464 minutes of tests in all, 98 of them this file's on the desktop and 164 on the phone.
+Laid on the runner's own cut into thirty-eight (`npx playwright test --list --shard=k/38 --workers=2`, the workflow's two workers) and played two at a time,
+they make the slowest shard 17.9 minutes of tests on that machine and about 25 by that most,
+with fourteen more shards over 10 by it.
+That shard holds tests of the maps on the phone and nothing else.
+Such a test takes 15 to 29 seconds on that machine, 21 in the middle, and 1.3 times as long by that most, and a shard runs two at a time, so such a shard is as long as its tests are many.
+Cut plainly into other numbers of shards,
+the same times make the slowest of forty-eight about 19 minutes by that most,
+of sixty 21,
+of seventy-six 17,
+of a hundred 13,
+of a hundred and twenty 11,
+of a hundred and thirty 10,
+of a hundred and thirty-six just under 10,
+and of a hundred and forty-four 10 again and of a hundred and forty-six 11,
+where a shard of `every-card.spec.ts` on the desktop is the slowest.
+So the shards are a hundred and forty.
+By the runner's own cut the slowest of them takes 7.2 minutes of tests on that machine and 9.4 by that most:
+three more shards are over 8 by that most (two more of the maps on the phone, with 8.6 and 8.5, and one of `every-card.spec.ts` on the desktop, with 8.1),
+and a hundred are under 3.
+No run of the workflow has timed that list.
+A shard has about a minute's set-up, so a hundred and forty shards take about a hundred minutes of machines more than thirty-eight did: about 560 minutes by that most where thirty-eight take 450.
+With twenty machines at once the last of a hundred and forty would end about 31 minutes after the build job and the last of thirty-eight about 34;
+with a machine for each,
+about 10 and a half minutes after it and about 26.
+Whether GitHub gives the repository that many machines at once was not checked.
+The list of 11 Dec 2026 is about a twentieth longer again,
+by a cut of tests of `bird-side.spec.ts` (the maps at the phone's size to a test for every four birds, and the reader's text at 20px and the contrast to a test a bird).
+The maps' tests of both sizes are in the list of each screen, where those of the phone's size are skipped on the desktop and those of the desktop's size on the phone.
+One machine's times of runs of 10 and 11 Dec 2026 (four at a time, on a busy machine) come to 503 minutes of tests in all, 117 of them this file's on the desktop and 175 on the phone.
+Laid on the runner's own cut into a hundred and forty and played two at a time,
+they make the slowest shard 6.7 minutes of tests on that machine and 8.7 by that most,
+a shard of this file's tests on the phone:
+two more shards are over 8 by that most (one more of this file's tests on the phone, with 8.4, and one of `every-card.spec.ts` on the desktop, just over 8),
+and sixty-six are under 3.
+Cut plainly, the same times make the slowest of thirty-eight about 21 minutes by that most, of a hundred 12, of a hundred and twenty 10 and of a hundred and thirty 9.
+No run of the workflow has timed that list either.
+By those times a hundred and forty shards take about 596 minutes of machines by that most and thirty-eight 487;
+with twenty machines at once the last of a hundred and forty would end about 34 minutes after the build job and the last of thirty-eight about 35,
+and with a machine for each about 10 minutes after it and about 22.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,

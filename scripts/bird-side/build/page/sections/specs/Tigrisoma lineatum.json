@@ -1,0 +1,537 @@
+{
+ "bird": "Tigrisoma lineatum",
+ "slug": "rufescent-tiger-heron",
+ "name": "Rufescent Tiger-Heron",
+ "sources": {
+  "wikipedia": "Rufescent_tiger_heron",
+  "wikidata": "Q333239"
+ },
+ "why": [
+  "The article singles out no one thing the bird is known for. What it does say is how a grown bird is told from the other tiger herons: by the reddish-brown of its head and neck, which is also the colour in the card’s name. So the lead is that colour; the rest of the look, with the article’s two measures, follows under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and on nothing of the card, since the article has not a word on nest or eggs and Nesting is left out. Its map is filled only for the one sentence that names lands of the map’s set, each of its two places with its clause; the two heights the article gives stand on one ruler, and the calls are told in words of the page’s own."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red-brown tiger heron",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown bird is dark reddish-brown on its chest, neck and head, and a white stripe runs down the middle of the front of its neck.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its head and neck are reddish-brown and not mainly grey: by that, a grown bird is fairly easy to tell from two other tiger herons, the fasciated and the bare-throated.",
+      "on": [
+       "wp:Similar_species/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Telling the young birds apart is far harder.",
+      "on": [
+       "wp:Similar_species/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A male and a female look much alike in their feathers.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "66–76",
+        "unit": "cm",
+        "as": "66–76 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "630–980",
+        "unit": "g",
+        "as": "between 630 and 980 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "For a heron it is of medium size. The bill is stout, yellowish to dusky in colour; the legs are a dull green.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Bright yellow: the coloured part of its eyes, the ring round each eye and the skin between eye and bill.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The rest of its upper side is brownish, with fine wavy black lines. Its belly is buff-brown, as is the patch under its tail, and its sides have black and white bars.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Narrow white bars cross its black tail.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird is rusty-buff all over, with coarse black bars. The bands of black and buff show most strongly on its wings.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "White are its throat, its belly and the middle of its chest.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of wetlands and keeps close to water most of the time.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "It mostly stays below",
+        "stat": {
+         "id": "alt1",
+         "fig": "500",
+         "unit": "m",
+         "as": "below 500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "On record in Colombia",
+        "other": true,
+        "stat": {
+         "id": "alt2",
+         "fig": "1,600",
+         "unit": "m",
+         "as": "as high as 1,600 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "How high up the heron lives."
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its hunting places are typically shallow pools and wet patches of forest.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "A large share of its food comes from the water: fish, water beetles, crustaceans and the larvae (the young) of dragonflies.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "grasshoppers"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A shrimp stands for “crustaceans”; the insect beside it stands for “grasshoppers”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Grasshoppers and grown dragonflies are on its list too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is active mostly in the half-light of dusk and dawn.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "As a rule it keeps to itself.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it hunts it is typically alone. It stands hunched and waits for its prey.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its chief call is a deep hoot that comes in pairs, often at night.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Another call is a quick run of sharp “wok” notes that grow quieter and slower as they go.",
+      "on": [
+       "wp:Voice/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "A third is a long-drawn hoot that climbs steeply at its close; the article writes it “ooooooo-ooh”.",
+      "on": [
+       "wp:Voice/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "GTM",
+      "BLZ",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "much of South America"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole, though the sentence says only “much of” it. “Central America” is drawn as seven countries, from Guatemala and Belize down to Panama, each filled whole; the sentence names the region only as the place where the range begins.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. It has the heron in much of South America, not in all of it: the map fills the whole continent, for the sentence does not say which parts. Central America is drawn as seven countries, from Guatemala and Belize to Panama. Colombia, named in the smaller line below, lies inside the filled continent; so does French Guiana, named under Its names.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "nam1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins in Central America and runs on through a large part of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Colombia it has been found far higher up than is usual for it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is huge: the article gives that as the reason for its status.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Nobody has yet worked out how many of these herons there are, or whether they are becoming more or fewer.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its scientific name, Tigrisoma lineatum, is put together from old words: “tiger” and “body” in Ancient Greek, and “marked with lines” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young bird needs some five years before it wears the feathers of a grown bird.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Other tiger herons carry feathers of a kind called powder down on their backs. This one has none there.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A French scholar, the Comte de Buffon, described this heron in 1780 in his work Histoire Naturelle des Oiseaux. He had before him a specimen collected at Cayenne, in French Guiana.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "François-Nicolas Martinet engraved a picture of it, coloured by hand, for the plates that went with Buffon’s text.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Buffon gave it no scientific name, and neither did the words under the plate. A Dutch naturalist, Pieter Boddaert, gave it one in 1783: Ardea lineata.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Tigrisoma, a group that William Swainson, an English naturalist, set up in 1827.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Two subspecies of it are recognised.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It belongs to the herons, a family of birds that science calls Ardeidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives a clutch of three, from a study of clutch sizes across the world’s birds.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the one thing on nesting that any source in hand has; the article says nothing of nest or eggs, so that a Nesting part would hold this number and two lines made only to fill it. The part is left out (see doubts)"
+  },
+  {
+   "say": "The hand-coloured plate was one of a set made under the eye of Edme-Louis Daubenton.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a third name in one small line; left out for length"
+  },
+  {
+   "say": "Where each of the two subspecies lives.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the article gives it only in a list under the sentence, and a page cites sentences alone; the list’s lands (Honduras, Bolivia, Brazil, Argentina) are therefore no places of the map either"
+  },
+  {
+   "say": "A picture for the larvae of dragonflies or for water beetles.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "the build’s maggot and its flying scarab do not plainly show them; both foods are said in the first line of Food"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Rufescent tiger heron”, the revision of 23 October 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q333239, as it stood on 6 December 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The lead: the article names no one thing the bird is known for. The reddish-brown head and neck were chosen: by them the article tells a grown bird from two other tiger herons, and the card’s name carries the colour.",
+  "Hard words said plainly: the article’s colour word for head, neck and chest is given as reddish-brown; its word for a bird of the twilight as active at dusk and dawn; its words for the fine marks of the upper side as fine wavy lines; the vent as the patch under the tail; the three yellow parts of the face as the coloured part of the eye, the ring round the eye and the skin between eye and bill. Powder down is kept as a name (feathers of a kind called so): the article does not say what it is.",
+  "Nesting is left out. The article has not a word on nest, eggs or chicks. Wikidata’s “litter size” is 3, a whole number with a source of its own (a study of clutch sizes), and could stand as the clutch; but the part must also hold a line on the eggs and a line on the nest, and no source in hand carries either. One bare number with two lines made to fill the part would be padding, so the part is not there, the card’s nest (platform) is not shown, and no note says a clutch was not found, since the item has one. Wikidata’s 32 days on the eggs cite a printed handbook that this site links and never copies, and are not shown.",
+  "The wingspan: the card prints 115 cm; neither the article nor the item gives one, so a note in the sources says it was not found.",
+  "The card’s foods are invertebrates, fish and rodents; the article names no rodent and no other mammal. Only the article’s foods are shown.",
+  "The status is Wikidata’s: least concern, from the Red List’s edition 2021.3. The article says the same in one sentence and names no year; the line under the status tells the reason that sentence gives (a huge range) and states no status itself.",
+  "The height: the article has the usual upper limit with a word for “as a rule” that stands two words before the figure; the figure’s own words begin at “below”, and the name of its row carries the hedge (mostly). The second figure is a record from Colombia and keeps its hedge (up to).",
+  "The calls: no block of the article’s words. The two written-out sounds stand as single words inside lines of the page’s own.",
+  "The map rests on one sentence, which lets the range run from one region into a large part of a continent. Filled as “lives”: Central America, drawn as seven countries (Guatemala, Belize, El Salvador, Honduras, Nicaragua, Costa Rica, Panama; clause: end, since the range begins there and Panama joins the continent’s fill), and South America, the continent of the set (clause: part, since the sentence says less than all of it and names no part the set has). Eight areas, two places in the legend, which shows the sentence’s own four words for the continent.",
+  "Central America: the map’s set has an area of that name, a sub-region of Natural Earth’s that also holds Mexico, which is four fifths of it. The sentence’s Central America is not Mexico, so the seven countries are filled as one place and the set’s area is not used. This is the writer’s reading and is put as a question in the hand-back.",
+  "South America: first drawn narrower. Another sentence names Colombia, for a record height; with Colombia taken as a part of the continent that the set has, the ruling on parts would fill Colombia alone and leave the continent plain, and so the first map did. In round 601 a second reader would not pass Colombia as a place of the bird (the sentence names it for a record, in passing), and a doubt is not argued with: Colombia’s fill was taken out. No sentence then names a part of the continent that the set has, and the land is filled whole by the clause “part”, as the answer of 7 Dec 2026 says for a part the set does not have. The fill paints Chile and Patagonia for words that say less than all; whether such words are of the kind a ruling narrows (a part of a continent named by the continent) is put as a question in the hand-back. Colombia lies inside the fill and has none of its own.",
+  "French Guiana has no fill of its own: its sentence is about the first description of the bird and names the land as the place a specimen of the 1700s came from, not as part of the range. It lies inside the filled continent, and the line under the map says so. The lands in the article’s list of subspecies and in its captions (Honduras, Bolivia, Brazil, Argentina, Ecuador, Panama) stand in no sentence and fill nothing of their own.",
+  "The food pictures: the build holds no picture of a fish, the first food the article names; fish is said in the first line of Food. A shrimp stands under the article’s word for crustaceans and a cricket under its word for grasshoppers; a reader of pictures has yet to hold both against their words."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

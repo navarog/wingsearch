@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "al'cyon",
+     "picture_has": "al′cyon",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after 'al' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, figures, points and brackets otherwise agree. The English name is set in capitals and small capitals as type style (BELTED KINGFISHER.), read as 'Belted Kingfisher.'; the line runs on with 'Upper' after the words given.",
+   "words": "C. (S.) al'cyon. (Lat. alcyon, a kingfisher. Fig. 388.) Belted Kingfisher.",
+   "then": "kept: the mark after “al” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The words begin with 'Upper' at the end of the first line and end with 'shaft-lines.' on the second.",
+   "words": "Upper parts, broad pectoral bar, and sides under wings, dull blue with fine black shaft-lines."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "The female sign after 'pure white;' is present.",
+   "words": "Lower eyelid, spot before eye, a cervical collar and under parts except as said, pure white; ♀ with chestnut belly-band and sides of the same color."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "A long, thin, pointed occipital crest; plumage compact and oily to resist water, into which the birds constantly plunge after their finny prey."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 12.00–13.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Length 12.00–13.00; extent 21.00–23.00"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'everywhere' and 'freezing' are divided at line ends.",
+   "words": "N. Am., common everywhere, resident or only forced southward by freezing of the waters."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The cut-out also shows part of a drawing and its caption (FIG. 388. — Belted Kingfisher.) beside the narrow lines; these are not part of the words given.",
+   "words": "This fine bird, whose loud rattling notes are as familiar sounds along our streams as the noise of the mill-dam or the machinery, burrows to the depth of 6 or 8 feet in the ground, and lays as many crystal white subspheroidal eggs, 1.35 × 1.05, at the enlarged extremity of the tunnel."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Although fish forms the main fare, this bird shows its family traits by devouring many other animals, as small snakes, lizards, frogs, toads, crawfish, grasshoppers, crickets, beetles, etc."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "I have often seen it away from water in the West, where no fish could be had."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Apostrophe in arm’s is curly in print and in the words.",
+   "words": "The situation of the burrow in the face of cut-banks of earth is more constant than its dimensions; sometimes the eggs can almost be reached at arm’s length, and again they may be three to five yards under ground."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The usual diameter of the hole will hardly admit the arm, but the farther end of the burrow is pocketed to a diameter of 8 or 10 inches."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The eggs are oftenest 6 or 8 in number, as said, sometimes only 5, and again 12 or more may be found in a nest."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "The male sign after 'made by the' is present, followed by a comma.",
+   "words": "Cock-burrows are sometimes made by the ♂, and the holes of Swallows are sometimes enlarged to suit the Kingfisher."
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Names in small capitals (type style). The stress mark after 'islan' is a slanting prime-like mark; the words give a straight apostrophe (mark present in both). Apostrophe in BARROW'S is curly as in the words.",
+   "words": "C. islan'dica. (Of Island or Iceland. Fig. 650.) Barrow’s Golden-eye. Rocky Mountain Garrot."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Full-stop decimals and range dashes as in the words; the print goes on with a semicolon after 1.60, beyond the words given.",
+   "words": "Averaging larger than the last: ♂ length 20.00–22.50; extent 30.00 or more; wing 9.00–10.00; tarsus 1.60"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest and eggs are indistinguishable."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This bird belongs to North America, and is rare or only casual in Europe, even in Iceland, whence its specific name is derived."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "Réaumur with acute accent and versùs with grave accent are both in the print; double curly quotation marks with the comma inside the closing mark, as in the words; 'i. e.' in italics (type style).",
+   "words": "The greatest ornithologist of the last century, Brisson, described it unmistakably from a specimen in the Réaumur Cabinet, though he thought it was the common Golden-eye; for he says, Orn. vi, p. 418, of the white spot before the eye, “versùs synciput in acumen producta,” i. e., runs up in a point on the forehead, and his pl. 37, fig. 2, shows this very plainly, as well as the black bar dividing the white alar area."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'wedge-' stands at a line end with 'shaped' on the next line; the words keep the hyphen (the print alone cannot show whether it is a true hyphen or the line division).",
+   "words": "Gloss of head chiefly purple and violet (pansy-purple). A large wedge-shaped, triangular or crescentic white spot before eye, running up in a point, applied against whole side of base of bill. White area on wing more or less divided by a dark bar resulting from extension of the dark bases of the greater coverts."
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "♂ length 20.00–22.50"
+  },
+  "extm-1": {
+   "same": true,
+   "words": "♂ length 20.00–22.50; extent 30.00 or more"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Europe; Iceland; Greenland; North America, northerly, in winter S. to New York, Virginia, Illinois, Utah, and San Francisco Bay; breeds from the Gulf"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "of St. Lawrence, mountains of Oregon, and in the Rocky Mts. from Colorado, N. to high latitudes."
+  },
+  "diff1-1": {
+   "same": true,
+   "words": "Well distinguished from the foregoing in the full plumage of the ♂, but the ♀ and young ♂ are not easily discriminated."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "The best figure is Swainson’s plate 70, in the Fn. Bor.-Am. ii, 1831, p. 456, when and where Dr. Richardson dedicated the handsome bird to Sir John Barrow, of Arctic fame."
+  }
+ }
+}

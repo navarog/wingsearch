@@ -1,0 +1,873 @@
+{
+ "bird": "Turdus philomelos",
+ "slug": "song-thrush",
+ "name": "Song Thrush",
+ "sources": {
+  "wikipedia": "Song_thrush",
+  "wikidata": "Q26349"
+ },
+ "why": [
+  "The lead is the song: the bird is named for it, Wikipedia has it built of phrases that are each repeated, and the 1899 book marks it by the repeating of its notes. The song as the article spells it out stands in a block, so that a child can see the repeats.",
+  "Where the sources give numbers they are drawn: the share of territories in gardens against farmland, and how far numbers fell. The snail and the stone stand under Food, where the article and the book tell the same thing. The map takes the winter lands from the 1899 book and three places from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf107",
+  "alt": "An old black-and-white engraving of one bird perched on a branch among leaves with spiky edges, seen from the side and facing right. Its back and wings are dark, and its pale breast and belly are covered with small dark spots; far behind it stands a small house.",
+  "credit": "From Saunders, 1899, p. 3, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The repeating song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male sings from a high perch such as a tree or a rooftop. His song is loud and clear, a string of musical phrases, each of them sung two to four times.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p3/s3",
+      "from": "filip filip filip",
+      "to": "tereret tereret tereret"
+     },
+     "lead_in": "The song, written out in letters"
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book calls the song much admired and says it is marked by the distinct repeating of its three or four notes.",
+      "on": [
+       "voice4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book adds that the song may be heard very early in the year on a warm bright day, and often on fine nights.",
+      "on": [
+       "voice4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–23.5",
+        "unit": "cm",
+        "as": "20 to 23.5 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "50–107",
+        "unit": "g",
+        "as": "50 to 107 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female look similar. The back is plain brown; the underside is cream or yellowish buff with neat black spots, and turns paler on the belly.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "To nest, it typically chooses forest that has good undergrowth, with some more open ground close by. In western Europe it uses gardens and parks as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Territories in gardens (one study)",
+        "stat": {
+         "id": "gard",
+         "fig": "71.5",
+         "unit": "%",
+         "as": "71.5%",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s2"
+         ]
+        }
+       },
+       {
+        "label": "Territories on farmland (one study)",
+        "other": true,
+        "stat": {
+         "id": "farm",
+         "fig": "3.5",
+         "unit": "%",
+         "as": "3.5%",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Counted in one study in England. Gardens were only 2% of the land there."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of animals without backbones, above all earthworms and snails, and berries and soft fruit as well.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anvil",
+      "say": "It often uses a favourite stone as its “anvil”: on it, it breaks a snail’s shell. Then it pulls out the soft body and always wipes it on the ground first, before eating it.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "foodbook",
+      "say": "An 1899 book says the bird breaks snail shells against some handy stone, feeds largely on grapes in vine-countries when the fruit is ripe, and eats whelks and other shellfish on the sea-coast.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "four or five bright glossy blue eggs",
+        "on": [
+         "wp:Breeding_and_survival/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–6 eggs",
+         "to": "4–6 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–17",
+        "unit": "days",
+        "as": "10–17 days",
+        "on": [
+         "wp:Breeding_and_survival/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Usual broods a year",
+       "stat": {
+        "id": "broods",
+        "fig": "2–3",
+        "unit": "broods",
+        "as": "Two or three broods",
+        "on": [
+         "wp:Breeding_and_survival/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are bright, glossy and blue, lightly marked with spots of black or purple.",
+      "on": [
+       "wp:Breeding_and_survival/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book calls them a shining greenish-blue, blotched with black or rusty-brown, and says that eggs without spots are not uncommon.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work: a neat cup with a lining of mud and dry grass, set in a bush, a tree or a creeper.",
+      "on": [
+       "wp:Breeding_and_survival/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book describes a smooth, water-tight lining of rotten wood and dung, and finds the nest generally in the middle of a thick bush or among ivy.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It hunts by sight. On open ground it runs and stops, runs and stops; it will also rummage through fallen leaves for something to eat.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "One male may have more than 100 phrases in his song. Many of them he copies from his parents and from birds living near him.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "For a bird of its weight, its calls are among the loudest.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mig1",
+      "say": "On migration it flies mainly at night, in loose flocks that call often to stay in touch.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "mig1b",
+      "say": "An 1899 book says the flocks travel at night and drop suddenly, almost straight down, into wooded places.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-PMD",
+       "su-ESC",
+       "sub-northern-africa",
+       "TUR",
+       "IRN"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "in winter it visits",
+       "to": "and Persia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "From Norway it breeds",
+       "to": "and Asia to Lake Baikal"
+      },
+      "why": "a span with limits: it begins at Norway, Asia is named only “to Lake Baikal”, and in the south of Europe the book ends it at the Pyrenean chain and the north of Italy; a continent filled whole would hold lands beyond those limits"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "down to the Pyrenean chain",
+       "to": "and the Caucasus"
+      },
+      "why": "limits after “down to”: two ranges of mountains and a part of a land, which say how far south in Europe it breeds"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "Nubia",
+       "to": "Nubia"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "voice1",
+       "from": "the Outer Hebrides",
+       "to": "the Outer Hebrides"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "From the book the map takes the winter lands: Turkey is filled for the book’s “Asia Minor”, Iran for “Persia”. Europe is not filled for the book’s words, because the book ends the breeding lands in the south at the Pyrenean chain and the north of Italy. The British Islands, where the book finds the bird generally, have no fill of their own: they lie inside the Europe that is filled for Wikipedia’s words. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw0",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "most of Europe"
+     }
+    },
+    {
+     "area": "su-RUA",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p1/s4",
+      "from": "Siberia"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s3",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The winter lands are filled from a book of 1899; Europe, Russia in Asia and New Zealand are marked for words of Wikipedia’s. Europe is filled whole, also where the first line below says the bird does not breed: most of Iberia, lowland Italy, southern Greece. Russia in Asia is filled whole, though the bird breeds only almost as far as Lake Baikal. Australia is not filled, though the last line below has a small population there, around Melbourne. Of the Middle East, only Turkey and Iran are filled.",
+    "of": [
+     "map2",
+     "mapw0",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of Europe has breeding song thrushes, and so do Ukraine and Russia, almost as far as Lake Baikal. They do not breed in most of Iberia, in the lowlands of Italy or in the south of Greece.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Only a part of the song thrushes migrate. Birds of Russia, eastern Europe and Scandinavia spend the winter around the Mediterranean, in the Middle East and in North Africa. In the west, which is milder, only some of them leave.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Between 1860 and 1880 people brought song thrushes to Australia and New Zealand. In New Zealand the bird is now widespread and common, while Australia has only a small population left, around Melbourne.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In the Netherlands and in Great Britain the bird is on regional Red Lists.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Great Britain, Netherlands: decline",
+        "stat": {
+         "id": "dec1",
+         "fig": "50",
+         "unit": "%",
+         "as": "more than 50%",
+         "on": [
+          "wp:Status_and_conservation/p2/s2"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Farmland: decline since the middle 1970s",
+        "other": true,
+        "stat": {
+         "id": "dec2",
+         "fig": "73",
+         "unit": "%",
+         "as": "73%",
+         "on": [
+          "wp:Status_and_conservation/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "How far the bird’s numbers have gone down. The falls are greatest on farmland, and changes in farming are believed to be behind them."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The bird is not threatened worldwide. An estimate puts the song thrushes of Europe alone at 40 to 71 million.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "A song thrush typically lives three years. The oldest on record reached 10 years and 8 months.",
+      "on": [
+       "wp:Breeding_and_survival/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "life1b",
+      "say": "An 1899 book passes on a report of one song thrush that was kept alive for about fifteen years.",
+      "on": [
+       "voice7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A song thrush may imitate things that people have built, such as a telephone. Calls of birds kept in captivity get repeated too.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The darkest form of the song thrush lives in western Ireland and, in Scotland, on Skye and the Outer Hebrides. It nests on the ground and will go to the seashore in winter.",
+      "on": [
+       "wp:Classification/p2/s2",
+       "wp:Classification/p2/s3",
+       "wp:Breeding_and_survival/p1/s1",
+       "wp:Distribution_and_habitat/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "An 1899 book guessed that eating whelks and other shellfish on the sea-coast may have something to do with the dark colour of the Hebridean birds.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A young song thrush has to learn the trick with the anvil. At first it flicks things about and tries to play with them.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A German bird scholar, Christian Ludwig Brehm, described the song thrush in 1831. It still bears the scientific name it was first given, Turdus philomelos.",
+      "on": [
+       "wp:Name/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Turdus is Latin for thrush. The second word recalls Philomela, a figure of Greek myth who was turned into a bird that sings.",
+      "on": [
+       "wp:Name/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Throstle and mavis are dialect names for it; both just mean “thrush”. Throstle goes back to the 1300s at least, and Chaucer used it.",
+      "on": [
+       "wp:Name/p1/s4",
+       "wp:Name/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book sets the bird under another scientific name, Turdus musicus, and says that in the North it is known as the Throstle or the Mavis.",
+      "on": [
+       "H:s",
+       "voice1",
+       "wp:Name/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Poets have often written of the song; Robert Browning described its repeated phrases in a poem of 1845.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Relationship_with_humans/p1/s1"
+   ],
+   "why": "about people more than about the bird; the lead keeps to the song itself and to the book’s words on it"
+  },
+  {
+   "say": "A young bird looks like the adults, with streaks of buff or orange on its back and on part of its wings.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; Size and look keeps the adult"
+  },
+  {
+   "say": "In Switzerland it breeds as high as 2,200 metres, up to where the trees end.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "the page ran long; Habitat keeps the gardens, which a child can see"
+  },
+  {
+   "say": "In winter it lives in much the same places, but stays off high ground, and off other open, exposed places.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In a drought or in hard weather, when other food is scarce, land snails matter most of all.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "the page ran long; the anvil line tells of the snails"
+  },
+  {
+   "say": "Nestlings get mainly animal food: worms, slugs, snails and the larvae of insects.",
+   "on": [
+    "wp:Feeding/p2/s4"
+   ],
+   "why": "the food line names nearly the same things"
+  },
+  {
+   "say": "Only the female sits on the eggs; an 1899 book has the male helping to some extent, and gives about a fortnight for the sitting.",
+   "on": [
+    "wp:Breeding_and_survival/p1/s3",
+    "nest4"
+   ],
+   "why": "Nesting is full; the days are shown as a figure, and the doubts tell where the two sources part"
+  },
+  {
+   "say": "An 1899 book says the young, presumably of the first brood, help to rear the second.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the book itself marks it as a presumption, and the article says nothing of it"
+  },
+  {
+   "say": "An 1899 book: the bird is an early breeder, and young may sometimes be found by the end of March.",
+   "on": [
+    "voice3"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "An 1899 book tells of a pair of thrushes that took over a Blackbird’s nest and held it against the owners.",
+   "on": [
+    "nest5"
+   ],
+   "why": "one case that the writer saw; weighed as a fun fact, and the three shown are things the bird does as a rule"
+  },
+  {
+   "say": "An egg is typically 2.7 cm by 2.0 cm and weighs 6.0 g; the 1899 book measures 1 inch by ·78 inch.",
+   "on": [
+    "wp:Breeding_and_survival/p1/s2",
+    "nest3"
+   ],
+   "why": "the page ran long; the book’s measure is no number of the proved data"
+  },
+  {
+   "say": "It is not usually found in groups, though in winter several may share a roost.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its usual call is a short, sharp “tsip”; when alarmed it gives a “chook-chook”.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "the page’s share of Wikipedia’s own words goes to the song written out"
+  },
+  {
+   "say": "An 1899 book says the Song-Thrush readily adopts the notes of other birds.",
+   "on": [
+    "voice5"
+   ],
+   "why": "the first fun fact tells of the mimicry with the article’s examples"
+  },
+  {
+   "say": "The cuckoo very rarely gets its egg raised by a song thrush, which knows an egg that does not look like its own; the birds of New Zealand have kept that skill for 130 years without cuckoos.",
+   "on": [
+    "wp:Breeding_and_survival/p1/s7",
+    "wp:Breeding_and_survival/p1/s9"
+   ],
+   "why": "weighed as a fun fact; it needs the cuckoo’s habit explained first, and three facts were shorter"
+  },
+  {
+   "say": "Sparrowhawks, little owls and cats may kill adults; magpies, jays and grey squirrels take eggs and nestlings.",
+   "on": [
+    "wp:Breeding_and_survival/p2/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In towns some thrushes are killed on roads, whose hard surface they use to smash snails; in gardens poison put out for slugs and snails may be a danger.",
+   "on": [
+    "wp:Status_and_conservation/p2/s6",
+    "wp:Status_and_conservation/p2/s7"
+   ],
+   "why": "the page ran long; Conservation keeps the falls in numbers and their likely causes"
+  },
+  {
+   "say": "Hunting goes on around the Mediterranean and is not thought to be a main cause of the falls; an 1899 book tells of numbers snared for the table, especially in Belgium.",
+   "on": [
+    "wp:As_food/p1/s2",
+    "habitat2"
+   ],
+   "why": "the page ran long, and the subject is hard for a young reader"
+  },
+  {
+   "say": "It has strayed to North America, where it is a rare vagrant, and there is one record from Colombia.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "stray birds, not a part of the range; the map fills none of those lands"
+  },
+  {
+   "say": "A football club, West Bromwich Albion, has the song thrush as its emblem and was once nicknamed The Throstles.",
+   "on": [
+    "wp:Relationship_with_humans/p7/s1",
+    "wp:Relationship_with_humans/p7/s2"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "British young have a 54.6% chance, on average, of living through their first year; of the adults, 62.2% live through a year.",
+   "on": [
+    "wp:Breeding_and_survival/p1/s5"
+   ],
+   "why": "two shares that need much explaining; the life span says it more plainly"
+  },
+  {
+   "say": "It has pink legs and feet, a yellowish bill, and warm yellow under the wing.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the look keeps to back and underside"
+  },
+  {
+   "say": "Why numbers fall is not exactly known. Lost hedgerows, crops sown in autumn instead of spring and possibly more pesticides may play a part.",
+   "on": [
+    "wp:Status_and_conservation/p2/s4"
+   ],
+   "why": "the page ran long; the note under the ruler of the falls names the likely cause"
+  },
+  {
+   "say": "The same book points out that the French word Mauvis means the Redwing, though in Scotland “Mavis” is the Song-Thrush.",
+   "on": [
+    "voice6"
+   ],
+   "why": "the page ran long; a note on a French word, not on the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 20 to 23.5 cm, and says it of the most widespread of the four subspecies; the 1899 book gives 9 inches, which is 22.9 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 0.36 m (its source is a paper on flight speeds) is shown and named as Wikidata’s; the card prints 34 cm.",
+  "The weight: Wikipedia’s 50 to 107 g is shown. Wikidata has 72 g marked as an adult’s weight and 6 g marked as a weight at birth, from one paper; neither is shown.",
+  "The clutch: Wikipedia has four or five, the 1899 book 4–6. Both are shown. Wikidata’s “litter size” of 3.9 is no whole number and is not shown.",
+  "Days on the eggs: Wikipedia has 10–17 days; Wikidata’s 14 days and the book’s “about a fortnight” lie inside that span and are not shown.",
+  "Who sits on the eggs: the article says the female sits alone; the 1899 book says the male assists to some extent. The page states neither; the two are kept among the candidates.",
+  "The nest’s lining: the article has mud and dry grass, the 1899 book rotten wood and dung. Both are shown, each as its source’s.",
+  "The eggs’ colour: the article has blue with light spots of black or purple, the book greenish-blue with blotches of black or rusty-brown. Both are shown.",
+  "The oldest bird: the article’s record is ten years and eight months; the 1899 book passes on, at second hand, one kept alive about fifteen years, most likely a caged bird, which the book does not say. Both are shown.",
+  "The song’s season: the 1899 book has it from very early in the year to the moult and again in autumn; the article gives months for two subspecies. The page shows the book’s “very early in the year” only.",
+  "The book’s name: the 1899 book heads the account “Turdus músicus, Linnæus”; the page writes Turdus musicus without the accent, which is the book’s mark of stress. That this is the card’s bird under an older name is the builder’s finding; the page says only that the book uses another name.",
+  "The map, Europe: a first form filled the continent for the book’s words on breeding across Europe; the second reader called that false, because the book ends the breeding lands in the south at the Pyrenees and the north of Italy and the continent holds lands beyond. Europe is now filled for the article’s sentence that has the bird breeding in most of it (clause “part”), and the book’s words stand among the places not drawn. The continent of the map’s set holds Iceland, the Faroe Islands and Svalbard, which no source in hand names for the bird, and the lands the article leaves out as breeding lands (most of Iberia, lowland Italy, southern Greece); the line under the map says the second.",
+  "The map, the British Islands: the book finds the bird all over them. By the rule of names they would be a fill of their own with the legend’s word “Lives”; the generator lets no sentence’s fill of Europe paint over the whole of a book’s fill, and such a fill would take the United Kingdom and Ireland out of the “Breeds” of the filled Europe and make the map say less. They are left to the fill of Europe. Belgium and Heligoland stand in the book’s sentence on the snaring of migrants, named in passing; neither is drawn by itself, and Belgium lies inside the filled Europe.",
+  "The map, the winter lands: Madeira, the Canaries, Northern Africa, Turkey (for the book’s “Asia Minor”) and Iran (for “Persia”) rest on the 1899 book alone as lands; the article names the Middle East and North Africa as winter regions, and none of the five lands by itself. Northern Africa is the map set’s own area of that name and holds Sudan and Western Sahara too. Nubia has no area.",
+  "The map, Russia in Asia: filled for the article’s word “Siberia”, named as the eastern end of the breeding range (clause “end”), and filled whole as ruled on 7 Dec 2026, though the article has the bird only to about 60 degrees north there and almost to Lake Baikal. The book’s “Asia to Lake Baikal” is not drawn.",
+  "The map, New Zealand: filled whole as “Lives” for the sentence that calls the bird common and widespread there (clause “named”). Another sentence tells of both main islands and of smaller islands around them; together they are the land, so it is not filled in parts. The birds are an introduced population. Australia is not filled: its sentence names only a small population around one city.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. Its sentence on regional Red Lists in two countries stands beside the status as the article’s.",
+  "The lead: the song is taken as what the bird is known for; the snail and the stone, which the game card tells of, stand under Food.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p2/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

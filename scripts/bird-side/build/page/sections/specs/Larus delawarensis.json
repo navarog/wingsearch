@@ -1,0 +1,697 @@
+{
+ "bird": "Larus delawarensis",
+ "slug": "ring-billed-gull",
+ "name": "Ring-Billed Gull",
+ "sources": {
+  "wikipedia": "Ring-billed_gull",
+  "wikidata": "Q754885"
+ },
+ "why": [
+  "The lead is the gull’s life beside people: the article has it on parking lots, taking what people drop or leave, and a 1903 book already counted it among the commonest birds of the continent. That is where a child meets this gull. The ring on the bill, which the bird is named for, opens the line on its look.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, Wikidata’s male against its female, the pairs of the east at their peak, and the usual length of a life against the oldest bird on record. The page has no picture, for the packet names no figure of the book. The map is the 1903 book’s, with Mexico as a winter land from a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The gull of the parking lot",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This gull is a well-known sight on the parking lots of North America. Large numbers can regularly be found gathered there.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It has adapted well to people: it takes food that they throw away, or even food they leave unwatched.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "On a crowded beach it is ready to steal food nobody is guarding, so many beach-goers think it a pest.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book counts it among the commonest species of North America, along the coasts and inland alike.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "No gull of eastern North America is more common.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Average length",
+       "stat": {
+        "id": "len",
+        "fig": "43–54",
+        "unit": "cm",
+        "as": "43 to 54 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "105–117",
+        "unit": "cm",
+        "as": "105 to 117 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "An adult’s weight",
+       "stat": {
+        "id": "weight",
+        "fig": "300–700",
+        "unit": "g",
+        "as": "300 to 700 grams",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its average length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male, on Wikidata",
+        "stat": {
+         "id": "wt-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "wt-f",
+         "wd": "P2067:2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its yellow bill is rather short and has a black ring. Head, neck and underside are white, back and wings silver grey, legs yellow; the wingtips are black and bear white “mirrors”.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The eyes are yellow, rimmed with red. A 1903 book has the iris straw-yellow, the edges of the eyelids red, and the feet greenish-yellow in life.",
+      "on": [
+       "wp:Description/p2/s2",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds near a lake or a river, or near the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book: in summer it is chiefly an inland bird, nesting on lakes and marshes; at other seasons it ranges along the coasts.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where people feed them by hand, the birds flock together: in parks and at docks, marinas and beaches.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a rat for “rodents”. The words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore: fish, insects, earthworms, rodents, grain and eggs may all be part of its food.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food on the wing, or picks things up as it walks, wades or swims.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It also robs other birds of their food, and it often scavenges.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "2–3, usually 3",
+        "to": "2–3, usually 3"
+       },
+       "whose": "The words of a 1903 book."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground, in a colony, often on an island. More and more of these gulls also nest on flat factory roofs.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book gives the measure of the eggs as 2.40 × 1.70. It names no unit there.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Here and there it is pushing out birds that are less aggressive, the common tern for one.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its natural predators are eagles, hawks and owls, and also foxes, coyotes, dogs, cats, raccoons and rats.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "North America at large",
+       "to": "North America at large"
+      }
+     },
+     {
+      "area": "CAN",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "mainly in British America",
+       "to": "mainly in British America"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "range3",
+       "from": "breeds in some of the U. S.",
+       "to": "mainly in British America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "breeds in some of the U. S.",
+       "to": "breeds in some of the U. S."
+      },
+      "why": "“some of” the land, and the book names no State; the United States stay filled as a part of North America, under “Lives”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "to far north",
+       "to": "to far north"
+      },
+      "why": "a direction: the book says how far north the bird breeds and names no land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "extends S. in winter to Mexico and Cuba",
+       "to": "extends S. in winter to Mexico and Cuba"
+      },
+      "why": "a limit (“extends S. … to”): the book says how far south the bird goes in winter; the two lands are ends of the range, not places of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole, though the book takes the bird south only to Mexico and Cuba. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "northern Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a 1903 book. Mexico is marked for winter by a sentence of Wikipedia’s that names only its north. The United States, where the bird breeds in the north and also winters, are shown only as part of North America. Cuba, Nova Scotia and British Columbia (named for its southwest) are not marked as winter lands. Western Europe, Ireland and Great Britain, which wanderers reach, are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "nd1",
+     "nd3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a native of North America. It breeds over most of Canada; in the United States it breeds in the north.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates. Most fly south: they head for the Gulf of Mexico, for northern Mexico, and for the Pacific and the Atlantic coast of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Some stay in Canada for the winter, where it is mildest: in the southwest of British Columbia, on the Pacific coast, and in Nova Scotia, on the Atlantic coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Western Europe sees it regularly as a wanderer. In Great Britain and Ireland, where several birds regularly spend the winter, it no longer counts as a rarity, though since about 2010 it has grown rarer again.",
+      "on": [
+       "wp:Vagrancy/p1/s1",
+       "wp:Vagrancy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In the 1990s, the peak, Great Britain had 77 of them a year on average. The 2010s brought just 16 a year, and 2020–2022 only six a year.",
+      "on": [
+       "wp:Vagrancy/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the late 1800s people hunted it for its feathers. Its numbers have recovered since.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "With the young birds and every population counted in, an estimate of 2006 put the total at 2.55 million birds. In 2018 the estimate was still the same.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Most pairs breeding in the east, about 1990",
+       "stat": {
+        "id": "pairs",
+        "fig": "875,000",
+        "unit": "pairs",
+        "as": "around 875,000 breeding pairs",
+        "on": [
+         "wp:Status/p1/s2"
+        ],
+        "q": "about"
+       },
+       "whose": "A slow decline followed, largely because their access to landfill sites as feeding places was cut down on purpose."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average life of one that grows up",
+        "stat": {
+         "id": "life",
+         "fig": "10.9",
+         "unit": "years",
+         "as": "10.9 years",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "The oldest on record",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "28",
+         "unit": "years",
+         "as": "28 years",
+         "on": [
+          "wp:Description/p3/s2"
+         ]
+        }
+       }
+      ],
+      "note": "That bird was alive when seen, in Cleveland in 2021."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Hawks are among the birds that hunt this gull. Yet ring-billed gulls have been seen chasing hawks, in pairs.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young ring-billed gull is largely brown. It needs three years to get its breeding plumage, and its look changes with every autumn moult.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Year after year it tends to stay true to its nesting place, if not to its mate.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The second half of its scientific name, delawarensis, points to the Delaware River.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book puts the word into English as “Of Delaware”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The first half, Larus, is Latin. The word seems to have meant a gull, or some other big seabird.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book gives it a second English name as well: the Common American Gull.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Bonaparte’s gull, which crosses the ocean too, went the other way in Great Britain in those years, from six a year to 12; why the two differ is not known.",
+   "on": [
+    "wp:Vagrancy/p1/s4"
+   ],
+   "why": "as much about another gull as about this one, and Range is full"
+  },
+  {
+   "say": "With fewer than ten a year for a whole decade it would be an official rarity in Great Britain once more.",
+   "on": [
+    "wp:Vagrancy/p1/s3"
+   ],
+   "why": "a rule of British record keeping; the line keeps the three yearly counts"
+  },
+  {
+   "say": "The peak of the east is also given as 1.75 million adults; young birds that do not breed yet and the birds of the west are left out of it.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "the same count said a second way; the figure of pairs stands"
+  },
+  {
+   "say": "A 1903 book’s measures of the bird: length 19.75, extent 48.50, wing 14.75, bill above 1.70, tarsus 2.10.",
+   "on": [
+    "size3"
+   ],
+   "why": "the proved data holds them only inside a quotation, and the passage names no unit; the article’s figures in centimetres stand"
+  },
+  {
+   "say": "A 1903 book: in a dried skin the feet are dusky bluish-green.",
+   "on": [
+    "size1"
+   ],
+   "why": "a note on museum skins; the line keeps the colour in life"
+  },
+  {
+   "say": "It is a gull of middle size.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ],
+   "why": "the three figures say how big it is"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 1150, in a unit for which the item page has no words.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "a figure without a readable unit is not shown; the article’s span of the wings stands"
+  },
+  {
+   "say": "A 1903 book has it breeding in some of the United States but mainly in British America, far to the north, and reaching Mexico and Cuba in winter.",
+   "on": [
+    "range3"
+   ],
+   "why": "the map’s legend and its box carry these words of the book; the lines under the map are the article’s"
+  },
+  {
+   "say": "The oldest bird as a fun fact of its own.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "a record by itself is no fun fact; it stands on the ruler of the life span, beside the usual length of a life"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the gull’s life beside people is taken as what it is known for (parking lots, food from people, the commonest gull). The ring on the bill, which the name speaks of, has one sentence in the article and none in the book; it opens the line on the bird’s look. A second reader holds the title against the lines under it, not the choice.",
+  "The length: the article calls 43 to 54 centimetres an average length, a span under the word average. The name over the figure keeps the word; the page does not say what it means.",
+  "The wingspan: the article’s 105 to 117 centimetres stands alone on the face. The card prints 122. Wikidata has 1150 with a unit the item page gives no words for (by its size millimetres, which would lie inside the article’s span); it is not shown. The 1903 book has “extent 48.50” and names no unit in the passage; the Key measures in inches, which would make about 123 centimetres, above the article’s span and close to the card’s. The proved data holds the book’s measures only inside a quotation, so they are no figures and stand on no ruler; they are among the candidates.",
+  "The weight: the article’s 300 to 700 grams for adults stands as the figure. Wikidata’s 566 grams for a male and 471 for a female, each marked as an adult’s weight and each with a source of its own, lie inside it and stand on a ruler of their own, named as Wikidata’s.",
+  "The clutch: no sentence of the article gives one, and Wikidata has none. The 1903 book’s words “2–3, usually 3” stand as the figure. The same passage gives the eggs’ measure without a unit; the line says so and does not turn it into centimetres.",
+  "The eyes and the legs: the article has yellow eyes with red rims and yellow legs; the 1903 book has a straw-yellow iris, red edges of the eyelids and feet that are greenish-yellow in life. They agree but for the tinge of the feet; both are told.",
+  "The numbers of birds: the 875,000 pairs are the peak of the east alone, about 1990, and the name over the figure says so. The total of 2.55 million (2006, and the same in 2018) is said in a line, because the generator has no unit for millions. The article gives no count of pairs for today.",
+  "The birds seen in Great Britain each year (77, 16, six) are said in a line: no unit word stands beside those numbers in the sentence, so they cannot be figures or rows of a ruler.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s section on the bird’s numbers names no Red List status, and the generator found no sentence that speaks of one, so status_read is empty.",
+  "The map, North America: the book’s first words are “North America at large”, which names the continent; by the guide a continent is filled where the book names it. The rulings of 7 Dec 2026 draw a region of the continent (“Eastern N. Am.”, “Temperate N. Am.”) as Canada and the United States; these words name the whole and no region, so the continent is filled as “Lives”, as Europe is for “Throughout Europe”. That fills lands no source names for the bird (Greenland, Central America beyond Mexico, the islands other than Cuba); the line under the legend says that the book goes south only to Mexico and Cuba.",
+  "The map, Canada: “British America” is taken as an older name of Canada and filled as “Breeds”; the legend’s word rests on the book’s “breeds … mainly in British America”. The article says the same of Canada in its first sentence.",
+  "The map, the United States: the book has the bird breeding in “some of the U. S.” and names no State; the article has it breeding in the north of the land and spending the winter mainly there. Filled as “Breeds” the whole land would say too much, and as “Winters” it would hide the breeding north. It keeps the fill of the continent, “Lives”; the book’s words stand among those not drawn, and the line under the map says that the bird both breeds and winters there.",
+  "The map, Mexico and Cuba: the book names both only as the southern ends of the winter range (“extends S. in winter to”), which the rule of names does not fill. Mexico is filled as “Winters” for the article’s first sentence, which names its north (clause “part”: the map’s set has no area for the north of Mexico, and the north is no small part of the land). Cuba is named by the book alone and keeps the fill of the continent; the line under the map says it is not marked for winter.",
+  "The map, British Columbia and Nova Scotia: one sentence of the article has some birds staying in Canada through the winter where it is mildest, and names the southwest of the one province and the Atlantic coast of the other. They are not marked as winter lands: the sentence speaks of some birds only, the southwest is a small part of British Columbia, and a winter fill would paint over Canada’s “Breeds” in two provinces where the article also has the bird breeding. The line under the map says so.",
+  "The map, Ireland and Great Britain: the article’s section on wandering birds says several regularly spend the winter in both and that the bird is no longer a rarity there; its counts for Great Britain run from 77 a year down to six. The page takes these for wanderers across the ocean (the section’s own word), a handful of birds cut off from the range, and does not fill the two lands or Western Europe; the line under the map says so. The ruling’s row on a land that a book gives as a visitor of a season could be read to fill them as “Winters”; the page keeps to the guide’s rule on a land named with a hedge.",
+  "“Here and there” in the line on the common tern stands for the article’s words on some areas; the article does not say which.",
+  "What the second readers doubted: the row “Its length” on the first ruler, which dropped the article’s word average (now “Its average length”); a first wording of the small line under the pairs, which had the gulls kept from feeding at landfill sites, where the article speaks of a policy that cut down their access to them; and a first wording of the line under the map, which had Wikipedia’s sentence add Mexico for winter, though the book names Mexico for winter too, as an end of the range. The line now says only whose sentence the mark rests on.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the wingspan (above).",
+  "Length: 53 statements and about 1,000 words on the face, at the top of the guide’s span; the map with its legend and its two lines takes about 190 of them."
+ ],
+ "status_read": []
+}

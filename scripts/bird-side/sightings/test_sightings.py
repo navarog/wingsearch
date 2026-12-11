@@ -1851,7 +1851,8 @@ class ThePieceOfAPage(unittest.TestCase):
 # without its mark. A page keeps the name the site gives it, and names_of lets that name win, so the bird's map
 # is named as its page is. Each entry is the page's name and the name slug_of gives. An entry that the site's
 # index no longer bears out fails, so that it goes on the day the two rules are one.
-NAMED_BY_ITS_PAGE = {'Callaeas wilsoni': ('north-island-k-kako', 'north-island-kokako')}
+NAMED_BY_ITS_PAGE = {'Callaeas wilsoni': ('north-island-k-kako', 'north-island-kokako'),
+                     'Mareca sibilatrix': ('chilo-wigeon', 'chiloe-wigeon')}
 
 
 def named_by_the_pages_build(bird):

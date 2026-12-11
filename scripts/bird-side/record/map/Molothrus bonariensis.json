@@ -1,0 +1,75 @@
+{
+ "bird": "Molothrus bonariensis",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "widely distributed in South America",
+   "fact": "map1"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Hab. Argentina, Paraguay, Bolivia, and Brazil",
+   "fact": "map2"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Hab. Argentina, Paraguay, Bolivia, and Brazil",
+   "fact": "map2"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Hab. Argentina, Paraguay, Bolivia, and Brazil",
+   "fact": "map2"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Hab. Argentina, Paraguay, Bolivia, and Brazil",
+   "fact": "map2"
+  },
+  {
+   "area": "PRI",
+   "kind": "lives",
+   "words": "mainland Puerto Rico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DOM",
+   "kind": "lives",
+   "words": "Dominican Republic",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUB",
+   "kind": "lives",
+   "words": "Cuba",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-FL",
+   "kind": "breeds",
+   "words": "southern Florida",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "including Patagonia",
+   "why": "named as a part of the Argentine country (“including”), not as a land of its own",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far south as Chupat",
+   "why": "the southern end of the range (“as far south as”), not a place of its own",
+   "fact": "nd2"
+  }
+ ]
+}

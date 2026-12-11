@@ -1,0 +1,109 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Line 1 is set in full capitals and agrees as capitals. Lines 2 and 3 are set in capitals and small capitals (large C + small caps for CHARADRIUS, all small caps for MELODUS; large M and F + small caps for MALE AND FEMALE), taken as type style, which gives the capitals of the words. A thin faint cross like '+' stands just before CHARADRIUS; it is lighter and thinner than the type and looks like a reader's pencil mark, not print; not certain.",
+   "words": "THE PIPING PLOVER. Charadrius melodus, Ord. PLATE CCCXXI.—Male and Female."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "During the spring and summer months, this pretty little Plover is found on the sandy beaches of our extensive coasts, from the southern point of the Floridas to the confines of Maine."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "As you proceed towards Labrador, you find it in every suitable place, as far as the Magdeleine Islands, on the sands of which I saw many that were paired and had eggs on the 11th of June, 1833."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "A small faint dot stands in the space after 'eastern', low in the line; it is fainter than the full stops and looks like a speck on the paper, not a mark of punctuation; not certain.",
+   "words": "It breeds on all parts of the eastern coast of the United States, wherever the locality is adapted to its habits."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "A tiny faint dot stands high in the space between 'Maryland,' and 'New'; looks like a speck.",
+   "words": "On the 3d of May, this bird was found with eggs on the Keys of the Floridas; about a month later, you may meet with it in the States of Maryland, New Jersey, and New York."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A short horizontal stroke stands above the right of the 'h' of 'approach', and a dot in the right margin after 'sandy'; both look like specks or pen marks, not print.",
+   "words": "Those which leave the south at the approach of spring, return to it about October; and during the whole winter you may find them on the sandy beaches, from South Carolina to the western coast of the Floridas."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The species, therefore, may be considered as resident with us."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In autumn, they go in flocks of twenty or thirty individuals,"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "and at times associate with other species, particularly the Turnstone, in whose company I have found them abundantly on the coast of Florida, in the winter months. They never proceed to any distance inland, even along the sandy margins of our largest rivers; nor are they seen along very rocky shores or places covered with deep mud."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'inundation' is divided at the line end (in-/undation).",
+   "words": "The favourite breeding stations of this species are low islands, mostly covered with drifting sand, having a scanty vegetation, and not liable to inundation."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "In such a place many pairs may be found, with nests thirty or forty yards apart."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The nest is sometimes placed at the foot of a tuft of withered grass, at other times in an exposed situation."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "A short low mark like '_' stands at the foot of the line right after 'the' before 'sand'; it is not shaped like a full stop or comma and looks like a printing blemish or speck; not certain. 'influence' is divided at the line end (in-/fluence).",
+   "words": "A cavity is merely scooped out in the soil, and there are deposited in it four eggs, which are in a great measure hatched by the heat which the sand acquires under the influence of a summer sun; but in rough weather, and always by night, the female is careful to sit upon them."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The eggs, which are four, and have their points placed together, measure one inch and one-eighth by seven and a half eighths, are pyriform, broad, and flatly rounded at the larger end, and tapering directly to the smaller, which is also rounded."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "Only one brood is raised in the season."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The young, which go abroad immediately after they are hatched, run with remarkable speed, and, at the least note of the parent bird indicative of danger, squat so closely on the sand that you may walk over them without seeing them."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The flight of this Plover is extremely rapid, as well as protracted."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "Their notes, which are so soft and mellow as nearly to resemble those of the sweetest songster of the forest, reach your ear long before you have espied the Piping Plover."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "At the approach of autumn, this species becomes almost mute, the colour of the plumage fades; and it is then very difficult for you to perceive one that may be only a few yards off, until it starts and runs or flies before you."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Their food consists of marine insects, minute shell-fish, and small sand-worms."
+  },
+  "nest10-1": {
+   "same": true,
+   "note": "'everywhere' is printed as one word.",
+   "words": "From Texas, along the whole coast, to the Magdeleine Islands, Gulf of St. Lawrence, breeding everywhere."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Great numbers spend the winter from South Carolina to the mouths of the Mississippi."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "The fractions are in small figures; read as 7 1/4, 6 3/4 and 15 1/2, as in the words. The words end before the semicolon that follows 15 1/2 in the print.",
+   "words": "Length to end of tail 7¼ inches, to end of claws 7, to end of wings 6¾; extent of wings 15½"
+  },
+  "size22-1": {
+   "same": true,
+   "words": "Weight 3 oz."
+  }
+ }
+}

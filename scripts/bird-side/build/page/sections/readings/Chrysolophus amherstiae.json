@@ -1,0 +1,712 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody could take the grown male for any other bird. He wears a cape of white and black at the nape, and a red crest.",
+   "key_sha256": "cf4cb96e3a5d509535ab84eb2bf01682ac6a7b9e9597e526cb076e7732c740fc",
+   "note": "\"It is unmistakable […]\" follows the sentence on the adult male. \"Nuchal\" means at the nape.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In display the cape can be lifted.",
+   "key_sha256": "897d3dc4bb6387fb3c8f7b4f8e00b37f7d99d7b866e795fc862ecc071865b331",
+   "note": "\"The 'cape' can […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s length: 100–120 cm",
+   "key_sha256": "8926b1a2fff252d53cb04955f09127c1b366bcc7ff9250fd302f7cb9a5780a13",
+   "note": "\"The adult male […] ... in length\": the number, unit, span and subject all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of that, his tail: 80 cm",
+   "key_sha256": "baf2f3958791740d1a4fa3783d6632478b656e7387faf8c0bb2da6fa337f0106",
+   "note": "\"its tail accounting […]\" is said of the adult male's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black bars cross his long, greyish-white tail, and red streaks mark its base.",
+   "key_sha256": "da948741b486eaa66470403ec13878ebead0cdd9ad5ab35ba689e9768a942ff7",
+   "note": "\"The long tail […]\" is said in the description of the adult male.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 speaks of a “pendent tippet”, a hanging cape: white, each feather tipped with a narrow, crescent-shaped band of dark green.",
+   "key_sha256": "ea1d3e941564675c63fb75a8c813e5ac0b1e4950e088b3c66c9ed4ae27c0e3bd",
+   "note": "Gould, The Birds of Asia, vol. 7, 1850–83: \"pendent tippet white, each feather tipped with a narrow, crescentic, dark green band\". \"Hanging cape\" is a fair gloss.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is white below, on belly and chest, and dark green on the back. His throat is scaled with green, his wings are brown and blue, and his rump is yellow.",
+   "key_sha256": "29053a1da0992dea380dac57490a8ee8618c7243576b8749ead7100e3ad10606",
+   "note": "\"the chest and […]\" is said in the adult male's description.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "eye1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eye is yellow, and the bare skin round the eye is blue-green.",
+   "key_sha256": "d342ea6d7f191d218bb334f98e37b8945bc32dacfa75da604d9037a83a568bcb",
+   "note": "\"has a yellow […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "eye1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 describes the irides as white, and the naked skin round the eyes as “light verditer-blue”.",
+   "key_sha256": "35ef1ca5baa2896787cd4aec8cb5b875de6ea776199ffe1b9a1d074d95f5531f",
+   "note": "Gould, 1850–83: \"Irides white; naked skin surrounding the eyes light verditer-blue\". The source kind and year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "fem1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hen is far plainer: mottled brown all over, and duller. She looks like a hen common pheasant (P. colchicus), only with finer bars.",
+   "key_sha256": "e745703268d070b387b1e69371ca20d36e22adc765aec7b6a25e00c44aed8802",
+   "note": "\"much less showy […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural home is forest that is dense and dark, with thick undergrowth.",
+   "key_sha256": "76b5a348fc064d597e50ab7b33f3fd11b89815398f1671a6a9c4151051b90313",
+   "note": "The ground says \"natural habitat, which […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Showy as the male is, these birds are very hard to see there.",
+   "key_sha256": "c178895ec16251010132f3f3e9ffe9be02cd939d9629f4ed5018d8ede47d21ec",
+   "note": "The ground says \"Despite the male's […]\"; \"there\" points back to that habitat.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So not much is known about what they do in the wild.",
+   "key_sha256": "e45a5cfedcfb39986210c1184c6584b589e5bd1c937ffa9cbc5dcf28f8165697",
+   "note": "The ground says \"little is known […]\"; \"not much is known about what they do\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food on the ground: leaves, grain and invertebrates.",
+   "key_sha256": "6e201c5547e6d55c897b0b0b771809429af4bc4a5a48eb3d5bc3cb70895979e0",
+   "note": "The ground says \"They feed on […]\"; the same three foods are given, only in another order.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is able to fly, yet it would rather run.",
+   "key_sha256": "4e6d2ef8f4239ce054c7b67efefbf6fbaae6aebb67bcf0bac88bf9a5cbfe7876",
+   "note": "The ground says \"Whilst they can […]\".",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Startled, it can burst upward suddenly, very fast, with a wing sound all its own.",
+   "key_sha256": "afa0f4875d324b917143b08f1a72df844dd858c530a8fe24e398e43eac3afc72",
+   "note": "The ground says \"if startled they […]\"; the line keeps the \"can\".",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When night comes, it roosts up in trees.",
+   "key_sha256": "0d9a7db3aaba70568c692d6a98222ac0fae4477000a8c2eaba67516e5235bce2",
+   "note": "The ground says \"roost in trees […]\".",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time the male calls: a metallic sound.",
+   "key_sha256": "77774e9ee3fba4955d3d9badce60778e0bf10ce27178e5e3e9eee40fef7ef7a7",
+   "note": "The ground says \"The male emits […]\".",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yunnan, Tibet (Xizang on the map) and Myanmar are each filled whole; the sentence names only Myanmar’s far north. Nepal and “the celestial empire”, which the book also names, are not drawn.",
+   "key_sha256": "5a1ab5c1e9267db6a21da6965bdd919906291cd5d2baf060d57a93a4c72c22d5",
+   "note": "The map grounds list \"Lives: Yunnan, Xizang, Myanmar\" and say Wikipedia's words are \"far northern Myanmar\". They list the \"Napaulese territory\" and \"the celestial empire\" as \"Named in the book, not drawn\", which matches the line.",
+   "rests_on": [
+    "range3",
+    "range1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native home is the south-west of China and the far north of Myanmar. People have brought it to other places as well.",
+   "key_sha256": "c005626303203e2f12224f5406b7ea2a3631d9fec6be2b224177cf0aacedf133",
+   "note": "The ground says \"native to southwestern […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England a population of birds gone wild once kept itself going; its stronghold was the west of Bedfordshire.",
+   "key_sha256": "12dc10acd8338afbc34485b986dcb25cae132bb3b13b88fb456a73efd69103ea",
+   "note": "\"A self-supporting […]\": the source's past tense carries \"once\" well enough.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Britain’s brought-in birds are thought to be gone, locally, since 2015. Occasional later sightings, all over the UK, are probably escapees from private collections.",
+   "key_sha256": "626de8955083016ef7338f850105a0191a7a94f232c57d5d933f93f84e106b0c",
+   "note": "\"believed to have […]\" and \"likely due to […]\" are kept as \"thought\" and \"probably\"; \"throughout the UK\" matches \"all over the UK\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says that when Lady Amherst brought two examples home, nothing certain was known of the country they came from.",
+   "key_sha256": "cfa85afea02e36e0a947612d46b9bc7625e8141752b99bff6356885394ed3421",
+   "note": "\"nothing certain was known of ... the country of which they were natives\" when Lady Amherst brought home the two examples; Gould's Birds of Asia, 1850–83, is a book of those years.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England the bird declined. One reason given: Eurasian goshawks preyed on it. When the pheasants were brought in, the goshawk was largely missing from the island.",
+   "key_sha256": "59e52ae3b788e3ffe852eaf60d4e81fc95981f5d8572de20f58d8839cfc279c3",
+   "note": "\"Reasons for the decline ... include predation by […]\": the line keeps \"largely\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another: Reeves’s muntjac, brought in by people as well, browsed the understorey of the woods away.",
+   "key_sha256": "e58485674dadc23c665c9c4687a97cf9d13113e02cc1dfd37dd59b59c74fed6e",
+   "note": "\"destruction of woodland […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A third: lost habitat. More hardwood forest was felled and replaced with commercial softwoods that have no understorey, and people used other woods more for recreation.",
+   "key_sha256": "e477185772b1a88205e39c0feec9163269479cf383ecf0dcbf22381f0c3ec4a4",
+   "note": "\"loss of habitat […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 counts six specimens, every one a male, and says they are probably all that had yet been collected.",
+   "key_sha256": "91f0d87d00df4d0d38176f54fe004ed2befd0e934b50e0701eb725c579791df6",
+   "note": "\"The six specimens enumerated, all of which are males, are probably all that have yet been collected\": the hedge \"probably\" is kept.",
+   "rests_on": [
+    "name6"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer wrote that it would give him great pleasure to see a female.",
+   "key_sha256": "a14e992f9748a1d7055a48e8a6dad20a964afcd0cc37b72832ef4f1e778a2a2b",
+   "note": "\"It would give me great pleasure to see a female of this fine bird\": the writer of the same book.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same writer had no doubt it could be kept in aviaries as easily as its near ally, the Golden Pheasant. His ardent wish, he wrote, was to see it so before he left this world.",
+   "key_sha256": "7cf95bc999691e5b8c96d00218f93f288629debb2ddcaa7ab11323830a081414",
+   "note": "\"would, doubtless, be as easily kept in our aviaries as its near ally the Golden Pheasant; and it is my ardent wish to see it thus located before I leave this lower world\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the golden pheasant populations of today, most have this bird somewhere in their ancestry, a trace at the least.",
+   "key_sha256": "153e19ecdadb36b65f954ffbaf8d6b441c777a19cb109369031870771cc8d392",
+   "note": "\"Most of the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England it was recorded breeding a great deal with golden pheasants, brought there too and more numerous, and less with common pheasants.",
+   "key_sha256": "0839896f1ccb4563133f80c102b5911cb40ff142ccdb2fc12872df0f7135164c",
+   "note": "The ground says they were \"recorded […]\". The line keeps all of this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls this bird Lady Amherst’s pheasant. Chinese copper pheasant, it says, is a name sometimes used for it too.",
+   "key_sha256": "0f329bda401c70471d4bd2721a2d270d43396a0d81d89d2682adc7e2fe98ae2d",
+   "note": "The article's title name is \"Lady Amherst's pheasant\", and it says the bird \"is also sometimes […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name Lady Amherst’s pheasant and the word amherstiae both honour Sarah Amherst. It was her doing that the first specimen went to London, in 1828.",
+   "key_sha256": "b9ece4b0d19d6938b1ff6fceea7a7b86f37b74901316cb97162f57e2e17d3943",
+   "note": "The ground says \"The English name […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 heads its account with the scientific name Thaumalea amherstiæ and the English name Lady Amherst’s Pheasant.",
+   "key_sha256": "1be597b28a3f575211a4707059af69939f899464d7120fa6f175490dc4a8a649",
+   "note": "The heading reads \"THAUMALEA AMHERSTIÆ. Lady Amherst's Pheasant.\" The source is Gould's Birds of Asia, a book of 1850–83, as the line says.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its figure, it says, was drawn from one of Lady Amherst’s two specimens, by then in a collection bequeathed to the town of Liverpool.",
+   "key_sha256": "78077f10fc2f7fc6780cc597bbc9b3a6b57c46894fa2a234bb44e3526f49d2df",
+   "note": "Gould says one of \"her two specimens\" \"now forms part of the fine collection bequeathed by his lordship to the town of Liverpool; it is from this specimen that my figure was taken\".",
+   "rests_on": [
+    "name5"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chrysolophus, the name of its genus, means “with golden crest”. The word is Ancient Greek.",
+   "key_sha256": "06d7733a1970dc933c092c76692c3bdcd08d89f01c59ab94b87d5ab67739d948",
+   "note": "The ground says \"The genus name […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A close relative, and slightly smaller, is C. pictus, the golden pheasant.",
+   "key_sha256": "4ece8be6d75a9325b9660681c5ca32468075a3644aa458e8f414a6490782c847",
+   "note": "The ground says this species is […]\". So the golden pheasant is the slightly smaller one, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Wikidata has only a “litter size” of 6.5, which is no whole number and is not shown as a count. Read for it: Wikipedia, “Lady Amherst's pheasant”, the revision of 5 December 2026: no sentence, list or caption speaks of eggs. Wikidata, item Q385750, as it stood on 14 November 2026: a “litter size” of 6.5 and no other count of eggs. Gould, 1850–83, the unnumbered page of the account: no eggs in the passages held; the book knows the bird only from six skins.",
+   "key_sha256": "d711ef7d2da5e96a304d534ed63a727d98f18492d28d7fd88ba4a209f74a553e",
+   "note": "The article has no word on eggs anywhere, and Wikidata gives only \"litter size: 6.5\", so the main claim holds. But Gould's passages say \"six specimens enumerated, all of which are males\"; they never call them skins, nor say the book knows the bird only from them."
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Lady Amherst's pheasant”, the revision of 5 December 2026: no sentence, list or caption gives one. Wikidata, item Q385750, as it stood on 14 November 2026: no mass. Gould, 1850–83, the unnumbered page of the account: none in the passages held.",
+   "key_sha256": "1a71cd0fe8b73f3f0b4fb786f21a4e97d73d6b1b556eb5a4d14e1fd1ee7882cb",
+   "note": "No sentence, list, caption or box row of the article gives a weight. Wikidata lists no mass (P2067), and the Gould passages give none."
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail makes up most of a grown male’s length.",
+   "key_sha256": "9d9bf9d120d8839baa5f3aeab91da8aeac5757d83a1e337e37b665474285b072",
+   "note": "The ground says \"100–120 cm ... its tail accounting […]\". 80 cm is more than half of even the 120 cm upper figure.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “brought into the Napaulese territory, from some distant country to the eastwards”, and the map does not draw it: two specimens were carried there from a land farther east; the book does not give Nepal as a home of the bird.",
+   "key_sha256": "b7a391c8bc37f03208a5b08b1c7aa1969fd8fd70345f203f451199aa88afec08",
+   "note": "The book says Hodgson 'obtained two specimens which had been brought into the Napaulese territory, from some distant country to the eastwards'. That supports the line that they came from farther east and that Nepal is not given as the bird's home.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the part of the celestial empire in which it dwells”, and the map does not draw it: an old name for China, given here without the part that is meant; another passage of the book names the parts, Yunnan and Tibet, and the map fills those and not China whole.",
+   "key_sha256": "f08e77e097e406ea269a72804f1ca01b57959a8734c8b1c17fc498425233fd44",
+   "note": "'The celestial empire' is the book's name for China, and the sentence does not say which part. Another passage gives 'the Chinese province of Yunnan and the adjoining region of Tibet', and the map lists Yunnan and Xizang, not China whole. The line drops that passage's 'believed', which note-4 keeps.",
+   "rests_on": [
+    "habits1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yunnan and Tibet are filled whole from a book of 1850–83, which gives the province and “the adjoining region of Tibet” as what was then believed; Myanmar, whole, for a sentence of Wikipedia’s that names only its far north. China is not filled beyond Yunnan and Tibet, though the first line below gives the bird its south-west. England, where the brought-in birds are believed gone since 2015, and the rest of the United Kingdom are not filled. Nepal, into which the book says two specimens were brought, is not drawn.",
+   "key_sha256": "1a763f1f6e3b1191aea5fdb45513ed06e2222f125d04bf904f6b6accf39228f0",
+   "note": "Each part matches its ground: 'believed that the bird is an inhabitant of … Yunnan and the adjoining region of Tibet', 'far northern Myanmar', 'introduced British populations […]', and the two specimens 'brought into the Napaulese territory'. The map lists only Yunnan, Xizang and Myanmar.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "habits1",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Yunnan” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “believed that the bird is an inhabitant of the Chinese province of Yunnan and the adjoining region of Tibet”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "17df31cc0852eb9ca857ffc4b1d94419466c9f6cf785bec302f3097d4e740bbe",
+   "note": "The book names 'the Chinese province of Yunnan' and says the bird is 'an inhabitant' of it, which carries 'Lives'. The claim is hedged as 'it is now, however, believed', and the page's note keeps that hedge.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Xizang” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “believed that the bird is an inhabitant of the Chinese province of Yunnan and the adjoining region of Tibet”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d64e8e5acd85f5acec7b89b1c207bb4d70f0c249cb1b5bf266b32ae127c1812f",
+   "note": "'the adjoining region of Tibet' names Tibet, and the bird is said to be 'an inhabitant' there. The book means only the part next to Yunnan, which the rule allows; Xizang lies within Tibet.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “far northern Myanmar”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b599e51dca2c947a930f3d46624fc7d36f302f4f7aa8a55bcf185faa24e39b08",
+   "note": "'The species is […]' says the bird lives in a part of Myanmar. The rule lets that part fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9c3226d78a5488498f94496e25a3062f383f9e192c83738c2d8df257a0631104",
+   "note": "The sentence says only 'evaluated as Least […]', with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan, as Wikidata has it",
+   "key_sha256": "40d488728ab3c2c3d505f8242d580dbe6f29f79b55faedab8231b3a3849b45f2",
+   "note": "The row shows 78 cm, and Wikidata's 'wingspan: 78 centimetre' is the figure under it.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cape, a red crest and a long tail",
+   "key_sha256": "946a8402f6d016e6dd676c4d5398f54a1c1591444e6d0b25b1e15abd2400d536",
+   "note": "The grounds carry all three things: 'nuchal cape which […]' and 'The long tail […]…'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "e9b3909e6f5d14673dd99cbe9b739cf4bead00f8145ddf99b6175ec165d75659",
+   "note": "Everything under the title is plumage and appearance of the male, the eye and the female, as in 'the chest and […]…' and 'The female is […]…'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "size1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Wikidata has only a “litter size” of 6.5, which is no whole number and is not shown as a count. Read for it: Wikipedia, “Lady Amherst's pheasant”, the revision of 5 December 2026: no sentence, list or caption speaks of eggs. Wikidata, item Q385750, as it stood on 14 November 2026: a “litter size” of 6.5 and no other count of eggs. Gould, 1850–83, the unnumbered page of the account: no eggs in the passages held.",
+   "key_sha256": "c48acd94b5ab472997d32211358acddbd5116b2bbe0a245e6357f21067a77e86",
+   "note": "No sentence, list, caption or box row of the article mentions eggs or clutches. Wikidata's only egg-related statement is P7725 \"litter size: 6.5\", and none of the Gould passages held speak of eggs."
+  },
+  {
+   "bird": "Chrysolophus amherstiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Yunnan and Tibet are filled whole from a book of 1850–83, which gives the province and “the adjoining region of Tibet” as what was then believed; Myanmar, whole, for a sentence of Wikipedia’s that names only its far north. China is not filled outside the book’s two lands, though the first line below gives the bird its south-west. England, where the brought-in birds are believed gone since 2015, and the rest of the United Kingdom are not filled. Nepal, into which the book says two specimens were brought, is not drawn.",
+   "key_sha256": "067663e01bdfa2f4d24d9f7b43a85b1364e6d8a18585f3ca77e784774dde65a0",
+   "note": "Each part matches its grounds. The book says \"now, however, believed that the bird is an inhabitant of the Chinese province of Yunnan and the adjoining region of Tibet\", and the note admits Tibet and Myanmar (\"far northern Myanmar\") are filled whole. \"The introduced British […]\" carries the UK line, and \"two specimens which had been brought into the Napaulese territory\" carries Nepal, which the map lists as named but not drawn.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "habits1",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range2"
+   ]
+  }
+ ]
+}

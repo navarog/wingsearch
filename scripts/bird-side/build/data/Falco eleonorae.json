@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco eleonorae",
+ "common": "Eleonora's Falcon",
+ "card": {
+  "id": 107,
+  "common": "Eleonora's Falcon",
+  "set": "european",
+  "points": 6.0,
+  "wingspan_cm": 95,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "Eleonora of Arborea was the first European ruler to outlaw hunting bird nests, in 1392.",
+  "power": "Roll all dice not in the birdfeeder. If any are [rodent], place 1 [egg] on this card.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Falco eleonorae.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 36,
+  "volumes_not_searched": 0,
+  "headings_found": 6,
+  "lines_to_read": 29,
+  "read_by_a_person": "Read on the text layer, 8 Dec 2026, every leaf the look and the bird’s row name. The one heading of this bird stands in Irby’s Ornithology of the Straits of Gibraltar (1895), leaf 238, “204. Falco eleonoræ, Gené. The Eleonora Falcon.”: a book that is out, because no held file shows the ground for its words, so nothing of it is used. The leaf the row names, Gould’s Birds of Great Britain, vol. 1 (1873), leaf 227, is the account of the Hobby (“FALCO SUBBUTEO, Linn. Hobby.”); the name stands there once, in passing, among the falcons of Algeria. No volume of the build has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

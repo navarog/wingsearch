@@ -1,0 +1,53 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines read FALCO GYRFALCO, Linn. / Norwegian or Gyrfalcon. ('Linn.' in small italic after the comma).",
+   "words": "FALCO GYRFALCO, Linn. Norwegian or Gyrfalcon."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Long dash after 'age' and the round brackets about 'which are also of the same colour' as given.",
+   "words": "The young Gyrfalcon, on leaving the nest, is much darker than a young Icelander of the same age—the back, wings, and tail being of a nearly uniform blackish brown, while the feathers of the under surface (which are also of the same colour) are but narrowly edged with white."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Semicolon after 'Finland' as given.",
+   "words": "The countries inhabited by the Gyrfalcon are Norway, Lapland, and Finland; in all probability it is also found in the northern parts of Russia, if not in Siberia."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It habitually breeds in the three countries first mentioned, and probably also in the two latter."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "Semicolon after 'latitudes' as given.",
+   "words": "In autumn many of the young and, doubtless, some of the old birds proceed directly south, and winter in more temperate latitudes; thus it is at that season that it appears in Holland."
+  },
+  "nest19-1": {
+   "same": true,
+   "note": "'Wheelwright’s' has a curly apostrophe in the print, as given; 'Dovre fjeld' is two words with a small f, followed by a semicolon; 'July 1856,' as given.",
+   "words": "I can confirm Mr. Wheelwright’s assertion that the Gyrfalcon inhabits the Dovre fjeld; for, although I did not see it during my visit to that elevated region in July 1856, a large rock was pointed out to me by a most trustworthy person as a place where the bird annually constructs its nest and rears its young."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "The print goes on after 'Bustard' with a semicolon and more words; these lie after the last word given and were not compared.",
+   "words": "It may be expected that I should give some account of the estimation in which this noble bird was formerly held in the palmy days of falconry, when it was commonly employed to capture the Crane, the Wild Goose, and the Bustard"
+  },
+  "name21-1": {
+   "same": true,
+   "words": "To render my meaning more apparent, I must inform those of my readers who are not well versed in ornithology that it is a question among naturalists whether the Norwegian, the Iceland, and the Greenland Falcons are one and the same species, or whether each possesses characters of sufficient importance to distinguish it from its congeners. Whatever conclusions some may have arrived at with regard to their specific value, I for my own part cannot but regard them as distinct from each other."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "'Falco peregrinus' is in italics; the print goes on after 'that species.' with another sentence, not compared.",
+   "words": "The true Gyrfalcon or Norwegian bird is by far the darkest in colour, and somewhat the smallest in size, the fully adult male being but little larger and having wings scarcely longer than the female of Falco peregrinus, to which it assimilates rather closely in colouring and in possessing the beautiful greyish bloom which pervades the plumage of that species."
+  },
+  "name22-1": {
+   "same": true,
+   "note": "No comma after 'greater' in the print, as given.",
+   "words": "It will not, however, be superfluous to mention that the present bird was held in as great, if not greater estimation than any other member of the family to which it belongs."
+  }
+ }
+}

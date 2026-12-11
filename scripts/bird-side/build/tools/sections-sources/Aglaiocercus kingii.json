@@ -1,0 +1,26 @@
+{
+ "bird": "Aglaiocercus kingii",
+ "files": {
+  "sections/wikipedia/Long-tailed_sylph.html": {
+   "url": "https://en.wikipedia.org/wiki/Long-tailed_sylph",
+   "fetched": "2026-12-07T20:28:13Z",
+   "bytes": 141299,
+   "sha256": "0ea37f0a6811f50bc6b6c5ea7044be7bc14206736a5e95e3388fe60c39418d86",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q432073.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q432073.json",
+   "fetched": "2026-12-05T05:39:19Z",
+   "bytes": 112071,
+   "sha256": "b5ccc3583d936424f7c84c188b6b8aa57e110a8287dd6522241e9b0b962b7784",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q432073.html": {
+   "url": "https://www.wikidata.org/wiki/Q432073",
+   "fetched": "2026-12-07T20:28:23Z",
+   "bytes": 404626,
+   "sha256": "2d218aec31dd774e593c22befd11117fe7c21c942ba21e6a557e4e6fe24a068b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

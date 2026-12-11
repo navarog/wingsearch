@@ -1,0 +1,26 @@
+{
+ "bird": "Cardellina canadensis",
+ "files": {
+  "sections/wikipedia/Canada_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Canada_warbler",
+   "fetched": "2026-12-07T16:36:37Z",
+   "bytes": 282579,
+   "sha256": "2b21a28204bded343076c7ec9da9e1058cf3b80c86faecc1bf4812343dfa39f2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27076004.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27076004.json",
+   "fetched": "2026-12-05T05:43:31Z",
+   "bytes": 139281,
+   "sha256": "a33c361017e0a0f68d7549c36af5ddf7fd65fbe9427c6ef1e86256ed39981fbc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27076004.html": {
+   "url": "https://www.wikidata.org/wiki/Q27076004",
+   "fetched": "2026-12-07T16:36:42Z",
+   "bytes": 506437,
+   "sha256": "9f386e27ee95e9205b6078b2fe266715bb8a8519801751206cf79a060e2b239a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

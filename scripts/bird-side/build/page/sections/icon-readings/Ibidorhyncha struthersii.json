@@ -1,0 +1,23 @@
+{
+ "bird": "Ibidorhyncha struthersii",
+ "readings": [
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side, head to the right: large eye, feelers, folded wings along the back and long bent hind legs (could also be: a cricket or locust; at small size the broken lines could be taken for a fly or another winged insect)",
+   "verdict": "fits",
+   "note": "The picture shows a grasshopper from the side with folded wings and long bent hind legs, the animal the word names.",
+   "round": "620"
+  },
+  {
+   "icon": "lorc/maggot",
+   "word": "caddisfly and mayfly larvae",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "on a closer look a fat grub (beetle larva) curled into a C, seen from the side: a lumpy ringed back, short legs inside the curve, a round head with jaws at the lower right (could also be: a head of broccoli or cauliflower, a bushy tree or a cloud at a glance; also a curled shrimp or a snail; the grub is likelier on a closer look, but only then)",
+   "verdict": "stand-in",
+   "note": "On a closer look it is a fat C-curled grub of the beetle-larva sort, so an insect larva but neither a caddisfly larva in its case nor a slender three-tailed mayfly larva, and at a glance it is hard to read and can be taken for broccoli or a bushy tree.",
+   "round": "620"
+  }
+ ]
+}

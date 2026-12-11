@@ -1,0 +1,26 @@
+{
+ "bird": "Mimus polyglottos",
+ "files": {
+  "sections/wikipedia/Northern_mockingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_mockingbird",
+   "fetched": "2026-12-08T00:08:10Z",
+   "bytes": 477842,
+   "sha256": "54e72b6dd6af5620ff926e0958011c6a079e8d70b58082ef4f609db560262938",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q829683.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q829683.json",
+   "fetched": "2026-12-05T02:44:13Z",
+   "bytes": 162169,
+   "sha256": "637125580be9912d362660a02b33d397ace6ee95d4186772af4e735579190a65",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q829683.html": {
+   "url": "https://www.wikidata.org/wiki/Q829683",
+   "fetched": "2026-12-08T00:08:20Z",
+   "bytes": 588733,
+   "sha256": "a7280a0518082fd1e453192c4c6cb9cccbac3ebb89619892abf673648cbf6b91",
+   "licence": "CC0 1.0"
+  }
+ }
+}

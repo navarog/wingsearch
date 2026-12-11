@@ -1,0 +1,38 @@
+{
+ "bird": "Columbina talpacoti",
+ "fills": [
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "map1"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay",
+   "fact": "map2"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Northern Argentina",
+   "fact": "map3"
+  },
+  {
+   "area": "PER",
+   "kind": "all-year",
+   "words": "Peru",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TTO",
+   "kind": "all-year",
+   "words": "Trinidad and Tobago",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

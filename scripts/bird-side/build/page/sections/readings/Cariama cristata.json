@@ -1,0 +1,814 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cariama cristata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually keeps to the ground and walks. Where it lives, it can easily outrun a person.",
+   "key_sha256": "c9f0b5633143a3427b0ff15d90aae0f735559b4d637975f254f8d3e391bb7daa",
+   "note": "Matches \"usually walks on […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On foot, fleeing a car: up to 25 […]",
+   "key_sha256": "540c5292cb8905b75055c81717eb955edd01c2db6020a43481d26bf31555aae9",
+   "note": "\"flee a car […]\": the number, the unit and the hedge \"up to\" are the sentence's.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "legs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are very long and the colour of salmon; its beak is reddish.",
+   "key_sha256": "3c3fa6ca1c31fdf7e7760a41ba401378091d7acc5c377c85cf1fe22d94d67a87",
+   "note": "\"a reddish beak […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 75–90 cm",
+   "key_sha256": "3d34e851fa6c0f81dcbe06e32ad2266efc73c63f6babf92b7bc9edc54c04f8d3",
+   "note": "\"around 75 to […] ... long\": the span and unit match, and \"about\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 1.5–2.2 kg",
+   "key_sha256": "e00e995e561b4e4213f25bf6cbc5ae954af30b89a4695326d126f6adf5c8a06f",
+   "note": "\"weighs about 1.5 […]\": the span, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are a little larger than females.",
+   "key_sha256": "f2fe93ff95903b5062a69e7514d7c12794699c2977c8982f43c2fb15a684fc61",
+   "note": "\"The males are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "lenbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives a whole length of 32·0 inches, with the wing 14·0 and the tail 14·0.",
+   "key_sha256": "015d2e608a5aec09a7bdde3586c80247f894b83a102939d7e34d05015b67adfa",
+   "note": "Sclater and Hudson's Argentine Ornithology, 1888–89, gives \"whole length 32·0 inches, wing 14·0, tail 14·0\"; the year and the figures match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is greyish brown, finely marked and barred in dark brown and black; the belly is white.",
+   "key_sha256": "09377bd3763d1a07220617bd5afcb04d5e1026707767d5b0cdd6e4f643f9b974",
+   "note": "\"greyish-brown plumage […] ... white on belly\"; leaving out the pale brown head is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "crest",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soft feathers rise where the bill begins and make a distinctive crest, shaped like a fan.",
+   "key_sha256": "c966e252cf621ba75db849e5f20b568ed34683b1a8d08d24c17c98e17f38af26",
+   "note": "\"Soft feathers emerge […].\"",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers grassland over every other kind of country.",
+   "key_sha256": "bc5d21a137fe4946ca06de489d503f9ef306c2d9326086f7cdfdbc8c80c5f097",
+   "note": "\"prefers grassland habitat […]\" is restated as preferring it over every other kind of country.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It frequents fairly dry, semi-open country, such as savannas and ranchlands, thorny scrub, semi-arid woodland, and grassy hills close to woods.",
+   "key_sha256": "68e2c3cbeceeef5eed4b5e4497f896fc0cc8ed6b07c40ff9050c2c8ca60d9df4",
+   "note": "The line matches 'semi-open and […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "elev",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One can find it as high up as 2,000 m.",
+   "key_sha256": "49bc79b805e5aec06c5f4bbccd6fb696cea340c14f90115e247ba9b9fb664b54",
+   "note": "'As high up as 2,000 m' keeps the limit of 'found at elevations […])'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its diet is mainly arthropods, such as spiders, ants, beetles and grasshoppers, along with insect larvae and small vertebrates: rodents, snakes, lizards, amphibians and others.",
+   "key_sha256": "3f8972526dcae0b6fd95669e9a29fac1332150b1eb7e79fb0c679080f943f605",
+   "note": "In the source 'mainly consist of' covers the whole list: arthropods, insect larvae, lizards […]. The line puts 'mainly' on arthropods alone and adds the rest with 'along with', which can be read as making larvae and vertebrates minor.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "throw",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts animals with backbones in an unusual way: it picks the prey up in its beak and throws it down on the ground, over and over, till the prey is dead or stunned.",
+   "key_sha256": "18720aa5165fa81d9531e81365f9d0aad0f95a5a74ac81e527d176a1e00ec1a5",
+   "note": "This matches 'pick the prey […]', said of vertebrate prey.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "foodbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it feeds principally upon insects and caterpillars, but also eats berries and fleshy fruits and, it is said, snakes and other reptiles.",
+   "key_sha256": "296ea105cff9180e0a013f33a691c5221a833b311a98bc4528fec60229aabbd1",
+   "note": "The grounds show a book (Sclater and Hudson, Argentine Ornithology) dated 1888–89. The line quotes its words faithfully, keeping the hedge 'it is said'.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–3 eggs",
+   "key_sha256": "b510bf49041970e1bcd83f0ffb331fd4ecf39318f81ed21ee9b42b275d3328a7",
+   "note": "'Usually 2–3 eggs' matches 'Typically, 2–3 […]'.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 24–30 days",
+   "key_sha256": "9d0f1c6d7bf1f83e3c8d43f9978d45f0b83fc652cbd9417e66aae97c22516237",
+   "note": "'Incubation ... lasting 24–30 days' is the figure, and 'Days on the eggs' names it rightly.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks can leave the nest at: about 14 days",
+   "key_sha256": "d5418a8bf4fd7d812829ba4092a4f29e0bb51ac2f9fef4dec33913c8878fd6cf",
+   "note": "'About 14 days' keeps the hedge of 'At around 14 […]'.",
+   "rests_on": [
+    "wp:Reproduction/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically nests in a low tree or a bush. A grown bird can then reach its nest from the ground in short hops or flutters, without flying.",
+   "key_sha256": "7182eea4e620209e6f0fe56f572acdae293cd301ae3a7831fc0ada4143da8202",
+   "note": "This matches 'typically nests on […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white with soft spots, and both parents sit on them.",
+   "key_sha256": "ebbaef76a8c1cedde58d5b5ef1a4d7c9874fa45aaf54449a44e139681a95883b",
+   "note": "'White, softly spotted eggs' and 'Incubation is done […]' carry the line.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1",
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "eggsbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it breeds in low bushes and lays two roundish, spotted eggs.",
+   "key_sha256": "4ec85a0c02706355b3cde745796012d20bf072555664cc6ee4dc5c5f37278877",
+   "note": "The book (Sclater and Hudson, 1888–89) says \"It breeds in low bushes; and lays two roundish, spotted eggs\". The line matches this.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seriemas are wary birds. They are active by day and hold territories.",
+   "key_sha256": "f39bcd8b955116c7a307519e44e623702109dc0f60e7aabed885db9dcba8f814",
+   "note": "The ground says \"Seriemas are wary […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song can be heard from several kilometres off. It sings in full mainly at dawn and, less, at dusk.",
+   "key_sha256": "c3fe4d59dc69875c98af4e5b76bf3e7519b34ea64808b6a1b0a01daa37f1b0b8",
+   "note": "The grounds say \"can be heard […]\" and \"Full vocal activity […]\". The line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Voice/p2/s4",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "songbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that in the Campos the traveller frequently hears its loud screaming cry.",
+   "key_sha256": "8d9cac75e5bba572d8e1e195009872cd7cf55b73fac273cee711a4e4b453d752",
+   "note": "The book (1888–89) says \"in the Campos, where the traveller frequently hears its loud screaming cry\". The line matches this.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "fight1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird may defend its territory in a fight. In one, two birds leapt at one another feet first, flapping to stay balanced.",
+   "key_sha256": "111aa5a9c5ca7d6bf852ffb0e1501769c7e80a114c45898e60fc209f94ae83ee",
+   "note": "\"Territorial defence may […]\" carries the hedged first sentence. \"In one conflict […]\" carries the second.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the book speaks of the Campos of S.E. Brazil. Argentina is not filled for the book, which gives the Argentine Republic only as hearsay (“it is said”); it is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "d5cd500611fcd88e9268e905fff6a1716123ffd0b2cd8de9825603ed0313b758",
+   "note": "The book says \"Campos of S.E. Brazil\" and gives Argentina only with \"it is said\". The legend fills Argentina from Wikipedia's \"northeastern Argentina\" and lists the book's Argentine words as \"not drawn\".",
+   "rests_on": [
+    "range2",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in South America: in most of Brazil’s centre and east, in the east and south-east of Bolivia, in Paraguay, in Uruguay, and in Argentina’s north-east and centre.",
+   "key_sha256": "e28cbb708365e537d70efb26d05e3cd81591481c2d7153d7135ac44b6252a08f",
+   "note": "\"inhabits most of […]\" and \"central Argentina\" carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it a native of the Campos of the interior of Brazil, and says it extends from there into the open districts of Paraguay.",
+   "key_sha256": "25216feb204cf68d97433252a5a77e63fafa090135bcbb512fa2f917b14cddce",
+   "note": "The book (1888–89) says \"a native of the Campos of the interior of Brazil\" and \"Hence it extends into the open districts of Paraguay\". The line matches both.",
+   "rests_on": [
+    "name1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says that it is spread widely over South America.",
+   "key_sha256": "a527d1cdf08567fe267d6f65543dcccfb7d97e06d47071641f2a3aa646f8260d",
+   "note": "The sentence says \"The red-legged […]\". The line matches this.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farmers often use it as a guard animal: it keeps predators away from their poultry, and sometimes human intruders too.",
+   "key_sha256": "54d955aa1cc664a585a14ded5ee1b278fb9a7eba378f253a0c8f8127a67c1632",
+   "note": "The ground says \"farmers often use […]\". The line keeps both \"often\" and \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When its song is at its loudest, its neck is bent so far that the head touches its back.",
+   "key_sha256": "6ac7063ecc0212dcda18f3dd96e3e2319d65a0e2ab1eabe122d99b35398f5801",
+   "note": "The line matches \"At the loudest […].\"",
+   "rests_on": [
+    "wp:Voice/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young ones only two weeks old already sing. Often one of a family begins a song just when another ends, or two sing at once.",
+   "key_sha256": "57c7690f01ab183f3b985e3c66abe29bd8dcb55354e7bf9272ed6597401391bc",
+   "note": "\"young down to […]\" carries the line, hedge \"often\" kept. Leaving out the pair is allowed.",
+   "rests_on": [
+    "wp:Voice/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the bird was often brought alive to Europe, and that some could always be seen in the Gardens of the Zoological Society of London.",
+   "key_sha256": "d9e3500950ed4e3a371a95c638295ba02310889dbc9390971f4c1679e0fbbc56",
+   "note": "Sclater and Hudson, 1888–89, p. 162: \"often brought alive to Europe, and examples may always be seen in the Gardens of the Zoological Society of London\". The kind of source and the year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There they had paired and nested more than once, the book says, but had not reared their young.",
+   "key_sha256": "0f9747a32d52fd7a2dc04682d9a29af69d9a79e7debe5965f343521295b14230",
+   "note": "\"Here they have paired and nested on more than one occasion, but have not succeeded in rearing their young\" carries the line.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it in 1766 and named it Palamedea cristata.",
+   "key_sha256": "d82c5bf1fede88896e42919166d4f3be3852eb691609f9b15cfbba2c8ff541a7",
+   "note": "\"described in 1766 […]\" and \"He coined the […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word cristata means “crested”, “tufted” or “plumed” in Latin.",
+   "key_sha256": "b99d8edb717781bcd2e59260aa8a835584ef6ed2950cda0e90513e0b7b1c6e3d",
+   "note": "\"cristata is Latin […]\"\". Only the order of the words differs.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name goes back to the Portuguese seriema, and that to a Tupi word built of two words: am, “raised”, and çaria, “crest”.",
+   "key_sha256": "f2e45f80abf57eff1b3f11194e2e56fa2669bbf0b15775067b99704799d81023",
+   "note": "\"derived from the […])\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Crested Cariama”, and says the bird is well known in the interior of Brazil as the “Seriema”.",
+   "key_sha256": "6a261254d8234727717ef68b918d1e6ba97ff5bafa41a33fbb274604e921ea2a",
+   "note": "The book heads its account \"(CRESTED CARIAMA.)\" and says it is \"a native of the Campos of the interior of Brazil, where it is well known as the “Seriema.”\" The line's shortening of this is fair.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red-legged seriema”, the revision of 23 November 2026: no sentence, list or caption gives one. Wikidata, item Q903662, as it stood on 14 November 2026: no wingspan. Sclater and Hudson, 1888–89, p. 161: the folded wing only (“wing 14·0”).",
+   "key_sha256": "06b495f00314be97c8d4a48d99d8a40d607829f9b7828cbac7d81107064c0bdf",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050 statement, and the book gives only \"wing 14·0\"."
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Red-legged seriema”, the revision of 23 November 2026: no sentence speaks of either. Wikidata, item Q903662, as it stood on 14 November 2026: the status alone. Sclater and Hudson, 1888–89, pp. 161–162: nothing on either.",
+   "key_sha256": "4edcee5f6fbce3a5289dbedaa7763f65d74c5a673bcd888e6ac172bdf8b86661",
+   "note": "No part of the article speaks of a threat or a population trend; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata has only P141, and the book passages say nothing of either."
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A frog stands for “amphibians”, a rat for “rodents”.",
+   "key_sha256": "94a2ed3325f4cf917503cd7bb895e09e88a1875e159969691d4dc520ee6bcd2f",
+   "note": "“ants”, “insect larvae”, “amphibians” and “rodents” all stand in the Wikipedia diet sentence. The frog and rat pictures are marked “stand-in” for “amphibians” and “rodents”.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is said, into the adjoining parts of the Argentine Republic”, and the map does not draw it: not filled for these words: the book gives it only as hearsay (“it is said”), and its writers add that they can give no exact authority for it.",
+   "key_sha256": "df72f35e991e35d1a77301606723f32a02058a80059924a2ad32a64e5058c66e",
+   "note": "The book says “it is said, into the adjoining parts of the Argentine Republic, though we are not able at present to give any exact authority for this statement”. That is hearsay with no authority, as the line puts it.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “often brought alive to Europe, and examples may always be seen in the Gardens of the Zoological Society of London”, and the map does not draw it: birds that people brought there alive and showed in a zoological society’s gardens; the book does not give Europe as a home of the bird.",
+   "key_sha256": "37ce4e65803ad6829f91a7903b273b04dd48ca2a15e7633709911c377df3c74a",
+   "note": "The book says the bird “is often brought alive to Europe, and examples may always be seen in the Gardens of the Zoological Society of London”. These are captive birds, and Europe is not given as the bird's home.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil and Paraguay are filled from a book of 1888–89; Bolivia, Uruguay and Argentina for a sentence of Wikipedia’s. Brazil, Bolivia and Argentina are filled whole, though the sources name parts of them: the book the Campos of S.E. Brazil, the article the east and south-east of Bolivia and the north-east and centre of Argentina. Europe, where the book says the bird is often brought alive, is not drawn.",
+   "key_sha256": "07a3e7bfb4e37f4d942b59ad4d04addffa805689729c1c421062a7536b3bcb25",
+   "note": "The book gives “Campos of S.E. Brazil and Paraguay”. Wikipedia gives “eastern and southeastern […]”, and another of its sentences gives “central Argentina”. The map lists Lives for all five lands and does not draw Europe, matching the line.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range3",
+    "habits1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "name1",
+    "range3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Campos of S.E. Brazil and Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dd020f73eb8c682035b16c3e0933277f55a6f15db704e69a403e0e0e40fef0b7",
+   "note": "“Hab. Campos of S.E. Brazil” says the bird lives in Brazil. The book means only the south-east and the campos, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Campos of S.E. Brazil and Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1cc7a873424df3a477de0610312f2fd7f654e4be89037151677366d5fb16ae36",
+   "note": "“Hab. … Paraguay” names the land as the bird's habitat.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern and southeastern Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "41f5db93a5ccb6fcb591e8d2499b02a985daf087731fde07e37d3b43762819ff",
+   "note": "“inhabits … eastern and southeastern Bolivia” says the bird lives in a part of Bolivia, and the page's clause fills a part as the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d4bf8a52e12275810c060b75fee7ee9589aca2ec806d0e0ee4ad634dc28cba79",
+   "note": "“inhabits … Uruguay” names the land without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “northeastern Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1f2c7ffd5c7441ee694a0e1f6cb466a67ea909ce0389e312993ff0d5442df264",
+   "note": "“inhabits … northeastern Argentina” says the bird lives in a part of Argentina, which the clause fills as the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Only then does it fly.",
+   "key_sha256": "665f78b6ecd2cbff9a0dc8a5fcc16b44f53dcea856bf8c5b3c196834a146d93e",
+   "note": "The sentence says only that it flees “on foot at […] … before flying”. “Only then” adds an “only” that can be read as saying it flies at no other time, which the grounds do not carry.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A runner on long legs",
+   "key_sha256": "dcf54d069fa31d3a60328c3b9262e7f3aae6d3e0fcf12256a8470aa0f89b4458",
+   "note": "The grounds say it 'can easily run […]' and has 'very long, salmon […]', which carries 'a runner on long legs'. The title does not deny that it 'usually walks […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8812944da0b40f85808febef9601e6ac3d7092efd16edf8bd79b4476b9c39c8a",
+   "note": "What stands under the title is length, weight, the size of the sexes, the book's measurements, plumage and crest. All of these are size or look, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How the song has been described, in Wikipedia’s words",
+   "key_sha256": "294732a5b8ada132484776c7b411fb4c41eff0467b19a810bb119a6838d1425d",
+   "note": "Wikipedia says 'The song has […] block is those words of Wikipedia's, which quote a description, so the label claims nothing more.",
+   "rests_on": [
+    "wp:Voice/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mainly it eats arthropods (such as spiders, ants, beetles and grasshoppers), insect larvae, and small vertebrates: rodents, snakes, lizards, amphibians and others.",
+   "key_sha256": "466c771c1eb1db3e1ac230de0d3e60d46fa71c23e8c59325a2d926a17dadad8e",
+   "note": "The grounds say \"Diets mainly consist […]\". The line keeps \"mainly\" and leaves out only the occasional crops, fruits and gum, which it may do.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Then it takes wing.",
+   "key_sha256": "36a92d9aa2707151409ac097a82494681e5d36b2028bfb8ab6d7b0148bd13207",
+   "note": "The grounds say \"It will flee […]\". \"Then it takes wing\" says no more than that it flies after the run on foot.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How long, about: about 75–90 cm",
+   "key_sha256": "fab5b811aa2eae9ea9692169d7c11938f557ea3721a1ff25578e97f2a3138431",
+   "note": "The sentence says \"around 75 to […] ... long\". The line keeps the figure, the unit and the hedge (\"about\" for \"around\"), and the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Whole length, in a book of 1888–89",
+   "key_sha256": "1823854204a139922ec590399a1da1a8c118fe21e5aeff4b66978d1173ac69a3",
+   "note": "The book's \"whole length 32·0 inches\" is about 81.3 cm. The grounds cite Argentine Ornithology, vol. 2, 1888–89, so the row name's \"whole length\" and \"book of 1888–89\" both match.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "205417987f3b528fb96922e4dc5b7a34245a81b6bb31de3b796915157a62e784",
+   "note": "The title stands over the length, the weight, the size of males against females, the plumage and the crest, all of which are size or look. It claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cariama cristata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "true",
+   "line": "Its length: about 75–90 cm",
+   "key_sha256": "184f3eb11d1c2c2ac03d72cc8dc07b1197cea122478106ca08d2a3aad80f61d2",
+   "note": "The sentence says \"around 75 to […] ... long\"; \"about 75–90 cm\" keeps the number, the unit, the span and the hedge, and \"length\" is what the sentence says the figure is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  }
+ ]
+}

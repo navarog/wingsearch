@@ -1,0 +1,26 @@
+{
+ "bird": "Trogon elegans",
+ "files": {
+  "sections/wikipedia/Elegant_trogon.html": {
+   "url": "https://en.wikipedia.org/wiki/Elegant_trogon",
+   "fetched": "2026-12-07T20:05:49Z",
+   "bytes": 175817,
+   "sha256": "5a9461a0fcecfedc04d35f4b886cd68e4633b64fb26c80e94fbb30b8224af122",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q632823.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q632823.json",
+   "fetched": "2026-12-05T05:31:20Z",
+   "bytes": 116492,
+   "sha256": "899b1a935844569d5f3ea3dc9642621c2ab834945085bb0978c39cb70c276c5c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q632823.html": {
+   "url": "https://www.wikidata.org/wiki/Q632823",
+   "fetched": "2026-12-07T20:05:54Z",
+   "bytes": 424681,
+   "sha256": "1d107e3dba6d7af037a0afd5654f189ad37aac0360a0d21bb44f26239fe1832d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

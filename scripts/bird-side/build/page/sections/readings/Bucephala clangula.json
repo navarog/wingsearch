@@ -1,0 +1,1039 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Bucephala clangula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name of this duck comes from its eyes, which are golden-yellow.",
+   "key_sha256": "45c980c43222dffc6171b2ca3136979fcff0cee24da096b41bef09eda2c470b8",
+   "note": "Restates \"The species is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on North America’s birds gives the male an iris of golden-yellow, and lists “Brass-eyed Whistler” among the names of the American bird.",
+   "key_sha256": "01854940fc6eb27fae2a5d56e8ccd9130da7430b0f3a66607dc5c030996ddf54",
+   "note": "Coues, Key to North American Birds, 1903, gives \"Adult ♂ … Iris golden-yellow\" and lists \"Brass-eyed Whistler\" under C. clangula americana. The line does not tie the male's iris to the American bird alone.",
+   "rests_on": [
+    "male1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sea duck of middling size. A similar duck, Barrow’s goldeneye, is its nearest relative.",
+   "key_sha256": "6bee190456dda36c696e319a659643816e6fcea37f39a33cc123e1bc16567315",
+   "note": "\"a medium-sized […]\" and \"Its closest relative […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 77–83 cm",
+   "key_sha256": "f1b469b3810609624d73323ab98ee28c6ef8e49b7dcf7b45fad2eeb9ecbc3e12",
+   "note": "\"has a wingspan […]\" gives the same figure, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight: about 1,000 g",
+   "key_sha256": "2079e9c632880ec7c77f5da0523ad540b387cdb90fccea53c45d5473a970e0bc",
+   "note": "\"Adult males … weigh approximately 1,000 g\". The hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight: about 800 g",
+   "key_sha256": "08334d5eeb8f2bd887da34326b5b2d18f6a9475f8e853bb71ee049a940b53c09",
+   "note": "\"females … weigh approximately 800 g\". The hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s size: 45–51 cm",
+   "key_sha256": "5e4daec4978dc6843ca002ecfbd86bb4235e1c80df5bc8673797da57577f55d3",
+   "note": "\"Adult males range […]\" gives the same span, said of males.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s size: 40–50 cm",
+   "key_sha256": "f74303e6b945a5b930c5fdf68b52408157527280757d0b4159c47b270fdf6bf0",
+   "note": "\"females range from […]\" gives the same span, said of females.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s head is dark and shines greenish, with a round white patch under the eye. His back is dark too, and his neck and belly are white.",
+   "key_sha256": "f2c36bbef5ac13cb15b35aa713ee672f160165e643ac8340e42c5f732e9a4383",
+   "note": "\"dark head with […]\" carries every part.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the 1903 book the male of the American bird has a head glossed mostly green, and a large spot, round or oval, before the eye.",
+   "key_sha256": "0c217d5df39f113eae9adf1a64def4dfab8805b4fb37d8d727290c7f214ab8ff",
+   "note": "\"Adult ♂: Gloss of head chiefly green. A large round or oval spot before eye\" stands on the same page as the C. clangula americana heading. The grounds do not show that this description is of the American bird rather than another form.",
+   "rests_on": [
+    "male1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female has a brown head, and her body is mostly grey. The feet and legs are orange-yellow.",
+   "key_sha256": "4b632555a3fbecdb6a832d15b00a9d7a21a340c816cf55ee9fced64012732fe3",
+   "note": "\"Adult females have […]\" and \"Their legs and […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book calls the American female’s head “snuffy-brown” and less puffy, gives her a white collar on the neck, and says she is smaller than the male.",
+   "key_sha256": "605903f07652c47b27dd31f7996c0425b04caf2bd0ce0403756d4d5ba82dff53",
+   "note": "Coues 1903, under C. clangula americana: \"Head less puffy, snuffy-brown\", \"White collar on neck\" and \"♀ smaller than ♂\". The kind of source and the year match.",
+   "rests_on": [
+    "size2",
+    "size3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "f-crust",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crustaceans: about 32%",
+   "key_sha256": "9f44248657c5151df86baf0949a97f18d8b2d26c35c22009ef5638c329017b46",
+   "note": "\"Year-round, about […]\": the figure, the unit and the hedge are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "f-ins",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Water insects, about: 28%",
+   "key_sha256": "1d73d5e5bf8a944bb9e6fa8eff5eeab31aa3c2b37300ed159bcb7ff1c92321c9",
+   "note": "\"about ... 28% is aquatic insects\": \"water insects\" is a plain word for aquatic insects, and the hedge is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "f-moll",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Molluscs, about: 10%",
+   "key_sha256": "ab264a5baaee3ad8bf070aba967dc41b19f9c43767168221c6654ff771046f40",
+   "note": "\"about ... 10% is molluscs\": the figure and the hedge are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a diving bird and looks for its food under water. While it nests, its main prey is insects; on migration and in winter, crustaceans.",
+   "key_sha256": "8b0075c5d20df6e3b60376f6f393d9a991369df99fd64b8e68c3fce3f5d52bf4",
+   "note": "\"diving birds that […] ... during migration and winter.\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Here and there, water plants and the eggs of fish can matter as food as well.",
+   "key_sha256": "294947c59d573c8f9c51b3df8a3680c4a66abf5282b4fa7188e6be2d60f2b3ba",
+   "note": "\"Locally, fish eggs […]\": \"here and there\" and \"can matter\" keep the hedges.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 28–32 days",
+   "key_sha256": "0bdf7a28fc60672caf32b94f6eb919fdcd6b31b8a5564bddfa5ee8f2b9aceaff",
+   "note": "\"The incubation period […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ducklings leave the nest after: about 24–36 hours",
+   "key_sha256": "8841fc28f567bb30fd10b6107a62354967258ea60a38a9d61ace4633b5789eb4",
+   "note": "\"The young remain […]\": leaving after that time follows, and the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Left to itself, it nests in a hole in a large tree, and it comes back there year upon year. It will readily take a nest box as well.",
+   "key_sha256": "fad9c77597bb6f7c85e319904b5780e98491e521e885a2f9cb265884c61636fb",
+   "note": "\"Naturally, they nest […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs of the American Golden-eye as smooth, rather glossy and pale greenish: anything from a clear sea-green to a dingy greyish green, “but not buffy”.",
+   "key_sha256": "036cec472791a0fe413c375fe3f09358f1be2c49e3e6d62d3f1178a9a591818d",
+   "note": "Coues 1903, p. 929, under the American Golden-eye: \"smooth, rather glossy, pale greenish, ranging from clear sea-green to dingy grayish-green, but not buffy\".",
+   "rests_on": [
+    "nest2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. After about one to two weeks of it, the male leaves her.",
+   "key_sha256": "6e803832bed67de448255add45b1f3a718522d37679e8112ee31a56c651dd159",
+   "note": "\"The female does […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "sit1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book has the American ducklings, in their down, dark sooty-brown above with white spots, and white on the cheeks and throat.",
+   "key_sha256": "4ad96a9e295408d93762594ce508eb2277ab92fa3db2c312932e5e02cfbaf538",
+   "note": "Coues 1903, p. 929: \"Ducklings in down dark sooty-brown above; spotted with white; cheeks and throat white\".",
+   "rests_on": [
+    "young1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These ducks are aggressive and hold territories. Their courtship displays are elaborate.",
+   "key_sha256": "c0b89105c4517581db2aa18ee2c240056d715730c404d994473bf7fa3d4d1704",
+   "note": "\"aggressive and territorial […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the American bird an expert diver and a very strong flier.",
+   "key_sha256": "7a76e34262ec28859c9ca633d10d7033b91d99cf13d06a01d0b39d23c5a98cab",
+   "note": "Coues 1903, p. 929, under the American Golden-eye: \"An expert diver, and very strong flier on its whistling wings\".",
+   "rests_on": [
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the young grow more independent, or once their mothers have left them, the broods of different females commonly start to mix.",
+   "key_sha256": "3d80a9ef2095d3c4745748cee2504d6030a7562bfa2cce2d32066f69522bc70b",
+   "note": "\"The broods commonly […]\". The hedge \"commonly\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young goldeneye can fly once it is 55 to 65 days old.",
+   "key_sha256": "4576f9bdc69e409442e0b55275fdcabe92d019e7cb40acecd89d3dd5c51e4949",
+   "note": "\"The young are […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hawks, owls and eagles of various kinds may catch a goldeneye. Bears, weasels, mink and raccoons have preyed on females with their broods; so, even, have northern flickers and American red squirrels.",
+   "key_sha256": "d1ddf0cbcd60e3cee45caf8e7ef5d5f6c26b66b12b1f1459dc8e227dd4ae486a",
+   "note": "\"may fall prey […]\" keeps its hedge. Bears, weasels, mink, raccoons, \"and even northern flickers ... and American red squirrels\" are said to have preyed on \"females and their broods\".",
+   "rests_on": [
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book says “North America at large”, and the map fills the whole continent for it. For “a common winter Duck of the U. S.” the main part of the United States is marked “Winters”, whole. “About this map” lists the book’s other words of place, which are not drawn.",
+   "key_sha256": "7a07489785c621d6edcae1dce7d4b74258e9138a2a4f5f1ddfcea04e3fee6ce4",
+   "note": "The two fills match the legend: \"North America at large\" for North America and \"a common winter Duck of the U. S.\" for the main part of the United States. But the list \"Named in the book, not drawn\" gives only \"somewhat farther S\", \"N. to the limit of trees\" and \"from the northern borders of the U. S.\", leaving out \"resident northerly\" and \"high latitudes\". So the line's claim that it lists the book's other words of place says more than is shown.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding home is the taiga. It is found on forest lakes and rivers of the boreal north: right across Canada, in the north of the United States and of Russia, and in Scandinavia, Scotland and the Baltic States.",
+   "key_sha256": "8a1f5ef8ba642e8f5da0d1f4be6bea35816cf073653020f0c6cf96395b1d32ed",
+   "note": "\"Their breeding habitat […]\" and \"lakes and rivers […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant. Most birds spend the winter at milder latitudes, on sheltered waters by the coast or on open waters inland.",
+   "key_sha256": "3058a1bf033561655d3e73254eb82ff136f0fea6f7878b1ef42f03f25966d8b8",
+   "note": "\"They are migratory […]\" carries the line, and the hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the American Golden-eye in North America at large. In the north, it says, the bird stays all year, or is only driven south from its summer home when the waters freeze.",
+   "key_sha256": "91f2d938af652dd7d254c18980726c9309195f8efe774943711775cd7cb6ca72",
+   "note": "The 1903 Coues Key says \"North America at large, resident northerly or only forced S. from its summer home by freezing of the waters\" and lists \"American Golden-eye\" among the names.",
+   "rests_on": [
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls the American bird a common winter duck of the United States and somewhat farther south, and has it breed mostly in high latitudes, north to the limit of trees.",
+   "key_sha256": "8d2750b06249ad738809933d683cdafa0f3ac979d59f4d1e4ce192a0481cd3a5",
+   "note": "\"a common winter Duck of the U. S., and somewhat farther S., breeding largely in high latitudes, N. to the limit of trees\": \"mostly\" renders \"largely\". Leaving out the northern borders of the U.S. is only an omission.",
+   "rests_on": [
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America’s duck hunters killed around 188,300 goldeneyes a year in the 1970s.",
+   "key_sha256": "eb5cc28834c7ccd81e3d8f8a4ceae1fbf29d63856988730b8326222b7e55ed51",
+   "note": "\"Around 188,300 common […]\": the hedge \"around\", the figure and the time all match.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clearance and pollution have degraded the places where it breeds and the places where it winters.",
+   "key_sha256": "9bf855aa06668c7a7dd1aa25e56199bff37c81866f925a8fefb1b326dac434d2",
+   "note": "\"Both the breeding […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book writes of the American bird’s “whistling wings”. Whistler, Whistle-wing, Jingler and Merry-wing are among the names it lists for the bird.",
+   "key_sha256": "aa6d8d00aa141abd289e91d3589a8c3a4470959106c317558e7b1572ee5cb19c",
+   "note": "\"whistling wings\", Whistle-wing, Jingler and Merry-wing are in the 1903 book, but its list has \"American Whistler\" and \"Brass-eyed Whistler\", not a bare \"Whistler\".",
+   "rests_on": [
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book finds the American bird “very handsome”, but its meat “rank and fishy”.",
+   "key_sha256": "7a60701d0fa20f2a1ff7cc2fb46788d578553dc7deef1ab953ae32959f367f03",
+   "note": "\"very handsome, too, but meat rank and fishy\" in the 1903 Coues Key, p. 929.",
+   "rests_on": [
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of the tree holes it nests in were made by large woodpeckers: black woodpeckers or pileated woodpeckers. Others were left where a limb broke.",
+   "key_sha256": "5b6d6a85fad4fc5adad81b85c10e8686d0bf78498f0b0e68d3ac7e14110ca939",
+   "note": "\"Natural tree cavities […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bucephala, the name of its genus, is taken from boukephalos, Ancient Greek for “bullheaded” or “large-headed”. It points to the bulbous shape of the bufflehead’s head.",
+   "key_sha256": "6dccbe9b15b5aee0d77e3934d0fcd7017a1a3b7fd25c3806fc5be7dce1ba1891",
+   "note": "The grounds give boukephalos as \"bullheaded\" or \"large-headed\", \"a reference to […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists Bull-head, Great-head and Iron-head among the names of the American bird.",
+   "key_sha256": "7b7268af540694b65f479a33bcf3a7c895fc0e6f6614385dc609d896ba649879",
+   "note": "The 1903 list for C. clangula americana includes \"Great-head. Bull-head. Iron-head.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its second name, clangula, comes from clangere, a Latin word meaning “to resound”. Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758; his name for it was Anas clangula.",
+   "key_sha256": "5fb52b6840b9095a9aedab843c9ba37bcad1afbc149d2552721616ede5598bba",
+   "note": "The grounds give 'Latin clangere meaning […]\"' and 'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book treats the bird of America under the name “C. clan'gula america'na” and calls it the American Golden-eye.",
+   "key_sha256": "f4367205f2a59c38487e8f0cd422237c569114eb00a24acf2956a4a2928427c3",
+   "note": "The book (Coues, Key to North American Birds, 1903) heads the entry 'C. clan'gula america'na' and lists 'American Golden-eye' among its names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today two subspecies are recognised. The bill of the one called americana is longer and thicker than that of the other, clangula.",
+   "key_sha256": "9cbc8cfd48ee2ead9e5d53053ee80552938652942c49ee96723f5a3fe2889785",
+   "note": "The grounds say 'Two subspecies are recognised' and that 'B. c. americana […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two sources side by side for the wings: Wikipedia’s article and a 1903 book on North American birds, whose span begins and ends lower.",
+   "key_sha256": "9757af7b6bee2040f7924524590fa99b694429db43630f655b7849c45ca313cd",
+   "note": "Wikipedia gives a wingspan of […]. The book's 'extent 27.00–32.00' inches is 68.6–81.3 cm, which is lower at both ends. 'Extent' is Coues's term for the spread of the wings.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each bar is a share of its prey, counted over the whole year.",
+   "key_sha256": "9dcbead8fa564b1f83f0038e62cb349429240efe4c88753fb7c3924539370f7f",
+   "note": "The grounds say 'Year-round, about […]', and each bar keeps the 'about'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, and a beetle for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "2c5b83e68b8cc4311bdbbb55fddc35a6294c62902f258b113351d48ea4cf10cb",
+   "note": "The pictures are delapouite/shrimp and delapouite/flying-beetle, placed under 'crustaceans' and 'insects'. Both words stand in Wikipedia's sentence ('crustaceans', 'aquatic insects'), and the line makes no claim about how readers took the pictures.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “and somewhat farther S.”, and the map does not draw it: a direction (“farther S.”): the book names no land south of the United States.",
+   "key_sha256": "f57629e02f33619569e5d2b2c9ccc6a89a088c0087d28cc29b1b8d73a2c70518",
+   "note": "'and somewhat farther S.' is only a direction and names no land, so the map has nothing to draw for it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to the limit of trees”, and the map does not draw it: a limit (“N. to …”): it says how far north the bird breeds, and names no land.",
+   "key_sha256": "af5e519a9401a8f25f10a59bafdf74dbc95c92829b92e8a70506fcf02e713dee",
+   "note": "'breeding largely in high latitudes, N. to the limit of trees' is a northern limit and names no land.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the northern borders of the U. S.”, and the map does not draw it: a limit (“from …”): it says where the breeding lands begin; the United States is drawn for the book’s winter ducks.",
+   "key_sha256": "1028d5da41722af7c16329d8dfd6204eb23c1f744e9f8d8bdd60bbe1d10faf77",
+   "note": "'but also from the northern borders of the U. S.' marks where breeding begins. The map's 'Winters: United States (main part)' rests on 'a common winter Duck of the U. S.'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "false",
+   "line": "North America is filled whole, as one continent, from a book of 1903 that says “North America at large”; for the same book the main part of the United States is marked “Winters”. That is more land than the lines below name: of the continent they name only Canada and the United States. Scotland, Norway’s main part and Sweden (for “Scandinavia”), Estonia, Latvia and Lithuania (for the Baltic States) and Russia are marked for a sentence of Wikipedia’s. Each is filled whole, though of Russia the sentence names only the north. On the map Canada keeps the book’s “Lives”, and the north of the United States, named in the first line below, is not marked by itself. No land is marked “Breeds”, though that line tells of the breeding home. Outside the United States no winter land is drawn: the lines below name none.",
+   "key_sha256": "3f8e625a0eb504c4bae6cd3f5797f8dfbbb76a76e050a30ca69ae44489aca4ea",
+   "note": "The note says the continent fill is 'more land than the lines below name' and that 'of the continent they name only Canada and the United States'. Yet a line below reads 'A 1903 book finds the American Golden-eye in North America at large', which names the whole continent; the other claims (Winters for the United States, no Breeds, Russia filled whole) match the map's text.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest1",
+    "H:s",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4f65ca510d88758200231504babd7d3cdcd953dd0265d52e40b4e58014ea0ebf",
+   "note": "The book says “North America at large”, which names the continent as the bird's range, so “Lives” fits. Filling the whole area is allowed by the rule even if the book means mainly the northern part.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “a common winter Duck of the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "deffd425d21e093349e0dbf16fcbe219578e76721d7d9c69c2855d79b83a83f6",
+   "note": "“a common winter Duck of the U. S.” names the United States as a place where the bird spends the winter, which matches “Winters”.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Scotland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "35c1724546a1f21989bafe048bd80e210f14fecc06610ee46f4c70c4a4cac350",
+   "note": "The sentence “They are found in … Scotland” names Scotland as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Lives”, for these words of Wikipedia’s: “Scandinavia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0c591b1cb8f68f4797ae9492e6557e7589542b708bbb3d6fe9ca16dd580ceb98",
+   "note": "“found in … Scandinavia” covers Norway and Sweden. Leaving Denmark unfilled claims nothing beyond the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Estonia”, “Latvia” and “Lithuania” are filled and listed under “Lives”, for these words of Wikipedia’s: “Baltic States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "81f23d16b0278dfb244a4869921f487fc1d83783b9c51ffb6f1002700fffd947",
+   "note": "“found in … the Baltic States” names Estonia, Latvia and Lithuania together, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Russia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0faa3664b157cceeee2ab379f2e7e5bf26ebc1e05df3aac674c818a0b6516906",
+   "note": "“found in … northern Russia” names a part of Russia. The page's stated rule lets a part fill the whole land, so only northern Russia is actually meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The golden eye",
+   "key_sha256": "95e2a9b781a9227b626df2da9e43cde3a68fad4f6ff596ac6edf30f7c8cc0e66",
+   "note": "“The species is […]” and the book's “Iris golden-yellow” carry the title “The golden eye”.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "male1",
+    "H:s",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "3578636304dc0bde7d6f7b98368e2f47b19bce006994fcc706d2c56433a767a6",
+   "note": "“a wingspan of […]” is the spread wings, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread, in a 1903 book",
+   "key_sha256": "5d9e24aecb10b9e52cd3cf8ab0f9bcf33ba7bc2e019fbf2dc3859121c09b76e6",
+   "note": "Coues's “extent 27.00–32.00” (inches, 1903) is the wingspan, and it converts to 68.6–81.3 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "08745e8890973667a2ed7c3d0514cf32eae83eb9c7df1dcb7dac5f1e4e7280c3",
+   "note": "What stands under the title is size (wingspan, length, weight) and look (plumage, legs), so “Size and look” claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "ext",
+    "wp:Description/p1/s4",
+    "male1",
+    "H:s",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "size2",
+    "size3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a38531bbbc2c3a95d1a0b3efc2a7a03762cd1bfa0d022bdeee70224a69d5057c",
+   "note": "The book gives \"eggs indefinitely many, 5 or 6 to 10–12 or more\". That is the count of eggs laid in one nest, so \"Eggs in a clutch\" names the figure fairly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words of a 1903 book on North American birds.",
+   "key_sha256": "4e6d3473990d822f7fa3c405408b19f7002b529547fc896bb6080cbfb956bc7e",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 2, 1903. It is a book of 1903 on North American birds, and the line quotes its words.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the words before it say only that this is the card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f1756cc0e4c67470a91a9c5127c0cfb25671cf14989b1705c3e9fe602fd41874",
+   "note": "The part gives the bird's range: Wikipedia's \"They are found […]…\", its breeding and wintering, and the book's \"North America at large\". \"Where it lives\" is a plain title for that and claims nothing more; whether the map's fills are right is not judged here.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest1",
+    "H:s",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book on North America’s birds gives the grown male a head glossed mostly green, and a large spot, round or oval, before the eye.",
+   "key_sha256": "8bd7eb9d90be4d9dc2182286a0ef5394becb78ef0c3e7605ffb0592aae76c437",
+   "note": "Coues 1903, Key to North American Birds, says \"Gloss of head chiefly green. A large round or oval spot before eye\". The line keeps the hedge \"chiefly\" as \"mostly\" and adds nothing.",
+   "rests_on": [
+    "male1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book says “North America at large”, and the map fills the whole continent for it. For “a common winter Duck of the U. S.” the main part of the United States is marked “Winters”, whole. Three more stretches of the book’s words are not drawn; “About this map” lists them.",
+   "key_sha256": "74b1fccc3deebf10f95cee7038dd2b7d710c7e15a862c26cda72d7ab2443bb7e",
+   "note": "The legend gives \"North America at large\" → North America (Lives) and \"a common winter Duck of the U. S.\" → United States (main part) (Winters). The map lists exactly three stretches as \"Named in the book, not drawn\", so the line describes the map as its grounds show it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book writes of the American bird’s “whistling wings”. American Whistler, Whistle-wing, Jingler and Merry-wing are among the names it lists for the bird.",
+   "key_sha256": "0342ae52983f12537881978e804ed16ae2a1efcf404e773e69d6a9a09d1b420e",
+   "note": "Coues 1903 writes \"very strong flier on its whistling wings\" under C. clangula americana. His list of names includes \"American Whistler\", \"Whistle-wing\", \"Jingler\" and \"Merry-wing\", and \"among the names\" is right.",
+   "rests_on": [
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America is filled whole, as one continent, from a book of 1903 that says “North America at large”; for the same book the main part of the United States is marked “Winters”. The first line below names less of the continent: Canada and the north of the United States. On the map Canada keeps the book’s “Lives”, and the north of the United States is not marked by itself. Scotland, Norway’s main part and Sweden (for “Scandinavia”), Estonia, Latvia and Lithuania (for the Baltic States) and Russia are marked for a sentence of Wikipedia’s. Each is filled whole, though of Russia the sentence names only the north. No land is marked “Breeds”, though the first line below tells of the breeding home. Outside the United States no winter land is drawn: the lines below name none.",
+   "key_sha256": "876e130a88c50e62935e4d96b6111226d6649054b52a28146ba711d010b9755e",
+   "note": "Each claim matches the grounds: the legend gives North America Lives and the US main part Winters, and the first line below names Canada and the north of the US. The Wikipedia sentence names \"northern Russia\", no land is marked Breeds, and the winter lines name only \"milder latitudes\" and \"somewhat farther south\", which are no land.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest1",
+    "H:s",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8fba8c8bd699929bbbf5fb4d547ba189d7a549e69c7962bac02b92e363789b58",
+   "note": "Under the title stand the wingspan, lengths, weights (kept as \"about\") and plumage descriptions. The 68.6–81.3 cm is Coues's \"extent 27.00–32.00\" inches converted; all of it is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "ext",
+    "wp:Description/p1/s4",
+    "male1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "size2",
+    "size3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "ddcb8a46e48421f5d1797a0da5a19c0ee1f28fe7817fe0b8469041a7744db492",
+   "note": "Under the title stand the range sentence (\"They are found […]…\"), the breeding habitat, the migration and wintering, and Coues's range words. All of it concerns where the bird lives, breeds and winters.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest1",
+    "H:s",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucephala clangula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, and a beetle for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "7c4b1897a4b6f638b1df2859ef50e620de96ae29584d937b1f06a178177c2372",
+   "note": "The sentence 'about 32% of […]' carries both words; 'insects' only drops 'aquatic', which is leaving out, not adding. The pictures are a shrimp and a beetle, so 'a shrimp' and 'a beetle' describe them rightly.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  }
+ ]
+}

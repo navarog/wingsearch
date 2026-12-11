@@ -1,0 +1,26 @@
+{
+ "bird": "Tigrisoma lineatum",
+ "files": {
+  "sections/wikipedia/Rufescent_tiger_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufescent_tiger_heron",
+   "fetched": "2026-12-08T00:08:46Z",
+   "bytes": 171588,
+   "sha256": "e9110ee8a06987bfd8f3d6a6ede026d474985c6f1b9f4fbdcb919ccca54c4f02",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q333239.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q333239.json",
+   "fetched": "2026-12-08T00:09:06Z",
+   "bytes": 134627,
+   "sha256": "9b4c1c0d11dbef107a62d6c6a4032b7c8b9c5bd0b31eb1e3f33bd27d82b41048",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q333239.html": {
+   "url": "https://www.wikidata.org/wiki/Q333239",
+   "fetched": "2026-12-08T00:08:56Z",
+   "bytes": 476538,
+   "sha256": "e181971e8a0ddd42904ec51755d942af95d93295d716eba179433b3b46526483",
+   "licence": "CC0 1.0"
+  }
+ }
+}

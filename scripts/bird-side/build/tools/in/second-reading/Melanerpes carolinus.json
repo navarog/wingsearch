@@ -1,0 +1,82 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with hyphen and full stop; the Latin name in italics inside round brackets with the full stop before the closing bracket, as given.",
+   "words": "RED-BELLIED WOODPECKER. (Centurus carolinus.)"
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Small specks stand at the right edge after 'States', 'north', 'southern' and 'its' (line ends); they look like marks of the scan edge, not punctuation.",
+   "words": "The red-bellied woodpecker ranges over the eastern United States as far west as central Texas and eastern Colorado, and as far north as New York, southern Ontario, southern Michigan, and southern Minnesota. It breeds throughout this range and appears to be irregularly migratory. Very strangely, it often goes north of its breeding range to spend the winter."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "A small speck stands after 'species' at the right edge of the last line; it looks like a mark of the scan edge, not punctuation.",
+   "words": "Four stomachs, collected in November and December, have been received from Canada, and in eight years of residence in central Iowa the writer found the species"
+  },
+  "food1-2": {
+   "same": true,
+   "words": "abundant every year during the winter, but never saw one in the breeding season."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It is rather more of a forest bird than some of the other woodpeckers, but is seen frequently in open or thinly timbered country. In the northern part of its range it appears to prefer deciduous growth, but in the south is quite common in pine forests."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "For the investigation of the food of the red-bellied woodpecker 271 stomachs were available. They were collected in 17 States and Ontario, and represent every month in the year, though but few were taken in June and July."
+  },
+  "food18-1": {
+   "same": true,
+   "note": "Decimal points in 30.94 and 69.06 stand on the line, as given.",
+   "words": "In the first analysis the food was found to consist of 30.94 per cent animal matter to 69.06 of vegetable. The former consists of insects and spiders, with a few tree frogs and lizards, while the latter may be considered as made up of grain, fruit, and mast."
+  },
+  "food21-1": {
+   "same": true,
+   "note": "'larvæ' is printed with the ligature, as given. 'individuals' is divided at the line end. A speck stands over the 'o' of 'out'; it looks like dirt, not an accent.",
+   "words": "Other beetles, all more or less harmful, aggregate 9.32 per cent of the food. Six species of weevils or snout-beetles were identified, and 14 individuals were taken from one stomach. There were also quite a number of wood-boring larvæ, which the birds must have dug out from the wood, thus benefiting the forest."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "A speck stands over the 'e' of 'diet' and small marks under 'warmer' and 'dig'; they look like dirt, not accents or punctuation. The point in 6.45 stands on the line. 'woodpecker' is divided at the line end.",
+   "words": "Ants are eaten to the extent of 6.45 per cent of the food and are a fairly constant article of diet. The most are eaten during the warmer months, though none were found in the two stomachs taken in June, which is probably accidental. Evidently this bird does not dig all of the ants it eats from decaying wood, like the downy woodpecker, but, like the flickers, collects them from the ground and the bark of trees."
+  },
+  "food27-1": {
+   "same": true,
+   "note": "Long dash between 'stomachs' and 'grasshoppers' and a curly apostrophe in 'devil's', both as given. 'grasshoppers' is divided at the first line end.",
+   "words": "Orthoptera (grasshoppers, crickets, etc.) constitute 5.83 per cent of the food. They were found in 51 stomachs—grasshoppers in 27, eggs of cockroaches in 15, crickets in 8, and a mantis (devil’s rear-horse) in 1. Two stomachs contained the eggs of grasshoppers, which indicates that this bird occasionally forages on the ground."
+  },
+  "food38-1": {
+   "same": true,
+   "note": "'Anolis carolinensis' is in italics inside round brackets; type style only.",
+   "words": "Small tree frogs were found in 9 stomachs and remains of a lizard (Anolis carolinensis) in 2. One stomach contained the lingual ribbon of a snail."
+  },
+  "food41-1": {
+   "same": true,
+   "words": "Fruit amounts to 27.28 per cent and forms a notable percentage of the food in every month. The month of greatest consumption is August, with 64.10 per cent, while April shows the least, 7.50 per cent. The larger part of this consists of wild fruit, of which 23 species were identified."
+  },
+  "food42-1": {
+   "same": true,
+   "words": "No great preference is shown for any one species of wild berry, but mulberries, woodbine, fox grapes, and sour gum were found in the most stomachs."
+  },
+  "food43-1": {
+   "same": true,
+   "words": "Mast amounts to 30.70 per cent and is the largest item of food. Acorns, beechnuts, hazelnuts, and pecans make up most of this"
+  },
+  "food43-2": {
+   "same": true,
+   "note": "'summer' is divided at the line end ('sum-' / 'mer'); one word.",
+   "words": "item. It is eaten throughout the year except during the three summer months."
+  },
+  "food44-1": {
+   "same": true,
+   "words": "This record for mast eating is the largest of that of any bird of this family except the California woodpecker. In most cases where birds eat much mast they habitually store up nuts and seeds for future use. The writer has been able to find but one reference to such a habit in this bird."
+  },
+  "food45-1": {
+   "same": true,
+   "words": "The bird evinces a decided taste for fruit, and sometimes injures orchards, as in Florida orange groves. The contents of the stomachs, however, show that wild fruits are the favorites, and probably only when these have been replaced by cultivated ones is any mischief done. Orange pulp was not positively identified in any stomach, though quite a number were collected in Florida during the orange season. Only a little of the grain eaten is taken when it is a loss to the farmer. In its animal food the bird is almost entirely beneficial, as the insects eaten are largely noxious."
+  }
+ }
+}

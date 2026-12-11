@@ -1,0 +1,1574 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Circus hudsonius",
+ "common": "Northern Harrier",
+ "card": {
+  "id": 179,
+  "common": "Northern Harrier",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 109,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Northern harriers fly low over marshes and grasslands seeking prey.",
+  "power": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 40,
+   "page": "26",
+   "lines": [
+    [
+     40,
+     32
+    ],
+    [
+     40,
+     33
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "26",
+     "text_layer": "MARSH HAWK. fe hudsonius.",
+     "text": "MARSH HAWK. Circus hudsonius.",
+     "differences": [
+      {
+       "text_layer": "fe hudsonius.",
+       "scan": "Circus hudsonius."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Marsh Hawk”, “Circus hudsonius”: the card’s bird, the Northern Harrier, under the English name it had then and the scientific name it has today",
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n35/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 40,
+   "page": "26",
+   "lines": [
+    [
+     40,
+     35
+    ],
+    [
+     40,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "26",
+     "text_layer": "This well-known hawk inhabits the whole of North America, breeding north to Alaska and the fur countries, and wintering from about latitude 40° N., southward to Panama and Cuba.",
+     "text": "This well-known hawk inhabits the whole of North America, breeding north to Alaska and the fur countries, and wintering from about latitude 40° N., southward to Panama and Cuba.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 40,
+   "page": "26",
+   "lines": [
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "26",
+     "text_layer": "The Marsh Hawk breeds in suitable localities everywhere from the southern border of the United States to the northern limits of its range, but is most common through the prairie country of the West.",
+     "text": "The Marsh Hawk breeds in suitable localities everywhere from the southern border of the United States to the northern limits of its range, but is most common through the prairie country of the West.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     2
+    ],
+    [
+     45,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "Thus while in Texas the eggs are to be found by the latter part of April, in the fur countries it is the middle of June before they are deposited.",
+     "text": "Thus while in Texas the eggs are to be found by the latter part of April, in the fur countries it is the middle of June before they are deposited.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     5
+    ],
+    [
+     45,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "The nest is always placed on the ground, usually in a marsh or prairie grown up with tall rushes, grass, or bushes, and not far from water, It is commonly situated at the base of a bush, or, in localities subject to inundation, on the top of a tussock.",
+     "text": "The nest is always placed on the ground, usually in a marsh or prairie grown up with tall rushes, grass, or bushes, and not far from water. It is commonly situated at the base of a bush, or, in localities subject to inundation, on the top of a tussock.",
+     "differences": [
+      {
+       "text_layer": "from water, It is",
+       "scan": "from water. It is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     8
+    ],
+    [
+     45,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "It is eomposed chiefly of dry grass loosely thrown together and strengthened by the incorporation of a few dead sticks, and as a finishing touch a sparse lining of feathers is added.",
+     "text": "It is composed chiefly of dry grass loosely thrown together and strengthened by the incorporation of a few dead sticks, and as a finishing touch a sparse lining of feathers is added.",
+     "differences": [
+      {
+       "text_layer": "is eomposed chiefly",
+       "scan": "is composed chiefly"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     14
+    ],
+    [
+     45,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "The number of eggs in a set is usually from four to six, though as many as eight have been found.",
+     "text": "The number of eggs in a set is usually from four to six, though as many as eight have been found.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     16
+    ],
+    [
+     45,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "The male assists the female in the construction of the nest, in incubating the eggs, and in procuring food forthe young.",
+     "text": "The male assists the female in the construction of the nest, in incubating the eggs, and in procuring food for the young.",
+     "differences": [
+      {
+       "text_layer": "food forthe young",
+       "scan": "food for the young"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     18
+    ],
+    [
+     45,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "During the period in which the young are being fed the male often drops the food to the female from a considerable height, as he passes near the nest, she darting upward and catching it before it reaches the ground.",
+     "text": "During the period in which the young are being fed the male often drops the food to the female from a considerable height, as he passes near the nest, she darting upward and catching it before it reaches the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     24
+    ],
+    [
+     45,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "After the young are reared and leave the. nest they remain together, and as fall advances several families unite and migrate southward, Hence it is not unusual to see forty or fifty individuals at one time seattered over the more extensive marshes.",
+     "text": "After the young are reared and leave the nest they remain together, and as fall advances several families unite and migrate southward. Hence it is not unusual to see forty or fifty individuals at one time scattered over the more extensive marshes.",
+     "differences": [
+      {
+       "text_layer": "leave the. nest",
+       "scan": "leave the nest"
+      },
+      {
+       "text_layer": "southward, Hence",
+       "scan": "southward. Hence"
+      },
+      {
+       "text_layer": "time seattered",
+       "scan": "time scattered"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     28
+    ],
+    [
+     45,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "Though the flight of this hawk lacks the elegance of some of the other species, it is well sustained and often protracted.",
+     "text": "Though the flight of this hawk lacks the elegance of some of the other species, it is well sustained and often protracted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     29
+    ],
+    [
+     45,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "When the bird is beating back and forth over the meadows in search of food the flight is easy, regular, but not rapid, and resembles closely that of some of the herons.",
+     "text": "When the bird is beating back and forth over the meadows in search of food the flight is easy, regular, but not rapid, and resembles closely that of some of the herons.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     37
+    ],
+    [
+     45,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "When prey is discovered the hawk poises for a moment over the spot and then drops quickly on it, and if unsuccessful is sure to beat over the same place before leaving.",
+     "text": "When prey is discovered the hawk poises for a moment over the spot and then drops quickly on it, and if unsuccessful is sure to beat over the same place before leaving.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     40
+    ],
+    [
+     45,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "Its food consists largely of small rodents, such as meadow mice, halfgrown squirrels, rabbits, and spermophiles or ground squirrels.",
+     "text": "Its food consists largely of small rodents, such as meadow mice, half-grown squirrels, rabbits, and spermophiles or ground squirrels.",
+     "differences": [
+      {
+       "text_layer": "halfgrown squirrels",
+       "scan": "half-grown squirrels"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     42
+    ],
+    [
+     45,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "In fact, so extensively does it feed on the last-named animals that the writer rarely has examined a stomach from the West which did not contain their remains.",
+     "text": "In fact, so extensively does it feed on the last-named animals that the writer rarely has examined a stomach from the West which did not contain their remains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 46,
+   "page": "28",
+   "lines": [
+    [
+     46,
+     1
+    ],
+    [
+     46,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 46,
+     "page": "28",
+     "text_layer": "When hard pressed it is said to feed on offal and carrion; and in spring and fall, when water fowl are abundant, it occasionally preys upon the dead and wounded birds left by gunners.",
+     "text": "When hard pressed it is said to feed on offal and carrion; and in spring and fall, when water fowl are abundant, it occasionally preys upon the dead and wounded birds left by gunners.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n39/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 47,
+   "page": "29",
+   "lines": [
+    [
+     47,
+     9
+    ],
+    [
+     47,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 47,
+     "page": "29",
+     "text_layer": "The Marsh Hawk is unquestionably one of the most beneficial as it is one of our most abundant Hawks, and its presence and increase should be encouraged in every way possible, not only by protecting it by law, but by disseminating a knowledge of the benefits it confers.",
+     "text": "The Marsh Hawk is unquestionably one of the most beneficial as it is one of our most abundant Hawks, and its presence and increase should be encouraged in every way possible, not only by protecting it by law, but by disseminating a knowledge of the benefits it confers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n40/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n40/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat8",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 47,
+   "page": "29",
+   "lines": [
+    [
+     47,
+     12
+    ],
+    [
+     47,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 47,
+     "page": "29",
+     "text_layer": "It is probably the most active and determined foe of meadow mice and ground squirrels, destroying greater numbers of these pests than any other species, and this fact alone should entitle it to protection, even if it destroyed no other injurious animals.",
+     "text": "It is probably the most active and determined foe of meadow mice and ground squirrels, destroying greater numbers of these pests than any other species, and this fact alone should entitle it to protection, even if it destroyed no other injurious animals.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n40/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n40/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat9",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 47,
+   "page": "29",
+   "lines": [
+    [
+     47,
+     45
+    ],
+    [
+     47,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 47,
+     "page": "29",
+     "text_layer": "The Marsh Hawk may be easily distinguished in any plumage *by the large white patch on the rump.",
+     "text": "The Marsh Hawk may be easily distinguished in any plumage by the large white patch on the rump.",
+     "differences": [
+      {
+       "text_layer": "plumage *by the",
+       "scan": "plumage by the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n40/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n40/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 48,
+   "page": "30",
+   "lines": [
+    [
+     48,
+     1
+    ],
+    [
+     48,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 48,
+     "page": "30",
+     "text_layer": "extent, 40.00 to 45.00 inches",
+     "text": "extent, 40.00 to 45.00 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n41/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n41/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "40.00 to 45.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "101.6–114.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 48,
+   "page": "30",
+   "lines": [
+    [
+     48,
+     2
+    ],
+    [
+     48,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 48,
+     "page": "30",
+     "text_layer": "wing, 12.90 to 16.00 inches",
+     "text": "wing, 12.90 to 16.00 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n41/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n41/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "12.90 to 16.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "32.8–40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 48,
+   "page": "30",
+   "lines": [
+    [
+     48,
+     4
+    ],
+    [
+     48,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 48,
+     "page": "30",
+     "text_layer": "tail, 8.80 to 10.50 inches",
+     "text": "tail, 8.80 to 10.50 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n41/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n41/mode/1up"
+   ],
+   "label": "Tail",
+   "value": "8.80 to 10.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.4–26.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number4",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 48,
+   "page": "30",
+   "lines": [
+    [
+     48,
+     1
+    ],
+    [
+     48,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 48,
+     "page": "30",
+     "text_layer": "Length: 19.50 to 24.00 inches",
+     "text": "Length: 19.50 to 24.00 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n41/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n41/mode/1up"
+   ],
+   "label": "Length",
+   "value": "19.50 to 24.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "49.5–61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     15
+    ],
+    [
+     45,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "As with most of the hawks, the period of incubation is nearly four weeks.",
+     "text": "As with most of the hawks, the period of incubation is nearly four weeks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     32
+    ],
+    [
+     45,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "In the spring the male sometimes goes through a series of aérial evolutions which are highly amusing. While at a considerable altitude it throws its wings over its back, and falling several yards © turns over and over much like a tumbler pigeon until near the ground, when it ascends rapidly again to repeat the performance.",
+     "text": "In the spring the male sometimes goes through a series of aërial evolutions which are highly amusing. While at a considerable altitude it throws its wings over its back, and falling several yards turns over and over much like a tumbler pigeon until near the ground, when it ascends rapidly again to repeat the performance.",
+     "differences": [
+      {
+       "text_layer": "of aérial evolutions",
+       "scan": "of aërial evolutions"
+      },
+      {
+       "text_layer": "yards © turns",
+       "scan": "yards turns"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 45,
+   "page": "27",
+   "lines": [
+    [
+     45,
+     22
+    ],
+    [
+     45,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 45,
+     "page": "27",
+     "text_layer": "This hawk is very zealous in protecting its young from intruders and has been known to attack persons or dogs who have entered its domain.",
+     "text": "This hawk is very zealous in protecting its young from intruders and has been known to attack persons or dogs who have entered its domain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "habitat1",
+     "nest3",
+     "nest4",
+     "habitat2",
+     "nest5",
+     "food1",
+     "food2",
+     "nest6",
+     "habits1",
+     "food3",
+     "food4",
+     "food5",
+     "food6",
+     "food8",
+     "habitat7",
+     "habitat8",
+     "habitat9",
+     "number1",
+     "number2",
+     "number3",
+     "number4",
+     "nest7",
+     "habits2",
+     "habits3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 40,
+   "parts": [
+    [
+     "A representative species",
+     "northern Africa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 45,
+   "parts": [
+    [
+     "case of a species",
+     "very variable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 45,
+   "parts": [
+    [
+     "In addition to",
+     "smaller ground-"
+    ],
+    {
+     "leaf": 46,
+     "p": [
+      "28 THE HAWKS",
+      "are taken."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 46,
+   "parts": [
+    [
+     "In speaking of",
+     "excessive hunger.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 46,
+   "parts": [
+    [
+     "Mr. H. W. Henshaw,",
+     "its food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 46,
+   "parts": [
+    [
+     "Dr. Coues says:",
+     "and insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 46,
+   "parts": [
+    [
+     "Mr. Ridgway, in",
+     "nothing else."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 46,
+   "parts": [
+    [
+     "Dr. B. H. Warren",
+     "young rabbit.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 46,
+   "parts": [
+    [
+     "There is another",
+     "of bobolinks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 46,
+   "parts": [
+    [
+     "As it sails low",
+     "their depredations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 46,
+   "parts": [
+    [
+     "Wilson states that",
+     "the rice-birds.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 46,
+   "parts": [
+    "N. A. Birds, vol. 111, p. 218.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 46,
+   "parts": [
+    [
+     "Dr. Merriam beats",
+     "molest them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 47,
+   "parts": [
+    [
+     "Unfortunately, however, the",
+     "the birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 47,
+   "parts": [
+    [
+     "The following species",
+     "contents: MAMMALS."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 48,
+   "parts": [
+    [
+     "Length: 19.50 to",
+     "to 267™™)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 48,
+   "parts": [
+    [
+     "Table showing the",
+     "hudsonius )."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 48,
+   "parts": [
+    [
+     "Amityville, L. I.,",
+     "meadow mice-."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food17",
+   "leaf": 48,
+   "parts": [
+    [
+     "Bergen County, N.",
+     "meadow mice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 48,
+   "parts": [
+    [
+     "IO hence seo",
+     "meadow mice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 48,
+   "parts": [
+    [
+     "IDM Se geeeaacose",
+     "Travare, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat13",
+   "leaf": 48,
+   "parts": [
+    [
+     "ANT RB US bees",
+     "Meadow mouse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat14",
+   "leaf": 48,
+   "parts": [
+    [
+     "Devils Lake, ING",
+     "Striped gopher."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat15",
+   "leaf": 48,
+   "parts": [
+    [
+     "JOG Sect ereepene",
+     "| Empty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 48,
+   "parts": [
+    [
+     "Sing sing Wo",
+     "meadow mice..."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 48,
+   "parts": [
+    "Aug. 30, 1878 |-ok ae 2 warblers .-..--- £00."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food18",
+   "leaf": 48,
+   "parts": [
+    [
+     "Ss. oecer NOV.",
+     "69 insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food19",
+   "leaf": 48,
+   "parts": [
+    [
+     "IDO esc cm sccm",
+     "other insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food20",
+   "leaf": 48,
+   "parts": [
+    [
+     "Otoo County, Nebr",
+     "insects. parpy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat16",
+   "leaf": 48,
+   "parts": [
+    [
+     "DO Sak Sata sees",
+     "seetles. cock."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat17",
+   "leaf": 48,
+   "parts": [
+    [
+     "Mar ‘281888 Kosa",
+     "Striped snake."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food21",
+   "leaf": 48,
+   "parts": [
+    [
+     "Dense eeee eee",
+     "eee Insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat18",
+   "leaf": 48,
+   "parts": [
+    "Aug. .| 3mice .| SMOUSO: -seseeemes Meadow mouse."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "habitat1",
+  "nest3",
+  "nest4",
+  "habitat2",
+  "nest5",
+  "food1",
+  "food2",
+  "nest6",
+  "habits1",
+  "food3",
+  "food4",
+  "food5",
+  "food6",
+  "food8",
+  "habitat7",
+  "habitat8",
+  "habitat9",
+  "number1",
+  "number2",
+  "number3",
+  "number4",
+  "nest7",
+  "habits2",
+  "habits3"
+ ]
+}

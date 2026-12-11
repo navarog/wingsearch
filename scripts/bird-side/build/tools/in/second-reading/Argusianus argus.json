@@ -1,0 +1,19 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "ARGUSIANUS ARGUS. Great Argus Pheasant."
+  },
+  "name4-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THIS), the usual type style for a paragraph opening; not counted.",
+   "words": "This splendid Pheasant is chiefly known as an inhabitant of the Malayan peninsula, whence it ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim, and it also extends into the island of Sumatra."
+  },
+  "range21-1": {
+   "same": true,
+   "note": "A small speck stands above the space before 'species'; it is a blemish of the paper, not a printed mark.",
+   "words": "In Borneo its place is taken by the allied species Argusianus grayi; but the common Argus is said to reach to Siam, where it was obtained by the late M. Mouhot."
+  }
+ }
+}

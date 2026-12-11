@@ -1,0 +1,863 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Grus grus",
+ "common": "Common Crane",
+ "card": {
+  "id": 500,
+  "common": "Common Crane",
+  "set": "promoEurope",
+  "points": 5.0,
+  "wingspan_cm": 230,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Cranes sometimes help farmers by eating the waste grain of harvested fields.",
+  "power": "If the [card] on the top of the discard pile has [seed] in its food cost, gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     0
+    ],
+    [
+     83,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "GRUS CINEREA. Common Crane. Ardea grus, Linn. Faun. Suec., p. 57.",
+     "text": "GRUS CINEREA. Common Crane. Ardea grus, Linn. Faun. Suec., p. 57.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Common Crane”, Grus cinerea: the card’s bird under its older name",
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     10
+    ],
+    [
+     83,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "The Common Crane, the species here represented, enjoys perhaps a wider range than any of the others; for it is found in all suitable situations throughout North Africa, India, and China.",
+     "text": "The Common Crane, the species here represented, enjoys perhaps a wider range than any of the others; for it is found in all suitable situations throughout North Africa, India, and China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     13
+    ],
+    [
+     83,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "In Europe, it breeds in Spain and probably in most other countries in a northerly direction to the verge and even within the limits of the Arctic circle.",
+     "text": "In Europe, it breeds in Spain and probably in most other countries in a northerly direction to the verge and even within the limits of the Arctic circle.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     18
+    ],
+    [
+     83,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "Still, scarcely a year passes without one being observed, the last instance with which I am acquainted being one seen in a field of barley on the estate of A. Hamond, Esq., at Westacre, near Brandon, in Norfolk, in June 1859.",
+     "text": "Still, scarcely a year passes without one being observed, the last instance with which I am acquainted being one seen in a field of barley on the estate of A. Hamond, Esq., at Westacre, near Brandon, in Norfolk, in June 1859.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     24
+    ],
+    [
+     83,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "Thompson, speaking of the Crane in Ireland, states that although it formerly bred there, its visits are now as uncertain as in Britain.",
+     "text": "Thompson, speaking of the Crane in Ireland, states that although it formerly bred there, its visits are now as uncertain as in Britain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     26
+    ],
+    [
+     83,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "The Crane is a bird of passage, migrating north and south according to the seasons.",
+     "text": "The Crane is a bird of passage, migrating north and south according to the seasons.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     26
+    ],
+    [
+     83,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "In winter it is more abundant in Africa and India, while in summer it goes much further north.",
+     "text": "In winter it is more abundant in Africa and India, while in summer it goes much further north.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     27
+    ],
+    [
+     83,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "During its migrations it becomes gregarious; and both wonderful and interesting is the appearance which the moving flocks present to the inhabitants of the regions over which they pass in spring and autumn.",
+     "text": "During its migrations it becomes gregarious; and both wonderful and interesting is the appearance which the moving flocks present to the inhabitants of the regions over which they pass in spring and autumn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "gould1873-4",
+   "leaf": 83,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     83,
+     14
+    ],
+    [
+     83,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "unnumbered page",
+     "text_layer": "By the earlier writers, who associated the Cranes with the Storks and Herons, we are told that it nested in Britain; but this is no longer the case, and we now only hear of an example having been captured in our islands at uncertain intervals, our country having evidently become unfitted for such fine birds as the Crane, the Ibis, and the Spoonbill, all of which are now rarely seen.",
+     "text": "By the earlier writers, who associated the Cranes with the Storks and Herons, we are told that it nested in Britain; but this is no longer the case, and we now only hear of an example having been captured in our islands at uncertain intervals, our country having evidently become unfitted for such fine birds as the Crane, the Ibis, and the Spoonbill, all of which are now rarely seen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita4goul/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range3",
+     "range4",
+     "habitat1",
+     "range5",
+     "range6",
+     "range7",
+     "habits1",
+     "range10"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 83,
+   "parts": [
+    "Deutschl., tom. iv. p. 103. cineracea, Brehm, Vog."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 83,
+   "parts": [
+    "Taschenb., tom. i. p. 271. vulgaris, Pall."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 83,
+   "parts": [
+    "Rosso-Asiat., tom. il. p. 106."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 83,
+   "parts": [
+    [
+     "Of the entire",
+     "the New."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 83,
+   "parts": [
+    [
+     "The members of",
+     "of Africa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 83,
+   "parts": [
+    [
+     "Such scenes must",
+     "living ornithologists."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 83,
+   "parts": [
+    [
+     "“In common,” says",
+     "gallinaceous birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 83,
+   "parts": [
+    [
+     "The late Prince",
+     "the Crane."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 83,
+   "parts": [
+    [
+     "It is in Swedish",
+     "Arctic circle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 83,
+   "parts": [
+    [
+     "This great marsh,",
+     "other plants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 83,
+   "parts": [
+    [
+     "“Walking along one",
+     "a Crane’s."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 83,
+   "parts": [
+    [
+     "The nest was",
+     "feet across."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 83,
+   "parts": [
+    [
+     "In it were two",
+     "of theshells."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 84,
+   "parts": [
+    [
+     "Presently the lads",
+     "young Cranes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 84,
+   "parts": [
+    [
+     "As I ran towards",
+     "minute or two."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 84,
+   "parts": [
+    [
+     "There was nothing",
+     "nor young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 84,
+   "parts": [
+    [
+     "They were standing",
+     "cheeping”’ cry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 84,
+   "parts": [
+    [
+     "They seemed as",
+     "few days."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 84,
+   "parts": [
+    [
+     "I say supposed;",
+     "the world."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 84,
+   "parts": [
+    [
+     "Its confidence was",
+     "steady movement."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 84,
+   "parts": [
+    [
+     "At the same time",
+     "of nature."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 84,
+   "parts": [
+    [
+     "“The Crane in",
+     "summer quarters."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 84,
+   "parts": [
+    [
+     "As soon as it",
+     "the subject."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 84,
+   "parts": [
+    "The nest is neither large nor concealed."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 84,
+   "parts": [
+    "The birds are silent towards intruders on the eggs."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 84,
+   "parts": [
+    [
+     "In Lapland, and,",
+     "cold weather."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 84,
+   "parts": [
+    [
+     "In the Deccan",
+     "North-western Provinces."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 84,
+   "parts": [
+    [
+     "It feeds chiefly",
+     "and reptiles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 84,
+   "parts": [
+    [
+     "On one occasion",
+     "partaken of."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 84,
+   "parts": [
+    "In China it is stated to devour sweet potatoes."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 84,
+   "parts": [
+    [
+     "It feeds chiefly in",
+     "the afternoon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 84,
+   "parts": [
+    [
+     "It utters a fine,",
+     "during flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 84,
+   "parts": [
+    [
+     "It leaves India",
+     "marshy ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 84,
+   "parts": [
+    [
+     "The eggs are",
+     "brownish spots."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 84,
+   "parts": [
+    [
+     "For the following",
+     "in March."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 84,
+   "parts": [
+    [
+     "I was unable",
+     "the northward."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 84,
+   "parts": [
+    [
+     "The maximum number",
+     "thirty pairs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 84,
+   "parts": [
+    [
+     "In some years",
+     "other locality."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 84,
+   "parts": [
+    [
+     "The nest is always",
+     "are laid."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 84,
+   "parts": [
+    [
+     "About the 5th",
+     "of June."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 84,
+   "parts": [
+    [
+     "The shape and",
+     "occasionally found.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range3",
+  "range4",
+  "habitat1",
+  "range5",
+  "range6",
+  "range7",
+  "habits1",
+  "range10"
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tympanuchus phasianellus",
+ "common": "Sharp-Tailed Grouse",
+ "card": {
+  "id": 495,
+  "common": "Sharp-Tailed Grouse",
+  "set": "promoCA",
+  "points": 4.0,
+  "wingspan_cm": 51,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These peculiar-looking landfowl use large, open areas for their dramatic mating displays.",
+  "power": "When another player plays a bird in their [grassland], lay 1 [egg] on this bird.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-5",
+   "leaf": 184,
+   "page": "110",
+   "lines": [
+    [
+     184,
+     19
+    ],
+    [
+     184,
+     21
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "110",
+     "text_layer": "SHARP-TAILED GROUSE. +TrETRAO PHASIANELLUS, Linn. PLATE CCXCVIII.—Mate anp Fremate.",
+     "text": "SHARP-TAILED GROUSE. Tetrao Phasianellus, Linn. PLATE CCXCVIII.—Male and Female.",
+     "differences": [
+      {
+       "text_layer": "+TrETRAO PHASIANELLUS",
+       "scan": "Tetrao Phasianellus"
+      },
+      {
+       "text_layer": "Mate anp Fremate",
+       "scan": "Male and Female"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Sharp-tailed Grouse”, Tetrao Phasianellus, Linn.: the card's bird under an older genus name",
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n149/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 184,
+   "page": "110",
+   "lines": [
+    [
+     184,
+     22
+    ],
+    [
+     184,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "110",
+     "text_layer": "This is another species of our birds with the habits of which I am entirely unacquainted.",
+     "text": "This is another species of our birds with the habits of which I am entirely unacquainted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n149/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n149/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 189,
+   "page": "111",
+   "lines": [
+    [
+     189,
+     19
+    ],
+    [
+     189,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "111",
+     "text_layer": "Mr. TownsEenp informs me that while crossing the north branch of the Platte (Lorimie’s Fork), he found this species breeding, and that as an article of food it proved to be a very well-flavoured and plump bird, considerably superior to any of the other large species that occur in the United States.",
+     "text": "Mr. Townsend informs me that while crossing the north branch of the Platte (Lorimie’s Fork), he found this species breeding, and that as an article of food it proved to be a very well-flavoured and plump bird, considerably superior to any of the other large species that occur in the United States.",
+     "differences": [
+      {
+       "text_layer": "TownsEenp",
+       "scan": "Townsend"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n152/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n152/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 190,
+   "page": "112",
+   "lines": [
+    [
+     190,
+     18
+    ],
+    [
+     190,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "112",
+     "text_layer": "Tail short, much graduated, of sixteen feathers, of which the lateral are three inches shorter than the central; all the feathers are more or less concave, excepting the two middle worn along the inner edge, obliquely and abruptly terminated, the two middle projecting an inch beyond the next.",
+     "text": "Tail short, much graduated, of sixteen feathers, of which the lateral are three inches shorter than the central; all the feathers are more or less concave, excepting the two middle worn along the inner edge, obliquely and abruptly terminated, the two middle projecting an inch beyond the next.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n153/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 191,
+   "page": "113",
+   "lines": [
+    [
+     191,
+     3
+    ],
+    [
+     191,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 191,
+     "page": "113",
+     "text_layer": "Length to end of tail 174 inches, to end of wings 14, to end of claws 17, extent of wings 23",
+     "text": "Length to end of tail 17½ inches, to end of wings 14, to end of claws 17, extent of wings 23",
+     "differences": [
+      {
+       "text_layer": "tail 174 inches",
+       "scan": "tail 17½ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range21",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 189,
+   "page": "111",
+   "lines": [
+    [
+     189,
+     30
+    ],
+    [
+     189,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "111",
+     "text_layer": "Missouri, lat. 41°, to Slave Lake, lat. 61°. Rocky Mountains. Abundant on the Saskatchewan Plains. Accidental in the northern parts of Illinois. Resident.",
+     "text": "Missouri, lat. 41°, to Slave Lake, lat. 61°. Rocky Mountains. Abundant on the Saskatchewan Plains. Accidental in the northern parts of Illinois. Resident.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n152/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n152/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 190,
+   "page": "112",
+   "lines": [
+    [
+     190,
+     12
+    ],
+    [
+     190,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "112",
+     "text_layer": "There is a papillate coloured membrane over the eye, as in the other species; and on each side of the neck is a large bare space, concealed by the plumage, which I have no doubt is inflated, as in Ze¢rao Cupido and T. Urophasianus, during the love season.",
+     "text": "There is a papillate coloured membrane over the eye, as in the other species; and on each side of the neck is a large bare space, concealed by the plumage, which I have no doubt is inflated, as in Tetrao Cupido and T. Urophasianus, during the love season.",
+     "differences": [
+      {
+       "text_layer": "Ze¢rao Cupido",
+       "scan": "Tetrao Cupido"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n153/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size22",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 190,
+   "page": "112",
+   "lines": [
+    [
+     190,
+     23
+    ],
+    [
+     190,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 190,
+     "page": "112",
+     "text_layer": "Bill dusky above, brown beneath; iris light hazel; superciliary membrane vermilion; toes brownish-grey, claws brownish-black.",
+     "text": "Bill dusky above, brown beneath; iris light hazel; superciliary membrane vermilion; toes brownish-grey, claws brownish-black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n153/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size23",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 191,
+   "page": "113",
+   "lines": [
+    [
+     191,
+     7
+    ],
+    [
+     191,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 191,
+     "page": "113",
+     "text_layer": "Adult Female. The female is considerably smaller, but is coloured like the male, the tints being duller.",
+     "text": "Adult Female. The female is considerably smaller, but is coloured like the male, the tints being duller.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "food2",
+     "size3",
+     "size4",
+     "range21",
+     "size21",
+     "size22",
+     "size23"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 184,
+   "parts": [
+    [
+     "Dr. RicHarpson’s account",
+     "the Missouri."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 184,
+   "parts": [
+    [
+     "It abounds on",
+     "partially cleared."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 184,
+   "parts": [
+    [
+     "In winter it",
+     "from ten to"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 189,
+   "parts": [
+    [
+     "Early in spring,",
+     "quite bare."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 189,
+   "parts": [
+    [
+     "Before the cock",
+     "cuck, cuck."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 189,
+   "parts": [
+    [
+     "In winter they",
+     "with ease."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 189,
+   "parts": [
+    [
+     "They feed on",
+     "on berries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 189,
+   "parts": [
+    "Missouri, lat. 41°, to Slave Lake, lat. 61°."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 189,
+   "parts": [
+    "Abundant on the Saskatchewan Plains."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 189,
+   "parts": [
+    "Accidental in the northern parts of Illinois."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 190,
+   "parts": [
+    [
+     "Feet rather short,",
+     "reticulated behind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 191,
+   "parts": [
+    "tail 174 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 191,
+   "parts": [
+    [
+     "Feet rather short,",
+     "toes equal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "food2",
+  "size3",
+  "size4",
+  "range21",
+  "size21",
+  "size22",
+  "size23"
+ ]
+}

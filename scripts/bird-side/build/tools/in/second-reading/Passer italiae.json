@@ -1,0 +1,26 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines in the print: 'ALPINE SPARROW.' in capitals, 'Pyrgita cisalpina, Cuv.' and 'Le Gros-bec cisalpin.'",
+   "words": "ALPINE SPARROW. Pyrgita cisalpina, Cuv. Le Gros-bec cisalpin."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Of the nidification and eggs of the two species here figured we have been unable to obtain any information."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "In the male, the top of the head and back of the neck are of a pure bright chestnut in summer, becoming, after the autumn moult, of a redder tinge, every feather being then edged with rufous; the cheeks pure white; in other respects the colour is like that of our own bird."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The female is so like that of P. domestica that one description will apply to both, with the exception that in the present bird the head and back of the neck are of a lighter ash-colour, and that its tints are generally paler."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "Our Plate represents a male of each species, and the head of the female of P. cisalpina."
+  }
+ }
+}

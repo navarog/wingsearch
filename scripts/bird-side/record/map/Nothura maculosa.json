@@ -1,0 +1,53 @@
+{
+ "bird": "Nothura maculosa",
+ "fills": [
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentine Republic",
+   "fact": "map1",
+   "why": "“is abundant everywhere on the pampas”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "everywhere on the pampas",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far south as the valley of the Rio Negro in Patagonia",
+   "why": "a limit (“as far south as”), and the limit is the valley of a river; no area of the map’s set is named Patagonia",
+   "fact": "nd2"
+  }
+ ]
+}

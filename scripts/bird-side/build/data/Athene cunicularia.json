@@ -1,0 +1,1743 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Athene cunicularia",
+ "common": "Burrowing Owl",
+ "card": {
+  "id": 56,
+  "common": "Burrowing Owl",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 53,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These owls often use old prairie dog burrows for their underground nests.",
+  "power": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 299,
+   "page": "189",
+   "lines": [
+    [
+     299,
+     37
+    ],
+    [
+     299,
+     38
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 299,
+     "page": "189",
+     "text_layer": "BURROWING OWL. Speotyto cunicularia hypogea.",
+     "text": "BURROWING OWL. Speotyto cunicularia hypogæa.",
+     "differences": [
+      {
+       "text_layer": "hypogea.",
+       "scan": "hypogæa."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Burrowing Owl”, Speotyto cunicularia hypogæa: the card’s bird under an older scientific name, that of the North American form of the species",
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n246/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 299,
+   "page": "189",
+   "lines": [
+    [
+     299,
+     43
+    ],
+    [
+     300,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 299,
+     "page": "189",
+     "text_layer": "The typical form (Speotyto cunicularia) is found in",
+     "text": "The typical form (Speotyto cunicularia) is found in",
+     "differences": []
+    },
+    {
+     "leaf": 300,
+     "page": "190",
+     "text_layer": "southern South America, inhabiting the Argentine Republic, Chile, Paraguay",
+     "text": "southern South America, inhabiting the Argentine Republic, Chile, Paraguay",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n246/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n246/mode/1up",
+    "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 300,
+   "page": "190",
+   "lines": [
+    [
+     300,
+     2
+    ],
+    [
+     300,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "190",
+     "text_layer": "The North American form (Speotyto ¢. hypogea) inhabits the plains region of the western part of the continent from British Columbia south to Guatemala, and east to Dakota, Nebraska, Kansas, Indian Territory, and Texas.",
+     "text": "The North American form (Speotyto c. hypogæa) inhabits the plains region of the western part of the continent from British Columbia south to Guatemala, and east to Dakota, Nebraska, Kansas, Indian Territory, and Texas.",
+     "differences": [
+      {
+       "text_layer": "¢. hypogea",
+       "scan": "c. hypogæa"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 300,
+   "page": "190",
+   "lines": [
+    [
+     300,
+     5
+    ],
+    [
+     300,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "190",
+     "text_layer": "An isolated race (Speotyto ¢. floridana) inhabits Florida and the adjacent Bahama Islands.",
+     "text": "An isolated race (Speotyto c. floridana) inhabits Florida and the adjacent Bahama Islands.",
+     "differences": [
+      {
+       "text_layer": "Speotyto ¢. floridana",
+       "scan": "Speotyto c. floridana"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 300,
+   "page": "190",
+   "lines": [
+    [
+     300,
+     7
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "190",
+     "text_layer": "Several insular races inhabit the West Indies, where Speotyto c. guadeloupensis is found on the islands of Guadeloupe and Nevis, Speotyto c. dominicensis on Santo Domingo, and Speotyto c. amaura on Antigua.",
+     "text": "Several insular races inhabit the West Indies, where Speotyto c. guadeloupensis is found on the islands of Guadeloupe and Nevis, Speotyto c. dominicensis on Santo Domingo, and Speotyto c. amaura on Antigua.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 300,
+   "page": "190",
+   "lines": [
+    [
+     300,
+     11
+    ],
+    [
+     300,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "190",
+     "text_layer": "Except in the northern part of its range, where it is migratory in winter, the species is resident wherever found.",
+     "text": "Except in the northern part of its range, where it is migratory in winter, the species is resident wherever found.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 300,
+   "page": "190",
+   "lines": [
+    [
+     300,
+     23
+    ],
+    [
+     300,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "190",
+     "text_layer": "This species not only appropriates the burrows of the prairie dog and ground squirrel for its home, but also feeds upon the young of the former as well as the adult and young of the latter.",
+     "text": "This species not only appropriates the burrows of the prairie dog and ground squirrel for its home, but also feeds upon the young of the former as well as the adult and young of the latter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food27",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 302,
+   "page": "192",
+   "lines": [
+    [
+     302,
+     22
+    ],
+    [
+     302,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "192",
+     "text_layer": "It destroys immense numbers of noxious insects, mice, ground squirrels, as well as scorpions and centipeds, and rarely molests the smaller insectivorous birds.",
+     "text": "It destroys immense numbers of noxious insects, mice, ground squirrels, as well as scorpions and centipeds, and rarely molests the smaller insectivorous birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 302,
+   "page": "192",
+   "lines": [
+    [
+     302,
+     34
+    ],
+    [
+     302,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "192",
+     "text_layer": "The Burrowing Owl is terrestrial, inhabiting the treeless, grassy plains and deserts, dwelling in the abandoned burrows of various species of mammals as well as those of the land tortoises and larger lizards.",
+     "text": "The Burrowing Owl is terrestrial, inhabiting the treeless, grassy plains and deserts, dwelling in the abandoned burrows of various species of mammals as well as those of the land tortoises and larger lizards.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 302,
+   "page": "192",
+   "lines": [
+    [
+     302,
+     37
+    ],
+    [
+     302,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "192",
+     "text_layer": "Among the mammals whose deserted burrows are used by this bird may be mentioned prairie dogs, spermophiles, woodchucks, viscachas (South America), wolves, foxes, badgers, skunks, and armadillos.",
+     "text": "Among the mammals whose deserted burrows are used by this bird may be mentioned prairie dogs, spermophiles, woodchucks, viscachas (South America), wolves, foxes, badgers, skunks, and armadillos.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 303,
+   "page": "193",
+   "lines": [
+    [
+     303,
+     1
+    ],
+    [
+     303,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 303,
+     "page": "193",
+     "text_layer": "This species is strictly crepuscular and diurnal, and it possesses as keen vision and acute hearing as any of the Hawks.",
+     "text": "This species is strictly crepuscular and diurnal, and it possesses as keen vision and acute hearing as any of the Hawks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n250/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 303,
+   "page": "193",
+   "lines": [
+    [
+     303,
+     16
+    ],
+    [
+     303,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 303,
+     "page": "193",
+     "text_layer": "The alarm note, or note of rage, is a rattling, hissing sound which, according to Capt. Bendire, closely resembles that made by the rattlesnake.",
+     "text": "The alarm note, or note of rage, is a rattling, hissing sound which, according to Capt. Bendire, closely resembles that made by the rattlesnake.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n250/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits7",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 303,
+   "page": "193",
+   "lines": [
+    [
+     303,
+     40
+    ],
+    [
+     303,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 303,
+     "page": "193",
+     "text_layer": "It will make a low and profound bow, so that the throat nearly touches the ground; then it stands motionless bolt upright for a moment, with head thrown forward; then come a series of side movements of the head, interspersed with bowing and nodding, with now and then a complete facing to one side or the other.",
+     "text": "It will make a low and profound bow, so that the throat nearly touches the ground; then it stands motionless bolt upright for a moment, with head thrown forward; then come a series of side movements of the head, interspersed with bowing and nodding, with now and then a complete facing to one side or the other.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n250/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest15",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 305,
+   "page": "195",
+   "lines": [
+    [
+     305,
+     2
+    ],
+    [
+     305,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 305,
+     "page": "195",
+     "text_layer": "The eggs are usually five to eight in number, though sets of eleven have been taken.",
+     "text": "The eggs are usually five to eight in number, though sets of eleven have been taken.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n252/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 305,
+   "page": "195",
+   "lines": [
+    [
+     305,
+     22
+    ],
+    [
+     305,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 305,
+     "page": "195",
+     "text_layer": "Length: 9 to 11 inches (228 to 280™™); extent, 22.50 to 23.50 inehes (572 to 597™™); wing, 5.80 to 7.20 inches (147 to 183™™); tail, 3.15 to 3.50 inches (80 to 89™™).",
+     "text": "Length: 9 to 11 inches (228 to 280mm); extent, 22.50 to 23.50 inches (572 to 597mm); wing, 5.80 to 7.20 inches (147 to 183mm); tail, 3.15 to 3.50 inches (80 to 89mm).",
+     "differences": [
+      {
+       "text_layer": "280™™",
+       "scan": "280mm"
+      },
+      {
+       "text_layer": "inehes",
+       "scan": "inches"
+      },
+      {
+       "text_layer": "597™™",
+       "scan": "597mm"
+      },
+      {
+       "text_layer": "183™™",
+       "scan": "183mm"
+      },
+      {
+       "text_layer": "89™™",
+       "scan": "89mm"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n252/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n252/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number6",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 305,
+   "page": "195",
+   "lines": [
+    [
+     305,
+     22
+    ],
+    [
+     305,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 305,
+     "page": "195",
+     "text_layer": "Length: 9 to 11 inches",
+     "text": "Length: 9 to 11 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n252/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n252/mode/1up"
+   ],
+   "label": "Length",
+   "value": "9 to 11",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9–27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number7",
+   "kind": "number",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 305,
+   "page": "195",
+   "lines": [
+    [
+     305,
+     23
+    ],
+    [
+     305,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 305,
+     "page": "195",
+     "text_layer": "extent, 22.50 to 23.50 inehes",
+     "text": "extent, 22.50 to 23.50 inches",
+     "differences": [
+      {
+       "text_layer": "inehes",
+       "scan": "inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n252/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n252/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "22.50 to 23.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "57.1–59.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest30",
+   "kind": "quotation",
+   "volume": "fisher1893-fisher1893",
+   "leaf": 304,
+   "page": "194",
+   "lines": [
+    [
+     304,
+     43
+    ],
+    [
+     304,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 304,
+     "page": "194",
+     "text_layer": "The first two weeks in April, earlier or later, according to latitude, is the usual time for this species to begin to deposit its eggs.- Capt. Bendire thinks that the period of incubation is about three weeks, and that both birds assist in hatching the eggs. The young Owls make their appearance at the mouth of the hole in the latter part of May.",
+     "text": "The first two weeks in April, earlier or later, according to latitude, is the usual time for this species to begin to deposit its eggs. Capt. Bendire thinks that the period of incubation is about three weeks, and that both birds assist in hatching the eggs. The young Owls make their appearance at the mouth of the hole in the latter part of May.",
+     "differences": [
+      {
+       "text_layer": "eggs.- Capt.",
+       "scan": "eggs. Capt."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/hawksowlsofunite00fish/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/hawksowlsofunite00fish/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range9",
+     "habitat3",
+     "range2",
+     "range3",
+     "range4",
+     "food5",
+     "food27",
+     "habitat6",
+     "habitat7",
+     "habits6",
+     "voice7",
+     "habits7",
+     "nest15",
+     "size5",
+     "number6",
+     "number7",
+     "nest30"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 299,
+   "parts": [
+    [
+     "After the young",
+     "following spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 299,
+   "parts": [
+    [
+     "The species is",
+     "three times."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 299,
+   "parts": [
+    [
+     "It is a courageous",
+     "all intruders."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 299,
+   "parts": [
+    [
+     "A male once dashed",
+     "the species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 299,
+   "parts": [
+    [
+     "The Hawk Owl",
+     "its prey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 299,
+   "parts": [
+    [
+     "Although the flight",
+     "another perch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 299,
+   "parts": [
+    [
+     "The note is a",
+     "the wing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 299,
+   "parts": [
+    [
+     "Length: 14.75 to",
+     "to 178™™)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 299,
+   "parts": [
+    "extent, 31 to 33 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 299,
+   "parts": [
+    "wing, 7.50 to 9 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number3",
+   "leaf": 299,
+   "parts": [
+    "tail, 6.80 to 7 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 299,
+   "parts": [
+    [
+     "Table showing the",
+     "| Locality."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 299,
+   "parts": [
+    [
+     "Quebec, Canada -..-..-..|«",
+     "BURROWING OWL."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 299,
+   "parts": [
+    "The typical form (Speotyto cunicularia) is found in",
+    {
+     "leaf": 300,
+     "p": [
+      "190 THE HAWKS",
+      "outhern Brazil."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 300,
+   "parts": [
+    [
+     "Bendire states that",
+     "coming first."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 300,
+   "parts": [
+    [
+     "The many statements",
+     "their falsity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 300,
+   "parts": [
+    [
+     "Its habit is",
+     "it hibernates."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 300,
+   "parts": [
+    [
+     "In early twilight,",
+     "is discovered."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 300,
+   "parts": [
+    [
+     "That it will",
+     "by Capt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 300,
+   "parts": [
+    [
+     "As soon as noticed",
+     "devoured later."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 300,
+   "parts": [
+    [
+     "Aside from these,",
+     "of fish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 300,
+   "parts": [
+    [
+     "It is astonishing",
+     "own weight.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 300,
+   "parts": [
+    "(Ornithologist and Oologist, vol. v1, 1881, pp. 41, 42.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 300,
+   "parts": [
+    [
+     "Almost all species",
+     "proportion of its"
+    ],
+    {
+     "leaf": 301,
+     "p": "food.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 301,
+   "parts": [
+    [
+     "Nearly all authors",
+     "other kind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 301,
+   "parts": [
+    [
+     "Dr. Agersborg gives",
+     "one hole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 301,
+   "parts": [
+    "They are always at such times abundantly supplied with food."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 301,
+   "parts": [
+    [
+     "I have found",
+     "common apartment."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 301,
+   "parts": [
+    "(Auk, vol. 11, 1885, p. 284.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 301,
+   "parts": [
+    [
+     "This is one of",
+     "partial excuse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 301,
+   "parts": [
+    [
+     "Not so the case",
+     "their holes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 301,
+   "parts": [
+    [
+     "Bendire, and others",
+     "of food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 301,
+   "parts": [
+    [
+     "Aughey report finding",
+     "are taken."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food17",
+   "leaf": 301,
+   "parts": [
+    [
+     "It is not unlikely",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 301,
+   "parts": [
+    [
+     "Canfield, shows at",
+     "feet long."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 301,
+   "parts": [
+    [
+     "While on the",
+     "snake (Pituwophis)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 301,
+   "parts": [
+    [
+     "The snake was",
+     "spied it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food18",
+   "leaf": 301,
+   "parts": [
+    [
+     "In this instance,",
+     "considerable size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food19",
+   "leaf": 301,
+   "parts": [
+    [
+     "In the summer",
+     "are exceed-"
+    ],
+    {
+     "leaf": 302,
+     "p": [
+      "192 THE HAWKS",
+      "such food."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food20",
+   "leaf": 302,
+   "parts": [
+    [
+     "Like the Sparrow",
+     "the utmost."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food21",
+   "leaf": 302,
+   "parts": [
+    [
+     "In all the stomachs",
+     "always found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food22",
+   "leaf": 302,
+   "parts": [
+    [
+     "Aughey, whose investigations",
+     "their remains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food23",
+   "leaf": 302,
+   "parts": [
+    [
+     "Beetles, dragon-tlies, and",
+     "this species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food24",
+   "leaf": 302,
+   "parts": [
+    [
+     "Other cases have",
+     "and centipeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food25",
+   "leaf": 302,
+   "parts": [
+    [
+     "A gentleman in",
+     "devour it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food26",
+   "leaf": 302,
+   "parts": [
+    [
+     "The writer found",
+     "Pass, Cal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 302,
+   "parts": [
+    [
+     "It will thus",
+     "Burrowing Owl."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 302,
+   "parts": [
+    [
+     "It will be seenfrom",
+     "its range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 302,
+   "parts": [
+    [
+     "Various authors have",
+     "of excavation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food28",
+   "leaf": 302,
+   "parts": [
+    [
+     "It does not even",
+     "in. aaah ’"
+    ],
+    {
+     "leaf": 303,
+     "p": [
+      "This species is",
+      "greatest ease."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food29",
+   "leaf": 303,
+   "parts": [
+    [
+     "Except in the",
+     "other times."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 303,
+   "parts": [
+    [
+     "In many localities",
+     "its danger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food30",
+   "leaf": 303,
+   "parts": [
+    [
+     "On the pampas",
+     "the day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 303,
+   "parts": [
+    [
+     "It generally remained",
+     "or mound."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 303,
+   "parts": [
+    [
+     "In the evening",
+     "of danger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 303,
+   "parts": [
+    [
+     "The alarm note,",
+     "to Capt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 303,
+   "parts": [
+    [
+     "The love notes",
+     "other species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 303,
+   "parts": [
+    [
+     "They are produced",
+     "or more."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 303,
+   "parts": [
+    [
+     "Nathaniel H. Bishop",
+     "and Capt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 303,
+   "parts": [
+    [
+     "The first observation",
+     "the sound."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 303,
+   "parts": [
+    [
+     "The flight is",
+     "long duration."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 303,
+   "parts": [
+    [
+     "The bird rarely",
+     "the woodeock."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 303,
+   "parts": [
+    [
+     "As a rule, when",
+     "the intruder."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 303,
+   "parts": [
+    [
+     "If wounded, it",
+     "to retrieve."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 303,
+   "parts": [
+    [
+     "The peculiar combination",
+     "7626—No, 3——13"
+    ],
+    {
+     "leaf": 304,
+     "p": "oa 194 THE HAWKS AND OWLS OF THE UNITED STATES.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 304,
+   "parts": [
+    [
+     "Many stories have",
+     "fairy tales."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food31",
+   "leaf": 304,
+   "parts": [
+    [
+     "They wriggle into",
+     "puppies to eat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 304,
+   "parts": [
+    [
+     "Next, the Owls",
+     "for themselves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 304,
+   "parts": [
+    [
+     "Community of interest",
+     "the rodents."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 304,
+   "parts": [
+    [
+     "That the Owls",
+     "another thing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 304,
+   "parts": [
+    [
+     "It isno proof",
+     "each other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food32",
+   "leaf": 304,
+   "parts": [
+    [
+     "The probability is",
+     "(p. 324.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 304,
+   "parts": [
+    [
+     "The first two",
+     "eggs.- Capt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 304,
+   "parts": [
+    [
+     "Bendire thinks that",
+     "the eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 304,
+   "parts": [
+    [
+     "The young Owls",
+     "part of May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 305,
+   "parts": [
+    [
+     "When a nest exists,",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 305,
+   "parts": [
+    [
+     "A nest which",
+     "King, vol."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number4",
+   "leaf": 305,
+   "parts": [
+    "wing, 5.80 to 7.20 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number5",
+   "leaf": 305,
+   "parts": [
+    "tail, 3.15 to 3.50 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range9",
+  "habitat3",
+  "range2",
+  "range3",
+  "range4",
+  "food5",
+  "food27",
+  "habitat6",
+  "habitat7",
+  "habits6",
+  "voice7",
+  "habits7",
+  "nest15",
+  "size5",
+  "number6",
+  "number7",
+  "nest30"
+ ]
+}

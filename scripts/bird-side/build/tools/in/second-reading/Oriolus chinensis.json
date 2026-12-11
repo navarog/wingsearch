@@ -1,0 +1,40 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "ORIOLUS CHINENSIS, in capitals with a comma, then Linn. in italics; second line (Philippine Oriole.) with the full stop inside the bracket.",
+   "words": "ORIOLUS CHINENSIS, Linn. (Philippine Oriole.)"
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The decimal point in 11·5 is a raised point in the print, as in the words.",
+   "words": "Total length 11·5 inches"
+  },
+  "known1-1": {
+   "same": true,
+   "note": "The first word is printed THIS, a capital T followed by small capitals; taken as type style.",
+   "words": "This is by no means a common species in collections; and yet it is one of the first Orioles known to science, having been described by Brisson more than one hundred years ago."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "From the account of the latter author, there can be no doubt that the species described by him as coming from China was in reality the Philippine bird; and although I follow in this instance the nomenclature adopted by Mr. Sharpe, I confess that I attach with regret the name chinensis to a bird which we now know positively never to occur in China."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "This is the more to be deplored, as there actually exists in China an Oriole belonging to the same black-naped section of the genus as the present bird."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "When the Marquis of Tweeddale published his paper on the birds of the Philippine archipelago, the species was known to occur in the islands of Luzon, Guimaras, Negros, and Zebu, from all of which Dr. Meyer had obtained specimens."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Dr. Steere, further, procured it in Mindanao and Balabac."
+  },
+  "plate1-1": {
+   "same": true,
+   "words": "The figure in the Plate is drawn from a beautiful Manila skin in my own collection, of the size of life."
+  }
+ }
+}

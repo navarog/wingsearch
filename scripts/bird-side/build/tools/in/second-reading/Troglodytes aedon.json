@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines: the English name in capitals with a stop; 'TROGLODYTES ÆDON,' in small capitals with a large T and the ligature Æ in 'ædon', then 'Vieill.' in italics; 'PLATE CXX.—' in capitals, then 'MALE, FEMALE, AND YOUNG.' in small capitals with large M, F and Y. A cross-shaped mark before TROGLODYTES is a pencil mark by hand, not print.",
+   "words": "THE HOUSE WREN. Troglodytes ædon, Vieill. PLATE CXX.—Male, Female, and Young."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Maryland' is divided at a line end (Mary-land).",
+   "words": "Although it is extremely abundant in the States of Pennsylvania, New Jersey, Virginia, and Maryland, from the middle of April until the beginning of October, I have never been able to trace its motions, nor do I know of any naturalist in our own country, or indeed in any other, who has been more fortunate."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Its flight is short, generally low, and performed by a constant tremor of the wings, without any jerks of either the body or tail, although the latter is generally seen erect, unless when the bird is singing, when it is always depressed."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "When passing from one place to another, during the love-season, or whilst its mate is sitting, this sweet little bird flutters still more slowly through the air, singing all the while."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It delights in being near and about the gardens, orchards, and the habitations of man, and is frequently found in abundance in the very centre of our eastern cities, where many little boxes are put up against the walls of houses, or the trunks of trees, for its accommodation, as is also done in the country."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'breeding place' is two words without hyphen in the print, as in the words.",
+   "words": "It is seldom, however, at a loss for a breeding place, it being satisfied with any crevice or hole in the walls, the sill of a window, the eaves, the stable, the barn, or the upper side of a piece of timber, under the roof of a piazza."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "No comma after 'Blue Bird' in the print, as in the words.",
+   "words": "In the same manner, it makes war on the Martin, the Blue Bird and the House Swallow, the nest of any of which it does not scruple to appropriate to itself, whenever occasion offers."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "Its own nest is formed of dry crooked twigs, so interwoven as scarcely to admit entrance to any other bird."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Within this outer frame-work grasses are arranged in a circular manner, and the whole is warmly lined with feathers and other equally soft materials."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The eggs are five or six, of a regularly oval form, and uniform pale reddish colour. Two broods are raised in the season."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "'five-eighths' with hyphen, 'four and a half eighths' without, as in the words.",
+   "words": "The eggs measure five-eighths of an inch in length, and four and a half eighths in breadth."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small grey dot stands low before 'The'; it is a blemish and lies before the first word given.",
+   "words": "The House Wren, if I am not greatly mistaken, passes southward of the United States, to spend the winter."
+  }
+ }
+}

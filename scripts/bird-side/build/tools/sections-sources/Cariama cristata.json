@@ -1,0 +1,26 @@
+{
+ "bird": "Cariama cristata",
+ "files": {
+  "sections/wikipedia/Red-legged_seriema.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-legged_seriema",
+   "fetched": "2026-12-07T15:13:55Z",
+   "bytes": 246901,
+   "sha256": "4b868ef0b52b6c2556c0956923832cd2c9050ced60b23de685164589cb8161fb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q903662.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q903662.json",
+   "fetched": "2026-12-05T00:46:47Z",
+   "bytes": 129082,
+   "sha256": "6dfd13bf0d294cfe92930c3a74d067a6f16e45e611cae423c842400c904142f9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q903662.html": {
+   "url": "https://www.wikidata.org/wiki/Q903662",
+   "fetched": "2026-12-07T15:14:08Z",
+   "bytes": 463367,
+   "sha256": "06fd34e7d1593c86e2d1f7047231ea4ca73f34a2dde4c151592824edcff65eb8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

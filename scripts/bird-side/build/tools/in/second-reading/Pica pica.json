@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "PICA CAUDATA. Magpie."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The Magpie is so generally dispersed over the British Islands, that any minute account of its distribution is unnecessary; but I may state that it does not go so far north in Scotland as the Orkney, Shetland, or Western Islands."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In Ireland it is said to have been introduced about the time of Elizabeth; a long dissertation on which subject may be found in the valuable work, on British Birds, by my late friend Mr. Yarrell."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "On the continent of Europe it is nowhere more common than in Norway and Sweden; and, indeed, it occurs throughout Europe to the borders of the Mediterranean."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In an eastern direction its apparent limit is the neighbourhood of the rivers Don and Volga; at least we find, to the east and south of this, Magpies which, although bearing a general resemblance, are specifically distinct."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Colon after 'change' in the print as in the words.",
+   "words": "The sexes in our bird, as well as in all the other members of the genus, closely assimilate in their colouring, and, moreover, are not subject to any seasonal change: from the nest, they are Magpies to a feather."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Colon after 'work' and the three semicolons are in the print as in the words.",
+   "words": "A minute description of this fabric would fill a page of this work: briefly, I may say that the foundation is composed of crossed sticks of various sizes; next follow shreds of bark, earth, clay, moss, or any similar material near at hand; then comes a lining of fine roots and tendrils; and lastly, a thick and impenetrable dome, which, with the nest, forms a spherical mass."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "The hyphens of 'field-side', 'thorn-bush' and 'Hedge-Magpie' stand inside the lines, as in the words.",
+   "words": "The situation of the nest is most varied, sometimes on the top of a high silver fir in a plantation, on an elm or other tree on the field-side, or in a low thick thorn-bush in a hedgerow, whence the name of Hedge-Magpie is given to those that choose such situations for their nest."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The hyphens of 'pale-bluish', 'ash-grey' and 'four-and-a-half' stand inside the lines, as in the words.",
+   "words": "The eggs are usually six or seven in number, of a pale-bluish white, spotted all over with ash-grey and two tints of greenish brown; they are one inch four-and-a-half lines long, by one inch broad."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print has 'befal' with one l, as the words.",
+   "words": "The food of such assemblies consists principally of worms, grubs, and insects; but they will readily eat carrion of any kind, and a stranded sheep or sick lamb must carefully guard their eyes, or a worse calamity may befal them."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "To this kind of food the eggs and young of the Pheasant, the Domestic Fowl, or of almost any bird, are added, if opportunities for pilfering them be afforded: they also consume fruits of every kind, and berries of various sorts."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "A small speck stands above the u of 'utters'; it looks like a stray mark of the paper or press, not an accent.",
+   "words": "In its disposition it is prying and most inquisitive; in actions pert and cunning; somewhat garrulous during the months of spring, if anything strange, such as the discovery of a sleeping Owl, a Fox, a wired Hare, or a nest-robbing Squirrel excites its ire; it then utters a peculiar chattering noise, betokening that something wrong or unusual has taken place."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "In some individuals the power of mimicry is complete and very extraordinary: the mew of the cat, the sawyer at his work, the young chanticleer, the whining dog, are each successfully imitated."
+  },
+  "name4-1": {
+   "same": true,
+   "note": "'TRUST' is set in small capitals after the capital I (type style at the opening of the text); long dash between 'Magpie' and 'the'; the print reads 'Magot Pie' and 'Shakspeare', as the words.",
+   "words": "I trust the day may arrive when the people of this country will have acquired a greater taste for the ornamental than at present; they may then have their eyes opened to the charms of that one of our native birds in which is combined all that is graceful and elegant in form and beautiful in colouring: I mean the British Magpie—the Magot Pie of the immortal Shakspeare."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "The capital I of 'I observe' is slightly broken at the left in the print and still reads I; 'country' is divided at a line end ('coun-' / 'try'); exclamation mark after 'treated' as in the words.",
+   "words": "I observe how in this country it sedulously avoids man, and particularly the keeper of game, while he walks, gun in hand, his daily rounds; while in others, such as Norway and Sweden, it is just as familiar in the approaches it makes to the gardens and to the houses, to the roofs of which it flies for protection, if protection be necessary. How fortunate, then, are the Magpies of those countries, and of France, where they are similarly treated!"
+  }
+ }
+}

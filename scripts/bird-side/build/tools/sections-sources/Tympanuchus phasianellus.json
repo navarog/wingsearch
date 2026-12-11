@@ -1,0 +1,26 @@
+{
+ "bird": "Tympanuchus phasianellus",
+ "files": {
+  "sections/wikipedia/Sharp-tailed_grouse.html": {
+   "url": "https://en.wikipedia.org/wiki/Sharp-tailed_grouse",
+   "fetched": "2026-12-07T16:31:19Z",
+   "bytes": 253269,
+   "sha256": "03db29a9fad6e0f04e6e783ad73ce8ad648148018a437e0f59fa9e83fdff7ebe",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q19068.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19068.json",
+   "fetched": "2026-12-05T00:44:52Z",
+   "bytes": 130471,
+   "sha256": "379d88e35f376440c835f938a1cf1e31029bbec65ad23918deeed273ca229bd7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q19068.html": {
+   "url": "https://www.wikidata.org/wiki/Q19068",
+   "fetched": "2026-12-07T16:31:30Z",
+   "bytes": 472139,
+   "sha256": "b39c5c6a0e9cdf94d4739f0d08e3156c5d8f3bf3cede557db36c4e40f32aa367",
+   "licence": "CC0 1.0"
+  }
+ }
+}

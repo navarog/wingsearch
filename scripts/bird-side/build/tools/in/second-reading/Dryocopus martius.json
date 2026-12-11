@@ -1,0 +1,67 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "DRYOCOPUS MARTIUS. Great Black Woodpecker."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The first word is set 'THE' with a capital T and small capitals (type style at the opening of the text); the figure reads 1785.",
+   "words": "The Great Black Woodpecker was first described as a British bird by Latham, in 1785, on the authority of his friend Mr. Tunstall, who informed him that it had sometimes been seen in Devonshire."
+  },
+  "name3-1": {
+   "same": true,
+   "note": "The figure reads 1869; both dashes are long dashes as in the words.",
+   "words": "During the interval between that date and 1869, no less than thirty notices of its occurrence in various English counties have been recorded; and every ornithologist of repute, from Montagu to Yarrell, have included it as a conspicuous species in our avifauna; besides which many other persons—collectors, sportsmen, and country gentlemen—have stated to me, and, doubtless, to many others, that, in such and such a wood, on some named day, they had seen a Great Black Woodpecker, one or more affirming that they had followed the bird from tree to tree without being able, from its extreme shyness, to get within shooting distance."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Single quotation marks round 'Field,' are curly with the comma inside, as in the words; figures read 29 and 1870.",
+   "words": "In the ‘Field,’ of January 29, 1870, Mr. J. E. Harting gave a detailed account of the first twenty-five recorded instances of the occurrence of the bird in our island; and in a note with which he has recently favoured me, he has enumerated a number of others, making a total of thirty reported instances of this bird in Great Britain."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'Picidæ' is in italic with a ligature; in the italic face the ligature is read as æ, as the words have it.",
+   "words": "I had hoped that so fine a Woodpecker would have headed our indigenous Picidæ; but, of the many persons who have asserted the occurrence of the bird, not one, I believe, has been able to verify his statement by pointing out where an authenticated British-killed specimen is to be seen; nor, I think, can any public museum or private collection produce one."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "I therefore give a figure of it, for the purpose of showing those who are unacquainted with the bird what it is like, and how it differs from the Greater Spotted Woodpecker, the Jackdaw, and the Nutcracker, one or other of which has probably been mistaken for it."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "Apart from England, and even just over the North Sea, the Great Black Woodpecker is tolerably common."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "In the pine-forests of Norway, Sweden, and Finmark it finds a congenial home, breeds, and rears its young."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It also inhabits Switzerland, Sicily, Turkey, Greece, the Ionian Islands, Germany, Russia, Siberia, and Japan; and, if I mistake not, Mr. Swinhoe showed me specimens from Northern China."
+  },
+  "habitat7-1": {
+   "same": true,
+   "note": "Curly single quotation marks and apostrophe in the print as in the words; the semicolon stands after the closing mark.",
+   "words": "It is not found in the Atlas range, in North Africa; at least it is not included in Loche’s ‘List of the Birds of Algeria’; consequently the European shores of the Mediterranean is the limit of its range in a southern direction."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The Great Black Woodpecker, like its congeners, is very shy and wary, and its power of flight appears to be very limited; its food consists of insects, which it searches for in the crevices of the bark of decaying trees."
+  },
+  "habitat14-1": {
+   "same": true,
+   "words": "Specimens of the Great Black Woodpecker are often brought in the flesh from the Continent to the London markets, and I suspect that it is from this source that some of the reputed British examples have been derived; at least I know of one instance in which a specimen was purchased there, taken into the country, and palmed off as such."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "A small speck stands just above the comma after 'dull black'; it looks like a stray mark of the paper or press, not a mark of punctuation.",
+   "words": "The eyes were bright king’s yellow; the naked orbits reddish black; basal portion of the sides of both mandibles wax-white, the remainder black; legs and feet olivaceous black; general plumage dull black, slightly tinged with green on the neck and chest; crown of the head scarlet."
+  },
+  "size6-1": {
+   "same": true,
+   "words": "The female has the back part of the head only scarlet."
+  }
+ }
+}

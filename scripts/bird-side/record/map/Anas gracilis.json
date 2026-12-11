@@ -1,0 +1,42 @@
+{
+ "bird": "Anas gracilis",
+ "fills": [
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "of rare occurrence in most parts of New Zealand",
+   "fact": "map1"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Northern Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "South Australia",
+   "fact": "map3"
+  },
+  {
+   "area": "IDN",
+   "kind": "breeds",
+   "words": "Indonesia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "New Caledonia",
+   "why": "the book says only that examples were recorded from there; Wikipedia’s article calls the bird a vagrant there, and a straggler’s land is not filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "on the Oroua stream, near its junction with the Manawatu, in the Province of Wellington",
+   "why": "where the writer got his first specimens in 1866: a stream, and a province of that time; New Zealand, of which the book speaks, is filled whole",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Thinocorus rumicivorus",
+ "files": {
+  "sections/wikipedia/Least_seedsnipe.html": {
+   "url": "https://en.wikipedia.org/wiki/Least_seedsnipe",
+   "fetched": "2026-12-07T14:44:20Z",
+   "bytes": 135410,
+   "sha256": "f050938286e1f7092e9f83bfaf1f59feea34a7d04b2ee94f94033b0439ab468c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1259564.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1259564.json",
+   "fetched": "2026-12-05T05:32:53Z",
+   "bytes": 124436,
+   "sha256": "7eea0c9769986c11f0c60dec543e04d13984a447e53ab312febaeae1b2bfbf1a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1259564.html": {
+   "url": "https://www.wikidata.org/wiki/Q1259564",
+   "fetched": "2026-12-07T14:44:25Z",
+   "bytes": 451807,
+   "sha256": "df952216dbb0baa07df7407397b18ef36604d234eeb332937dda0a56f0497b1b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

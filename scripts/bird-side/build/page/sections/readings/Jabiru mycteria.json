@@ -1,0 +1,1235 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The jabiru is a large stork. Of all the birds in Central America and South America that can fly, it is the tallest.",
+   "key_sha256": "7ceb3d60683f052ee5fed335fae0eb31896959a94b7b157768f22c415d79c900",
+   "note": "The grounds say \"a large stork\" and \"the tallest flying […]\". The line says only this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often stands nearly as high as the greater rhea, which cannot fly and so is much heavier.",
+   "key_sha256": "7c47024c1a74d54c28c27ebf8b59310020a2d7581ee53ae8414bb2186d3d5b54",
+   "note": "The grounds say \"often standing nearly […]\". The line keeps the hedges \"often\" and \"nearly\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "As tall as a male may stand: 1.53 m",
+   "key_sha256": "56dd9dabbb1b66d4e1191f7158c6638c2d61753a1b83f153e4a3cfc12d4638cc",
+   "note": "The grounds say \"males ... may stand as […]\". The figure, the unit, the sex and the hedge \"may\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 2.3–2.8 m",
+   "key_sha256": "f09cd0470d348b9be75f8e71060bed0f824a7e584a8d36b7fc3654954d7fa661",
+   "note": "The grounds say \"2.3–2.8 m […]\", which is the wingspan. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it the largest of the American storks: five feet high, with wings that spread nearly eight feet.",
+   "key_sha256": "ca8caeeac2e3191022248a9a9dbafead4b835f894f1ecd62508cf4eae331e96b",
+   "note": "The source is Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89: \"the largest of the American Storks; it stands five feet high, and the wings have a spread of nearly eight feet\". The book, the year and the words all match, including \"nearly\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 120–140 cm",
+   "key_sha256": "122c00cefcd02c6fb3a637198653fbff7177b09738bcc125f729efa414419d2e",
+   "note": "The grounds say \"The adult jabiru […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "beak",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beak: 25–35 cm",
+   "key_sha256": "e77d265079673842ba137e48408417f61ea857c813845566f5fe7fff7204dc0e",
+   "note": "The grounds say \"The beak, which […]\". The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy it can be: 4.3–9 kg",
+   "key_sha256": "05af43cf4e8bc7abb2801c048a231e6dfe158d36725c343465d3edde8ee2df11",
+   "note": "The grounds say \"can weigh 4.3 […]\". The line keeps \"can\" and the span.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 5.22 kg",
+   "key_sha256": "732b527725aeeb818a5ae8ed9a42e2d83c1102b149600f245ea1564f1977018f",
+   "note": "The grounds say \"Females weigh an […]\". The figure and the word \"average\" match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 6.89 kg",
+   "key_sha256": "7b16ef15bc81d293f3626114144655fd22b680dc972b71e9c685a79da782c82b",
+   "note": "The grounds say \"males weigh an […]\". The figure and the word \"average\" match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike, though males are the larger sex, by about 25%. That may be the biggest gap between the sexes of any stork.",
+   "key_sha256": "1feec7432f6d459f71b757a062b70caa7f9cf0ed11dd80c658b6a01f329305f6",
+   "note": "The grounds say 'The sexes are […]' and 'males being about […]'. 'May be the biggest gap' keeps the hedge of 'possibly the highest […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its feathers are white. The head and the top part of the neck are black and bare, with a red patch at the base that is bare too and can stretch.",
+   "key_sha256": "1e7225618bb7875aa0b4c74667c488e275da627f1c348eaaf66f707e47b8675d",
+   "note": "This matches 'plumage is mostly […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 adds two scarlet bands of glossy, very loose skin that run from the black part down to the chest, growing narrower.",
+   "key_sha256": "a1526fab97c3e12edffe1b922ecbc0edf746c9957deb07fb5fe970cd21b822a2",
+   "note": "This matches 'from the black part extend two scarlet bands, the skin being glossy and exceedingly loose, and run narrowing down to the chest'. The citation gives Argentine Ornithology, 1888–89, which is a book.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By rivers and ponds, where it lives, it eats huge amounts of fish, frogs, insects, snails, snakes and other animals without a backbone.",
+   "key_sha256": "57728b38d19e51214feead1d520e881e1b03c27b94627301332e1f218bcfa0fd",
+   "note": "This follows 'lives in large […]'. The odd grouping of snakes with 'other' invertebrates is the source's own.",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dead fish and fresh carrion are eaten too, for instance fish that died in a dry spell. This helps keep waters that are cut off in good condition.",
+   "key_sha256": "3ea39bc0b143ac925161ef61df83e5d2424c3172f1f97413c727df7deedfb6b2",
+   "note": "This matches 'fresh carrion and […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jabirus feed in flocks. Usually they wade through shallow water to look for food, and they find prey more by touch than by sight.",
+   "key_sha256": "5d0e64d9821230de6d1027cc9b3c3a0f7cacf73ce023ba421e56b7ac184ff04b",
+   "note": "This matches 'feed in flocks […]' and 'detect prey more […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s3",
+    "wp:Food_and_feeding_habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The open bill is held at an angle of 45 degrees to the water. When it touches prey, the stork shuts the bill, lifts it out and tips its head back to swallow.",
+   "key_sha256": "816b896a4a0f5d0c0aa4913d7553451b9a2ec5b93d731075f09e4a25a6091e75",
+   "note": "This matches 'holding their open […]' and 'close their bill […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s5",
+    "wp:Food_and_feeding_habits/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "2d2d83404aed5f0597d00baeefeb43578c43302f530a1e613a24a8361daae5f5",
+   "note": "The ground says 'the clutch of […]', which matches 2–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jabirus are solitary nesters. Both parents build the nest, a massive platform of sticks, on a tall tree. In the Southern Hemisphere they build around August–September.",
+   "key_sha256": "9b48beca40e7799b4aad951527335c9828b8df0230f1c3515872738d781203b5",
+   "note": "This matches 'solitary nesters, building […]' and 'The nest of […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest is used again in later seasons and made bigger each time.",
+   "key_sha256": "c5a38f1b6584a29b3c4123644a47b1b14d806a5ff2ef75e8408130d7b5fee7ac",
+   "note": "This matches 'used repeatedly in […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nestw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How wide a nest can be: up […]",
+   "key_sha256": "dd60448dcb6da68e926ed5ade4332acf2b179c99ff44c15c7712ffd442fc5461",
+   "note": "The source says nests \"can be up […]\"; the line keeps the number, the unit and \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nestd",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How deep a nest can be: 1.8 m",
+   "key_sha256": "1d7f14a9a7c9c611a638e503068718735c68bd6ef9c64890e8cce8f507c3a644",
+   "note": "The source says \"can be up […] wide and 1.8 m deep\", so \"up to\" covers the depth too. The line gives a bare \"1.8 m\" and loses that hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, and the parents take turns sitting on them.",
+   "key_sha256": "1336234cb77a44ac316ed7f0915237351ce9052bc5e90b54fdf8de1941930626",
+   "note": "The source says \"The parents take […]\"; the line says only that.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "eggs-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it nests on high trees and is said to lay “blue-green” eggs.",
+   "key_sha256": "bc07b4ff5ac61ae9d6b5cb46299000a3dd3edbdb59332ec5c65a109b3e754020",
+   "note": "The 1888–89 book (Argentine Ornithology) says \"It nests on high trees\" and \"is said to lay 'blue-green' eggs\". The line keeps the book's hedge \"is said to\" and the right kind of source and year.",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Outside the breeding season jabirus are often seen as pairs, unlike many other storks. This suggests that a pair stays together for life.",
+   "key_sha256": "5f03f793ae21547dbdd5ac4a629c17499846a44c8724fe0b4689592346892027",
+   "note": "The source says \"these species are […] plural, without naming which species. It is unclear from the grounds that the line may say this of jabirus alone.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge at around 110 days old, and often stay around 3 more months in their parents’ care. All this takes so long that pairs find it hard to breed two years running.",
+   "key_sha256": "16f93aad9fe682539dbe9da661d0e3c18e97702d8e63ba43b9498062bf36fd68",
+   "note": "The source says \"fledge around 110 […]\" and \"pairs have difficulty […]\". The line keeps every hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground a jabiru can seem ungainly, but it flies with power and grace.",
+   "key_sha256": "83c7ee7074088a0d92ce50d0ff34706650ee928863fea557c3625b2d10cd85d2",
+   "note": "The source says \"can give the […]\" and \"a powerful and […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Texas and South America are filled whole for the book’s line, which ends the range at “La Plata”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "d30a58a64071cefd68a307ecc5e5b5dbff9a096971d7d8a945bffca6114f27d6",
+   "note": "The book says \"South America to La Plata\", a southern limit, yet South America is filled whole \"for the book's line\". The line says so openly, but the fill claims more than the book's words carry.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina and Mexico are the two ends of its range in the Americas. West of the Andes it is not found.",
+   "key_sha256": "68897ebfa69022f3a8d4953bda8471a9b1b8e5400ec2770bde5fd0ef1ef15b96",
+   "note": "The source says \"found in the […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is commonest in two places: the east of Paraguay’s Chaco and the Pantanal region in Brazil.",
+   "key_sha256": "185600e436efd03a4807d421445444eda693e3031c7541f52e12bf789f8cff21",
+   "note": "The source says \"most common in […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes a jabiru strays into the United States. That is usually in Texas, but reports also name Louisiana, Mississippi and Oklahoma.",
+   "key_sha256": "fe576a1a671fff69265a95e177789b81d76a3034fb439547ad6d30922d514611",
+   "note": "Grounds: \"sometimes wanders into […]\". The hedges \"sometimes\", \"usually\" and \"reportedly\" are all kept, the last as \"reports also name\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it is but rarely found near “Buenos Ayres” and occurs more often in “Misiones” and in other districts on the northern frontiers of “the Republic”.",
+   "key_sha256": "5bda910e0adb90bc6b758bf892bcc221739f305a3bd3034acd2a63036fada775",
+   "note": "The line follows the Sclater and Hudson 1888–89 text closely: \"but rarely found near Buenos Ayres, but occurs more frequently in Misiones, and in other districts on the northern frontiers of the Republic\". The kind of source and the year match.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Least concern too, by the IUCN. It calls that an improvement: in 1988 the status was near threatened.",
+   "key_sha256": "2bfdaca6c8af40ec3e555d30c5debba034f0cdeb3f20fa46885a1407f6fbb0a1",
+   "note": "The sentence says \"an improvement from […]\" but does not say the IUCN calls it an improvement. The line's \"It calls that an improvement\" gives that wording to the IUCN, which the grounds do not show.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jabirus are widespread, but in no area are there many of them.",
+   "key_sha256": "f057c0a6757db8f203b06462d4f392022b3ce09322cad91d20a70a5cdafb209e",
+   "note": "Grounds: \"widespread but not […]\". The line rephrases this faithfully.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Belize the jabiru has been protected since 1973. Since then its numbers there have slowly gone up.",
+   "key_sha256": "3931018d1fa4e77f70aa9b2adf2fc5ff204f60822350e3b5781be9b4f1aec4fb",
+   "note": "Grounds: \"gained protected status […]\" and \"Since then, their […]\". The line matches both.",
+   "rests_on": [
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average life span: 36 years",
+   "key_sha256": "5e0811b5fb473fa2de088fdf9d1eff1d9eb04ae555cce9ca5daa3df15679e545",
+   "note": "Grounds: \"The lifespan average […]\". The number, the unit and the name \"Average life span\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once, when house mice multiplied enormously in a farming area, each field held several hundred jabirus feeding on them.",
+   "key_sha256": "eca26d35d74ca5af8617dbd0871ae0f5b663a73afa2844d9683b34556c048bf2",
+   "note": "Grounds: \"in one instance […]\". \"Once\" keeps the single instance, and \"multiplied enormously\" and \"farming area\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s8"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rare sight: large numbers of jabirus are seldom seen anywhere.",
+   "key_sha256": "bf555337aded670b1689d57c98f682ad8ef4a14c7ee622c8d0a7a71681d118b3",
+   "note": "Grounds: \"this was unusual […]\". \"Seldom seen anywhere\" keeps the hedge \"rarely\".",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s8"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that when the bird is wounded or enraged, its loose red skin is said to swell out like a bladder and turn an intensely fiery scarlet.",
+   "key_sha256": "b76722e02259607fd7844dae7c5f4217fb82e378cce76a8a1485284a294250bd",
+   "note": "Grounds: \"When the bird is wounded or enraged, this loose red skin is said to swell out like a bladder, changing to an intensely fiery scarlet hue\". The hedge \"is said to\" and the book's year are kept.",
+   "rests_on": [
+    "look4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted over the continent, only the Andean condor has a larger wingspan. Left out of that count is the great albatross, which is found occasionally off South America’s southern coast.",
+   "key_sha256": "009dd54aba65293b5e480b99d5bccfd38d97ca5d7984d42e3a409a74a2b85134",
+   "note": "Grounds: \"For the continent […])\". The line keeps the scope, the exclusion and the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tupi–Guaraní languages gave the bird its name, which means “swollen neck”.",
+   "key_sha256": "aed0b43b58b06a13529d1cc24b51aed9c81e82aa36fdb627e0100ddda972e3f5",
+   "note": "The source says the name 'comes […]\"'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 ties the name to the swelling skin: Azara, it says, has the Indian word “Yabirú” mean blown out with wind.",
+   "key_sha256": "ee435ed3edf9ac458399620a671e62ca2b7eb1880c1e7eb61c5ddf2ff75f630c",
+   "note": "The 1888–89 book says the name 'is doubtless due to this circumstance' (the loose red skin that swells) and that Azara 'says that the Indian word Yabirú signifies blown out with wind'. The line matches both.",
+   "rests_on": [
+    "name1",
+    "look4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two storks of another genus have been called jabiru too: the black-necked stork, commonly in Australia, and sometimes the saddle-billed stork of Africa south of the Sahara.",
+   "key_sha256": "5e4fa8117438c67326aab2406a64412cb35fbdc7309ce82faf1767c0f7d6fc10",
+   "note": "The source names the black-necked stork 'commonly called jabiru […]' the saddle-billed stork 'of Sub-Saharan Africa', both 'of a distinct […] line keeps both hedges.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tuiuiu is one of the names it has in Brazil; cauauá is its name in the Amazon Basin.",
+   "key_sha256": "3b2f55b3eb6aa15e45f45835fba9e0e7719e14070f3c70f7d048f1a59cd23a7f",
+   "note": "The source says 'In Brazil, this […]'. Whether tuiuiu belongs to all Brazil or only to Mato Grosso, it is one of its names in Brazil.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s. Fish and snails, named beside them, have no picture here.",
+   "key_sha256": "369a3d0c6c7013b1fee58b2fe58bd16268797cfd4bec4d47b473599ab01bd34c",
+   "note": "Frogs, snakes and insects all stand in the sentence 'frogs, fish, snakes […]'. The insects picture is a scarab beetle used as a stand-in, and fish and snails are named but not pictured.",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s1",
+    "wp:Food_and_feeding_habits/p1/s1",
+    "wp:Food_and_feeding_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often a nest is deeper than it is wide.",
+   "key_sha256": "ffb9fc06d31adeb8a3bfd87bd7bab37b07985ca26256d2e8433a40598a82ba46",
+   "note": "The source says 'Nests are often […]', and the line keeps the 'often'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Central”, and the map does not draw it: Central America, the first half of “Central and South America”: a region, of which the book names no single land; its words do not say whether Mexico is meant with it.",
+   "key_sha256": "4d7de3f7ad78d0f129755ab6ab176f3f2b50aa6060bc484fdf4030c0b73f4b8b",
+   "note": "The book's words are 'Central and South America'. They name a region and no single land, and they leave unsaid whether Mexico is meant.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to La Plata”, and the map does not draw it: a limit (“to”): where the book’s range ends, not a place of its own.",
+   "key_sha256": "95a412d3216094c607c1040fcb03e365238e5be67d4a61eb8160943b476334ec",
+   "note": "'to La Plata' is the end of the book's range ('Texas and Central and South America to La Plata'), not a place of its own.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rarely found near Buenos Ayres”, and the map does not draw it: the neighbourhood of one place (“near”), not a land; the map marks no such place by itself.",
+   "key_sha256": "eb0445f36347348c150eee6831faf10c33e45b00280ac6d01ce623b7c840ee5a",
+   "note": "The book's 'rarely found near Buenos Ayres' names the neighbourhood of one place, not a land.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Texas and South America are filled from a book of 1888–89; Central America and Mexico for sentences of Wikipedia’s. The lines below say less: no bird west of the Andes, and only strays in Texas. Not filled: the rest of the United States, where the bird only strays (Louisiana, Mississippi and Oklahoma are reports); the book’s “Central” America (a region, no land named); its “La Plata” (where its range ends); “Buenos Ayres”, “Misiones” and the northern frontiers (a neighbourhood and districts, which the map does not mark by themselves).",
+   "key_sha256": "7cecad005f6171cf9c86c06cfc5bff3ba583c084f62216dc456d9f6924bb4fff",
+   "note": "The map's legend fills Central America ('Lives: ... Central America'), yet the note lists 'the book's \"Central\" America' under 'Not filled', which reads as if Central America were left blank. The note does own that South America is filled whole although Wikipedia says the bird is not found 'west of the Andes', and that Texas is filled although Wikipedia says the bird only 'sometimes wanders' there.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "range2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b81ca1f1884270898b06ca527607645173dd6a79908d3d6b64097de7062c8768",
+   "note": "The 1888–89 book gives the range as \"Texas and Central and South America to La Plata\", so it names Texas as a place where the bird is found.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The legend’s word rests on: “occurs more frequently in Misiones”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8f55bfb9c53b643898c5f4a1904c89ce0631e20d9a070faae36ed252058a2cd6",
+   "note": "The book says \"South America to La Plata\", and \"to La Plata\" sets a southern limit, so lands of the area beyond it (such as the Falkland Islands) are not clearly covered. The legend's word also rests on \"occurs more frequently in Misiones\", which speaks of Misiones, not of South America.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "277ba413a590b8ee0b8e5121c2fc45e541b90fa431ad396e2c0eb1220c821b73",
+   "note": "The sentence \"the tallest flying […]\" names Central America only as the scope of a height superlative. That is close to naming it in passing, though it does imply the bird is found there.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "9113d4f2b52a75e9d14b64e5db52f3a003d67cb224e7116be869f4ac13f04805",
+   "note": "\"found in the […]\" names Mexico as the end of the range where the bird is found.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America’s tallest flier",
+   "key_sha256": "7698bea4e1d8eb5ea95d2bd801627001d06c14a6356993bcb7bd499cdec6d7fa",
+   "note": "\"The jabiru is […]\" carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5e7d1935a5626c27efe2a3e6ed580fa9120e135e39abeecfc28e3b2fae1787ae",
+   "note": "The part gives length, beak, weights, sexual dimorphism and plumage, all from the cited sentences, so \"Size and look\" fits what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s8",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "167accb689c5103209fb764742f3187038969eecb527618223d222ef83f1fbc0",
+   "note": "The part holds the IUCN status (\"least concern\"), the protection in Belize and \"The lifespan average […]\", so the title fits.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "nestd",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How deep a nest can be, at most: 1.8 m",
+   "key_sha256": "5ab48b992e1889e16dba369defd4ce83ceb5fa79ac71475c47a5a730545e8ab1",
+   "note": "The source says nests \"can be up to … 1.8 m (5.9 […]\", so \"at most: 1.8 m\" keeps the number, the unit and the upper bound.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "These storks are often seen as pairs outside the breeding season, unlike many other storks. This suggests that a pair stays together for life.",
+   "key_sha256": "7771354ad08561aa222d4c1b7dff0009a0d415e32a2ed0413dfc427c50ad3566",
+   "note": "The source says \"often seen in […]\", \"unlike many other storks\" and \"suggesting a lifelong […]\". The line keeps \"often\" and \"suggests\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Texas is filled whole for the book’s line. The rest of the line, “Central and South America to La Plata”, gives regions with a limit and is not drawn. Every other place is filled for words of Wikipedia’s.",
+   "key_sha256": "dfaa50f31569b91ae9c66d1e54552220a5891d946b0bcb62c337679d9f5b69d9",
+   "note": "The book's line names \"Texas\" as part of the range, and the legend shows Texas as the book's words. The rest of the line, \"Central and South America to La Plata\", is listed as not drawn, and every other fill is marked as Wikipedia's words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Least concern too, by the IUCN. That is an improvement on 1988, when the status was near threatened.",
+   "key_sha256": "c889903a3f8d699414622ec825170413cc0f0fe82de9885154354d6f59a9d52d",
+   "note": "The source says \"least concern by […]\". The word \"too\" points to other content on the page and adds nothing about the status.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Often a nest is deeper than it is wide.",
+   "key_sha256": "1462cea861a0374aab5da469308ed5bc2b7d55e7e2b392ea93095973b76d495a",
+   "note": "The source says \"Nests are often […]\", and the line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Central and South America to La Plata”, and the map does not draw it: two regions told with a limit (“to La Plata”): the words do not cover the whole of South America, and of Central America the book names no single land.",
+   "key_sha256": "4ee8c87dbedb82f8935f55198742ef0e6650ee6df8b1155edf4014aa84101cda",
+   "note": "The book says \"Central and South America to La Plata\", a span with a limit (\"to La Plata\") that names no single land of Central America. The note describes it rightly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “occurs more frequently in Misiones, and in other districts on the northern frontiers of the Republic”, and the map does not draw it: districts of one land, told by a name and by a direction (“northern frontiers”); the map marks no district by itself.",
+   "key_sha256": "6bfae32f1d02eb753dfc9ca11ca97e1068e40039fcf2b6987ff90b3221dd091a",
+   "note": "The book says \"occurs more frequently in Misiones, and in other districts on the northern frontiers of the Republic\". These are districts and a direction within one land, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Texas is filled from a book of 1888–89, though the lines below have only strays there; the other lands for sentences of Wikipedia’s, Brazil and Paraguay whole for a part of each (the Pantanal region, the east of the Chaco). The map shows less than the page says: the book’s “Central and South America to La Plata” gives regions with a limit, so of them only lands that a sentence names are filled. Also not filled: the rest of the United States (strays; Louisiana, Mississippi and Oklahoma are reports) and the book’s “Buenos Ayres”, “Misiones” and northern frontiers (a neighbourhood and districts, which the map does not mark by themselves).",
+   "key_sha256": "0b795f0e64a400e62d60b2f0a07a57a2ade35185550c81cf81f31b49dde09719",
+   "note": "Wikipedia gives only wanderers in the United States (\"sometimes wanders… usually in Texas… reportedly in Mississippi […]\"), and the book of 1888–89 names Texas. Brazil and Paraguay are filled from parts (\"Pantanal region of Brazil\", \"eastern Paraguayan Chaco\"), and the book's Buenos Ayres, Misiones and frontiers are rightly listed as not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2b29701b499951ca8fad99df461bc75e23631bbd252f00ee648ca2e8e52a86d9",
+   "note": "\"Jabiru gained protected […]\" speaks of a legal protection. It does not say the bird lives there, so it names Belize for something else and does not carry the fill.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f6aae72726f36920026ae427c7e08307133e3c5bf47d53b7a7973e4fb1eef621",
+   "note": "\"it is most […]\" says the bird lives in a part of Brazil. Under the page's rule a part fills the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguayan Chaco”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ab8d0e309941f55f8e206a726d946142913d06b11b011da9ea0be9ff69489e76",
+   "note": "The sentence says the bird is 'most common […] eastern Paraguayan Chaco', so it lives in that part of Paraguay. It covers only the eastern Chaco, not the whole land; the page's rule lets a part fill the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3601b8c6dbce86bb29d1665af401362baab33e96c023ee5e59c6cfb7eae8f946",
+   "note": "'found in the […]' names Argentina only as the end of the range. It does not say plainly that the bird lives in Argentina, or in how much of it.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "e358b1fa65209a117a9a8567d284d46ba471b169b1dd6604b3be98f3b973e30b",
+   "note": "Under the title stand the IUCN status ('least concern', near threatened in 1988), the protection in Belize and 'The lifespan average […].' The title claims only conservation and life span, which the grounds carry.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "“The Republic” is the Argentine Republic of the book’s title.",
+   "key_sha256": "04dd5294c895d0621887098beb9380b86978a1d1e62b141c2206e00e80506b87",
+   "note": "The ground's source title is \"Argentine Ornithology: a descriptive catalogue of the birds of the Argentine Republic\", so \"the Republic\" in the sentence is the Argentine Republic.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Texas is filled whole for the book’s line, and Argentina whole for districts that the book’s account names. The rest of the line, “Central and South America to La Plata”, gives regions with a limit and is not drawn. Every other place is filled for words of Wikipedia’s.",
+   "key_sha256": "acb4ef329f26a4495588f75a98cd5d0aeeb78bda630d9ea7090b7aee862d294b",
+   "note": "The legend fills Texas and Argentina for the book's words and Mexico, Brazil and Paraguay for Wikipedia's. The map lists \"Central and South America to La Plata\" as named in the book but not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Texas is filled from a book of 1888–89, though the lines below have only strays there, and Argentina whole for the districts the book names. Mexico, Brazil and Paraguay are filled for sentences of Wikipedia’s, the last two whole for a part of each (the Pantanal region, the east of the Chaco). The map shows less than the page says: the book’s “Central and South America to La Plata” gives regions with a limit, so of them only these lands are filled. Also not filled: Belize, of which the page tells only that the bird is protected there; the rest of the United States (strays; Louisiana, Mississippi and Oklahoma are reports); and the book’s “Buenos Ayres” (a neighbourhood, which the map does not mark by itself).",
+   "key_sha256": "b7b247a0f814f7c40a5c4276a18a9f15dfa61f8450f9afbaf2676d0488a83cc4",
+   "note": "Most of the note matches its grounds: Texas from the 1888–89 book, US strays (\"usually in Texas […]…\"), and Brazil and Paraguay for the Pantanal and the eastern Chaco. But it says the page tells \"only\" that the bird is protected in Belize, while the page also says \"its numbers there have slowly gone up\", which tells of the bird's presence there.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range1",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range2",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Misiones, and in other districts on the northern frontiers of the Republic”. The legend’s word rests on: “The Republic” is the Argentine Republic of the book’s title.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7c26a4a126d3a2b5518a9510fc1f0ad23d940627b60c1c9f4bbea5fa2a2bc32a",
+   "note": "The book says the Jabiru \"occurs more frequently in Misiones, and in other districts on the northern frontiers of the Republic\", and the title shows the Republic is Argentina. That carries \"Lives\"; the book means only northern Argentina, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Texas is filled whole for the book’s line, and Argentina whole for districts that its account names. The rest of the line, “Central and South America to La Plata”, gives regions with a limit and is not drawn.",
+   "key_sha256": "3616a252cb1166fca591b367b38873b0464f17ef653449cce1a328f19d70be7e",
+   "note": "The book's line \"Texas and Central and South America to La Plata\" names Texas, and its account says the bird \"occurs more frequently in Misiones, and in other districts on the northern frontiers of the Republic\". Argentina is filled whole for a part of it, which the rule allows. \"Central and South America to La Plata\" is a region with a limit and is rightly not drawn.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Texas is filled from a book of 1888–89, though the lines below have only strays there, and Argentina whole for the districts the book names. Mexico, Brazil and Paraguay are filled for sentences of Wikipedia’s, the last two whole for a part of each (the Pantanal region, the east of the Chaco). The map shows less than the page says: the book’s “Central and South America to La Plata” gives regions with a limit, so of them only these lands are filled. Also not filled: Belize (the sentence that names it tells of the bird’s protection, not of where it lives); the rest of the United States (strays; Louisiana, Mississippi and Oklahoma are reports); the book’s “Buenos Ayres” (a neighbourhood, which the map does not mark by itself).",
+   "key_sha256": "ad519b8afd4a28362d739847cff16b4c5bb4e071e82c8cf0841cfa0825c8151d",
+   "note": "Wikipedia has the bird in the US only as a wanderer, \"usually in Texas […]\", and \"most common in […]\". Belize is named for \"protected status\", and \"near Buenos Ayres\" is a vicinity the map does not mark, so the note matches the grounds and the map's legend.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range1",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range2",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "The jabiru is a stork. Of all the birds in Central America and South America that can fly, it is the tallest.",
+   "key_sha256": "e260c55e87d6cccfbf870e776daac0ee22ec19172dfd1452776a9f147996748c",
+   "note": "\"the tallest flying […]\" carries the second sentence. \"the two smaller […]\" shows the jabiru is itself a stork.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding_habits/p1/s9"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Texas is filled whole for the book’s line, and Argentina whole for districts that its account names. The rest of the line, “Central and South America to La Plata”, gives regions with a limit and is not drawn.",
+   "key_sha256": "4b6f2184abf3f25159728482a5e0737b0a2954acf4b38a372929c23502f33549",
+   "note": "The book's \"Texas\" and its \"Misiones, and in other districts on the northern frontiers of the Republic\" say the bird is found there; that the book means only part of Argentina is no fault under the rule. \"Central and South America to La Plata\" is a set of regions with a limit, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "rngr",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives the range as “Texas and Central and South America to La Plata”.",
+   "key_sha256": "64cd4d1ebba14113f7feab13f68098e576d502f86e14d972c0365c9eea39dc66",
+   "note": "The words are quoted exactly from Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89, p. 106.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "Texas is filled from a book of 1888–89, though the lines below have only strays there, and Argentina whole for the districts the book names. Brazil and Paraguay are filled for a sentence of Wikipedia’s, each whole for a part of it (the Pantanal region, the east of the Chaco). The map shows less than the page says: the book’s “Central and South America to La Plata” gives regions with a limit, so of them only these lands are filled. Also not filled: Belize (the sentence that names it tells of the bird’s protection, not of where it lives); the rest of the United States (strays; Louisiana, Mississippi and Oklahoma are reports); the book’s “Buenos Ayres” (a neighbourhood, which the map does not mark by itself).",
+   "key_sha256": "9fa5452455cf0eaebb5214107028feb9b4f11d1f3fde8be30cc2717c23355067",
+   "note": "Most of the note matches its grounds: \"sometimes wanders into […]\", and the Belize protection sentences. But it lists the book's \"near Buenos Ayres\" (\"rarely found\") as not filled, calling it \"a neighbourhood\", which no ground says, while the map fills Argentina whole, which takes in that area.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range1",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding_habits/p1/s9",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range1",
+    "range2",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "South America’s tallest flier",
+   "key_sha256": "a0c9f2687f77b90305d50036f9e155c2e33626dbbe5147f3db768091608884cc",
+   "note": "\"the tallest flying […]\" carries \"South America's tallest flier\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding_habits/p1/s9",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "Texas is filled from a book of 1888–89, though the lines below have only strays there, and Argentina whole for the districts the book names. Brazil and Paraguay are filled for a sentence of Wikipedia’s, each whole for a part of it (the Pantanal region, the east of the Chaco). The map shows less than the page says: the book’s “Central and South America to La Plata” gives regions with a limit, so of them only these lands are filled. Also not filled: Belize (the sentence that names it tells of the bird’s protection, not of where it lives) and the rest of the United States (strays; Louisiana, Mississippi and Oklahoma are reports). The book’s “near Buenos Ayres”, where it has the bird but rarely, is not marked by itself.",
+   "key_sha256": "07528a36f51ad1abcdcdadfc195c8717ad5181e879381609d8b5e554d0a65f54",
+   "note": "The note matches the grounds. The map's \"Lives: Texas, Argentina, Brazil, Paraguay\" rests on the book's \"Texas and Central and South America to La Plata\" and its \"in Misiones, and in other districts on the northern frontiers of the Republic\", and on Wikipedia's \"most common in […]\". The Belize sentence (\"gained protected status […]\") and the US one (\"sometimes wanders… usually in Texas […]…\") are fairly described, and \"Central and South America to La Plata\" and \"rarely found near Buenos Ayres\" stand as named but not drawn.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range1",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding_habits/p1/s9",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range1",
+    "range2",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s. Fish and snails, named beside them, have no picture here.",
+   "key_sha256": "be2605885297b363eef5e4b5da017e0493bc15dd68631c3130d4e325998d1e19",
+   "note": "The sentence lists \"frogs, fish, snakes […]\", so the three page words are Wikipedia's, and fish and snails are named beside them without a picture on the page. The beetle picture is marked a \"stand-in\" for \"insects\", which matches \"stands for\".",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s1",
+    "wp:Food_and_feeding_habits/p1/s1",
+    "wp:Food_and_feeding_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jabiru mycteria",
+   "fact": "food1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "By rivers and ponds, where it lives, it eats huge amounts of fish, frogs and snakes, and of snails, insects and other animals without a backbone.",
+   "key_sha256": "091412d2f867da62a781cc1e3393e925071fbf78ca5eebe04f558652fab31d48",
+   "note": "The ground says it 'lives in large […]'. 'Huge amounts' and 'other animals without a backbone' are plainer words for the same things, and leaving out 'large groups' is an allowed omission.",
+   "rests_on": [
+    "wp:Food_and_feeding_habits/p1/s1"
+   ]
+  }
+ ]
+}

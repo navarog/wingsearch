@@ -1,0 +1,85 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines: CAT-BIRD. in capitals; Orpheus carolinensis in small capitals (only the O full height), Linn. in italics; PLATE CXL. in capitals, then a long dash and Male and Female in small capitals. A handwritten cross (pencil) stands before Orpheus; it is not print.",
+   "words": "CAT-BIRD. Orpheus carolinensis, Linn. PLATE CXL.—Male and Female."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Some individuals of this species spend the winter in the southern portions of East Florida, where I have found them during the months of December and January; but the greater number retire beyond the limits of the United States about the middle of October."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "They are very rarely seen in the State of Louisiana, nor have I known any to breed in that portion of the country."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "September is divided at a line end (Sep- / tember).",
+   "words": "They pass in abundance through Georgia and the Carolinas early in September, feeding then on the berries of the sweet gum, those of the poke and sumach, the seeds of grasses, &c."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "They are abundant during summer in the whole of the western country, and are plentifully dispersed from Virginia to the middle portions of Massachusetts, beyond which, proceeding eastward, I saw none."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "They are in fact unknown in the State of Maine, as well as in the British provinces."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Pennsylvania is particularly favoured by them; and it would be difficult to walk through an orchard or garden, along a field, or the borders of a wood, without being saluted by their plaintive notes."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "This song is a compound of many of the gentler trills and sweeter modulations of our various woodland choristers, delivered with apparent caution, and with all the attention and softness necessary to enable the performer to please the ear of his mate."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "larvæ is printed with the ligature; fruit-trees has its hyphen inside a line. Cat-bird is divided at a line end (Cat- / bird), so this cut-out alone cannot show whether the hyphen belongs to the word. A small raised dot stands just after contempt; it looks like a speck on the paper, not a printed mark, but I cannot be certain.",
+   "words": "The vulgar name which this species bears, has probably rendered it more conspicuous than it would otherwise be, and has also served to bring it into some degree of contempt with persons not the best judges of the benefits it confers on the husbandman in early spring, when, with industrious care, it cleanses his fruit-trees of thousands of larvæ and insects, which, in a single day, would destroy, while yet in the bud, far more of his fruit than the Cat-bird would eat in a whole season."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "rolling is divided at a line end (roll- / ing).",
+   "words": "Like all our other Thrushes, this species is very fond of bathing and rolling itself in the dust or sand of the roads or fields."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "Its food consists of fruits and berries of all descriptions, worms, wasps, and various"
+  },
+  "food5-2": {
+   "same": true,
+   "words": "other insects."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "generally is divided at a line end (gene- / rally).",
+   "words": "Its flight is low, often rapid, and somewhat protracted, generally performed by glidings, accompanied with sudden jerks of the tail."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "Cat-bird stands inside a line here, with its hyphen.",
+   "words": "The nest of the Cat-bird is large, composed externally of dry twigs and briars, mixed with withered leaves, weeds, and grass, and lined with black fibrous roots, neatly arranged in a circular form."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "The eggs are from four to six, of a plain glossy greenish-blue, without spots."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "Two and sometimes three broods are raised in the season."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The print goes on after inches with a comma (extent of wings 12; ...).",
+   "words": "Length 9 inches"
+  },
+  "size21-1": {
+   "same": true,
+   "note": "A faint handwritten stroke stands before The general colour, outside the words given.",
+   "words": "The general colour of the plumage above is blackish-grey, the head and tail brownish-black, as are the inner webs of the quills. The cheeks, and under surface in general, deep bluish-grey, the abdomen paler, and the under tail-coverts brownish-red."
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "bird": "Pycnonotus cafer",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "in the south of India",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "to the Nerbudda river",
+   "why": "a limit (“to”), and a river",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far as Sindh",
+   "why": "a limit (“as far as”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "the deserts of Umarkot",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "throughout the whole of the island",
+   "why": "the words hold no name of a land; only the book’s title says which island is meant",
+   "fact": "nd4"
+  }
+ ]
+}

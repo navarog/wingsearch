@@ -1,0 +1,26 @@
+{
+ "bird": "Porphyrio melanotus",
+ "files": {
+  "sections/wikipedia/Australasian_swamphen.html": {
+   "url": "https://en.wikipedia.org/wiki/Australasian_swamphen",
+   "fetched": "2026-12-07T21:32:32Z",
+   "bytes": 297011,
+   "sha256": "166ce065e573ee07ae6d8c8613c4a0cc3769f332cec8e24b622d55e02fe888f8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27074640.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074640.json",
+   "fetched": "2026-12-05T03:05:07Z",
+   "bytes": 61912,
+   "sha256": "ee263838b84d412e68d95fbe7660ad8037e4c23b2c2c6cc7caa99176005c5fab",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074640.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074640",
+   "fetched": "2026-12-07T21:32:37Z",
+   "bytes": 253337,
+   "sha256": "6b062ab86ac4cdc7ba5ec4206c03be0f628d6abe4772c529b84b89df5a52d48e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

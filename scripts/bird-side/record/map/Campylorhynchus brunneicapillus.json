@@ -1,0 +1,54 @@
+{
+ "bird": "Campylorhynchus brunneicapillus",
+ "fills": [
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NM",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona",
+   "fact": "map1"
+  },
+  {
+   "area": "US-UT",
+   "kind": "lives",
+   "words": "southern Utah and Nevada",
+   "fact": "map2"
+  },
+  {
+   "area": "US-NV",
+   "kind": "lives",
+   "words": "southern Utah and Nevada",
+   "fact": "map2"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "portions of California",
+   "fact": "map3"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "S. into Mexico",
+   "fact": "map4"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Southwestern U. S.",
+   "why": "a part of a land told by a direction, for which the map’s set has no area; the book goes on to name the states of that part one by one, and those are filled",
+   "fact": "nd1"
+  }
+ ]
+}

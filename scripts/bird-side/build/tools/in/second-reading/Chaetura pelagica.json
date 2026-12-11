@@ -1,0 +1,46 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after pela is printed as a short slanting stroke (a prime); the words give it as a straight apostrophe. It is present in both, so not counted.",
+   "words": "C. pela'gica."
+  },
+  "s-2": {
+   "same": true,
+   "note": "The names are set in capitals and small capitals with a large first letter to each word, taken as type style; CHIM-/NEY is divided at a line end. The double quotation marks are curly in print; there is a space after the second opening mark (width of space only).",
+   "words": "Chimney Swift. Chimney “Swallow.” “Chimney Sweep.”"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The decimal points stand on the line, as full stops.",
+   "words": "Length about 5.00 or rather more; wing the same; extent about 12.50; tail 2.00, even or a little rounded, spiny."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Eastern U. S. and adjoining British Provinces, N. to lat. 54° in the interior, W. to the Great Plains, S. in winter to Central America; migratory, and very abundant in summer, but not known to winter within our limits; migrates in March, April, Sept., and Oct., breeds throughout its North American range, mostly in June and July."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "it has mostly forsaken the ways of its ancestors, who bred in hollow trees, and now places its curious open-work nest of bits of twig glued together with saliva, inside disused or little used chimneys in settled parts of the country."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In districts still primitive, however, it continues to use hollow trees, to which it resorts by thousands to roost."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The dry twigs for its pretty basket-like nest are snapped off the trees by the birds in full flight."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The print goes on after deep with a semicolon and the word the; the words stop at deep.",
+   "words": "No soft lining is used; the nest is shaped like half a saucer, 3 or 4 inches across by 2 or 3 in the other width, and less than an inch deep"
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The mark between 4 and 5 is a short dash, a little longer than a hyphen, read as the en dash the words have. The decimal points stand on the line.",
+   "words": "The eggs are 4–5, seldom 6, 0.70 to 0.80 long by 0.53 broad, thus narrowly elliptical, and pure white."
+  }
+ }
+}

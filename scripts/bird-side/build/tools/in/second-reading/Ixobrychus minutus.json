@@ -1,0 +1,64 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'ARDETTA MINUTA.' with full stop, second line 'Little Bittern.' with full stop; agrees.",
+   "words": "ARDETTA MINUTA. Little Bittern."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The print opens the paragraph with 'THE' (capital T, then small capitals HE) as type style; otherwise every letter and mark agrees, including the semicolon after 'detected'.",
+   "words": "The Little Bittern, being a very shy and recluse bird, it is probable that many more examples may have come to England than have been detected; however this may be, it has been killed in sufficient numbers, both in this country and in Ireland, to show that it is not one of the rarest of our British birds."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Hyphen in 'breeding-season' is in the print within a line; all commas agree.",
+   "words": "Most of these have been obtained in the spring, just prior to the breeding-season, a period of the year when birds become restless and are prompted to wander, and probably have been individuals which, during their passage from south to north, have been driven out of their course in a westerly direction, when, as a natural consequence, they would strike the British shores, and gladly seek rest by alighting thereon."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The words begin in mid-sentence at 'there is no reason'. A small speck stands between 'opposite' and 'sexes' earlier on the first line, outside the stretch compared.",
+   "words": "there is no reason why they should not breed and spend the summer among our marshes and fluviatile districts, as the Great Bittern used to do; as yet, however, I believe neither eggs nor very young birds have been procured."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'Ardetta sinensis' is in italics in the print; semicolon after 'doubtful' agrees.",
+   "words": "Apart from the British Islands the Little Bittern ranges in summer over all the central and southern parts of Europe, and in winter is probably as extensively spread over Africa. Its occurrence in India is very doubtful; for although Dr. Leith Adams includes it in his list of the birds of that country, Mr. Jerdon thinks it likely that he has mistaken the Ardetta sinensis for our species."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "Semicolon after 'trees' agrees; the stretch ends at the line end with 'usual'.",
+   "words": "During the spring it frequently perches on trees; and Selby says that its usual"
+  },
+  "habits3-2": {
+   "same": true,
+   "words": "position, when at rest, is that of sitting upon the whole length of the tarsi, with the neck bent, the head thrown back, and the bill pointing almost perpendicularly upwards."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Long dash between 'frequents' and 'namely' agrees.",
+   "words": "The food of the Little Bittern naturally consists of the objects which are so abundant in the swampy places it frequents—namely, small fishes, young frogs, newts, aquatic insects, worms, and mollusca of various kinds."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Two semicolons (after 'tree' and after 'ground') agree.",
+   "words": "It breeds among the rushes, the nest being placed on hummocks in the marshes, a little above the usual rise of the water, and in some instances on the overhanging boughs of a tree; it is said that a few have also been found in bushes about three feet from the ground; it is a large and shapeless structure, composed of broken reeds, grass, and other similar materials."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "'five twelfths' is printed as two words without hyphen, as given.",
+   "words": "The eggs are five or six in number, white, tinged with very pale blue, an inch and five twelfths in length by an inch and a twelfth in breadth. Their incubation occupies sixteen or seventeen days."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "A faint speck stands just above and before the 'c' of 'cry'; it reads as a paper speck, not an accent or mark of punctuation. The print goes on after 'distance' with a semicolon, which is outside the words given.",
+   "words": "The male is stated by Vieillot to emit, when alarmed, a loud barking cry, much resembling the barking of a dog when heard at a distance"
+  },
+  "size6-1": {
+   "same": true,
+   "note": "'supposed' is divided at the line end (sup-posed) and compared as one word; '(three ounces).' agrees.",
+   "words": "Owing to the length and looseness of the plumage, one would have supposed that the male at least would weigh nearly double the weight which Mr. Rodd has stated (three ounces)."
+  }
+ }
+}

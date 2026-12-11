@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "MISSISSIPPI KITE. Ictinia mississippiensis."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Wis-consin' is divided at the line end.",
+   "words": "It is distributed from Guatemala north through eastern Mexico and the southern United States east of the Rocky Mountains, occurring regularly as far north as Georgia, southern Illinois, Indian Territory, and Kansas, and casually to Iowa and Wisconsin."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The second l of 'all' is a damaged letter (looks like ']'); the word reads 'all'.",
+   "words": "A few remain in the southern United States all winter, but the greater part pass on to Mexico during October, and return again in the latter part of April."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food of this species, like that of the Swallow-tailed Kite, consists of insects, such as the larger beetles, grasshoppers, and locusts, lizards, small snakes, and frogs."
+  },
+  "food10-1": {
+   "same": true,
+   "words": "It never has been known to molest birds or mammals, except to drive the larger species away from the vicinity of its nest."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "'com-paratively' is divided at the line end.",
+   "words": "It is wonderful at what a distance its keen eyes can detect a comparatively small insect."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The h of 'other' is a damaged letter; the word reads 'other'.",
+   "words": "Soon after arriving in its summer home it begins to remodel its old nest or the deserted nest of some other bird, and more rarely, when these are not available, it builds a new one."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'sit-uated' is divided at the line end.",
+   "words": "The nest is usually situated in the tops of the tallest trees, among the smaller branches, where it is well concealed by the foliage."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The full complement of eggs, usually two or three in number, is deposited by the middle of May, though in some cases it must be much earlier, for the writer once secured a young bird in southern Louisiana the last of May which already had acquired nearly the adult plumage."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "It is said to be morose and irritable in captivity and very difficult to tame. A specimen which the writer once wounded was the very picture of rage as with flashing eyes and erect crest it threw itself on its back and prepared to repel the aggressor with its talons."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "The first line ends with 'often' and the next begins with 'times'; no hyphen can be seen at the line end, so the print has two words, as the words have it.",
+   "words": "This species is fully as gregarious as any of the other Kites, and often times may be seen in flocks of twenty or more circling over a favorite hunting ground."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "It is observed most frequently around the border of woods in the vicinity of water, and is particularly fond of half-cleared ground where dead trees still stand, these being used for perches."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "Its flight is as varied and graceful as that of the Swallow-tailed Kite, is long protracted, and the bird often ascends to so great a height as to be barely visible."
+  },
+  "habits5-1": {
+   "same": true,
+   "words": "While soaring high in the air its flight simulates that of the turkey buzzard very closely, and as the two birds often are seen together the Kite looks like a miniature of the other."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print sets 'mm' as small raised letters with a space after each figure; decimal points stand on the line. All figures agree.",
+   "words": "Length: 13 to 15.50 inches (330 to 393 mm); extent, 35 to 37 inches (890 to 940 mm); wing, 10.60 to 12.30 inches (269 to 312 mm); tail, 6 to 7 inches (152 to 178 mm)."
+  },
+  "number4-1": {
+   "same": true,
+   "words": "Length: 13 to 15.50 inches"
+  },
+  "number1-1": {
+   "same": true,
+   "words": "extent, 35 to 37 inches"
+  }
+ }
+}

@@ -1,0 +1,933 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "This grebe dives often and slowly, most of all when danger is near. A dive lasts about 30 seconds. Then the bird may show only its head and watch until the danger is gone.",
+   "key_sha256": "37388d94f72a9a04bbe6c151d986a6fecddd6b38625c7891eaf1dc972a9d169f",
+   "note": "The grounds say they 'make a […] off 'allowing only the […]'. The line keeps the hedges and only leaves out the move to a […].",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "A dive goes about this deep, or less: 6.1 m",
+   "key_sha256": "19699a163dbc06c5d36a527416912109434f29f6da19d5a4a24557a99f3f8af8",
+   "note": "The grounds say 'diving to about […]'. The number, unit and both hedges ('about', 'or less') match.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of a “curious habit”: at the sight of an enemy these birds sink gradually backward in the water.",
+   "key_sha256": "05bafee4f0bf222d1e03cafbc6110536440a8efaaa97ad717217c69ded051f48",
+   "note": "Audubon's The Birds of America, vol. 7, 1840–44, says 'The curious habit which they have of sinking gradually backward in the water, at the sight of an enemy'. The kind of source and the years match.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book’s writer, Audubon, sees some sneak off with only their bills left to see, and says they are called “Water-witches”.",
+   "key_sha256": "d2d7608dc7b79b3ec856d32f6ededa9d57bcaec802b90f1d89bcad840dbd83d2",
+   "note": "The words are 'Water-witches,' as they call you, 'I clearly see your bills, although you have withdrawn all of you save those parts, and sneak off'. The book is Audubon's, as the grounds show.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The bird can trap air among its feathers, and with that air it controls how well it floats.",
+   "key_sha256": "9284df045d1d071b3d42b2e9d519dcc9327095b0d6c3f390c52d4a65676698b4",
+   "note": "The grounds say they 'can trap air […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "len",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How long: 31–38 cm",
+   "key_sha256": "d4fecffba29a5eb2718d287f67a885566f1e4274f64d7d1b3918682b447d4c75",
+   "note": "The grounds say '31–38 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "span",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wings spread: 45–62 cm",
+   "key_sha256": "9921ea75780e97cc1a283f53d8af1678f38c5c4c3febd925805757f378acfb2d",
+   "note": "The grounds say 'with a wingspan […]'. The figure is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How heavy: 253–568 g",
+   "key_sha256": "f4a3d493cafe6aa00b599bc3d0871df4508c3bdc1b8ff760fb60140de495ddd0",
+   "note": "The grounds say 'weigh 253–568 g'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "look1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A small, stocky, short-necked bird. It is mostly brown, darker on the back and on top of the head.",
+   "key_sha256": "993868370db6bc621c51de81c8cfe997c8c2811214f5ffa4d5230790c3e95dfa",
+   "note": "The grounds say 'small, stocky, and […]' and 'mainly brown, with […]'. 'Mostly' keeps the hedge of 'mainly'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "look2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its short, blunt bill is light grey. In summer a broad black band runs round it, and that gave the bird its name.",
+   "key_sha256": "ebfc6ffc02828a833503f77a81c31b2a2e31a4824d74c326948e2a7022e667f0",
+   "note": "The grounds say 'short, blunt chicken […])'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "feet1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its feet are not webbed. Lobes stick out from the sides of every toe instead and make paddling easy.",
+   "key_sha256": "87c43c4ee0c0ca26c67cb9e7adaca1b19a9441018e3a43db620edc674b1c2d52",
+   "note": "The grounds say 'does not have […]' and 'allow for easy paddling'. The line keeps all three.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "feet1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The feet sit far back on the body, so the bird cannot walk on land.",
+   "key_sha256": "f3addea62519b56ecf4ec540bb9552d9aabce1976253ea9db2c7b463cbc969ae",
+   "note": "The grounds say 'placement in the […]' and 'Because of the […]', which the line carries.",
+   "rests_on": [
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It lives in freshwater wetlands where plants such as cattails stand up out of the water. Now and then it is found in salt water.",
+   "key_sha256": "36d6d331b02706ef04753cf5f7340fe0acada4c0ab9ec96efd0edd69b3d20854",
+   "note": "The grounds say 'freshwater wetlands with […]' and 'occasionally found in […]'. 'Now and then' keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It may live near a river, yet it likes still water better. A book of 1840–44 says it seems to dislike swift-running streams.",
+   "key_sha256": "42364541541fcf074984f962d06d3791e7caceab58edbb7a5f4ad07474313a46",
+   "note": "The grounds say 'may live near […]', and the 1840–44 Audubon book says 'seem to have a dislike to swift-running streams'. The hedge 'seems' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "The book of 1840–44 says a pair or a family can always be seen on certain ponds or small lakes until ice closes them. Then the bird goes to bays and estuaries.",
+   "key_sha256": "e8dbad76645b94daccd12f4deaed6d5a94b99c27b46c29aaf637c915c9ea341c",
+   "note": "The p. 326 words 'you may always observe a pair or a family' on certain ponds 'until they are closed by ice' carry the first sentence. The bays and estuaries come from a separate p. 325 passage that is set 'in the east and north-west' and speaks of fresh waters in general. The line's 'Then' joins the two and drops that region.",
+   "rests_on": [
+    "habitat5",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "food1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It dives for its food: mostly water animals without a backbone, and also small fish, frogs and tadpoles.",
+   "key_sha256": "104f4f651058bd00144cd36057c8e27cff569df089b115ddb1272a31c108bfd3",
+   "note": "The grounds say 'feed mainly on […])' and 'dive to obtain food'. 'Mostly' keeps 'mainly'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "With its bill it can crush crustaceans such as crawfish. It may eat plants as well.",
+   "key_sha256": "be183ee3b648e80064711a9fe21844f0df5306200a1d2eaa16ebe8693ab2e591",
+   "note": "The grounds say 'bills allow them […]' and 'may also eat plants'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "food2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A book of 1840–44 lists “small fry”, plants, seeds, water insects and snails as its food, with gravel swallowed along with them.",
+   "key_sha256": "0ae62c426ab57bf8cb337a8e34c20eb7fe3fc202c8a08705af3cb1706a3a4cf4",
+   "note": "The 1840–44 book says the food 'consists of small fry, plants, seeds, aquatic insects, and snails; along with which they swallow gravel', which the line matches.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–10 eggs",
+   "key_sha256": "b3d11f2d8785f70e032b58a37a8c47e7e9376cc8761d5aa18e2d9e151ab34871",
+   "note": "The grounds say 'lay between three […] ... eggs', which gives 3–10 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 23 days",
+   "key_sha256": "44068b6e4d39280645570813b07da7c129184cba43cd3deafc20e5d78c45bf1f",
+   "note": "The grounds say 'incubated for around […]'. 'About 23 days' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The nest rests on the water itself, and the eggs lie among plants that grow in the water.",
+   "key_sha256": "c5beb296ae94721c2127fd7532b7f59494b093a26772c76ab0985fce8d5fe807",
+   "note": "Grounds: \"Their nests sit […].\" The line restates this plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A nest in a book of 1840–44 was built of decayed weeds, rushes and earth, several inches above a pond’s muddy shore.",
+   "key_sha256": "f6ccfd9019d8d771a7170aafc12f19d481e19fa32e4e429d050a0fb49385cd5d",
+   "note": "Grounds: \"raised several inches above the muddy and reedy shores of a pond … composed of decayed weeds, rushes, and earth\", in Audubon's Birds of America, vol. 7, 1840–44. The line matches the words and the year.",
+   "rests_on": [
+    "nest3",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The eggs are smooth, elliptical and bluish white. Both parents sit on them; the female begins, and takes over near the end.",
+   "key_sha256": "ff594cbfeb1eef73125f7d15b667937484fcf763624a72deb9635407e5f4b5dc",
+   "note": "Grounds: \"bluish white smooth […]\" and \"incubated … by both parents […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In the book of 1840–44, five eggs were smooth, rather rounded and “of a light greenish-white colour”.",
+   "key_sha256": "03abdd9b91b3420b984a88f7e92d16a33e1abe431bdd62b09eea52f6625eff7c",
+   "note": "Grounds: \"The eggs, which were five … were smooth, rather rounded, and of a light greenish-white colour\" (1840–44). The quote and the count match.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It seldom flies, and it seldom spends time in a flock.",
+   "key_sha256": "e2ac39596082d50d68d47e6073c10a051e142c8370450684a3377a8146c25c5a",
+   "note": "Grounds: \"rarely fly\" and \"rarely spend time […]\". \"Seldom\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A book of 1840–44 has it rest on floating beds of rushes, sitting upright and dressing its feathers in the sunshine.",
+   "key_sha256": "5d544eb14955e6b798bb95fa0d92089471103a0e91050c22f211ed12a9d4dcc1",
+   "note": "Grounds: \"retires to rest on the floating beds of rushes … sitting upright, and dressing its plumage in the sunshine\" (1840–44). The line leaves out \"or on the edges of the shores\", which is allowed.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The call is loud, and it resembles the yellow-billed cuckoo’s.",
+   "key_sha256": "9d66e56ebc5d83424b4e9c371b11946cf35097ffcf9f8241d29127a59164dcf7",
+   "note": "Grounds: \"Its call is […]\". The line matches both.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the book says “almost every part”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "d1688eb91850b9e162e6c7e47871e0de7d84e93a37ea1740f2a8c811ac1c6ce8",
+   "note": "The legend fills \"United States (main part)\" under Lives for the book's \"almost every part of the United States\", and the map text lists \"Named in the book, not drawn: …\". The grounds do not show the heading \"About this map\" by that name, so only the content of the list was judged.",
+   "rests_on": [
+    "range8",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It is most often found, the whole year round, all through South America, the Caribbean, Central America and North America.",
+   "key_sha256": "8e6867c0078f1e0908af2f4e586d54997959ad8631fb2402560acb56a327d291",
+   "note": "Grounds: \"most commonly found […]\". The hedge \"most commonly\" is kept as \"most often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It breeds in the temperate part of South America, in the Caribbean and Central America, all through the United States and in south-central Canada.",
+   "key_sha256": "5f8503af655f27e7dbb78f9475576f6b47122e58fc42aac4f5ec69b2f5895137",
+   "note": "Grounds: \"breeds in south […]\". The line restates this in a different order.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Where winter turns the water to ice, the birds migrate. They travel by night.",
+   "key_sha256": "5ecfa809e75327134996a68e3fe6ba7ead3cf7ee675504fc69402456b5b2f9c1",
+   "note": "The grounds say \"where the water […]\" and \"They migrate at night.\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "life",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How long it lives: about 10–12 years",
+   "key_sha256": "163b12283fcbf074f2917847fd5b66f8f4137a75a1cfe6407e4cd4042a2059ea",
+   "note": "The grounds say \"approximately 10–12 years\"; the line keeps the hedge as \"about 10–12 years\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "con1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its biggest threat is losing its habitat. Where wetlands are drained, filled in or destroyed, it loses places to breed.",
+   "key_sha256": "516024e1939f5b6ad4b3947d56e5cbdb0c489bd13747d5534d4ade4904b01c81",
+   "note": "The grounds say \"Habitat loss is […]\" and \"draining, filling, and […].\"",
+   "rests_on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Still, it is common in most places where it lives, and as of 2021 its numbers worldwide are believed to be growing.",
+   "key_sha256": "00a029e3d02b4a7e4f5b8353c5f2107ee201847f3a7ffd67cf6fc0c82f105c74",
+   "note": "The grounds say \"still common in […]\"; the hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "con2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It is extremely sensitive to being disturbed, above all by people. Waves from boats can wreck its nests, and their noise easily frightens the birds.",
+   "key_sha256": "81385704bb29e93d2fb219408503b4b3007a309fab0b7f92fe0a46981460adb6",
+   "note": "The grounds say \"extremely sensitive to […]\" and \"waves from boats […].\"",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "This grebe has been shown to eat its own feathers, and it feeds feathers to its young too.",
+   "key_sha256": "d2eda927930ad257f1f6c7be348f24250c17479ad847b65034a411da926d4806",
+   "note": "The grounds say \"have been shown […]\" and \"will also feed […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s5",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Other grebes do so too: it helps digestion, as the feathers keep small bones from hurting the bird.",
+   "key_sha256": "afe27901ff1a2bb820679af95f35ddd5a367120444db48f4a2c6f12c401aa89f",
+   "note": "The grounds say \"like other grebes […])\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Chicks are carried on a parent’s back and sleep there too. Sometimes the parent dives for food under water with the chicks still aboard.",
+   "key_sha256": "873a5fa9c2b49d6666c3b7365ba845ddb61327aca3940f44b37d0afbd81fa467",
+   "note": "The grounds say \"carrying them on […]\" and \"Sometimes the parents […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its many other names include water witch, thick-billed grebe, hell-diver, dive-dapper, devil-diver and Carolina grebe.",
+   "key_sha256": "71dae38eeece460eb5b8655c47ed5db883fb1e291f37dc037d792b9569e8b59b",
+   "note": "All six names stand in the source's list: water witch, thick-billed grebe, hell-diver, dive-dapper, devil-diver and Carolina grebe.",
+   "rests_on": [
+    "wp:Taxonomy_and_name/p2/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It dives so often that it earned the nickname “hell-diver”.",
+   "key_sha256": "476b1b3aead9d63b6e1aed7298962d94b84e1925b88307298c285dbdfb4fbb47",
+   "note": "The grounds say \"This frequency in […] nickname 'hell-diver'\"; the line leaves out the shy description, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it the “Pied-billed Dobchick”.",
+   "key_sha256": "4dda8e05f8d1f2ac9ec1ddce74e3cd42bb8676fdf566cdaf93876c1b444b0dee",
+   "note": "The 1840–44 Audubon heading reads \"THE PIED-BILLED DOBCHICK\".",
+   "rests_on": [
+    "H:s",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Podilymbus, in its scientific name, joins a Latin word meaning “feet at the buttocks” to a Greek word for “diver”.",
+   "key_sha256": "bfa82cf47f2d7254525f83df0ab7c78a3a4dcb6c8d29b98a4689e97cdf245b02",
+   "note": "The grounds say Podilymbus is a contraction of Latin podicipes (\"feet at […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_name/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a frog for “amphibians”. “Insects” is the word of a book of 1840–44, “amphibians” Wikipedia’s.",
+   "key_sha256": "ecd88c8e861caf48025547b795db68fef1f25f69d9eea5b67922eaa31be3ebe6",
+   "note": "The book has \"aquatic insects\" and Wikipedia has \"small fish and […])\". The pictures are a scarab beetle and a frog, both held to be stand-ins.",
+   "rests_on": [
+    "food4",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “I did not meet with it in Labrador or Newfoundland”, and the map does not draw it: the book does not say that the bird is found there, only that its writer did not meet with it, which is not to say that it is missing; nothing is filled for these words.",
+   "key_sha256": "07e0a8cca840f75275959178f6b963b0d4ad8ab4964f863402425cad0255d088",
+   "note": "The book says only \"I did not meet with it in Labrador or Newfoundland\", which is the writer's experience, not a statement that the bird is absent or present.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “in the east and north-west in spring and summer”, and the map does not draw it: two directions with their seasons, not the name of a land.",
+   "key_sha256": "4c3c321ac28e9452ef13061e4309d914be6cd9dfbe0a3e3789f7fe137add6633",
+   "note": "\"in the east and north-west in spring and summer\" gives directions with seasons and names no land.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “near the banks of the Wabash river, above Vincennes”, and the map does not draw it: a river and a town, near which the writer found one nest; the map marks no river and no town.",
+   "key_sha256": "05661d2fd632665ba52981ea32a3e63a0fb13a065b7d58ee43023ced9b514f02",
+   "note": "The book says he found \"a nest of this bird near the banks of the Wabash river, above Vincennes\": one nest, by a river and a town.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The main part of the United States, New Brunswick and Nova Scotia are filled from a book of 1840–44, the rest for a sentence of Wikipedia’s on breeding. Of Canada that sentence names only the south-central part, of South America only the temperate part; both lands are filled whole, and with Canada Labrador and Newfoundland, where the book’s writer did not meet with the bird. The United States keeps the book’s “Lives”. The first line below is not drawn: no land is marked “All year”, and of North America only the lands in the legend are filled.",
+   "key_sha256": "ff75b4970b38245b43f597eba13bcd7ef07c9b469b7deb0052dc626c125d16e3",
+   "note": "The note matches the map summary (Lives: United States main part, New Brunswick, Nova Scotia; Breeds: Canada, Central America, Caribbean, South America). It openly says that Wikipedia's \"south-central Canada\" and \"temperate South America\" are filled whole, Labrador and Newfoundland included, and that the year-round line is not drawn.",
+   "rests_on": [
+    "range8",
+    "range3",
+    "range3",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “almost every part of the United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0332a6155b3f399b054ec71a91fbcd3afafdf1fa35089067c6b894083b99a3f6",
+   "note": "The book says the bird \"may be met with in almost every part of the United States, at one season or other\", which is presence and fits \"Lives\". The book means almost every part, which the rule allows.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “New Brunswick” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in New Brunswick and Nova Scotia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "68b6883e9c99a1be966edff6b11607cf18a1ebf1ed2b8b0a83967938aa09e029",
+   "note": "The book says \"It is found in New Brunswick\", naming the area and saying the bird is there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Nova Scotia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in New Brunswick and Nova Scotia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4757e3fd242746e917752294284cf6e5f0935e7e18d984720bd28bc11a306063",
+   "note": "The book says \"It is found in New Brunswick and Nova Scotia\", naming the area and saying the bird is there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “south-central Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c5eea2a9131905f989286ee1ac1ed4b01246401947515a34609993bdfa86c833",
+   "note": "The sentence says the bird \"breeds in south […]\", so it does breed in Canada. This is only a part of the land, which the page's rule lets fill the whole.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “Central America” and “Caribbean” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Central America, the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "18b9a7d84cd18808c1e31e17286cd3b84f3290e99ddf2b5ae45d1445210d718a",
+   "note": "The sentence names \"Central America, the Caribbean\" without hedge as places where the pied-billed […].",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Breeds”, for these words of Wikipedia’s: “temperate South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3c42c32824690d4ccdfa7b864f9bd97b13b137b9c05ed0ce459f161b588ac1c9",
+   "note": "The sentence says it breeds in \"temperate South America\". This is a part of the land, which the page's rule lets fill the whole.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7e2e486e9195969b406ad4cdd678e18acc477551df4297ef94580432a6949747",
+   "note": "\"The states of […]\" is a state listing, not a Red List status, and it gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e2c0af83505357bddeb8937a13309097a5ae951b90008be369cdf42028814911",
+   "note": "\"In New Jersey […]\" is a state listing, not a Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c7ecc157aaf6627604b59689a3bd343dc064b08c909f2f7af393eca091a4b541",
+   "note": "\"In Vermont they […]'\" is a state status, not a Red List one.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7e8000a3e8b09bc811b33dacc4db568a771c1b9558bbe48a1b9bcb0d471808dd",
+   "note": "\"In Rhode Island […]\" speaks of a state's population, not of a Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "The slow dive",
+   "key_sha256": "1f1f0aee7d34f7097abb1b88b17f357ab505242f62ae9e4dc8f4dcb894e89ef4",
+   "note": "The grounds say \"They make a […]\". The part under the title is about that dive, the sinking backward and the buoyancy, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s2",
+    "habits1",
+    "voice1",
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "3b4635e4efea15e73737dd762f02e8ab33b565075ff89ab79d9e7eb813c084a6",
+   "note": "\"They are 31 […]\" matches the row name \"Its length\" and the figure 31–38 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "ce3cb944681870ed7f344d6e3c0d54ccf7e2d1be70e32e847d8c51b80c04ff0a",
+   "note": "\"with a wingspan […]\" is the figure shown, and \"Its wings, spread\" names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "11b1cb61b2259fd83dd607137fe1684f1a28c858ae81ca228c4a4fa507cd24d7",
+   "note": "The title covers the length, wingspan and weight figures, and the lines on build, colour, bill and feet ('small, stocky, and […]'). All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The words introduce what the game card prints, 'nest: platform', and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "The call, as Wikipedia writes it",
+   "key_sha256": "5d20b78cc0c09a0e36beb6b71c152b0f0d1d83e970117b7b98fbacb6dfc3573a",
+   "note": "The block beneath quotes Wikipedia's own words, 'whooping kuk-kuk […]', so the title fits.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b1922483b9368a333056ffcbec8d83201993a926f6c8da8d1032e1bf01e78d1b",
+   "note": "The title stands over flight and flocking ('rarely fly', 'rarely spend time […]'), resting habits from the book, and the call ('loud', 'similar to the […]'). All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s6",
+    "habitat4",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "0cb1ec29c8a386159d177f71c1c3fa43ff6c6807dc19f7666ce76c905f98e9d6",
+   "note": "The title stands over the Wikidata IUCN status 'least concern', the life span 'approximately 10–12 years', and the threats and population trend. All of these are conservation or life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s3",
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "612",
+   "verdict": "doubt",
+   "line": "The book of 1840–44 says a pair or a family can always be seen on certain ponds or small lakes until ice closes them. In another place it says that in the east and north-west, when ice covers the fresh waters, the bird is on bays and estuaries.",
+   "key_sha256": "97941edbcbe9b044489a983b60e71c5cadc5c218bd7a564b5fd94a57975cdbd4",
+   "note": "The first sentence holds to 'where, until they are closed by ice, you may always observe a pair or a family'. But the source says 'in the east and north-west in spring and summer, mostly on fresh waters … yet when these are covered with ice, on bays and estuaries', and the line ties 'east and north-west' to the ice-time bays and estuaries, which the grounds may not carry. The line also drops 'in spring and summer' and 'mostly'.",
+   "rests_on": [
+    "habitat5",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Podilymbus podiceps",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "613",
+   "verdict": "true",
+   "line": "The book of 1840–44 says a pair or a family can always be seen on certain ponds or small lakes until ice closes them.",
+   "key_sha256": "711f2c86ef7c68bde0725444ca71e9bbf568f255fbdbb4e191b3cdfcdd257b4e",
+   "note": "The book says 'until they are closed by ice, you may always observe a pair or a family' on 'certain ponds or small lakes', and its year 1840–44 matches. The line leaves out the hedged 'seem to form particular attachments' rather than stating it as fact, so nothing is lost or added.",
+   "rests_on": [
+    "habitat5"
+   ]
+  }
+ ]
+}

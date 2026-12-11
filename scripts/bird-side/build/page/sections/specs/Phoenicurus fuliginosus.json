@@ -1,0 +1,427 @@
+{
+ "bird": "Phoenicurus fuliginosus",
+ "slug": "plumbeous-redstart",
+ "name": "Plumbeous Redstart",
+ "sources": {
+  "wikipedia": "Plumbeous_water_redstart",
+  "wikidata": "Q27075686"
+ },
+ "why": [
+  "The article is short, and what it says first of this bird is its colour: the name itself points to lead. So the lead is the colour, with the two sexes and the fast water it lives by; the length and the two average weights stand as figures under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and two weights of the item’s. The map is filled only for the one sentence that lists lands of the map’s set by name. Nothing in hand tells of eggs or a nest, so Nesting is left out; the two sentences on how it behaves are the two fun facts, and there is no part Behaviour beside them."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for the colour of lead",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is named for its colour, which looks like lead.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A male is slate blue and a female grey.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It tends to live close to rivers and streams that run fast.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14",
+        "unit": "cm",
+        "as": "typically 14 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "22",
+         "unit": "g",
+         "as": "22 grams",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "w-m-wd",
+           "wd": "P2067:2"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "18.8",
+         "unit": "g",
+         "as": "18.8 grams",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "w-f-wd",
+           "wd": "P2067:1"
+          }
+         ]
+        }
+       }
+      ],
+      "note": "Both are average weights; the male’s is the greater."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male has a tail of rusty red.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A female is pale grey, and her rump is white.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its favourite places are streams and rivers with shaded boulders, and the plants near a riverbank.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is usually found fairly high up.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In winter it tends to move down to lower heights.",
+      "on": [
+       "wp:Habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In the Himalayas these birds are seen at heights between 2,000 and 4,100 m.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It catches flies at rivers.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s2",
+        "from": "flies"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The streams it seems to like best are those with more insects, such as mayflies.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "AFG",
+      "PAK",
+      "IND",
+      "NPL",
+      "BTN",
+      "BGD",
+      "MMR",
+      "CHN",
+      "THA",
+      "LAO",
+      "VNM"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat/p1/s1",
+      "from": "Afghanistan",
+      "to": "Vietnam"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "All eleven lands that one sentence lists are filled whole: it gives only their names.",
+    "on": [
+     "wp:Habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s: the eleven lands it lists, each whole. South Asia and Southeast Asia, named in the first line below, are filled only in the lands the legend lists; their other lands are not filled. Taiwan, named in the second line below, is not filled: the sentence names it for one subspecies alone. The Himalayas, a range of mountains named higher up the page, have no fill of their own.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "hab3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in China, in Southeast Asia and in South Asia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The area it lives in is more than 5,100,000 km² in all.",
+      "on": [
+       "wp:Habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One of its two subspecies is found in Taiwan.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers have held steady through the last ten years.",
+      "on": [
+       "wp:Habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To catch flies it goes straight up, to at least 6.1 m over the water. Then it glides down again in a spiral, to the very spot it left.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It guards the place where it lives very closely, and it is extremely ready to face up to anything that trespasses on its ground.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article knows it as the plumbeous water redstart.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It belongs to the family of the Old World flycatchers, the Muscicapidae.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus used to be Rhyacornis. It was moved to Phoenicurus because of what a molecular study, published in 2010, found.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Two subspecies are recognised. Nicholas Aylward Vigors described the first in 1831, and William Robert Ogilvie-Grant the second in 1906.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Birds in China could perhaps be a race of their own, named tenuirostris: there the females and the males in their first year look browner on top.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Nullahs are among its favourite places too, beside streams and rivers.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "a word a child of ten may not know, and the article does not explain it; the line of Habitat keeps the streams and the rivers"
+  },
+  {
+   "say": "Its order is Passeriformes.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "Its names tells the family; the order is one more learned word and nothing a child would keep"
+  },
+  {
+   "say": "The two subspecies are called fuliginosus and affinis.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "two more Latin names; the page tells who described the two and where the second is found"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Plumbeous water redstart”, the revision of 4 May 2026: nothing in it gives one. Wikidata, item Q27075686, revision 2534023473: no wingspan among its statements."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Plumbeous water redstart”, the revision of 4 May 2026: nothing in it speaks of eggs or of a nest. Wikidata, item Q27075686, revision 2534023473: no clutch among its statements."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Plumbeous Redstart, the article the plumbeous water redstart; the page’s head is the card’s, and Its names tells the article’s.",
+  "The weight: the article gives averages, 22 g for males and 18.8 g for females; Wikidata has 22 g for a male and 19 g for a female, each marked as a grown bird’s weight and resting on a work named The birds of Hopei Province. The article’s two stand on the ruler, Wikidata’s behind their “i” as another source. The two sources differ by 0.2 g for the female; nothing in hand says whether Wikidata’s is a rounded figure.",
+  "Wikidata has 21 statements “endemic to”, each naming a reserve, a park or a place in India, with a web address as its source. A bird that the article finds in eleven countries is endemic to none of them; the statements are not shown.",
+  "The map rests on one sentence. It lists eleven lands by name alone, and each is filled whole (one place of the legend, clause “named”); China is the set’s area People’s Republic of China. India and China are taken whole, not as a main part: the sentence names none of their far parts.",
+  "Not filled: South Asia and Southeast Asia as wholes, though the opening names them and the set has an area for each. Another sentence names lands inside them one by one, so by the ruling of 6 Dec 2026 on parts and whole lands only those are filled, and the line under the map says so. The Himalayas are a range of mountains and no area of the set.",
+  "Taiwan is not filled. The sentence on the second subspecies says it is found there, and the first spec filled the island for it (clause “named”). A second reader in round 601 would not pass the fill: the island is named for one subspecies, a population apart, which the rule of the named lands does not fill. The fill was dropped; the second line of Range still tells of the subspecies, and the line under the map says that the island is not filled.",
+  "The subspecies: the article says two are recognised and, in the next breath, that the browner birds of China might be a race apart. The page tells both, the second as a possibility.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article states the same status and gives stable numbers over ten years as the reason, with no year of its own; the page tells the stable numbers in a line of Conservation.",
+  "The page shows 20 of Wikipedia’s own words, which is all this short article allows: twelve for the row of lands in the legend, seven for the length and the two weights, one under the picture of a fly. So the heights in the Himalayas, the height of the flight and the size of the range stand in lines and not as figures. For the size of the range the generator also knows no unit word as the sentence writes it.",
+  "The flight: the sentence gives the height in feet first and in metres in brackets; the page keeps the metres and the words “at least”.",
+  "Food: the article has no part on food. The page takes the flies from the sentence on the flight and the insects from the sentence on the streams it prefers, and says no more. The one food picture is a fly under the sentence’s own word; that pair of picture and word was held by a reader of pictures before.",
+  "Nesting is left out: neither the article nor the item tells of eggs or a nest, so the card’s nest (a bowl) has no place to stand. The card’s wingspan of 21 cm is not shown either: a page shows only the nest of what a card prints.",
+  "Behaviour is left out as a part: the article’s two sentences on it are the two fun facts."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Habitat/p3/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "LINOTA MONTIUM. Twite or Mountain-Linnet."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "These are the words of Mr. Selby, one of our best observers, with respect to this interesting little bird, which is very generally dispersed over the lowlands of the British Islands in winter and the mountain-tops in summer; there, amidst the pure air and flowering ling, it pours forth its mirthful little song, and brings forth its young."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "A small speck stands after 'the' before 'summer visitants'; it looks like a stray mark, not punctuation.",
+   "words": "In the Peak district of Derbyshire, in the Cheviots of Northumberland, in the Grampians of Scotland the Twite may always be found; and northward of these localities, even to the Orkneys and the Outer Hebrides, it is the most abundant of the summer visitants, and may be seen breeding at the proper season."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In the northern parts of Europe, from Scandinavia to Prussia, it is as plentiful as with us; but it becomes sensibly more scarce as we proceed southwards."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The suspended hyphen in 'blood- or purplish red' and the colon after 'notice' are in the print as in the words.",
+   "words": "The Twite has but few fine colours to recommend it to our notice: unlike the Linnet and its allies, in which red is the prevailing tint, a little deep blood- or purplish red on the rump of the male, and the male only, is the only variation from the uniformity of its brown colouring; I must mention, however, that in the breeding-season the bill, which is usually of a mealy white, becomes of a wax-yellow."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "As a bird for the cage, it is less in request than the Linnet."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Sir William Jardine informed Mr. Yarrell that the Twite is abundant in the North Highlands, where it takes the place, in summer, of the Common Linnet in the Lowlands."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "A pair shot within a few hundred yards of Jardine Hall in Dumfriesshire, whither they had been driven by a winter storm, were feeding on the heads of the black knapweed (Centaurea nigra)."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "The presence of the Twite in the Orkneys has been noticed by the Rev. Mr. Low, by Mr. J. D. Salmon, and by the late Mr. Dunn."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Colons after 'party' and after '(Ulex)' and the semicolons are in the print as in the words.",
+   "words": "Mr. Low states that it remains there all the year, building in the heath, but seldom or never in bushes; Mr. Salmon, that the Mountain was the only species of Linnet seen by his party: two nests came under their observation; one was placed upon the ground, among the young corn, the other amidst some whins (Ulex): they were both alike, their outside composed of small roots and dried grass, and their insides lined with a small quantity of hair and a few feathers; and each contained six eggs, similar"
+  },
+  "nest6-2": {
+   "same": true,
+   "note": "Double quotation marks are curly, the comma stands inside the closing mark, as in the words; the name reads 'Heather-Lintee'.",
+   "words": "in appearance, but smaller than those of the Common Linnet; and Mr. Dunn, that the “Heather-Lintee,” as it is there called, is, so far as he was aware, the only Linnet that breeds there."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "He adds that it is very generally dispersed, and that he had repeatedly taken its nest from shaded situations among long heath."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "In winter it appears in large flocks, frequently in company with Sparrows and Snow-Buntings, and then infests the corn-yards."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "Mr. Thompson informs us that in the heath-clad mountains of the more northern parts of Ireland the Twite breeds annually."
+  },
+  "food6-1": {
+   "same": true,
+   "words": "In autumn and spring vast flocks often frequent the fields of cole-seed in the fens of Cambridgeshire and the Isle of Ely."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "In winter especially the Twite closely resembles the Common Linnet in plumage, but may be readily distinguished by its yellowish-red throat, devoid of dark streaks, and by the yellow colouring of the bill."
+  }
+ }
+}

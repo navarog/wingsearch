@@ -1,0 +1,14 @@
+{
+ "bird": "Corvus cornix",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen head-on: domed shell on top, two round eyes, two big pincer claws held in front; no walking legs drawn (could also be: a lobster or crayfish seen from the front (less likely))",
+   "verdict": "fits",
+   "note": "The picture reads at once as a crab seen head-on, with domed shell, two eyes and two pincer claws.",
+   "round": "610"
+  }
+ ]
+}

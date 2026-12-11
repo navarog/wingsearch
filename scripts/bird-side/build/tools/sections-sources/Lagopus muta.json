@@ -1,0 +1,26 @@
+{
+ "bird": "Lagopus muta",
+ "files": {
+  "sections/wikipedia/Rock_ptarmigan.html": {
+   "url": "https://en.wikipedia.org/wiki/Rock_ptarmigan",
+   "fetched": "2026-12-07T12:49:29Z",
+   "bytes": 317480,
+   "sha256": "330254a8f3f55bde98241b422b1eb0e82865676484c4639b44c8255f67e212db",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q205930.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q205930.json",
+   "fetched": "2026-12-05T05:50:50Z",
+   "bytes": 179600,
+   "sha256": "a48c58341e87725dbf681768db6040bc052c61422218aef61018ef6b1e2bdcb2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q205930.html": {
+   "url": "https://www.wikidata.org/wiki/Q205930",
+   "fetched": "2026-12-07T12:49:55Z",
+   "bytes": 645188,
+   "sha256": "6c02005869876d7c9a2405964cea8277e91127fcb082f8994a6b3a35356764c3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

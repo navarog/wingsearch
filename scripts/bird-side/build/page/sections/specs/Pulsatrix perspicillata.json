@@ -1,0 +1,773 @@
+{
+ "bird": "Pulsatrix perspicillata",
+ "slug": "spectacled-owl",
+ "name": "Spectacled Owl",
+ "sources": {
+  "wikipedia": "Spectacled_owl",
+  "wikidata": "Q911908"
+ },
+ "why": [
+  "The article is at its fullest on the voice: a knocking, tapping song that gives the bird a local name in Brazil. So the lead is the knocking, with the one block of Wikipedia’s words spent on the call as it is written out; the two sexes stand on one ruler under Size and look, each with its span and its average.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled for the one sentence that lists the lands where the owl is found, each with its clause; Trinidad and Tobago is left plain, because another sentence says that Trinidad’s race is gone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The knocking owl",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its main sound is a throaty knocking or tapping, with a pop to it.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s2",
+      "from": "PUP-pup-pup-pup-po",
+      "to": "PUP-pup-pup-pup-po"
+     },
+     "lead_in": "One way Wikipedia writes the sound"
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Each note is weaker and lower than the one before, and the notes come faster as the call goes on.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In Brazil the local name for these birds is “knocking owls”.",
+      "on": [
+       "wp:Description/p2/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Calm nights lit by the moon are when it tends to be heard most.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "41–52.3",
+        "unit": "cm",
+        "as": "41 to 52.3 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "453–1,075",
+         "unit": "g",
+         "as": "453 to 1,075 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "10 males, on average",
+        "stat": {
+         "id": "w-m-avg",
+         "fig": "767",
+         "unit": "g",
+         "as": "average 767 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "680–1,250",
+         "unit": "g",
+         "as": "680 to 1,250 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "8 females, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f-avg",
+         "fig": "908",
+         "unit": "g",
+         "as": "averaged 908 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, and on its head and upper breast, it is blackish brown. Its face has white markings, and below it is whitish to yellowish-ochre.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "No other Pulsatrix owl has yellow eyes, as this one does. Its beak is pale.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird stands out even more than a grown one: it is white all over, except for a chocolate-brown disc on its face.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "It may be as long as five years before a bird wears its full adult plumage. So an owl may breed while its plumage is still immature.",
+      "on": [
+       "wp:Reproduction/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Tropical rainforest is its main home. It is mostly found where there is a great deal of dense, old-growth forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It may come into other kinds of place too, such as the edges of forests, especially while it hunts.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Now and then it has turned up in dry forests, on savanna plains with trees, in plantations and in half-open country with trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high it may live, in places such as Costa Rica",
+       "stat": {
+        "id": "elev",
+        "fig": "1,500",
+        "unit": "m",
+        "as": "up to 1,500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s5"
+        ],
+        "q": "up to"
+       },
+       "whose": "That high it is in cloud forest; generally it goes with lowland forest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mammals of many kinds are its chief prey: it eats almost anything that is active by night.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Rodents of various kinds may come first, but nearly any small mammal that lives where the owl does can fall prey to it.",
+      "on": [
+       "wp:Behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p2/s4",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p2/s10",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour/p2/s10",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Behaviour/p2/s12",
+        "from": "Frogs"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”, which may be its main prey. Frogs have been recorded as prey too."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It regularly eats invertebrates too, animals without a backbone; only mammals matter more as food. Mainly these are caterpillars, but spiders, snails, crabs and large insects as well.",
+      "on": [
+       "wp:Behaviour/p2/s10"
+      ]
+     },
+     "more": {
+      "id": "food3",
+      "say": "It takes birds as well, mainly middle-sized ones such as pigeons, motmots, oropendolas and jays, snatched from the perches where they pass the night.",
+      "on": [
+       "wp:Behaviour/p2/s13"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its prey can weigh",
+       "stat": {
+        "id": "prey",
+        "fig": "1.5",
+        "unit": "kg",
+        "as": "over 1.5 kg",
+        "on": [
+         "wp:Behaviour/p2/s8"
+        ],
+        "q": "over"
+       },
+       "whose": "Its prey can outweigh the owl itself."
+      },
+      {
+       "kicker": "The birds it takes mostly weigh",
+       "stat": {
+        "id": "birdw",
+        "fig": "100–500",
+        "unit": "g",
+        "as": "100 to 500 g",
+        "on": [
+         "wp:Behaviour/p2/s13"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "1-2 eggs",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "5",
+        "unit": "weeks",
+        "as": "about 5 weeks",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ],
+        "q": "about"
+       },
+       "whose": "The female does the sitting, all of it or nearly all."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Like every owl, it builds no nest. It typically lays in a hole in a tree, with no lining, on the bare wood; in such holes the wood is usually rotting.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Costa Rican owls lay their eggs in the dry months, November to May, or just as the wet season starts, in June and July.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "When two eggs hatch, often only one chick lives. The smaller one usually dies, of hunger or from the attacks of the bigger nestling.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "At about 5 to 6 weeks the chicks move out of the nest onto the branches around, though they usually cannot fly well yet.",
+      "on": [
+       "wp:Reproduction/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is mostly a night bird. It gets going at about the last light of dusk, and is usually back on its roost for the day at about first light.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It lives alone and is not sociable: it usually roosts by itself each day, and is at peace with others of its own kind only for breeding.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A hunt mostly begins on a branch: the owl perches, scans around, and on finding prey drops with a quick pounce.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Singing is mainly the male’s part: he sings to claim a territory, often from a tall tree, up in its top third.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Females sing it too, at a higher pitch, and pairs have been heard in duet on moonlit nights.",
+      "on": [
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Where it lives it is typically the largest owl, and the most dominant. The great horned owl is larger, but rarely goes into true rainforest.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "CRI",
+      "SLV",
+      "GTM",
+      "HND",
+      "NIC",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Belize",
+      "to": "Panama"
+     }
+    },
+    {
+     "area": [
+      "ARG",
+      "BOL",
+      "BRA",
+      "COL",
+      "ECU",
+      "su-GUF",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "VEN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colombia",
+      "to": "Argentina"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico, Brazil and Argentina are filled whole, though another sentence of the article puts the ends of the range in southern Mexico, in southern Brazil and in north-western Argentina.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s, which lists the lands where the owl is found. Mexico, Brazil and Argentina are filled whole; the line below on its range names only a part of each. Trinidad and Tobago is in that sentence’s list too, and is not filled. A line of this page says that a whole race, the one on Trinidad, has died out.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "con2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from southern Mexico, by way of Central America, south to north-western Argentina, Paraguay and southern Brazil. In those forests it nests and stays the whole year.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is generally found lower down than the band-bellied owl. Between Colombia and northern Bolivia the ranges of the two touch or overlap.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is very large, and the owl still lives in much of it.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "As a rule there are few owls to an area: this is a large bird of prey that matures slowly and has a strong sense of territory.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its numbers may go down where people hunt the animals it preys on, and where its habitat is destroyed or harmed.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "That is the likely reason why a whole race, the one on Trinidad, has died out.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Now and then, when a road is cut into forest, owls are killed by cars.",
+      "on": [
+       "wp:Status/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "There is even a report of one killing a three-toed sloth: a grown female estimated to weigh 3.5 to 4.5 kg, over four times the owl’s own weight.",
+      "on": [
+       "wp:Behaviour/p2/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Females also scream like a hawk, drawing out the second part of the call. The scream has often been likened to a steam whistle.",
+      "on": [
+       "wp:Description/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "For several months after it leaves the nest, a young owl tends to rely on its parents. They may go on feeding and caring for it for as long as a year, which holds the pair back from having young the next year.",
+      "on": [
+       "wp:Reproduction/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the Murucututu.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It has six subspecies. Now and then one of them is treated as a species by itself, under the name short-browed owl or brown-spectacled owl; the agreed view is that it stays a race until it has been studied in more detail.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "One author in Colombia found the song like the tapping of a great spotted woodpecker.",
+   "on": [
+    "wp:Description/p2/s9"
+   ],
+   "why": "one writer’s comparison, and with a woodpecker of the Old World; the lead already tells the knocking in three ways"
+  },
+  {
+   "say": "In a study in Costa Rica where owl calls were played back, this owl seemed to answer least of all, to calls of its own kind as little as to those of other owls.",
+   "on": [
+    "wp:Behaviour/p2/s14"
+   ],
+   "why": "one study, and the sentence itself begins by saying how little is known; Behaviour has its four tiles"
+  },
+  {
+   "say": "In Oaxaca in Mexico one kind of climbing rat was its food far more than anything else, and mouse opossums came second.",
+   "on": [
+    "wp:Behaviour/p2/s5"
+   ],
+   "why": "what was found in one place; Food has its four tiles"
+  },
+  {
+   "say": "Many bats seem to be at risk from it, and small monkeys such as tamarins may be.",
+   "on": [
+    "wp:Behaviour/p2/s6",
+    "wp:Behaviour/p2/s7"
+   ],
+   "why": "both sentences are hedged (“apparently”, “may”), and neither says the owl has taken one"
+  },
+  {
+   "say": "Opossums, skunks and agoutis that it takes possibly weigh 2 to 4 kg.",
+   "on": [
+    "wp:Behaviour/p2/s8"
+   ],
+   "why": "a “possibly”; the figure shown is the firmer half of the same sentence"
+  },
+  {
+   "say": "It may pick insects straight off the leaves.",
+   "on": [
+    "wp:Behaviour/p2/s11"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Instead of a hole it may lay where the limbs of a big tree part.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "the article’s word for that place in the tree is one a child may not know, and no plainer word is surely the same"
+  },
+  {
+   "say": "The begging call of the young is harsh and high, and the female’s scream is written out in the article too.",
+   "on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s7"
+   ],
+   "why": "each would cost more of Wikipedia’s own words; the page spends its block on the knocking"
+  },
+  {
+   "say": "Each of the three species the article counts has a song of its own.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "the sentence does not itself say which group the three belong to"
+  },
+  {
+   "say": "How it differs from two near relatives, the band-bellied owl and the tawny-browed owl: their eyes are dark, and the second is smaller.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10"
+   ],
+   "why": "descriptions of other birds; the page keeps the one thing they tell of this owl, its yellow eyes"
+  },
+  {
+   "say": "The head is as a rule the darkest part above; how dark, and how the band on the breast is made up, is what tells the subspecies apart.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a matter for someone who sorts subspecies, not for a child"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Spectacled owl”, the revision of 12 October 2026: no sentence gives one, nor does a list, a table, a caption or the box. Wikidata, item Q911908, as it stood on 15 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Trinidad: the article lists Trinidad and Tobago among the lands where the owl is found and, in its opening, has the range begin at Trinidad; under its heading on the status it says that a whole race, the one of Trinidad, went extinct. The page tells the loss under Conservation, leaves Trinidad out of its range line, and leaves the country plain on the map: an island race is a population cut off from the rest, and the page’s own line says it is gone. Second readers (rounds 601 and 602) would not pass a line under the map that gave the lost race as the reason why the whole country is plain; the line now says the two things side by side, without a “because”. Whether the country should be filled for the list all the same is a question for the builder.",
+  "The map rests on one sentence, which lists nineteen lands that the map’s set has beside Trinidad and Tobago: Mexico; seven lands of Central America; eleven of South America. Each is filled whole as a named land, in three places of the legend. Mexico, Brazil and Argentina are large, and the article’s opening places only their south or north-west inside the range: the line under the legend and the line under the map both say so. Inside the two long rows the areas are given in the order of the alphabet, not of the sentence: the map’s own description in words would otherwise have carried twelve of the article’s words in a row, which the checker refuses.",
+  "Oaxaca, a state the map’s set has, stands in a sentence about what the owl ate there. That is a land named in passing, in a sentence about food, and not a statement of the range: Mexico is filled whole for the sentence that lists it, and Oaxaca has no fill of its own.",
+  "Ecuador is filled as the whole land, which in the map’s set holds its islands far out in the Pacific too; the set also has Ecuador’s main part. The guide takes the whole land where a source names no far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe: so the whole land is drawn. French Guiana is filled as its own area, not as France.",
+  "The weights: Wikidata’s two masses (767 g for a male, 908 g for a female, from a work on the birds of Rio Grande do Sul) are the same numbers as the article’s averages of ten males and eight females. The page shows them once, as the article’s averages, on the ruler beside the article’s spans.",
+  "The ruler of weights had a note that the averages are of a single subspecies. The sentence says so of the ten males and not in so many words of the eight females; a second reader (round 601) doubted it, and the note was taken out.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article names the same status in one sentence and no year.",
+  "The six subspecies: the opening gives the count; the article’s list of their names is no sentence and is not cited.",
+  "“Resident”: the page says “stays the whole year” and “still lives in”, which is how this site reads the word.",
+  "The food pictures: the rat for “rodents” and the caterpillar were read before; the crab under “crabs” and the frog under “Frogs” are new pairs for this page, and a reader of pictures has yet to hold them against their words. The build has no picture of a bat, a spider or a snail; those are said in lines or left out.",
+  "The card prints a wingspan of 84 cm; a page shows only the card’s nest, and neither the article nor the item gives a wingspan."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

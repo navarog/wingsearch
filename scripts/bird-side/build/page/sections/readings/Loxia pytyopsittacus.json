@@ -1,0 +1,778 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small finch is a crossbill: the two halves of its bill cross at their tips. Its bill is thicker than its relatives’ bills.",
+   "key_sha256": "466b944f1575c6e857fd0ed1dfae454cbdc58671a87ee541c3584a5f4ade2ad3",
+   "note": "The grounds give 'small passerine bird […]' and 'The bill is […]'. Leaving out that the crossed tips […] is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 16–18 cm",
+   "key_sha256": "8360f55d64456a5a682a320e71ae2dbafe497c48c33f7dd09584f9648c5ff2fd",
+   "note": "The sentence gives 'measuring 16 to […] ... long', which matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 27–31 cm",
+   "key_sha256": "974a3d9100fbbdbf3f8e056cd9276d472cd8074413a57256d3225bacd7a519c7",
+   "note": "The sentence gives 'spanning 27 to […] ... across the wings', which is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a little larger than the other crossbills, and quite bulky and heavy.",
+   "key_sha256": "fe3b516795b5cb2c37d5d026c53255ed8994c25b38b8a107d5093844d7ce8418",
+   "note": "'Slightly larger than […]' and 'quite bulky and heavy' are rendered faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book praises this bill as a tool for getting seeds out of fir-cones:",
+   "key_sha256": "e5cedc40fa56128a0f08c6228446b1c71d81bfa97becc693a8fcc90357968bfa",
+   "note": "Gould's The Birds of Great Britain (1873) is a book of that year. It calls the bill the most perfect instrument 'for extracting the seeds from between the scales of the fir-cones', which is praise.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 44–58.2 g",
+   "key_sha256": "867509f2b408660ead46eb735e2b2d0fd5c4b4bd603b7d42467fc46ca5216c4c",
+   "note": "The sentence gives 'weighing from 44 […]', the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "weight-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its average weight: 53 g",
+   "key_sha256": "d1b794aa06c0e51cdcfe27cb899dc1aad53303d16db07d0cd83e1f7dc1343125",
+   "note": "The sentence gives 'with an average […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its colours vary a great deal. A grown male tends to be orange or red, a female yellow or green.",
+   "key_sha256": "1ac707ab550141bbefd5d5f0cb2b6702f0a2a8b765e5d26f233866bcedc7b975",
+   "note": "The line keeps the hedges: 'Adult males tend […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a larger head and a larger bill than the red crossbill or the Scottish crossbill.",
+   "key_sha256": "3629148277752be9dcf712241522892be69f0b001f9df75b89d6c193e618aaf3",
+   "note": "The grounds give 'The head and […]', and the other species are named in the grounds as the red and Scottish crossbills.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All the same it is hard to tell from the red and the Scottish crossbill: their plumage hardly differs, and it takes extreme care to name the bird rightly.",
+   "key_sha256": "22f0a9c2c1d7188d2ea4030063107a6bc01b04c0f7776913c6d701c5f46d8396",
+   "note": "The grounds give 'difficult to separate […]', 'plumage distinctions are negligible' and 'Extreme care is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pine forests are where it breeds.",
+   "key_sha256": "5f2cb480c32775be9ce9e669ac06119afd3a6a8316668a35865ae35942a87411",
+   "note": "Both grounds say it \"breeds in […]\"; the line leaves out the regions, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book places its home among the cones that hang on the trees of forests without end.",
+   "key_sha256": "6bbb981daee935ef2de0ef4b2a178032d8da2e67f5b81abb7958590ec060054b",
+   "note": "Gould 1873 says \"The home of the Parrot Crossbill is among the cones which hang on the trees of the interminable forests\"; the source kind and year match.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forests like those once stood in Scotland, the 1873 book says; by its time they were to be found only in Norway, Sweden, Russia and Siberia.",
+   "key_sha256": "c11f5d1ffb998bb81df3c710dbdafb49ba2ebb23172ed686f3451ba1ffd2d020",
+   "note": "Gould 1873: \"such forests as formerly existed in Scotland, but which are now only to be found in Norway, Sweden, Russia, and Siberia\". The \"only\" and the four lands are the book's own.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a specialist. It feeds from the cones of conifers, and the cones of the Scots pine are its speciality.",
+   "key_sha256": "7d2d775d733c0d37c895bc1f13284e1dbfbf7b67c006aeb7a0308a39125ab110",
+   "note": "\"specialist feeders on […]\" carry each part of the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The unusual shape of its bill is an adaptation: it helps the bird draw the seeds out of a cone.",
+   "key_sha256": "101f44e5848354e8ca571e5b6b9e8264656e031419b710404e06375e3a79690f",
+   "note": "\"the unusual bill […]\" carries the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes birds just able to leave the nest and sit on a branch: the two halves of the bill are only just beginning to cross.",
+   "key_sha256": "350c6cbf1a4477f969c394f9f2d5543b2e3de2ec12f8750eacd1a5e02f03c5dd",
+   "note": "Gould 1873: \"When they are able to leave the nest and sit upon a branch, the mandibles are just beginning to cross\". \"Two halves of the bill\" is a plain rendering of \"mandibles\".",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the British Islands, an 1873 book says, the bird had never been known to breed.",
+   "key_sha256": "1848befa7d379a95cf49d1c89490233ae26b52ab926dece9d35cb2182f4f1b76",
+   "note": "Gould 1873: \"In the British Islands the Parrot Crossbill has never been known to breed\".",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding it forms flocks, and other crossbills are often among them.",
+   "key_sha256": "8c6aa954f53759b68e3dbba58ca54e59498eed19a09e26a1a1a63f0ca670fd10",
+   "note": "\"will form flocks […]\"; the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly a bird that stays where it is all year. If its food runs out, though, it will travel south and west.",
+   "key_sha256": "e7c872dfd30995c02ec3bd91e9b0909bfadbb5012da41e177d43e3c8a4f59f19",
+   "note": "\"mainly resident, but […]\"; the line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The best sign of this bird is probably its call: a “choop” or “tyuup” that is deeper and harder.",
+   "key_sha256": "77a90308a67f534453ad18f70144f7d05d25d4b0d6dfcf05505bc738901d8748",
+   "note": "\"The deeper, harder […]\"; the line keeps \"probably\" and the comparative words.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Each land is filled whole: Scotland for a sentence of Wikipedia’s, the others for the book’s words. Holland, Belgium, France and the Kemi River, which the book also names, are not drawn.",
+   "key_sha256": "87e72fb7bd47ed7b0bf33e7d832bd62f4cb09970887ed35b74aa15170f9f22e3",
+   "note": "The legend fills \"Norway (main part)\", which does not fit the line's \"each land is filled whole\". The not-drawn list does carry Holland, Belgium, France and the Kemi River, and leaving out the other names on it is no fault.",
+   "rests_on": [
+    "range9",
+    "habitat2",
+    "range10",
+    "range13",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the north and north-east of Europe: by one sentence, in north-west Europe and on into western Russia.",
+   "key_sha256": "0099391f0ea11a2e67d3508a47d999386600b30623d4016f29e92cb2cf65469a",
+   "note": "\"breeds in pine […]\" and \"pine forests of […]\" carry both parts of the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland has a small population as well.",
+   "key_sha256": "ec9fa41943af51bc94570d1430ed193fe89d3c4845b7027372d72459fb67961e",
+   "note": "\"There is also […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1873 book believed that since about 1776 it had been found only once in Ireland and twice in Scotland; of England, many instances were on record.",
+   "key_sha256": "674ffd0fea3c3645ce7c233c3151441f07c8e204a0e5c44ff429d7827db18c6f",
+   "note": "\"about 1776; since that time, I believe, it has only been found once in Ireland and twice in Scotland... many instances of its occurrence in England are on record\". The 1873 book and the hedge \"I believe\" are both kept.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book called it far from abundant, on the Continent as in England.",
+   "key_sha256": "d1f700d6ee43d6b477fb5fb5abaaa867ab1bd9e9450ffa463e0499ca16f3c7df",
+   "note": "\"On the Continent, as in England, this species is far from being abundant\" (Gould, 1873).",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the British Islands, it adds, nobody could look for the bird with the certainty of finding it.",
+   "key_sha256": "011d3c5f4c4c960135496ad113cfb470a0e5c1ad9ab50aaf2e966bb7bcf029b7",
+   "note": "\"In the British Islands... one which we cannot look for with the certainty of finding it.\"",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Buffon had stated this bill to be an error, a defect of nature and a useless deformity, an 1873 book says. Far from it, answers the book’s writer.",
+   "key_sha256": "8714f4b008c6c3567bc04c1a9a6645b3ec4b1860b368e3e5d6f6bafb093f671b",
+   "note": "\"So far from an error, a defect of nature, and a useless deformity, as stated by Buffon\" (Gould, 1873).",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "English ornithologists first came to know the bird through Pennant, an 1873 book says: two specimens had been sent to him from Shropshire about 1776.",
+   "key_sha256": "5c2229db14d835cf328af74e88a69d780232459bd0d94228629389b60d970e97",
+   "note": "\"Pennant first brought the bird under the notice of English ornithologists, two specimens having been sent to him from Shropshire about 1776\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moritz Balthasar Borkhausen, a German naturalist, formally described it in 1793 and named it Loxia pytyopsittacus.",
+   "key_sha256": "2784add653fa764f1b2ca9ae2d94e88336a9e13f81f431b7a9fe809a4fa56323",
+   "note": "\"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no recognised subspecies.",
+   "key_sha256": "dcd1857515faccceca2a625c238058fd6ab19d57539eac5097f2862f76c21445",
+   "note": "\"The species is […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Loxia comes from loxos, Ancient Greek for “crosswise”. The second word, pytyopsittacus, joins words for “pine” and for “parrot”.",
+   "key_sha256": "077462d5c3660143eb656c0846a918069c89378c39f6ccca733c0a1a638a5800",
+   "note": "The grounds say Loxia is from […] \"crosswise\" and that pytyopsittacus combines pitus \"pine\" with psittakos \"parrot\"; the line says only this.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Parrot Crossbill” and spells the scientific name Loxia pityopsittacus; Wikipedia’s article writes pytyopsittacus.",
+   "key_sha256": "f3ec0c05e9e0ee50081b473e6bd489baac0601ffbe1bff22f144dea19bce2c00",
+   "note": "Gould's 1873 book heads the account \"LOXIA PITYOPSITTACUS, Bechst. Parrot Crossbill.\" and the article writes \"Loxia pytyopsittacus\"; source kind and year match.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Wikidata has only a “litter size” of 3.5, which is no whole number and is not shown as a count. Read for it: Wikipedia, “Parrot crossbill”, the revision of 25 July 2026: no sentence or list gives a number of eggs; one caption names an egg of the bird, without a number. Wikidata, item Q645055, as it stood on 15 November 2026: a “litter size” of 3.5 and no other count of eggs. Gould, 1873, the unnumbered pages of the account: no number of eggs in the passages held.",
+   "key_sha256": "8b00aa76d6572080996839f1576f6fbeef1035e2bf3294b754cbd6b798194487",
+   "note": "No sentence, list or box of the article gives a number of eggs; \"Egg of L. pytyopsittacus, MHNT\" appears as a caption and list item without a number. Wikidata has only \"litter size: 3.5\", and Gould's held passages describe egg colour but give no count."
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Parrot crossbill”, the revision of 25 July 2026: no sentence speaks of either. Wikidata, item Q645055, as it stood on 15 November 2026: the status alone. Gould, 1873, the unnumbered pages of the account: how rare the bird was, nothing on either.",
+   "key_sha256": "598fe267a6694c5def71daf9d7e59aca76d77f58dcc4d124a140bc15be9c39a9",
+   "note": "No part of the article speaks of a threat or a trend in numbers; \"will migrate south […]\" describes movement, not a threat. Wikidata gives only the status on this, and Gould speaks of rarity (\"one of our rarest birds\")."
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It has also been taken in Holland, Belgium, and France; but in those countries, as in Britain, it must be regarded as an accidental visitor”, and the map does not draw it: the book has the bird in these three countries, as in Britain, only as an accidental visitor.",
+   "key_sha256": "c3d623348cf3daba3214afff8fde4a144d3564693ab78e3cfa11a6561ad2b7ab",
+   "note": "The book says \"in those countries, as in Britain, it must be regarded as an accidental visitor\", which the note restates.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “once in Ireland and twice in Scotland”, and the map does not draw it: the writer believes that since about 1776 the bird has only been found there once and twice.",
+   "key_sha256": "58d930c818bc21bae24061bcb78bfcc1d81ea089bc43d052a9a348f48401545a",
+   "note": "The book says \"about 1776; since that time, I believe, it has only been found once in Ireland and twice in Scotland\"; the note keeps the \"I believe\" as \"the writer believes\".",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “many instances of its occurrence in England are on record”, and the map does not draw it: another passage of the book says that in Britain the bird must be regarded as an accidental visitor, and a third that in the British Islands one cannot look for it with the certainty of finding it.",
+   "key_sha256": "eaa34bd8fd0b83d18487a48339000345c578d577c14fcd001070346fcddebc8b",
+   "note": "The note's two other passages match the book: \"as in Britain, it must be regarded as an accidental visitor\" and \"one which we cannot look for with the certainty of finding it\" in the British Islands.",
+   "rests_on": [
+    "range12",
+    "range10",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Kemi River, in Lapland, about lat. 68°”, and the map does not draw it: a river, with the region it lies in and a line of latitude; the passage as held does not say what was found there.",
+   "key_sha256": "fd944e1356284d16da67d39c4c23536d7e93baa0e2d36b2e64ebb0fcd0f44104",
+   "note": "The held passage reads only \"on the Kemi River, in Lapland, about lat. 68°\" and does not say what was found there. The separate fragment nest3, about a single nest, breaks off and is not joined to it.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “near Riddlesworth Hall, in Norfolk, several years previously. He also mentions that he had obtained another, shot at Saxham, in Suffolk”, and the map does not draw it: places of single specimens: Mr. Alfred Newton recorded one near the first and obtained another, shot at the second.",
+   "key_sha256": "409a5f9dfbb580b168c5a82dc46c686d977038b785642f811dce5758fba7af70",
+   "note": "The book says Newton recorded \"a specimen of this bird near Riddlesworth Hall, in Norfolk\" and \"obtained another, shot at Saxham, in Suffolk\"; the note says the same.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873: Germany, Russia in Europe, Sweden and Norway (its main part) as the countries where it says the bird is most frequently found, and Russia in Asia for its words “Russia, and Siberia”. Scotland is filled for a sentence of Wikipedia’s on a small population there, though the book’s writer believed the bird had been found there only twice since about 1776. Holland, Belgium and France are not filled: in those countries, as in Britain, the book says the bird must be regarded as an accidental visitor. So England is not filled, though the book has many instances there on record; nor is Ireland, where its writer believed the bird had been found only once. Shropshire, Norfolk and Suffolk, where the book tells of specimens, and the Kemi River in Lapland, which it also names, are not drawn. Europe’s north and north-east, named in the first line below, are not filled as a whole.",
+   "key_sha256": "5c867ef407f36e0d4efb2515fda00fcdfeffd0d82c593713ae2e0ce4584230ca",
+   "note": "Each claim has its ground: \"most frequently found are Germany, Russia, Sweden, and Norway\"; forests \"now only to be found in Norway, Sweden, Russia, and Siberia\"; Wikipedia's \"small population in Scotland\"; \"accidental visitor\" for Holland, Belgium, France and Britain; and \"once in Ireland and twice in Scotland\". The unfilled places match the map's \"not drawn\" list.",
+   "rests_on": [
+    "range9",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range10",
+    "range12",
+    "range12",
+    "range10",
+    "range11",
+    "range13",
+    "range8",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range12"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Germany, Russia, Sweden, and Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6f97549deeb9ab4664dc165283e2b939276ba4c0a613d2bb7727dd3059d15f70",
+   "note": "The book says the bird is 'most frequently found' in Germany, and Germany is named outright, which carries 'Lives'.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Germany, Russia, Sweden, and Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3b7262008c7c79bbfd8887e213831d89932840966bca4861eb504ccaa826e1ce",
+   "note": "The book says the bird is 'most frequently found' in Russia. Russia in Europe is part of the land so named, and meaning only part of it is no fault under the rule.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Germany, Russia, Sweden, and Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c7cba8cd1e218f2f401bb7f195a6f063f380870d4cd7f6d56468ad0821b3c1c2",
+   "note": "Sweden is named among the countries where the bird is 'most frequently found', which carries 'Lives'.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Germany, Russia, Sweden, and Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "68bce7bd467a7050421c80ed45a687cbc38e079a950365d5b8a6142c1ba20c45",
+   "note": "Norway is named among the countries where the bird is 'most frequently found', which carries 'Lives' for the main part of Norway.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Russia, and Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3568afc052f010b1b019754785765df57c8a8eded510c4f487fe58a4b07c661b",
+   "note": "The book places the forests 'it inhabits' in 'Russia, and Siberia'. Siberia is an older name for part of Asian Russia, and meaning only part of the area is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Scotland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6f46088994eda9c260a539bb8769dbb97b307efbef7b9c0b998ad73c783b6a6b",
+   "note": "'There is also […]' names Scotland as a place where the bird lives, with no hedge and no stray.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan, as Wikidata has it",
+   "key_sha256": "16cbcb85152dc5e800bb322dcd36fc39e68bbaa37a83b5f757451fc6f7052338",
+   "note": "Wikidata's 'wingspan: 32 centimetre' stands under the row, so the label claims no more than that.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crossbill with the thicker bill",
+   "key_sha256": "c725e80339f87e87207a100ec626c84d03bf811f39a0182fc2c5641d3675fd32",
+   "note": "'The bill is […] mandibles carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wd:P2050",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult weight, on Wikidata",
+   "key_sha256": "b8259eaed46f54147e7bcc6315717fc09b257dfb3f3d04d82d33c2cccbce11f4",
+   "note": "Wikidata gives 'mass: 54 gram' with the role 'adult weight', which matches the label.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3b29822215a32eb534e61d5176357f19c4527eddad72baa6db5023025c6d3423",
+   "note": "What stands under the title is weights, colours, head and bill size and how hard the bird is to tell apart, all matters of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs",
+   "key_sha256": "edcfac34f775e8089e050f57224ec99bb0f3e47e4d3ec2d0a541be9cc0eac02b",
+   "note": "Wikidata gives 'egg incubation period: 15 day', so 'Days on the eggs' names the figure correctly.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "2fdd375ce36d6eb323ed3b8008b083fc18793f9d2c019cc6dd61d3d2bc87b035",
+   "note": "The 15 days comes from Wikidata's statement 'egg incubation period: 15 day', which cites the British Trust for Ornithology.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth, on Wikidata",
+   "key_sha256": "7e989418f3b5dacd8c2b97d4a889240c7f0276e3d9fdf7b44630bebdc685d8a7",
+   "note": "Wikidata gives 'mass: 3.26 gram' with the role 'birth weight', which matches 'Weight at birth, on Wikidata'.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a4ec64923a81070dacc8ba694124af870e56790f61b88e992bb124b74bfb728a",
+   "note": "Under the title stand flocking outside the breeding season and resident or migrating habits (behaviour), and the 'choop or tyuup call' (voice). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Loxia pytyopsittacus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Germany, Sweden, Russia in Europe and in Asia, and the main part of Norway are filled for the book’s words, Scotland for a sentence of Wikipedia’s. Holland, Belgium, France and the Kemi River, which the book also names, are not drawn.",
+   "key_sha256": "2d385faec0138c036ac1ba6192ee394d33173c93e9dca0b09b3fe87dc40be636",
+   "note": "The legend fills Germany, Russia (in Europe), Sweden and Norway (main part) for the book's words, Russia (in Asia) for “Russia, and Siberia”, and Scotland for Wikipedia's “small population in Scotland”. Holland, Belgium, France and “the Kemi River, in Lapland” stand in the book's words and in the list “Named in the book, not drawn”; the line leaves out other undrawn places (Ireland, England), which is not a fault.",
+   "rests_on": [
+    "range9",
+    "habitat2",
+    "range10",
+    "range13",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

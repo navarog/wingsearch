@@ -1,0 +1,68 @@
+{
+ "bird": "Podilymbus podiceps",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "almost every part of the United States",
+   "fact": "map1"
+  },
+  {
+   "area": "CA-NB",
+   "kind": "lives",
+   "words": "found in New Brunswick and Nova Scotia",
+   "fact": "map2"
+  },
+  {
+   "area": "CA-NS",
+   "kind": "lives",
+   "words": "found in New Brunswick and Nova Scotia",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "south-central Canada",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "breeds",
+   "words": "Central America, the Caribbean",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "breeds",
+   "words": "Central America, the Caribbean",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "breeds",
+   "words": "temperate South America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "I did not meet with it in Labrador or Newfoundland",
+   "why": "the book does not say that the bird is found there, only that its writer did not meet with it, which is not to say that it is missing; nothing is filled for these words",
+   "fact": "nd1"
+  },
+  {
+   "words": "in the east and north-west in spring and summer",
+   "why": "two directions with their seasons, not the name of a land",
+   "fact": "nd2"
+  },
+  {
+   "words": "near the banks of the Wabash river, above Vincennes",
+   "why": "a river and a town, near which the writer found one nest; the map marks no river and no town",
+   "fact": "nd3"
+  }
+ ]
+}

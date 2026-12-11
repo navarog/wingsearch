@@ -1,0 +1,763 @@
+{
+ "bird": "Urocissa caerulea",
+ "slug": "taiwan-blue-magpie",
+ "name": "Taiwan Blue-Magpie",
+ "sources": {
+  "wikipedia": "Taiwan_blue_magpie",
+  "wikidata": "Q94533"
+ },
+ "why": [
+  "Both sources are at their best on the colour and the tail: the article calls most of the plumage blue and measures a tail that is half of the bird or more, and the book of 1850–83 sets the bird apart from its whole group by its blue. So the lead is the blue and the long tail, with the bird, its tail and its wings on one ruler. The packet names no figure of the book, so the page has no picture.",
+  "The book’s account in hand is three short passages (the island, the blue, the plate) and its heading: they stand in the lead, under Size and look, on the map and under Its names. The rest is the article’s: the hidden leftovers, the helpers at the nest, the vote of 2007. The map is the book’s, Taiwan for “the Island of Formosa”; the article names the same one land."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Intense blue, and a long tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is black on the breast, the neck and the head, and mostly blue everywhere else.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "It also goes by the name long-tailed mountain lady.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "63–68",
+         "unit": "cm",
+         "as": "63–68 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its tail",
+        "stat": {
+         "id": "tail",
+         "fig": "34–42",
+         "unit": "cm",
+         "as": "around 34–42 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        },
+        "other": true
+       },
+       {
+        "label": "Its wings",
+        "stat": {
+         "id": "wing",
+         "fig": "20",
+         "unit": "cm",
+         "as": "20 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "By these figures the tail makes up about half of the bird’s length, or more."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1850–83 calls it the Formosan Blue Pie. It says the bird differs from all the others of its group, its genus, by its “remarkably intense blue colouring”.",
+      "on": [
+       "H:s",
+       "size2",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The book calls it a “new and beautiful species”.",
+      "on": [
+       "size2",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its longest tail feathers are the two in the middle; the others have black bands. Tail feathers and wings end in white tips.",
+      "on": [
+       "wp:Description/p2/s8",
+       "wp:Description/p2/s9",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy",
+        "stat": {
+         "id": "w",
+         "fig": "254–260",
+         "unit": "g",
+         "as": "254–260 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "How heavy, a grown bird",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s range. The second, Wikidata’s weight of a grown bird, is lighter than that range."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its bill is red and so are its feet; its eyes are yellow. Male and female have much the same feathers.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A chick is greyish. Its tail is short and its eyes are greyish-blue.",
+      "on": [
+       "wp:Description/p2/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The 1850–83 book calls it nearly as big as another bird of its genus, U. magnirostris, and says its plate shows the bird “nearly of the size of life”.",
+      "on": [
+       "size2",
+       "size3",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is forest of broad-leaved trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it lives",
+       "stat": {
+        "id": "elev",
+        "fig": "300–1,200",
+        "unit": "m",
+        "as": "300–1,200 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It has little fear of people. It can be found close to houses in the mountains, or to newly farmed land.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "snakes"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a cherry for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats animals and plants alike, and scavenges too. Small insects are on its list, and so is carrion: the flesh of dead animals.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Other birds’ eggs and chicks are taken as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Food that people throw away is eaten too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Leftovers are sometimes stored on the ground under a cover of leaves, to be fetched later. Sometimes it stores food among leaves or branches.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4",
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–8",
+        "unit": "eggs",
+        "as": "Usually there are 3–8 eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Chicks in a nest",
+       "stat": {
+        "id": "chicks",
+        "fig": "3–7",
+        "unit": "young",
+        "as": "3–7 chicks",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days until the eggs hatch",
+        "stat": {
+         "id": "incub",
+         "fig": "17–19",
+         "unit": "days",
+         "as": "17–19 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Days a chick stays in the nest",
+        "stat": {
+         "id": "fledge",
+         "fig": "21–24",
+         "unit": "days",
+         "as": "21–24 days",
+         "on": [
+          "wp:Breeding/p1/s10"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each egg is light green and marked with brown. The female sits on the eggs, and the male helps with building the nest and with feeding.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The months for breeding are March to July. Each bird keeps to one mate.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bowl of twigs, built on a high branch of a tree.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A few days after they leave the nest, the chicks can start to fly short distances. Some pairs then breed a second time.",
+      "on": [
+       "wp:Breeding/p1/s10",
+       "wp:Breeding/p1/s11"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It likes company. A group usually numbers three to twelve.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A group often flies in a line, each bird behind the next. That is sometimes called a long-tailed formation.",
+      "on": [
+       "wp:Behavior/p1/s4",
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behavior/p2/s1",
+      "from": "a high-pitched cackling chatter",
+      "to": "kyak-kyak-kyak-kyak"
+     },
+     "lead_in": "Its harsh call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It guards its nest hard: an intruder is attacked until it goes away. People have been attacked too.",
+      "on": [
+       "wp:Breeding/p1/s14",
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "At the nest it has helpers, mostly young birds from earlier breeding seasons. They help with feeding the chicks and with guarding the nest.",
+      "on": [
+       "wp:Breeding/p1/s12",
+       "wp:Breeding/p1/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "TWN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the Island of Formosa",
+       "to": "the Island of Formosa"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The book names one land for this bird, “the Island of Formosa”, drawn here as Taiwan. The other lands in that sentence are the homes of five other birds of the same group, and are not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1850–83: it draws the book’s “Island of Formosa” as Taiwan, the one land that the line below names. That line names no land that the map leaves out.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives on the island of Taiwan and nowhere else.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wd:P183:3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Because it lives nowhere else, it has been listed among other wildlife that deserves conserving, and Taiwan’s Wildlife Conservation Act protects it.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are suspected to be holding steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A car may hit it, or people may catch it. Predators kill it too, such as Gurney’s eagle, the spot-bellied eagle owl, the white-bellied sea eagle and the crested goshawk.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Catching it is against the law. It still happens at times, but less often than before, it seems.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Red-billed blue magpies, brought in by people, live in small numbers at Wuling Farm in Taichung. In 2007 three chicks of mixed blood were found in Taichung, in one nest, with parents of both kinds looking after them.",
+      "on": [
+       "wp:Status/p2/s1",
+       "wp:Status/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "That caused some worry among people who protect nature. Taiwan’s Endemic Species Research Institute has been catching red-billed magpies and moving their nests, to keep their numbers down.",
+      "on": [
+       "wp:Status/p2/s3",
+       "wp:Status/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The Bunun, the Thao and the Tsou, three peoples of Taiwan, hold this bird sacred. In their stories of a great flood it gave its own life, and helped to bring the last tinder for a fire from the top of Yu Shan to the people who had fled up the mountains.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1",
+       "wp:Relationship_with_humans/p1/s3",
+       "wp:Relationship_with_humans/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In some tellings the sacred bird of the story is a black bulbul instead.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 2007 a birding association held a vote to choose a national bird for Taiwan. More than a million votes came in from 53 countries, and this magpie beat the Mikado pheasant.",
+      "on": [
+       "wp:Relationship_with_humans/p3/s1",
+       "wp:Relationship_with_humans/p3/s2",
+       "wp:Relationship_with_humans/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Yet the result was not accepted in any formal way.",
+      "on": [
+       "wp:Relationship_with_humans/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 2017 the airline China Airlines showed an Airbus A350 painted in a Taiwan blue magpie design. Of all the A350s that Airbus had built, this plane was number 100.",
+      "on": [
+       "wp:Relationship_with_humans/p4/s1",
+       "wp:Relationship_with_humans/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are Taiwan magpie and Formosan blue magpie.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its Hokkien name was put into English by Robert Swinhoe as Long-tailed Mountain-Nymph.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Robert Swinhoe collected the bird and John Gould described it.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The 1850–83 book that this page quotes is John Gould’s own, The Birds of Asia. Its heading gives the name as Urocissa cærulea, Gould.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year, and names “vulnerable” only as the class the bird does not reach"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "a listing under Taiwan’s own wildlife law, not the Red List’s, and no year; shown in the status tile (status-wp)"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Seen from below, the wing is light grey on its flight feathers and dark grey on the small feathers that cover their bases; the feathers over the base of the tail end in black.",
+   "on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ],
+   "why": "details of the open wing and the rump that need two terms explained; the lead already has the look"
+  },
+  {
+   "say": "It has other calls too, written gar-suee, kwee-eep and ga-kang.",
+   "on": [
+    "wp:Behavior/p2/s2"
+   ],
+   "why": "the block has the main call; Wikipedia’s own words are few on this page (48 at most) and the part has its tiles"
+  },
+  {
+   "say": "With two other blue magpies, the red-billed and the yellow-billed, it forms what the article calls a superspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "the term needs a gloss that no source in hand gives"
+  },
+  {
+   "say": "The sacred bird has a name of its own in Tsou, in Thao and in Bunun.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s2"
+   ],
+   "why": "four names in three languages, one of them of one group of the Bunun only; left out for length, the three peoples are named in the first fun fact"
+  },
+  {
+   "say": "A jet for training pilots, the XAT-5 Blue Magpie, is named after this bird.",
+   "on": [
+    "wp:Relationship_with_humans/p5/s1"
+   ],
+   "why": "a fourth fun fact; the painted airliner is the better of the two for a child"
+  },
+  {
+   "say": "Wikidata has a litter size of 5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies: it may not be shown; Wikipedia’s clutch stands as the figure"
+  },
+  {
+   "say": "The game card gives a wingspan of 98 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card only the nest is shown on a page; no source in hand gives a wingspan"
+  },
+  {
+   "say": "The book names five other birds of the genus with their homes: Nepaul, China, Siam, Sikim and Kulu.",
+   "on": [
+    "range1"
+   ],
+   "why": "about other birds; the line under the map’s legend says that these lands are not this bird’s and are not drawn"
+  },
+  {
+   "say": "The worry about the mixed chicks came from what had happened to another bird of Taiwan, the Taiwan hwamei, after a relative of it arrived.",
+   "on": [
+    "wp:Status/p2/s3"
+   ],
+   "why": "half of the sentence is about another bird; the page keeps to the worry itself"
+  },
+  {
+   "say": "It has no subspecies. Some put it in another genus, Cissa.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "two facts for a naturalist, of little worth to a child of ten; the part has its names"
+  },
+  {
+   "say": "The 1850–83 book calls its island Formosa. Wikipedia’s article gives Formosan blue magpie as another name for the bird.",
+   "on": [
+    "range1",
+    "wp:lead/p1/s1"
+   ],
+   "why": "said twice already: the legend and the line under it set the book’s Formosa beside Taiwan, and Its names has the other name"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Taiwan blue magpie”, the revision of 11 October 2026: no sentence gives one, and no list, caption or box; it gives the length of the wings (20 cm), not their spread. Wikidata, item Q94533, as it stood on 13 November 2026: no wingspan. Gould, 1850–83, vol. 5, the unnumbered page of the account: none in the passages in hand."
+  }
+ ],
+ "doubts": [
+  "The weight: Wikipedia’s article gives 254–260 g; Wikidata gives 235 g, marked as the weight of a grown bird, with a work on the body mass and body length of Taiwan’s resident birds as its source. The two do not agree and cannot be ranked here: both stand on one ruler, and the note under it says that the second is lighter than the first.",
+  "Wikidata’s “endemic to”: the item has three statements, each with a reference of its own: the People’s Republic of China, Taiwan, and Taiwan Island. A page says where the bird lives, not whose land that is, and its map draws no border. The Range line cites the third statement alone (the island), which says what the book (“the Island of Formosa”) and the article say. The first is not shown, and no land is filled for it: a map is filled only from the book’s words and from sentences of the article, and neither names any land but the island. A reader may rule otherwise.",
+  "The listing under Taiwan’s Wildlife Conservation Act (wp:Status/p1/s3): the rule sends a listing by a country’s own body that stands today to the second line of the status tile, and a listing of a state, a province or an island group to an ordinary line. It stands in the second line here: it states another status than Wikidata’s, it stands today, it covers the bird’s whole range, and the map’s set has Taiwan at the level it calls country. The line names the Act as the article does and says nothing of what Taiwan is. A reader may move it to an ordinary line.",
+  "“Formosa”: the book’s name for the island. The map fills Taiwan for it by the rule of names (an older name of the same land). No source in hand says in so many words that Formosa is Taiwan: the page says that the map draws it as Taiwan, and sets the article’s other name for the bird, Formosan blue magpie, beside the book’s word.",
+  "The book’s sentence on the range names five other lands (Nepaul, China, Siam, Sikim, Kulu), each as the home of another species of the genus. None is a place of this bird: none is filled, and none is listed as a place the book names and the map does not draw; the line under the legend says so in general words.",
+  "S1: no fill from a sentence. The article names one land, Taiwan, and the book’s fill already shows it with the same kind.",
+  "S3: two sentences speak of a status. wp:Status/p1/s1 states the same Red List status as Wikidata’s and no year (status_read). wp:Status/p1/s3 states a listing under Taiwan’s own law; the generator’s words do not find it, the writer did (the status tile’s second line).",
+  "The book’s year: the build’s list of works dates Gould’s Birds of Asia 1850–83 (seven volumes, in parts); the page says “a book of 1850–83”. The account stands on an unnumbered page of vol. 5.",
+  "The clutch and the brood: the article gives usually 3–8 eggs and 3–7 chicks to a nest; both are shown as it gives them. Wikidata’s litter size of 5 rests on a link-only work and is not shown.",
+  "The note under the first ruler (“half of the bird’s whole length, or more”) is reckoned from the two figures beside it: the shortest tail, 34 cm, is half of the longest bird, 68 cm. No source says it in words.",
+  "The names: the article’s opening gives “long-tailed mountain lady”, its second section Swinhoe’s “Long-tailed Mountain-Nymph” for the Hokkien name; both are on the page, each from its sentence. The names in another script that stand in the article are not shown.",
+  "The introduced red-billed blue magpies and the mixed chicks of 2007 are told under Conservation, as the article tells them under its heading on the status. The places the sentences name (Wuling Farm, Taichung) lie on Taiwan, which the map fills.",
+  "The first fun fact tells a story as a story (“in old flood stories”); the article calls the peoples by an older word, and the page says “peoples of Taiwan”."
+ ]
+}

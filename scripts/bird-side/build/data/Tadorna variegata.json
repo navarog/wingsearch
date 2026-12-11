@@ -1,0 +1,1178 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tadorna variegata",
+ "common": "Paradise Shelduck",
+ "card": {
+  "id": 535,
+  "common": "Paradise Shelduck",
+  "set": "promoNZ",
+  "points": 0.0,
+  "wingspan_cm": 100,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The distinctively dimorphic sexes of this species also make noticeably different alarm calls.",
+  "power": "If there is an egg on an adjacent bird, draw 1 [card]. If not, lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-2",
+   "leaf": 322,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     322,
+     2
+    ],
+    [
+     322,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 322,
+     "page": "unnumbered page",
+     "text_layer": "CASAECA VAEIEGATA. (NEW-ZEALAND SHELDRAKE.)",
+     "text": "CASARCA VARIEGATA. (NEW-ZEALAND SHELDRAKE.)",
+     "differences": [
+      {
+       "text_layer": "CASAECA VAEIEGATA.",
+       "scan": "CASARCA VARIEGATA."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Casarca variegata”, “New-Zealand Sheldrake”: the card’s bird under its older genus; the line of names has “Paradise Duck” of the colonists",
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n321/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 322,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     322,
+     24
+    ],
+    [
+     322,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 322,
+     "page": "unnumbered page",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 322,
+     "page": "unnumbered page",
+     "text_layer": "Total length 24 inches; extent of wings 47 j wing, from flexure, 14‘5; tail 6; bill, along the ridge 1'75, along the edge of lower mandible 2; tarsus 2’75; middle toe and claw 2'75 j. hind toe and claw ‘6.",
+     "text": "Total length 24 inches; extent of wings 47; wing, from flexure, 14·5; tail 6; bill, along the ridge 1·75, along the edge of lower mandible 2; tarsus 2·75; middle toe and claw 2·75; hind toe and claw ·6.",
+     "differences": [
+      {
+       "text_layer": "wings 47 j wing",
+       "scan": "wings 47; wing"
+      },
+      {
+       "text_layer": "flexure, 14‘5",
+       "scan": "flexure, 14·5"
+      },
+      {
+       "text_layer": "ridge 1'75",
+       "scan": "ridge 1·75"
+      },
+      {
+       "text_layer": "tarsus 2’75",
+       "scan": "tarsus 2·75"
+      },
+      {
+       "text_layer": "claw 2'75 j.",
+       "scan": "claw 2·75;"
+      },
+      {
+       "text_layer": "claw ‘6",
+       "scan": "claw ·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n321/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n321/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1888-2",
+   "leaf": 322,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     322,
+     24
+    ],
+    [
+     322,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 322,
+     "page": "unnumbered page",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 322,
+     "page": "unnumbered page",
+     "text_layer": "Total length 24 inches",
+     "text": "Total length 24 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n321/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n321/mode/1up"
+   ],
+   "label": "Total length, adult male",
+   "value": "24",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 325,
+   "page": "265",
+   "lines": [
+    [
+     325,
+     14
+    ],
+    [
+     325,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 325,
+     "page": "265",
+     "text_layer": "Trogress towards maturity.",
+     "text": "Progress towards maturity.",
+     "differences": [
+      {
+       "text_layer": "Trogress",
+       "scan": "Progress"
+      }
+     ]
+    },
+    {
+     "leaf": 325,
+     "page": "265",
+     "text_layer": "Examples exhibit much individual variety in their progress towards maturity; tins is especially the case with the female, the first indication of change being the appearance of irregular white feathers on the head and neck, which rapidly increase in number till the plumage of those parts becomes entirely white; and in a more advanced state the underparts are varied with scattered feathers of rufous m such a manner as to impart a very lively effect.",
+     "text": "Examples exhibit much individual variety in their progress towards maturity; this is especially the case with the female, the first indication of change being the appearance of irregular white feathers on the head and neck, which rapidly increase in number till the plumage of those parts becomes entirely white; and in a more advanced state the underparts are varied with scattered feathers of rufous in such a manner as to impart a very lively effect.",
+     "differences": [
+      {
+       "text_layer": "maturity; tins is",
+       "scan": "maturity; this is"
+      },
+      {
+       "text_layer": "rufous m such",
+       "scan": "rufous in such"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 325,
+   "page": "265",
+   "lines": [
+    [
+     325,
+     28
+    ],
+    [
+     325,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 325,
+     "page": "265",
+     "text_layer": "Of the eight species of this tribe inhabiting New Zealand the “ Paradise Duck ’ of the colonists is undoubtedly the finest.",
+     "text": "Of the eight species of this tribe inhabiting New Zealand the “Paradise Duck” of the colonists is undoubtedly the finest.",
+     "differences": [
+      {
+       "text_layer": "“ Paradise Duck ’",
+       "scan": "“Paradise Duck”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 325,
+   "page": "265",
+   "lines": [
+    [
+     325,
+     29
+    ],
+    [
+     325,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 325,
+     "page": "265",
+     "text_layer": "It is spread all over the South Island, being extremely abundant in some localities: but in the North Island, although abundant in the Wairarapa and in the Ruataniwha plains, its range does not extend beyond lat. 39° S., or, in other words, it ceases to be met with aftei passing the Petane district, on the east coast*.",
+     "text": "It is spread all over the South Island, being extremely abundant in some localities; but in the North Island, although abundant in the Wairarapa and in the Ruataniwha plains, its range does not extend beyond lat. 39° S., or, in other words, it ceases to be met with after passing the Petane district, on the east coast *.",
+     "differences": [
+      {
+       "text_layer": "localities: but",
+       "scan": "localities; but"
+      },
+      {
+       "text_layer": "aftei",
+       "scan": "after"
+      },
+      {
+       "text_layer": "coast*.",
+       "scan": "coast *."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 325,
+   "page": "265",
+   "lines": [
+    [
+     325,
+     36
+    ],
+    [
+     325,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 325,
+     "page": "265",
+     "text_layer": "At certain seasons of the year it associates in large flocks, which migrate from one part of the country to another, resorting at one time to the river-mouths and salt-marshes near the sea-coast, and at another retiring to the grassy plains and lagoons of the interior.",
+     "text": "At certain seasons of the year it associates in large flocks, which migrate from one part of the country to another, resorting at one time to the river-mouths and salt-marshes near the sea-coast, and at another retiring to the grassy plains and lagoons of the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 326,
+   "page": "266",
+   "lines": [
+    [
+     326,
+     5
+    ],
+    [
+     326,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "266",
+     "text_layer": "One bird appears to keep watch while its mate is feeding; and on the slightest alarm it sounds its note of warning, to which the other responds; and both then observe the strictest vigilance, taking wing on the first approach of danger.",
+     "text": "One bird appears to keep watch while its mate is feeding; and on the slightest alarm it sounds its note of warning, to which the other responds; and both then observe the strictest vigilance, taking wing on the first approach of danger.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n325/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n325/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 326,
+   "page": "266",
+   "lines": [
+    [
+     326,
+     7
+    ],
+    [
+     326,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "266",
+     "text_layer": "The call-notes of the two sexes differ remarkably: the drake, with his head bent downwards, utters a prolonged guttural note, Uh-o-o-o, tuho-o-o-, and the duck, elevating her head, responds to her mate with a shrill call, like the high note of a clarionet.",
+     "text": "The call-notes of the two sexes differ remarkably: the drake, with his head bent downwards, utters a prolonged guttural note, tuk-o-o-o, tuk-o-o-o; and the duck, elevating her head, responds to her mate with a shrill call, like the high note of a clarionet.",
+     "differences": [
+      {
+       "text_layer": "Uh-o-o-o, tuho-o-o-, and",
+       "scan": "tuk-o-o-o, tuk-o-o-o; and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n325/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n325/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 326,
+   "page": "266",
+   "lines": [
+    [
+     326,
+     11
+    ],
+    [
+     326,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "266",
+     "text_layer": "Its habits resemble, in many respects, those of the Common Sheldrake of Europe {Casarca rutila): and, like that species, it subsists to a great extent on tender grasses and other succulent herbage.",
+     "text": "Its habits resemble, in many respects, those of the Common Sheldrake of Europe (Casarca rutila); and, like that species, it subsists to a great extent on tender grasses and other succulent herbage.",
+     "differences": [
+      {
+       "text_layer": "{Casarca rutila):",
+       "scan": "(Casarca rutila);"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n325/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n325/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 326,
+   "page": "266",
+   "lines": [
+    [
+     326,
+     30
+    ],
+    [
+     326,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "266",
+     "text_layer": "The ingenuity with which the old birds decoy intruders away from the nest or young is very remarkable; and I have myself been so completely deceived by a Paradise Duck feigning a disabled wing, that I have followed it for a hundred yards or more, endeavouring to overtake it, before discovering the ruse it had so successfully practised.",
+     "text": "The ingenuity with which the old birds decoy intruders away from the nest or young is very remarkable; and I have myself been so completely deceived by a Paradise Duck feigning a disabled wing, that I have followed it for a hundred yards or more, endeavouring to overtake it, before discovering the ruse it had so successfully practised.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n325/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n325/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 327,
+   "page": "267",
+   "lines": [
+    [
+     327,
+     20
+    ],
+    [
+     327,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "267",
+     "text_layer": "In selecting a breeding-place it displays some fastidiousness: generally speaking, the nest, rudely formed of dry grass, and deeply lined with feathers and down, is placed among the reeds and tussocks near the water’s edge; sometimes, however, it is situated on rising ground at a distance from its ordinary haunts; and in one instance, in the Upper Manawatu, I found a pair breeding in a small cavern in the face of a sandstone cliff overhanging the river *.",
+     "text": "In selecting a breeding-place it displays some fastidiousness: generally speaking, the nest, rudely formed of dry grass, and deeply lined with feathers and down, is placed among the reeds and tussocks near the water’s edge; sometimes, however, it is situated on rising ground at a distance from its ordinary haunts; and in one instance, in the Upper Manawatu, I found a pair breeding in a small cavern in the face of a sandstone cliff overhanging the river *.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 327,
+   "page": "267",
+   "lines": [
+    [
+     327,
+     24
+    ],
+    [
+     327,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "267",
+     "text_layer": "The eggs vary in number from five to nine; and occasionally there are more, Mr. J. D. Enys having met with a nest containing eleven; and subsequently, in the Upper Waimakariri with a brood of thirteen young birds.",
+     "text": "The eggs vary in number from five to nine; and occasionally there are more, Mr. J. D. Enys having met with a nest containing eleven; and subsequently, in the Upper Waimakariri with a brood of thirteen young birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 327,
+   "page": "267",
+   "lines": [
+    [
+     327,
+     27
+    ],
+    [
+     327,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "267",
+     "text_layer": "The eggs are of a regular ovoid form, measuring 2‘6 inches in length by 1‘9 in breadth, perfectly smooth on the surface, and of a yellowish cream-colour.",
+     "text": "The eggs are of a regular ovoid form, measuring 2·6 inches in length by 1·9 in breadth, perfectly smooth on the surface, and of a yellowish cream-colour.",
+     "differences": [
+      {
+       "text_layer": "2‘6",
+       "scan": "2·6"
+      },
+      {
+       "text_layer": "1‘9",
+       "scan": "1·9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "native1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 322,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     322,
+     11
+    ],
+    [
+     322,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 322,
+     "page": "unnumbered page",
+     "text_layer": "Putangitangi; Putakitaki in the South Island; “ Paradise Duck ” of the colonists.",
+     "text": "Putangitangi; Putakitaki in the South Island; “Paradise Duck” of the colonists.",
+     "differences": [
+      {
+       "text_layer": "“ Paradise Duck ”",
+       "scan": "“Paradise Duck”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n321/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n321/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 327,
+   "page": "267",
+   "lines": [
+    [
+     327,
+     34
+    ],
+    [
+     327,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "267",
+     "text_layer": "One of the five died in the first downy plumage; and when about three months old the other four moulted into the first feather-dress, in which stage they were all alike, having the head and neck black. In the autumnal moult three of them threw off the black hood and assumed the characteristic white head of the female.",
+     "text": "One of the five died in the first downy plumage; and when about three months old the other four moulted into the first feather-dress, in which stage they were all alike, having the head and neck black. In the autumnal moult three of them threw off the black hood and assumed the characteristic white head of the female.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range3",
+     "range4",
+     "habitat1",
+     "habitat3",
+     "food2",
+     "voice1",
+     "habitat6",
+     "nest1",
+     "nest7",
+     "nest8",
+     "size3",
+     "native1",
+     "young1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 322,
+   "parts": [
+    "Hist. hi. pt. 2, p. 441 (1785)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 322,
+   "parts": [
+    "Nat. i. p. 505 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 322,
+   "parts": [
+    "Anser variegata, Ellman, Zool. 1861, p. 7471."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 322,
+   "parts": [
+    [
+     "Putangitangi; Putakitaki in",
+     "mari coloratis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 325,
+   "parts": [
+    [
+     "In the young",
+     "adult male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 325,
+   "parts": [
+    [
+     "Covered with soft",
+     "pale brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 325,
+   "parts": [
+    [
+     "A flock of five,",
+     "of Auckland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 325,
+   "parts": [
+    [
+     "Another flock of",
+     "October 1873."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 325,
+   "parts": [
+    [
+     "These are the",
+     "ordinary range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 325,
+   "parts": [
+    [
+     "In winter a partial",
+     "vwe versa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 325,
+   "parts": [
+    [
+     "At other times",
+     "very scarce."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 325,
+   "parts": [
+    [
+     "A few are always",
+     "Paradise Ducks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 326,
+   "parts": [
+    [
+     "on the shore,",
+     "the country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 326,
+   "parts": [
+    [
+     "In districts where",
+     "by stratagem."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 326,
+   "parts": [
+    [
+     "Even when thus",
+     "into England."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 326,
+   "parts": [
+    [
+     "It is to he seen,",
+     "Kegent’s Park."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 326,
+   "parts": [
+    [
+     "I have kept them",
+     "very tractable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 326,
+   "parts": [
+    [
+     "When stationed years",
+     "perfectly tame."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 326,
+   "parts": [
+    [
+     "I ultimately presented",
+     "to breed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 326,
+   "parts": [
+    [
+     "Mr. Travers refers",
+     "the season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 326,
+   "parts": [
+    [
+     "I have, in fact,",
+     "parent birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 326,
+   "parts": [
+    [
+     "The single broods",
+     "being ten."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 326,
+   "parts": [
+    [
+     "Both parents are",
+     "the two."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 326,
+   "parts": [
+    [
+     "He is larger",
+     "the eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 326,
+   "parts": [
+    [
+     "Z. S. 1866, p.",
+     "t Trans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 326,
+   "parts": [
+    "Inst. 1871, vol. iv. p. 207."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 327,
+   "parts": [
+    [
+     "It is excessively",
+     "panting dog."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 327,
+   "parts": [
+    [
+     "On my reaching",
+     "close by.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 327,
+   "parts": [
+    "The largest brood I have met with myself numbered eight."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 327,
+   "parts": [
+    [
+     "Others in my",
+     "white tint."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 327,
+   "parts": [
+    [
+     "Five eggs were",
+     "15th May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 327,
+   "parts": [
+    [
+     "I have hoard",
+     "in trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 327,
+   "parts": [
+    [
+     "One was rather",
+     "from Mt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "range3",
+  "range4",
+  "habitat1",
+  "habitat3",
+  "food2",
+  "voice1",
+  "habitat6",
+  "nest1",
+  "nest7",
+  "nest8",
+  "size3",
+  "native1",
+  "young1"
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Bucanetes githagineus",
+ "common": "Trumpeter Finch",
+ "card": {
+  "id": 437,
+  "common": "Trumpeter Finch",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 24,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This bird's call is said to sound like a toy trumpet.",
+  "power": "Play 1 additional bird in your [grassland]. You may ignore 1 [seed] or 1 [egg] in its cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-5",
+   "leaf": 133,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     133,
+     0
+    ],
+    [
+     133,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 133,
+     "page": "unnumbered page",
+     "text_layer": "ERYTHROSPIZA GITHAGINEA. Trumpeter Bullfinch.",
+     "text": "ERYTHROSPIZA GITHAGINEA. Trumpeter Bullfinch.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Erythrospiza githaginea, “Trumpeter Bullfinch”: the card's bird under an older genus name",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 133,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     133,
+     13
+    ],
+    [
+     133,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 133,
+     "page": "unnumbered page",
+     "text_layer": "Tuoueu this bird is as often called the Trumpeter Bullfinch, it is also known by the name of the Desert- wa Bullfinch, an appellation which conveys at once an intimation of the habitat affected by the bird.",
+     "text": "Though this bird is as often called the Trumpeter Bullfinch, it is also known by the name of the Desert-Bullfinch, an appellation which conveys at once an intimation of the habitat affected by the bird.",
+     "differences": [
+      {
+       "text_layer": "Tuoueu this",
+       "scan": "Though this"
+      },
+      {
+       "text_layer": "Desert- wa Bullfinch",
+       "scan": "Desert-Bullfinch"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 133,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     133,
+     14
+    ],
+    [
+     133,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 133,
+     "page": "unnumbered page",
+     "text_layer": "To call it ) | a Bullfinch appears to me somewhat of a misnomer when one recalls the gay plumage which is generally characteristic of the latter group of birds; and it has been rightly separated under the heading of a distinct | genus, Evythrospiza.",
+     "text": "To call it a Bullfinch appears to me somewhat of a misnomer when one recalls the gay plumage which is generally characteristic of the latter group of birds; and it has been rightly separated under the heading of a distinct genus, Erythrospiza.",
+     "differences": [
+      {
+       "text_layer": "call it ) | a Bullfinch",
+       "scan": "call it a Bullfinch"
+      },
+      {
+       "text_layer": "distinct | genus, Evythrospiza.",
+       "scan": "distinct genus, Erythrospiza."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 133,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     133,
+     17
+    ],
+    [
+     133,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 133,
+     "page": "unnumbered page",
+     "text_layer": "It is essentially a bird of the Desert region, or of what is usually known to naturalists | of the present day as the Mediterraneo-Persic Subregion; and it ranges from the Canary Islands, throughout the whole of North-western Africa, Egypt, Nubia, and Arabia, extending to ULSD UE and i eastwards as far as Scinde.",
+     "text": "It is essentially a bird of the Desert region, or of what is usually known to naturalists of the present day as the Mediterraneo-Persic Subregion; and it ranges from the Canary Islands, throughout the whole of North-western Africa, Egypt, Nubia, and Arabia, extending to Palestine and eastwards as far as Scinde.",
+     "differences": [
+      {
+       "text_layer": "naturalists | of the",
+       "scan": "naturalists of the"
+      },
+      {
+       "text_layer": "to ULSD UE and i eastwards",
+       "scan": "to Palestine and eastwards"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice21",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 133,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     133,
+     38
+    ],
+    [
+     133,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 133,
+     "page": "unnumbered page",
+     "text_layer": "Of the peculiar song, from which the species gets its name of Trumpeter, Mr. Dresser has collected il several accounts.",
+     "text": "Of the peculiar song, from which the species gets its name of Trumpeter, Mr. Dresser has collected several accounts.",
+     "differences": [
+      {
+       "text_layer": "collected il several",
+       "scan": "collected several"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n132/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "voice2",
+     "habits1",
+     "voice21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 133,
+   "parts": [
+    [
+     "Planches, p. 286,",
+     "githaginea, Temm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 133,
+   "parts": [
+    "Man. d’Orn. iii. p. 249.—Id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 133,
+   "parts": [
+    [
+     "Col. iii. pl.",
+     "githaginea, Bonap."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 133,
+   "parts": [
+    [
+     "Loxiens, pl. 33.—Shelley,",
+     "(1847). ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 133,
+   "parts": [
+    [
+     "It invades the",
+     "the seeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 133,
+   "parts": [
+    [
+     "In flight it",
+     "Egyptian Finch.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 133,
+   "parts": [
+    [
+     "Hi Hy Hil of",
+     "several accounts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 133,
+   "parts": [
+    [
+     "He observes respecting",
+     "and harsh."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 133,
+   "parts": [
+    [
+     "A note frequently",
+     "schak, schak."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 133,
+   "parts": [
+    [
+     "Von Heuglin says",
+     "iris brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 133,
+   "parts": [
+    [
+     "In | winter plumage",
+     "Captain Shelley."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "voice2",
+  "habits1",
+  "voice21"
+ ]
+}

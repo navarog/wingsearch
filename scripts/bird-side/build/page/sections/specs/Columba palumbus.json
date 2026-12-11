@@ -1,0 +1,790 @@
+{
+ "bird": "Columba palumbus",
+ "slug": "common-wood-pigeon",
+ "name": "Common Wood Pigeon",
+ "sources": {
+  "wikipedia": "Common_wood_pigeon",
+  "wikidata": "Q26026"
+ },
+ "why": [
+  "The lead is the call. Wikipedia writes it out in letters and gives the phrases that people of the UK and Ireland hear in it, and the 1899 book calls the note well-known. Most people know the bird by its voice first.",
+  "Where the sources give numbers they are drawn: the size against the 1899 book’s length and the spread wings, and three figures of the nest. The 1899 book’s weight stays in the book’s own words, in ounces. Habitat is thin and has two tiles. The map is the 1899 book’s alone: Europe and Northern Africa."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf753",
+  "alt": "An old black-and-white engraving of one pigeon standing on a rough tree stump, seen from the side and facing left. It has a patch of pale, scale-like feathers on the side of its neck; behind it are trees and, far off at the left, a house.",
+  "credit": "From Saunders, 1899, p. 479, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The five-syllable coo",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The wood pigeon has a call all its own: a droning coo of five syllables, usually given several times in a row.",
+      "on": [
+       "wp:Calls/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1q",
+      "quote": "voice2"
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Calls/p1/s1",
+      "from": "oooh, oooh",
+      "to": "ooooh, ooh"
+     },
+     "lead_in": "The call, written out in letters"
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In the UK and Ireland the coo is traditionally remembered by a phrase that people hear in it: “Take two cows, Teddy”. Some say “Taffy” in place of “Teddy”.",
+      "on": [
+       "wp:Calls/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Other people make out quite different words in the same coo: “My toe bleeds, Betty”, for one, and also “I am a pigeon”.",
+      "on": [
+       "wp:Calls/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How big",
+       "stat": {
+        "id": "len",
+        "fig": "38–44.5",
+        "unit": "cm",
+        "as": "38–44.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "300–615",
+        "unit": "g",
+        "as": "300–615 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "weight-book",
+         "word": "size2",
+         "from": "from 17–26 ozs.",
+         "to": "from 17–26 ozs."
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "68–80",
+        "unit": "cm",
+        "as": "68 to 80 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its size"
+       },
+       {
+        "label": "Its length in an 1899 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a grey bird on the whole, with a pinkish breast. Its neck and its wing show white, and an adult has patches of green and white on the neck.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1q",
+      "quote": "look1",
+      "from": "sides and back of the neck",
+      "to": "a patch of white"
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird has no white at the sides of its neck at first. Small white patches come when it is around six months old, and they are fully formed at about 6–8 months.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes woodland best and often perches in trees. In that it differs from the rock dove, a close relative.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Great Britain it is a common sight in gardens and parks, and more and more often it turns up in cities and towns too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1899 book says that by then it frequented every park in London, and nearly every square.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Biology/p3/s2",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Biology/p3/s3",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Biology/p3/s4",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "The word “berries” is an 1899 book’s; “grain”, “acorns” and “ants” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is plants: round, fleshy leaves that it takes in open fields, gardens or lawns. It is fond of seedlings and young shoots, and also eats grain, pine nuts and some fruits and berries.",
+      "on": [
+       "wp:Biology/p3/s1",
+       "wp:Biology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Autumn adds figs and acorns, and winter the buds of bushes and trees. It will eat small worms, ants and larvae as well.",
+      "on": [
+       "wp:Biology/p3/s3",
+       "wp:Biology/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "foodbook",
+      "say": "An 1899 book names as its chief foods grain of all sorts, peas, young clover, the leaves and bulbs of turnips, beech-nuts, berries and the seeds of a good many plants.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "usually 2, but exceptionally 3",
+         "to": "usually 2, but exceptionally 3"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "17–19",
+        "unit": "days",
+        "as": "17 to 19 days",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Age at which the young fly",
+       "stat": {
+        "id": "fledge",
+        "fig": "33–34",
+        "unit": "days",
+        "as": "usually fly at 33 to 34 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in a tree, in a wood, a park or a garden. The nest is simple and made of sticks.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book calls the nest slightly built, of twigs laid cross-wise. It finds it in almost any kind of tree, frequently in thick ivy on cliffs and old walls, commonly in bushes or hedge-rows, and sometimes on an old home of other birds or of squirrels.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book calls the eggs oval and pure glossy white. It says they are laid two or three days apart and sat on for about seventeen days, and that as a rule the male sits in the day-time.",
+      "on": [
+       "nest4",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "The parents feed their young on crop milk. This fluid, made in the crops of grown birds in the breeding season, is extremely rich, and on it the young quickly grow fat.",
+      "on": [
+       "wp:Biology/p3/s5",
+       "wp:Biology/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "An 1899 book says the young are blind and helpless till about the ninth day. It has them fed at first on a curd-like food from the parents’ crops, and afterwards on food that the parents bring back up.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Its flight is quick and regular, with a sharp flick of the wings now and then, as is typical of pigeons. A loud clatter marks its take-off.",
+      "on": [
+       "wp:Biology/p1/s2",
+       "wp:Biology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "For its courtship display it spreads its tail, lowers its wings, swells its neck and walks along a level branch like that.",
+      "on": [
+       "wp:Biology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "It likes company. Outside the breeding season it often gathers in very large flocks.",
+      "on": [
+       "wp:Biology/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "flock1b",
+      "say": "An 1899 book says it keeps strictly to one mate. In summer it is generally seen in pairs; in cold weather it takes to living in flocks.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "is found in summer over the wooded districts of Europe",
+       "to": "is found in summer over the wooded districts of Europe"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "The book’s words name Europe and set the Faroe Islands apart, where the bird only wanders occasionally. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Europe is filled whole, the Faroe Islands with it, and the lines under the map name them. That is more land than the book means",
+       "on": [
+        "habitat1"
+       ]
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "resident in the central and southern districts",
+       "to": "as well as in Northern Africa"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "up to lat. 65°–66° N.",
+       "to": "up to lat. 65°–66° N."
+      },
+      "why": "a limit (“up to”): a line of latitude that tells how far north in Europe the book has the bird in summer, and the map’s set has no area for it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "The nearer islands of the Azores and Madeira",
+       "to": "seem to mark the western limit"
+      },
+      "why": "the book names the islands only as what seems to mark the western limit of the range, and a limit is not filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "eastward the range cannot be traced",
+       "to": "the Ural Mountains and the Persian Gulf"
+      },
+      "why": "a direction and a limit: the book names a line of longitude, a range of mountains and a gulf to say how far east the bird could be traced"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book has the bird only in its wooded districts, up to 65° or 66° north. The Faroe Islands are filled with it, though the book says the bird only wanders there occasionally. Northern Africa is filled whole. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1899. Europe is filled whole as “Lives”, also north of the book’s line at 65° or 66° north, and with the Faroe Islands, where the book has the bird only as an occasional wanderer. The south and west of Europe, where the first line below has the bird all year, are not marked apart. The Azores and Madeira are not filled: the book names them only as what seems to mark the western limit. Canada, where the last line below tells of a single bird, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "nd3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the south and west of Europe it stays all year, and is widespread and often plentiful there. In the colder north and east of its range it is a migrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1899 book finds it in summer over the wooded districts of Europe, up to 65° or 66° north. In winter, it says, the northern birds leave the colder regions and join those that stay all year in the central and southern districts and in Northern Africa.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The same book says the nearer islands of the Azores and Madeira seem to mark the western limit. Eastward it could not trace the range with certainty beyond 60° east, a line that skirts the Ural Mountains and the Persian Gulf.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In May 2019 one wood pigeon was seen at La Romaine in Quebec, Canada. It is the only one known to have been recorded in the Americas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It can be a pest on farms, for it attacks crops, cereals above all. In much of its range it is hunted a great deal, and millions are shot every year. The hunting does not appear to change its numbers in any major way.",
+      "on": [
+       "wp:Hunting/p1/s1",
+       "wp:Hunting/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "surv1",
+      "say": "One study worked with ringed birds that were found again. By its count, 52 in every 100 young birds lived through their first year, and 61 in every 100 adults lived through any one year.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "life1",
+      "say": "A bird that gets through its first year typically lives only three years. The oldest on record reached 19 years plus 8.5 months; it was ringed and found again in Cambridgeshire.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On a display flight the wood pigeon climbs, then glides down with its wings held stiff. As it comes down, its wings crack like a whip.",
+      "on": [
+       "wp:Biology/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Virgil, a poet of ancient Rome, brings the wood pigeon into his Eclogues several times. In the first one, with the bird’s husky call in mind, he has hoarse wood pigeons moaning without end from tall elms.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2",
+       "wp:In_culture/p2/s2",
+       "wp:In_culture/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In towns a wood pigeon can become exceptionally tame, tamer even than the feral pigeons. It lets people it has learnt to trust come close, and stroke and pet it, and it takes this well.",
+      "on": [
+       "wp:Relation_to_humans/p1/s1",
+       "wp:Relation_to_humans/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 and named it Columba palumbus. The name is still the one in use.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In Latin a wood pigeon was palumbes; palumbus is another form of that word.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book heads its account “The Ring-Dove or Wood-Pigeon”. It says the name Ring-Dove comes from the white feathers on the adult’s neck, and that in the North the bird is known as the Cushat or Queest.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The call itself starts and stops in the middle of the memory phrase.",
+   "on": [
+    "wp:Calls/p1/s4"
+   ],
+   "why": "it cannot be shown without writing the phrase out three times over, and the lead already has two phrases"
+  },
+  {
+   "say": "It uses trees and buildings as look-outs, and people usually hear it before they see it.",
+   "on": [
+    "wp:Biology/p1/s1"
+   ],
+   "why": "the page ran long; the lead is the call"
+  },
+  {
+   "say": "The folded wing, the tail, the beak and the lower leg each have a measure in the article.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ],
+   "why": "measures of parts; the ruler keeps to the length and the spread wings. The 1899 book’s wing of 10 inches agrees with the article’s upper figure for the folded wing"
+  },
+  {
+   "say": "Its eye is pale yellow, not orange-red like a rock dove’s.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a mark for telling it from two other pigeons that the page does not describe"
+  },
+  {
+   "say": "A young bird has a greyer bill and is a lighter grey all over than an adult.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; the line on the young keeps to the white patches"
+  },
+  {
+   "say": "An 1899 book describes the adult male feather by feather: bluish-grey head, brownish-grey mantle, a white bar on the wing, a breast of rich vinous-purple.",
+   "on": [
+    "look1"
+   ],
+   "why": "a long list of colours; the page quotes the part on the neck, which gave the bird its old name"
+  },
+  {
+   "say": "Wood pigeons defend territories fiercely and fight over places to nest and roost; a male jumps at a rival and hits him with both wings.",
+   "on": [
+    "wp:Biology/p2/s1",
+    "wp:Biology/p2/s2",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; Behaviour keeps the flight, the display and the flocks"
+  },
+  {
+   "say": "It needs open water for drinking and for bathing.",
+   "on": [
+    "wp:Biology/p3/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It seems to prefer trees that stand near a road or a river.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "In hot spells of summer its feathers turn much darker, on the head above all.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "weighed as a fun fact; the three shown are things the bird does"
+  },
+  {
+   "say": "With plenty of food it can breed in any month, though the main season usually runs from April to October. An 1899 book has breeding begin in March or early in April, a second clutch usually in June and often a third brood in October.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "nest2"
+   ],
+   "why": "Nesting has four tiles; the two sources agree well enough"
+  },
+  {
+   "say": "Crows, jays and magpies attack the nests, and so do stoats, brown rats and grey squirrels. Sparrowhawks, goshawks and peregrine falcons hunt the grown birds, and house cats take birds that have just left the nest.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Predators/p1/s1",
+    "wp:Predators/p1/s2"
+   ],
+   "why": "the page ran long; lists of other animals"
+  },
+  {
+   "say": "If something disturbs the nest, a few of the young may get away alive only 20 days after they hatched.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the usual age stands as a figure; this is the exception"
+  },
+  {
+   "say": "Where people hunt it, the bird tends to be wary out in the country; where nobody harms it, it may grow quite tame.",
+   "on": [
+    "wp:Hunting/p1/s2"
+   ],
+   "why": "the fun fact on tame town birds says the like"
+  },
+  {
+   "say": "From 1953 until 1969 the British government paid towards the cartridges of people who shot wood pigeons.",
+   "on": [
+    "wp:Hunting/p1/s4"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Five subspecies are counted, and one of the five has died out.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained, and the sentence does not name them"
+  },
+  {
+   "say": "Fossil bones of the bird are known from Sicily; they date from early in the Middle Pleistocene.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a hard word of geology that the page cannot explain from its sources"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The weight: Wikipedia gives 300–615 g. The 1899 book gives 17–26 ounces, which would be heavier than that (roughly 480 to 740 g); the data holds the book’s weight as a quotation and not as a number, so the page shows it in the book’s own words and converts nothing. Wikidata’s only mass is 18.9 gram, marked as a birth weight: not shown.",
+  "The size: Wikipedia’s sentence gives 38–44.5 cm as the bird’s size and does not call it a length; a second reader would not take “How long” for it, so the page says “How big”. The 1899 book’s length of 17 inches (43.2 cm) lies inside that span and stands on the ruler under its own name.",
+  "The wingspan: Wikipedia’s 68 to 80 cm stands alone. Wikidata’s 0.75 metre lies inside it and is not shown; the card prints 74.",
+  "The clutch: Wikipedia has two eggs, the 1899 book usually 2 and exceptionally 3; both are shown. Wikidata’s “litter size” is 5, from a paper on clutch sizes: it agrees with neither and is not shown.",
+  "Days on the eggs: Wikipedia gives 17 to 19 days until hatching; the 1899 book says incubation lasts about seventeen, and the page’s line adds the word days, which the book’s sentence carries from the half before it. Wikidata’s 17 days (its source: the British Trust for Ornithology) agrees and is not shown.",
+  "The call: the article writes it as five syllables, the 1899 book as four (“coo rōō, coo coo”). Both are shown, each as its source’s.",
+  "The age at which the young fly: the sentence does not say from which day the 33 to 34 days are counted; the name over the figure says “age”, on the reading that they are counted from hatching, as the second half of the same sentence counts.",
+  "The display: the article calls it a nuptial display; the page says courtship display.",
+  "Virgil: the article gives three lines of a translation of the first Eclogue; the page tells in its own words what the lines say of the wood pigeons and quotes nothing.",
+  "The map, Europe: the book’s words name the continent with a limit (the wooded districts, up to latitude 65° or 66° north) and set the Faroe Islands apart as a place the bird only wanders to. A second reader read the fill false for the Faroe Islands. The fill stands by the ruling of 7 Dec 2026 (the row “Throughout Europe … abundant in summer”: Europe, with the Faroe Islands named under the map); the legend’s small line names the ruling, and both lines under the map name the islands. The words are not quite those of the row (they carry a limit), so this is the writer’s reading of “words of the same kind”. Filled whole as “Lives”, Europe takes in Iceland, Svalbard and the land north of the book’s line, which no source names. The article never names Europe alone, so the fill rests on the book.",
+  "The map, Northern Africa: filled as “All year” for the book’s “resident … as well as in Northern Africa”. The area of that name in the map’s set holds Sudan and Western Sahara. The fill rests on the book alone; Northern Africa lies across a narrow sea from the southern Europe that the article names.",
+  "The map, southern and western Europe: the article has the bird all year there, and the map’s set has areas named Southern Europe and Western Europe. They were tried as “All year” for Wikipedia’s words and taken out again: the set’s Southern Europe holds Spain and Portugal whole, with the Canary Islands (which no source names), Madeira and the Azores (which the book has only as a seeming limit), against the ruling that draws a land of Europe as its main part; the set’s Western Europe leaves out Great Britain and Ireland; and a second reader could check neither when the line under the map said so. So the map shows less than the first line under it says, and the line under the map says that.",
+  "The map, the Azores and Madeira: the book names them as what seems to mark the western limit. A limit is not filled, and the words carry a hedge; the islands are listed in “About this map”. The article’s sentences do not name them.",
+  "The map, not filled: Canada (one stray bird in 2019); Great Britain has no fill of its own (it lies inside the filled Europe, and the generator takes no second fill of the same kind); London and Cambridgeshire are no areas of the set; Sicily is named for fossils only; Ireland and the UK are named in the sentence on the memory phrase, in passing.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a status.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The survival figures stand in a line, not on a ruler: the article writes them as “per cent” in two words, which the generator’s unit does not know."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,71 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals (THE GOLDEN ORIOLE.); second line in capitals and small capitals as type style (ORIOLUS GÁLBULA, large O only), acute accent over the A present, comma, then Linnæus. in ordinary type with the æ ligature.",
+   "words": "THE GOLDEN ORIOLE. Oriolus gálbula, Linnæus."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Both long dashes present (found—or, breeding—in); the full stop after 'Kent' sits a little high but reads as a full stop.",
+   "words": "This handsome bird is an annual spring-migrant to Cornwall and the Scilly Islands, where as many as forty have been seen in a single April, and it is an irregular but not infrequent visitor to the southern and eastern counties of England; while nests have been found—or the birds seen under circumstances which left little doubt that they were breeding—in Norfolk, Essex, Hertfordshire, Northamptonshire, Surrey, and especially in Kent."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A faint pale speck shows over the o of 'Heligoland'; it is paler than the ink of the type and like other specks on the paper near it, so it is read as a speck and not an accent, but it is named here.",
+   "words": "The Golden Oriole is a mere wanderer to the south of Sweden, and is only known to have visited Heligoland once in the last fifty years; but it breeds in South Finland, and in Russia rather further north than St. Petersburg."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "In the rest of Europe it is a common species during the summer, except in the eastern half of the Mediterranean basin, where it is better known as a migrant."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Eastward' is divided at the line end (the hyphen there is faint); O. kundoo is in italics (type style); both long dashes present.",
+   "words": "Eastward it is found in Asia—north of the great mountain ranges—as far as Irkutsk; but in the Indian region it is represented by O. kundoo, in the adult male of which the black loral streak extends behind the eye, and the outer tail-feathers are entirely yellow."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In North Africa the Golden Oriole breeds sparingly, but winters regularly; its migrations extending to South Africa."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised decimal points in 1·2 and ·84 (no figure before the second), in print and in the words; short dash in 4–5; '&c.,' with full stop and comma; colon after reddish-purple.",
+   "words": "The nest is placed in, and suspended from, the horizontal fork of a small branch of some tree—frequently an oak or fir—in a shady grove or thick wood, and is made of strips of pliable bark, wool, slender grass stems &c., carefully woven together; the 4–5 eggs are glossy white, blotched with reddish-purple: measurements 1·2 by ·84 in."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Although fond of shade, the Oriole is not a shy bird, and often breeds in the gardens of large towns."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "larvæ has the æ ligature in print and in the words.",
+   "words": "Its food consists of insects and their larvæ, the young birds being principally fed on caterpillars; but fruits, especially cherries, are also eaten."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Single curly quotation marks about Loriot in print and in the words (set off with thin spaces in print); khrr is in italics (type style).",
+   "words": "The French name ‘Loriot’ indicates the flute-like call of the male; the alarm-note being a harsh khrr."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'yellowish-white' falls at a line end (yellowish- / white), so the print cannot show whether the hyphen belongs to the word; the words give it with the hyphen, as the other compounds of the passage (golden-yellow, lead-grey) are printed.",
+   "words": "Adult male: most of the plumage golden-yellow; lores black; quills and wing-coverts black, tipped and margined with yellowish-white; tail-feathers yellow at the tips and black at the bases, except the central pair which are mostly black; bill dull red; iris bright red; legs lead-grey."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised decimal point in 9·5 in print and in the words.",
+   "words": "Length 9·5 in.; wing 6 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised decimal point in 9·5 in print and in the words.",
+   "words": "Length 9·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 6 in."
+  }
+ }
+}

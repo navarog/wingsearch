@@ -1,0 +1,26 @@
+{
+ "bird": "Chauna torquata",
+ "files": {
+  "sections/wikipedia/Southern_screamer.html": {
+   "url": "https://en.wikipedia.org/wiki/Southern_screamer",
+   "fetched": "2026-12-08T00:06:36Z",
+   "bytes": 144297,
+   "sha256": "9bdad54f3d457107de33296e6a87f8c4b7f5c29e697a44c366d81b3669ce0c87",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q602961.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q602961.json",
+   "fetched": "2026-12-05T05:35:53Z",
+   "bytes": 129861,
+   "sha256": "3b77a92073144e7678f73fd3be57794398b9c32026dfee2182cd939e2e77d725",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q602961.html": {
+   "url": "https://www.wikidata.org/wiki/Q602961",
+   "fetched": "2026-12-08T00:06:47Z",
+   "bytes": 471205,
+   "sha256": "8b205799e0d99e6b06c7f9b201e34e02f2beba6e9be6ba3daff4ca9a2be0f175",
+   "licence": "CC0 1.0"
+  }
+ }
+}

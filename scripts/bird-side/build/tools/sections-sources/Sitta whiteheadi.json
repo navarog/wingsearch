@@ -1,0 +1,26 @@
+{
+ "bird": "Sitta whiteheadi",
+ "files": {
+  "sections/wikipedia/Corsican_nuthatch.html": {
+   "url": "https://en.wikipedia.org/wiki/Corsican_nuthatch",
+   "fetched": "2026-12-08T00:11:58Z",
+   "bytes": 360418,
+   "sha256": "f0a50861eba71d023635ca0d47e21b1f6291acdeee67e4dd3bdfa81dbd264297",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q180051.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q180051.json",
+   "fetched": "2026-12-05T02:51:32Z",
+   "bytes": 140545,
+   "sha256": "5f9251bdc89afb0bb5d851b68183645c81a92d4436a5cb7ea41ee5b63a9652a7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q180051.html": {
+   "url": "https://www.wikidata.org/wiki/Q180051",
+   "fetched": "2026-12-08T00:12:08Z",
+   "bytes": 495268,
+   "sha256": "3c5bba7c4c67fa982d68046ac000626de3431a486556fef9f54e2a9bbc5616fb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

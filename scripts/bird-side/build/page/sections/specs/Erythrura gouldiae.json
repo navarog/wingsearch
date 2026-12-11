@@ -1,0 +1,683 @@
+{
+ "bird": "Erythrura gouldiae",
+ "slug": "goulds-finch",
+ "name": "Gould's Finch",
+ "sources": {
+  "wikipedia": "Gouldian_finch",
+  "wikidata": "Q752146"
+ },
+ "why": [
+  "The article begins with the bird’s colours and its name of rainbow finch, so the lead is the colours: the bright plumage of both sexes, the three head colours once taken for three kinds of finch, and the 1865 book’s own words on breast and belly. The page has no picture, because the packet names no figure of the book.",
+  "Where the article gives numbers the page draws them: the share of its own weight the bird eats in a day, the days to leaving the nest and to independence, the size of a flock, the wild birds left. The 1865 book stands where it knows more: Gould’s own words on naming the bird for his wife, the colours of the young bird, a river where the bird was seen. The map is filled from sentences of the article alone, since the book’s passages name a river and no land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rainbow finch",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A finch of bright colours: male and female are both marked with red, yellow, green and black.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Another of its names is the rainbow finch.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Not all have the same head: it can be black, red or yellow.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "These were once taken for three kinds of finch. Today they count as colour forms of one species, all found in the wild.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bk1",
+      "say": "An 1865 book sets down the grown bird’s colours in its own words:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "bk1q",
+      "quote": "size1",
+      "from": "across the breast a broad band",
+      "to": "shining wax-yellow"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "125–140",
+        "unit": "mm",
+        "as": "about 125–140 mm",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The chest is purple on a male and a lighter mauve on a female.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Females tend to be the less bright of the two.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "An 1865 book gives the young bird a grey head, light olive upper parts, pale buff under parts and a white chin.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds are its food, as they are for other finches.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Six kinds of grass seed have been recorded as its food so far. Researchers have found no proof yet that it eats insects.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "What it eats in a day, as a share of its own weight",
+        "stat": {
+         "id": "eat-share",
+         "fig": "30",
+         "unit": "%",
+         "as": "up to 30%",
+         "on": [
+          "wp:Feeding/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "When it breeds, its main food is the seed of sorghum grass, ripe or half-ripe.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "In the dry season it mostly searches the ground for seeds. In the wet season, the seed of spinifex grass matters much to it.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–8",
+        "unit": "eggs",
+        "as": "about 4–8 eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days until the young leave the nest",
+        "stat": {
+         "id": "fledge",
+         "fig": "19–25",
+         "unit": "days",
+         "as": "between 19 and 25 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Age when they are fully independent",
+        "other": true,
+        "stat": {
+         "id": "indep",
+         "fig": "40",
+         "unit": "days",
+         "as": "40 days old",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is usually in a hollow of a tree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "By day both parents help to keep the eggs warm. At night the female is the one who sits on them.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it is not breeding, it often joins mixed flocks, together with masked finches and long-tailed finches.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in one flock",
+       "stat": {
+        "id": "flock",
+        "fig": "1,000–2,000",
+        "unit": "birds",
+        "as": "up to 1,000–2,000 individuals",
+        "on": [
+         "wp:Behaviour/p1/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A courting male ruffles his feathers and bobs about, trying to show the female how bright his colours are.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is much more of a wanderer in the dry season: it goes wherever food and water are to be had.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "AU-NT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Northern Territory"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The Northern Territory is filled whole, as its sentence names it. Western Australia is not filled: the sentences name only its Kimberley district.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Trapping_for_aviculture/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, which names the Northern Territory. Of Australia this one part is filled and not the whole land. The Kimberley, in the first line below, is a district of Western Australia and has no area of its own on the map; Western Australia is left unfilled. The 1865 book’s Victoria River is a river and is not drawn.",
+    "of": [
+     "mapw1",
+     "which",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the north of Australia, above all the Kimberley and the Northern Territory.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1865 book tells of a Mr. Elsey, who saw it in great abundance on the Victoria River.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "When breeding, it is normally found on rough slopes of scree with few plants.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Before Australia’s government banned the export of the country’s animals, these finches were shipped worldwide. As a result, many countries now hold captive populations that keep going by breeding.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Least Concern on the Red List now. It was rated endangered from 1994 to 2008, then near threatened from 2012 to 2016. Australia’s government has counted it as endangered under laws of 1992 and 1999.",
+      "on": [
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "In the wild today, by estimate: this many or fewer",
+       "stat": {
+        "id": "pop",
+        "fig": "2,500",
+        "unit": "birds",
+        "as": "2,500 or fewer birds",
+        "on": [
+         "wp:Conservation_status/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "During the twentieth century the number of wild birds fell dramatically: people caused the loss of its habitat.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "From hundreds of thousands early in that century, the count sank to no more than 2,500 by the 1980s.",
+      "on": [
+       "wp:Conservation_status/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The chief danger now: more large wildfires late in the dry season. Such fires leave fewer tree hollows to breed in and less of the seed it mostly eats.",
+      "on": [
+       "wp:Conservation_status/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Females from northern Australia have been shown to steer whether their young are sons or daughters, by choosing a mate by the colour of his head.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "When a black-headed and a red-headed bird mate, up to 80% of their daughters can die. The mother can then have extra sons instead: up to four for each daughter.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A nestling has several rounded bumps, shimmering like opal, far back in its open mouth. People commonly say the bumps give off light. That is wrong: it is believed they simply reflect it.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "In the dark nest the young call loudly and show brightly coloured mouths, so that the returning parents can find and feed them.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Gould, a British ornithologist, described this finch in 1844 and named it in honour of his wife Elizabeth, who had died.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In an 1865 book, Gould himself writes of dedicating the bird to his late wife:",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "nam2q",
+      "quote": "range1",
+      "from": "to dedicate this lovely bird",
+      "to": "accompanied me to Australia"
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1865 book calls it the Gouldian Grass-Finch.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Other names in use: Gouldian finch, and now and then plain “Gould”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "Its closest relatives are the parrotfinches.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Early research blamed a parasite, the air sac mite, for the decline; that mite is not counted as a major cause any more.",
+   "on": [
+    "wp:Conservation_status/p2/s4"
+   ],
+   "why": "Conservation has its four tiles; it keeps the threat of today"
+  },
+  {
+   "say": "In the Northern Territory, climate change and cyclones have also left fewer tree hollows.",
+   "on": [
+    "wp:Conservation_status/p2/s6"
+   ],
+   "why": "the page ran long; the wildfires are named as the chief danger"
+  },
+  {
+   "say": "In Western Australia, licensed trapping of this finch ended on 15 November 1981. Sending these birds out of Australia is against the law today.",
+   "on": [
+    "wp:Trapping_for_aviculture/p1/s8",
+    "wp:Trapping_for_aviculture/p1/s10"
+   ],
+   "why": "the page ran long; the line on the export ban already tells that the birds may no longer leave the country"
+  },
+  {
+   "say": "From 1897, the year finch trapping began in the Kimberley, trappers wanted it more than any other finch; until 1977 more of it were caught than of any other.",
+   "on": [
+    "wp:Trapping_for_aviculture/p1/s2",
+    "wp:Trapping_for_aviculture/p1/s3"
+   ],
+   "why": "the article’s long part on trapping is about the trade more than about the bird; left out for length"
+  },
+  {
+   "say": "In 1958, the largest year of finch trapping, 11,286 out of 38,649 finches caught were this bird; in 1981, the last year, 1,054 out of 23,450.",
+   "on": [
+    "wp:Trapping_for_aviculture/p1/s7",
+    "wp:Trapping_for_aviculture/p1/s9"
+   ],
+   "why": "four counts of trapped birds in one line are much for a child of ten, and the counts of this bird carry no unit word that a figure could stand on"
+  },
+  {
+   "say": "From 1934 to 1939 no single kind of finch was exported more: Perth Zoo sent out 12,509 of them among 22,064 finches, private dealers 14,504 among 35,315.",
+   "on": [
+    "wp:Trapping_for_aviculture/p1/s4",
+    "wp:Trapping_for_aviculture/p1/s5",
+    "wp:Trapping_for_aviculture/p1/s6"
+   ],
+   "why": "a row of export counts; left out for length"
+  },
+  {
+   "say": "Bird keepers like it for its colours and because it needs little care; it lives in peace with other grass finches and with waxbills.",
+   "on": [
+    "wp:Aviculture/p1/s1",
+    "wp:Aviculture/p1/s2"
+   ],
+   "why": "about birds in cages, not about the wild bird"
+  },
+  {
+   "say": "By selective breeding, people have also brought out new body and breast colours: a back of blue, yellow or silver, not green.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "about birds in cages; the page ran long"
+  },
+  {
+   "say": "The ViewSonic logo is based on this finch.",
+   "on": [
+    "wp:In_popular_culture/p1/s1"
+   ],
+   "why": "a company’s sign and nothing the bird does; a child of ten may not know the name, and the article says no more of it"
+  },
+  {
+   "say": "This was among the first proven cases of a bird shifting the share of sons and daughters to get round a weakness of its genes.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the first fun fact tells the thing itself; the rank among such cases is hard to say plainly"
+  },
+  {
+   "say": "Benjamin Bynoe, a British naturalist, had sent Gould specimens. Yet two French naturalists, Honoré Jacquinot and Jacques Bernard Hombron, had described the bird some years before him.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "four names of people in one line; the page ran long, and Its names keeps Gould and his wife"
+  },
+  {
+   "say": "Breeding usually falls early in the dry season, a time of plenty of food; once the eggs hatch, father and mother both look after the young.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the days, the nest and who sits on the eggs"
+  },
+  {
+   "say": "The courting male also swells his chest and fluffs up his forehead feathers.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; the line on courting keeps the ruffling and the bobbing"
+  },
+  {
+   "say": "An 1865 book gives the grown bird a bill that is flesh-white at the base with a blood-red tip, and flesh-coloured feet.",
+   "on": [
+    "size1"
+   ],
+   "why": "the quotation in the lead keeps to breast and belly; a second list of colours would crowd the page"
+  },
+  {
+   "say": "The 1865 book gives a total length of 3¾ inches and measures the bill, the wing, the tail and the leg.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage holds a fraction sign that no font of the page carries, so no statement can rest on it; the book’s total length is left out with it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Gouldian finch”, the revision of 1 August 2026: no sentence gives one; one says only what share of its own weight the bird eats in a day. Wikidata, item Q752146, as it stood on 30 November 2026: no mass. Gould, 1865, vol. 1, pp. 420–421: none in the passages kept."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Gouldian finch”, the revision of 1 August 2026: no sentence gives one. Wikidata, item Q752146, as it stood on 30 November 2026: no wingspan. Gould, 1865, vol. 1, p. 421: the length of one wing only (“wing 2½”), not the spread of both."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The length: the article gives about 125–140 mm; the 1865 book prints a total length of 3¾ inches, which is a good deal less. The article’s stands as the figure. The book’s measure is left out and not corrected: its passage (size2) holds a fraction sign, three eighths, that no font of the page carries, and the generator refuses a statement whose box would show it.",
+  "The colours: the 1865 book’s grown bird has a black forehead and throat, one of the three head colours the article names. The quotation in the lead is taken from the book’s words on breast and belly.",
+  "The clutch is the article’s (about 4–8 eggs). Wikidata’s “litter size” of 5.7 is no whole number and may not be shown.",
+  "Not shown from Wikidata: “endemic to: Australia” (no source) and the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The numbers do not sit easily together in the article: the Red List status is Least Concern, yet the wild birds are put at 2,500 or fewer, and flocks are said to reach 1,000 to 2,000. The flocks are mixed ones, with two other finches. The page shows each figure as its own sentence gives it and does not set one against the other.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same of today, lists earlier ratings with their years (1988 to 2016) and tells of Australia’s own listing as endangered; the second line of the status tile gives these in the page’s words, without the rating of 1988.",
+  "The map rests on one sentence: the book’s kept passages name the Victoria River and no land of the map’s set. Filled: the Northern Territory (lives, named). Australia is named alone in the opening sentence and as “northern Australia” in two more; since a sentence names a part that the set has, that part is filled and not the whole land (ruling of 6 Dec 2026). The Kimberley is no area of the set; the river is told in a line under the map.",
+  "Western Australia is not filled. One sentence names it for its Kimberley district, in the past tense and in a part on trapping; a first form of the map filled the state whole by the clause of the part, and a second reader in round 601 would not pass it. The ruling of 7 Dec 2026 lets a land stay unfilled where the part named is small beside it; the line under the map names the district. So the map shows less than the first line under it says.",
+  "The sentence on the bright mouths and the loud calls does not say in so many words that it speaks of the young; the page reads it so, because it tells of parents coming back to feed them in the nest.",
+  "The food pictures: one picture only (grain under the article’s word “seeds”, a pair a reader of pictures has held). Sorghum and spinifex have no picture and stand in a line.",
+  "The English names: the article’s sentences call the bird the Gouldian finch and give Gould’s finch and rainbow finch as further names; the 1865 book has Gouldian Grass-Finch. Its names tells them."
+ ]
+}
