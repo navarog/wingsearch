@@ -39,7 +39,7 @@ $line: #c7c1b3;
     min-height: 34px;
     padding: 12px 6px;
     background-color: $paper;
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: min(28px, 7.4cqw);
     line-height: 34px;
     color: #3d362f;
@@ -97,7 +97,7 @@ $line: #c7c1b3;
     gap: 8px;
     padding: 14px 18px 16px;
     background-color: $paper;
-    font-family: "Open Sans", sans-serif;
+    font-family: "Open Sans", var(--script-face, sans-serif), sans-serif;
     font-variation-settings: "wdth" 75;
     font-stretch: 75%;
     font-size: 18px;
@@ -113,7 +113,7 @@ $line: #c7c1b3;
     }
 
     .kind {
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         font-size: 1.05em;
         font-weight: normal;
         letter-spacing: 0.04em;

@@ -73,7 +73,7 @@
 }
 
 .label {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 12px;
     line-height: 16px;
     color: daily.$quiet;
@@ -82,7 +82,7 @@
 // The name is the label of the row's button. The thin line under it is the sign that it can be
 // pressed, for a finger too, which has no pointer to hold over it.
 .name {
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 22px;
     line-height: 22px;
     color: daily.$ink;
@@ -101,7 +101,7 @@
 
 .note {
     flex-basis: 100%;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 13px;
     line-height: 18px;
     font-weight: 500;
