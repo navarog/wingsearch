@@ -1,0 +1,76 @@
+{
+ "bird": "Clanga clanga",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Common throughout India and Northern Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Common throughout India and Northern Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "European Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "Western Siberia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLR",
+   "kind": "breeds",
+   "words": "Belarus",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KAZ",
+   "kind": "breeds",
+   "words": "Kazakhstan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "winters",
+   "words": "Iran",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-region-east-china",
+   "kind": "winters",
+   "words": "East China",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "not found in Ceylon",
+   "why": "the book says the bird is missing there",
+   "fact": "nd1"
+  },
+  {
+   "words": "Throughout the greater part of the Palæarctic region",
+   "why": "a region of the animal world and no single land; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "as far south as the Tapti",
+   "why": "a limit (“as far south as”), and a river",
+   "fact": "nd4"
+  }
+ ]
+}

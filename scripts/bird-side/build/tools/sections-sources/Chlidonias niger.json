@@ -1,0 +1,26 @@
+{
+ "bird": "Chlidonias niger",
+ "files": {
+  "sections/wikipedia/Black_tern.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_tern",
+   "fetched": "2026-12-07T12:48:11Z",
+   "bytes": 184620,
+   "sha256": "706adc5c92af2fc93654bb972b85ed3343d723e22ee3fa2b9a7f26b33a2aa313",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27215.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27215.json",
+   "fetched": "2026-12-05T02:37:15Z",
+   "bytes": 189516,
+   "sha256": "eb5a92f2df26336a8273a9fa5ca1bc5235c4b10849d298be367eab555ce85b55",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27215.html": {
+   "url": "https://www.wikidata.org/wiki/Q27215",
+   "fetched": "2026-12-07T12:48:37Z",
+   "bytes": 698931,
+   "sha256": "87cb89275692f4b838b8271c776284d93bc89d99628e8f8eaf9cd39d54812b1c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

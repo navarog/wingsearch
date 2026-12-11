@@ -1,0 +1,572 @@
+{
+ "bird": "Leptasthenura xenothorax",
+ "slug": "white-browed-tit-spinetail",
+ "name": "White-Browed Tit-Spinetail",
+ "sources": {
+  "wikipedia": "White-browed_tit-spinetail",
+  "wikidata": "Q1270671"
+ },
+ "why": [
+  "The article is short (35 sentences) and is at its best on where the bird lives: one mountain chain of one country, a few known places, a narrow belt of height. So the lead is the high home, with the belt of height drawn as the page’s one ruler.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Nesting tells honestly that all of it comes from a single nest; Conservation sets the article’s history of listings beside Wikidata’s status."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "High in the Andes of Peru",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird lives high in the Andes of Peru, and nowhere else.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high up it lives",
+        "stat": {
+         "id": "elev",
+         "fig": "3,700–4,550",
+         "unit": "m",
+         "as": "between 3,700 and 4,550 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The lower heights of this belt are where it is commonest."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Only a few places are known to have it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–18",
+        "unit": "cm",
+        "as": "16 to 18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "13",
+        "unit": "g",
+        "as": "about 13 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body is small, its tail long and its bill short.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Males and females are feathered alike.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown bird has a white eyebrow stripe with a thin black edge on top. The rest of its face is streaked blackish and whitish.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The top of its head is bright rufous.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Above, it is a dull greyish brown, marked with narrow white streaks that are outlined in black.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Coarse black mottling marks its whitish throat and upper breast; the rest of its underside is a plain pale grey-brown.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its main home is woodland of Polylepis trees. Now and then it turns up in mountain scrub.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "What it favours is primary forest in large stretches, though it will look for food in smaller patches too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "arthropods"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “arthropods”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In detail, what it eats is not known.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Typically it works through thick leaves on the outermost branches and near the top of Polylepis trees, picking prey off the leaves.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It looks for food as a pair or in a small family group.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It regularly joins flocks in which several species feed together.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, in the one known nest",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "People know of one nest only: a cup made of bark fibres, lichen and moss, set in a natural hole of a tree, a Polylepis racemosa.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "How long the eggs take to hatch, and the chicks to fledge, is not known.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Building the nest is a job for both parents, and so is feeding the chicks.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "The bird is monogamous: one male pairs with one female.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "Its breeding season is not fully known. October and November are part of it.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a very vocal bird.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is a fast, dry trill that descends. Sometimes one to four shorter notes lead into it.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "The song lasts two seconds.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "The call it keeps contact with is a single note.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "Another sound is a string of notes.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru is filled whole. The sentences place the bird only in the Andes there, at a few spots in two departments, Cuzco and Apurímac; the map has no area of its own for these.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Peru is filled for a sentence of Wikipedia’s that names the country alone. The first line below names two departments, which the map cannot draw by themselves: so all of Peru is filled, though the bird is known from only a few places.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "lead2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The places where it is known lie in two departments of Peru: Cuzco and Apurímac.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a resident: it stays the whole year, all over its range.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "As of 2024 its listing is Near Threatened. Before that the IUCN counted it as Endangered from 2000 to 2024, as Critically Endangered in 1994, and as Threatened in 1988, its first assessment.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Fires and grazing damage the places where it lives; they are among the main threats to it.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The article quotes a source that calls the Polylepis forests of the high Andes one of the world’s most threatened kinds of woodland, still declining in amount and in quality.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In the Cordillera Vilcanota, work based in the local communities is restoring woodland at three places: Cancha-Cancha, Hulloc and Abra Malaga.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "A Peruvian non-governmental organisation, ECOAN (Asociación Ecosistemas Andinos), guides the work.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The tips of its tail feathers are bare shafts, which makes the tail look spiny.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It often sings while it is looking for food.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Typically it is an acrobat when it looks for food.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Name and family",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Leptasthenura xenothorax.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It belongs to the ovenbirds, the family Furnariidae, and there to the subfamily Furnariinae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The species is monotypic: it is not divided into subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The wings are dark fuscous; the coverts have dull reddish edges, and the flight feathers are crossed by a tawny patch, pale in colour.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "colour words a child of ten does not know, and Size and look already has its four tiles"
+  },
+  {
+   "say": "The eye is brown to blackish grey; bill, legs and feet are black, the bill pinkish at the base of its lower half.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "small details of colour; the sentence’s word for the part of the bill needs a gloss that the sentence does not give"
+  },
+  {
+   "say": "Most of the tail is very dark, fuscous to black.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the fun fact keeps to the bare shafts; the colour word would need a gloss"
+  },
+  {
+   "say": "The white streaks grow stronger on the lower back, fade on the rump and show again, still pale, on the feathers that cover the base of the tail.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "too fine for this page; the line on the upperparts keeps to the streaks themselves"
+  },
+  {
+   "say": "Only one nest of this bird is known.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "it would be the best fun fact, but Nesting must say it, since the clutch and the nest are that one nest’s; a fun fact is not said elsewhere on the page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-browed tit-spinetail”, the revision of 11 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1270671, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The year of the status: Wikidata gives near threatened with the Red List’s edition 2021.3 as its reference (retrieved 27 December 2021). The article says the bird was counted as Endangered from 2000 until 2024 and is Near Threatened as of 2024. The status agrees, the years do not; the page shows Wikidata’s status with its year and the article’s account beside it (status-wp), and corrects neither.",
+  "The article’s first listing, of 1988, is given there by the word Threatened with a capital; the page repeats the word as the article has it.",
+  "The clutch is not a species-wide figure: the article knows a single nest, which held two eggs. A second reader in round 601 would not pass the figure under the bare name for a clutch; the name over it now says that it is the one known nest’s, and the nest line says so again.",
+  "The map rests on one sentence, which calls the bird endemic to the country: Peru is filled whole, clause “named”, kind “lives”. Other sentences narrow it to the Andes and to a few places in the departments Cuzco and Apurímac; the map’s set has no area for the Andes or for a department of Peru, so nothing smaller can be drawn. The answer of 7 Dec 2026 on a part the map set lacks lets a writer leave a land unfilled where the part is small beside the land; here a sentence names the land itself, so it is filled as the guide says, and both lines under the map say which part the sources name. Put to the builder as a decision.",
+  "“All year” is not the legend’s word, though one sentence calls the bird a resident the year round: that sentence names no land, and a place filled for a sentence carries the kind its own sentence gives.",
+  "Wikidata’s “endemic to: Peru” names no source and is not shown; the same fact rests on the article. Wikidata’s range map is a file of someone else’s and is not read.",
+  "The card prints a wingspan of 27 cm; a page shows only the card’s nest. No source in hand gives a wingspan.",
+  "The card’s nest is “cavity”; the article’s one nest was a cup inside a natural hole of a tree. Both stand on the page and do not disagree.",
+  "The food picture: a beetle under the article’s word “arthropods”, as a stand-in (beetles are arthropods). The pair is new and has yet to be held by a reader of pictures; if it is refused, the food is to be said in a line. The note under the picture first gave the reason (that beetles are one kind of arthropod); a second reader in round 601 found that in no ground, and the note now only names the stand-in.",
+  "“Monotypic” is glossed as having no subspecies, which is what the word means of a species; the sentence itself gives only the word.",
+  "The quotation on the Polylepis forests is given in the article without a name for who is quoted; the page says that the article quotes a source.",
+  "The song and the two calls: the article writes each out inside quotation marks, with a footnote to another work. The page shows no written-out sound: the song is told in two lines, and the two calls in lines that say what kind of sound each is."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "its word “threatened” is said of a kind of woodland, not of the bird: no status of the bird, and no year"
+  }
+ ]
+}

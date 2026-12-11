@@ -1,0 +1,750 @@
+{
+ "bird": "Troglodytes aedon",
+ "slug": "house-wren",
+ "name": "House Wren",
+ "sources": {
+  "wikipedia": "Northern_house_wren",
+  "wikidata": "Q524799"
+ },
+ "why": [
+  "Both the article and the 1840s book dwell on how this tiny bird fights other birds over nesting places: it holes their eggs, stuffs their nests with sticks and, in the book’s words, makes war on three neighbours. So the lead is its temper, with the bird measured on a ruler (its length against its spread wings); the page has no picture, because the packet names no figure of the book.",
+  "The book (Audubon, 1840–44) is used where its writer watched the bird himself: the houses and boxes, the nest and the eggs, the flight and the song, and his plain word that he never traced its movements. The map is the book’s four states, with Canada, Mexico and the South of the United States added from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Tiny, and quick to fight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This very small wren is feisty: for so tiny a bird, it is quick to pick a fight.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "11–13",
+         "unit": "cm",
+         "as": "about 11 to 13 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "15",
+         "unit": "cm",
+         "as": "15 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fight1",
+      "say": "It is known to destroy, now and then, the eggs of birds nesting on its territory by holing the shell, and to cram their nests with sticks until they are useless.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "war",
+      "say": "An 1840s book by John James Audubon, who calls it the House Wren, says it “makes war on the Martin, the Blue Bird and the House Swallow” and takes over their nests whenever it can.",
+      "on": [
+       "nest4",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "10–12",
+        "unit": "g",
+        "as": "about 10 to 12 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its subspecies differ a great deal: above, anything from dull grey-brown to a rich reddish brown; below, brown, buff, pale grey or pure white.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "All have blackish bars on wings and tail, and a long, thin bill.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "It typically holds its short tail cocked up.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "tail1b",
+      "say": "An 1840s book: the tail is generally seen erect, but always lowered while the bird sings.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Throughout its range, most suburbs have it.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1840s book: it “delights in being near and about the gardens, orchards, and the habitations of man”; in eastern cities, many little boxes were put up for it.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hole1",
+      "say": "It nests in a hollow, natural or made by people, and often in a bird house.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "hole1b",
+      "say": "An 1840s book: it is satisfied with “any crevice or hole in the walls, the sill of a window, the eaves, the stable, the barn”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior_and_ecology/p1/s5",
+        "from": "butterfly larvae"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior_and_ecology/p1/s5",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It searches busily for food among plants. It eats mainly insects (bugs, beetles, the caterpillars of butterflies), and spiders and snails as well.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4",
+       "wp:Behavior_and_ecology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s1",
+        "from": "usually between two and eight"
+       },
+       "also": {
+        "label": "An 1840s book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "five or six",
+         "to": "five or six"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–19",
+        "unit": "days",
+        "as": "around 12–19 days",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days more in the nest, or so",
+       "stat": {
+        "id": "fledge",
+        "fig": "15–19",
+        "unit": "days",
+        "as": "15–19 days or so",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Weight of a grown bird"
+       },
+       {
+        "label": "Weight of one egg",
+        "other": true,
+        "stat": {
+         "id": "egg-w",
+         "fig": "1.4",
+         "unit": "g",
+         "as": "about 1.4 g",
+         "on": [
+          "wp:Breeding/p3/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a large cup of small dry sticks, usually in a hole or hollow of some kind. Building it takes about a week.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1840s book: the dry, crooked twigs are “so interwoven as scarcely to admit entrance to any other bird”, and the inside is warmly lined with feathers.",
+      "on": [
+       "nest5",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A northern house wren’s eggs are cream-white with red blotches; how many there are depends on the population. One measures about 17 mm by 13.4 mm at its widest.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1840s book calls them regularly oval and of a “uniform pale reddish colour”, five-eighths of an inch long, and says: “Two broods are raised in the season.”",
+      "on": [
+       "nest6",
+       "size4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is rich and bubbly. While the birds are nesting it is commonly heard; after that, rarely.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "An 1840s book: while its mate is sitting, it flutters more slowly still from place to place, “singing all the while”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flight",
+      "say": "An 1840s book: its flight is short and generally low, “performed by a constant tremor of the wings”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "Only the female sits on the eggs, leaving the nest now and then. While she sits, the male brings her food.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "The young are helpless and almost naked at hatching. Both parents feed them; tiny as they are, they need plenty of food.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fsong",
+      "say": "Females sing too, not only males. Their song is thought to help them compete: in a test with played-back wren song, females that sang more lost fewer eggs to other wrens.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-PA",
+       "US-NJ",
+       "US-VA",
+       "US-MD"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "extremely abundant in the States of Pennsylvania",
+       "to": "Maryland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "passes southward of the United States",
+       "to": "passes southward of the United States"
+      },
+      "why": "a direction (“southward of”), given as the writer’s belief: it tells which way the bird goes for the winter and names no land where it is found"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each of the four states is filled whole; the book has the bird there from the middle of April until the beginning of October. Its “southward of the United States”, for the winter, is a direction and is not drawn.",
+    "on": [
+     "range2",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "US-region-south",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Behavior_and_ecology/p1/s2",
+      "from": "southern United States"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Four states are filled from a book of 1840–44; Canada, Mexico and the South of the United States for sentences of Wikipedia’s. Canada is filled whole, though its sentence names only the south. Of the USA, which the first line below names as a whole, only the four states and, as a winter land, the South are filled. Mexico, a winter land too, is drawn as “Lives”. South America and the Caribbean stay plain: the many subspecies once counted there are now considered separate species. Nor is North America filled as a whole, though another line of this page has the bird across most of it.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3",
+     "con1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the south of Canada, in the USA and in Mexico.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter the birds move to the south of the United States and to Mexico. Most come back between late April and May, and leave again from about September until early October.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2",
+       "wp:Behavior_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The writer of an 1840s book was never able to trace its movements. He believed, “if I am not greatly mistaken”, that it passes south of the United States for the winter.",
+      "on": [
+       "range2",
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Many wrens of South America and the Caribbean were once counted as subspecies of this bird. Now they are considered species of their own.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The house sparrow was introduced, and may have pushed the wren out somewhat in some of the north of its range. Still, the wren is common and widespread across most of North America.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Known enemies at the nest include owls, snakes, squirrels, raccoons, foxes, woodpeckers, opossums, rats and cats.",
+      "on": [
+       "wp:Breeding/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The male gathers dry sticks for the nest. Then the female inspects it; should she not approve of his work, she throws to the ground whatever sticks she does not want.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One of King Friday the XIII’s two pets in Mister Rogers’ Neighborhood bore this bird’s scientific name: Troglodytes Aedon.",
+      "on": [
+       "wp:In_culture/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The King’s name for him was Trog: a wren made of wood, on a stick, with a song of his own.",
+      "on": [
+       "wp:In_culture/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Hole dweller” is what Troglodytes means. When it hunts insects or wants shelter, the bird tends to vanish into crevices.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Aedon, the second word of its scientific name, comes from aēdōn, Ancient Greek for “nightingale”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Louis Pierre Vieillot, a French ornithologist, formally described it in 1809, under the scientific name it still has.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4",
+      "say": "Wikipedia’s article calls it the northern house wren. The 1840s book writes its scientific name Troglodytes ædon.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "says only that the IUCN does not count the bird as threatened, which agrees with Wikidata’s least concern; it names no category of its own and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Migrating birds start to nest inside six weeks of their return; in theory there is time to raise a second brood.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "Nesting has its four tiles; the 1840s book’s plain word on two broods stands under the eggs"
+  },
+  {
+   "say": "Near Washington, D.C., parents in suburban backyards flew significantly more often with food than rural parents, yet the rural nestlings grew faster; the food of the suburbs may be poorer or scarcer.",
+   "on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "the finding of one study, long to tell plainly to a child; left out for length"
+  },
+  {
+   "say": "Its numbers are believed to be densest in river-flood forests in the west of the Great Plains; woodpecker holes are its nest sites there.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ],
+   "why": "left out for length; the Great Plains are no area of the map’s set"
+  },
+  {
+   "say": "A grown wren away from the nest can usually escape its enemies, though small hawks and owls catch one now and then.",
+   "on": [
+    "wp:Breeding/p3/s8"
+   ],
+   "why": "left out for length; the enemies at the nest stand under Conservation"
+  },
+  {
+   "say": "Alexander Wilson, an American, named it domestica in 1808; few used the name, and in 1998 it was officially set aside so that aedon could stay.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a matter of the rules of naming, hard to tell a child; left out for length"
+  },
+  {
+   "say": "Wikidata gives a grown bird’s weight as 11.5 g and its wingspan as 0.15 m.",
+   "on": [
+    "wd:P2067",
+    "wd:P2050"
+   ],
+   "why": "both agree with Wikipedia’s figures (10–12 g, with “about”; 15 cm), which stand on the rulers"
+  },
+  {
+   "say": "Wikidata lists the bird as active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "true of most songbirds; not worth a line"
+  },
+  {
+   "say": "Audubon pictured the bird for his Birds of America, which came out in London from 1827 to 1838; there it is the 83rd plate. In the edition of 1840–44 that this page quotes, the plate is numbered CXX.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "H:s"
+   ],
+   "why": "the page shows no picture, so a line about a plate would point at nothing; the lead names Audubon as the book’s writer"
+  },
+  {
+   "say": "The lining of a nest may hold feathers, hair, wool, spider cocoons, bark strips, rootlets, moss and trash; the female puts it in after she has looked the nest over.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the 1840s book’s feathers stand under the nest; left out for length"
+  },
+  {
+   "say": "A nest hole is usually a few metres above the ground at the most; now and then one is on a cliff 15 m up or higher, which is said at least of populations in the south.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the height on cliffs is said of southern populations, which may be the wrens now counted apart; left out"
+  },
+  {
+   "say": "The bill is blackish above; below it is yellowish or pale grey with a black tip. Its legs: pinkish, or grey. There is a faint ring round the eye and a faint eyebrow.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The article gives the wing chord, the tail, the ridge of the bill and the lower leg among its standard measurements.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "measures for a museum drawer, not for a child of ten"
+  },
+  {
+   "say": "An 1840s book: the eggs are four and a half eighths of an inch broad.",
+   "on": [
+    "size4"
+   ],
+   "why": "the length in the book’s own measure is on the page; one measure is enough"
+  },
+  {
+   "say": "As the young come close to leaving the nest, getting food for them takes up a great deal of the parents’ time.",
+   "on": [
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "left out for length; the line on the young says they need plenty of food"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The name: the card and the 1840s book say House Wren; the article’s title is the northern house wren, and its opening says that many wrens of South America and the Caribbean, once subspecies of this bird, are counted as species of their own today. The card’s continents still include Central and South America. The page follows the article: Mexico, the USA and the south of Canada.",
+  "The map, the book: range2 names four states (Pennsylvania, New Jersey, Virginia, Maryland) as places where the bird is extremely abundant from the middle of April until the beginning of October. They are one fill, drawn as “Lives”: the legend has no word for a summer land, and the passage does not say that the bird nests in those states, so “Breeds” would say more than the book’s words. The season stands in the line under the legend. range3 (“passes southward of the United States”) is a direction and the writer’s guess: not drawn.",
+  "The map, the article: the opening names three lands: the south of Canada, then the USA, then Mexico. Canada is filled whole by the clause “part”, Mexico by the clause “named”. Another sentence has the birds migrate for the winter to the south of the United States and to Mexico; the map’s set has a region “South (United States of America)”, and it is filled as “Winters” by the clause “named”. By the ruling of 6 Dec 2026 a land of which a sentence names a part that the set has is filled in its parts and not whole, also where another sentence names the land alone: so the USA is filled in parts only (the book’s four states, and the South), and the line under the map says so. Whether “southern United States” is that region of the set, or only a direction inside the land (the USA would then be filled whole as “Lives”, which the generator accepts), is a question for the builder.",
+  "Mexico is named by two sentences: the opening (found there) and the sentence on the winter. It is drawn as “Lives”, the wider word, and the line under the map says that it is a winter land too.",
+  "A sentence under Conservation has the bird common and widespread across most of North America. The continent is not filled for it: the opening says where on the continent, and a fill of the continent would paint over the book’s four states as well.",
+  "The Washington, D.C. area is named in the article only as the place of a study; that study is not on the page, and the district has no fill of its own.",
+  "The clutch: Wikipedia gives it in words (two to eight, with “usually”), and says it depends on the population; the unit stands several words on, so the figure is shown as Wikipedia’s words and not as a number. The 1840s book says five or six, shown under it. Wikidata’s 5.7 is no whole number, by its look a mean, and is not shown.",
+  "The eggs’ colour: Wikipedia has cream-white eggs with red blotches, the 1840s book a uniform pale reddish colour. Both are on the page, each with its source.",
+  "The eggs’ size: Wikipedia has about 17 by 13.4 mm, the 1840s book five-eighths of an inch by four and a half eighths. The book’s length stands in its own measure; nothing is converted.",
+  "Broods: the 1840s book says two broods are raised in the season, and its sentence stands under the eggs; the article says only that migrating birds have, in theory, time for a second, which is kept under candidates. The two do not disagree.",
+  "The weight of one egg stood first on a ruler under “Size and look”; a second reader doubted that title over an egg’s weight, so the ruler (a grown bird against one egg) stands under Nesting, and the bird’s weight alone under Size.",
+  "The winter: the article sends the birds to the south of the United States and to Mexico; the 1840s writer believed they pass south of the United States, and says he may be mistaken. His belief is told as a belief.",
+  "“Days more in the nest, or so” is this page’s name for the figure of the days the young take to fledge after hatching; “or so” is the sentence’s own hedge, which the generator does not know as one, so it stands in the name.",
+  "The wingspan: the sentence gives 15 cm without a hedge of its own (its “about” stands before the length). Wikidata’s 0.15 m and the card’s 15 cm agree.",
+  "The section on breeding begins by saying that the nesting habits of the northern and the southern house wrens seem to be much the same, and its sentences are read as said of this bird; the one clause that names southern populations (nests high on cliffs) is left out. The sentence on mixed feeding flocks is about southern house wrens and is not used.",
+  "The 1840s book’s sentence on the Martin, the Blue Bird and the House Swallow begins “In the same manner”, which points back to a sentence that is not among the passages in hand; the page quotes only the words that follow.",
+  "S3: one sentence of the article speaks of the IUCN; it names no category and no year, and agrees with Wikidata’s status. It is named in status_read.",
+  "Food pictures: “butterfly larvae” under the caterpillar is a new pair, to be read by the reader of pictures; “beetles” under the flying beetle was read before as a stand-in and is named under the pictures. The build has no picture of a spider or a snail; both are said in the line.",
+  "Wikidata’s range map image (P181) is a file without a source and is not used."
+ ]
+}

@@ -1,0 +1,1330 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the first golden plover is seen in Iceland, spring has come: so Iceland’s folklore says. The bird spends the summer there.",
+   "key_sha256": "681b4ae16cecfbca6d47dfe4b3c82077584c256ef85d88bded41a3f3178bea47",
+   "note": "Grounds: 'spends summers in […].'",
+   "rests_on": [
+    "wp:Folklore/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Iceland’s news always reports the first sighting. In 2017 that day was 27 March; in 2020 it was 16 March.",
+   "key_sha256": "c58f2754a10ee52d973f81ecf7eaadcc8cafd5dbf2e38a360d8898fc0e0a0808",
+   "note": "Grounds: 'The Icelandic media […].'",
+   "rests_on": [
+    "wp:Folklore/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is most plentiful in Iceland, where about a third of all the world’s birds of this kind live.",
+   "key_sha256": "0911a7f702401e19cbca5bf5e25a55fff25d604a3c6be5dd23d784087776a52c",
+   "note": "Grounds: 'most abundant in […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a rather large plover and quite thickset, with wings only a little longer than its tail. What stands out most is a white band shaped like an S, running from the forehead to the flanks.",
+   "key_sha256": "55b6e3276a9081fa25c047d53800756c3368cdea6585dd15d1821191a6d9b198",
+   "note": "Grounds: 'relatively large species […]', and 'most distinct feature […].'",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the adult male in spring: blackish above and thickly spotted with yellow, black below, with a white line from above the eye down each side as far as the flanks.",
+   "key_sha256": "fb5a79490a7975de845cdb78a94727b2c1e97aea82babcad893744ba2073d45f",
+   "note": "Saunders 1899: 'crown, nape and mantle blackish, profusely spotted with gamboge-yellow', 'under parts black', and 'above the eye a white line which continues down each side to the neck and even to the flanks'. 'Blackish above' is a plain summary of crown, nape and mantle.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two other golden plovers look much like it: the American and the Pacific. Both are a little smaller and slimmer, with longer legs, and the feathers in their armpits are grey, where this bird’s are white.",
+   "key_sha256": "7c39cce0763683a0b0f95b222b7826090200b4e5cce9438c503e3add62dbc2e6",
+   "note": "Grounds: 'both slightly smaller […].'",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book notes the white armpit feathers too, under the name axillaries, and says the bird has no hind toe.",
+   "key_sha256": "9437fb6433dccb173f1d75f7f9d51a005dba98b78c409a0cbdea0e5c93134dcd",
+   "note": "Saunders 1899: 'axillaries white' and 'no hind-toe'. The article's 'white axillary (armpit) feathers' supports the gloss 'armpit feathers'.",
+   "rests_on": [
+    "size1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to breed on moorland, and on the tundra of the Arctic.",
+   "key_sha256": "74e9c42873fec4256478a93d729021260f3a96e050153181c20259d9cde3db52",
+   "note": "Grounds: 'tends to breed […]'. The hedge 'tends' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big flocks tend to form on open ground such as ploughed land, short meadows and farmed plains.",
+   "key_sha256": "66771294c446a1b5d19bd2bfc74d0eb5d1408498f9123901c0501b43b559573e",
+   "note": "Grounds: 'tends to gather […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists its food: insects and their young, worms, slugs, small molluscs, the fry (the young) of the common mussel, and a little plant matter.",
+   "key_sha256": "7402a192b0a13a9958672a827fa69b89683f23179ddf5884e21105eb6f2dcf63",
+   "note": "Saunders 1899: 'insects and their larvæ, worms, slugs, small molluscs, the fry of the common mussel, and a little vegetable matter'. 'Young' for larvae and 'plant matter' for vegetable matter are plainer words.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its chicks depend on craneflies for food in the United Kingdom. In Sweden, march flies matter more to them.",
+   "key_sha256": "f56f2d34909a756c94402a24e3ebc232e12a0e0bb7bbdf1af9799a05186b77fb",
+   "note": "The line matches \"In the United […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, says an 1899 book, is a slight hollow with scanty lining. It is usually in short grass or heather, though often on ground that is quite bare.",
+   "key_sha256": "ddcc48441a7f0ee65de32f5f84d55c31b37b2772f1722a0651159da1c21ebb97",
+   "note": "The line keeps the source's \"slight and scantily-lined depression\" and its hedges \"usually in short grass or heather, though often where the ground is quite bare\". The book's year is 1899, as the line says.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs large for the size of the bird: a yellowish stone-colour, handsomely blotched and spotted with rich brownish black.",
+   "key_sha256": "1b08781592dd1f18e8a223525b0d08e1123855efb90a4df93266bf9f58314d78",
+   "note": "The line matches \"large in proportion to the size of the bird\" and \"yellowish stone-colour handsomely blotched and spotted with rich brownish-black\" (1899).",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "inc1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the male takes an important part in sitting on the eggs. That begins towards the end of April even on the bleak moors of Northumberland, and later in Northern Europe.",
+   "key_sha256": "0eff20f770cc1415e045f5c2d1f919f6716b15c9315492cd4574efde60bb94f5",
+   "note": "The line matches \"Incubation, in which the male takes an important part, commences towards the end of April even on the bleak moors of Northumberland, but is later in Northern Europe\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a single syllable, sad in sound and falling a little: “tuu”.",
+   "key_sha256": "7061e335c39b33baa166ebc619f5371e9296e79c45030a1634713abe579e02c3",
+   "note": "\"monosyllabic, slightly descending […]'\" is rendered faithfully in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the note as a clear whistling “tlüi”, and the call of spring, in the words of Mr. Abel Chapman, as “tirr-pēē-yŏu”.",
+   "key_sha256": "2d21cff11f628c7e9edf02e801120c96ed595ddeccdaed15d4bd84ce8415dfdf",
+   "note": "The line matches \"a clear whistling tlüi\" and \"the spring-call being described by Mr. Abel Chapman as tirr-pēē-yŏu\". It leaves out the night-passage detail, which is allowed.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast and powerfully, with regular beats of the wings.",
+   "key_sha256": "4517da34dd0476303b37071f164d8df9c3e71a5d2201e68fe25c7345bf60a256",
+   "note": "The line matches \"rapid and powerful […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: “Siberia” is drawn as Russia in Asia, filled whole. That is more land than the book means: it has the bird only as far east as the Yenesei, and another, smaller plover in its place farther east",
+   "key_sha256": "8e8e92c0d4d4894bae31b37bfbf8a0bca518eadf704966026d67f1c619631be8",
+   "note": "The book has the bird only \"as far east as the Yenesei\", where \"the smaller C. dominicus ... predominates, and becomes its representative in Eastern Siberia\". So the line is right that filling all of Russia in Asia covers more land than the book means.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”",
+   "key_sha256": "a3c23735a58e5c80bd47140ad18e63f30cebe6ee5f744bcd4316a378faa0c8de",
+   "note": "The sentence begins \"In summer\", and right after \"Northern Europe\" come the words \"and breeding as far south as\". The line only reports the page's own ruling for how it fills such lands.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “British Islands” the United Kingdom and Ireland are filled, as “All year”: the book has the bird breeding there and most plentiful in the colder months. Northern Europe is filled whole, as the region that the map has under that name. Russia in Asia is filled whole for the book’s “Siberia”, though the book has the bird only as far east as the Yenesei. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "c492f6cb0431b68782aa1659adb77f267b56c8555a2c22c3404d78680d8a15b0",
+   "note": "The line matches \"breeds in the British Islands ... most plentifully ... during the colder months\", \"as far east as the Yenesei\", and the legend and not-drawn list that the grounds give (UK, Ireland All year; Northern Europe; Russia in Asia; Jan Mayen, Novaya Zemlya, etc. listed).",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands stretch from Iceland in the west to central Siberia in the east. The most southerly breeding birds are in Wales and Belarus.",
+   "key_sha256": "7e1d9078a9af4cb39d41ef109b89df7d760320dd81697582b48d87e4dac71bc2",
+   "note": "Matches \"ranging as far […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small group that bred on Dartmoor, in the south-west of England, died out in about 2010.",
+   "key_sha256": "45fa7381500b27946428f8f959704b822ba4fdbe3b41545d13d2e8652bac211e",
+   "note": "Matches \"a small breeding […]\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it moves south-west, to milder parts of Europe, north-west Africa and south-west Asia. It is then found from Denmark west to Ireland, and southward to the Mediterranean region, where Algeria, the north of Egypt and Iran’s coast on the Caspian Sea are the farthest places named.",
+   "key_sha256": "da04fa134cb5d1d62916d0e8fd933555e6d07cec0e4db302ca460b5e8a902031",
+   "note": "Restates \"migrates southwest to […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it breeding in the British Islands, but most plentiful and most widely spread there on its migrations and in the colder months of the year.",
+   "key_sha256": "14b460d15c940b8ac64ca3c0eb85ed54ff28346465ac387ef3d892fb997c52e5",
+   "note": "The citation shows Saunders, 1899, and the line follows \"breeds in the British Islands, but it is most plentifully and generally distributed on its migrations and during the colder months\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that strayed far have been recorded on Canada’s east coast, in Gambia, and in Pakistan and northern India.",
+   "key_sha256": "b291733325dc609aeb50a5c72c3ba517c4994de2d6914d3e3f3be00019efc2db",
+   "note": "Matches \"Vagrants have been […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Taken as a whole, the species is secure. At the southern edge of its breeding range, though, it is declining or gone in several countries; Britain, Germany and southern Sweden are among those named.",
+   "key_sha256": "6c72be1aa8245dae37d1e1cfe06e45ba40731fa61e884b5de422105a54d9c206",
+   "note": "Matches \"Overall, the species […], ... Germany, and southern Sweden\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Denmark, Belgium and Poland it no longer breeds at all.",
+   "key_sha256": "9821b18c9c6cb595458eece3cadbd48b3bfc336819973d7443bd8757163ee8fe",
+   "note": "Denmark, Belgium and Poland are each marked \"(extinct as a […])\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s fastest game bird is the golden plover, not the red grouse. An argument over just that, after Sir Hugh Beaver missed a shot at one in Ireland in 1951, could not be settled from any reference book.",
+   "key_sha256": "d31cf47191202c3f21865f111f9d4fabcf2a3954187dedde141a22092073ce88",
+   "note": "Rests on \"which was the […])\", \"10 November 1951\", \"County Wexford, Ireland\" and \"impossible to confirm […]\".",
+   "rests_on": [
+    "wp:Origin_of_Guinness_World_Records/p1/s1",
+    "wp:Origin_of_Guinness_World_Records/p1/s2",
+    "wp:Origin_of_Guinness_World_Records/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So Sir Hugh, who ran the Guinness Breweries, had a book made to answer such questions. It became the Guinness World Records, and the first one sold very well within months.",
+   "key_sha256": "6ebe1c4a1193cdb52d457f8d9a126e8e3b97fc4763b406b5d038989f4a3adf6e",
+   "note": "Rests on \"managing director of […]\", \"commissioned the book\" and \"published the first […]\".",
+   "rests_on": [
+    "wp:Origin_of_Guinness_World_Records/p1/s1",
+    "wp:Origin_of_Guinness_World_Records/p1/s5",
+    "wp:Origin_of_Guinness_World_Records/p1/s7",
+    "wp:Origin_of_Guinness_World_Records/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the birds are on passage, their clear whistle is often heard by night over large towns, says an 1899 book.",
+   "key_sha256": "ad2c727539619ad106664829f62678dd1a82420d3df0da573889aa66c43dde0c",
+   "note": "The citation shows Saunders, 1899: \"a clear whistling tlüi, often heard by night over large towns at the times of passage\", and the line keeps \"often\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks run as soon as they have hatched, an 1899 book says, but cannot fly for a month or five weeks.",
+   "key_sha256": "da1de90fa9f9d715e6ae83d9a51aec141a85897f208600792c6ed463c6ae1b81",
+   "note": "Saunders 1899 says \"the young run as soon as they are hatched, though unable to fly for a month or five weeks\"; the line matches the book, its year and the span.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside Europe the name can be cut down to “the golden plover”. It is also called the greater or the Eurasian golden plover.",
+   "key_sha256": "fcdd278829b84fb5aff7c844eabd8b4be898c263056ab9e8dd305fafa0d53b5f",
+   "note": "The article says \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Icelanders call it Heiðlóa.",
+   "key_sha256": "94916772268b3abe7ef8e5c3f3607fce2f57d2a4715c7d3244b899ebda012aa6",
+   "note": "The article says of Iceland \"where they […]\"; \"Icelanders call it\" is a plain rewording of that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it in 1758 and named it Charadrius apricarius. Today it is placed in another genus, Pluvialis.",
+   "key_sha256": "eaa02af9aa252ef951df6b134bb302e08cb6b34fd27e004c3ddd004baaef3f19",
+   "note": "The grounds say \"Swedish naturalist Carl […]\" and \"now placed in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pluvialis, the first word of its scientific name, is Latin for “relating to rain”: people believed that golden plovers gathered in flocks when rain was on its way.",
+   "key_sha256": "b3b774e16a4fec8c56b67f67e47b416520e3003c1b4e816e6a6db0c00805341f",
+   "note": "The grounds say \"The genus name […]'\" and \"It was believed […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word, apricaria, is Latin as well, and has to do with basking in the sun.",
+   "key_sha256": "62e11531ca100f5987c83ae87232f49c41be2f88814681e2541efdaf381da3ca",
+   "note": "The grounds say \"apricaria is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Golden Plover” and uses the scientific name Charadrius pluvialis.",
+   "key_sha256": "5991e76305b98aff5b38cd64e50434d0b68ad9237d9205d2ffdc28f3be97c530",
+   "note": "Saunders 1899, p. 547, is headed \"THE GOLDEN PLOVER. Charádrius pluviális, Linnæus.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length is an 1899 book’s measure; the spread of the wings is Wikidata’s figure.",
+   "key_sha256": "76a85110a1991c2e89f7a13dfeebd41072041cbb8c18496dc904b82a251f7130",
+   "note": "The length 27.9 cm rests on the book's \"Length 11 in.\" (1899), which converts correctly. The 72 cm spread of the wings rests on Wikidata's \"wingspan: 72 centimetre\".",
+   "rests_on": [
+    "number1",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “larvæ” are an 1899 book’s words; the larvæ are the young of the insects.",
+   "key_sha256": "813cdae6024b885ff37eef44cd8f9bd91752ce1a9ff0c395d0456cd6e18a4e87",
+   "note": "The beetle picture is held as a stand-in for \"insects\", and the book says \"insects and their larvæ\". The line says nothing of the larvæ picture, which went unread.",
+   "rests_on": [
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been found on Jan Mayen and in Greenland”, and the map does not draw it: the book says only that the bird has been found there in summer, and sets the two against the lands it visits regularly; neither is filled under its own name.",
+   "key_sha256": "dc60c30afd4af9282dd8054079875d14a92c0a0728a2377b41c577f0ab9b77d3",
+   "note": "The book says \"In summer the Golden Plover has been found on Jan Mayen and in Greenland; while it is a regular visitor to Iceland...\", which sets the two apart from the regular range as the note says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeding as far south as the moors of Brabant, Luxembourg, Germany, and sparingly in Switzerland”, and the map does not draw it: the names stand after “as far south as”: they tell how far south the breeding lands reach, and a limit is not filled.",
+   "key_sha256": "6db1409851dca7431e8cd737314a93dc66c2a6d2781257d929387794e1f8dda0",
+   "note": "The book has \"breeding as far south as the moors of Brabant, Luxembourg, Germany, and sparingly in Switzerland\". The names follow \"as far south as\", so they mark a limit, and the map lists them as not drawn.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Over the rest of the Continent it occurs on migration, passing the cold season in the basin of the Mediterranean, and wandering to Madeira as well as down the coast of Africa to Cape Colony”, and the map does not draw it: “the rest of the Continent” names no land by itself, and the bird only passes there; the basin of the Mediterranean is a sea’s, not a land; to Madeira and down the coast of Africa the book has the bird only wandering, and “to Cape Colony” says how far.",
+   "key_sha256": "1e94c2366e8b966b689343ebb0075a5c007d475c3215e14bb390adf75b1ac710",
+   "note": "The book has \"occurs on migration\" over \"the rest of the Continent\", \"passing the cold season in the basin of the Mediterranean\", and \"wandering to Madeira as well as down the coast of Africa to Cape Colony\". The note reads each part rightly, and the map lists the passage as not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It visits Novaya Zemlya”, and the map does not draw it: the book says only that the bird visits it, and the map fills nothing under that name.",
+   "key_sha256": "c5f3281812f10ff3c3c442e9a35b5012493f56a3540d1edb9b74f156f9ad1ecd",
+   "note": "The book says only \"It visits Novaya Zemlya\", with no season, and the map lists it as not drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far east as the Yenesei, but there the smaller C. dominicus (the subject of the next article) predominates, and becomes its representative in Eastern Siberia”, and the map does not draw it: a limit (“as far east as”) at a river; in Eastern Siberia the book has another, smaller plover in this bird’s place.",
+   "key_sha256": "2041dba9a1da96a576ce7243e66128978cb7a3d841dfa5fdaa46f0e1c08c0065",
+   "note": "The book has \"as far east as the Yenesei\", a limit at a river. It says the \"smaller C. dominicus ... becomes its representative in Eastern Siberia\", so another plover takes this bird's place there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been found in Turkestan, Baluchistan and Sind”, and the map does not draw it: the book says only that the bird has been found there in winter; the three are old names of lands in Asia, and none is filled under that name.",
+   "key_sha256": "e683b76b018c5e6997635c2d29a67eff009638687d806989b991b2f4fdc30d86",
+   "note": "The book has \"In winter our Golden Plover has been found in Turkestan, Baluchistan and Sind\", and the map lists these as named but not drawn. The note's account of the words and of the map matches the grounds.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for Belarus and Denmark, which are marked for sentences of Wikipedia’s. Denmark’s main part is marked “Winters”: the line on the winter below names it as an end of the winter lands. That line’s other winter lands are not filled: the milder parts of Europe, north-west Africa and south-west Asia are no lands of their own, the Mediterranean is a sea, and Algeria, Egypt and Iran would stand apart from the other fills. Russia in Asia is filled whole, though the first line below ends the breeding lands in central Siberia; Russia in Europe is not filled, for no words of the legend or of the lines below name it. Germany, Belgium and Poland, where the bird is declining or gone as a breeder, are not filled. Nor are Canada, Gambia, Pakistan and India, where the last line below tells of strays.",
+   "key_sha256": "97ce25a9a8927222e42d3b69a3377d30e85b1d62b7bc2fec70770e7661f7ccbb",
+   "note": "The map as given matches the note: Belarus breeds and Denmark winters from Wikipedia's sentences, Russia (in Asia) lives, and Germany, Belgium, Poland, Canada, Gambia, Pakistan and India are unfilled. Wikipedia's winter sentence names Denmark as an end (\"from Ireland east […]\"), its breeding range ends \"as far east […]\", and its strays are listed as \"Vagrants\".",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “breeds in the British Islands”. The legend’s word rests on: “most plentifully and generally distributed on its migrations and during the colder months of the year”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e493eba7cd5954e1b87d96cd4bc950a7ad3e5d5b119d8392c2d24cbc616ebb41",
+   "note": "The book has \"breeds in the British Islands\" and \"most plentifully ... during the colder months of the year\", so breeding plus the cold months carries \"All year\". The British Islands hold the United Kingdom.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “breeds in the British Islands”. The legend’s word rests on: “most plentifully and generally distributed on its migrations and during the colder months of the year”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f8f15f0327b8c454e2a68a74a0946c291da7fed01bd764912c399f1bcbd27c6",
+   "note": "The book's \"British Islands\" hold Ireland, and the same words carry breeding and the colder months, so \"All year\" stands. The book does not set Ireland apart.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "65eec5371608bee12f4948739d1dc690d47a378a53f023160a249edba37f2d66",
+   "note": "The sentence opens \"In summer\" and goes on \"while it is a regular visitor to Iceland\". By the ruling of 7 Dec 2026, a summer visit is filled as \"Breeds\". This rests on reading \"In summer\" as covering the clause after \"while\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "be393fb4503272e753cc540dfdc8f23e7984298b8056d7ef390c427911ade8b3",
+   "note": "\"the Færoes\" is the same land as the Faroe Islands, named in the same summer clause \"a regular visitor to Iceland, the Færoes\". By the ruling of 7 Dec 2026 it is filled as \"Breeds\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dbb72248e1f134b85a4193d75ae9d5b1912fd72b8ab4db0411328d0d38b1d25b",
+   "note": "The book says the bird is \"a regular visitor to Iceland, the Færoes and Northern Europe\" in summer, and the ruling makes that \"Breeds\". But the area as given also holds the United Kingdom, Ireland and the Baltic lands, and the grounds do not show whether the book's \"Northern Europe\" covers them; it names Iceland and the Færoes apart from it.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the tundras of Siberia”. The legend’s word rests on: This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: “Siberia” is drawn as Russia in Asia, filled whole. That is more land than the book means: it has the bird only as far east as the Yenesei, and another, smaller plover in its place farther east. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "45452eba573fce2fe9e16df8466f9a318e38e708d34e73634b1f0c0eb078fc44",
+   "note": "\"inhabits the tundras of Siberia\" says the bird is found there, which fits \"Lives\". The named ruling draws Siberia as Russia in Asia, filled whole. The book means only the part west of the Yenesei, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belarus” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Belarus”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "86f01ca5a675008f5e16450ef1b6f9d4b08dc815b17221370ad5f61b1fbaa094",
+   "note": "\"the southernmost breed […]\" says that the bird breeds in Belarus.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Denmark (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “Denmark”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "69bdee821ff612dfafcc82f81d5a17bab946426f18fa42aaa3852856a2a9ffa4",
+   "note": "\"from Ireland east […]\" names Denmark as a limit of the winter range. It is unclear whether the sentence says the bird itself winters in Denmark or only uses it to mark the eastern end.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a6eeec3be6498c3d6ac7c64c15a4bc4221cad0bd5b1de6ec9576d8915c4624a9",
+   "note": "The sentence says \"listed by IUCN […]\" and gives no year. The extinctions it names in Denmark, Belgium and Poland are national breeding statuses, not Red List statuses.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Iceland’s sign of spring",
+   "key_sha256": "e284f3ea70568014a208af2b2961ffa4068dc1cc404719ec27c391dafd325035",
+   "note": "The grounds carry the title: \"in Icelandic folklore […].\"",
+   "rests_on": [
+    "wp:Folklore/p1/s1",
+    "wp:Folklore/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "3c2da52d24dfb1e6900035feff213b2bb5ecc429edbabc183599dcecea753539",
+   "note": "\"Length 11 in.\" is a length, and 27.9 cm is its conversion.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s measure.",
+   "key_sha256": "c00fcf81e3f5cb80f3be9f64593d2e02d794d9df40137ec5167f40ece5f50659",
+   "note": "The figure comes from Saunders, An Illustrated Manual of British Birds, 1899: \"Length 11 in.\" That is an 1899 book.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "95f8d43ce6aac7fbcaf9587cf22982e84916e616e18ac59e66669aabb56ec65d",
+   "note": "Wikidata gives \"wingspan: 72 centimetre\", so \"Wings spread\" names the right measure.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "d92841381c4eb09b0fae862097a6b7d8f084e84dc32ffc39cf5fe7fa8881646b",
+   "note": "The 72 cm comes from Wikidata's item Q21148: \"wingspan: 72 centimetre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "ee246643f8f89ef0204379630f931509b664c124a0938ca0efca4afc2a51510b",
+   "note": "Wikidata gives 'mass: 175 gram' with the role 'adult weight', so 'How heavy' fits the figure.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for an adult.",
+   "key_sha256": "be337855aedd62c0ddec6b7c07fade181c7526602e466e6f61baea07dcab369d",
+   "note": "The figure is Wikidata's and is marked 'adult weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "96fa20cd5708029fef5226281585e036f9ec75727cda8fd41b8ba06b55938d4e",
+   "note": "Saunders 1899 gives 'Length 11 in.', and 27.9 cm is that figure in metric.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "880111b9ebaf6974dbc20fcd19e436010060a1e1d85fb357af23a7f43b793866",
+   "note": "Wikidata gives 'wingspan: 72 centimetre', which is the spread wings.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c0eee5cd5e6e50883924460086fb29834e0fe0ec6919761a405e94f46ad26ce2",
+   "note": "The part holds length, wingspan, weight and plumage descriptions, so 'Size and look' claims nothing beyond them.",
+   "rests_on": [
+    "number1",
+    "wd:P2050",
+    "wd:P2067:2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:lead/p1/s2",
+    "size1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "8ec5382b243cc5d92c2f57acf10aa6322d587f4f1b6c04b4699b46026eb7215b",
+   "note": "Saunders says of the nest 'the eggs, 4 in number', which is the clutch.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "5c923ea080693b0bc94d17d7cb1a8cf02eda96100b27ee16c480660445abaeb4",
+   "note": "The figure comes from Howard Saunders, An Illustrated Manual of British Birds, 1899, so 'An 1899 book' is the right source and year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "4588f09412e7e53aafef8192e4831f118957be9d6cfa961ec77161a0f186b8bd",
+   "note": "Wikidata gives 'egg incubation period: 29 day', which is the days the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "adcafe99127bea2e2696442d0c0b26a9455cb49156de669199859c5a2ea1ef07",
+   "note": "The 29 days is Wikidata's figure, with the British Trust for Ornithology as its source.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-15",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "label-16",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and flight",
+   "key_sha256": "16975a5078c9a52d9e0c7be41917dc1a85665835fc7304d2403f780da329fad4",
+   "note": "The title \"Voice and flight\" stands over the call (\"tuu\"; the 1899 book's \"tlüi\" and spring-call) and the flight (\"rapid and powerful […]\"), so it claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "voice1",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it",
+   "key_sha256": "5ca04a252c7a1f968381874767cde109291523ddbca5f97c6fd76b1e4e03017e",
+   "note": "The sentence opens \"In summer\" and the clause \"a regular visitor to Iceland, the Færoes and Northern Europe\" stands within it. The next words are indeed \"and breeding as far south as\"; the ruling of 7 Dec 2026 is stated as given.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book’s “British Islands” the United Kingdom and Ireland are filled, as “All year”: the book has the bird breeding there and most plentiful in the colder months. Northern Europe is filled whole, as the region that the map has under that name. Russia in Asia is filled whole for the book’s “Siberia”, though the book has the bird only as far east as the Yenesei. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "a6e40fe11ae28a68d89d3cc5feb4f9c37e01ecda3238f1f774f303c0ecaa8819",
+   "note": "The book says it \"breeds in the British Islands\" and is \"most plentifully … distributed … during the colder months\", and \"inhabits the tundras of Siberia as far east as the Yenesei\". The not-drawn list carries the other places the book names.",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1899, but for Belarus, which is marked for a sentence of Wikipedia’s. Northern Europe is filled whole as a region, under “Breeds”: Denmark is not marked apart from it, though the line under Conservation says the bird no longer breeds there. No land is marked “Winters”: the milder parts of Europe, north-west Africa and south-west Asia are no lands of their own, the Mediterranean is a sea, Denmark and Ireland are named only as the two ends of a span, and Algeria, Egypt and Iran would stand apart from the other fills. Russia in Asia is filled whole, though the first line below ends the breeding lands in central Siberia; Russia in Europe is not filled, for no words of the legend or of the lines below name it. Germany, Belgium and Poland, where the bird is declining or gone as a breeder, are not filled. Nor are Canada, Gambia, Pakistan and India, where the last line below tells of strays.",
+   "key_sha256": "ccb00be6f6ec0456f01153597c039eab95f878aed5f19fcd81083815bd4bdfb6",
+   "note": "Most claims hold: Denmark, Belgium and Poland are \"extinct as a […]\", the winter places are a span and limits, and the breeding range runs to \"central Siberia\". But the strays line (\"Vagrants have been recorded…\") is not the last of the lines given; the Conservation lines come after it, so \"the last line below\" is unclear.",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1bfbaf7798679f384f92a0c9044eb3944432a8a35b1ec096aba65dcd29e85298",
+   "note": "\"a regular visitor to Iceland\" is said of the summer, and by the ruling of 7 Dec 2026 a summer visit is filled as \"Breeds\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db9306fc64722f6dc9efd0530ac955e65d16fd50856567cb81f57233060fd38a",
+   "note": "\"the Færoes\" is the same land as the Faroe Islands, and it is named as a regular summer visit, filled \"Breeds\" by the ruling of 7 Dec 2026.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7e89c1d18e8458820ca67f868f9ac98607c497d2fb537bbac755c081a47f45f8",
+   "note": "\"a regular visitor to … Northern Europe\" in summer. The ruling of 7 Dec 2026 fills the region of that name whole, though the book may mean less land by it (e.g. not Denmark or Lithuania as such).",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for Belarus, which is marked for a sentence of Wikipedia’s. Northern Europe is filled whole as a region, under “Breeds”: Denmark is not marked apart from it, though the line under Conservation says the bird no longer breeds there. No land is marked “Winters”: the milder parts of Europe, north-west Africa and south-west Asia are no lands of their own, the Mediterranean is a sea, Denmark and Ireland are named only as the two ends of a span, and Algeria, Egypt and Iran would stand apart from the other fills. Russia in Asia is filled whole, though the first line under the map ends the breeding lands in central Siberia; Russia in Europe is not filled, for no words of the legend or of the lines under the map name it. Germany, Belgium and Poland, where the bird is declining or gone as a breeder, are not filled. Nor are Canada, Gambia, Pakistan and India: a line under the map tells only of strays there.",
+   "key_sha256": "4519a086323eb44df684354ed8c4b09392573220625accf47a178c8c8d5260cb",
+   "note": "The note matches the map's own description (Breeds: Iceland, Faroe Islands, Northern Europe, Belarus; Lives: Russia in Asia; All year: United Kingdom, Ireland; nothing under Winters) and the lines under it ('central Siberia', 'In Denmark, Belgium and Poland it no longer breeds at all', 'Birds that strayed far…'). The note only says where Northern Europe is filled, not why; but the book's words for it are 'a regular visitor to … Northern Europe', not breeding, which the note does not claim.",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “larvæ” are an 1899 book’s words; the larvæ are the young of the insects.",
+   "key_sha256": "737bbea1dc6a6d1483c0f06c781382ba2db769c71af6c9035cbacc6e1100ce27",
+   "note": "The 1899 Saunders manual says \"insects and their larvæ\", so \"the larvæ are the young of the insects\" holds. The flying-beetle picture is judged a stand-in for \"insects\", which matches \"A beetle stands for\".",
+   "rests_on": [
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "“Siberia” is the part of Russia that lies in Asia, and Russia in Asia is filled whole for it. That is more land than the book means: it has the bird only as far east as the Yenesei, and another, smaller plover in its place farther east",
+   "key_sha256": "37b67f3c07de5fedb72dae5787190cec49b7c70dc2feee8425966b810d991b41",
+   "note": "The book says the bird \"inhabits the tundras of Siberia as far east as the Yenesei\" and that \"the smaller C. dominicus … becomes its representative in Eastern Siberia\". That matches the line, which rightly admits that the whole fill covers more land than the book means.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it",
+   "key_sha256": "5c1e977d3ef6de550f89f6323c7d69fb598ef751a52a1b74cc8d6b4ed6c2c7a5",
+   "note": "The sentence opens \"In summer\" and reads \"a regular visitor to Iceland, the Færoes and Northern Europe, and breeding as far south as the moors of Brabant…\". \"Breeding as far south as\" carries breeding in the lands named before it. The line also admits the book may mean less land by \"Northern Europe\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8f94f784391d3de88c373341f6c1108e86c3f2471e0f07607af2457c0eaf1b5b",
+   "note": "Iceland is named: \"a regular visitor to Iceland … and breeding as far south as …\" in summer. Breeding there is carried by the summer visit and the southward limit of breeding.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "08f0d8646bed4e17adb8b9c93aaf75259705d5d529b751d5640779115a225e40",
+   "note": "\"the Færoes\" is the older spelling of the Faroe Islands. Breeding there is carried the same way, by \"In summer … a regular visitor … and breeding as far south as …\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e7876cc0f6a663ee09e43cd3ce554810ab57bedbaf641d078b3b3ba3c68115af",
+   "note": "The book's \"Northern Europe\" is set beside Iceland and the Færoes in a manual of British birds, so it likely means the continent and not the British Isles. The area as filled holds the United Kingdom, Ireland, the Isle of Man, Guernsey and Jersey, which the book's words may not cover.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the tundras of Siberia”. The legend’s word rests on: “Siberia” is the part of Russia that lies in Asia, and Russia in Asia is filled whole for it. That is more land than the book means: it has the bird only as far east as the Yenesei, and another, smaller plover in its place farther east. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0c4d4ac5fe313993d4cde65cc5e4622aaf77e4fb9ecb7e1bef405d0b6994e0da",
+   "note": "\"inhabits the tundras of Siberia as far east as the Yenesei\" names Siberia, the Asian part of Russia, as where the bird lives. That the book means only the western part is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it; the British Islands, which lie in that region, have a place of their own in this legend, for other words of the book",
+   "key_sha256": "c919f03c3ac2382eda1659e6b864f0a417d24da99593ca02002accb3817cbe8d",
+   "note": "The book's words \"In summer … a regular visitor to Iceland, the Færoes and Northern Europe, and breeding as far south as the moors of Brabant…\" set the summer visitor breeding from those lands southward. That carries \"Breeds\". The line itself owns that the book may mean less land by \"Northern Europe\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it; the British Islands, which lie in that region, have a place of their own in this legend, for other words of the book. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a439dbf80abd6d76a03d10950d0e8b78b74ae1ca2543adc6091036f2ab906425",
+   "note": "The book names Iceland as a place the bird is \"a regular visitor\" to \"In summer\", \"and breeding as far south as…\". That reads as nesting there, so \"Breeds\" is carried.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it; the British Islands, which lie in that region, have a place of their own in this legend, for other words of the book. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b4e92a314af9989768a3dc809676637418d7f3cefd6157efba492ce568d4339a",
+   "note": "\"the Færoes\" is an older spelling of the Faroe Islands. The book makes it a summer haunt of the regular visitor that is \"breeding as far south as…\", which carries \"Breeds\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it; the British Islands, which lie in that region, have a place of their own in this legend, for other words of the book. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "947204cb62e3110149d6b855ee30e3f65c2cabc3047411d64cf21b71935f3ea5",
+   "note": "\"Northern Europe\" in an 1899 manual of British birds may set the British Islands apart, and the book's words do not show that it covers the United Kingdom, Ireland, Guernsey, Jersey, the Isle of Man or the Baltic lands. Filling the whole subregion under \"Breeds\" may therefore hold lands the book does not mean.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "622",
+   "verdict": "doubt",
+   "line": "The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. “Northern Europe” is the name of a region of the map’s set, and by the page’s rule for a book the area that has the name is filled whole",
+   "key_sha256": "9cbf22b74abaa1198679a2e669db23f9cfd89dee410eea4adbcc2d988ae14000",
+   "note": "The book does speak of summer, and the next words are \"and breeding as far south as the moors of Brabant\". But it calls the bird only \"a regular visitor\" to Iceland, the Færoes and Northern Europe, so its breeding there is implied, not stated. Filling the map region \"Northern Europe\" whole goes beyond what the book's words can be shown to mean.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "622",
+   "verdict": "doubt",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. “Northern Europe” is the name of a region of the map’s set, and by the page’s rule for a book the area that has the name is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7b9af9d5f6fbceb87548587c477af2786044615dd18858908919946cf583a122",
+   "note": "Iceland is named and the bird is \"a regular visitor\" there in summer. The book never says it nests there: \"Breeds\" rests only on the inference from \"breeding as far south as\", so \"Lives\" is carried but \"Breeds\" is uncertain.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "622",
+   "verdict": "doubt",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. “Northern Europe” is the name of a region of the map’s set, and by the page’s rule for a book the area that has the name is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c6604bc5f7bc2a9dd3b9806d14ffac5bc364988cbb798406e2c74f75adc8289a",
+   "note": "\"the Færoes\" is an older spelling of the Faroe Islands, and the bird is \"a regular visitor\" there in summer. Nesting is only implied by \"and breeding as far south as\", so the legend's \"Breeds\" is not plainly stated.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "622",
+   "verdict": "false",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”: it has the bird breed in these lands, so they are listed under “Breeds”. “Northern Europe” is the name of a region of the map’s set, and by the page’s rule for a book the area that has the name is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6fe942dad10adb7c1b23857bb3c5d0643ae6bb7d0748bafdc3f0e40da33cf958",
+   "note": "In this 1899 British manual, \"Northern Europe\" is set beside Iceland and the Færoes and against Britain, and breeding reaches only \"as far south as\" Brabant. So the book's words do not cover the United Kingdom, Ireland, the Isle of Man, Guernsey or Jersey, which the map's area holds. The name means another land than the map's region, and breeding is not stated.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "The book says this of the summer, and its next words are “and breeding as far south as”. A ruling of 7 Dec 2026 for this page’s maps fills a land that a book has the bird visit in one season, with the season as the legend’s word; the page takes “Breeds” as that word here, because the book goes on to the bird’s breeding. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it",
+   "key_sha256": "19b99273792395e39b47996a69077f3a81c1f81ea2c15972f617cc82b154ddc4",
+   "note": "The sentence does open with “In summer”, and the clause on Iceland, the Færoes and Northern Europe is followed by “and breeding as far south as the moors of Brabant…”. The line reports these words correctly and only states the page's ruling and choice.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "627",
+   "verdict": "doubt",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. A ruling of 7 Dec 2026 for this page’s maps fills a land that a book has the bird visit in one season, with the season as the legend’s word; the page takes “Breeds” as that word here, because the book goes on to the bird’s breeding. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8738774ecbb294d903124f82dc83887da9bab8e8cca32a5235a8a695f98711d4",
+   "note": "The book names Iceland and calls the bird “a regular visitor” there in summer, but never says it nests in Iceland. “Breeds” rests only on the limit “breeding as far south as…”, which implies northern breeding without saying it of Iceland. The ruling gives the season (summer) as the legend's word, not “Breeds”.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "627",
+   "verdict": "doubt",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. A ruling of 7 Dec 2026 for this page’s maps fills a land that a book has the bird visit in one season, with the season as the legend’s word; the page takes “Breeds” as that word here, because the book goes on to the bird’s breeding. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "53d11651f861747f9f27db1d84388f98611c51450b7ea3e20d554bba722e62ab",
+   "note": "“the Færoes” is an older spelling of the Faroe Islands, and the book has the bird as “a regular visitor” there in summer. Nesting there is only implied by the limit “breeding as far south as…”, so “Breeds” is not plainly carried.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pluvialis apricaria",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "627",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “a regular visitor to Iceland, the Færoes and Northern Europe”. The legend’s word rests on: The book says this of the summer, and its next words are “and breeding as far south as”. A ruling of 7 Dec 2026 for this page’s maps fills a land that a book has the bird visit in one season, with the season as the legend’s word; the page takes “Breeds” as that word here, because the book goes on to the bird’s breeding. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "edec0fc013ee5c869801683484e2ea830edbf4622fc3a7c6dfceaf59cbcd7e5c",
+   "note": "The book names “Northern Europe” as a summer “regular visitor” area, and the ruling allows the whole region to be filled even though this book on British birds may not mean the United Kingdom, Ireland or the Channel Islands by it. But “Breeds” is only implied by the limit “breeding as far south as…”; the book does not say the bird nests there.",
+   "rests_on": [
+    "nest3"
+   ]
+  }
+ ]
+}

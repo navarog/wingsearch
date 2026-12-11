@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "324. MYCTERIA AMERICANA, Linn. (THE JABIRU.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The four decimal points (54·0, 26·0, 9·5, 11·5) are raised points. The print goes on with 'Female similar.' after the last word given.",
+   "words": "Description.—Plumage white; bill, naked head, and neck and feet black; naked crop in life red: whole length 54·0 inches, wing 26·0, tail 9·5, tarsus 11·5."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 54·0, as in the words.",
+   "words": "length 54·0 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Hab.' before the words.",
+   "words": "Texas and Central and South America to La Plata."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "This is a majestic bird, the largest of the American Storks; it stands five feet high, and the wings have a spread of nearly eight feet."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The entire plumage is pure white, the head and six inches of the neck covered with a naked black skin; from the black part extend two scarlet bands, the skin being glossy and exceedingly loose, and run narrowing down to the chest."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "Curly double quotation marks round Jabiru in the print (set with a space inside each, which is not counted); 'circum-' / 'stance' is divided at a line end; Yabirú has its acute accent in the print as in the words; Guarani has no accent in the print.",
+   "words": "The name “Jabiru” is doubtless due to this circumstance, for Azara (who gives the Guarani name of the Stork as Aiaiai) says that the Indian word Yabirú signifies blown out with wind."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A small mark stands over the 'r' of 'occurs'; it looks like a spot on the paper, not an accent.",
+   "words": "The Jabiru is but rarely found near Buenos Ayres, but occurs more frequently in Misiones, and in other districts on the northern frontiers of the Republic."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print goes on after 'trees' with a comma and further words, not compared.",
+   "words": "It nests on high trees"
+  },
+  "look4-1": {
+   "same": true,
+   "note": "A tiny speck stands after 'said' at the height of the letter tops; a spot on the paper.",
+   "words": "When the bird is wounded or enraged, this loose red skin is said to swell out like a bladder, changing to an intensely fiery scarlet hue."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Curly double quotation marks round blue-green in the print, set with a space inside each (not counted).",
+   "words": "is said to lay “blue-green” eggs."
+  }
+ }
+}

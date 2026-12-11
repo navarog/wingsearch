@@ -1,0 +1,496 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Himantopus mexicanus",
+ "common": "Black-Necked Stilt",
+ "card": {
+  "id": 39,
+  "common": "Black-Necked Stilt",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 74,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "When not breeding, stilts form closely packed groups and will mob predators.",
+  "power": "Draw 2 [card].",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 272,
+   "page": "792",
+   "lines": [
+    [
+     272,
+     4
+    ],
+    [
+     272,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "H. mexica'uus. (Lat. mexicamis, Mexican. Figs. 545, 546.) Black-necked Stilt. Long-shanks. Lawyer.",
+     "text": "H. mexica'nus. (Lat. mexicanus, Mexican. Figs. 545, 546.) Black-necked Stilt. Long-shanks. Lawyer.",
+     "differences": [
+      {
+       "text_layer": "mexica'uus",
+       "scan": "mexica'nus"
+      },
+      {
+       "text_layer": "mexicamis",
+       "scan": "mexicanus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "H. mexicanus, “Black-necked Stilt”, “Long-shanks”, “Lawyer”: the card's bird under the name it has today",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 272,
+   "page": "792",
+   "lines": [
+    [
+     272,
+     20
+    ],
+    [
+     272,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "Length about 15.00; extent about 30.00; wing 8.50-9.50: tail 2.75-3.25; bill 2.50- 2.75; tibiae bare 3.00-3.50; tarsus 4.00-4.50; middle toe and claw 1 .75-2.00.",
+     "text": "Length about 15.00; extent about 30.00; wing 8.50–9.50; tail 2.75–3.25; bill 2.50–2.75; tibiæ bare 3.00–3.50; tarsus 4.00–4.50; middle toe and claw 1.75–2.00.",
+     "differences": [
+      {
+       "text_layer": "9.50: tail",
+       "scan": "9.50; tail"
+      },
+      {
+       "text_layer": "2.50- 2.75",
+       "scan": "2.50–2.75"
+      },
+      {
+       "text_layer": "tibiae",
+       "scan": "tibiæ"
+      },
+      {
+       "text_layer": "1 .75",
+       "scan": "1.75"
+      },
+      {
+       "text_layer": "8.50-9.50",
+       "scan": "8.50–9.50"
+      },
+      {
+       "text_layer": "2.75-3.25",
+       "scan": "2.75–3.25"
+      },
+      {
+       "text_layer": "3.00-3.50",
+       "scan": "3.00–3.50"
+      },
+      {
+       "text_layer": "4.00-4.50",
+       "scan": "4.00–4.50"
+      },
+      {
+       "text_layer": "1.75-2.00.",
+       "scan": "1.75–2.00."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 272,
+   "page": "792",
+   "lines": [
+    [
+     272,
+     40
+    ],
+    [
+     272,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "U. S. generally, like the Avocet, now rare eastward, though still rather common in Florida; abundant in the West, rather more southerly than the Avocet; in winter S. from Texas and Louisiana to West Indies and S. Am.; breeds indifferently in its regular U. S. range.",
+     "text": "U. S. generally, like the Avocet, now rare eastward, though still rather common in Florida; abundant in the West, rather more southerly than the Avocet; in winter S. from Texas and Louisiana to West Indies and S. Am.; breeds indifferently in its regular U. S. range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 272,
+   "page": "792",
+   "lines": [
+    [
+     272,
+     49
+    ],
+    [
+     273,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "Nest a mere depression at the water's-edge or on heaped vegetation just above the surface in shallow water; eggs 3-4,",
+     "text": "Nest a mere depression at the water’s-edge or on heaped vegetation just above the surface in shallow water; eggs 3–4,",
+     "differences": [
+      {
+       "text_layer": "water's",
+       "scan": "water’s"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    },
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "pyriform, 1.60-1.85 X 1-15-",
+     "text": "pyriform, 1.60–1.85 × 1.15–",
+     "differences": [
+      {
+       "text_layer": "X 1-15-",
+       "scan": "× 1.15–"
+      },
+      {
+       "text_layer": "1.60-1.85",
+       "scan": "1.60–1.85"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 273,
+     "page": "793",
+     "text_layer": "1.25; greenish-drab or pale brownish-olive to dark ochraceous, boldly marked all over with spots and splashes of blackish-brown; they resemble those of the Avocet, but average <lecidedly smaller.",
+     "text": "1.25; greenish-drab or pale brownish-olive to dark ochraceous, boldly marked all over with spots and splashes of blackish-brown; they resemble those of the Avocet, but average decidedly smaller.",
+     "differences": [
+      {
+       "text_layer": "<lecidedly",
+       "scan": "decidedly"
+      }
+     ],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n272/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 272,
+   "page": "792",
+   "lines": [
+    [
+     272,
+     5
+    ],
+    [
+     272,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "Adult ^^9: Mantle, constituted by interscapulars, scapulars, and wings (above and below) glossy black, prolonged up back of neck and on top and sides of head, embracing eyes.",
+     "text": "Adult ♂ ♀: Mantle, constituted by interscapulars, scapulars, and wings (above and below) glossy black, prolonged up back of neck and on top and sides of head, embracing eyes.",
+     "differences": [
+      {
+       "text_layer": "Adult ^^9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 272,
+   "page": "792",
+   "lines": [
+    [
+     272,
+     17
+    ],
+    [
+     272,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "In life the long black wings fohi entirely over the white upper parts and tail, so that the bird looks entirely black above.",
+     "text": "In life the long black wings fold entirely over the white upper parts and tail, so that the bird looks entirely black above.",
+     "differences": [
+      {
+       "text_layer": "fohi",
+       "scan": "fold"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 272,
+   "page": "792",
+   "lines": [
+    [
+     272,
+     5
+    ],
+    [
+     272,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "Adult ^^9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^^9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "Bill black; eyes and legs carmine, latter drying yellowish.",
+     "text": "Bill black; eyes and legs carmine, latter drying yellowish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 272,
+   "page": "792",
+   "lines": [
+    [
+     272,
+     35
+    ],
+    [
+     272,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "792",
+     "text_layer": "Chick, in down: Bill apparently blackish; legs pale. Under parts white; above prettily mottled with black, brown, and tawny or orange.",
+     "text": "Chick, in down: Bill apparently blackish; legs pale. Under parts white; above prettily mottled with black, brown, and tawny or orange.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "nest1",
+     "look1",
+     "habits1",
+     "look2",
+     "look3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 272,
+   "parts": [
+    [
+     "(From \"North American",
+     "G. Elliot.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "nest1",
+  "look1",
+  "habits1",
+  "look2",
+  "look3"
+ ]
+}

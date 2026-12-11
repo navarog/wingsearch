@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with 'Vieill.' in italic, second line 'Japanese Pheasant.'.",
+   "words": "PHASIANUS VERSICOLOR, Vieill. Japanese Pheasant."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The figure 1 of '1857' is cut like a capital I in this type; read as the figure.",
+   "words": "Up to the present time then, 1857, we have no positive evidence that the bird is found elsewhere than in the Island of Japan; yet, from the information I have received from two different sources, it would seem that it also occurs in China."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "No other example having been brought to England, it is from this single male and a female of the common species that all the green Pheasants, now becoming so numerous in the British Islands, have sprung."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'P. versicolor' in italic.",
+   "words": "In form, habits, and disposition, the P. versicolor assimilates more nearly to the Common Pheasant of our"
+  },
+  "habitat1-2": {
+   "same": true,
+   "note": "'P. torquatus' in italic.",
+   "words": "woods than the P. torquatus, and moreover does not exhibit that inclination to wander, so characteristic of the Ring-necks, a circumstance much in its favour."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The figure 1 of '1840' is cut like a capital I in this type; read as the figure.",
+   "words": "About the year 1840 living examples were brought from Japan to Amsterdam, and of these a male and a female were purchased by the late Earl of Derby at a very high price; unfortunately the female died before reaching the menagerie at Knowsley, leaving the Noble Earl in possession of the male only."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'P. Colchicus' is printed with a capital C, as the words have it.",
+   "words": "The P. Colchicus, the P. torquatus, and the P. versicolor readily breed with each other, and, contrary to the usual course of nature, the progeny of either two are capable of reproduction."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Compared with the female of the Common Pheasant, the hen of the present bird has all the markings much stronger, and is altogether of a darker colour."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The words end at 'breast'; the print goes on with a semicolon and further description, which lies after the last word given and is not compared.",
+   "words": "The male has the forehead, crown and occiput purplish oil-green; ear-tufts glossy-green; chin, throat, sides and back of the neck glossy changeable bluish-green; back of the neck, breast, and under surface deep shining grass-green, with shades of purple on the back of the neck and upper part of the breast"
+  }
+ }
+}

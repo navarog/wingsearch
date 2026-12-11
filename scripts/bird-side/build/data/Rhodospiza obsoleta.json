@@ -1,0 +1,492 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rhodospiza obsoleta",
+ "common": "Desert Finch",
+ "card": {
+  "id": 379,
+  "common": "Desert Finch",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 26,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These finches are not restricted to deserts – they also frequent towns and agricultural areas.",
+  "power": "Lay 1 [egg] on this bird for each other bird in your [grassland].",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-5",
+   "leaf": 125,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     125,
+     0
+    ],
+    [
+     125,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "unnumbered page",
+     "text_layer": "ERYTHROSPIZA OBSOLETA. Rosy-winged Finch.",
+     "text": "ERYTHROSPIZA OBSOLETA. Rosy-winged Finch.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Erythrospiza obsoleta, “Rosy-winged Finch”: the card's bird under an older genus name",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 125,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     125,
+     5
+    ],
+    [
+     125,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "unnumbered page",
+     "text_layer": "Tus is one of the most charming of the insessorial birds inhabiting the great plains of Central Asia, and forms a part of a group of Finches characterized by many harmonious tints. ‘To state the range of the present bird over the highlands of Asia is beyond my power; it appears to be as familiar to the Kirghiz and other inhabitants of those desert countries as the Greenfinch and Chaffinch are to the people of England; and so stationary does it appear to be, that it never crosses the Himalayas towards the south and but seldom descends to the lower countries of Russia and Siberia on the north.",
+     "text": "This is one of the most charming of the insessorial birds inhabiting the great plains of Central Asia, and forms a part of a group of Finches characterized by many harmonious tints. To state the range of the present bird over the highlands of Asia is beyond my power; it appears to be as familiar to the Kirghiz and other inhabitants of those desert countries as the Greenfinch and Chaffinch are to the people of England; and so stationary does it appear to be, that it never crosses the Himalayas towards the south and but seldom descends to the lower countries of Russia and Siberia on the north.",
+     "differences": [
+      {
+       "text_layer": "Tus is one",
+       "scan": "This is one"
+      },
+      {
+       "text_layer": "‘To state",
+       "scan": "To state"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 125,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     125,
+     38
+    ],
+    [
+     125,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "unnumbered page",
+     "text_layer": "In the winter plumage the bills are yellowish horncolour, with small black feathers at the base of the mandibles.",
+     "text": "In the winter plumage the bills are yellowish horn-colour, with small black feathers at the base of the mandibles.",
+     "differences": [
+      {
+       "text_layer": "horncolour",
+       "scan": "horn-colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1883-5",
+   "leaf": 125,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     125,
+     40
+    ],
+    [
+     125,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "unnumbered page",
+     "text_layer": "Total length 5 inches",
+     "text": "Total length 5 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 125,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     125,
+     15
+    ],
+    [
+     125,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "unnumbered page",
+     "text_layer": "I am also able to give a drawing from very perfect specimens of both sexes, killed in the height of summer, when the bills are black and the markings of the plumage delicate and beautifully contrasted.",
+     "text": "I am also able to give a drawing from very perfect specimens of both sexes, killed in the height of summer, when the bills are black and the markings of the plumage delicate and beautifully contrasted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size22",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 125,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     125,
+     17
+    ],
+    [
+     125,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "unnumbered page",
+     "text_layer": "I have made a point of speaking of the colouring of the bill, because, as in the Sparrow and many other fringilline birds, this organ is totally different at opposite periods of the year.",
+     "text": "I have made a point of speaking of the colouring of the bill, because, as in the Sparrow and many other fringilline birds, this organ is totally different at opposite periods of the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size23",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 125,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     125,
+     35
+    ],
+    [
+     125,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "unnumbered page",
+     "text_layer": "The male, in summer plumage, has a very narrow reddish brown band across the forehead, while in the female the face is uniform; crown of the head and upper surface of the body, chest, and flanks greyish brown; centre of the abdomen and under tail-coverts white; centre of the wings rosy red; primaries and tail-coverts black, largely margined with white feathers.",
+     "text": "The male, in summer plumage, has a very narrow reddish brown band across the forehead, while in the female the face is uniform; crown of the head and upper surface of the body, chest, and flanks greyish brown; centre of the abdomen and under tail-coverts white; centre of the wings rosy red; primaries and tail-coverts black, largely margined with white feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range3",
+     "number1",
+     "size21",
+     "size22",
+     "size23"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 125,
+   "parts": [
+    [
+     "Erythrospiza obsoleta, Licht.,",
+     "iv. p. 168."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 125,
+   "parts": [
+    [
+     "When that celebrated",
+     "the figure."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 125,
+   "parts": [
+    [
+     "Dr. Scully, in",
+     "(Passer montanus)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 125,
+   "parts": [
+    [
+     "Near Yarkand, in",
+     "of poplars."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 125,
+   "parts": [
+    [
+     "It has a very",
+     "is Zumochuk."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 125,
+   "parts": [
+    [
+     "“Tt lays in May,",
+     "(Populus balsamifera)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 125,
+   "parts": [
+    [
+     "A nest, obtained",
+     "be formed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 125,
+   "parts": [
+    [
+     "The nest is of",
+     "5 lines."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 125,
+   "parts": [
+    [
+     "The egg-cavity is",
+     "in. 25 lm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 125,
+   "parts": [
+    [
+     "The eggs are",
+     "fairly glossy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 125,
+   "parts": [
+    [
+     "In size they",
+     "57-5 lines.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 125,
+   "parts": [
+    [
+     "Total length 5",
+     "of life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range3",
+  "number1",
+  "size21",
+  "size22",
+  "size23"
+ ]
+}

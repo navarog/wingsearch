@@ -1,0 +1,1117 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cairina moschata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This large duck lives wild, and as a domestic bird too: people have domesticated the species.",
+   "key_sha256": "ec0cded65bc5dabdc400ed799b0cca08997149b647460d5c0ca2b562c010c2ed",
+   "note": "The grounds give 'a large duck', 'The species has […] speak of 'wild birds', so the bird is both wild and domestic.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Native Americans have bred it since before the time of Columbus. Several of their cultures already kept it as a domestic bird when he arrived.",
+   "key_sha256": "5fe4bcaad0360305dec33650e9aa68a5740dbb0b4a72b88c7ee9f656d021633c",
+   "note": "The grounds say 'bred since pre […] … when Columbus arrived'; 'several' fairly renders 'various'.",
+   "rests_on": [
+    "wp:Description/p4/s2",
+    "wp:Domestication/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Domestic Muscovy ducks are heavier than wild ones, and not so good at flying far.",
+   "key_sha256": "c56563e327941a7f6aacf2e81390551e6ab207a40d3bbf7af85d3a6bdae7fcae",
+   "note": "The grounds say they 'are heavier and […]', and the context is the domestic Muscovy duck.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that everyone is familiar with this duck in its domestic state, but that the wild bird is little known.",
+   "key_sha256": "e6cd78fdb10dbf7e9db41419cd610574a0f826002059637bc636ec50a20e53fb",
+   "note": "The grounds are Sclater and Hudson, Argentine Ornithology, 1888–89: 'Everyone is familiar with this species in its domestic state … but the wild bird … is little known.'",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 76–84 cm",
+   "key_sha256": "e909fa9cb46ef3ca518796cfce8010a9fcb3782362c6330284fde841919a2b65",
+   "note": "The sentence says 'The males are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 71–76 cm",
+   "key_sha256": "dd8f2b750dc535fc5786d64862b1c22f406f2f8387de38f3288d628a20754986",
+   "note": "The sentence says 'females are 71 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings, spread: 137–152 cm",
+   "key_sha256": "3f207f91961cd3dbc104b43d984ae98d3d4ab83853c244d77ecf410059624b5d",
+   "note": "The sentence says 'The wingspan is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: up to 3 […]",
+   "key_sha256": "90c648bd438a2edbcb3f7b6751f2666ef00a8bab7c0876006e733ae05bfa1bcd",
+   "note": "The sentence says males 'weigh up to […]', and the line keeps the 'up to'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 1.25 kg",
+   "key_sha256": "451a27fb15811467bcec1d66bacac210dca0da23265cdfdef38ad5a98b1271d1",
+   "note": "The sentence says females are '1.25 kg (2.8 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly black, and each wing has big patches of white. A male’s back and wing feathers are glossy and shimmer with colour; a female looks duller.",
+   "key_sha256": "21e50dccbf32a9308405c7e7905b5f9632e0fbdd091b1034498a78f0666f9fc9",
+   "note": "The grounds say 'predominantly black, with […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the bill begins there is a knob, blackish or dark red, about the colour of the bare skin on the face. The female is smaller and lacks the big knob, and her face is feathered.",
+   "key_sha256": "741be7feb69c3476d07c35fec2b60c6a50b2d3f4f0215958289664fe7d2bb318",
+   "note": "Matches 'blackish or dark […]' and 'smaller, with a […]'.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes the back as “greenish purple” and the tail as “bright shining green”, and gives these measures:",
+   "key_sha256": "5bcf801bc32e7e728df590d229df4b8ee65a2b4f0e8b7866fb50657c7bfc1419",
+   "note": "Sclater and Hudson's Argentine Ornithology, 1888–89, gives 'back greenish purple' and '...tail bright shining green', followed by the measures.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It normally lives in swamps with forest, on lakes and streams, and on nearby grassland and among farm crops.",
+   "key_sha256": "0fef77900948310dec8be80863e1e0d040c48f8c380615a59585a18946d908d6",
+   "note": "Keeps 'normally' from 'normally inhabits forested […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the night it often goes up into trees to roost.",
+   "key_sha256": "8178ba643ab34f20950c1d93de65014a6e47722e2079f9598d485a87fea098b3",
+   "note": "Keeps the hedge in 'often roosts in […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of the tropics, and it does not migrate. Even so, it can get used to cooler climates well.",
+   "key_sha256": "ee3c516a6fc60fbc0d468348070adeec078d25f0cc7b16034782fd3c907a142e",
+   "note": "Rests on 'is a tropical […]' and 'This non-migratory species'.",
+   "rests_on": [
+    "wp:Description/p4/s4",
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It thrives even at −12 °C, and it can live through weather colder than that.",
+   "key_sha256": "00a9d6490316b82ca1da4b4a76c9c9f7e8a08d3ed6f7191b4b3f13fd0c8d1f23",
+   "note": "Matches 'thriving in weather […]'.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Part of its diet is plant material: seeds, leaves, stems and roots of grasses and water plants, and land plants too, farm crops among them.",
+   "key_sha256": "f8eeb32d4e33d66915221114fe20b6fe57833c3bdc426739286e1901a66621a0",
+   "note": "Matches 'roots, stems, leaves […]'. 'Part of' is fair, because the diet also includes animals.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats animals: amphibians, crustaceans, insects, millipedes, reptiles, small fish, spiders and worms.",
+   "key_sha256": "a501dce2a168f19fb2dc711b9b1c879e1e336ca98fa75312427e766d76959bf7",
+   "note": "The line lists the same animals as 'small fish, amphibians […]', only reordered.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In their first few weeks, chicks eat grass, corn, grain and insects, and nearly anything that moves.",
+   "key_sha256": "fcc1bac103401751e5bb2c78826bde6e44d180435d82fd0630ad10c5031a10c9",
+   "note": "Matches 'For the first […]'.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 8–15 eggs",
+   "key_sha256": "4ae3b696304bcaf1ea81f7ae7556fdf10141150ba97c634c0520193931f1c64b",
+   "note": "The figure matches 'lays a clutch […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 30–31 days",
+   "key_sha256": "a53161c5b25e941946ea6dc9730d213249c5aa4f6486bdf34d36e816e36bc4ae",
+   "note": "The ground says the eggs \"are incubated for […]\". The figure, its span and its name all match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 6.2–7.1 cm",
+   "key_sha256": "6f920bf19e5bf3d6434a0fdc19755522de66b013c8924faa62ea4d8a304a8d40",
+   "note": "The ground says \"The eggs measure […] ... in length\". The figure is the length, not the width, and the number and unit match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female usually lays her white eggs in a hole or a hollow of a tree.",
+   "key_sha256": "899f7cad0159ea84177af89c07a8d25769fc11c76e62c80cb68d36ee4eb15b6e",
+   "note": "The ground says \"lays a clutch […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hen sits on the eggs. Once a day she leaves the nest, for 20 minutes up to an hour and a half; then she drinks, eats, passes droppings and sometimes bathes.",
+   "key_sha256": "bc67768fe4fe10c9b1f66b53cbac9f0345d7576bcb923723e3a22d3e7267bfb1",
+   "note": "The ground says \"leave the nest […]\". The span and \"sometimes\" are kept. \"The hen sits on the eggs\" restates \"The sitting hen\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hen’s call is a quiet, trilling coo. The drake, the male duck, calls low and breathy.",
+   "key_sha256": "4b151cbe1abaa6042aab254d098380e38cce1996dca93b11d868bb82e12a4d77",
+   "note": "The ground says \"The drake (male […]\". The line keeps both calls and gives each to the right sex.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like the mallard, Muscovy ducks form no lasting pairs.",
+   "key_sha256": "61f69124efd7e44551690e820b63730a50c89adf3b7d29554091f48e35dbfcc9",
+   "note": "The ground says \"like the mallard […]\". \"No lasting pairs\" is a plainer wording of the same.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "pair1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often the drake keeps close to his brood for several weeks. He walks along with the young when they go looking for food, and protects them.",
+   "key_sha256": "c2f6cedf94ae92da8bb75144474faf3fa974c3d6b2ab9b05638d1c00faa8125f",
+   "note": "The grounds say \"Often, the drake […]\" and \"will walk with […]\". \"Often\" and \"several weeks\" are kept. \"His brood\" only reads the source's \"the brood\" as the drake's.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For about 10 to 12 weeks, typically, a feral chick keeps to its mother.",
+   "key_sha256": "63bb099e8ed94631cd5d2ce97b0c3afc6321aaf7e5d276c72351f16fa8d38bd7",
+   "note": "The ground says \"feral chicks ... typically stay with […]\". Both \"typically\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick’s body cannot make all the heat it needs, above all in temperate regions, so the chicks keep close to their mother, most of all at night.",
+   "key_sha256": "3f298c9f785f5d8b27c99b4423e8c0924e3e554a889a1f98fe99dbcaad1c4e3b",
+   "note": "The ground says \"Their bodies cannot […]\". Both uses of \"especially\" are kept, as \"above all\" and \"most of all\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s7",
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s line of range, “Central and South America”. For its Central America seven lands are filled: Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua and Panama. “Buenos Ayres”, which the book gives as the southern limit of a few stragglers, is not drawn by itself; “About this map” lists it.",
+   "key_sha256": "90a85d59f6aa230a97311a87e08476a66bc2a7869d8cdf7eeca6b3b8f5d98eb0",
+   "note": "The legend fills South America and seven Central American lands (Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama) for the book's \"Central and South America\". The map's rule text lists \"as far south as Buenos Ayres\" as \"Named in the book, not drawn\", matching the book's \"a few stragglers are seen as far south as Buenos Ayres\". One small point: the legend gives South America under the book's words \"South America\" rather than the full phrase, which reads as the same line split in two.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native range begins in Mexico and in the lower valley of the Rio Grande in Texas. In the south it reaches Argentina and Uruguay.",
+   "key_sha256": "85f831212c01144a79f0856989dcc104c72891e22bc61ca5f64b9782eebc413f",
+   "note": "The line matches \"native to the […]\"; it adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States it counts as native only in three counties of southernmost Texas: Hidalgo, Starr and Zapata.",
+   "key_sha256": "f0132fa662ae3c185e2cca5e3607342ead21b3f23656f8be61a009c795d7ea55",
+   "note": "The grounds say the bird is \"considered a non […]\", which is what the \"only\" says.",
+   "rests_on": [
+    "wp:Feral_birds/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In places, Central and Eastern Europe, Australia, New Zealand and the United States have feral ducks, birds whose ancestors were domestic.",
+   "key_sha256": "e9c2e5e5f3ada34c18733e9a85586f00d21ed42ad78fbba6af50cc7c9cac5245",
+   "note": "\"Can be found locally\" carries \"in places\", and \"feral birds with […]\" carries the gloss; the same four lands are named.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Feral_birds/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says a few stragglers of the wild bird are seen as far south as “Buenos Ayres”, where its writer had met with eight or nine.",
+   "key_sha256": "33cecafc66ba382ec2db7b213d305c4ebbb194aee8c74934fd2dff419aff8bc2",
+   "note": "Sclater and Hudson, Argentine Ornithology, 1888–89, says \"a few stragglers are seen as far south as Buenos Ayres, where I have met with eight or nine examples\" of the wild bird. The book has two authors, but the \"I\" is one writer, so \"its writer\" holds.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of the east of its range it is somewhat uncommon; too much hunting is the cause.",
+   "key_sha256": "29078a930c845dec0aef36f3b2ef1d79c37cdcffedfaadef68335db110c375c1",
+   "note": "The grounds say \"somewhat uncommon in […]\"; the hedges \"somewhat\" and \"much of\" are kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the feral populations, some have a name for turning into pests now and then.",
+   "key_sha256": "ba495e123a2060cf46a42c83c25f6b2f028a7c2956dfd0ff7e01cf2b6dd2aa9d",
+   "note": "\"Some feral populations ... have a reputation […]\": the line keeps both \"some\" and \"on occasion\".",
+   "rests_on": [
+    "wp:Feral_birds/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A feral Muscovy duck may nest on the balcony of an apartment, under the overhang of a roof, or under shrubs in a yard.",
+   "key_sha256": "c9463a5512fde75b6e6e0b14a86637959ab66e26a82e5bc1452164f100e46017",
+   "note": "\"Can breed ... nesting ... under shrubs in […]\" carries the line, and \"may\" keeps the hedge.",
+   "rests_on": [
+    "wp:Feral_birds/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Put into English, the bird’s scientific name means “musky one from Cairo”. The Cairo part goes back to a mistake: the belief that these birds came from Egypt.",
+   "key_sha256": "3f539186a5ae2d233525865b959a62366f76753517d289e46606ac6ce961ece2",
+   "note": "The grounds say the genus name Cairina \"traces its origin to ... the mistaken belief […]\" and give the translation \"the musky one […]\".",
+   "rests_on": [
+    "wp:Genus_name_\"Cairina\"/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even in Russian the bird is not named for Moscow: its Russian name means “musk duck”.",
+   "key_sha256": "860764a96f304ba50df90c9d7183a3c06ffe8a0ffc70e4e86567f8fc89ddcabd",
+   "note": "The grounds say the Russian name \"muskusnaya utka ... means […]\".",
+   "rests_on": [
+    "wp:Species_name_\"moschata\"/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Muscovy” is what the lands around Moscow, in Russia, used to be called. Yet these ducks are not native there.",
+   "key_sha256": "ada64f1560eac7e1e6f67cdbf58c67e4ee00ed397ac00cf1c3df234da0cc840b",
+   "note": "The grounds say \"Muscovy\" is \"an […]\". The line leaves out the point about introduction, which is allowed.",
+   "rests_on": [
+    "wp:Common_name_\"Muscovy\"/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody is quite sure how the name arose. Very likely that happened between 1550 and 1600.",
+   "key_sha256": "449ca0ae7abc91ecf3757daa5ec5d5d037f91845d6b7768cb21f3196449d521c",
+   "note": "The line follows \"It is not […]\", and the hedge \"very likely\" is kept.",
+   "rests_on": [
+    "wp:Common_name_\"Muscovy\"/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus was the first to describe the species for science, in 1758. He called it Anas moschata, which means “musk duck”.",
+   "key_sha256": "274262a6f52289386807817b977f2d43ca7e8bbda29fd11e442dd49007cc58b8",
+   "note": "The line matches \"first scientifically described […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Ray wrote that the English name does not come from Muscovy: it comes, he said, from the rather strong smell of musk that the bird gives off.",
+   "key_sha256": "ecf5c4e8c91f4654cd7c64c3a80bac67ecdf6e2b5a46bef26d43cf44eb3da46a",
+   "note": "The line matches Ray's \"this is not […]\".",
+   "rests_on": [
+    "wp:Species_name_\"moschata\"/p2/s6",
+    "wp:Species_name_\"moschata\"/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1888–89 heads its account “Cairina moschata” and “Muscovy Duck”. It gives two names used “in the Argentine country”: “Pato creollo (Creole Duck)” for the domestic bird and “Pato real” for the wild one.",
+   "key_sha256": "b8e0843f638118a425e422c3da73a57eb977d60be62fe8b524bcf21abf94f708",
+   "note": "The heading and both names are the book's. But \"called in the Argentine country\" is said only of the domestic \"Pato creollo\"; the wild bird is just \"called Pato real\", and the line sets both under that phrase.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s 73.7 cm is its 29·0 inches, said in centimetres.",
+   "key_sha256": "be60709bbcb59e9122b174d7e47e44b0078b6975660c480b9778f307a3313949",
+   "note": "The book's \"length 29·0 inches\" is 73.66 cm, which rounds to the page's 73.7 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the article, a female weighs roughly half as much as a male.",
+   "key_sha256": "bc4633355978b01bedc336605b1f7d507cf5fd43734cf3c0ca58e73024e3f8d5",
+   "note": "The article says of the females \"roughly half the […]\", and the line keeps \"roughly\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a frog for “amphibians” and a snake for “reptiles”. All four words are Wikipedia’s.",
+   "key_sha256": "f10e172a65450950defab0e0a01333ae8fa3c70b5f1af04695bd7b178c6cbbd9",
+   "note": "\"seeds\", \"amphibians\", \"reptiles\" and \"insects\" all stand in the diet sentence. The beetle, frog and snake are each held as a \"stand-in\" for their word.",
+   "rests_on": [
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Buenos Ayres”, and the map does not draw it: a limit (“as far south as”), and the book has only a few stragglers there.",
+   "key_sha256": "14fec3aad098bf7668780a770c5605aac83c04a3df270f67d799e848984083c5",
+   "note": "The book's words are \"a few stragglers are seen as far south as Buenos Ayres\": a limit, and only stragglers there.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89, and so are seven lands for the book’s Central America: Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua and Panama. Mexico is filled for a sentence of Wikipedia’s, which names it as a northern end of the range. South America is filled whole, though the first line below ends the range at Argentina and Uruguay, and the book has only a few stragglers as far south as “Buenos Ayres”. Texas is not filled: there the first line names only the lower valley of the Rio Grande, and the line under it counts the bird as native in just three counties of southernmost Texas. Australia, New Zealand, the United States, and Central and Eastern Europe are not filled: the article names them for feral ducks, found in places. Russia and Egypt, which come up among the bird’s names, are not filled: the duck is not native to Russia, and that it came from Egypt was a mistaken belief.",
+   "key_sha256": "2a53e64c7a99080a7ce013ec12217cdefe06a8451932f44830ea1ff91de5cb11",
+   "note": "Each claim rests on its ground. The map comes from \"Central and South America\" in the book; Mexico from \"from the Lower […]\"; Texas from \"Hidalgo, Starr and […] ... considered indigenous\". The feral lands are named for ducks \"found locally\", the ducks are \"neither native\" to Russia, and the Egypt origin was a \"mistaken belief\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:lead/p1/s1",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wp:Feral_birds/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Feral_birds/p1/s1",
+    "voice1",
+    "wp:Common_name_\"Muscovy\"/p1/s1",
+    "wp:Genus_name_\"Cairina\"/p1/s1",
+    "wp:Species_name_\"moschata\"/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The legend’s word rests on: “the wild bird, called Pato real, is little known, although a few stragglers are seen as far south as Buenos Ayres”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a3655de3dcb104b2cbeaf26e29989b956cef0febac3b84978baaf3519ca2137f",
+   "note": "The book's range line \"Central and South America.\" names South America as a place where the bird is found, which carries \"Lives\". Under the rule the whole area is filled though the book likely means only part of it (Chile, the Falklands). The quoted straggler sentence does not itself carry \"Lives\"; the range line does.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Belize” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3b97e24203901eb697890d1b273613256356cf1a80ba0a9f1ac4b009c83e41e0",
+   "note": "The book's words \"Central and South America\" name a region, not Belize by any name of it. The rule needs the book's words to name the area itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Costa Rica” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d1cbe8c4f8249a7403ce6d83d80b545f374aa7fec06f85b298cca116c28f5219",
+   "note": "\"Central and South America\" does not name Costa Rica, by an older, shorter or any other name. It is only a broad region.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “El Salvador” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8ad0136dd44d09b0fa006d30ef34e0cd3177e8e72c15699cf2f54a17786a9803",
+   "note": "\"Central and South America\" does not name El Salvador. The book names no country here.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "85b25fcd0d4e831af0cb062591f55f62365faf5d9144f9932ff53de85f276e4e",
+   "note": "\"Central and South America\" does not name Guatemala. A region name does not carry the fill of a single country under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Honduras” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bd5b83eb60ef168ff12f8d0c8075f158891b4ddfb6283b71a6ca58139a8b70d2",
+   "note": "\"Central and South America\" does not name Honduras. The book's words name only a broad region.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Nicaragua” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32845d14cc3c1b5be33ad331909cbe1506d08d13d020e7189aa0df39dec794e9",
+   "note": "\"Central and South America\" does not name Nicaragua. No area of the map's set is named in these words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Panama” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "65d9335c6c1a057d4bdee5d2c3837ad27f7e45c87845cfb6c25090188fa6f96a",
+   "note": "\"Central and South America\" does not name Panama. The book's words are a regional heading, not the name of this area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "9ae463825f139d4b4c797a45f5643b0b284338324daa8a04982fc7fc4ba027dd",
+   "note": "The sentence calls the bird \"native to the […]\". Mexico is named as an end of a range the bird is native to, which carries \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ced9a577db96e963d38d8b9ac485b7b6d6acfc7561cf497695f19aee74d1d2e2",
+   "note": "\"It is not […]\" names no other Red List category and no year. It does not go against \"least concern\" (2021).",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild duck that people tamed",
+   "key_sha256": "b7d5e6e1217f4088a86cd08e24902bd7a7403af0532c6541d45994ce2de60f8e",
+   "note": "The grounds say the bird lives wild and that \"The species has […]\", bred by Native Americans since pre-Columbian times. \"A wild duck that people tamed\" claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s2",
+    "wp:Domestication/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a book of 1888–89",
+   "key_sha256": "fc6660faa9c7cf169b429a60a1f550dccd3090dbd8faedb435cdbd9a51151cf4",
+   "note": "The book gives \"whole length 29·0 inches\" and is dated 1888–89. 29.0 in is 73.7 cm, so the row name and the figure match.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f3da135129720eafac9da053df4b51daa89cb4021a44fb154079515e5a60b43c",
+   "note": "The rows below are lengths, wingspan, weights (\"76–84 cm\", \"137 to 152 cm\", \"up to 3 […]\") and plumage and knob descriptions. All of that is size and look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s6",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\", and the words introduce exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d6015a8cb4e2bcd8a97b4bf26144b25f9a3388cb2860886f4a900a12114484e8",
+   "note": "The rows below are calls (\"low breathy call\", \"quiet trilling coo\"), not forming stable pairs, and the drake's and chicks' brood behaviour. That is behaviour and voice, and the title claims no more.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p1/s7",
+    "wp:Reproduction/p1/s7",
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America and Central America are both filled whole for the book’s line of range, “Central and South America”. “Buenos Ayres”, which the book gives as the southern limit of a few stragglers, is not drawn by itself; “About this map” lists it.",
+   "key_sha256": "e0ece458629cadafa95209ae7bb2f335728e76697590252369968200eeb76c25",
+   "note": "The legend and map grounds show South America and Central America filled under Lives for the book's \"Central and South America\". They list \"as far south as Buenos Ayres\" as \"Named in the book, not drawn\", and the book gives it as the southern limit of \"a few stragglers\".",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Cairina moschata” and “Muscovy Duck”. It says the domestic bird is called “Pato creollo (Creole Duck)” in “the Argentine country”, and the wild bird “Pato real”.",
+   "key_sha256": "ba11fad350b84f411641e0bc01d452f8c366380700359aa1830be33942543d82",
+   "note": "The heading reads \"CAIRINA MOSCHATA (Linn.). (MUSCOVY DUCK.)\". The text says the domestic bird is \"called in the Argentine country Pato creollo (Creole Duck)\" and the wild bird is \"called Pato real\", in a book dated 1888–89.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America and Central America are filled from a book of 1888–89. South America is filled whole, though the first line below ends the range at Argentina and Uruguay, and the book has only a few stragglers as far south as “Buenos Ayres”. Texas is not filled: there the first line names only the lower valley of the Rio Grande, and the line under it counts the bird as native in just three counties of southernmost Texas. Australia, New Zealand, the United States, and Central and Eastern Europe are not filled: the article names them for feral ducks, found in places. Russia and Egypt, which come up among the bird’s names, are not filled: the duck is not native to Russia, and that it came from Egypt was a mistaken belief.",
+   "key_sha256": "bbf78d5a92c263deb27eea3a95ef8d60df27e55656e0a02a535e4b987e0e3cbf",
+   "note": "Each claim matches its ground: the range runs \"south to Argentina […]\", there are only \"a few stragglers\" at Buenos Ayres, and the bird is indigenous only in \"Hidalgo, Starr and […]\". Feral birds are \"found locally\" in the lands named, the ducks are \"neither native\" to Russia, and Egypt rests on \"the mistaken belief\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wp:Feral_birds/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Feral_birds/p1/s1",
+    "voice1",
+    "wp:Common_name_\"Muscovy\"/p1/s1",
+    "wp:Genus_name_\"Cairina\"/p1/s1",
+    "wp:Species_name_\"moschata\"/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d59882ce79ecbe308b26596a39ec09ca07dd2c3bd7c12837a8a260309427127a",
+   "note": "The book's words \"Central and South America\" name Central America. The area as given also holds Mexico, which \"Central America\" does not commonly cover and which the book's words do not name, so the whole fill is not carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Nest boxes have helped the Muscovy duck in Mexico.",
+   "key_sha256": "8c9c49a7830636b4487b4de47742264d347452c0d7dc4eb492ea5056b86b3cff",
+   "note": "The ground says \"The Muscovy duck […]\", and the line says only that.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s line of range, “Central and South America”. Central America, the other region of that line, is not filled: the book names no single land of it, and its words do not say whether they take in Mexico. “Buenos Ayres”, which the book gives as the southern limit of a few stragglers, is not drawn by itself. “About this map” lists both.",
+   "key_sha256": "9c60483deb143fc3a22498d6b7c0938883852d071344ba29b5ea4f0e47aa057b",
+   "note": "The book gives the range as \"Central and South America\" and has stragglers \"as far south as Buenos Ayres\". The map grounds show South America filled and \"Central; as far south as Buenos Ayres\" listed as named but not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Central”, and the map does not draw it: Central America, the first of the two regions in the book’s line; the book names no single land of it, and its words do not say whether they take in Mexico.",
+   "key_sha256": "ba6f9771af77d204cfe1068bfb3936d6b3730b766ef24b72a8ce0a553eba1324",
+   "note": "The book's line \"Central and South America\" names Central America as its first region and no single land within it. The page shows \"Central\" as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Mexico is filled for a sentence of Wikipedia’s, which has nest boxes helping the bird there. Central America, which the book names beside South America, is not filled: the book names no single land of it, and its words do not say whether they take in Mexico. So the map shows less than the first line below says: there the range runs on from Mexico to Argentina and Uruguay. South America is filled whole, though that line ends the range at Argentina and Uruguay, and the book has only a few stragglers as far south as “Buenos Ayres”. Texas is not filled: there the first line names only the lower valley of the Rio Grande, and the line under it counts the bird as native in just three counties of southernmost Texas. Australia, New Zealand, the United States, and Central and Eastern Europe are not filled: the article names them for feral ducks, found in places. Russia and Egypt, which come up among the bird’s names, are not filled: the duck is not native to Russia, and that it came from Egypt was a mistaken belief.",
+   "key_sha256": "94fb3f3cf22e7b0fceffe35453259972211b58963b111e5b3093cdb9443317bc",
+   "note": "Each claim matches its ground: the 1888–89 book, nest boxes in Mexico, the range \"south to Argentina […]\", the bird \"indigenous\" only in three Texas counties, and feral ducks found \"locally\". The ground also says the ducks are \"neither native\" to Russia and that the Egypt origin was a \"mistaken belief\".",
+   "rests_on": [
+    "range1",
+    "wp:Ecology/p2/s1",
+    "range1",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wp:Feral_birds/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Feral_birds/p1/s1",
+    "voice1",
+    "wp:Common_name_\"Muscovy\"/p1/s1",
+    "wp:Genus_name_\"Cairina\"/p1/s1",
+    "wp:Species_name_\"moschata\"/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "517251579bab9d1d6992e87df12a58895b91119e3a3817a0341173f14bd02e91",
+   "note": "\"has benefited from […]\" says the bird is present there without a hedge, which carries a \"Lives\" fill. The hedge \"somewhat uncommon\" applies to the eastern part of the range, not to Mexico.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Feral birds can breed by lakes in towns and suburbs, and on farms.",
+   "key_sha256": "ec687851440ea12398c73ee979691c8d253240a45c009a036e0b08a78bec2334",
+   "note": "The line matches \"Feral Muscovy ducks […]\", and the hedge \"can\" is kept. It leaves out the nest sites, which is allowed.",
+   "rests_on": [
+    "wp:Feral_birds/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Tropical as it is, this duck thrives even at −12 °C, and it can live through weather colder than that.",
+   "key_sha256": "b0e70f6a13a0e0fcccca39e286da9008d5fb4ce05fc823df2fef2488a8866e05",
+   "note": "The line matches \"thriving in weather […]\" and \"Although the Muscovy […]\".",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "In Spanish, by Wikipedia’s article, the common name of the domestic duck is pato criollo.",
+   "key_sha256": "613bfa90cf21d206c277e18fe486db50d2355ee40b4fff72252f98fee64a687e",
+   "note": "The line matches \"The Domestic Muscovy […].\"",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "In cooking, this species usually goes by the name “Barbary duck”.",
+   "key_sha256": "500b0fca850e76c909c7299198977b5a89180ef254c82df927647930884a2c85",
+   "note": "\"In general, 'Barbary […]\" carries \"usually goes by\" in cooking.",
+   "rests_on": [
+    "wp:Other_names/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "nam5b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Some regions keep “Muscovy duck” for the wild birds and say “Barbary duck” for the domestic ones.",
+   "key_sha256": "40a4314e88a475695bdbd8047d76071bead7c0303c8a5d131229e6ccdd3f1cac",
+   "note": "The line matches \"In some regions […]\"; the hedge \"some regions\" is kept.",
+   "rests_on": [
+    "wp:Other_names/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cairina moschata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Mexico is filled for a sentence of Wikipedia’s, which has nest boxes helping the bird there. Central America, which the book names beside South America, is not filled: the book names no single land of it, and its words do not say whether they take in Mexico. So the map shows less than the first line below says: there the range runs on from Mexico to Argentina and Uruguay. South America is filled whole, though that line ends the range at Argentina and Uruguay, and the book has only a few stragglers as far south as “Buenos Ayres”. Texas is not filled: there the first line names only the lower valley of the Rio Grande, and the line under it counts the bird as native in just three counties of southernmost Texas. Australia, New Zealand, the United States, and Central and Eastern Europe are not filled: the article names them for feral ducks, found in places.",
+   "key_sha256": "d8523e66138ed64bf76e1e2e20f1a3fb44917e3568f158034f7b098beb4f0b09",
+   "note": "The note matches the grounds. The book gives \"Central and South America\", Mexico rests on \"benefited from nest […]\", and the first line runs from \"Lower Rio Grande […]\". The book has \"a few stragglers are seen as far south as Buenos Ayres\", Texas native status is limited to \"Hidalgo, Starr and […]\", and feral ducks are \"found locally\" in the lands named, all as the note describes.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology/p2/s1",
+    "range1",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wp:Feral_birds/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Feral_birds/p1/s1",
+    "voice1"
+   ]
+  }
+ ]
+}

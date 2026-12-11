@@ -1,0 +1,26 @@
+{
+ "bird": "Chordeiles minor",
+ "files": {
+  "sections/wikipedia/Common_nighthawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_nighthawk",
+   "fetched": "2026-12-07T16:32:48Z",
+   "bytes": 288074,
+   "sha256": "3e8c2d5e31fcc4c96bce607e33fe05b99518ab15bebe2ec696c2430ef4372a23",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q943329.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q943329.json",
+   "fetched": "2026-12-05T02:40:31Z",
+   "bytes": 159625,
+   "sha256": "33c4471ef9cbcdcf69e60bd3c5770ca3e8bdd6843000463f0d4fe502d469f17b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q943329.html": {
+   "url": "https://www.wikidata.org/wiki/Q943329",
+   "fetched": "2026-12-07T16:32:58Z",
+   "bytes": 581177,
+   "sha256": "4a23a73263a2c184aee91000201ca9eb3707ac737280b43872289235c637f4bb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

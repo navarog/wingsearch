@@ -1,0 +1,183 @@
+{
+ "bird": "Aegithina tiphia",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "a common bird in Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "in many portions of the Indian peninsula",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "In Burmah it is also common, and inhabits therein the Irrawaddy Delta in tolerable abundance",
+   "fact": "map3"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "it extends through the Malay peninsula, specimens being recorded from Wellesley, Pinang, Malacca, and Singapore, and thence onward through the archipelago it is an inhabitant of Sumatra, Borneo",
+   "fact": "map4"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Singapore",
+   "fact": "map5"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "northern Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LAO",
+   "kind": "lives",
+   "words": "Laos",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "lives",
+   "words": "Cambodia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-AC",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SU",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SB",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-RI",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SS",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BE",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-LA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BT",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JK",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JB",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JT",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-YO",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JI",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BA",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the regions beyond the Bay of Bengal",
+   "why": "a direction from a bay, not the name of a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the central provinces, Chota Nagpur",
+   "why": "names of the book’s day for parts of India; no area of the map’s set bears them, and they lie inside India, which is filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "extending northwards to Oudh, Dehra Doon, Kumaon, Nepal, and along the Himalayas to Assam",
+   "why": "a limit of the range (“extending northwards to”, “to Assam”) along a range of mountains: the book says how far north the bird goes. Nepal is not filled for it; the other places lie inside India, which is filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "Borneo",
+   "why": "an island, and the map’s set has no single area of that name",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "bird": "Tympanuchus cupido",
+ "fills": [
+  {
+   "area": "US-KY",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-OH",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-IN",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-IL",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-MI",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-WI",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-MN",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-ND",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-SD",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-IA",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-KS",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NE",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-MO",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AR",
+   "kind": "lives",
+   "words": "Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "formerly ranged across much of the U. S., in open country, to the Atlantic coast in some latitudes",
+   "why": "a range of former days: the book says where the bird once ranged, not where it is found; and a coast is no area of the map’s set",
+   "fact": "nd1"
+  },
+  {
+   "words": "a bird of the Mississippi Valley at large",
+   "why": "the valley of a river: no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "S. to some portions of Texas and Louisiana",
+   "why": "a limit (“S. to”): the book says how far south the range reaches, and only in some portions of the two states",
+   "fact": "nd3"
+  },
+  {
+   "words": "in the other direction extending in the Great Lake region into Ontario",
+   "why": "a direction: the book says how far the range extends the other way, as “S. to” says for the south; its own list of the states of the usual range, which the map fills, does not name Ontario",
+   "fact": "nd4"
+  },
+  {
+   "words": "the Indian Territory",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  }
+ ]
+}

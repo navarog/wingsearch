@@ -1,0 +1,851 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pica pica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This magpie ranks among the cleverest of birds. It can pass the mirror test, which only a few kinds of bird are known to do.",
+   "key_sha256": "9db6dc0111668052a54018bc39b1a4f3fef91d72311a046bbe355537d0204a8d",
+   "note": "'one of the […]' and 'one of the […]' are kept faithfully.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weigh its brain against its body, and the ratio equals that of most great apes.",
+   "key_sha256": "dc0c8a7447911cb3c24e57d36c6a6cb53e4b58f23e37c7ac07324142630e01ce",
+   "note": "'equal to most […]': the line keeps 'most' and only leaves out cetaceans.",
+   "rests_on": [
+    "wp:Intelligence/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magpies in captivity have been watched counting up to get at food, mimicking people’s voices and, regularly, cleaning their own cages with tools.",
+   "key_sha256": "39c37cc37620e35cc293b92153d101019a0a900e7553e613d2b0e063b625d1ba",
+   "note": "'In captivity … counting up to […]' is rendered without loss.",
+   "rests_on": [
+    "wp:Intelligence/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length: grown male, P. p. pica: 44–46 cm",
+   "key_sha256": "74d105f5effa7d87cc63c39145c520f6861f7010fa1b8cd93d501b28be22c2e7",
+   "note": "'The adult male […] … in length': the number, the unit and the subject all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, spread: 52–62 cm",
+   "key_sha256": "c1404609cf96c4562d18b8c252cb64645561c662a261ac830024b51f018c6b9a",
+   "note": "'Its wingspan is […]': the figure and its name match, though 'Its' may refer to the adult male named in the sentence before.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tail feathers: about 12–28 cm",
+   "key_sha256": "3097e7ae5d9d5dc8dfb8606f2dfce73035fd8a28cf4b03a4c4e22b6ff97711b9",
+   "note": "'about 12–28 […]': the hedge 'about' is kept, and the figure is said of the tail feathers.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: male, nominate subspecies: 210–272 g",
+   "key_sha256": "b8dafb45982145f5b999ff41ccfd8bfdb4b8a29bffa316ae8ad137dea46a14c9",
+   "note": "'Males of the […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Weight: female: 182–214 g",
+   "key_sha256": "4207f16460a7151500cce43920edffe72de00f13d2522d359ee8db3a24cbd225",
+   "note": "The grounds give 'females weigh 182 […]' in a sentence about the nominate subspecies. The line drops that limit and may be read as true of all females.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breast, neck and head are black and glossy, with a sheen of metallic violet and green. Pure white are the feathers of the shoulders, and the belly.",
+   "key_sha256": "4b7a88bdd0f4f1529be60e1d26ca32df047c00c79e227134311e3c654cd9db76",
+   "note": "'The head, neck […] line leaves out the vent, which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers open country with trees scattered about. Treeless land and dense forest normally have no magpies.",
+   "key_sha256": "f11b524b0907142f3fcafd35a5e401571ce486c9411a2576af1df64d003c1fba",
+   "note": "'prefer open countryside […]': the hedge 'normally' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sweden magpies are linked only with human settlements. To find one beyond a few hundred metres of a human dwelling is extremely rare.",
+   "key_sha256": "f427f870259012da084118dbcce69a42f0de48c7989c0342958955dbf01fcf0c",
+   "note": "\"exclusively associated with […]\" and \"extremely rare to […]\" are kept, including the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould’s book of 1873 says that in “this country” it carefully avoids man, while in others, such as Norway and Sweden, it comes familiarly up to gardens and houses.",
+   "key_sha256": "7ee9e14a09cb53d0014a62c02c1ca8758027f4d8455d007e99753d9a336b5766",
+   "note": "\"in this country it sedulously avoids man\" and \"in others, such as Norway and Sweden, it is just as familiar in the approaches it makes to the gardens and to the houses\". The grounds name Gould, The Birds of Great Britain, vol. 3, 1873, so the source and year are right.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is omnivorous. Insects, small mammals, eggs and young birds, carrion and scraps all serve, and so do grain, acorns and other plant matter.",
+   "key_sha256": "4ad3deb0fef7211ea76032fdb6c118889f487ac923dcba3a038320d23d00f5d6",
+   "note": "\"omnivorous, eating young […]\": every item matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives the food of gathered magpies as mainly worms, grubs and insects.",
+   "key_sha256": "3dba48cb3f3fd219c052a991c376e98bd56b912e9a9a103a481a8bada79e7102",
+   "note": "\"The food of such assemblies consists principally of worms, grubs, and insects\": \"mainly\" keeps \"principally\", and the book is Gould's of 1873.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 5–6 eggs",
+   "key_sha256": "9324ccd7fe8346b698baeb0607a20dee61315e86bb18046fbb68d4bf63b0a244",
+   "note": "\"usually contain five […]\": the figure and the hedge are kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 21–22 days",
+   "key_sha256": "e4ad0a2acecc1a8d9be19d4e118856feef5f2645fda60c93b2424d23fea0da6c",
+   "note": "\"The female incubates […]\": the span and the unit match.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers a tall tree for its bulky nest, fixed firmly into a central fork of the upper branches.",
+   "key_sha256": "dfb894a4312dd716356007665740e947a4140f66b641cba3f969fa21064da5d6",
+   "note": "\"prefer tall trees […]\" is kept, including the hedge \"prefer\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes it: a foundation of crossed sticks, a lining of fine roots, and over all “a thick and impenetrable dome”.",
+   "key_sha256": "25adf74766e26cd3638427476d88c58f535774a70bf6cf05d88730ec1d09bfb4",
+   "note": "\"foundation is composed of crossed sticks\", \"a lining of fine roots and tendrils\" and \"a thick and impenetrable dome\" are in the 1873 Gould book. The middle layer is left out, which is no fault.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are small for a bird of its size: typically a pale blue-green, closely specked and spotted with olive brown.",
+   "key_sha256": "c0ab289d828ff81952809403925c09759003fcd062fad99c1d41eb02bd89916b",
+   "note": "\"Small for the […]\": the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magpies take one mate, and pairs often stay together over successive breeding seasons.",
+   "key_sha256": "562527f82cdef98d6eb3dd7803305230d733da6bbc22c86b26e8ca7e59adf487",
+   "note": "\"They are monogamous […]\": the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Come a winter evening, magpies mostly collect in groups and roost together.",
+   "key_sha256": "19096a8b950399aaf194b93fde6ed54e4219d64f56d8d227b8b2aada89ea5e9e",
+   "note": "The grounds say \"In winter, magpies […]\". The line keeps \"mostly\".",
+   "rests_on": [
+    "wp:Roosting_of_magpies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it prying and most inquisitive, pert and cunning.",
+   "key_sha256": "82c93d4271e46a0376ad60de0bed6f9bd70897207e55c771604f1651dcd34ff2",
+   "note": "Gould's 1873 book says \"prying and most inquisitive; in actions pert and cunning\". The kind of source and the year match.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Europe is filled whole for the book’s “throughout Europe”, and Scotland whole for its “British Islands”.",
+   "key_sha256": "5cd00ac2b985df3f2726881af8434d50662704ba0221f4e4616d8394a4e5d7ab",
+   "note": "Europe is fine, since the book says \"it occurs throughout Europe\". But Scotland is filled whole although the book says \"it does not go so far north in Scotland as the Orkney, Shetland, or Western Islands\". The area Scotland holds islands the book sets apart.",
+   "rests_on": [
+    "range4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ranges over temperate Eurasia. Ireland, Spain and Portugal are its western end; the Kamchatka Peninsula is its eastern.",
+   "key_sha256": "bad09e023677501d1b1a66cd540ecd6b4cbc8812e6d3977be776dd8c48860c74",
+   "note": "The grounds say \"across temperate Eurasia […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magpies usually stay put. But in harsh weather those of Russia, Finland and Sweden, near the range’s northernmost limits, may go south.",
+   "key_sha256": "c7899e60b288c93a4bacfed9db5711025aa975ab6683880d14f4f9f1c3a11d4e",
+   "note": "The grounds say \"usually sedentary\" and that birds \"near the northernmost […]\". The hedges \"usually\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large. In Europe alone, from 7.5 to 19 million pairs are estimated to breed.",
+   "key_sha256": "d7f6f0740492d87e026a7c97ef1799c8ad8ee2c4b14ed4a2cbabfd8618b0da3e",
+   "note": "The grounds say \"extremely large range\" and \"estimated ... between 7.5 and […]\". The figure and the hedge are kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s magpie population has shown a stable trend since 1980.",
+   "key_sha256": "044f155c1bf326093668ed1a37f32385d214f17a8834b381d3332acb6ec08920",
+   "note": "The grounds say \"The population trend […]\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some magpies build with anti-bird spikes: biologists came upon such nests in 2023.",
+   "key_sha256": "acb00dd7d3a96e7ba9c892cddafdaf59d52324376aac317eb0a40db9d0b25834",
+   "note": "The grounds say \"In 2023, biologists […]\". The plural \"nests\" is in the source.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest, found in Antwerp, holds 1,500 of the sharp metal spikes.",
+   "key_sha256": "78c3bbb359f6c3962444fa3b18ee746acc379de9e0ad28805804636efb3d6918",
+   "note": "The grounds say \"A nest found […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the folklore of the Italians, the British and the French, magpies are believed to like picking up shiny things. Of late, a study has thrown doubt on that belief.",
+   "key_sha256": "2af439b83a335265adbd962d8f4770a1cceadf5ac684b3d5317e40adcfc77c5e",
+   "note": "The grounds say \"In Italian, British […]\" and \"a recent study […]\". The line matches.",
+   "rests_on": [
+    "wp:Europe/p3/s1",
+    "wp:Europe/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says some magpies are complete mimics: of the mew of the cat, the sawyer at his work, the whining dog.",
+   "key_sha256": "12f0b8edebf3fb45ef6fa883ff0e7da51df8a090b67fc143c4c7666d2b579479",
+   "note": "Gould 1873: \"In some individuals the power of mimicry is complete\" and he names the mew of the cat, the sawyer at his work and the whining dog. \"Some\" keeps the hedge of \"some individuals\".",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magpies were at first known just as “pies”. The “mag” was put in front in the 16th century; it may be a short form of the name Margaret.",
+   "key_sha256": "aeefcc66cabc230b436691311ba232eca00a4f0ea5f7fd93b65ee2d7477256bc",
+   "note": "The grounds say \"originally known simply […]'\" and that the prefix \"dates from the […]\" keeps its hedge in \"may\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p2/s1",
+    "wp:Etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Magot pie” stands in Macbeth, Shakespeare’s play of 1606. An 1873 book writes of “the Magot Pie of the immortal Shakspeare”.",
+   "key_sha256": "dc53f9e51032a71ca86260b336ce04135328466e33a05fc19f1c15669e30796d",
+   "note": "The grounds say \"magot pie in […]\". Gould 1873 writes \"the Magot Pie of the immortal Shakspeare\", and the line keeps his spelling.",
+   "rests_on": [
+    "wp:Etymology/p2/s1",
+    "name4"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Pica caudata”; the article’s scientific name for the bird is Pica pica.",
+   "key_sha256": "e830ccdb4fbb287a2d3e82605acef7d41238c6c80b0e9129e2c3b8ebe7d6b1f4",
+   "note": "Gould's heading is \"PICA CAUDATA. Magpie.\" The article gives \"(Pica pica)\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "1e58c13d42d2b81b6681540bb90955da2dce9f1c21d3e01e9560e672a86281f5",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a \"stand-in\", so \"stands for\" is fair. \"Insects\" is in the article's diet sentence.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Orkney, Shetland, or Western Islands”, and the map does not draw it: the book says the bird does not go so far north in Scotland as these islands.",
+   "key_sha256": "837d96ad5504f8587b206a90753336cfc7fcdaa948e8b0bd68119bc4774a2896",
+   "note": "Gould: \"it does not go so far north in Scotland as the Orkney, Shetland, or Western Islands\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the neighbourhood of the rivers Don and Volga”, and the map does not draw it: the book gives this as the bird’s apparent limit in an eastern direction, and it names two rivers.",
+   "key_sha256": "2ac9295fc6a77049db3731c3b13d2cd54770fc2d33c37e95b9bec1c8f8e94232",
+   "note": "Gould: \"In an eastern direction its apparent limit is the neighbourhood of the rivers Don and Volga\". That is a limit, and it names two rivers.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the borders of the Mediterranean”, and the map does not draw it: a limit (“to the borders of …”): the book says how far through Europe the bird occurs.",
+   "key_sha256": "355d07a921395981a185306fc71f19e63fd6930c212a3e81860f3781c7b8dc4b",
+   "note": "Gould: \"it occurs throughout Europe to the borders of the Mediterranean\". These words are a limit of how far it occurs.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a book of 1873 the map fills Europe, for its words “it occurs throughout Europe”, and by name Norway and France (their main parts), Sweden, Ireland, and the British Islands as England, Scotland, Wales and Northern Ireland. From sentences of Wikipedia’s it fills Russia and Kamchatka. The Orkney, Shetland and Western Islands are not drawn; Scotland is filled whole, though the book says the bird does not go so far north there as these islands. The rivers Don and Volga, near which the book sets the bird’s apparent limit in the east, are not drawn; the Magpies to the east and south of that limit the book calls “specifically distinct”. The rest of temperate Eurasia, over which the first line below has the bird range, is not filled.",
+   "key_sha256": "d1d3c5faf5a300b9f8f703ca17243e4dbf3d488a18b402a5d17870c86543869d",
+   "note": "The note matches the map's own list (Europe, Norway and France main parts, Sweden, the UK parts, Ireland, Russia, Kamchatka) and the book's words on the islands, the Don and Volga and \"specifically distinct\". Russia and Kamchatka do come from Wikipedia sentences.",
+   "rests_on": [
+    "range4",
+    "range4",
+    "range2",
+    "range3",
+    "habits2",
+    "range2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it occurs throughout Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b640a1d90e5c550af342210c0f49524f3ca32e98478206922df3bed0e8be58c3",
+   "note": "\"It occurs throughout Europe\" names Europe as a place where the bird is found, which fits \"Lives\", and the rule fills the whole area. Other sentences set apart the Scottish isles and the land east of the Volga, but those are not this item's words.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “nowhere more common than in Norway and Sweden”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e00853c01189a1798f4bb19e87338b136fb286176bff5cb36f6e14094b2ed99",
+   "note": "\"nowhere more common than in Norway and Sweden\" names Norway and says the bird is found there, so it carries \"Lives\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “nowhere more common than in Norway and Sweden”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b9c84e8a492c487aaffd13d26498b978486bb92e7d6a5fcf099e8bb9f67ad4e5",
+   "note": "\"nowhere more common than in Norway and Sweden\" names Sweden and says the bird is found there.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally dispersed over the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4d7f58de68654efcf4ede95e2927093256ac2b78016c91ffcaea67a123a819b4",
+   "note": "The quoted words name only \"the British Islands\", a group of islands, not England by its name or an older or shorter name of it. No ruling is cited that lets a group name fill its parts.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally dispersed over the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e1ce72948433fdbe445bdf476748a17716d3f4831d13029db4c9d51f1c94cb72",
+   "note": "The quoted words \"British Islands\" do not name Scotland. The sentence names Scotland only in a limit (\"does not go so far north in Scotland as the Orkney, Shetland, or Western Islands\"), and the whole area filled includes those islands, where the book says the bird is missing.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally dispersed over the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4227caf3d5fc7b57dd049571ed5ab3fa284c174176b90275b3fd8849f51969b2",
+   "note": "Wales is not named. \"generally dispersed over the British Islands\" is a group name, not the area's name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally dispersed over the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5cf3c6d4ce171013e32d04713b79bf8dd6ad84de7085b2b75352cd32749bbe6c",
+   "note": "Northern Ireland is not named in \"generally dispersed over the British Islands\", and the Ireland sentence is not the ground cited for this fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland it is said to have been introduced”. The legend’s word rests on: “generally dispersed over the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ce1bd4f96b096ef2f5b8427b4d057fd2cf7346da1b32f550305073c0145a6962",
+   "note": "\"In Ireland it is said to have been introduced\" names Ireland as a place the bird came to, and \"generally dispersed over the British Islands\" says it is found there. The book's Ireland means the whole island, so the country is a part of it, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Magpies of those countries, and of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "019bd80a012ca502ac34876b2f8673082a53b84f1d86c0cf75bdea7946ef546b",
+   "note": "\"the Magpies of those countries, and of France, where they are similarly treated\" says magpies are found in France.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fc00e1c860f90faf204881e7df626276313018c15ade5b8ee92fd3c080b51993",
+   "note": "\"those living near […]\" states that the bird lives in Russia. The hedge \"may\" applies only to moving south.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Kamchatka” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Kamchatka Peninsula”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "a9349da52640a3df43bc837b1711acc43b733202ba0471f6ab05f8a217b128d8",
+   "note": "\"extends ... to the Kamchatka […]\" gives Kamchatka as a limit of the range. It is unclear whether the sentence says the bird lives on the peninsula itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "15eec0228f28c94c1e90bed147776a6841ee7ab9d849201a7d470ac36386259c",
+   "note": "The sentence says only \"classified by the […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mirror test",
+   "key_sha256": "730d4342f5bcd05a42551cba9881f87d8b36d2971a8159985ab4094f17ac2cae",
+   "note": "\"It is one […]\" carries the title. The title names only part of what stands under it but claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s3",
+    "wp:Intelligence/p1/s3",
+    "wp:Intelligence/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a826020c8586a13fcb4f02d8e0ea988782a294cb3ced39490e5d80ab3f515b11",
+   "note": "The title \"Size and look\" only names what follows: lengths, wingspan, tail, weights and plumage, all of which the grounds give. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe",
+   "key_sha256": "a8c00cceb083b988788aa57313cebf4e35838c3db70e9c6bd3f787ba1c95a3d0",
+   "note": "The sentence begins \"In Europe, clutches ... usually contain five […]\", so the place fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book:",
+   "key_sha256": "92a4f2f318cb8ccdcd8485b8d1a3d355adff5d6349660ba73adb2a8f6cfd77ef",
+   "note": "The ground is John Gould, The Birds of Great Britain, vol. 3, 1873: a book of 1873.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its chatter, in Wikipedia’s words",
+   "key_sha256": "e6e7198704f2353896dd1eec480be52cebda8ea89c3bb151fb11976cc2ad29a7",
+   "note": "The quoted words are Wikipedia's own: \"It is either […] ...\". They name it a chatter.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Weight: female, nominate subspecies: 182–214 g",
+   "key_sha256": "c3d0510194ccfccc84b3e3168b40994ad5ce5177fc7a797afb879407e8ede332",
+   "note": "The sentence says \"females weigh 182 […]\" under \"Males of the […]\". The figure, unit, span, sex and subspecies all match.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Europe is filled whole for the book’s words “it occurs throughout Europe”; Norway and France are filled as their main parts.",
+   "key_sha256": "b4a45080232cb47eaa2affe734f8b01a39892a5f15c31ea080c3df30fd4de9d5",
+   "note": "The legend does fill Europe for \"it occurs throughout Europe\", and Norway and France as \"(main part)\". But the same book sets the bird's \"apparent limit\" east at \"the rivers Don and Volga\" and says \"it does not go so far north in Scotland as the Orkney, Shetland, or Western Islands\". So the book's words do not plainly carry Europe filled whole.",
+   "rests_on": [
+    "range4",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the British Islands”, and the map does not draw it: a name for a group of islands, not for a single land.",
+   "key_sha256": "c4d1c2372f27654ac484b23e64d74b71e6198ab1cf8eea711bc64b4f6e1ec94f",
+   "note": "The book says \"generally dispersed over the British Islands\", and the map's list puts \"the British Islands\" under \"Named in the book, not drawn\". Calling it a name for a group of islands is fair.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "From a book of 1873 the map fills Europe, for its words “it occurs throughout Europe”, and by name Norway and France (their main parts), Sweden and Ireland. From a sentence of Wikipedia’s it fills Russia. The book’s “British Islands”, a name for a group of islands, are not drawn under that name. The Orkney, Shetland and Western Islands are not drawn: the book says the bird does not go so far north as these islands. The rivers Don and Volga, near which the book sets the bird’s apparent limit in the east, are not drawn; the Magpies to the east and south of that limit the book calls “specifically distinct”. The Kamchatka Peninsula, the range’s eastern end in the first line below, is not drawn by itself, and the rest of temperate Eurasia, over which that line has the bird range, is not filled.",
+   "key_sha256": "53225d74a6f2adc769a153371d9e7ffe7fa3bdf39885b163541fa8c4b1dc9b7c",
+   "note": "Each claim matches the legend and the quoted words: Europe, Norway and France (main part), Sweden, Ireland and Russia are filled. The book says the bird \"does not go so far north ... as the Orkney, Shetland, or Western Islands\", gives the \"apparent limit\" at the Don and Volga with Magpies beyond it \"specifically distinct\", and the range line runs \"to the Kamchatka […]\".",
+   "rests_on": [
+    "range4",
+    "range4",
+    "range3",
+    "habits2",
+    "range2",
+    "habitat1",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica pica",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe is filled whole for the book’s words “it occurs throughout Europe”, though the book says less than that: it sets the bird’s apparent limit in the east near the rivers Don and Volga, and says the bird does not go so far north in Scotland as the Orkney, Shetland or Western Islands.",
+   "key_sha256": "0dc3869ada878cb6945269af0db47d02a3e34e9cf041f5f06a462a98b8cf4448",
+   "note": "The legend gives \"it occurs throughout Europe\" on the map as Europe. The book does set the apparent eastern limit at \"the neighbourhood of the rivers Don and Volga\" and says the bird \"does not go so far north in Scotland as the Orkney, Shetland, or Western Islands\", so it does say less than all of Europe, as the line states.",
+   "rests_on": [
+    "range4",
+    "habitat1",
+    "range2"
+   ]
+  }
+ ]
+}

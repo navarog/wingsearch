@@ -1,0 +1,26 @@
+{
+ "bird": "Hirundo neoxena",
+ "files": {
+  "sections/wikipedia/Welcome_swallow.html": {
+   "url": "https://en.wikipedia.org/wiki/Welcome_swallow",
+   "fetched": "2026-12-07T16:33:03Z",
+   "bytes": 228466,
+   "sha256": "90606de6a9782239c3df5fd4ec51d7dd8b5aeabd3016188edb29dd54167dc6f9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q938692.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q938692.json",
+   "fetched": "2026-12-05T03:07:16Z",
+   "bytes": 120094,
+   "sha256": "16307135795cf5e69e0beb4b1783b596627c03aeff885db567f715eaa1922798",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q938692.html": {
+   "url": "https://www.wikidata.org/wiki/Q938692",
+   "fetched": "2026-12-07T16:33:14Z",
+   "bytes": 434705,
+   "sha256": "2c5c6b8441c65aa32ee1547c5f3ab16892395782f2412b3de3163c192ca030a3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

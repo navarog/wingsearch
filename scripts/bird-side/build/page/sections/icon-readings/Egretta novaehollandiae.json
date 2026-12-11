@@ -1,0 +1,23 @@
+{
+ "bird": "Egretta novaehollandiae",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a domed shell, two round eyes and two big claws held in front; no walking legs drawn (could also be: a lobster's or crayfish's front end (claws and eyes); crab is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a crab from the front with shell, eyes and two big claws, which is the animal the word names.",
+   "round": "620"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top, wide mouth line, bent hind legs and webbed feet (could also be: a toad)",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front with bulging eyes and webbed feet.",
+   "round": "620"
+  }
+ ]
+}

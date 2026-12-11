@@ -1,0 +1,26 @@
+{
+ "bird": "Himantopus mexicanus",
+ "files": {
+  "sections/wikipedia/Black-necked_stilt.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-necked_stilt",
+   "fetched": "2026-12-07T20:29:41Z",
+   "bytes": 231199,
+   "sha256": "43bacbbf96d55078abf90bc9073103048e91f9b203701f70f17588e6b3e8f29c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q280358.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q280358.json",
+   "fetched": "2026-12-05T02:37:46Z",
+   "bytes": 120243,
+   "sha256": "31d94a488e2febfdd17528ed5f5eb47c69de30a18497b3d35df338b6bacc7378",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q280358.html": {
+   "url": "https://www.wikidata.org/wiki/Q280358",
+   "fetched": "2026-12-07T20:29:51Z",
+   "bytes": 458811,
+   "sha256": "1cd5168b6b697fc5c4ac6cc58be12f60aaf106973ec3366f8f07593678db8ac5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

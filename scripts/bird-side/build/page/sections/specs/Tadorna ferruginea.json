@@ -1,0 +1,869 @@
+{
+ "bird": "Tadorna ferruginea",
+ "slug": "ruddy-shelduck",
+ "name": "Ruddy Shelduck",
+ "sources": {
+  "wikipedia": "Ruddy_shelduck",
+  "wikidata": "Q170723"
+ },
+ "why": [
+  "The lead is the colour: the bird is named for it in English and in Latin, Wikipedia ties its safety in Buddhist lands to it, and the 1899 book’s wood-cut shows the male’s collar that the third line tells of.",
+  "Where the sources give numbers they are drawn: length against spread wings, the weeks on the eggs against the weeks to first flight. Range carries a map with a long legend, so the other parts are kept short; Habitat keeps the high lakes as its one figure, and the look of the bird stands in the lead."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf673",
+  "alt": "An old black-and-white engraving of a duck standing on the ground beside tall grass and bushes, seen from the side. It has a pale head, a dark band round its neck, a pale patch on its folded wing and webbed feet; water and low hills lie behind it.",
+  "credit": "From Saunders, 1899, p. 421, at the head of the bird’s account. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rust-coloured duck",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Most of this duck is orange-brown, and its head is paler. Black are its tail and its wings’ flight feathers.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Buddhists hold the bird sacred, because its feathers have the colour of a lama’s robes.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Across the centre and east of Asia that belief shields it somewhat.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A male wears a narrow black collar. A female has none, and her head and neck are whitish.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "58–70",
+        "unit": "cm",
+        "as": "58 to 70 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "110–135",
+        "unit": "cm",
+        "as": "110–135 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A grown male weighs",
+       "stat": {
+        "id": "w-m",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "A grown female weighs",
+       "stat": {
+        "id": "w-f",
+        "wd": "P2067:3"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It keeps mostly to open places on waters inland: lakes, reservoirs, rivers.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "High lakes of central Asia",
+       "stat": {
+        "id": "high",
+        "fig": "5,000",
+        "unit": "m",
+        "as": "5,000 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s3"
+        ]
+       },
+       "whose": "Few waterbirds live so high; the bar-headed goose is another."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "grain"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals: water plants, grain, grasses and young shoots, and creatures without a backbone, from land and water.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It never dives. It grazes on land, dabbles where the water is shallow, and tips itself up to reach deeper.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "8",
+        "unit": "eggs",
+        "as": "about eight eggs",
+        "on": [
+         "wp:Behaviour/p4/s1"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "9–16 in number",
+         "to": "9–16 in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "4",
+         "unit": "weeks",
+         "as": "about four weeks",
+         "on": [
+          "wp:lead/p2/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Hatching to first flight",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "8",
+         "unit": "weeks",
+         "as": "about eight weeks",
+         "on": [
+          "wp:lead/p2/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Only the female sits. Both parents look after the young."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is in a hole or a crack: in a tree, a cliff, a ruined building, an animal’s burrow or among sand dunes, often far from water.",
+      "on": [
+       "wp:Behaviour/p3/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are creamy-white with a dull shine.",
+      "on": [
+       "wp:Behaviour/p4/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Where they breed, these birds are very quarrelsome: they go for their own kind and for other species.",
+      "on": [
+       "wp:Behaviour/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The female above all walks up to an intruder, head down and neck stretched out, calling angrily. If it stays, she runs round her mate to stir him up. He may attack, or not.",
+      "on": [
+       "wp:Behaviour/p3/s4",
+       "wp:Behaviour/p3/s5",
+       "wp:Behaviour/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Male and female are thought to stay together for life.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It mostly lives in twos or small groups, but moulting and wintering birds can gather in very large numbers on some lakes and slow rivers.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a string of loud honking notes that sound through the nose. An 1899 book spells the usual one:",
+      "on": [
+       "wp:Description/p2/s1",
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "voice-q",
+      "quote": "voice1",
+      "from": "kark or kape",
+      "to": "several times repeated."
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ESX",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "a few breed in the extreme south of Spain",
+       "to": "a few breed in the extreme south of Spain"
+      }
+     },
+     {
+      "area": [
+       "MKD",
+       "su-RUE",
+       "CN-XZ"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "nesting in Macedonia",
+       "to": "Southern Russia, Tibet"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "name2",
+       "from": "In India",
+       "to": "very common during the cold season"
+      }
+     },
+     {
+      "area": [
+       "EGY",
+       "MAR"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map4",
+       "word": "name2",
+       "from": "resident in suitable localities throughout Northern Africa",
+       "to": "from Egypt to Morocco"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "This emigration in 1892",
+       "to": "Lake Ladoga"
+      },
+      "why": "wanderers of one year’s flight and single birds: stragglers, not birds that live in those lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "Individuals have been obtained near Toulouse in France",
+       "to": "Individuals have been obtained near Toulouse in France"
+      },
+      "why": "single birds got near one town: stragglers"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "the Danubian and Black Sea districts",
+       "to": "the Danubian and Black Sea districts"
+      },
+      "why": "districts told by a river and a sea; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "other elevated districts of Asia",
+       "to": "16,000 ft."
+      },
+      "why": "high districts of a continent, with no names of their own; the book does not name the continent as the bird’s place"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest1",
+       "from": "as far as Japan and China",
+       "to": "as far as Japan and China"
+      },
+      "why": "the book’s “as far as” says how far east the nesting lands reach, and by the page’s rule such a limit is not filled. China is filled all the same, for a sentence of Wikipedia’s that the legend names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Spain’s main part and Russia in Europe are filled whole; of Northern Africa, only Egypt and Morocco, the two lands the book names. North Macedonia stands for the book’s Macedonia, Xizang for its Tibet. “About this map” lists places the book names that are not drawn.",
+    "on": [
+     "range3",
+     "nest1",
+     "name2",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-central-asia",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Behaviour/p3/s1",
+      "from": "central Asia"
+     }
+    },
+    {
+     "area": "KAS",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Jammu and Kashmir"
+     }
+    },
+    {
+     "area": "su-CHI",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "western China"
+     }
+    },
+    {
+     "area": "MNG",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mongolia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899 and, where the legend says so, from Wikipedia. Spain is filled for its extreme south, Russia in Europe for “Southern Russia”, China for its west. Of south-east Europe and Northern Africa only the lands the book names are filled, and of the Indian subcontinent only India and Jammu and Kashmir. Ethiopia and Switzerland are not filled. In Africa’s north-west Wikipedia now knows just very small groups.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3",
+     "con3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its main breeding grounds run from south-east Europe through central Asia to Mongolia and western China.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The eastern birds mostly migrate, and winter in the Indian subcontinent. They reach India by October and leave by April.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Very small groups stay all year in the north-west of Africa and in Ethiopia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in the world, by one estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "170,000–225,000",
+        "unit": "birds",
+        "as": "170,000 to 225,000 individuals",
+        "on": [
+         "wp:Status/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Europe its numbers are mostly going down, because people drain wetlands and hunt the birds.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Asia’s centre and east they are thought to hold steady or even grow.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Switzerland it counts as an invader that may push out native birds. Its numbers there grew from 211 in 2006 to 1,250 in 2016.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s6",
+       "wp:Distribution_and_habitat/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Moscow has ruddy shelducks of its own on its park ponds: the offspring of birds that got out of the Moscow Zoo.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "That most likely began after 1948, when the birds’ wings were no longer clipped. They do not migrate: they winter on city waters that stay unfrozen.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s2",
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "After breeding, grown birds change their feathers and cannot fly for about a month. They first move to big waters, where animals that hunt them are easier to avoid.",
+      "on": [
+       "wp:Behaviour/p4/s5",
+       "wp:Behaviour/p4/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book lists nest holes: a marmot’s burrow, a hollow tree, an old home of birds of prey, even the fireplaces of abandoned Mongol villages.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The second word of its scientific name, ferruginea, means “rusty” in Latin: the colour of its feathers.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Tadorna comes from tadorne, a French name for the common shelduck, perhaps from a Celtic word for “pied waterfowl”. The English “sheld duck”, from about 1700, means the same.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s1",
+       "wp:Taxonomy_and_etymology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Ruddy Sheld-Duck”; in India, it says, the bird is known as the “Brahminy Duck”.",
+      "on": [
+       "H:s",
+       "name2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It has settled on Fuerteventura, one of the Canary Islands: it first bred there in 1994, and by 2008 there were almost fifty pairs.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "a small new colony on one island; Range keeps three lines under a map with a long legend, and the island group is not filled"
+  },
+  {
+   "say": "Wikipedia’s article calls it a bird mainly of the night.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "Wikidata lists it as active by day; the two disagree, and neither is shown (see the doubts)"
+  },
+  {
+   "say": "An 1899 book has it nesting in Tibet and other high districts of Asia up to 16,000 feet.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s 5,000 m says as much and stands as the figure; the book’s measure is no number of the proved data"
+  },
+  {
+   "say": "After breeding the male loses his black collar in the moult; a second, partial moult (December to April) brings it back.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; the collar itself is in the lead"
+  },
+  {
+   "say": "Young birds look like the female, in a darker brown.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It copes better than some waterfowl, since it takes to new waters, reservoirs for one.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "the page ran long; Conservation keeps the numbers"
+  },
+  {
+   "say": "In Moscow the zoo’s descendants grew more than twentyfold from the 1990s to the 2020s, to 3,300 by 2025.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ],
+   "why": "the sentence gives the count without a unit word, so it cannot stand as a figure; the fun fact is long enough"
+  },
+  {
+   "say": "More than four thousand have been counted at two places on the Koshi in Nepal, and more than ten thousand on Lake Düden in Turkey.",
+   "on": [
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "the page ran long, and the build reads number words only up to twelve, so the counts cannot stand as figures; the line on flocks says “very large numbers”"
+  },
+  {
+   "say": "An 1899 book says it walks like a goose and feeds like one, grazing in fields of young corn.",
+   "on": [
+    "food2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book: it eats grass freely, and molluscs and crustaceans too.",
+   "on": [
+    "food2"
+   ],
+   "why": "the article’s line on food says as much; a shrimp under “crustaceans” was tried and taken out for length, so the one food picture is a pair a reader has held already"
+  },
+  {
+   "say": "An 1899 book: thousands were reported from the Chilka Lake in April.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "the page ran long; the line on flocks keeps to the article"
+  },
+  {
+   "say": "Its wings have white feathers above and below, plain in flight and hardly seen on a resting bird.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the lead keeps the colours of the body"
+  },
+  {
+   "say": "It is rarely seen in forest; brackish water and salt lagoons it does use. To breed it likes big wetlands, and rivers that have shingle banks and flats of mud.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long; Habitat keeps the open inland waters and the high lakes"
+  },
+  {
+   "say": "The female builds the nest herself, of feathers, down and a little grass; laying runs from late in April to early in June.",
+   "on": [
+    "wp:Behaviour/p3/s9",
+    "wp:Behaviour/p4/s1"
+   ],
+   "why": "the page ran long; Nesting keeps the hole, the eggs and the weeks"
+  },
+  {
+   "say": "Peter Simon Pallas, a German zoologist, gave it its first scientific name in 1764: Anas ferruginea.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean"
+  },
+  {
+   "say": "An egg measures 68 by 47 mm on average; the 1899 book gives 2·6 by 1·8 inches.",
+   "on": [
+    "wp:Behaviour/p4/s2",
+    "nest2"
+   ],
+   "why": "two measures of one egg make no figure of the build’s kind, and Nesting is full"
+  },
+  {
+   "say": "The birds of North Africa start breeding some five weeks before the others, and do better when the summer is wet.",
+   "on": [
+    "wp:Behaviour/p4/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "They mate on water, after a short courtship: the neck is stretched, the head dipped, the tail raised.",
+   "on": [
+    "wp:Behaviour/p3/s7"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "In Western Europe most birds seen in recent decades are likely escapes or birds gone wild; such birds have bred in several European countries.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s5"
+   ],
+   "why": "the line on Switzerland tells the same story with numbers"
+  },
+  {
+   "say": "An 1899 book: the call on the wing may be written à-oung.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the usual note of the same passage is quoted; one spelling is enough"
+  },
+  {
+   "say": "Its closest kin is the shelduck of South Africa, and some place both in a genus Casarca; the 1899 book calls it Tadorna casarca.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "wp:Taxonomy_and_etymology/p1/s4",
+    "H:s"
+   ],
+   "why": "needs “genus” explained; Its names keeps to the words a child can use"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 58 to 70 cm, the 1899 book 25 inches (63.5 cm), inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 110–135 cm stands alone. Wikidata’s 133 cm names the Handbook of the Birds of the World as its source and may not be shown; the card prints 123.",
+  "The weight: the article gives none. Wikidata’s two adult weights (male 1.36 kg, female 1.1 kg; its source is a paper on avian body sizes) are shown and named as Wikidata’s; its 83 gram is marked as a birth weight and is not shown.",
+  "The clutch: Wikipedia has about eight, with six to twelve as the range; the 1899 book has 9–16. Both are shown. Wikidata’s “litter size” of 8.5 is no whole number and is not shown.",
+  "Weeks on the eggs and to first flight: the article’s opening gives both in weeks (about four, about eight); its Behaviour part gives days (twenty-eight, and fifty-five more, which is a little under eight weeks). The weeks are shown, because the build reads number words only up to twelve. Wikidata’s 28 days names the Handbook of the Birds of the World and may not be shown.",
+  "Night or day: the article calls the bird mainly nocturnal; Wikidata says “diel cycle: diurnality”. The sources disagree, and the page shows neither.",
+  "The map, Spain: the book’s few breeding birds of the extreme south fill Spain’s main part as “Breeds” (map question 1: a land of Europe as its main part). The book’s words are of the kind the third ruling fills (few is not a straggler), and the article names southern Spain too, as a place where the bird is becoming quite rare.",
+  "The map, Macedonia: in 1899 the name stood for a wider region than the land the map’s set calls North Macedonia. It is filled as the older and shorter name of that land; the line under the legend says so.",
+  "The map, Southern Russia: drawn as Russia in Europe by the ruling of 7 Dec 2026. Moscow’s zoo birds, of the fun fact, live inside that fill by chance.",
+  "The map, Tibet: filled as “Breeds” for the book; the article names a reserve in Tibet as a wintering place. A sentence may not paint over the whole of a book’s fill, so the book’s word stands.",
+  "The map, Northern Africa: the set has an area of that very name, which holds Sudan and Western Sahara too. It was filled whole at first; a second reader held that the two lie outside the book’s span from Egypt to Morocco. Then the five lands of that span were filled; a second reader held that Libya, Tunisia and Algeria are not named. Now Egypt and Morocco alone are filled as “All year”, the two lands the book names, and the lands between them stay plain though the book’s “throughout” covers them. The article knows only very small resident groups in the north-west today; the line under the map says so.",
+  "The map, central Asia (from Wikipedia): the set’s Central Asia holds five lands, Kazakhstan to Turkmenistan; the article uses the name loosely and also means the high lakes farther east. The fill shows less than the article means, not more.",
+  "The map, Jammu and Kashmir (from Wikipedia): the set has the name twice, for the whole land and for a smaller state inside it. The whole land is filled, since the sentence names only the land.",
+  "The map, China and Mongolia (from Wikipedia): the sentence on the main breeding area ends in Mongolia and the west of China. China is filled whole by the clause “part” (the set has no area for its west, and the west is no small part of the land); it joins Tibet, which the book fills. Mongolia is filled by the clause “end” (it joins China), as “Lives” and not as “Breeds”: a second reader doubted that an end of the breeding area is itself said to be a breeding land. The book’s own “as far as Japan and China” is a limit and fills nothing.",
+  "The map, not filled: the country round Lake Baikal (a lake, no area of the set); Japan (the book’s “as far as”, and only the old book names it); the lands of south-east Europe and of the Indian subcontinent that no source names one by one; Libya, Tunisia and Algeria (not named); Ethiopia (a cut-off population); Switzerland (feral birds, a cut-off population); Turkey and Nepal (each named for one water, a small part; not told on the page); the Canary Islands (a new colony on one island, not told on the page); Iceland, Great Britain, Ireland and eastern North America (vagrants or escapes); Italy and Iran (named in passing).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same in two places and names no year.",
+  "The book of 1899 says the bird is almost unknown north of the Alps and the Carpathians; the article has feral birds breeding in several European countries today. The page tells the second under Conservation and the fun facts.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 56 statements and 994 words on the face, with a legend of eight places (eleven areas); the cuts made for it are among the candidates. The part on size lost its line on the look and is headed “Its size”: a second reader found nothing of the look under the first title."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p2/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

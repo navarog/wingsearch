@@ -1,0 +1,44 @@
+{
+ "bird": "Grallina cyanoleuca",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "came under my observation in New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "southern New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "southern New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TLS",
+   "kind": "lives",
+   "words": "Timor",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Swan River, and Port Essington",
+   "why": "by their names a river and a port, not lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "Future research will, in all probability, establish the fact of this bird being universally dispersed over the greater portion of Australia",
+   "why": "what the writer expects future research to establish, not where he says the bird is found",
+   "fact": "nd2"
+  }
+ ]
+}

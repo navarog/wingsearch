@@ -1,0 +1,277 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tragopan satyra",
+ "common": "Satyr Tragopan",
+ "card": {
+  "id": 428,
+  "common": "Satyr Tragopan",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 26,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "During display, males of this species inflate their colorful lappets and display blue “horns.”",
+  "power": "Give 1 [card] from your hand to another player. If you do, lay 2 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1831-gould1831",
+   "leaf": 261,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     261,
+     1
+    ],
+    [
+     261,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "unnumbered page",
+     "text_layer": "TRAGOPAN SATYRUS.",
+     "text": "TRAGOPAN SATYRUS.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Tragopan satyrus: the card’s bird, its species word in an older spelling",
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 261,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     261,
+     13
+    ],
+    [
+     261,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "unnumbered page",
+     "text_layer": "With reference to the present elegant species, it is an exclusive inhabitant of the colder regions of the mountains, in conjunction with the Lophophorus, its proximate relative; feeding on grains and roots, the larve of ants and other insects.",
+     "text": "With reference to the present elegant species, it is an exclusive inhabitant of the colder regions of the mountains, in conjunction with the Lophophorus, its proximate relative; feeding on grains and roots, the larvæ of ants and other insects.",
+     "differences": [
+      {
+       "text_layer": "larve",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 261,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     261,
+     2
+    ],
+    [
+     261,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "unnumbered page",
+     "text_layer": "Tuts beautiful bird, so long classed among the Pheasants, but ultimately raised to the rank of a separate genus, was the only species known previously to the publication of the “Century.”",
+     "text": "This beautiful bird, so long classed among the Pheasants, but ultimately raised to the rank of a separate genus, was the only species known previously to the publication of the “Century.”",
+     "differences": [
+      {
+       "text_layer": "Tuts beautiful",
+       "scan": "This beautiful"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 261,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     261,
+     8
+    ],
+    [
+     261,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "unnumbered page",
+     "text_layer": "The genus Zragopan appears to take an intermediate station between that of Meleagris and the more typical Phastanide, forming one of the links of a chain connecting these groups of the Rasor1an Order.",
+     "text": "The genus Tragopan appears to take an intermediate station between that of Meleagris and the more typical Phasianidæ, forming one of the links of a chain connecting these groups of the Rasorial Order.",
+     "differences": [
+      {
+       "text_layer": "Zragopan",
+       "scan": "Tragopan"
+      },
+      {
+       "text_layer": "Phastanide",
+       "scan": "Phasianidæ"
+      },
+      {
+       "text_layer": "Rasor1an",
+       "scan": "Rasorial"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 261,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     261,
+     17
+    ],
+    [
+     261,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "unnumbered page",
+     "text_layer": "The head is ornamented with a crest of elongated narrow feathers, of which those arising from the forehead and the top of the head are black, those from the occiput rich scarlet maroon; the naked circle around the eye as well as the fleshy horns and wattles are of a mingled blue, purple and red colour; the throat, sides of the head and back of the neck are black; the rest of the neck rich scarlet maroon; the back and upper surface are olive brown marked with black bars, zigzag lines, and irregular spots of white; the shoulders approach to a blood-colour; the quills and tail are blackish brown; the under surface blood-colour or scarlet maroon, with numerous white spots encircled with a margin of black; the beak brown; the tarsi light brown.",
+     "text": "The head is ornamented with a crest of elongated narrow feathers, of which those arising from the forehead and the top of the head are black, those from the occiput rich scarlet maroon; the naked circle around the eye as well as the fleshy horns and wattles are of a mingled blue, purple and red colour; the throat, sides of the head and back of the neck are black; the rest of the neck rich scarlet maroon; the back and upper surface are olive brown marked with black bars, zigzag lines, and irregular spots of white; the shoulders approach to a blood-colour; the quills and tail are blackish brown; the under surface blood-colour or scarlet maroon, with numerous white spots encircled with a margin of black; the beak brown; the tarsi light brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "name1",
+     "name2",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "food1",
+  "name1",
+  "name2",
+  "look1"
+ ]
+}

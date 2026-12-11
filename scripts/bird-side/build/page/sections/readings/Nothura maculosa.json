@@ -1,0 +1,923 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nothura maculosa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird can multiply fast. A female is mature within two months.",
+   "key_sha256": "616a8426f472485b15e902bcc4e9b6381eee226022ffae87ec5ed5bf8189c26c",
+   "note": "The source says \"can reproduce rapidly […]\". The line keeps \"can\" and the figure.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods a female can have in a year: 5–6 broods",
+   "key_sha256": "a565825637a9ef06e8e2304b445f48e3421e54523055e4994e623e91005268c8",
+   "note": "The source says the female \"can have five […]\". The figure, the span and the \"can\" hedge all match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "mature",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female matures within: 2 months",
+   "key_sha256": "ffa3fd9b93b02ab4a93671189fbedfc3a38692e01c0830384985e067144cedc7",
+   "note": "The source says \"the female is […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male takes longer to mature than a female does.",
+   "key_sha256": "607271c36abadec2e081c23fcffba5c5032cac0c2ca396562918b83110684e4d",
+   "note": "\"The male does […]\" is said beside the female maturing within 2 months, so the male takes longer.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 found it abundant everywhere on the pampas.",
+   "key_sha256": "17f0a9bcfade7a46ce7516694ee03de8009e6d4e3b1d56c145375932f5802e07",
+   "note": "Sclater and Hudson's book of 1888–89 says it \"is abundant everywhere on the pampas\". The kind of source, its year and the claim all match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, in Wikipedia: about 24–25.5 cm",
+   "key_sha256": "9f1c8f83974ec0540f5608c81bb4666af55beef83c29574677c4a1092e2531f5",
+   "note": "Wikipedia says \"approximately 24 to […] ... in length\". The line has \"about\" for \"approximately\", with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, the bird is brown with buff streaks. Its crown is black with buff streaks too, and its throat is white.",
+   "key_sha256": "ff31c2c85c297fce2556f85136e28188eb35ff7f658721e2ad2c830c804c95ef",
+   "note": "The grounds say \"upper parts are […]\" and \"crown is black […]\". The line follows them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below it is buff. The breast is streaked black and brown, and the flanks are barred.",
+   "key_sha256": "002bc0f720eba5bc64a07e6d32c537130ec22dc0597be405853e94b404a175e0",
+   "note": "The grounds say \"under parts are […]\". The line follows them.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The legs are brown, or a dull grey with a yellowish tinge.",
+   "key_sha256": "660e73ea31c4cd578158a5d47c2383442b0faa143cec94af2cf4f720321826c0",
+   "note": "The grounds say the legs are […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes it as pale yellowish brown above, barred with black and brown, and a rich yellowish brown beneath, with a white throat and with breast and flanks spotted and banded.",
+   "key_sha256": "0de3c043fbbf0c7d4c2f65d4e55ab1efbc7cfba06f9175042f0a9b7720395f5b",
+   "note": "The 1888–89 book says \"Above pale yellowish brown, barred with black and brown ... beneath rich yellowish brown; throat white; breast and flanks spotted and banded\". The line leaves some things out but adds nothing.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "look5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds a slender curved beak and bare legs, and says the bird is much smaller than the one it calls “Perdiz grande”.",
+   "key_sha256": "919327890310151c5546c62284b0cc35302dec9a8ca00337fb7674e2efa11446",
+   "note": "The book says it is \"much smaller than the 'Perdiz grande,'\" and that \"in its form, slender curved beak, bare legs\" it resembles that bird.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is grassy country: temperate grassland and dry savanna, and pasture land as well.",
+   "key_sha256": "ae9f4ac4455bb5f2ae5fbad3ea2bdd1ee25dbb69263489e36dea9929bc741b0e",
+   "note": "\"dry savanna habitat … and temperate grassland […]\" and \"native to grassy habitats\" carry the line.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In dry savanna it is found up to a height of 2,300 m.",
+   "key_sha256": "b18aeba457346082b5106e85b9654227c682e70bad459776eee5dd550cda2b0a",
+   "note": "\"It lives in […])\": same figure, unit and hedge \"up to\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 places it in open grassy country.",
+   "key_sha256": "0d744425b307accf531fc141979dd5a5d585f7c5ae7b931877b8e33d856a389c",
+   "note": "The 1888–89 book says \"It also inhabits the same kind of open grassy country\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on plants, usually their seeds, and on animal matter as well.",
+   "key_sha256": "ded38212996b708086bcbb1acfe660e5accb50676d9e4a6869a875c244c072af",
+   "note": "\"eats plants, typically […]\": \"usually\" keeps the hedge of \"typically\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Argentina the birds appear to take more animal food than in other places.",
+   "key_sha256": "aa4cc4c39b23d41a0fc8d4377a6a21773e395a88427a7cb08decd6662538a502",
+   "note": "\"In Argentina they […]\": \"appear\" keeps the hedge of \"seem\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "165cc2713583afabcb57f9ceb73cd4cfdf91da61c299eb7b3db2aba564cb59cb",
+   "note": "\"The clutch contains […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes the nest as a slight hollow scratched in the ground, under a thistle or in the grass, with a lining of a few dry leaves.",
+   "key_sha256": "720a5c54a6720c2fddc0154a8c456c73943b49e6fc36560a7afe75680f30f09e",
+   "note": "\"a slight hollow scratched in the ground under a thistle or in the grass, and lined with a few dry leaves\" is matched by the line, and the book is of 1888–89.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shell of its eggs is strikingly glossy, like porcelain. Its colour is a rich maroon, or else chocolate brown.",
+   "key_sha256": "faf62870b4e9c1345f6d268c2bf5f2188008697e44802707af28a8a2a3f0627b",
+   "note": "\"spectacular glossy porcelain […]\" and \"colored a rich […]\" carry the line; leaving out \"Like most tinamous\" is not a fault.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4",
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book calls the eggs elliptical, with polished shells: as a rule wine-purple, though some have a reddish tinge and others are a deep liver-colour.",
+   "key_sha256": "ec56344201388ab638810ce81e1ea9d19fcb7731a729444cf7b7c00e139ecdf0",
+   "note": "\"elliptical, with polished shells, and as a rule are of a wine-purple colour … some eggs having a reddish tinge and others a deep liver-colour\" matches the line, from the 1888–89 book.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the male that sits on the eggs, and he rears the chicks.",
+   "key_sha256": "ff01d2a6648384cde2148baa63307fa3aa2e919e0bde8487e4b48dd9ededcef6",
+   "note": "\"The male will […]\": sitting on the eggs is incubating, and rearing is raising.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls the bird solitary, but adds that a number of them are usually found near one another.",
+   "key_sha256": "aebcf53c65fa74c388adf35041d02261b844a7367f7eca5099bb5c6763a6e6d4",
+   "note": "\"It is solitary; but a number of individuals are usually found in proximity\" (Sclater and Hudson, 1888–89). The year, the hedge \"usually\" and the claim all match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground it moves in a leisurely way, that book says, and gives a run of low whistling notes as it walks or runs.",
+   "key_sha256": "a47c8e54563e96bfb4b1fee88afab25b822f2d46c02a4939e9338e3719465c54",
+   "note": "\"It moves on the ground in a leisurely manner, uttering as it walks or runs a succession of low whistling notes\": the line restates this faithfully.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it calls, it gives short notes, high in pitch, one after another.",
+   "key_sha256": "f789b0122818598143af5cbd1bc8e346255c42b41bb93dd70cf43810d7c39599",
+   "note": "\"The call of […]\": the line is a plain restatement.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "call2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book gives it two distinct songs or calls, heard all the year round but more often in spring.",
+   "key_sha256": "7d0b54cf8154923a8bb5af4e2e5bf90eb06c05def835c7914ac956e8e9eea7b6",
+   "note": "\"two distinct songs or calls … heard all the year round; but with greater frequency in spring\". The line leaves out the \"in spring only\" clause for persecuted places, which is an omission, not a fault.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "call3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of the two, in that book’s account: twenty or thirty short whistling notes, then half a dozen quick ones that begin loud and sink lower until they stop.",
+   "key_sha256": "680c3c019dfcc8da1115e52a1a077253a46bb7a05324e4572c8bb68fc58a2674",
+   "note": "\"twenty or thirty short impressive whistling notes … followed by half a dozen rapidly uttered notes, beginning loud and sinking lower till they cease\": the numbers and sequence match, and dropping adjectives is allowed.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "call4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other is a soft, continuous trill lasting several seconds. It seems to swell on the air and then to die away in the distance, and a listener cannot tell where it comes from.",
+   "key_sha256": "ef7bae1a968ee4c9c5f4ac374c898c018d3860367bfc0c83aa745df98e49cb94",
+   "note": "\"a soft continuous trill, which appears to swell mysteriously on the air, for the listener cannot tell whence it proceeds; it lasts several seconds, and then seems to die away in the distance\": every part is carried.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1888–89 book believed it uses its power of flight chiefly, if not only, to escape from danger.",
+   "key_sha256": "0b4396544d00806215aeace62f443a06801423296d3e93e532bdeba4e789cf7b",
+   "note": "\"I believe the power of flight is used chiefly, if not exclusively, as a means of escape from danger\": the hedge \"chiefly, if not only\" is kept.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "fly2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book describes a flight: the bird goes on rising for fifty or sixty yards, then nears the earth, and at two or three hundred yards its wings stop beating; it glides on close to the ground, then drops down or flies again.",
+   "key_sha256": "de650733a51661e809c985131e26911da1d18eab67820492651c68a956aeae96",
+   "note": "\"continues to rise … for fifty or sixty yards, then gradually nears the earth, till … two or three hundred yards, the violent action of the wing ceases, and the bird glides along close to the earth … and either drops down or renews its flight\". The figures and sequence match, and \"wings stop beating\" fairly renders the ceasing of wing action before a glide.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina is filled whole for the book’s “Argentine Republic”. The book’s account speaks of the pampas, and of the country as far south as the valley of the Rio Negro in Patagonia; neither is drawn by itself. “About this map” lists them.",
+   "key_sha256": "4231b6400e76cbfc2dbbe4b63e305ca072f3d4a524a111a15707a06383b6f6e8",
+   "note": "The legend gives Lives: \"Argentine Republic\" (the book's words), on the map: Argentina. The book names \"everywhere on the pampas and as far south as the valley of the Rio Negro in Patagonia\", and the map lists these as \"Named in the book, not drawn\", which matches the line.",
+   "rests_on": [
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to grassy places in five lands: Bolivia, Paraguay and Uruguay, the east and south of Brazil, and the east and north of Argentina.",
+   "key_sha256": "656ebc3381442a183c9515d4214d99ad91451d7c7ce786eb2b1b13fb2c2f73e7",
+   "note": "The grounds say 'native to grassy […]', which is five lands with the same parts named.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Brazil the range leaves out the Mata Atlântica, and with it the uplands of the planalto along the coast.",
+   "key_sha256": "f2ac83d5b332012781fa9e70ad97f9d02fb1e0ec459df7d3dc3af2073cb06e24",
+   "note": "The grounds say only 'excluding the Mata […]'. The line's 'and with it' suggests the uplands belong to or go with the Mata Atlântica, a link the grounds do not state.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it abundant as far south as the valley of the Rio Negro, in Patagonia.",
+   "key_sha256": "26747f4851eff2f996f734d7221b8628117ae023d360949a048c53c7ff69a308",
+   "note": "The 1888–89 book says it 'is abundant everywhere on the pampas and as far south as the valley of the Rio Negro in Patagonia'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People hunt this bird eagerly. It is rated Least Concern all the same, and the reason given is how fast it breeds.",
+   "key_sha256": "6a293be46088ae62d6d2db0e733710cc01ac77d6d85e764173347627bcf2f62f",
+   "note": "The grounds say 'Least Concern, even […]'; the line keeps the reason and the contrast.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 already knew places where the birds were scarce and much persecuted. There, it says, their calls were heard in spring only.",
+   "key_sha256": "04fb9217ba76b42e02f0c2b629c1bde7ab6d43c0babc2fb4b9c0a4c512b31f78",
+   "note": "The book says 'where the birds are scarce and much persecuted, in spring only', which the line follows.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1888–89 saw three or four of these birds meet in lonely places on the pampas and play like kittens.",
+   "key_sha256": "0f07f3a57e715d8d25aee5bb6d15f62b0e794cd2d48a5153e178d700ec612f53",
+   "note": "The book says 'in lonely places on the pampas ... I have seen three or four meet together and play in the manner of kittens'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One darts out from a hiding place at another. The chased bird always escapes: it turns off at a right angle, or crouches suddenly and lets the chaser spring over it.",
+   "key_sha256": "f849fe4714923a214120b074e172cf3435824b10c4fe1bbbae602ad4672ce7d9",
+   "note": "The book says 'darting out from a place of concealment at each other, the pursued bird always escaping by turning off at right angles or by suddenly crouching down and allowing the pursuer to spring over it'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the bird starts its flight with such amazing energy that it cannot govern it until the glide comes: no more than a driver could govern a brakeless engine rushing along at full speed.",
+   "key_sha256": "86d310075dc3501d8303b8f0e012b461b0c18e89a667ac267f60baae15b851a4",
+   "note": "The book says it 'starts forward with such amazing energy that, until this is expended and the moment of gliding comes, the flight is just as ungovernable ... as the motion of a brakeless engine, rushing along at full speed, would be to the driver'.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s overall colour differs greatly from place to place, and the soil of each place is part of the cause.",
+   "key_sha256": "387ebd0b011587b96c0f1113280d0bdb93421a691a3d6f1c0fe95d5316792a02",
+   "note": "The grounds say the hue 'varies greatly over […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account with the name “Spotted Tinamou”.",
+   "key_sha256": "53bae93bbc86e92070f854dff0b883186e7fc4942c2d4ffc35d5366254d5c01a",
+   "note": "The account's heading reads '430. NOTHURA MACULOSA (Temm.). (SPOTTED TINAMOU.)' in the 1888–89 book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People always called it the “Perdiz comun”, or Common Partridge of the pampas, the book says; the name Tinamou was utterly unknown in the southern part of South America.",
+   "key_sha256": "cfacf799741487e9875a7441491bbcd03f7a2704b0f9de6e2035d3beb5bf1583",
+   "note": "The 1888–89 book says \"The Perdiz comun or Common Partridge of the pampas, as it is always called—the naturalist's name of Tinamou being utterly unknown in the southern part of South America\". The line keeps \"always\" and \"utterly unknown\", and it rightly names a book as its source.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was first identified in 1815 by Coenraad Jacob Temminck, from a specimen that came from Paraguay.",
+   "key_sha256": "98ddb8cb7aed1c7adfa98ccfc55d695dabcaaf691b9176cdce79c56fcc999f98",
+   "note": "The article says \"Temminck first identified […]\". The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nine subspecies are counted at present. They are not well marked off from one another.",
+   "key_sha256": "504cbad8a6bb0194fe6b0bf500018d56450ff94a951f1e53f04603ccbef7f2c0",
+   "note": "The article says \"nine currently recognized subspecies\" and \"They are not […]\". The line puts both in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a tinamou. Every tinamou belongs to the family Tinamidae and, on a larger scale, counts as a ratite too.",
+   "key_sha256": "53b0b8059daf4db94738884bced1e2a8252e8f01b8fa1e8bcc8d06858e774f82",
+   "note": "The article says \"species of tinamou\" and \"All tinamou are […]\". The line matches both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tinamous can fly, which no other ratite can; but in general their flight is not strong.",
+   "key_sha256": "0a5e2c891cac156bc5aac83e9424c6dbadb06ba4cc55badc34aee3643fd58257",
+   "note": "The article says \"Unlike other ratites […]\". The line keeps the hedge \"in general\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Spotted nothura”, the revision of 15 November 2026: no sentence gives one, and neither do its lists, captions or box. Wikidata, item Q847190: no mass. Sclater & Hudson, 1888–89, vol. 2, pp. 211–213: none.",
+   "key_sha256": "8b4c78e214d1657521d3c148e1e7de78649be81f83d61503100516bf5225e9a6",
+   "note": "No sentence, list, caption or box row of the article gives a weight. The Wikidata statements have no P2067 mass, and the book passages from pp. 211–213 give no weight; the page range itself cannot be checked from the file."
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Spotted nothura”, the revision of 15 November 2026: no sentence gives one, and neither do its lists, captions or box. Wikidata, item Q847190: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 211: the length of one wing only (“wing 5·5”); no spread of the wings.",
+   "key_sha256": "5150b941333e6b05d8a5b3cbff00bc180dd769f3aeae4f3afef11ac6cf6f2c37",
+   "note": "No part of the article gives a wingspan, and Wikidata has no P2050. The book gives only \"wing 5·5\" on p. 211, the length of one wing, which the line rightly says is not a spread of the wings."
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two do not agree: the book’s figure, 11 inches in its own measure, lies above the article’s span.",
+   "key_sha256": "2dcce2af45a8681fef893ddfbda76c0742db74060da79c6083291429b9d585d5",
+   "note": "The book gives \"length 11·0 inches\", about 27.9 cm. That lies above the article's \"approximately 24 to […]\", so the two do not agree.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “everywhere on the pampas”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "92ffde43bf07c87ef7abf3aca48bb00052182b0d27a61eeb2a2842a3b8424f9c",
+   "note": "\"Everywhere on the pampas\" names a region of grassland, not a land of the map's kind. The map's set is not given among the grounds, so I judged only that \"the pampas\" is not the name of an area (La Pampa, if listed, would be another name).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as the valley of the Rio Negro in Patagonia”, and the map does not draw it: a limit (“as far south as”), and the limit is the valley of a river; no area of the map’s set is named Patagonia.",
+   "key_sha256": "a828b425ae05bc09ebedd8a18fbfb8a55960cbb262813ed2dbc0a16bf50af13f",
+   "note": "The words \"as far south as the valley of the Rio Negro in Patagonia\" are a limit, and the valley is that of a river, not a province. Patagonia is a region, so the map rightly leaves it undrawn; the set itself is not shown in the grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina is filled from a book of 1888–89; Bolivia, Brazil, Paraguay and Uruguay are filled for sentences of Wikipedia’s. Brazil and Argentina are painted whole, though the first line below names only the east and south of Brazil and the east and north of Argentina; in Brazil the map also paints the lands that the second line leaves out. Not filled by themselves: the book’s pampas, a name the map has no area for, and the valley of the Rio Negro in Patagonia, which the book gives as a limit. South America as a whole is not filled either: the book names its southern part only as a place where the name Tinamou was unknown.",
+   "key_sha256": "58fa8668dc5420199c15456d349b6bd0d72f31e5fbff70adac45d53413fc9627",
+   "note": "The note matches the grounds. Argentina rests on the book's \"Argentine Republic\", and the other four lands rest on the two Wikipedia sentences. The pampas has no map area, and \"as far south as the valley of the Rio Negro\" is a limit. Brazil's exclusion of the \"Mata Atlântica […]\" is painted over, and \"southern part of South America\" is named only for the name Tinamou.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Range/p1/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentine Republic”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db7f6b1b226baa2f6c357facca7309c3f3f902e6c9e86216c100bdb0a1c8d670",
+   "note": "The only ground is the bare words \"Argentine Republic.\" from the 1888–89 catalogue. They likely mean the bird's range, but they do not by themselves say that the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bef8fb239c84dd0d79f8786dfa23e287ba2ddf43669ce750c3d2c47cbea0af19",
+   "note": "\"native to grassy […] ... Paraguay, Bolivia, Uruguay\" names Bolivia as a land where the bird lives, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "95de45c34c346b615b49153a3148a36bd62843f62a5fafe2ab48ec519dabcba4",
+   "note": "\"It occurs in […] ...)\" says the bird lives in a part of Brazil. Under the page's rule that part fills the whole land.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "40468acd3fe3015c95e7682548ff504f80cd1df67fc569ba5e1d65d27cd49f86",
+   "note": "\"It occurs in ... Paraguay\" names the land as a place where the bird lives, without a hedge.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b0cdf6142df00da18e9d83e1584a6e087c575faf2765ca74431922ef22d060a3",
+   "note": "\"It occurs in ... Uruguay\" names the land as a place where the bird lives, without a hedge.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "03f3d5ec53fa18956c991bf674d390d72eb4a27325b312b4be4b3fcbdccb5847",
+   "note": "\"The IUCN list […]\" states the same status as Wikidata and gives no year, so there is no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fast breeder",
+   "key_sha256": "2029b7eea89bd1a1e04971a9472ced64bcac9492a9c9fbc000a3d7efbc0e3140",
+   "note": "\"This species can […]\" carries \"A fast breeder\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length in a book of 1888–89",
+   "key_sha256": "5e11e67d96869cf3c079bc87dfff46a07863c22987f2e59f2ee983e76cb882ce",
+   "note": "The 1888–89 book gives \"length 11·0 inches\", which is 27.9 cm, so the row name and the figure agree.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f2e56f890a7f693a182a48dad888a6aaacda69173099bd849420a2a17beac982",
+   "note": "Everything under the title is length or plumage, legs and beak description, which is what \"Size and look\" claims.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "size1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "14518de752294d46715ab373fcf356ebd28b0477669c89a15035d37f59218352",
+   "note": "The quotation it stands over is from Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89, and says 'from five to eight'. That is a book of 1888–89.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label claims no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f6cadebdf2838c31d01a3d38c72512ba7d658479f4ced9472fd8af0652772092",
+   "note": "The lines under it speak of solitary habits, a leisurely gait, calls and songs, and how and why the bird flies. All of these are behaviour and voice, and the title claims nothing beyond them.",
+   "rests_on": [
+    "range1",
+    "voice2",
+    "wp:Behavior/p1/s1",
+    "voice3",
+    "voice4",
+    "voice4",
+    "habits2",
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and its family",
+   "key_sha256": "b9f35f8cd23ceb4ff334d76bfd3aeb40c517e0e828660278c4b4a5cc939fcf8b",
+   "note": "The lines under it give the book's name 'Spotted Tinamou' and the local 'Perdiz comun', Temminck's first identification in 1815, the nine subspecies, and the family Tinamidae among the ratites. These are its names and its family; the line on flight is said of the family, so the title does not overclaim.",
+   "rests_on": [
+    "H:s",
+    "voice1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Brazil the range leaves out the Mata Atlântica and the uplands of the planalto along the coast.",
+   "key_sha256": "4c853a2e4d30222535616a45002fda1893e9503aa293f3de5a59ae1e06211e99",
+   "note": "The ground says \"excluding the Mata […]\" for Brazil, and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Argentina is filled from a book of 1888–89; Bolivia, Brazil, Paraguay and Uruguay are filled for sentences of Wikipedia’s. Brazil and Argentina are painted whole, though the first line below names only the east and south of Brazil and the east and north of Argentina; in Brazil the map also paints the lands that the second line leaves out. Not filled by themselves: the book’s pampas, a name the map has no area for, and the valley of the Rio Negro in Patagonia, which the book gives as a limit. South America as a whole is not filled either: the book names its southern part only as a place where the name Tinamou was unknown.",
+   "key_sha256": "91cc43f592c2829705b715d4ae569f485838051bc4c9f6aaa503fd0a5e795e23",
+   "note": "The map fills Argentina, Bolivia, Brazil, Paraguay and Uruguay under \"Lives\". Argentina rests on the 1888–89 book's \"Argentine Republic\" and the others on the Wikipedia sentences. The Wikipedia line names only \"eastern and southern Brazil\" and \"eastern and […]\", and Brazil, filled whole, takes in the excluded coastal lands. The pampas are \"Named in the book, not drawn\", the Rio Negro valley is a limit (\"as far south as\"), and southern South America is named only where \"the name of Tinamou\" was \"utterly unknown\".",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Range/p1/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Nothura maculosa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentine Republic”. The legend’s word rests on: “is abundant everywhere on the pampas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1b92b5690b4bff842d3470fd8d6417bf96a5ee644aee3550a5a17683a5ee03a6",
+   "note": "The book's own words \"Argentine Republic\" name the area, in a catalogue of \"the birds of the Argentine Republic\". It says the bird \"is abundant everywhere on the pampas\", which carries \"Lives\". The pampas are only a part of the area, which is no fault under the rule; the Rio Negro words are a limit and rightly carry no fill of their own.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

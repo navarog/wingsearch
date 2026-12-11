@@ -1,0 +1,86 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'THE HOODED CROW.'; the Latin name is set in small capitals with an acute accent on the O of cornix, a comma after it, 'Linnæus' with the ligature and a full stop.",
+   "words": "THE HOODED CROW. Corvus córnix, Linnæus."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "This bird, often called the Grey or Royston Crow, is a regular and numerous visitor to England, especially the eastern districts, from October onwards; but as a rule it departs in spring, though instances are on record of its having remained to breed, and cases of hybridism with the Carrion-Crow are not infrequent in the north."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In Wales it is rare, but in the Isle of Man it nests annually."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'representative' is divided at a line end ('represen-' / 'tative'); one word.",
+   "words": "On the mainland of Scotland it is only too abundant, predominating in the north and west, and becoming the representative form in the Outer Hebrides, Orkneys and Shetlands."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Ireland also it is common, and increasing, especially in the south."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'Færoes' is printed with the ligature, as the words have it.",
+   "words": "In the Færoes the Hooded Crow is resident, and it occasionally visits Iceland."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In Scandinavia, Finland, Northern Russia, and East Prussia it is common, migrating from the higher latitudes in autumn, at which season large flocks pass over Heligoland and winter in Northern Germany west of the Elbe."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "'Galizia' is printed with z, as the words have it.",
+   "words": "Colonies of the Hooded Crow are dotted about Central Germany, are frequent in Galizia, and extend"
+  },
+  "range5-2": {
+   "same": true,
+   "note": "The y of 'only' is faint and stands a little apart from the l, but reads as 'only'.",
+   "words": "to Slavonia; but in Switzerland, France and Spain, the bird is only a winter-visitor."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'C. capellanus' is in italics (type style, not counted).",
+   "words": "To North-west Africa it is merely a visitor, but in Egypt it is very abundant where trees exist, breeding in February and March; it is also found in Syria; while eastward it can be traced as far as the Persian Gulf, where it meets with the whiter C. capellanus."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "'C. sharpii' is in italics with two i at the end, inside round brackets.",
+   "words": "A third race, drab-grey on the lighter parts (named by Mr. Oates C. sharpii), visits North-west India in winter, and inhabits Afghanistan, Turkestan, and Siberia as far as Tomsk."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "According to circumstances, the nest is placed on inland rocks, sea-cliffs, tall trees, low bushes, clumps of papyrus, on the ground among heather, or even on the roofs of huts."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Between 4 and 5 the print has a short rule, a little longer and thinner than the hyphen of 'Carrion-Crow' in the same picture, so it reads as the short dash the words give; hyphen against short dash cannot be told with full certainty at this size. 'ground-colour' is divided in the print at a line end ('ground-' / 'colour'), so the picture alone cannot tell whether the hyphen belongs to the word or only to the line break; the words give 'ground-colour'.",
+   "words": "The materials are similar to those used by the Carrion-Crow, and the eggs, 4–5 in number, cannot with certainty be distinguished, but they are often slightly longer, paler, and of a brighter green ground-colour."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'carcase' is printed so; 'recently shot' is two words without a hyphen.",
+   "words": "The habits and food of the two Crows are similar, though perhaps the Hooded Crow is rather the bolder robber; while I have seen a young one greedily devouring the carcase of a recently shot member of the same brood."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The call-notes are said to be quite distinguishable by practised ears."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The thoroughbred Hooded Crow has the head, throat, wings, tail and thighs black, glossed with greenish-purple; the rest of the body ashy-grey of varying tint, with a few dark streaks down the centre of the breast-feathers; the remainder as in the Carrion-Crow, the grey colour forming the sole distinction."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Northern examples of the Hooded Crow are rather larger than those resident in the south of Europe, and also, as a rule, than Carrion-Crows from Scotland."
+  }
+ }
+}

@@ -783,7 +783,7 @@
    "why": "Habitat has four tiles"
   },
   {
-   "say": "It molts twice a year, and a third time in its first year.",
+   "say": "It molts two times a year, and a third time in its first year.",
    "on": [
     "wp:Description/p1/s5"
    ],

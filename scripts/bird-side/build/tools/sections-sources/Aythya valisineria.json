@@ -1,0 +1,26 @@
+{
+ "bird": "Aythya valisineria",
+ "files": {
+  "sections/wikipedia/Canvasback.html": {
+   "url": "https://en.wikipedia.org/wiki/Canvasback",
+   "fetched": "2026-12-07T16:31:45Z",
+   "bytes": 193262,
+   "sha256": "7b8dd1301091ffd0a445e01c2e72186bfab13c97b1f8a6095b8fb72c74bfba94",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q378533.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q378533.json",
+   "fetched": "2026-12-05T02:39:14Z",
+   "bytes": 157685,
+   "sha256": "934ef60d3d2524a562ddabcbfc0575688b1bd26a9be79b806482b97dd84abf81",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q378533.html": {
+   "url": "https://www.wikidata.org/wiki/Q378533",
+   "fetched": "2026-12-07T16:31:56Z",
+   "bytes": 582995,
+   "sha256": "9e01dc737f470072b9fcfee2e49f95915173deb6d84a892da7f836edefb96da4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

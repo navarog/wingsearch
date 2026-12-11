@@ -1,0 +1,53 @@
+{
+ "bird": "Recurvirostra novaehollandiae",
+ "fills": [
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "In Western Australia the favourite localities of this bird",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "In South Australia",
+   "fact": "map2",
+   "why": "“The western and southern portions of Australia appear to be inhabited by this beautiful Avocet”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "rare in Tasmania",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "The western and southern portions of Australia",
+   "why": "parts of the land told by a direction, which no area of the map’s set names; Western Australia and South Australia, which the book goes on to name, are drawn",
+   "fact": "nd1"
+  },
+  {
+   "words": "the lakes in the neighbourhood of Perth and on Rottnest Island",
+   "why": "lakes near a town and on an island; no area of the map’s set has either name, and Western Australia, where the book puts them, is drawn",
+   "fact": "nd4"
+  },
+  {
+   "words": "the River Murray and the shores of Lake Alexandrina",
+   "why": "a river and the shores of a lake, not lands; South Australia, where the book puts them, is drawn",
+   "fact": "nd5"
+  },
+  {
+   "words": "my rambles in New South Wales, but I have now and then seen it in collections from those parts",
+   "why": "the writer did not meet the bird there himself; he saw it now and then in collections from those parts, which is too little for this page to fill the land",
+   "fact": "nd3"
+  },
+  {
+   "words": "the provinces of India",
+   "why": "the book speaks of specimens from India that its writer could not tell from the Australian bird: a judgement on specimens, which this page does not draw",
+   "fact": "nd2"
+  }
+ ]
+}

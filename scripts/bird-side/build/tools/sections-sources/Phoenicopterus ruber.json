@@ -1,0 +1,26 @@
+{
+ "bird": "Phoenicopterus ruber",
+ "files": {
+  "sections/wikipedia/American_flamingo.html": {
+   "url": "https://en.wikipedia.org/wiki/American_flamingo",
+   "fetched": "2026-12-07T16:36:47Z",
+   "bytes": 397126,
+   "sha256": "6b4140a0dafe0c29b8c5db4e73ba9561bb5c6564f8a314fb7cfdf220df333b60",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q208004.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q208004.json",
+   "fetched": "2026-12-05T05:29:32Z",
+   "bytes": 176130,
+   "sha256": "3fced76ae537a6e5ee34918df277d6fb77125383fe428b38578a9a9cc651b483",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q208004.html": {
+   "url": "https://www.wikidata.org/wiki/Q208004",
+   "fetched": "2026-12-07T16:36:52Z",
+   "bytes": 639290,
+   "sha256": "8be08e365ba9ecb754a753a5dbd1afe502a5f50d168ff43c8debe8e4c8c0b23a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

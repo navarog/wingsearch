@@ -1,0 +1,40 @@
+{
+ "bird": "Accipiter gentilis",
+ "files": {
+  "sections/wikipedia/Eurasian_goshawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_goshawk",
+   "fetched": "2026-12-07T20:33:09Z",
+   "bytes": 1175940,
+   "sha256": "1b580657824cad0c485d9747e1039439321d3d02b168148d43f536b7bb3ac413",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q137474876.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q137474876.json",
+   "fetched": "2026-12-05T03:12:39Z",
+   "bytes": 30443,
+   "sha256": "6133325b4374f36169020abef0ee83d4cc71192f735c421ca9ce2c3dc053940a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q137474876.html": {
+   "url": "https://www.wikidata.org/wiki/Q137474876",
+   "fetched": "2026-12-07T20:33:20Z",
+   "bytes": 156680,
+   "sha256": "819d39d682309d93650a603100f32c7e63f0ddcffecc269aeb2cc2999d0d82ee",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25353.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25353.json",
+   "fetched": "2026-12-05T02:55:36Z",
+   "bytes": 199622,
+   "sha256": "2700d38b4f5607e12c54cead88e6a3ab58af964b2f19ebe407af1f2e9a7c3f9b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25353.html": {
+   "url": "https://www.wikidata.org/wiki/Q25353",
+   "fetched": "2026-12-07T20:33:14Z",
+   "bytes": 709459,
+   "sha256": "904e539742dd8270615f51841b203a5587548bf39f8aa35dea578738522f2628",
+   "licence": "CC0 1.0"
+  }
+ }
+}

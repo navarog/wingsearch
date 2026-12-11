@@ -1,0 +1,56 @@
+{
+ "bird": "Corvus coronoides",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "In New South Wales and Van Diemen’s Land it is also usually seen in pairs",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "In New South Wales and Van Diemen’s Land it is also usually seen in pairs",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "In Western Australia for the greater part of the year this bird is met with in pairs or singly",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "eastern South Australia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "lives",
+   "words": "central Queensland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Every part of Australia yet explored",
+   "why": "the whole land; the book goes on to name parts of it, and the map keeps to named parts",
+   "fact": "nd1"
+  },
+  {
+   "words": "Port Essington, Swan River",
+   "why": "by their names a port and a river: neither is a land that the map fills",
+   "fact": "nd2"
+  }
+ ]
+}

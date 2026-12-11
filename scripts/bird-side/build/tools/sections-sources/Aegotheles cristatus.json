@@ -1,0 +1,26 @@
+{
+ "bird": "Aegotheles cristatus",
+ "files": {
+  "sections/wikipedia/Australian_owlet-nightjar.html": {
+   "url": "https://en.wikipedia.org/wiki/Australian_owlet-nightjar",
+   "fetched": "2026-12-08T00:11:16Z",
+   "bytes": 260826,
+   "sha256": "d43e72529d437784509a3b1f808f17a54e55fe3352a202ecc57309384af5abb2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q781928.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q781928.json",
+   "fetched": "2026-12-05T02:59:31Z",
+   "bytes": 125463,
+   "sha256": "bfd039d61cdd70584bb6be9e0612476be29d9b787b29460418d8f1591c760347",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q781928.html": {
+   "url": "https://www.wikidata.org/wiki/Q781928",
+   "fetched": "2026-12-08T00:11:27Z",
+   "bytes": 455694,
+   "sha256": "832cf969cd445a17fd1b967b3dbed6439fc16c595e4434ed66cfab0b05435b43",
+   "licence": "CC0 1.0"
+  }
+ }
+}

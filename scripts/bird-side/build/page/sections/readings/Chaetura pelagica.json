@@ -1,0 +1,1078 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "This swift sticks its nest to the inside of a chimney. Nearly every nest today is in something people built.",
+   "key_sha256": "412ac5c1a073eda229c501c9f4d01e2818e41c411660c793eb5f336eb7d7bdcc",
+   "note": "The grounds say the nest is stuck to a […] that is 'almost always […]'. The line states the chimney flatly and drops 'typically'; the second sentence matches 'almost exclusively'.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before European colonists came to North America, it nested in hollow trees. A nest is still put in one now and then.",
+   "key_sha256": "6f11c621faf28393a7b6969ab5808ccefa15ab5ddb262da76b7f8b8a8c6a1513",
+   "note": "Matches 'Before the arrival […]' and 'the occasional nest […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it has mostly forsaken the ways of its ancestors, who bred in hollow trees.",
+   "key_sha256": "17b0c46a6e0122806d814120176e48516d738ced239b7ed70a922e27507172a6",
+   "note": "Quotes 'it has mostly forsaken the ways of its ancestors, who bred in hollow trees', and the source is Coues's Key to North American Birds, 1903, a book.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chimneys may have helped it: its numbers may have grown when European settlers brought chimneys to North America.",
+   "key_sha256": "3883de7e0b669a1232bb5a87a83618bfdcf185439928ea90f314045613bb8ae4",
+   "note": "Keeps the hedge of 'Populations may have […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like every swift, it cannot perch on anything flat. It clings to upright surfaces instead.",
+   "key_sha256": "f774364485f0e6390d92c5ba8ccbd52d60df3741cbc75fe828a1bb1672fac170",
+   "note": "Matches 'Like all swifts […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12–15 cm",
+   "key_sha256": "9de78d2cfa89c525e20d7a2d24fd781ec12eb2300f3cae446f940e71c2e4163d",
+   "note": "Matches 'measuring from 12 […] ... in length'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 27–30 cm",
+   "key_sha256": "f3e69960e2cde738008b65acbff362edc053d2f54fb8fb1499733e83dcce7141",
+   "note": "Matches 'with a wingspan […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 17–30 g",
+   "key_sha256": "1de2e356614251d10605d8b5bab796cefcb380f266937fcc613617947a368a6d",
+   "note": "Matches 'a weight ranging […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 4.8–5.5 cm",
+   "key_sha256": "f7c656d3e165107f7e73e7f6ea4a33afc64d9e54a08e07b933514abfb5d4abfb",
+   "note": "Matches 'Its tail ... measuring only 4.8 […] ... in length'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper side is dark, a sooty olive; below it is greyish brown, with a much paler throat. Males and females wear the same plumage.",
+   "key_sha256": "382c8637dc9bb1a26cb42c9a380e6380105c0fdcd6a3dfe0bdfe1f465006f53b",
+   "note": "Matches 'dark sooty olive […] ... a significantly paler throat' and 'The sexes are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shaft of each of its ten tail feathers ends in a sharp, stiff point, up to 1.3 cm past the vane. The points help it prop itself against an upright wall.",
+   "key_sha256": "0f64c89c043aa5e5d978e7efa6f8eac5ad4ec429a7d72cc18e3a94a80e6b98ea",
+   "note": "'All ten of […]' and 'help the bird […]' carry the line; 'up to' keeps the hedge 'as much as'.",
+   "rests_on": [
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "food95",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying insects, as a share of its food: 95%",
+   "key_sha256": "2f02ec78d6cfa9dbfaaff2888a72076a59c76d328c1eb23c8313d87cbaa5bef5",
+   "note": "'Studies have shown […]' gives the number, the unit and the thing; 'share of its food' plainly renders the share of food items.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts on the wing, like every swift: mostly flying insects, and also spiders that float through the air on their threads.",
+   "key_sha256": "7e8afe4e6ee77468cbf59035b848d6db1ea8d33fdd93d14be77fc4d9470c6b54",
+   "note": "'Like all swifts […]' and 'airborne spiders drifting […]'; 'mostly' keeps 'primarily'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each day, a pair feeding three young eats at least as much as 5,000 to 6,000 insects the size of a housefly weigh, researchers estimate.",
+   "key_sha256": "bafc802e22706ec2d3e1e88c1bd4dfaacc1c349baf484d2f28236dad9acaef82",
+   "note": "'Researchers estimate that […]'; the estimate, the 'at least' and the weight equivalence are all kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "3e642a29d9d860392f85d01577bfcea614013bb5239ae7d12eb20e769fe75111",
+   "note": "'The female typically […]'; 'usually' keeps 'typically', and leaving out the 2–7 range is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 19 days",
+   "key_sha256": "6247465ad1051406b5b8373582717ae0e127b36f40c3df7be86d16bfb56577f8",
+   "note": "'the eggs hatch […]' gives the same figure and unit.",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its nest it snaps sticks off trees as it flies. With lots of its own saliva it glues them into a shallow bracket on an upright wall.",
+   "key_sha256": "1352cf6970f06cddce36b3dbed20586cc99ec9806cbf53a5168b192f9e9d293f",
+   "note": "'a shallow bracket […]' and 'glued together (and […]'; 'lots of' renders 'copious'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest shaped like half a saucer, 3 or 4 inches across, with no soft lining.",
+   "key_sha256": "7734c3493ff55f4a384b4d1934f3cd521366f99138f613904bdcb953f970e776",
+   "note": "The ground is Coues, Key to North American Birds, vol. 2, 1903, so it is a book of 1903. It says 'No soft lining is used; the nest is shaped like half a saucer, 3 or 4 inches across'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "gland1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A saliva gland, out of season: 7 mm",
+   "key_sha256": "a55ef9ebb90620178178ddd098f51983a313648a61baa0b47e62be5c3fe1dbd9",
+   "note": "The sentence gives the non-breeding gland as '7 mm × 2 mm'. The page shows only '7 mm' with no word that this is the length, so it can be read as the gland's whole size.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "gland2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A saliva gland, at breeding time: 14 mm",
+   "key_sha256": "7f511fb54c01eb18b0812f9b93a889a38f7cc9d4c33135c86ce88bc8099c60ed",
+   "note": "The sentence gives the breeding gland as '14 mm × 5 mm'. The page shows only '14 mm' without naming it as the length, so the figure can be read as more than one dimension of the sentence's.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, smooth and a little glossy, long and elliptical. Each weighs nearly a tenth of what the female weighs.",
+   "key_sha256": "8cb1d23b6fd359ced5ef78e93ff81ec52620532a3500d18cb922b3a0e7587759",
+   "note": "Grounds: \"long and elliptical\", \"moderately glossy, smooth […]\". \"A little glossy\" is a plainer word for moderately glossy.",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on them. The young hatch naked, blind and helpless, and leave the nest a month later.",
+   "key_sha256": "1b17e646af7c568b4dd8a710f53033e6b5bfa344eb0232677dd6ee56c53ab0ed",
+   "note": "Grounds: \"Incubated by both parents\", \"naked, blind and […]\" and \"Fledglings leave the […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s8"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is seldom alone. It usually hunts two or three together, and after the breeding season hundreds or even thousands sleep in one huge roost.",
+   "key_sha256": "0cf5ff64517bef5bf9816f8a72fd53ed8ae82faae9a050dff60ac8e063478bf7",
+   "note": "Grounds: \"seldom seen alone\", \"generally hunts in […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks and bathes without landing: its beak skims the water, or its breast smacks into it for a moment, and it flies on, shaking its feathers.",
+   "key_sha256": "2dfd905c7c135a40728199de1e194a6c946041860682de06e9a1e26da619906d",
+   "note": "Grounds: \"drinks on the […]\" and \"bathes on the wing ... briefly smacking its […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disturbed at rest, it claps its wings loudly against its body, once or twice. When a big roost is disturbed, this can make a loud “thundering” sound.",
+   "key_sha256": "14c3fbe6797fc9c27377166ffae22a21ae98348d5496e3eb7de044013664245b",
+   "note": "Grounds: \"If it is […]\" and \"can result in […] ... are disturbed\".",
+   "rests_on": [
+    "wp:Behavior/p1/s8",
+    "wp:Behavior/p1/s9"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a twitter: a quick run of hard, high chirps. Now and then it gives one chirp alone.",
+   "key_sha256": "f3e63d342453e5667fe80abb2bd7daca67c4c2640af2154994dbeb712964a874",
+   "note": "Grounds: \"twittering call, consisting […]\" and \"It sometimes gives […]\".",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United States and eastern Canada are each filled whole, though the sources name a part of each. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "4b47a90e593139674883547632b3ff3737ae307d106b86bc0962534e9d60d085",
+   "note": "The legend fills \"United States (main part)\", not the whole United States, so \"filled whole\" can be read to claim more than the map does. The rest holds: the book names \"Eastern U. S.\", Wikipedia names \"the southern reaches […]\", and \"Named in the book, not drawn\" is listed.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding home is the United States, over much of their eastern half, and the south of eastern Canada. It spends the winter in South America.",
+   "key_sha256": "ba73031a497e81935954373d77427c5e98bf1c03f0d1ffd8dba32c50aaabfcbf",
+   "note": "Ground: \"breeding visitor to […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few come to the western United States in summer: it is rare there.",
+   "key_sha256": "f64c13184209b469143405801dbdcc0ff5a0a84e8c22b2d09b4fd4543a14ab09",
+   "note": "Ground: \"It is a […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it migrating in March, April, September and October, and breeding mostly in June and July.",
+   "key_sha256": "2527c4a0960d461aa46e9adfa9f5259fe7d9786474b0495b7d54c81c183f433a",
+   "note": "Ground: Coues, Key to North American Birds, 1903, \"migrates in March, April, Sept., and Oct., breeds ... mostly in June and July\". The kind of source and the year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Humid forests, wooded slopes, savanna and open country: it is found over them all.",
+   "key_sha256": "83ab3365aa2e7995b662bfab44521b76fe0e7553dae7f7b917a5b24d9cdd3049",
+   "note": "The grounds say 'found over open […]'. The line gives the same four habitats in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "vulnerable since 2018; before that near threatened, and until 2010 least concern.",
+   "key_sha256": "70c6bf8ee83634b1098f3549a30dfb032b2f174ef93b38e79232e4f0a8cb5c7d",
+   "note": "The grounds say that in 2010 the status changed from least concern […], and in 2018 from near threatened […]. The line gives that sequence and those years.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 7,700,000 are estimated to be alive, yet numbers have fallen steeply over most of its range.",
+   "key_sha256": "41173a2be3d85590a82dcf3c72554e0dc668809300496ea80e50dff9420d480a",
+   "note": "The grounds say 'estimated at 7,700,000' and 'declined precipitously across […]'. The line keeps the estimate and gives a faithful plainer wording.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Storms on migration can hit it hard. In 2005 Hurricane Wilma carried swifts north to Atlantic Canada and across to Western Europe; over 700 were found dead.",
+   "key_sha256": "7b2824a3edc760149861a3f1cc2f7debfb7c6a7e4115379d5f722b2095b9a36e",
+   "note": "The grounds say storms 'can seriously impact' survival, that Wilma swept swifts 'as far north […]', and that 'More than 700 […]'. The line says nothing beyond these.",
+   "rests_on": [
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s3",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average life: 4.6 years",
+   "key_sha256": "05bc4ccce3d3004a69af00f9d20b318b1f3e0a9af685bf7b0278452bff1bc04e",
+   "note": "The grounds say 'The average chimney […].' The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest swift known: over 14 years",
+   "key_sha256": "af719208417c7e6c3ef5ebd17e6d58e9564a7502b7b4ebb5bfd45c27e4016e92",
+   "note": "The grounds say 'one is known […]'. 'Over 14 years' keeps the bound.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knew where it spends the winter until 1944. Then bands put on swifts in North America turned up in Peru: a native Peruvian was wearing them as a necklace.",
+   "key_sha256": "cf4fd99a2309d45b50047e028848ce7dcdd309114be9a777af5e72f385f80b29",
+   "note": "The grounds say the wintering grounds were […]. They also say 'An indigenous Peruvian […]', which the line carries.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book could say only that it went south in winter to Central America.",
+   "key_sha256": "7e314a33fc643b66008799f1a24a1c5b7ef875fba63ed0f60df39af21bd68492",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, which says 'S. in winter to Central America' and 'not known to winter within our limits'. The source kind and year match, and the book gives nothing more on wintering.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two wings often seem to beat out of step. Studies with photographs and stroboscopes have shown that they beat together.",
+   "key_sha256": "af565d38906ae5fb8b790fba946e4f9323a96fca753e46205825084a668f7902",
+   "note": "The grounds say the bird 'often […]' but that 'photographic and stroboscopic […]'. The line keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pilots have met it over a mile up in the sky. One swift was at 2,200 m.",
+   "key_sha256": "16fc1670bd217478a7531a1d5e4ebf56853eed60063909f8f8be68dce3b5416b",
+   "note": "The grounds say it was 'recorded by pilots […])'. The line matches.",
+   "rests_on": [
+    "wp:Behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it first, in 1758, and named it Hirundo pelagica: he took it for a swallow.",
+   "key_sha256": "bb0a9adafdb6705c4a318ec66130659b2fafa3df51659e45d627ca4ba78d5988",
+   "note": "The ground says Linnaeus first described it in 1758 as Hirundo pelagica, \"believing […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chaetura, its genus name, joins two Ancient Greek words, for “bristle” or “spine” and for “tail”. It fits the spiny tail.",
+   "key_sha256": "42c28833eabbc747a01b355d2877e9a38bce3993cb65430f19e355b5d84139d1",
+   "note": "The grounds give chaite \"bristle\" or \"spine […] \"tail\", and call the name \"an apt description […]\" because the shafts end in sharp points.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “Chimney Swift” and adds two more names: Chimney “Swallow” and “Chimney Sweep”.",
+   "key_sha256": "a991283e953f7d29343bb2e3c27e52a9d16ffeb31d6c80c8116f20d1a58b9e37",
+   "note": "Coues's Key, 1903, p. 559, prints \"Chimney Swift. Chimney 'Swallow.' 'Chimney Sweep.'\" under C. pelagica.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Flies” and “ants” are Wikipedia’s words.",
+   "key_sha256": "c8deea568e39f6e8a2a019037b0f074492e748ab86dda987e46636e0e9135cb9",
+   "note": "Both \"flies\" and \"ants\" stand in Wikipedia's sentence listing \"various species of […]…\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longer side of one gland, in a grown bird.",
+   "key_sha256": "332fe3b200e64f31a4135a8a4eb121edffc628d26344d76abf37d0a93da2231d",
+   "note": "\"each adult's salivary glands … from 7 mm […]\": 7 mm and 14 mm are the longer side of one gland of an adult.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “adjoining British Provinces”, and the map does not draw it: no area of the map’s set has that name, and the book does not say which provinces it means.",
+   "key_sha256": "6beff304573bc65ef99694b34cf86c826b21c6a1f10f44f811dc1b963e8bc88d",
+   "note": "The book says only \"adjoining British Provinces\" and names no province.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to lat. 54° in the interior, W. to the Great Plains”, and the map does not draw it: limits (“N. to”, “W. to”), told by a line of latitude and by plains; neither is an area of the map’s set.",
+   "key_sha256": "9b38c506301b6cb4e99871dedf2f8977829678cb305d71008d2dc07f80258e9a",
+   "note": "\"N. to lat. 54° in the interior, W. to the Great Plains\" are limits, given by a latitude and by plains.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. in winter to Central America”, and the map does not draw it: a limit (“S. … to”): the book says how far south the bird goes in winter; Central America is an end of the range, not a place of its own.",
+   "key_sha256": "63156f930cf318f9efa13e26020390dc6812f6f3380125287d76461a357cc497",
+   "note": "\"S. in winter to Central America\" is worded as a southern limit for the winter, like \"N. to\" and \"W. to\". The book says the bird goes that far south in winter, which the note keeps.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, is filled from a book of 1903 that says “Eastern U. S.”. A sentence of Wikipedia’s adds eastern Canada, naming its southern reaches, and South America, the winter land; Peru lies inside it. Central America, the book’s southern end in winter, is not filled; nor is Western Europe, where a storm carried some swifts.",
+   "key_sha256": "e9c09d80d271e6bd1e3dfc621f46083ec5c3a99c778fa65cb65f8c71ae89b39f",
+   "note": "The map lists Breeds: United States (main part), Eastern Canada; Winters: South America; Central America is named but not drawn. Wikipedia names \"southern reaches of […]\" and Hurricane Wilma carrying swifts to \"Western Europe\". That Peru lies in South America is plain geography and is not stated in the grounds.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "habitat1",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s3",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S.”. The legend’s word rests on: “breeds throughout its North American range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a6a8c4b692227021c1d22e1480ba450c3200d308057b77b0e0c60fb85fb890eb",
+   "note": "\"Eastern U. S.\" names the United States as a place where the bird is, and \"breeds throughout its North American range\" carries \"Breeds\". The book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Canada (Canada)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1f4dce06f9414abf3ae8c775df9d89ebbcee1cdaea3dcb73658ba27d03472bfd",
+   "note": "The sentence calls it a 'breeding visitor to ... the southern reaches […]', so it does breed in eastern Canada. It names only the southern part, which the page's part-fills-whole clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "21ce0ecd2e51bd0a318d24ec579eb27b549372a179aa829159db1c41cd19af39",
+   "note": "'migrates to South […]' says the bird winters there, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2cd1bb7a0891ca8979f4366506abc2304df385d071796f818dbca681c7df1746",
+   "note": "'listed as threatened […]' and the Species at […] are Canadian listings, not Red List (IUCN) statuses. The sentence gives no other Red List status or year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest in the chimney",
+   "key_sha256": "5c10d5ea848cb2dacc2e60977a8bc58269db8198233800e1d5fd1aa2abcb59bb",
+   "note": "The part is about the nest: 'typically a chimney' and 'most are now […]'. The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "nest1",
+    "wp:Conservation_status/p1/s8",
+    "wp:lead/p1/s5",
+    "wp:Behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "6cc2f39c163a9be08d16ed599b0aaa19ea73ff5254b25cf3bef0b36f968471b6",
+   "note": "'measuring from 12 […] ... in length' matches the row name and the figure 12–15 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "1b0b623d356d1d44b2b1305594687115ed02ecfbac3a79a2509760797de142e3",
+   "note": "'a wingspan of […]' matches 'Its wings, spread' and the figure 27–30 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "89b2f7954b5197d36ca0d5d7db9e0907387bc8e8f9a1ff60dc689361037b3bc8",
+   "note": "Everything under the title is size (length, wingspan, weight, tail) or look (plumage, tail shafts), and each item rests on the quoted sentences.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "6d9403c39c54123f9197db8a69aa3b5ebab03e71333b28622889045c83765701",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book, and it gives the clutch as '4–5, seldom 6'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "21bb0e74f9b9727cd47d51c16af1e6fd3d76082aa762763cfba293d2e612b7a9",
+   "note": "The part covers flocking, drinking and bathing on the wing, wing-clapping and the twittering call; all are behaviour or voice and each rests on the quoted sentences.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s5",
+    "wp:Behavior/p1/s8",
+    "wp:Behavior/p1/s9",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f678bad78dd74e37445b60487516a51deadf7ca0ac46dfbfbf9188cdba2a851f",
+   "note": "The title stands over the range ('Eastern U. S.', 'eastern Canada', 'South America'), breeding and wintering grounds, the rare western visits and the habitats ('open country, savanna […]'). These are where the bird lives. The 1903 migration and breeding months are about timing, but they belong to the same range account, so the title claims nothing the grounds lack.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "471846991430d436f36754a3822aafef41c5cb6cd2b72a3c3a6e09c1dc5f3a66",
+   "note": "The title stands over the IUCN status ('vulnerable', the 2010 and 2018 changes), the estimated population and its decline, storm losses on migration, and the life spans ('average … 4.6 years', 'more than 14 years'). These fit 'Conservation and life span' without claiming more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s3",
+    "wp:Conservation_status/p3/s4",
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "This swift usually sticks its nest inside a chimney. Nearly every nest today is in something people built.",
+   "key_sha256": "94d23cf2927a2d7967e6c4e44ace770dfb5af48a5e967e3013b4187254c844de",
+   "note": "\"typically a chimney\" and \"most are now […]\" carry \"usually\". \"almost always a […]\" and \"almost exclusively\" carry \"nearly every nest\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "gland1",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A gland’s longer side, out of season: 7 mm",
+   "key_sha256": "b0ea4490e738cebb203e3a2563ed49751d945d78d7944ac259a817ed4a3f173d",
+   "note": "\"from 7 mm […]\" gives 7 mm as the longer side out of season.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "gland2",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A gland’s longer side, when breeding: 14 mm",
+   "key_sha256": "9b390480989198df9a82fde38b3e332d2d021f4bfcd7494fb68476c6521e5867",
+   "note": "\"to 14 mm […] ... during the breeding season\" gives 14 mm as the longer side when breeding.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, and eastern Canada are each filled whole, though the sources name a part of each. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "485d115bbe717adb4f80596b09179164d2443f8ed5465fa47530542f8497eee5",
+   "note": "The map fills \"United States (main part)\", read as the country without Alaska and Hawaii, and fills \"Eastern Canada\". The sources name only parts: \"Eastern U. S.\" and \"the southern […] map lists \"Named in the book, not drawn\", which matches the line.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "One saliva gland of a grown bird.",
+   "key_sha256": "665e2e7fc33ced4e1b9de481b0f08145994e0d787974bfee1176c7e312eacffe",
+   "note": "\"each adult's salivary glands ... from 7 mm […]\" gives the size of each gland of an adult, so \"one saliva gland of a grown bird\" fits.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The nest in the chimney",
+   "key_sha256": "c27feb6e07b16b85e7a0b13e56e9a308e3ffeef23d142ba5ea284c5a1206111e",
+   "note": "The lines beneath say the nest is \"typically a chimney\" and that \"most are now […]\". The title claims no more than that, though the perching lines under it are not about the nest.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "nest1",
+    "wp:Conservation_status/p1/s8",
+    "wp:lead/p1/s5",
+    "wp:Behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "e12cde9c264514f9c9cf5f96e5c487ee450377388ab8fe2e9a4a80c11bbfb6d2",
+   "note": "What stands under the title gives the range: breeding in the eastern U.S. and eastern Canada, wintering in South America. It also gives the habitats \"open country, savanna […]\", which fits \"Where it lives\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "By researchers’ estimate, a pair feeding three young eats, each day, the weight of at least 5,000 to 6,000 insects the size of a housefly.",
+   "key_sha256": "c6e034a2db924689871e99dae4f4c651a7559beb4446154e25aa89fb4ef2baa7",
+   "note": "The source says \"Researchers estimate that […]\". The line keeps the estimate, the \"at least\" and the figures.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It comes to breed over much of the eastern United States and in the south of eastern Canada. It spends the winter in South America.",
+   "key_sha256": "9bcd82524c9a9987fd797001a1f370e28f38be6411f04a976ffdff3b78c5c427",
+   "note": "The source says \"breeding visitor to […]\". The line keeps \"much of\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, is filled from a book of 1903 that says “Eastern U. S.”. A sentence of Wikipedia’s adds eastern Canada, naming its southern reaches, and South America, the winter land; Peru lies inside it. Central America, the book’s southern end in winter, is not filled; nor is Western Europe, where a storm carried some swifts.",
+   "key_sha256": "b4d64f593d97ddcf278c15502009880250c9789922abdeac6f9b2944d7edc589",
+   "note": "The map rule shows Breeds: United States (main part) from the book's \"Eastern U. S.\" and Eastern Canada from Wikipedia's \"southern reaches of […]\", and Winters: South America. It lists \"S. in winter to Central America\" as named but not drawn. Western Europe is named only for the storm-blown birds of Hurricane Wilma and is not filled; Peru, where the bands were found, lies in South America.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "habitat1",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s3",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Chaetura pelagica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "ffdea65b85ccd71a2f7b6d8b8b897f62a9675cdab0e7e02e1b7f56cfede17913",
+   "note": "The title stands over where the bird breeds, winters and is rare or a vagrant, and over its habitat (\"found over open […]\"). It claims nothing beyond those grounds.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

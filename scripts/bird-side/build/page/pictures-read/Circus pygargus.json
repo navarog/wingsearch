@@ -1,0 +1,25 @@
+{
+ "bird": "Circus pygargus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf533",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one bird of prey standing on a small mound among grass and low plants, seen from the side and facing left. Its back and long folded wings are dark, its breast and belly pale, its bill short and hooked, and its long tail has dark bars.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving of a single slender bird of prey standing upright in profile, head and body turned to the left, one foot on a pale rounded rise of ground with grass, a bare twig and low bushes about it. The back and the long folded wings are dark, the throat, breast and belly paler, the bill short and hooked, and the long tail shows several dark bars, so everything the line says can be seen and nothing in it is absent. It leaves out the long thin bare legs with clawed toes, the pale round eye in a pale face under a dark crown, the pointed wing tips reaching about as far as the tail end, the few dark streaks on the lower belly, and the small bush and line-shaded sky behind the bird.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "saunders1899-leaf533",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 319, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head FALCONIDAE (printed with the ligature) and the page number 319, its middle digit set small and raised, and the figure fills the upper half of the page above the heading MONTAGU'S HARRIER, so the page number and the place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only letter-like marks are loose squiggles in the ground at the lower left and stray dashes at the lower right, and they do not read as letters. The author Saunders and the year 1899 stand nowhere on these pictures and could not be checked here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}

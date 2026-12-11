@@ -1,0 +1,32 @@
+{
+ "bird": "Eurypyga helias",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a broad rounded shell on top, two dot eyes, two big pincers held up in front; no walking legs drawn (could also be: a shellfish such as a clam or a lobster's front end, but a crab is much likelier)",
+   "verdict": "fits",
+   "note": "The picture reads as a crab seen from the front, with a rounded shell, two eyes and two raised pincers, which is the animal the word names.",
+   "round": "batch-11a-icons"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of the head, wide mouth line, bent hind legs at the sides, webbed toes (could also be: a toad; a frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog with bulging eyes and webbed toes, which is the animal the word names.",
+   "round": "batch-11a-icons"
+  },
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimps",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side: curled segmented body, pointed head with one eye, long feelers swept back, small legs under the body, tail fan at the bottom; no big claws (could also be: a crayfish or small lobster, but without claws a shrimp is likelier)",
+   "verdict": "fits",
+   "note": "The picture is a curled, segmented shrimp seen from the side with long feelers and a tail fan and no big claws, which is the animal the word names.",
+   "round": "batch-11a-icons"
+  }
+ ]
+}

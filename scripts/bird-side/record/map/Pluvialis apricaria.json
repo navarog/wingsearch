@@ -1,0 +1,92 @@
+{
+ "bird": "Pluvialis apricaria",
+ "fills": [
+  {
+   "area": "GBR",
+   "kind": "all-year",
+   "words": "breeds in the British Islands",
+   "fact": "map1",
+   "why": "“most plentifully and generally distributed on its migrations and during the colder months of the year”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "IRL",
+   "kind": "all-year",
+   "words": "breeds in the British Islands",
+   "fact": "map1",
+   "why": "“most plentifully and generally distributed on its migrations and during the colder months of the year”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "a regular visitor to Iceland, the Færoes and Northern Europe",
+   "fact": "map2",
+   "why": "The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "FRO",
+   "kind": "breeds",
+   "words": "a regular visitor to Iceland, the Færoes and Northern Europe",
+   "fact": "map2",
+   "why": "The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "sub-northern-europe",
+   "kind": "breeds",
+   "words": "a regular visitor to Iceland, the Færoes and Northern Europe",
+   "fact": "map2",
+   "why": "The book says this of the summer, and its next words are “and breeding as far south as”. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “Northern Europe” the map’s region of that name is filled whole, also where the book may mean less land by it",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "inhabits the tundras of Siberia",
+   "fact": "map3",
+   "why": "“Siberia” is the part of Russia that lies in Asia, and Russia in Asia is filled whole for it. That is more land than the book means: it has the bird only as far east as the Yenesei, and another, smaller plover in its place farther east",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "BLR",
+   "kind": "breeds",
+   "words": "Belarus",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "has been found on Jan Mayen and in Greenland",
+   "why": "the book says only that the bird has been found there in summer, and sets the two against the lands it visits regularly; neither is filled under its own name",
+   "fact": "nd1"
+  },
+  {
+   "words": "breeding as far south as the moors of Brabant, Luxembourg, Germany, and sparingly in Switzerland",
+   "why": "the names stand after “as far south as”: they tell how far south the breeding lands reach, and a limit is not filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "Over the rest of the Continent it occurs on migration, passing the cold season in the basin of the Mediterranean, and wandering to Madeira as well as down the coast of Africa to Cape Colony",
+   "why": "“the rest of the Continent” names no land by itself, and the bird only passes there; the basin of the Mediterranean is a sea’s, not a land; to Madeira and down the coast of Africa the book has the bird only wandering, and “to Cape Colony” says how far",
+   "fact": "nd3"
+  },
+  {
+   "words": "It visits Novaya Zemlya",
+   "why": "the book says only that the bird visits it, and the map fills nothing under that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "as far east as the Yenesei, but there the smaller C. dominicus (the subject of the next article) predominates, and becomes its representative in Eastern Siberia",
+   "why": "a limit (“as far east as”) at a river; in Eastern Siberia the book has another, smaller plover in this bird’s place",
+   "fact": "nd5"
+  },
+  {
+   "words": "has been found in Turkestan, Baluchistan and Sind",
+   "why": "the book says only that the bird has been found there in winter; the three are old names of lands in Asia, and none is filled under that name",
+   "fact": "nd6"
+  }
+ ]
+}

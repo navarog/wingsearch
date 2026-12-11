@@ -1,0 +1,1570 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dryocopus pileatus",
+ "common": "Pileated Woodpecker",
+ "card": {
+  "id": 188,
+  "common": "Pileated Woodpecker",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 74,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Other birds use these birds' old nests and glean bugs where they've been feeding.",
+  "power": "All players lay 1 [egg] on any 1 [cavity] bird. You may lay 1 [egg] on 1 additional [cavity] bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-4",
+   "leaf": 416,
+   "page": "226",
+   "lines": [
+    [
+     416,
+     24
+    ],
+    [
+     416,
+     26
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "226",
+     "text_layer": "THE PILEATED WOODPECKER. + Picus pireatvus, Linn. PLATE CCLVII.—Mate, Femate, anp Younec Mates.",
+     "text": "THE PILEATED WOODPECKER. Picus pileatus, Linn. PLATE CCLVII.—Male, Female, and Young Males.",
+     "differences": [
+      {
+       "text_layer": "+ Picus pireatvus",
+       "scan": "Picus pileatus"
+      },
+      {
+       "text_layer": "Mate, Femate, anp Younec Mates",
+       "scan": "Male, Female, and Young Males"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Pileated Woodpecker”, Picus pileatus, Linn.: the card's bird under an older name",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n323/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name and the words “Male, Female, and Young Males” in capitals and small capitals; they are set here with small letters. The mark before the scientific name on the scan is a cross in pencil, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 416,
+   "page": "226",
+   "lines": [
+    [
+     416,
+     27
+    ],
+    [
+     416,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "226",
+     "text_layer": "It would be difficult for me to say in what part of our extensive country I have not met with this hardy inhabitant of the forest. LEZyen now, when several species of our birds are becoming rare, destroyed as they are, either to gratify the palate of the epicure, or to adorn the cabinet of the naturalist, the Pileated Woodpecker is every where to be found in the wild woods, although scarce and shy in the peopled districts.",
+     "text": "It would be difficult for me to say in what part of our extensive country I have not met with this hardy inhabitant of the forest. Even now, when several species of our birds are becoming rare, destroyed as they are, either to gratify the palate of the epicure, or to adorn the cabinet of the naturalist, the Pileated Woodpecker is every where to be found in the wild woods, although scarce and shy in the peopled districts.",
+     "differences": [
+      {
+       "text_layer": "LEZyen now",
+       "scan": "Even now"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n323/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 421,
+   "page": "227",
+   "lines": [
+    [
+     421,
+     1
+    ],
+    [
+     421,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "227",
+     "text_layer": "Wherever it occurs it is a permanent resident, and, like its relative the Ivory-billed Woodpecker, it remains pretty constantly in the place which it has chosen after leaving its parents.",
+     "text": "Wherever it occurs it is a permanent resident, and, like its relative the Ivory-billed Woodpecker, it remains pretty constantly in the place which it has chosen after leaving its parents.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n326/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 421,
+   "page": "227",
+   "lines": [
+    [
+     421,
+     3
+    ],
+    [
+     421,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "227",
+     "text_layer": "It is at all times a shy bird, so that one can seldom approach it, unless under cover of a tree, or when he happens accidentally to surprise it while engaged in its daily avocations. When seen in a large field newly brought into tillage, and yet covered with girdled trees, it removes from one to another, cackling out its laughter-like notes, as if it found delight in leading you a wild-goose chase in pursuit of it.",
+     "text": "It is at all times a shy bird, so that one can seldom approach it, unless under cover of a tree, or when he happens accidentally to surprise it while engaged in its daily avocations. When seen in a large field newly brought into tillage, and yet covered with girdled trees, it removes from one to another, cackling out its laughter-like notes, as if it found delight in leading you a wild-goose chase in pursuit of it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n326/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 421,
+   "page": "227",
+   "lines": [
+    [
+     421,
+     8
+    ],
+    [
+     421,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "227",
+     "text_layer": "When followed it always alights on the tallest branches or trunks of trees, removes to the side farthest off, from which it every moment peeps, as it watches your progress in silence; and so well does it seem to know the distance at which a shot can reach it, that it seldom permits so near an approach.",
+     "text": "When followed it always alights on the tallest branches or trunks of trees, removes to the side farthest off, from which it every moment peeps, as it watches your progress in silence; and so well does it seem to know the distance at which a shot can reach it, that it seldom permits so near an approach.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n326/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food11",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 423,
+   "page": "229",
+   "lines": [
+    [
+     423,
+     4
+    ],
+    [
+     423,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "229",
+     "text_layer": "While in the Great Pine Forest of Pennsylvania, of which I have repeatedly spoken, I was surprised to see how differently this bird worked on the bark of different trees, when searching for its food. On the hemlock and spruce, for example, of which the bark is difficult to be detached, it used the bill sideways, hitting the bark in an oblique direction, and proceeding in close parallel lines, so that when, after awhile, a piece of the bark was loosened and broken off by a side stroke, the surface of the trunk appeared as if closely grooved by a carpenter using a gouge. In this manner the Pileated Woodpecker often, in that country, strips the entire trunks of the largest trees.",
+     "text": "While in the Great Pine Forest of Pennsylvania, of which I have repeatedly spoken, I was surprised to see how differently this bird worked on the bark of different trees, when searching for its food. On the hemlock and spruce, for example, of which the bark is difficult to be detached, it used the bill sideways, hitting the bark in an oblique direction, and proceeding in close parallel lines, so that when, after awhile, a piece of the bark was loosened and broken off by a side stroke, the surface of the trunk appeared as if closely grooved by a carpenter using a gouge. In this manner the Pileated Woodpecker often, in that country, strips the entire trunks of the largest trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n328/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 423,
+   "page": "229",
+   "lines": [
+    [
+     423,
+     17
+    ],
+    [
+     423,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "229",
+     "text_layer": "This bird, when surprised, is subject to very singular and astonishing fits of terror. While in Louisiana, I have several times crept up to one occupied in searching for food, on the rotten parts of a low stump only a few inches from the ground, when, having got so near the tree as almost to touch it, I have taken my cap and suddenly struck the stump, as if with the intention of securing the bird; on which the latter instantly seemed to lose all power or presence of mind, and fell to the ground as if dead. On such occasions, if not immediately secured, it soon recovers, and flies off with more than its usual speed.",
+     "text": "This bird, when surprised, is subject to very singular and astonishing fits of terror. While in Louisiana, I have several times crept up to one occupied in searching for food, on the rotten parts of a low stump only a few inches from the ground, when, having got so near the tree as almost to touch it, I have taken my cap and suddenly struck the stump, as if with the intention of securing the bird; on which the latter instantly seemed to lose all power or presence of mind, and fell to the ground as if dead. On such occasions, if not immediately secured, it soon recovers, and flies off with more than its usual speed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n328/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 423,
+   "page": "229",
+   "lines": [
+    [
+     423,
+     35
+    ],
+    [
+     423,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "229",
+     "text_layer": "The Pileated Woodpecker is fond of Indian corn, chestnuts, acorns, fruits of every kind, particularly wild grapes, and insects of all descriptions. The maize it attacks while yet in its milky state, laying it bare, like the Redheads or Squirrels.",
+     "text": "The Pileated Woodpecker is fond of Indian corn, chestnuts, acorns, fruits of every kind, particularly wild grapes, and insects of all descriptions. The maize it attacks while yet in its milky state, laying it bare, like the Redheads or Squirrels.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n328/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 423,
+   "page": "229",
+   "lines": [
+    [
+     423,
+     38
+    ],
+    [
+     423,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "229",
+     "text_layer": "For this reason, it often draws upon itself the vengeance of the farmer, who, however, is always disposed, without provocation, to kill the “Woodcock,” or “Logcock”’ as it is commonly named by our country people.",
+     "text": "For this reason, it often draws upon itself the vengeance of the farmer, who, however, is always disposed, without provocation, to kill the “Woodcock,” or “Logcock” as it is commonly named by our country people.",
+     "differences": [
+      {
+       "text_layer": "“Logcock”’",
+       "scan": "“Logcock”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n328/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 424,
+   "page": "230",
+   "lines": [
+    [
+     424,
+     3
+    ],
+    [
+     424,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "230",
+     "text_layer": "Its notes are loud and clear, and the rolling sound produced by its hammerings, may be heard at the distance of a quarter of a mile.",
+     "text": "Its notes are loud and clear, and the rolling sound produced by its hammerings, may be heard at the distance of a quarter of a mile.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 424,
+   "page": "230",
+   "lines": [
+    [
+     424,
+     6
+    ],
+    [
+     424,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "230",
+     "text_layer": "It almost always breeds in the interior of the forests, and frequently on trees placed in deep swamps over the water, appearing to give a preference to the southern side of the tree, on which I have generally found its hole, to which it retreats during winter or in rainy weather, and which is sometimes bored perpendicularly, although frequently not, as I have seen some excavated much in the form of that of the Ivory-billed Woodpecker.",
+     "text": "It almost always breeds in the interior of the forests, and frequently on trees placed in deep swamps over the water, appearing to give a preference to the southern side of the tree, on which I have generally found its hole, to which it retreats during winter or in rainy weather, and which is sometimes bored perpendicularly, although frequently not, as I have seen some excavated much in the form of that of the Ivory-billed Woodpecker.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 424,
+   "page": "230",
+   "lines": [
+    [
+     424,
+     12
+    ],
+    [
+     424,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "230",
+     "text_layer": "Its usual depth is from twelve to eighteen inches, its breadth from two and a half to three, and at the bottom sometimes five or six. It rears, I believe, only one brood in a season.",
+     "text": "Its usual depth is from twelve to eighteen inches, its breadth from two and a half to three, and at the bottom sometimes five or six. It rears, I believe, only one brood in a season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 424,
+   "page": "230",
+   "lines": [
+    [
+     424,
+     14
+    ],
+    [
+     424,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "230",
+     "text_layer": "The young follow their parents for a long time after coming abroad, receive food from them, and remain with them until the return of spring. The old birds, as well as the young, are fond of retiring at night to their holes, to which they return more especially in winter.",
+     "text": "The young follow their parents for a long time after coming abroad, receive food from them, and remain with them until the return of spring. The old birds, as well as the young, are fond of retiring at night to their holes, to which they return more especially in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat13",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 424,
+   "page": "230",
+   "lines": [
+    [
+     424,
+     35
+    ],
+    [
+     424,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "230",
+     "text_layer": "This handsome species inhabits the Oregon territory about the Columbia river, whence I have procured specimens from Mr. Townsenp. According to Dr. RicHArRpson, it is a constant resident in the interior of the Fur Countries, up to the 62nd or 63d parallel, rarely appearing near Hudson’s Bay, but frequenting the most gloomy recesses of the forests that skirt the Rocky Mountains.",
+     "text": "This handsome species inhabits the Oregon territory about the Columbia river, whence I have procured specimens from Mr. Townsend. According to Dr. Richardson, it is a constant resident in the interior of the Fur Countries, up to the 62nd or 63d parallel, rarely appearing near Hudson’s Bay, but frequenting the most gloomy recesses of the forests that skirt the Rocky Mountains.",
+     "differences": [
+      {
+       "text_layer": "Townsenp",
+       "scan": "Townsend"
+      },
+      {
+       "text_layer": "RicHArRpson",
+       "scan": "Richardson"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n329/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest14",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 425,
+   "page": "231",
+   "lines": [
+    [
+     425,
+     1
+    ],
+    [
+     425,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 425,
+     "page": "231",
+     "text_layer": "So much attached is this Woodpecker to the tree in which it has a hole, that during winter it is often seen with its head out, as if looking to the weather, the unfavourable state of which induces it to sink out of sight, and probably compose itself to rest. It may be found in the same neighbourhood during the whole year, and, like many others of this family, it usually spends the night in the same hole.",
+     "text": "So much attached is this Woodpecker to the tree in which it has a hole, that during winter it is often seen with its head out, as if looking to the weather, the unfavourable state of which induces it to sink out of sight, and probably compose itself to rest. It may be found in the same neighbourhood during the whole year, and, like many others of this family, it usually spends the night in the same hole.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n330/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 425,
+   "page": "231",
+   "lines": [
+    [
+     425,
+     13
+    ],
+    [
+     425,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 425,
+     "page": "231",
+     "text_layer": "Male, 18, 28.",
+     "text": "Male, 18, 28.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n330/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat16",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 425,
+   "page": "231",
+   "lines": [
+    [
+     425,
+     14
+    ],
+    [
+     425,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 425,
+     "page": "231",
+     "text_layer": "From Texas to the Columbia river, and along the Atlantic coast, as well as in the interior, to the Fur Countries. More abundant in the south. Resident every where.",
+     "text": "From Texas to the Columbia river, and along the Atlantic coast, as well as in the interior, to the Fur Countries. More abundant in the south. Resident every where.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n330/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 426,
+   "page": "232",
+   "lines": [
+    [
+     426,
+     2
+    ],
+    [
+     426,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "232",
+     "text_layer": "Length 18 inches",
+     "text": "Length 18 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n331/mode/1up"
+   ],
+   "label": "Length, adult male",
+   "value": "18",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "45.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 426,
+   "page": "232",
+   "lines": [
+    [
+     426,
+     2
+    ],
+    [
+     426,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "232",
+     "text_layer": "Length 18 inches; extent of wings 28",
+     "text": "Length 18 inches; extent of wings 28",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n331/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "28",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "71.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat3",
+     "habits1",
+     "habits6",
+     "food11",
+     "voice4",
+     "food6",
+     "name1",
+     "voice6",
+     "nest10",
+     "size3",
+     "food8",
+     "habitat13",
+     "nest14",
+     "size10",
+     "habitat16",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat2",
+   "leaf": 416,
+   "parts": [
+    [
+     "LEZyen now, when",
+     "peopled districts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 421,
+   "parts": [
+    [
+     "When seen in",
+     "pursuit of it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 421,
+   "parts": [
+    [
+     "Often when you",
+     "reach it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 421,
+   "parts": [
+    [
+     "Even in the wildest",
+     "least abated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 421,
+   "parts": [
+    [
+     "I shall never",
+     "elsewhere seen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 421,
+   "parts": [
+    [
+     "Their natural wildness",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 421,
+   "parts": [
+    [
+     "“A pair of Pileated",
+     "had young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 421,
+   "parts": [
+    [
+     "Before these were",
+     "some distance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 421,
+   "parts": [
+    [
+     "Next the nest",
+     "a brood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 421,
+   "parts": [
+    "The nest, it is true, was originally their own."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 421,
+   "parts": [
+    [
+     "The tree was",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 421,
+   "parts": [
+    [
+     "The hole was",
+     "my hand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 421,
+   "parts": [
+    [
+     "The eggs, which",
+     "and translucent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 421,
+   "parts": [
+    "Before the Woodpeckers began to sit, I robbed them of",
+    {
+     "leaf": 422,
+     "p": "~~: their eggs, to see if they would lay a second time.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 422,
+   "parts": [
+    [
+     "They waited a",
+     "five eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 422,
+   "parts": [
+    [
+     "I suffered her",
+     "of food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 422,
+   "parts": [
+    [
+     "When the young",
+     "raise them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 422,
+   "parts": [
+    [
+     "I found it exceedingly",
+     "feed them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 422,
+   "parts": [
+    [
+     "They were sullen",
+     "were raised."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 422,
+   "parts": [
+    [
+     "In a short time",
+     "eating dry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 422,
+   "parts": [
+    [
+     "Their whole employment",
+     "tolerable thickness."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 422,
+   "parts": [
+    [
+     "I at last had",
+     "in front."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 422,
+   "parts": [
+    [
+     "After this they",
+     "great force."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 422,
+   "parts": [
+    "I kept them in this manner until winter."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 422,
+   "parts": [
+    [
+     "On opening the",
+     "intentions were."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 422,
+   "parts": [
+    [
+     "Tired of my pets,",
+     "same tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 422,
+   "parts": [
+    [
+     "They remained about",
+     "in captivity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 422,
+   "parts": [
+    "No birds of this species ever bred since in the hole",
+    {
+     "leaf": 423,
+     "p": [
+      "ww THE PILEATED",
+      "its food."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 423,
+   "parts": [
+    [
+     "In this manner",
+     "largest trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 423,
+   "parts": [
+    [
+     "While in Louisiana,",
+     "if dead."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 423,
+   "parts": [
+    [
+     "On such occasions,",
+     "usual speed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 423,
+   "parts": [
+    [
+     "When surprised whilst",
+     "of escape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 423,
+   "parts": [
+    [
+     "When winged and",
+     "incautiously seized."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 423,
+   "parts": [
+    [
+     "The maize it",
+     "or Squirrels."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 423,
+   "parts": [
+    [
+     "The flight of",
+     "occasion, greatly"
+    ],
+    {
+     "leaf": 424,
+     "p": [
+      "ow protracted, resembling",
+      "Ivory-billed Woodpecker."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 424,
+   "parts": [
+    [
+     "Its flesh is",
+     "extremely unpalatable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 424,
+   "parts": [
+    "It rears, I believe, only one brood in a season."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 424,
+   "parts": [
+    [
+     "The old birds,",
+     "in winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 424,
+   "parts": [
+    [
+     "My young friend,",
+     "inclement season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 424,
+   "parts": [
+    [
+     "The observation of",
+     "and sharper."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 424,
+   "parts": [
+    [
+     "When the Woodpecker",
+     "bony hardness."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 424,
+   "parts": [
+    [
+     "On measuring the",
+     "the latter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 424,
+   "parts": [
+    [
+     "It is also curious",
+     "wood itself."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat14",
+   "leaf": 424,
+   "parts": [
+    [
+     "According to Dr.",
+     "Rocky Mountains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 424,
+   "parts": [
+    [
+     "I found it more",
+     "bird of this"
+    ],
+    {
+     "leaf": 425,
+     "p": "species that has occurred to me.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 425,
+   "parts": [
+    [
+     "It may be found",
+     "same hole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat15",
+   "leaf": 425,
+   "parts": [
+    [
+     "Picus (Dryoromus) piLEAtus,",
+     "and Rich."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 425,
+   "parts": [
+    [
+     "Man., vol. i.",
+     "pileatus, Aud."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 425,
+   "parts": [
+    "Biog., vol. ii. p. 74; vol. v. p. 533."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 425,
+   "parts": [
+    "More abundant in the south."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 425,
+   "parts": [
+    "Resident every where. ~ Adult Male."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 425,
+   "parts": [
+    [
+     "Tongue worm-shaped, capable",
+     "and barbed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 425,
+   "parts": [
+    [
+     "Feet rather short,",
+     "compact, glossy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 425,
+   "parts": [
+    [
+     "Tail long, cuneate,",
+     "deep blue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 426,
+   "parts": [
+    [
+     "~w Length 18",
+     "edges 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 426,
+   "parts": [
+    [
+     "The young males,",
+     "the bill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 426,
+   "parts": [
+    [
+     "Sept., vol. i.",
+     "Linn.—Vires, Juss."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 426,
+   "parts": [
+    [
+     "The racoon grape",
+     "bluishblack fruit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 426,
+   "parts": [
+    [
+     "I have seen stems",
+     "been cut."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat17",
+   "leaf": 426,
+   "parts": [
+    "Its flowers perfume the woods."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 426,
+   "parts": [
+    [
+     "In autumn and",
+     "upon them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat3",
+  "habits1",
+  "habits6",
+  "food11",
+  "voice4",
+  "food6",
+  "name1",
+  "voice6",
+  "nest10",
+  "size3",
+  "food8",
+  "habitat13",
+  "nest14",
+  "size10",
+  "habitat16",
+  "number1",
+  "number2"
+ ]
+}

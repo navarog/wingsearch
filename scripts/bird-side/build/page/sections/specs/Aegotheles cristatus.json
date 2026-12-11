@@ -1,0 +1,839 @@
+{
+ "bird": "Aegotheles cristatus",
+ "slug": "australian-owlet-nightjar",
+ "name": "Australian Owlet-Nightjar",
+ "sources": {
+  "wikipedia": "Australian_owlet-nightjar",
+  "wikidata": "Q781928"
+ },
+ "why": [
+  "The article opens with what sets the bird apart: of the birds of the night in Australia it is the smallest, and the commonest. So the lead is that, and beside it the 1865 book’s reason for the name it uses, Owlet Nightjar: the bird’s owl-like ways. The page has no picture, because the packet names no figure of the book.",
+  "The book’s writer watched the bird himself, so his account stands beside the article wherever both speak: the food, the eggs (with their measure in inches and lines), the hiss, and the trick of tapping a hollow tree. Torpor, which the article says the bird is known for, opens Behaviour; the map is the book’s alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Australia’s smallest night bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No night bird in Australia is smaller, and none is more common.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book calls it the Owlet Nightjar. Its habits, the writer says, differ most remarkably from those of its family and come so close to those of the smaller owls that it was given that English name.",
+      "on": [
+       "H:s",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "owl1",
+      "say": "Like the owls, says the 1865 book, it holds itself upright, sets out the feathers round its ears and neck, and can turn its head in every direction, even over its back: a habit it is constantly practising.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "21–25",
+         "unit": "cm",
+         "as": "21–25 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is grey above and white with bars in front. On its head, dark and pale make a clear pattern.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eyes",
+      "say": "Its eyes are big and dark. Unlike those of many other night birds, they do not shine back when a light falls on them.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "morph",
+      "say": "In northern Australia a female can also be rufous, a reddish colour. That form is missing from the coast of the south-east. Desert birds are paler overall.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of country, such as mallee scrub, open woodland and tropical woodlands, and now and then rainforest, open grassland or mangroves.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "adapted",
+      "say": "It is built for open woodland: its wings are more pointed and its feet larger than those of most of its family, which live in dense forest.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab-book",
+      "say": "An 1865 book found it alike in the densest brushes near the coast and in the thinly wooded country inland.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "towns",
+      "say": "In Australia it also turns up in suburbs and at the edges of towns. A study there found it more likely in places with rivers or other waterways than in places without.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2",
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Hunting_and_diet/p1/s6",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Hunting_and_diet/p1/s6",
+        "from": "grasshoppers"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Hunting_and_diet/p1/s6",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "eat-line",
+      "say": "Insects of most kinds are its food, above all ants, grasshoppers and beetles.",
+      "on": [
+       "wp:Hunting_and_diet/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "eat-book",
+      "say": "An 1865 book: by day it keeps to hollow branches and the boles of the gum-trees, and it sets out as night comes on in search of insects, particularly small beetles.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It hunts at night from a perch: it dives off and snatches an insect out of the air, from the ground, or from a trunk or a branch, as a flycatcher would.",
+      "on": [
+       "wp:Hunting_and_diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "moon",
+      "say": "It is considered “lunarphilic”: a bird that prefers to hunt on nights when the moon shines. It hunts at dawn and dusk too.",
+      "on": [
+       "wp:Hunting_and_diet/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "fullmoon",
+      "say": "On nights of full moon, though, it hunts less: only enough to meet its need for energy. The likely reason: it is rather small, and predators catch it more often than they catch its relatives.",
+      "on": [
+       "wp:Hunting_and_diet/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "Three or four eggs",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "four or five in number",
+         "to": "four or five in number"
+        }
+       }
+      },
+      {
+       "kicker": "How long the female sits on them",
+       "stat": {
+        "id": "incub",
+        "wpw": "wp:Reproduction/p1/s4",
+        "from": "just under a month"
+       }
+      },
+      {
+       "kicker": "Days a chick wears its white down",
+       "stat": {
+        "id": "down",
+        "fig": "10",
+        "unit": "days",
+        "as": "about 10 days",
+        "on": [
+         "wp:Description/p1/s6"
+        ],
+        "q": "about"
+       },
+       "whose": "Grey down comes next, and then a young bird’s feathers."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest-line",
+      "say": "Its nest is mostly in a hole in a tree, though other holes and crevices serve too. The two birds of a pair both bring leaves into it.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest-leaves",
+      "say": "Eucalyptus leaves are added often. It is thought that they work as a helpful insect-killer.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs-book",
+      "say": "An 1865 book says the eggs are laid in such holes with no nest made, and are perfectly white and nearly round. Their size, in the book’s own measures:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "eggs-size",
+      "quote": "size1",
+      "from": "about one inch and a line in length and eleven lines in breadth",
+      "to": "about one inch and a line in length and eleven lines in breadth"
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "Pairs are thought to stay together for life. They breed from August to December; both parents feed the chicks, which are fledged, ready to fly, after a month.",
+      "on": [
+       "wp:Reproduction/p1/s3",
+       "wp:Reproduction/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "broods-book",
+      "say": "An 1865 book says each pair rears at least two broods in the year. Its writer knew of young taken in Tasmania in October, and got eggs in New South Wales in January.",
+      "on": [
+       "nest4",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "torpor1",
+      "say": "It is well known for often going into torpor: a state in which the body turns down its workings, its heartbeat and its temperature. In the Australian winter this often happens every day.",
+      "on": [
+       "wp:Torpor/p1/s1",
+       "wp:Torpor/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "torpor2",
+      "say": "Usually this happens once in a day, about dawn, and lasts 3 to 4 hours. It tends to happen when the air is colder than 6.8 °C, though it may happen with the air as warm as 14.5 °C.",
+      "on": [
+       "wp:Torpor/p1/s2",
+       "wp:Torpor/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "From one roost to the next, on average",
+       "stat": {
+        "id": "move",
+        "fig": "300",
+        "unit": "m",
+        "as": "about 300 m",
+        "on": [
+         "wp:Roosting/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days between moves, on average",
+       "stat": {
+        "id": "stay",
+        "fig": "9",
+        "unit": "days",
+        "as": "every nine days",
+        "on": [
+         "wp:Roosting/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "threat",
+      "say": "Disturbed, it is often quiet and passive. A few people have told of birds that flattened themselves or puffed up to look bigger, swayed from side to side, opened the mouth wide and hissed.",
+      "on": [
+       "wp:Threat_display/p1/s1",
+       "wp:Threat_display/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hiss-book",
+      "say": "An 1865 book: attacked in its hiding-place, it gives out a loud hissing noise.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s2",
+      "from": "churr, cry, yuk, cho-ok, hiss, screech",
+      "to": "rattling notes"
+     },
+     "lead_in": "The main calls grown birds appear to have, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "throughout the southern portion of Australia",
+       "to": "throughout the southern portion of Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "being found in every part of Tasmania",
+       "to": "being found in every part of Tasmania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "from Swan River on the western coast to Queensland on the eastern",
+       "to": "from Swan River on the western coast to Queensland on the eastern"
+      },
+      "why": "the two ends of a stretch (“from … to …”): a river, whose name no area of the map’s set has, and a state that gets no fill of its own inside the mainland, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "how far it may be found to the northward",
+       "to": "how far it may be found to the northward"
+      },
+      "why": "a direction, and the book says that only time and exploration can tell how far"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of its southern portion and cannot yet say how far north the bird is found. Swan River and Queensland, which it names as the two ends, are not drawn as places of their own.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865, which names Tasmania and the south of Australia. New Guinea is not drawn: the first line below has the bird in its south.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found right across Australia, and in the south of New Guinea too.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1865 book calls it a stationary species. How far north it lived, the book could not yet say:",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng2q",
+      "quote": "habitat1",
+      "from": "time, and the continued exploration of that vast country, can alone determine how far it may be found to the northward",
+      "to": "time, and the continued exploration of that vast country, can alone determine how far it may be found to the northward"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Logging, and clear-cutting for building and timber, take away places where it can nest and roost. Bush and forest fires, which climate change has made fiercer and more frequent, are a serious danger to the trees it uses.",
+      "on": [
+       "wp:Status_and_management/p1/s2",
+       "wp:Status_and_management/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Introduced predators such as cats and foxes are a danger to it. Pesticides are a risk to its food, since it eats mainly insects.",
+      "on": [
+       "wp:Status_and_management/p1/s3",
+       "wp:Status_and_management/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It is an adaptable bird, and people put up nest boxes for it.",
+      "on": [
+       "wp:Status_and_management/p1/s1",
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1865 book tells how people found one: they tapped with a stone or a tomahawk at the foot of a hollow tree. Then, it says:",
+      "on": [
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "ff1q",
+      "quote": "habitat3",
+      "from": "the little inmate will almost invariably ascend to the outlet and peep over to ascertain the cause of disturbance",
+      "to": "the little inmate will almost invariably ascend to the outlet and peep over to ascertain the cause of disturbance"
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Tasmania it has been recorded roosting in forestry boom gates. Now and then, when such a gate is opened, a bird that was roosting inside is sent flying.",
+      "on": [
+       "wp:Roosting/p2/s1",
+       "wp:Roosting/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is itself hunted by a bat: the ghost bat, another meat-eater of the night.",
+      "on": [
+       "wp:Hunting_and_diet/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it the fairy owl or the moth owl. To the Warlpiri people, in whose culture it has an important place, it is Jarlajirrpi.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Relationship_with_humans/p1/s1",
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "George Shaw, an English naturalist, formally described it in 1790 as Caprimulgus cristatus, from a specimen that came from New South Wales.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In the 1865 book the scientific name is Ægotheles Novæ-Hollandiæ, not today’s Aegotheles cristatus.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Cristatus is Latin. It can mean “tufted”, “plumed” or “crested”.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s5",
+   "why": "it says the bird is not counted as threatened, which is what Wikidata’s status says; no category is named and no year"
+  },
+  {
+   "on": "wp:Status_and_management/p1/s1",
+   "why": "the same status as Wikidata’s, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Being so small, it is in danger of being caught and eaten.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the line on nights of full moon, in Food, tells the same danger with its reason"
+  },
+  {
+   "say": "An 1865 book saw little or no difference between the sexes in size or plumage, and blackish-brown irides in all.",
+   "on": [
+    "look1"
+   ],
+   "why": "left out for length; the article’s dark eyes stand in Size and look"
+  },
+  {
+   "say": "An 1865 book’s writer had specimens from Tasmania, Swan River, South Australia and New South Wales: they differed a good deal in colour and markings, but not enough, he judged, to be separate species.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "left out for length; the two states it names lie inside the mainland the map fills"
+  },
+  {
+   "say": "In Australia it likes best open woodland of full-grown trees and places with eucalyptus and acacia; in New Guinea, savannah is where it is commonly met.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s2"
+   ],
+   "why": "left out for length; Habitat has the kinds of country and what its body is built for"
+  },
+  {
+   "say": "It depends on hollows: holes in trees are where it roosts and where it nests.",
+   "on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ],
+   "why": "Nesting, Behaviour and the book’s line in Food already have it in holes"
+  },
+  {
+   "say": "It rarely looks for food on the ground, and may also feed while flying.",
+   "on": [
+    "wp:Hunting_and_diet/p1/s1",
+    "wp:Hunting_and_diet/p1/s5"
+   ],
+   "why": "left out for length; the line on hunting from a perch stands"
+  },
+  {
+   "say": "It finds and catches prey with its big eyes, its good hearing and its bristles.",
+   "on": [
+    "wp:Hunting_and_diet/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1865 book says its flight is straight; driven from its hole, it sometimes flew direct to a like hole in another tree, but more often settled on a branch near by, sitting across it and never along it.",
+   "on": [
+    "habits1",
+    "nest2"
+   ],
+   "why": "Behaviour has its four tiles; the book compares the flight with birds it names only in Latin"
+  },
+  {
+   "say": "A pair that the writer of an 1865 book kept in a cage often leapt towards its top, and had an odd way of running or shuffling backwards into one corner.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a fourth fun fact; the tapping of the hollow tree is the livelier of the book’s two"
+  },
+  {
+   "say": "An 1865 book: where the tree was lofty or the hole out of reach, the bird would often go back in and stay until it was disturbed again, then fly off to a safer place.",
+   "on": [
+    "nest3"
+   ],
+   "why": "it goes on from the tapping told under Fun facts, which is long enough"
+  },
+  {
+   "say": "Why it roosts in hollows is still not known: many of its relatives roost in the open. Keeping clear of predators and of parasites are two guesses.",
+   "on": [
+    "wp:Roosting/p1/s6",
+    "wp:Roosting/p1/s7"
+   ],
+   "why": "a fourth fun fact; left out for length"
+  },
+  {
+   "say": "It prefers tree hollows that are near the ground, where the trees around have plenty of other holes; in one study the birds mostly roosted singly, and each used from two to six holes in half a year.",
+   "on": [
+    "wp:Roosting/p1/s1",
+    "wp:Roosting/p1/s2",
+    "wp:Roosting/p1/s3"
+   ],
+   "why": "the two figures on moving between roosts stand for this"
+  },
+  {
+   "say": "More than half of its time is spent at roost.",
+   "on": [
+    "wp:Roosting/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Resting by day, it picks roosts that the sun warms, which saves it energy; in summer it lays up fat that is gone by the middle of winter.",
+   "on": [
+    "wp:Thermoregulation/p1/s3",
+    "wp:Thermoregulation/p1/s5"
+   ],
+   "why": "torpor is the stronger of the things it does against the cold"
+  },
+  {
+   "say": "In one study, birds that roosted in rock went into torpor only half as much as birds in trees; in the breeding season there is no torpor at all.",
+   "on": [
+    "wp:Torpor/p1/s4",
+    "wp:Torpor/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "After fledging, the young are reported to keep near the old birds for some months.",
+   "on": [
+    "wp:Reproduction/p1/s6"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "It is heard often and not often seen.",
+   "on": [
+    "wp:Vocalizations/p1/s1"
+   ],
+   "why": "left out for length; the calls stand in Wikipedia’s own words"
+  },
+  {
+   "say": "To the Warlpiri the bird is tied to the kurdaitcha man; they say its call warns that he is near.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ],
+   "why": "the article explains him as a ritual executioner; for a child’s page the line under Its names says only that the bird matters in that culture"
+  },
+  {
+   "say": "It used to be placed in the order of the nightjars and now has an order of its own kind; its genus dates from 1827 and holds ten species today, and two subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "names of orders and counts of species are not worth a child’s while here"
+  },
+  {
+   "say": "It has also been found at roost in the cavities of roofs and in chimneys.",
+   "on": [
+    "wp:Roosting/p2/s3"
+   ],
+   "why": "the boom gates are the stranger roost; left out for length"
+  },
+  {
+   "say": "John Latham described the species too in 1790, with the species word novaehollandiae; Shaw’s account is thought to be the earlier, so his name stands first.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a rule of naming is not worth a child’s while; the 1865 book’s own name stands under Its names"
+  },
+  {
+   "say": "It also suffers from having to compete with introduced species.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the sentence does not say with which; the introduced predators are named in Conservation"
+  },
+  {
+   "say": "Wikidata calls it nocturnal.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the article says the same, and the lead rests on the article"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean and may not be shown as a count"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Australian owlet-nightjar”, the revision of 5 October 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q781928, as it stood on 14 November 2026: no mass. Gould, 1865, pp. 79–81: the passages held of the bird’s account give no weight."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Australian owlet-nightjar”, the revision of 5 October 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q781928, as it stood on 14 November 2026: no wingspan. Gould, 1865, pp. 79–81: the passages held of the bird’s account give no measure of the wings."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead; no picture file was opened.",
+  "The book’s names: its heading has the English name Owlet Nightjar and the scientific name Ægotheles Novæ-Hollandiæ. The English name is told once, in the lead, where the page first tells of the book; the scientific name stands once, under Its names, after the article’s account of the first description, of 1790. The article tells of a second description of that year whose species word is the book’s, written as one word; that the book’s name goes back to it is likely, and no source in hand says so: the page does not say it, and the second description stands under candidates.",
+  "The map is the book’s alone (Gould, 1865). “Throughout the southern portion of Australia” fills the mainland whole (the area “Australia (main part)”, since the book names Tasmania apart), and “every part of Tasmania” fills Tasmania. The book’s Swan River and Queensland are the two ends of a stretch and are not drawn as places; Queensland lies inside the mainland that is filled. The book says it cannot tell how far north the bird goes; the article has it right across Australia, so the whole mainland agrees with today’s source.",
+  "No place of the map rests on a sentence. The article names Australia as a whole, which the book’s two fills already cover; Queensland and Tasmania are named in passing or lie inside the book’s fills; and it names New Guinea (its south) three times. New Guinea is an island that two lands share, and no area of the map’s set has its name (the set has Papua New Guinea, Indonesia and two Indonesian provinces), so it is not filled; the line under the map says so and gives the part. This follows the Wedge-tailed Eagle’s page; whether such an island should be filled in the areas that lie on it is a question for the builder.",
+  "The legend’s word is “Lives” for both fills. The book calls the bird a stationary species in the same passage, which could carry “All year”; the plainer word was kept and the book’s word is told in a line of Range.",
+  "The length stands on a ruler of one row, as on the Sri Lanka Frogmouth’s page: the checker asks for a bar on a page that shows figures, and no source in hand gives a second measure in centimetres (the book measures only the egg, in inches and lines, inside a quotation).",
+  "The clutch: the article has three or four eggs, the 1865 book four or five; both are shown. Wikidata’s “litter size” of 3.5 has a fraction and is not shown.",
+  "Days on the eggs: the article says just under a month, shown in its own words; Wikidata’s 26 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The nest: the 1865 book says the eggs are laid without any nest being formed; the article has both birds of the pair bringing leaves into the hole. Both are told, each as its source’s.",
+  "The season: the article has breeding from August to December; the 1865 book’s writer got eggs in New South Wales in January. Both are told.",
+  "“Coleoptera” in the book’s passage on food is told as beetles, and “boles” is kept as the book’s word; “irides” is not shown.",
+  "The sentence of the article that gives the length is garbled at its start (two verbs run together); the figure itself, 21–25 cm, is plain.",
+  "The game card prints a wingspan of 28 cm; no source in hand gives one, and a page shows of the card only the nest.",
+  "Torpor: the hedge “usually” of the article’s sentence on the 3 to 4 hours stands far before its figure, so the figure is told in a line and not as a figure. The two temperatures are in a unit the build has no word for (°C) and stand in the same line.",
+  "S3: two sentences of the article speak of the status. Neither states another status than Wikidata’s Least Concern, nor a year; both are named in status_read. The article’s box gives the same category.",
+  "Food pictures: “beetles” under the scarab (a stand-in) and “ants” under the ant were read before; “grasshoppers” under the cricket is a new pair, to be read by the reader of pictures.",
+  "The Warlpiri: the article ties the bird to a figure it explains as a ritual executioner. The page says only that the bird has an important place in that culture and gives its Warlpiri name."
+ ]
+}

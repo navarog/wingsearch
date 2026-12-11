@@ -1,0 +1,50 @@
+{
+ "bird": "Falco berigora",
+ "fills": [
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "universally distributed over Van Diemen’s Land and New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "universally distributed over Van Diemen’s Land and New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "represented in western and north-western Australia by a nearly allied species",
+   "why": "the book says another species, as it counts them, lives there in the place of the bird of its account",
+   "fact": "nd1"
+  },
+  {
+   "words": "the downs near Yarrundi, on the Upper Hunter",
+   "why": "downs near one place, where the writer saw the flocks in one spring: a district, not a land",
+   "fact": "nd2"
+  }
+ ]
+}

@@ -1,0 +1,1493 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mimus polyglottos",
+ "common": "Northern Mockingbird",
+ "card": {
+  "id": 180,
+  "common": "Northern Mockingbird",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 36,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "A male mockingbird may learn around 200 songs throughout its life.",
+  "power": "Repeat a brown power on another bird in this habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-2",
+   "leaf": 465,
+   "page": "187",
+   "lines": [
+    [
+     465,
+     1
+    ],
+    [
+     465,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "187",
+     "text_layer": "COMMON MOCKING-BIRD. }-ORPHEUS POLYGLOTTUS, Linn.",
+     "text": "COMMON MOCKING-BIRD. ORPHEUS POLYGLOTTUS, Linn.",
+     "differences": [
+      {
+       "text_layer": "}-ORPHEUS POLYGLOTTUS, Linn.",
+       "scan": "ORPHEUS POLYGLOTTUS, Linn."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Common Mocking-bird”, “Orpheus polyglottus, Linn.”: the card’s bird, the Northern Mockingbird, under an older scientific name",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n330/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 466,
+   "page": "188",
+   "lines": [
+    [
+     466,
+     22
+    ],
+    [
+     466,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 466,
+     "page": "188",
+     "text_layer": "Five eggs are deposited in due time, when the male having little more to do than to sing his mate to repose, attunes his pipe anew.",
+     "text": "Five eggs are deposited in due time, when the male having little more to do than to sing his mate to repose, attunes his pipe anew.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 466,
+   "page": "188",
+   "lines": [
+    [
+     466,
+     32
+    ],
+    [
+     466,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 466,
+     "page": "188",
+     "text_layer": "The dew-berries from the fields, and many kinds of fruit from the gardens, mixed with insects, supply the young as well as the parents with food.",
+     "text": "The dew-berries from the fields, and many kinds of fruit from the gardens, mixed with insects, supply the young as well as the parents with food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 467,
+   "page": "189",
+   "lines": [
+    [
+     467,
+     8
+    ],
+    [
+     467,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "189",
+     "text_layer": "In the beginning of April, sometimes a fortnight earlier, the Mockingbirds pair, and construct their nests.",
+     "text": "In the beginning of April, sometimes a fortnight earlier, the Mocking-birds pair, and construct their nests.",
+     "differences": [
+      {
+       "text_layer": "the Mockingbirds pair",
+       "scan": "the Mocking-birds pair"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 467,
+   "page": "189",
+   "lines": [
+    [
+     467,
+     13
+    ],
+    [
+     467,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "189",
+     "text_layer": "It is coarsely constructed on the outside, being there composed of dried sticks of briars, withered leaves of trees, and grasses, mixed with wool.",
+     "text": "It is coarsely constructed on the outside, being there composed of dried sticks of briars, withered leaves of trees, and grasses, mixed with wool.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 467,
+   "page": "189",
+   "lines": [
+    [
+     467,
+     19
+    ],
+    [
+     467,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "189",
+     "text_layer": "The eggs are of a short oval form, light green, blotched and spotted with umber.",
+     "text": "The eggs are of a short oval form, light green, blotched and spotted with umber.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 467,
+   "page": "189",
+   "lines": [
+    [
+     467,
+     28
+    ],
+    [
+     467,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "189",
+     "text_layer": "The second brood is hatched in July, and the third in the latter part of September.",
+     "text": "The second brood is hatched in July, and the third in the latter part of September.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 467,
+   "page": "189",
+   "lines": [
+    [
+     467,
+     30
+    ],
+    [
+     467,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "189",
+     "text_layer": "The nearer you approach to the sea-shores, the more plentiful do you find these birds.",
+     "text": "The nearer you approach to the sea-shores, the more plentiful do you find these birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 467,
+   "page": "189",
+   "lines": [
+    [
+     467,
+     31
+    ],
+    [
+     467,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "189",
+     "text_layer": "They are naturally fond of loose sands, and of districts scantily furnished with small trees, or patches of briars, and low bushes.",
+     "text": "They are naturally fond of loose sands, and of districts scantily furnished with small trees, or patches of briars, and low bushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest17",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 468,
+   "page": "190",
+   "lines": [
+    [
+     468,
+     12
+    ],
+    [
+     468,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 468,
+     "page": "190",
+     "text_layer": "Children seldom destroy the nests of these birds, and the planters generally protect them.",
+     "text": "Children seldom destroy the nests of these birds, and the planters generally protect them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 468,
+   "page": "190",
+   "lines": [
+    [
+     468,
+     16
+    ],
+    [
+     468,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 468,
+     "page": "190",
+     "text_layer": "In winter, nearly all the Mocking-birds approach the farm-houses and plantations, living about the gardens or outhouses.",
+     "text": "In winter, nearly all the Mocking-birds approach the farm-houses and plantations, living about the gardens or outhouses.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 468,
+   "page": "190",
+   "lines": [
+    [
+     468,
+     19
+    ],
+    [
+     468,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 468,
+     "page": "190",
+     "text_layer": "Whilst searching for food on the ground, their motions are light and elegant, and they frequently open their wings as butterflies do when basking in the sun, moving a step or two, and again throwing out their wings.",
+     "text": "Whilst searching for food on the ground, their motions are light and elegant, and they frequently open their wings as butterflies do when basking in the sun, moving a step or two, and again throwing out their wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 468,
+   "page": "190",
+   "lines": [
+    [
+     468,
+     28
+    ],
+    [
+     468,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 468,
+     "page": "190",
+     "text_layer": "The flight of the Mocking-bird is performed by short jerks of the body and wings, at every one of which a strong twitching motion of the tail is perceived.",
+     "text": "The flight of the Mocking-bird is performed by short jerks of the body and wings, at every one of which a strong twitching motion of the tail is perceived.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest18",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 469,
+   "page": "191",
+   "lines": [
+    [
+     469,
+     17
+    ],
+    [
+     469,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "191",
+     "text_layer": "The Mocking-bird is easily reared by hand from the nest, from which it ought to be removed when eight or ten days old.",
+     "text": "The Mocking-bird is easily reared by hand from the nest, from which it ought to be removed when eight or ten days old.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n334/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice16",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 469,
+   "page": "191",
+   "lines": [
+    [
+     469,
+     29
+    ],
+    [
+     469,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "191",
+     "text_layer": "Good singing birds of this species often bring a high price.",
+     "text": "Good singing birds of this species often bring a high price.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n334/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 469,
+   "page": "191",
+   "lines": [
+    [
+     469,
+     30
+    ],
+    [
+     469,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "191",
+     "text_layer": "Their imitative powers are amazing, and they mimic with ease all their brethren of the forests or of the waters, as well as many quadrupeds.",
+     "text": "Their imitative powers are amazing, and they mimic with ease all their brethren of the forests or of the waters, as well as many quadrupeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n334/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice17",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 469,
+   "page": "191",
+   "lines": [
+    [
+     469,
+     32
+    ],
+    [
+     469,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "191",
+     "text_layer": "I have heard it asserted that they possess the power of imitating the human voice, but have never met with an instance of the display of this alleged faculty.",
+     "text": "I have heard it asserted that they possess the power of imitating the human voice, but have never met with an instance of the display of this alleged faculty.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n334/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 471,
+   "page": "193",
+   "lines": [
+    [
+     471,
+     23
+    ],
+    [
+     471,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "193",
+     "text_layer": "This species is abundant in the Texas, where it breeds.",
+     "text": "This species is abundant in the Texas, where it breeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n336/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 471,
+   "page": "193",
+   "lines": [
+    [
+     471,
+     23
+    ],
+    [
+     471,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "193",
+     "text_layer": "The eggs are generally one inch in length, and nine-twelfths and a quarter in breadth.",
+     "text": "The eggs are generally one inch in length, and nine-twelfths and a quarter in breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n336/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest2",
+     "food4",
+     "nest5",
+     "habitat3",
+     "nest8",
+     "nest10",
+     "habitat4",
+     "habitat5",
+     "nest17",
+     "range2",
+     "food6",
+     "habits6",
+     "nest18",
+     "voice16",
+     "habitat7",
+     "voice17",
+     "range3",
+     "size6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 465,
+   "parts": [
+    [
+     "It is where the",
+     "be heard."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 465,
+   "parts": [
+    [
+     "It is there that",
+     "moment do."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 465,
+   "parts": [
+    [
+     "See how he flies",
+     "the butterfly!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 465,
+   "parts": [
+    [
+     "His beautiful wings",
+     "has made."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 465,
+   "parts": [
+    [
+     "They are not",
+     "own music."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 465,
+   "parts": [
+    [
+     "The mellowness of",
+     "are unrivalled."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 465,
+   "parts": [
+    "There is probably no bird in the",
+    {
+     "leaf": 466,
+     "p": [
+      "world that possesses",
+      "Nature’s self."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 466,
+   "parts": [
+    [
+     "No sooner has",
+     "than before."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 466,
+   "parts": [
+    [
+     "When these love-scenes,",
+     "the grove."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 466,
+   "parts": [
+    [
+     "For awhile, each",
+     "her wishes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 466,
+   "parts": [
+    [
+     "A nest is to",
+     "mutual consideration."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 466,
+   "parts": [
+    [
+     "Dried twigs, leaves,",
+     "there arranged."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 466,
+   "parts": [
+    [
+     "Every now and",
+     "beloved one."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 466,
+   "parts": [
+    [
+     "He drops upon",
+     "devoted female."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 466,
+   "parts": [
+    [
+     "When a fortnight",
+     "and attention."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 466,
+   "parts": [
+    [
+     "No cat, no vile",
+     "their habitation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 466,
+   "parts": [
+    [
+     "The brood is",
+     "species do."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 466,
+   "parts": [
+    [
+     "The above account",
+     "more particularly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 466,
+   "parts": [
+    [
+     "I have observed",
+     "which had"
+    ],
+    {
+     "leaf": 467,
+     "p": [
+      "gone to the Eastern",
+      "all occasions."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 467,
+   "parts": [
+    [
+     "I have ascertained",
+     "their arrival."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 467,
+   "parts": [
+    [
+     "This shyness, however,",
+     "united tribes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 467,
+   "parts": [
+    [
+     "In some instances",
+     "the road."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 467,
+   "parts": [
+    [
+     "I have frequently",
+     "short time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 467,
+   "parts": [
+    [
+     "The female lays",
+     "two hatched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 467,
+   "parts": [
+    [
+     "The young of",
+     "a smaller."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 467,
+   "parts": [
+    [
+     "The first brood",
+     "of April."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 467,
+   "parts": [
+    [
+     "During incubation, the",
+     "condole together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 467,
+   "parts": [
+    [
+     "Some people imagine",
+     "is incorrect."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 467,
+   "parts": [
+    [
+     "On the contrary,",
+     "been Vor."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 468,
+   "parts": [
+    [
+     "Nay, if the eggs",
+     "hold of her."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 468,
+   "parts": [
+    [
+     "Different species of",
+     "of life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 468,
+   "parts": [
+    [
+     "Cats that have",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 468,
+   "parts": [
+    [
+     "They are then",
+     "of animation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 468,
+   "parts": [
+    [
+     "When the weather",
+     "love season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 468,
+   "parts": [
+    [
+     "They seldom resort",
+     "fir trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice11",
+   "leaf": 468,
+   "parts": [
+    [
+     "The common ery",
+     "the forest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice12",
+   "leaf": 468,
+   "parts": [
+    [
+     "During this migration,",
+     "these places."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 469,
+   "parts": [
+    [
+     "The only Hawk",
+     "apparent stoppage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 469,
+   "parts": [
+    [
+     "Should it happen",
+     "his attempts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice13",
+   "leaf": 469,
+   "parts": [
+    [
+     "The musical powers",
+     "at large."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice14",
+   "leaf": 469,
+   "parts": [
+    [
+     "Some of these",
+     "quite absurd."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 469,
+   "parts": [
+    [
+     "It becomes so",
+     "the house."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest19",
+   "leaf": 469,
+   "parts": [
+    [
+     "I have known",
+     "its keeper."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice15",
+   "leaf": 469,
+   "parts": [
+    [
+     "But notwithstanding all",
+     "natural song."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest20",
+   "leaf": 469,
+   "parts": [
+    [
+     "The male bird",
+     "pure white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest21",
+   "leaf": 469,
+   "parts": [
+    [
+     "It does not shrink",
+     "lift it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 469,
+   "parts": [
+    "Biog., vol. i. p. 108; vol. v. p. 438."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 470,
+   "parts": [
+    [
+     "The cesophagus, a@",
+     "little wider."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 470,
+   "parts": [
+    [
+     "The proventricular glands",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 470,
+   "parts": [
+    [
+     "The stomach, c",
+     "the other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 470,
+   "parts": [
+    [
+     "The intestine, e",
+     "8 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 470,
+   "parts": [
+    [
+     "The right lobe",
+     "the stomach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice18",
+   "leaf": 470,
+   "parts": [
+    [
+     "The aperture of",
+     "with the"
+    ],
+    {
+     "leaf": 471,
+     "p": [
+      "same muscles as",
+      "easily seen."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 471,
+   "parts": [
+    [
+     "The trachea is",
+     "dimidiate rings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits9",
+   "leaf": 471,
+   "parts": [
+    [
+     "There are four",
+     "same half-ring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest2",
+  "food4",
+  "nest5",
+  "habitat3",
+  "nest8",
+  "nest10",
+  "habitat4",
+  "habitat5",
+  "nest17",
+  "range2",
+  "food6",
+  "habits6",
+  "nest18",
+  "voice16",
+  "habitat7",
+  "voice17",
+  "range3",
+  "size6"
+ ]
+}

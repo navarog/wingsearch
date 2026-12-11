@@ -1,0 +1,925 @@
+{
+ "bird": "Charadrius vociferus",
+ "slug": "killdeer",
+ "name": "Killdeer",
+ "sources": {
+  "wikipedia": "Killdeer",
+  "wikidata": "Q755737"
+ },
+ "why": [
+  "The lead is the display of the broken wing: the article gives a whole section to how the parents answer a predator, the book of 1840–44 tells the same of the female, and the game card’s own line is about it. The two shares under it (eggs lost, nests that fail) say why the parents go to such lengths.",
+  "The call that gave the bird its name stands under Its names and under Family life and voice, in the book’s spelling: the calls that the article writes out are not used. The map takes much room, because the article names many lands; Habitat is short, and what else it could hold is among the candidates."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The broken-wing act",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the breeding season, killdeer parents have several ways to distract a predator. One of them is called the “broken-wing display”: the bird acts as if it were injured.",
+      "on": [
+       "wp:Responses_to_predators/p1/s1",
+       "wp:Responses_to_predators/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A book of 1840–44 tells it of the female: she droops her wings, utters plaintive notes and tries by every means she can devise to draw you away from the nest or the young.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "First the bird usually leaves its nest at a run, with alarm calls. Once the predator is watching, it turns its tail towards it and shows the orange of its rump. Then it crouches, lets its wings droop and brings its tail down.",
+      "on": [
+       "wp:Responses_to_predators/p1/s3",
+       "wp:Responses_to_predators/p1/s4",
+       "wp:Responses_to_predators/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Another display is the “ungulate display”: wings raised, rump shown and head lowered, the adult charges at the intruder. It can cost the charging bird its life.",
+      "on": [
+       "wp:Responses_to_predators/p1/s7",
+       "wp:Responses_to_predators/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Eggs lost",
+        "stat": {
+         "id": "lost",
+         "fig": "53",
+         "unit": "%",
+         "as": "About 53%",
+         "on": [
+          "wp:Breeding/p5/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Nests with no fledged young",
+        "other": true,
+        "stat": {
+         "id": "fail",
+         "fig": "52–63",
+         "unit": "%",
+         "as": "About 52 to 63%",
+         "on": [
+          "wp:Breeding/p7/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Predators take most of the eggs that are lost."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–28",
+        "unit": "cm",
+        "as": "20 to 28 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "59–63",
+        "unit": "cm",
+        "as": "between 59 and 63 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "72–121",
+        "unit": "g",
+        "as": "usually being between 72 and 121 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A tall, slim plover with a fairly long tail. It is mostly brown above and white below, with two black bands across its breast; among North America’s plovers no other has two.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "sizebook",
+      "say": "A book of 1840–44 gives its own measures: 10 inches to the end of the tail, 20 across the spread wings, and a weight of 5¾ oz.",
+      "on": [
+       "size5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It counts as a shorebird, yet its nest need not be near water. It breeds in open fields and other flat places where the plants are short, usually under 1 cm high, such as farm fields and meadows.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Home range when breeding",
+       "stat": {
+        "id": "home",
+        "fig": "6",
+        "unit": "ha",
+        "as": "about 6 ha",
+        "on": [
+         "wp:Habitat_and_distribution/p3/s3"
+        ],
+        "q": "about"
+       },
+       "whose": "Farther than 50 m from water, the range is generally larger."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "word": "food8",
+        "from": "crickets",
+        "to": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”, and an insect that could as well be a grasshopper stands for “crickets”. “Crickets” is the word of a book of 1840–44; the other two words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food, beetles and flies above all. It also eats spiders, snails, worms and millipedes, and some seeds. Given the chance, it takes dead minnows and tree frogs too.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It looks for food almost only in fields. There it sometimes walks behind a plough and takes the earthworms that are turned up.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "A book of 1840–44 saw the same: the birds run briskly after the ploughman, to pick up worms turned out of their burrows.",
+      "on": [
+       "food11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "four to six eggs",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "almost always four",
+         "to": "almost always four"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "22–28",
+        "unit": "days",
+        "as": "22 to 28 days",
+        "on": [
+         "wp:Breeding/p4/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "31",
+        "unit": "days",
+        "as": "about 31 days",
+        "on": [
+         "wp:Breeding/p7/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Hatching to fledging",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is no more than a shallow scrape in the ground, edged with some grass blades and stones.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1840–44 found the nests various: some merely a hollow scooped in bare ground, others built of grass at the edge of a pond, at the foot of a thick bunch of plants.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are between buff and beige, with black speckles and brown markings. They measure roughly 38 by 27 mm.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Family life and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "fam1",
+      "say": "Both parents sit on the eggs; the male typically takes the night. In hot weather their sitting cools the eggs, generally because a parent shades them.",
+      "on": [
+       "wp:Breeding/p4/s8",
+       "wp:Breeding/p4/s10"
+      ]
+     },
+     "more": {
+      "id": "fam1b",
+      "say": "A book of 1840–44 has the parents sit by turns and never leave the eggs to the heat of the sun.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fam2",
+      "say": "Chicks start to walk within their first days. Both parents lead them away from the nest. Generally they go to a feeding place with dense plants for hiding from predators, and there the chicks feed themselves. A chick has a single band across its breast.",
+      "on": [
+       "wp:Breeding/p5/s2",
+       "wp:Breeding/p5/s3",
+       "wp:lead/p2/s7",
+       "wp:Description/p3/s5",
+       "wp:Description/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls a great deal, even at night. In alarm it gives a trill that is long and fast.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A book of 1840–44 writes its note as “kildee, kildee, dee, dee, dee”.",
+      "on": [
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "the Southern States",
+       "to": "the Southern States"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book has the birds abound there in the cold season; it names the Middle States and the Western Country too, as places where they breed",
+       "on": [
+        "range4",
+        "range5"
+       ]
+      }
+     },
+     {
+      "area": "US-LA",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "name1",
+       "from": "In Louisiana, where it breeds and resides at all seasons",
+       "to": "In Louisiana, where it breeds and resides at all seasons"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "Few are seen in the State of Maine",
+       "to": "Newfoundland or Labrador"
+      },
+      "why": "Maine lies inside the United States, which is filled with the same word, “Lives”; of the other three lands the book believes that none of the birds are found there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range5",
+       "from": "in the Middle States",
+       "to": "farther north"
+      },
+      "why": "two parts of the United States and a direction; that land is filled once, for the book’s “the Southern States”, and these breeding places get no fill of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole for the book’s “the Southern States”, which are only a part of it. The book has the bird breed in Louisiana, in the Middle States, in the Western Country and farther north; of these breeding places only Louisiana has a fill of its own, as “All year”, for the book’s own sentence on it.",
+    "on": [
+     "range4",
+     "range5",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "PRI",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Breeding/p3/s3",
+      "from": "Puerto Rico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Habitat_and_distribution/p1/s4",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Habitat_and_distribution/p1/s4",
+      "from": "the West Indies"
+     }
+    },
+    {
+     "area": [
+      "COL",
+      "ECU"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Habitat_and_distribution/p1/s4",
+      "from": "Colombia",
+      "to": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Habitat_and_distribution/p2/s2",
+      "from": "Peru"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States and Louisiana are filled from a book of 1840–44; every other land is filled for a sentence of Wikipedia’s. Of the Americas, only the lands and groups of lands that a source names are filled. The United States is “Lives”, for the book’s birds of the cold season in the Southern States. The lines below have the bird breed there, and stay all year over most of the land; of the United States, the map shows that for Louisiana alone, in the book’s words. Canada is filled whole, though its sentence names only the south. Alaska and Chile are left plain: the sentences name only Alaska’s south-east and Chile’s far north-west, and the map does not fill these two lands whole for one part of each. The West Indies, but for Puerto Rico, and Ecuador are drawn as winter lands. The lines below also have one subspecies that is thought to stay all year in the Bahamas, the Greater Antilles and the Virgin Islands, and another that is seen all year in western Ecuador; the map does not mark these apart. Panama is a winter land like the rest of Central America, though the lines below have the bird breed as far south as that. Nova Scotia and Newfoundland and Labrador, where the book believed there were none, lie inside the fill of Canada. Venezuela is not filled: its sentence names islands off it, not the land.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The killdeer is a bird of the Americas. Its main subspecies breeds in the United States (south-eastern Alaska included), in southern Canada and in Mexico. Farther south, down to Panama, its breeding grounds are less widespread.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The birds of the range’s southern half stay put: over most of the contiguous part of the United States the killdeer is found all year.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Some northern birds migrate. They leave the breeding grounds after the middle of July and winter as far south as Ecuador and Colombia, the West Indies, Central America and islands off Venezuela. The journey back begins in February and is over by the middle of May.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2",
+       "wp:Habitat_and_distribution/p1/s4",
+       "wp:Habitat_and_distribution/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Beside the main subspecies there are two smaller ones. One is thought to stay all year in the Bahamas, the Greater Antilles and the Virgin Islands. The other is seen all year in Peru, western Ecuador and the far north-west of Chile.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3",
+       "wp:Habitat_and_distribution/p2/s1",
+       "wp:Habitat_and_distribution/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "the IUCN used to count it as of least concern, for its large range and numbers. It is counted as near threatened as of 2024, since its numbers fell by more than 20% in three generations; that fall is too slow for the next step, vulnerable.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2",
+       "wp:lead/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The United States protects it by its Migratory Bird Treaty Act, a law of 1918; Canada by its Migratory Birds Convention Act.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It is hunted by common crows, American herring gulls, striped skunks and raccoons. Eggs and chicks are not the only victims: adults sitting on the eggs can be killed too, by mustelids for example.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s2",
+       "wp:Predators_and_parasites/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Killdeer sometimes nest on rooftops. There a bird may settle on a flat roof, or pile gravel into a raised nest; white pebbles or bits of seashell sometimes line it.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One of its ways of feeding is “foot-trembling”: standing on one foot in shallow water, it shakes the other for about five seconds and pecks at whatever prey is stirred up.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Outside the breeding season its nights depend on the moon: at full moon, more of its feeding is done at night and more of its roosting by day.",
+      "on": [
+       "wp:Feeding/p2/s6",
+       "wp:Feeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A book of 1840–44 guessed that its large eyes were given to it so that it could feed by night as well as by day.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its call sounds like the words “kill deer”, and the bird is named for it.",
+      "on": [
+       "wp:Etymology_and_taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1840–44 spells it “Kildeer”, finds “Kildee” more proper, and says that in Louisiana it had got the name “Piallard”.",
+      "on": [
+       "voice3",
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described it in 1758 and gave it the scientific name it still has, Charadrius vociferus. He went by an account of 1731 by the English naturalist Mark Catesby, whose name for it was the “chattering plover”.",
+      "on": [
+       "wp:Etymology_and_taxonomy/p1/s1",
+       "wp:Etymology_and_taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "As the display grows stronger the wings go up higher, and the tail is spread like a fan and pressed further down.",
+   "on": [
+    "wp:Responses_to_predators/p1/s6"
+   ],
+   "why": "the lead already tells the display step by step; the page ran long"
+  },
+  {
+   "say": "How hard the parents answer a predator changes through the season: while eggs are being laid they mostly slip away quietly; the answers are strongest after the chicks hatch.",
+   "on": [
+    "wp:Responses_to_predators/p2/s2",
+    "wp:Responses_to_predators/p2/s3"
+   ],
+   "why": "a finer point of the same display; the lead has four tiles"
+  },
+  {
+   "say": "Its bill is short, thick and dark, its legs are flesh-coloured, and a red ring runs round the eye; forehead and a stripe behind the eye are white.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; the two breast bands are what tells the bird apart"
+  },
+  {
+   "say": "The mask and the bands of the female lean browner than the male’s.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a small difference, hard to see; the page ran long"
+  },
+  {
+   "say": "Outside the breeding season it uses beaches, wetlands by the coast and fields; on its autumn journey it turns up as high as the snowline.",
+   "on": [
+    "wp:Habitat_and_distribution/p3/s1",
+    "wp:Habitat_and_distribution/p3/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the nesting ground and the home range"
+  },
+  {
+   "say": "A book of 1840–44 found the bird in far greater numbers inland than along the coast.",
+   "on": [
+    "voice3"
+   ],
+   "why": "the page ran long; the map’s legend already carries three of the book’s places"
+  },
+  {
+   "say": "A book of 1840–44 lists earthworms, grasshoppers, crickets, snails and small crustaceans of salt or fresh water.",
+   "on": [
+    "food8"
+   ],
+   "why": "the page ran long; the book’s “crickets” stands under a food picture and its worms in the line on the plough"
+  },
+  {
+   "say": "The fields it feeds in are above all those with short plants, cattle and standing water; the cattle probably keep the plants short.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long; the line on the fields keeps the plough, which the book tells too"
+  },
+  {
+   "say": "The eggs are laid one to two days apart.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "a small figure; Nesting has four tiles"
+  },
+  {
+   "say": "A book of 1840–44 calls the eggs pear-shaped, deep cream-coloured and blotched with purplish-brown and black, and gives their size in inches, a little larger than the article’s.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line on the eggs says nearly the same; the book’s clutch stands under the figure"
+  },
+  {
+   "say": "A pair may lay up to five clutches to replace lost ones, and now and then raises two broods.",
+   "on": [
+    "wp:Breeding/p4/s6"
+   ],
+   "why": "the page ran long; the shares of eggs and nests lost stand in the lead"
+  },
+  {
+   "say": "The nest is generally made with white stuff; it is suspected that this keeps it cool or hides it.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "the proof the article gives comes from a study of another plover; the white pebbles stand in the fun fact on roofs"
+  },
+  {
+   "say": "It frequently nests near its place of the year before; the male seems to come back whether or not he keeps his mate.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "From a high spot the male calls to make himself known; he also scrapes a dummy nest and flies slowly over his territory.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long; Family life keeps to eggs, chicks and voice"
+  },
+  {
+   "say": "A book of 1840–44: after the breeding season it goes in loose flocks, seldom of more than ten or fifteen birds, spread over an acre or two.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the last cut made to keep the page at sixty statements"
+  },
+  {
+   "say": "A book of 1840–44 calls its flight strong and rapid, at times kept up over a great distance.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The longest life known for a killdeer is ten years and eleven months.",
+   "on": [
+    "wp:Breeding/p7/s5"
+   ],
+   "why": "a record by itself; the page ran long"
+  },
+  {
+   "say": "The IUCN put its numbers at about a million birds.",
+   "on": [
+    "wp:Conservation_status/p1/s1"
+   ],
+   "why": "the same sentence sets a second estimate beside it, twice as large, from a work this site links and never copies; the page shows neither"
+  },
+  {
+   "say": "The word vociferus is Latin, made of ferre, to bear, and vox, a cry.",
+   "on": [
+    "wp:Etymology_and_taxonomy/p1/s5"
+   ],
+   "why": "the page ran long; Its names keeps the English name and who described the bird"
+  },
+  {
+   "say": "Parents may go on caring for the young up to ten days after they fledge.",
+   "on": [
+    "wp:Breeding/p7/s2"
+   ],
+   "why": "the page ran long; the days to fledging stand as a figure"
+  },
+  {
+   "say": "One study: the eggs were covered 99% of the time near 13 °C, 76% near 26 °C and 87% near 35 °C.",
+   "on": [
+    "wp:Breeding/p4/s9"
+   ],
+   "why": "one study’s three numbers, hard for a child to read; the line on shading tells what the heat does"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The calls: the article writes several calls out in quotation marks in the last paragraph of Description (its second, third and fourth sentences), and that paragraph cites a work that is the Cornell Lab’s today. None of the three sentences is used. The call is told from the 1840–44 book’s own spelling and from the sentence on the name in Etymology and taxonomy, whose note is a book of 2014 on eggs. The opening’s second sentence has the same phrase in quotation marks and no note of its own; out of caution it is not used either, so the page does not say that the call is shrill and has two syllables.",
+  "The weight: the article has usually 72 to 121 g; the book of 1840–44 gives 5¾ oz, which is about 163 g and above the article’s span. The article’s figure stands on the face; the book’s is told as the book’s, in ounces.",
+  "The wingspan: the article has 59 to 63 cm; the book’s “extent of wings 20” is in inches, about 51 cm, below the article’s span. Wikidata’s 61 cm names as its source a work this site links and never copies and is not shown; the card prints 46.",
+  "The length: the article has 20 to 28 cm; the book’s 10 inches (about 25 cm) lies inside it. The book’s measures have no figure of the proved data (a fraction among them), so they stand in one line, in the book’s units.",
+  "The clutch: the article has four to six eggs, the book “almost always four”. Both are shown.",
+  "The rump: one sentence of the article calls it red, the sentence on the display calls it orange. The page says orange where it tells the display and gives no rump colour in the look.",
+  "The status: Wikidata gives Near Threatened with the Red List’s edition 2021.3; the article says near threatened as of 2024 and least concern before. Both are shown, each as its source’s.",
+  "The numbers: the article gives two estimates in one sentence, the second from a work this site links and never copies. Neither is shown.",
+  "Nova Scotia, Newfoundland and Labrador: the book of 1840–44 believed there were none of the birds there. The article names only southern Canada for breeding; Canada is filled whole, so the three lie inside the fill, and the line under the map says so.",
+  "The map, the United States: the book names the land only by its regions (the Southern States, the Middle States, the Western Country). By the ruling on a region named as a whole these are drawn as the main part of the United States. Two readers would not take “the Middle States” (with and without “the Western Country”) for the land as a breeding land; the fill now rests on “the Southern States”, where the book has the birds abound in the cold season, and is “Lives”, which a third reader passed. So the land carries neither the book’s breeding nor the article’s: one area takes one fill, and a sentence may not paint over the book’s fill.",
+  "The map, Maine: the book’s “Few are seen” would be drawn as “Lives” (a land the book calls scarce for the bird is filled). The United States around it is “Lives” too, so Maine has no mark of its own and stands among the places not drawn by themselves.",
+  "The map, the book’s other words: “Few winter to the east of Boston” is a direction from a town and names no area; the thousands that spend the hardest months in the Western Country are a second winter place inside the filled land. Neither is listed among the places not drawn; the page ran long.",
+  "The map, the West Indies and Ecuador: each is named whole as a winter land and, in another sentence, in part as a land of a subspecies that stays all year (with “thought to be” for the islands). They are drawn as winter lands; Puerto Rico is marked as a breeding land and Peru as an all-year land, each for a sentence that names it outright.",
+  "The map, Alaska and Chile: only a part of each is named (the south-east, the far north-west) and the set has no area for either part; both are left plain, as the ruling allows where the part is small beside the land. Ecuador is filled as the whole land, with its islands, since the guide takes the whole land where no far part is named by itself.",
+  "The breeding lands in the first line of Range are said in the article of the nominate subspecies; the page says “its main subspecies”.",
+  "Feeding by night: the book of 1840–44 guesses that the large eyes are for feeding by night as well as by day; the article has night feeding outside the breeding season, by the moon. The book’s guess is told as a guess.",
+  "Not used from Wikidata: the range map image (no source, and nothing is read from a map of someone else’s) and the wingspan (above).",
+  "The article’s sentence on the display has an unclear clause after the lowered tail; the page leaves it out."
+ ],
+ "status_read": []
+}

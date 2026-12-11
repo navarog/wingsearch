@@ -1,0 +1,450 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Calypte anna",
+ "common": "Anna's Hummingbird",
+ "card": {
+  "id": 15,
+  "common": "Anna's Hummingbird",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 13,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These birds' impressive mating displays involve diving from over 30 meters in the air.",
+  "power": "Each player gains 1 [die] from the birdfeeder, starting with the player of your choice.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-4",
+   "leaf": 358,
+   "page": "188",
+   "lines": [
+    [
+     358,
+     1
+    ],
+    [
+     358,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "188",
+     "text_layer": "ANNA HUMMING-BIRD. +Trocuitus Anna, Less. PLATE CCLII.—Mates anp Femare.",
+     "text": "ANNA HUMMING-BIRD. Trochilus Anna, Less. PLATE CCLII.—Males and Female.",
+     "differences": [
+      {
+       "text_layer": "+Trocuitus Anna",
+       "scan": "Trochilus Anna"
+      },
+      {
+       "text_layer": "Mates anp Femare.",
+       "scan": "Males and Female."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Anna Humming-bird”, Trochilus Anna, Less.: the card's bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 358,
+   "page": "188",
+   "lines": [
+    [
+     358,
+     4
+    ],
+    [
+     358,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "188",
+     "text_layer": "My good friend TuHomas Nurraut, while travelling from the Rocky Mountains toward California, happened to observe on a low oak bush a Humming-bird’s nest on which the female was sitting.",
+     "text": "My good friend Thomas Nuttall, while travelling from the Rocky Mountains toward California, happened to observe on a low oak bush a Humming-bird’s nest on which the female was sitting.",
+     "differences": [
+      {
+       "text_layer": "TuHomas Nurraut",
+       "scan": "Thomas Nuttall"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 358,
+   "page": "188",
+   "lines": [
+    [
+     358,
+     10
+    ],
+    [
+     358,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "188",
+     "text_layer": "The nest, which he has presented to me, is attached to a small branch, and several leaves from a twig issuing from it, which have apparently been bent down for the purpose.",
+     "text": "The nest, which he has presented to me, is attached to a small branch, and several leaves from a twig issuing from it, which have apparently been bent down for the purpose.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 358,
+   "page": "188",
+   "lines": [
+    [
+     358,
+     12
+    ],
+    [
+     358,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "188",
+     "text_layer": "It is very small, even for the size of the bird, being an inch anda half in depth, and an inch and a quarter in breadth externally at the mouth, while its internal diameter is ten-twelfths, and its depth eight and a half twelfths.",
+     "text": "It is very small, even for the size of the bird, being an inch and a half in depth, and an inch and a quarter in breadth externally at the mouth, while its internal diameter is ten-twelfths, and its depth eight and a half twelfths.",
+     "differences": [
+      {
+       "text_layer": "anda half",
+       "scan": "and a half"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 358,
+   "page": "188",
+   "lines": [
+    [
+     358,
+     17
+    ],
+    [
+     358,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "188",
+     "text_layer": "The eggs, two in number, are pure white, of a nearly elliptical form, five-twelfths of an inch long, and three and a quarter twelfths in their greatest breadth.",
+     "text": "The eggs, two in number, are pure white, of a nearly elliptical form, five-twelfths of an inch long, and three and a quarter twelfths in their greatest breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 358,
+   "page": "188",
+   "lines": [
+    [
+     358,
+     20
+    ],
+    [
+     358,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "188",
+     "text_layer": "The figures of the nest and female are taken from the specimens presented to me by Mr. Nurraty.",
+     "text": "The figures of the nest and female are taken from the specimens presented to me by Mr. Nuttall.",
+     "differences": [
+      {
+       "text_layer": "Nurraty",
+       "scan": "Nuttall"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 358,
+   "page": "188",
+   "lines": [
+    [
+     358,
+     23
+    ],
+    [
+     358,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "188",
+     "text_layer": "This species is the fourth now found within the limits of the United States.",
+     "text": "This species is the fourth now found within the limits of the United States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 358,
+   "page": "188",
+   "lines": [
+    [
+     358,
+     28
+    ],
+    [
+     358,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "188",
+     "text_layer": "Rocky Mountains towards California.",
+     "text": "Rocky Mountains towards California.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "nest2",
+     "size1",
+     "size2",
+     "nest3",
+     "range1",
+     "habitat1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size3",
+   "leaf": 363,
+   "parts": [
+    [
+     "Feet very small;",
+     "very acute."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 363,
+   "parts": [
+    [
+     "Length to end",
+     "claw 22."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 363,
+   "parts": [
+    [
+     "Length to end of tail 374",
+     "tail 13."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 363,
+   "parts": [
+    "tail 374 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "nest2",
+  "size1",
+  "size2",
+  "nest3",
+  "range1",
+  "habitat1"
+ ]
+}

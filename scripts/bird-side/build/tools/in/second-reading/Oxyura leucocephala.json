@@ -1,0 +1,44 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'WHITE-HEADED DUCK.', then 'Undina leucocephala, Mihi.' and 'Anas leucocephala, Linn.'",
+   "words": "WHITE-HEADED DUCK. Undina leucocephala, Mihi. Anas leucocephala, Linn."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The contour of its form, the character of its plumage, and especially that of its graduated tail, composed of stiff elastic feathers, together with the large feet and the elevated position of the posterior lobated toe, indicate it to be exclusively aquatic in its habits; so near, in fact, does it approach the genus Hydrobates of M. Temminck, containing the Lobated Duck of New Holland, that we have no hesitation in asserting it to form the type of a closely allied genus."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The White-headed Duck is almost entirely restricted to the eastern countries of Europe, being very abundant in Russia, Poland, Hungary, and Austria; hence in Germany, France, and Holland it may be considered unknown."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In its native countries it chiefly inhabits large sheets of saline waters and arms of the sea; and we are informed by M. Temminck, that so exclusively aquatic are the habits of this bird that its nest is even so constructed as to float upon the water, being composed of reeds and other water-plants."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'Cormo-' / 'rant' is divided at a line end; one word.",
+   "words": "Its stiff elastic tail and waterproof plumage tend to support an opinion that, like the Cormorant and Darters, it swims almost entirely submersed beneath the surface, while its short concave wings and broadly webbed feet also assure us that in the power of diving it is second to none."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Its food is said to consist of molluscous animals and fishes."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Beak fine bluish lead colour; crown of the head black; forehead, cheeks, throat, and occiput pure white; chest, flanks, scapularies, and the whole of the upper part, of a fine reddish brown, transversely intersected with irregular zigzag lines of blackish brown; quills and tail black; under surface dull russet brown; tarsi and feet brownish; irides fine yellow."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The female differs from the male more in the obscurity of her markings and in the general dullness of her colouring than in any decided contrast, a circumstance in which we may again trace a resemblance to the New Holland Duck already alluded to."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'con-' / 'genial' is divided at a line end; one word.",
+   "words": "Although we have no account of its powers of diving, or mode of progression in its native element, we cannot for a moment doubt that it possesses every facility for making active and vigorous exertions in its congenial element."
+  }
+ }
+}

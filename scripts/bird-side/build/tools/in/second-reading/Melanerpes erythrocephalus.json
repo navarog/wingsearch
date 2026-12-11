@@ -1,0 +1,70 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "All letters, capitals, the hyphen, the comma and the full stops agree (second line is set in capitals and small capitals, 'Linn.' in italic with a capital L). A grey cross '+' stands directly before PICUS; it is drawn by hand, uneven and paler than the ink, with its cross stroke running into the P, so it is a reader's pencil mark and not print. Not counted.",
+   "words": "THE RED-HEADED WOODPECKER. PICUS ERYTHROCEPHALUS, Linn."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Red-heads (by which name this species is usually designated) may be considered as residents of the United States, inasmuch as many of them remain in the Southern Districts during the whole winter, and breed there in summer."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "He alights on the roof of the house, hops along it, beats the shingles, utters a cry, and dives into your garden to pick the finest strawberries which he can discover."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "Colon followed by a long dash after 'return', as in the words.",
+   "words": "But to return:—They feed on apples as well as on other fruit, and carry them off by thrusting into them their sharp bills when open, with all their force, when they fly away to a fence-stake or a tree, and devour them at leisure."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "They have another bad habit, which is that of sucking the eggs of small birds."
+  },
+  "food8-1": {
+   "same": true,
+   "words": "If no motion is observed in the bark, the Woodpecker gives a smart rap with its bill, and bending its neck sidewise lays its head close to it, when the least crawling motion of a beetle or even a larva is instantly discovered, and the bird forthwith attacks the tree, removes the bark, and continues to dig until it reaches its prey, when it secures and swallows it."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "In Louisiana and Kentucky, the Red-headed Woodpecker rears two broods each year; in the Middle Districts more usually only one."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "A very small dot stands low between 'high' and 'as' in 'as high as possible'. It is much smaller and fainter than the full stops on the same lines and the spacing is ordinary, so I take it for a speck on the paper and not a printed mark.",
+   "words": "The female lays from two to six eggs, which are pure white and translucent, sometimes in holes not more than six feet from the ground, at other times as high as possible."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "The Red-headed Woodpecker is found in all parts of the United States."
+  },
+  "food12-1": {
+   "same": true,
+   "words": "The number of insects of all sorts destroyed by this bird alone is incalculable, and it thus affords to the husbandman a full return for the mischief which it commits in his garden and fields."
+  },
+  "habitat10-1": {
+   "same": true,
+   "note": "'head waters' is two words in print, as in the words.",
+   "words": "Breeds from Texas to Nova Scotia, and throughout the interior to the head waters of the Missouri; thence to Lake Huron."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Great numbers spend the winter in Louisiana."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The fraction after 'gap 1' is a small piece fraction; the upper figure is 1 and the lower reads as 3, so 1⅓. The lower figure is very small in the picture and worth a closer look at higher magnification.",
+   "words": "Length 9 inches, extent of wings 17; bill along the ridge 1, along the gap 1⅓; tarsus 1."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 9 inches"
+  },
+  "range6-1": {
+   "same": true,
+   "words": "Their migration takes place under night, is commenced in the middle of September, and continues for a month or six weeks."
+  }
+ }
+}

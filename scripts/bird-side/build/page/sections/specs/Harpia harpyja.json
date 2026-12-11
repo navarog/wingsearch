@@ -1,0 +1,863 @@
+{
+ "bird": "Harpia harpyja",
+ "slug": "harpy-eagle",
+ "name": "Harpy Eagle",
+ "sources": {
+  "wikipedia": "Harpy_eagle",
+  "wikidata": "Q53745"
+ },
+ "why": [
+  "The article says that no eagle alive has larger talons, and that the bird takes sloths out of the trees. So the lead is the talons: the two sexes’ talons on one ruler, what the bird can carry, and its rank among birds of prey under them.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled only for sentences that name a land of the map’s set, each with its clause; where the article gives numbers the page draws them (the talons, the weights, the shares of prey, the gaps between nests). No block of Wikipedia’s words is shown."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The biggest talons among living eagles",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No eagle alive today has bigger talons than this one.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s talon, on average",
+        "stat": {
+         "id": "talon-f",
+         "fig": "12.3",
+         "unit": "cm",
+         "as": "12.3 cm",
+         "on": [
+          "wp:Size/p1/s9"
+         ]
+        }
+       },
+       {
+        "label": "A male’s talon, on average",
+        "other": true,
+        "stat": {
+         "id": "talon-m",
+         "fig": "8.6",
+         "unit": "cm",
+         "as": "8.6 cm",
+         "on": [
+          "wp:Size/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It has been recorded carrying prey of up to about half its own weight, and so can pluck a living sloth, or other large prey, off a branch.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Wherever it lives, no bird of prey is bigger, and it is one of the largest eagles alive in the world.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long it may be",
+       "stat": {
+        "id": "len",
+        "fig": "86.5–107",
+        "unit": "cm",
+        "as": "86.5 to 107 cm",
+        "on": [
+         "wp:Size/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Its wings may span",
+       "stat": {
+        "id": "span",
+        "fig": "176–224",
+        "unit": "cm",
+        "as": "176 to 224 cm",
+        "on": [
+         "wp:Size/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s weight",
+        "stat": {
+         "id": "w-f",
+         "fig": "6–9",
+         "unit": "kg",
+         "as": "typically weigh 6 to 9 kg",
+         "on": [
+          "wp:Size/p1/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "What a male may weigh",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "4–6",
+         "unit": "kg",
+         "as": "4 to 6 kg",
+         "on": [
+          "wp:Size/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is slate-black above and mostly white below, with a wide black band over the top of the breast. Its pale grey head wears a double crest.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It usually lives in tropical lowland rainforest, in the topmost layer of the treetops.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is not generally found in disturbed places and avoids humans when it can. But it regularly hunts over half-open forest mixed with pasture.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nest to nest, in parts of Guyana and Panama",
+        "stat": {
+         "id": "gap-pg",
+         "fig": "3",
+         "unit": "km",
+         "as": "3 km",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Nest to nest in Peru, on average",
+        "other": true,
+        "stat": {
+         "id": "gap-per",
+         "fig": "7.4",
+         "unit": "km",
+         "as": "7.4 km",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Tree-living mammals are its main prey, and most of what it eats has been shown to be sloths.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It can hunt sloths of any size, even full-grown two-toed sloths weighing as much as 9 kg.",
+      "on": [
+       "wp:Feeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sloths, share of prey in one study",
+        "stat": {
+         "id": "sh-sloth",
+         "fig": "79",
+         "unit": "%",
+         "as": "79%",
+         "on": [
+          "wp:Feeding/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Monkeys, share of prey at Guyana nests",
+        "other": true,
+        "stat": {
+         "id": "sh-monkey",
+         "fig": "37",
+         "unit": "%",
+         "as": "about 37%",
+         "on": [
+          "wp:Feeding/p3/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Monkeys are another main prey. It regularly takes howler, spider, capuchin, saki and woolly monkeys, among others.",
+      "on": [
+       "wp:Feeding/p3/s1",
+       "wp:Feeding/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Smaller monkeys like marmosets and tamarins it seems to pass by.",
+      "on": [
+       "wp:Feeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In all, 116 kinds of prey have been listed. It also takes armadillos, opossums and squirrels, and reptiles such as iguanas and snakes have been reported.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p4/s3",
+       "wp:Feeding/p4/s6",
+       "wp:Feeding/p5/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days an egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "56",
+        "unit": "days",
+        "as": "around 56 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is large and made of sticks, 16 to 43 m up. It usually sits in a tree’s main fork and may be used for several years.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "At 6 months the chick fledges. For 6 to 10 months more, its parents still bring it food.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Once the first chick has hatched, the other egg gets no more attention and normally never hatches.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A pair usually brings up just one chick, once in 2 to 3 years.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Most often it hunts from perches: it sits briefly, watching for prey, then flies a short way to the next tree.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Once it spots something, it dives fast and grabs it.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Away from the nest it is mostly silent. At the nest, the grown birds give a piercing, weak, sad-sounding scream.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "MX-CHP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Chiapas"
+     }
+    },
+    {
+     "area": "GUY",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Breeding/p1/s2",
+      "from": "Guyana"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Breeding/p1/s3",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Guyana, Panama and Costa Rica are filled whole, though sentences speak of only some parts or areas of them.",
+    "on": [
+     "wp:Breeding/p1/s2",
+     "wp:Distribution_and_habitat/p1/s5"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Of Mexico only Chiapas is filled. Argentina is not filled, nor is its province of Misiones, the only part of it where the bird lives. Central America and South America are filled only in the lands the legend lists. Guyana and Peru are marked “Breeds” for sentences about nests.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It ranges from southern Mexico through Central America and into South America, down to Argentina. Everywhere it is rather rare and hard to find.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Mexico it today probably lives only in Chiapas. Argentina has it only in the forests of one province, Misiones.",
+      "on": [
+       "wp:Status_and_conservation/p2/s3",
+       "wp:Status_and_conservation/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is commonest in Brazil, and found in every part of that country.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In Central America it has nearly died out, apart from some areas of Costa Rica and Panama.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Counted as critically endangered in Central America and Mexico, and as vulnerable or near threatened in most of its South American range. The Peregrine Fund now accepts “near threatened”.",
+      "on": [
+       "wp:Status_and_conservation/p2/s3",
+       "wp:Status_and_conservation/p2/s4",
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The chief threat is the loss of the places it lives in, as cattle ranching, logging, farming and prospecting spread.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It is also hunted: because it is so big, it counts as a real danger to farm animals or a supposed danger to people.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It still lives over a large area, but its range and its numbers have shrunk a great deal.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A project of the Peregrine Fund in Panama bred harpy eagles in captivity and set 49 of them free.",
+      "on": [
+       "wp:National_initiatives/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The makers of the Harry Potter films took the harpy eagle as their model for Fawkes, the phoenix.",
+      "on": [
+       "wp:In_human_culture/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Panama has made it its national bird and shows it on the country’s coat of arms.",
+      "on": [
+       "wp:In_human_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It often nests in the crown of a kapok, one of South America’s tallest trees. Many cultures there think it bad luck to fell a kapok, which may help keep the eagle’s home safe.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus was first to describe it, in 1758, as Vultur harpyja.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Both “harpy” and harpyja go back to an Ancient Greek word, harpyia: the harpies of Greek myth.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Those were wind spirits said to carry off the dead, with a woman’s head on the lower body and claws of a bird of prey.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Another name for it is American harpy eagle. That tells it apart from the Papuan eagle, a bird sometimes called the Papuan harpy eagle.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A very big female kept in captivity, called Jezebel, weighed 12.3 kg.",
+   "on": [
+    "wp:Size/p1/s3",
+    "wp:Size/p1/s4"
+   ],
+   "why": "one captive bird; the article itself says that a captive bird’s weight may not stand for wild ones"
+  },
+  {
+   "say": "Its wingspan is fairly small, but its wings are rather broad: a build that makes steering in forest easier.",
+   "on": [
+    "wp:Size/p3/s2"
+   ],
+   "why": "left out for length; Size and look has the figures and the colours"
+  },
+  {
+   "say": "Sometimes it sits and waits for a long time, high up beside a river, a gap in the forest or a salt lick.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "Behaviour has its four tiles; the commonest way of hunting is told"
+  },
+  {
+   "say": "Pairs are believed to stay together for life.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "a belief, told in half a sentence; Nesting is full"
+  },
+  {
+   "say": "A chick can stand and walk, clumsily, when it is 36 days old; the birds first breed at 4 to 6 years.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "left out for length; Nesting tells how long a chick is fed"
+  },
+  {
+   "say": "The nest commonly measures 1.5 m across and 1.2 m deep.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "left out for length: the page was over 60 statements"
+  },
+  {
+   "say": "In Peru one pair was reckoned to hold 4,300 ha on average; in broken-up forest, territories were put at 25 km.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "a hectare says little to a child, and the second figure is a length given for an area"
+  },
+  {
+   "say": "Nests in Venezuela lie within 5 km of one another.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the ruler of gaps keeps two rows; the page was over 60 statements"
+  },
+  {
+   "say": "Males usually take smaller prey, typically between half a kilogram and 2.5 kg; the smallest prey on record for a female weighed about 2.7 kg.",
+   "on": [
+    "wp:Feeding/p7/s1",
+    "wp:Feeding/p7/s2"
+   ],
+   "why": "one ruler of the two sexes’ prey is enough; the averages at the nest are the plainer pair"
+  },
+  {
+   "say": "It may attack birds such as macaws; other parrots and curassows have been taken too.",
+   "on": [
+    "wp:Feeding/p5/s1",
+    "wp:Feeding/p5/s2"
+   ],
+   "why": "left out for length; Food names mammals and reptiles"
+  },
+  {
+   "say": "One young male soon learned to hunt black vultures.",
+   "on": [
+    "wp:Feeding/p5/s3"
+   ],
+   "why": "the sentence reads like a piece of a study (it speaks of “our” records) and is hard to say plainly"
+  },
+  {
+   "say": "Farm animals are on record as prey too (goats, lambs, chickens, young pigs), though very seldom.",
+   "on": [
+    "wp:Feeding/p6/s1"
+   ],
+   "why": "Conservation already says that it is hunted as a danger to farm animals"
+  },
+  {
+   "say": "A Venezuelan banknote of 2,000 bolívares showed the bird on its back.",
+   "on": [
+    "wp:In_human_culture/p2/s1"
+   ],
+   "why": "three fun facts are the most a page holds; a banknote says less to a child than the phoenix"
+  },
+  {
+   "say": "In the religion of the Aztecs it was sacred to Quetzalcoatl.",
+   "on": [
+    "wp:Indigenous_cultures/p1/s1"
+   ],
+   "why": "one bare sentence; the article says nothing that would explain the god to a child"
+  },
+  {
+   "say": "A living harpy eagle played the extinct Haast’s eagle in a BBC film.",
+   "on": [
+    "wp:In_human_culture/p3/s2"
+   ],
+   "why": "three fun facts are the most a page holds"
+  },
+  {
+   "say": "The fifteenth eagle set free in Belize was nicknamed Hope.",
+   "on": [
+    "wp:National_initiatives/p5/s3",
+    "wp:In_human_culture/p1/s2"
+   ],
+   "why": "a story of one bird and a conference; Conservation tells the releases in one line"
+  },
+  {
+   "say": "El Salvador has lost the bird, and Costa Rica nearly.",
+   "on": [
+    "wp:Status_and_conservation/p2/s5"
+   ],
+   "why": "Range already says that Central America has nearly lost the bird; another land would be one more for the line under the map"
+  },
+  {
+   "say": "In Brazil, 62 known nesting places are watched by researchers and by volunteers who live nearby.",
+   "on": [
+    "wp:National_initiatives/p1/s3"
+   ],
+   "why": "left out for length; one line on the work for the bird is kept"
+  },
+  {
+   "say": "It can be seen flying over forest edges in many kinds of country, even over farm fields and cities.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "left out for length; Habitat says that it hunts over half-open land"
+  },
+  {
+   "say": "Its nearest relatives are the bat hawk, the Papuan eagle and the crested eagle; it is the one species of its genus, Harpia, set up in 1816.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length; Its names keeps the first describer and the meaning of the name"
+  },
+  {
+   "say": "At the nest, the prey that females brought weighed 3.2 kg on average, the males’ 1.5 kg.",
+   "on": [
+    "wp:Feeding/p7/s5"
+   ],
+   "why": "left out for length: the page had more rulers than its length bears, and the lead already tells what the bird can carry"
+  },
+  {
+   "say": "The chicks have a call of their own, which the article writes out; they seem to give it in alarm, at rain or direct sun.",
+   "on": [
+    "wp:Vocalization/p1/s6"
+   ],
+   "why": "a call written out could stand only as a block of Wikipedia’s words, and cut to a part of its sentence it said too little"
+  },
+  {
+   "say": "The 49 birds of the Peregrine Fund’s project were set free in Panama and in Belize.",
+   "on": [
+    "wp:National_initiatives/p2/s1"
+   ],
+   "why": "the line in Conservation tells the count and leaves the two lands out, for length"
+  },
+  {
+   "say": "It typically lives below 900 m, but has been recorded as high as 2,000 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length: with a map and four rulers the page was over 1,000 words"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the article says outright that no living eagle has larger talons. Whether it is the largest eagle the article leaves open (it names the Philippine eagle and Steller’s sea eagle beside it), so the page says “one of the largest”.",
+  "The weight: the article has several figures. Females typically 6 to 9 kg, and by one source up to 10 kg; males 4 to 6 kg; averages of 4.4 to 4.8 kg for males and 7.3 to 8.3 kg for females. The ruler shows the first pair. Wikidata’s two weights (4.4 kg for a male, 7.5 kg for a female) cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "The wingspan: the article has 176 to 224 cm; the card prints 204 cm; Wikidata’s 188.5 cm cites the same Handbook and is not shown.",
+  "The clutch and the days on the egg are the article’s (two eggs; about 56 days). Wikidata’s clutch of 2 and its 56 days cite the Handbook and are not shown.",
+  "The talons: the figures are means, and the sentence does not say how a talon was measured; the rows say “on average”.",
+  "The shares of prey: 79% sloths comes from one nesting place in Brazil, studied from 2003 to 2005 (the sentence before the figure’s says so; a figure rests on one sentence, so the row says only “in one study”). About 37% monkeys comes from several nests in Guyana. The article has more shares (35% at ten nests in Ecuador; 52% and 54% sloths for two released birds in Panama), which are not shown.",
+  "Brazil: one sentence says the bird is found all over the country; another says it was nearly wiped out of the Atlantic forest and is numerous only far inside the Amazon. Range tells the first, and the map fills Brazil whole.",
+  "Mexico: one sentence names Chiapas, Oaxaca and the states of Yucatán as places of the bird; another says that it once reached Veracruz and today probably lives in Chiapas alone. The page tells the second with its “probably”, and the map fills only Chiapas, which both sentences name.",
+  "Costa Rica: one sentence says the bird can still be seen there, another that only some areas still have it, a third that it has almost gone. The map fills the land; the line under the legend and the Range say “some areas”.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article says vulnerable too, and names no year. Three more sentences give other grades (critically endangered for Central America and Mexico; vulnerable or near threatened for most of the bird’s South American range; near threatened, as the Peregrine Fund now takes it): they stand beside the status. A sentence on single states of Brazil, as of 2009, is named in status_read and not shown.",
+  "The map rests on sentences alone. Filled: Brazil, Panama, Costa Rica (lives, named), Chiapas (lives, named: a state of Mexico that the sentence names by itself), Guyana (breeds, a part: the sentence speaks of active nests in some parts of it) and Peru (breeds, named: the sentence gives the distance between nests there). Six areas.",
+  "Not filled: Mexico whole (the sentence names parts the set has; of them only Chiapas is filled, see above), Oaxaca and Yucatán (see above), Veracruz (the bird has left it), Argentina (an end of the range, and the bird is found there only in one small province, Misiones, which is no area of the set), Central America and South America as wholes (the bird has nearly gone from the first, and the second is named only as the way to Argentina), Belize (birds bred in captivity were set free there; the page does not name it), Colombia (two seized birds were put back into the wild), El Salvador (gone). Left out to keep the map to what matters: Venezuela (nests), Ecuador (nests in its Amazonian part; the whole land would take in far islands), Suriname (named in a sentence on prey), and the states of Brazil and of Venezuela that sentences name for one nest, one release or one count.",
+  "Food pictures: none. The build holds no picture of a sloth or of a monkey, the bird’s main foods; they are said in lines.",
+  "The prey’s weight: the article gives many figures (a typical span for males, a least weight for females, means of two studies, a span for all prey). None is shown; the lead tells the heaviest load in the article’s own hedged words."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p2/s1",
+   "why": "the same status as Wikidata’s (vulnerable) and no year; its second half is about a list of the trade in wild animals, not the Red List"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s7",
+   "why": "grades for single states of Brazil, as of 2009: no status of the bird as a whole"
+  },
+  {
+   "on": "wp:lead/p1/s5",
+   "why": "says that most of Central America has nearly lost the bird; it names no status of the Red List and no year"
+  },
+  {
+   "on": "wp:National_initiatives/p4/s1",
+   "why": "about a chick hatched in one state of Brazil, where the bird has all but gone; no status of the Red List"
+  }
+ ]
+}

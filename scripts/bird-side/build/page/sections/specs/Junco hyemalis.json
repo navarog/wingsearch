@@ -1,0 +1,868 @@
+{
+ "bird": "Junco hyemalis",
+ "slug": "dark-eyed-junco",
+ "name": "Dark-Eyed Junco",
+ "sources": {
+  "wikipedia": "Dark-eyed_junco",
+  "wikidata": "Q525818"
+ },
+ "why": [
+  "Both sources know this bird as a bird of winter: the article has it familiar about towns and at feeders in that season, its scientific name is Latin for a junco of the winter, and the book of the 1840s (Audubon) calls it the Common Snow-bird, a companion to every child in hard weather. So the lead is the snow-bird, with the book’s own words in a quotation and the bird measured against its spread wings; the packet names no figure of the book, so the page has no picture.",
+  "The article gives numbers for the body (length, wings, tail, bill, weight) and for nesting (eggs, days), and they are drawn; the book is used where its writer watched the bird himself: the hop, the roost in evergreens and in haystacks, the chases in spring, the flocks, the company it keeps with larger birds. The map fills four States only: three that the book names by the rule of names, and California for a sentence of the article; the line under it says how much more the page’s lines say."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The snow-bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In winter this small, greyish sparrow is a familiar sight in towns and all round them. In many places it is then the commonest bird at feeders.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s10"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "13–17.5",
+         "unit": "cm",
+         "as": "13 to 17.5 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "18–25",
+         "unit": "cm",
+         "as": "18 to 25 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1840s book calls this bird the “Common Snow-bird”, and says it grows gentle and tame as soon as hard weather draws near.",
+      "on": [
+       "H:s",
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "habits1"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "18–30",
+        "unit": "g",
+        "as": "18 to 30 g",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its tail",
+        "stat": {
+         "id": "tail",
+         "fig": "6.1–7.3",
+         "unit": "cm",
+         "as": "6.1 to 7.3 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "0.9–1.3",
+         "unit": "cm",
+         "as": "0.9 to 1.3 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Generally a grown bird has a white belly, a grey head, neck and breast, and a back and wings of grey or brown; yet the details of the plumage vary to a confusing degree.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its white outer tail feathers show in distinctive flashes when it flies and when it hops over the ground.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Across North America it breeds where there is forest, either mixed or of conifers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1840s book says that in fine weather it likes best to roost among the evergreen leaves of the holly, the cedar or low pines.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In cold weather, the book says, it goes at night to stacks of corn or hay and makes a hole in one, “a snug retreat”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior_and_ecology/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior_and_ecology/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food on the ground: mainly seeds and insects. Over the whole year, three quarters of what it eats is seeds.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1",
+       "wp:Behavior_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "While it is breeding, though, nearly half of what a grown junco eats is insects. Young juncos, too, live mainly on insects.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4",
+       "wp:Behavior_and_ecology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1840s book says that when the huckleberries are ripe it feeds partly on them.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, normally",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "four eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12 to 13 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "whose": "The female sits on them."
+      },
+      {
+       "kicker": "Days in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "11–14",
+        "unit": "days",
+        "as": "between 11 and 14 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually nests on the ground, in a hollow shaped like a cup and well hidden by plants or other material. Sometimes, though, a nest is found low in a shrub or tree, on its lower branches.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "On the outside a nest measures about 10 cm across. Fine grasses and hair line it.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs have a slight gloss. They are greyish or a pale bluish white, with heavy spots, sometimes splotches, in various shades of purple, grey or brown, most of them at the large end. Normally there are two clutches in a breeding season.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1840s book calls it “a true hopping bird”: it makes its little leaps, the book says, without the least appearance of moving its feet or its legs.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It often feeds in flocks in winter, and several different subspecies may share one flock.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The writer of an 1840s book was told of flocks of a thousand birds, but never saw so many together himself.",
+      "on": [
+       "habits5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its song is a trill, like that of the chipping sparrow; one kind, the red-backed, sings a more complex song. Among its calls are tick sounds and tinkling chips of very high pitch.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "As spring comes on, says an 1840s book, the males chase each other on the wing with their tails spread wide, and the white and black of the tails make a quite remarkable contrast.",
+      "on": [
+       "habits4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-ME",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat3",
+       "from": "in the province of Maine",
+       "to": "in the province of Maine"
+      }
+     },
+     {
+      "area": "US-LA",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "makes its appearance in Louisiana about the beginning of November, to remain a few months",
+       "to": "makes its appearance in Louisiana about the beginning of November, to remain a few months"
+      }
+     },
+     {
+      "area": "US-SC",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "range5",
+       "from": "arrives in South Carolina in November, and departs in March",
+       "to": "arrives in South Carolina in November, and departs in March"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat3",
+       "from": "far up the Arkansas",
+       "to": "far up the Arkansas"
+      },
+      "why": "a river, and a limit along it (“far up”); the book does not name the State"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat3",
+       "from": "on our Upper Lakes",
+       "to": "on our Upper Lakes"
+      },
+      "why": "lakes, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "in the range of the Alleghany Mountains",
+       "to": "continuing eastward"
+      },
+      "why": "a range of mountains, with the State where the breeding places begin and a direction (“commencing in … continuing eastward”): a limit, not a State named as a place of its own"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat7",
+       "from": "Breeds from Maryland eastward, on the mountains",
+       "to": "Breeds from Maryland eastward, on the mountains"
+      },
+      "why": "a starting point and a direction (“from … eastward”), and mountains that the book does not name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat6",
+       "from": "over the Southern, Western, and Middle Districts",
+       "to": "in the Fur Countries"
+      },
+      "why": "districts told by their direction, a limit at the foot of a range of mountains (“as far as”), and “the Fur Countries”: no area of the map’s set has any of these names"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range2",
+       "from": "in the Union",
+       "to": "in the Union"
+      },
+      "why": "the book says that everyone there knows the bird, not plainly that the bird is found all over that land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Maine is filled whole as “Lives”: the book’s writer saw the bird there. Louisiana and South Carolina are filled whole as “Winters”, for the months in which the book has the bird come and go. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "habitat3",
+     "range1",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-CA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "eastern California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Only four States are filled: Maine, Louisiana and South Carolina from a book of the 1840s, and California, filled whole for a sentence of Wikipedia’s about the mountains in its east. The lines of this page say much more than that: North America as a whole, its temperate part, the Arctic and the book’s “Union” are not drawn. Virginia, where the book has the breeding mountains begin, is not filled either.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "mapw3",
+     "hab1",
+     "con1",
+     "rng1",
+     "con2q",
+     "rng3",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In summer its range reaches far into the Arctic. Northern birds fly farther south for the winter.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "They reach their winter quarters between the middle of September and November. From the middle of March on they leave to breed, and by about the end of April almost all have gone.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Many populations live in one region all year, or just move up and down the mountains with the seasons. When a year is cold they may decide to stay where they wintered and breed there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Eastern California’s Sierra Nevada is one example: juncos there go down for the winter to ranges that lie 1,500–2,100 m below those of summer.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1840s book puts its chief breeding places in the range of the Alleghany Mountains and their spurs, beginning in the State of Virginia and going on eastward.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over a large part of temperate North America it is a common bird.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1840s book tells how well people knew it then:",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "con2q",
+      "quote": "range2"
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Scientists also take an interest in how these juncos respond as towns and cities grow. Much of that work is on a group that lives on a university campus in San Diego all year round.",
+      "on": [
+       "wp:Urbanization/p1/s1",
+       "wp:Urbanization/p1/s2",
+       "wp:Urbanization/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "The San Diego campus juncos can have up to four broods in a year; populations nearby have one or two.",
+      "on": [
+       "wp:Urbanization/p1/s2",
+       "wp:Urbanization/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People have been known to call a flock of these juncos a “blizzard”.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A paper of December 2025 reported on juncos that live on a university campus in Los Angeles: those born during the COVID-19 lockdown had bills more like the bills of wild juncos nearby. When the restrictions were lifted, young birds’ bills soon went back to what they were before Covid.",
+      "on": [
+       "wp:Urbanization/p5/s1",
+       "wp:Urbanization/p5/s2",
+       "wp:Urbanization/p5/s3",
+       "wp:Urbanization/p5/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1840s book says these birds know what they gain when larger birds scratch the earth: to some degree they keep company with partridges, wild turkeys and even squirrels, to pick up food that those may think beneath their notice.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 under the name Fringilla hyemalis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "His whole description was one terse remark, that the “finch” was black with a white belly; he also stated that the bird came from America.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Linnaeus’s source was Mark Catesby, who had described a “Snow-Bird” and drawn it in a book of 1731.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "“Winter junco” is what its scientific name of today means; hyemalis is Latin for “of the winter”. In Spanish, junco is the word for a rush.",
+      "on": [
+       "wp:Taxonomy/p3/s3",
+       "wp:Taxonomy/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its subspecies number 14 or 15. Their groups were once counted as separate species; yet where those groups meet, they interbreed a great deal.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The slate-coloured kind strays now and then to Western Europe, though rarely; it may even pass a winter there, in gardens of Great Britain as a rule.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s11"
+   ],
+   "why": "a stray’s land, which the map may not fill and its line would have to name; the three fun facts were chosen before it, and Range is full"
+  },
+  {
+   "say": "One group of subspecies breeds in the northern forests of the continent, between Alaska and Newfoundland and southward to the Appalachians, and spends the winter over the greater part of the United States.",
+   "on": [
+    "wp:Subspecies/p4/s1"
+   ],
+   "why": "the sentence speaks of one group only and names it by “They”; the page keeps to what is said of the species. The generator refused the fill of the United States that would rest on it (see doubts)"
+  },
+  {
+   "say": "Another group, the commonest in the West, breeds along the Pacific coast mountains between the south-east of Alaska and the far north of Baja California; in winter it reaches the Great Plains and the north of Sonora.",
+   "on": [
+    "wp:Subspecies/p7/s2"
+   ],
+   "why": "the range of one group of subspecies; its ends are small parts of lands, left unfilled, and the page names none of them"
+  },
+  {
+   "say": "The bill is pale pinkish as a rule, and the markings of males tend to be darker and to stand out more than the females’.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "Size and look has its four tiles; cut for length"
+  },
+  {
+   "say": "Where everything else is at its best it uses other kinds of country too; at the southern edge of the range it lasts only in the habitat it likes most.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Young birds often have pale streaks below and may even be taken for vesper sparrows; the yellowish edges of a fledgling’s gape are left over from fleshy wattles by which the parents are guided at feeding time.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a long sentence of many parts, hard to tell shortly for a child of ten; cut for length"
+  },
+  {
+   "say": "People who practise bird song call it an excellent bird for learning “bird language”.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "the article does not say what “bird language” is; a child could not tell what is meant"
+  },
+  {
+   "say": "A warbler, the black-throated blue, has a call that this bird’s call resembles.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "a likeness to another bird that the page does not show; the song line already has the chipping sparrow"
+  },
+  {
+   "say": "By one current estimate from mitochondrial DNA, dark-eyed juncos split off from yellow-eyed juncos 18,000 years ago; one theory ties their spread northward to the melting of the glaciers.",
+   "on": [
+    "wp:Postglacial_theory_and_diversification/p1/s3",
+    "wp:Postglacial_theory_and_diversification/p1/s5"
+   ],
+   "why": "an estimate and a theory about how the forms arose; it needs more explaining than a fun fact can carry"
+  },
+  {
+   "say": "The Guadalupe junco, extremely rare, used to be counted as a subspecies of this bird and is now a species of its own.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "In 1931 the American Ornithologists’ Union fixed South Carolina as the place the first description is tied to.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a term of naming (the type locality) that a child does not need"
+  },
+  {
+   "say": "The genus Junco was set up in 1831 by Johann Georg Wagler, a German naturalist.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "Its names has four tiles; the meaning of the name is the better line"
+  },
+  {
+   "say": "The article gives words of 1731 on the bird: in Virginia and Carolina it was seen in winter only, most of all in snow, and the writer did not know where it went in spring.",
+   "on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "an old writer’s words that the article quotes; no sentence of the pinned text says whose they are, and they are no statement of today’s range"
+  },
+  {
+   "say": "An 1840s book says that in huckleberry time the birds are found chiefly on the poorest mountain lands, where that shrub grows most abundantly.",
+   "on": [
+    "food3"
+   ],
+   "why": "the first half of the passage stands under Food; the rest is a detail of place"
+  },
+  {
+   "say": "An 1840s book prints the scientific name as Nephæa hyemalis.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the heading’s English name is told in the lead; the old scientific name would be a fifth tile under Its names"
+  },
+  {
+   "say": "An 1840s book says it winters over the Southern, Western and Middle Districts as far as the base of the Rocky Mountains, and in the Fur Countries, and that it breeds from Maryland eastward, on the mountains.",
+   "on": [
+    "habitat6",
+    "habitat7"
+   ],
+   "why": "the box “About this map” shows these words as named and not drawn; the line on the breeding mountains tells the fuller passage"
+  },
+  {
+   "say": "Wikidata says the bird is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is named only by the number of an item, and the article does not speak of it"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 4.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, which the item does not say; a page may not show it as a count. The article’s four eggs stand"
+  },
+  {
+   "say": "This species varies a lot, much as the related fox sparrow does, and how its forms belong together is still not fully settled.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "cut for length; the last line of Its names tells of the subspecies"
+  },
+  {
+   "say": "In the San Diego campus birds two genes stand out: one helps a bird bear heavy metals better, one goes with calls of higher pitch, which the low noise of a city drowns less.",
+   "on": [
+    "wp:Urbanization/p3/s3",
+    "wp:Urbanization/p3/s5",
+    "wp:Urbanization/p3/s6"
+   ],
+   "why": "genes and alleles are hard for a child of ten, and the article itself says that more study is needed"
+  },
+  {
+   "say": "The campus birds’ bills were thought, before, to differ at least partly because the birds lived mostly on what was left of people’s processed food.",
+   "on": [
+    "wp:Urbanization/p5/s2"
+   ],
+   "why": "a guess the article reports as a guess; the fun fact keeps to what was found"
+  },
+  {
+   "say": "Two more measures, of the wing chord and of the tarsus, stand in the same sentence as the tail and the bill.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "two measures a child does not need; the tail and the bill stand on the ruler"
+  },
+  {
+   "say": "A study across California found specialist blood parasites nearly absent in town juncos, while generalist ones stay common.",
+   "on": [
+    "wp:Urbanization/p4/s2"
+   ],
+   "why": "hard words, and the article draws only a hedged conclusion from it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler; no picture file was opened.",
+  "The book’s year: the citation gives 1840–44 for the work (volume 3), so the lines say “an 1840s book” and name no single year.",
+  "The book’s name for the bird: its heading has “Common Snow-bird” and, as the packet prints it, the scientific name “Nephæa hyemalis, Linn.”; its text says “the Snow-bird”. The older English name is told once, in the lead, where the page first quotes the book; the old scientific name is among the candidates.",
+  "The map, first form (round 601): the main part of the United States was filled as “Lives” for the book’s words that there is not an individual in the Union who does not know the bird, with Louisiana, South Carolina and Maine inside it; Canada as “Lives” for the article’s “temperate North America” (the ruled row “Temperate N. Am.”: Canada and the United States); and Alaska as “Breeds”, an end that joined Canada. The second reader doubted the Union (the words say the bird is known there, not plainly that it is found all over it, and the Union of the 1840s was smaller than the area) and read Canada false (the sentence does not name Canada; the reader of a place from a sentence is not given the ruling). Both were taken out, and Alaska with them: an end that would stand apart is not filled.",
+  "The map as drawn: Maine (“Lives”: the writer saw the bird there), Louisiana and South Carolina (“Winters”: the months of its stay) from the book, by the rule of names; California (“Lives”, clause “part”) for the article’s sentence on the populations of the Sierra Nevada in the east of that State. Four States.",
+  "The map, the United States: one sentence has a group of these birds winter over the greater part of the United States; by the rule the main part of the land would be filled whole (clause “part”). The generator refuses it: such a fill would paint over the whole of a fill of the book’s, since the book’s three States lie inside. The page fills the States it can and says so under the map (ruling B of 7 Dec 2026: a map that shows less than the words say stays, with its line); a request is written.",
+  "The map, not drawn from the book: “far up the Arkansas” (read as the river); the Upper Lakes; the Alleghany Mountains with Virginia, where the breeding places commence, and “from Maryland eastward” (limits and directions, and mountains: Virginia and Maryland are not filled as breeding lands; whether a State named as the place where a range of breeding mountains begins should be filled is a question for the builder); the Southern, Western and Middle Districts, the base of the Rocky Mountains and the Fur Countries (no area has these names; the row “Western U. S.” of the ruling of 7 Dec 2026 was not taken as the same kind of words, since the book’s districts name no land); the Union (see above; it stands in the box as named and not drawn).",
+  "The map, not filled from sentences: Alaska and Newfoundland (ends of one group’s breeding range, standing apart from the fills); Baja California and Sonora (the far north of each, ends of another group’s range: small parts, left unfilled; the page does not name them); Great Britain and Western Europe (a rare stray; a hedge); North America as a continent (named for the breeding habitat; the continent would run from Greenland to Panama, and the generator would refuse it for the same reason as the United States); Virginia and Carolina in the words of 1731 that the article quotes (an old writer’s words inside the article, not a statement of today’s range).",
+  "The clutch: the article’s sentence begins with “Normally”, which is no hedge the generator knows; the name over the figure carries it (“Eggs in a clutch, normally”), and the line on the eggs says “normally” of the two clutches. Wikidata’s “litter size” of 4.5 is no whole number and is not shown.",
+  "The wingspan: the article has 18 to 25 cm; the game card prints 23 cm, inside that span. The card’s figure is not shown.",
+  "Sentences on one group: several sentences of the article’s part on subspecies speak of one group and begin with “They” or “This”. The page uses none of them for a line; one of them was the ground of Alaska on the first map.",
+  "The song: the article likens the trill to the chipping sparrow’s and sets one form, the red-backed, apart; the line keeps both. That its call is like a warbler’s is among the candidates.",
+  "The article’s sentence on the bill and the males (Description, the third sentence) runs two sentences together without a space; it is not used on the face.",
+  "The lead’s title: “The snow-bird” is the 1840s book’s name (“Common Snow-bird”); the article has a “Snow-Bird” of 1731 and the meaning “winter junco”. The size ruler stands in the lead because the page has no picture; the second reader passed the title over it.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, of the IUCN or of a threat to the bird, so status_read is empty; Conservation tells how common and how well known the bird is, and that it is studied in towns.",
+  "Not used from Wikidata: the range map image (a file, with no source of its own), “litter size” (above) and “diel cycle: diurnality” (its source is named only by an item’s number).",
+  "The game card prints “forest” and “grassland” as habitats and “ground” as the nest; only the nest is shown, as the card’s. The article has the nest usually on the ground too.",
+  "Food pictures: grain under “seeds” (read before: fits) and a beetle under “insects” (read before: a stand-in, named under the pictures); no new pair. Huckleberries, the book’s food, have no picture and are said in a line.",
+  "Length: 60 statements; the words on the face are above the guide’s aim, a good quarter of them in the Range (the legend with the book’s own words, the two lines of the map). The facts cut for length stand under candidates."
+ ]
+}

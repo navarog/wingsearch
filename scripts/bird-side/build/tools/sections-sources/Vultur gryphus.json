@@ -1,0 +1,26 @@
+{
+ "bird": "Vultur gryphus",
+ "files": {
+  "sections/wikipedia/Andean_condor.html": {
+   "url": "https://en.wikipedia.org/wiki/Andean_condor",
+   "fetched": "2026-12-07T14:43:22Z",
+   "bytes": 621520,
+   "sha256": "a50da05805a5df69a6e4ffa78c0bd99ce9a64637677cb428d29a6ce243ac7160",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q170598.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q170598.json",
+   "fetched": "2026-12-05T05:29:43Z",
+   "bytes": 156189,
+   "sha256": "c2cee3f14dc2d9f6b1a76842c3016ad4240bc500eaa7c99372a1af9cb6e58785",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q170598.html": {
+   "url": "https://www.wikidata.org/wiki/Q170598",
+   "fetched": "2026-12-07T14:43:27Z",
+   "bytes": 548730,
+   "sha256": "e75af20eed75d0e4e190f49dc0907d8eb5e0959f888c6617400c45fd2a139989",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Delichon urbicum",
+ "files": {
+  "sections/wikipedia/Western_house_martin.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_house_martin",
+   "fetched": "2026-12-07T15:17:00Z",
+   "bytes": 363195,
+   "sha256": "9e82e96e9cb20329a429260fc4b6be973e078482f4e34a7ab7e129d8efde89ff",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26055.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26055.json",
+   "fetched": "2026-12-05T00:45:02Z",
+   "bytes": 196658,
+   "sha256": "5401d5932bcd4990332f24f5601ee9666b068b14da419689842d33bc702a5e87",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26055.html": {
+   "url": "https://www.wikidata.org/wiki/Q26055",
+   "fetched": "2026-12-07T15:17:05Z",
+   "bytes": 687060,
+   "sha256": "de2d082a45eb2a2a6ea1f48e1702e41820137369ad9c6c07d1db43c0710f4647",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,778 @@
+{
+ "bird": "Piaya cayana",
+ "slug": "squirrel-cuckoo",
+ "name": "Squirrel Cuckoo",
+ "sources": {
+  "wikipedia": "Common_squirrel_cuckoo",
+  "wikidata": "Q1270495"
+ },
+ "why": [
+  "The lead is the name. Wikipedia has the bird run and leap in the trees the way a squirrel does and takes the English name from that; the book of 1888–89 tells of a squirrel name used in Colombia and gives the chestnut colour as its reason. Both are shown, each as its source’s.",
+  "Where the sources give numbers they are drawn: Wikipedia’s length against the book’s, the two heights above the sea, the days on the eggs against the days in the nest. Where the old book and the article disagree (feeding on the ground, a shy bird, awkward on a perch) both stand, the book’s named as the book’s. The map is the book’s South America, with Trinidad added for a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A cuckoo named for a squirrel",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large, lively cuckoo runs along branches and jumps from one branch to the next, as a squirrel does. Its English name comes from that habit.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 says that in Colombia it is said to be called “Pajaro ardilla”, squirrel-bird, for its chestnut colour.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It normally flies only a short way, mostly gliding, with a flap of the wings now and then.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40.5–50",
+        "unit": "cm",
+        "as": "40.5–50 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "95–120",
+        "unit": "g",
+        "as": "95–120 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Length in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is mostly chestnut on its head and upper side, and paler on the throat. It is grey on the lower breast and blackish on the belly. Its bill is yellow; the iris of its eye is red.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "The tail is extremely long. Its middle feathers are rufous; the outer ones are black and tipped with white.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "tail1b",
+      "say": "A book of 1888–89 calls the tail “very long in proportion, about 11 inches”, on a bird “about 18 inches long”.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in woodland, up in the canopy and along the edges, and also in second growth, in hedges and in half-open places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Highest it is found",
+        "stat": {
+         "id": "alt-top",
+         "fig": "2,500",
+         "unit": "m",
+         "as": "as high as 2,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Uncommon above",
+        "other": true,
+        "stat": {
+         "id": "alt-unc",
+         "fig": "1,200",
+         "unit": "m",
+         "as": "1,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Sea level is where its span of heights starts."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "large insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects”. “Large insects” and “caterpillars” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is large insects: wasps, cicadas and caterpillars, for example, even caterpillars that have stinging hairs or spines.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Now and then it also takes spiders, small amphibians, or reptiles, small lizards for example. Fruit it eats rarely.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Prey that does not fly is typically taken from the leaves in one quick lunge. Wasps may be caught in flight.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of 1888–89 tells it another way: there the bird “seems to feed chiefly, if not altogether, on the ground”.",
+      "on": [
+       "food1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three chalky white eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How high the nest sits",
+       "stat": {
+        "id": "nest-high",
+        "fig": "1–12",
+        "unit": "m",
+        "as": "1–12 m",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "18",
+         "unit": "days",
+         "as": "around 18 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Days the young stay in the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "8",
+         "unit": "days",
+         "as": "8 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a platform, shallow and made of leaves, on a base of twigs. It lies hidden in thick growth, up in a tree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Both sexes sit on the eggs, and both parents feed the young, with insects.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are chalky white and measure 35 mm by 26 mm.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Several broods are brought up in a year.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls are explosive: a kip!, or a kip! weeuu. The song is a whistle, wheep, repeated.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Set beside many of the world’s cuckoos, it is fairly bold and easy to see. Even so, it is most often met skulking about among the plants.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A book of 1888–89 saw it otherwise, as “a very shy retiring bird”.",
+      "on": [
+       "habits2",
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A book of 1888–89 says that when perched it “always appears awkward and ill-at-ease”.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Now and then it joins flocks in which birds of different species feed together.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "South America",
+       "to": "South America"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range2",
+       "from": "This is a widely-spread form of Cuckoo",
+       "to": "in Central and South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd0",
+       "word": "range1",
+       "from": "Central",
+       "to": "Central"
+      },
+      "why": "Central America, the first of the two regions of the book’s line: the book gives the region’s name and no single land inside it, and leaves open whether Mexico is meant too"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "reaches the northern territories of the Argentine Republic",
+       "to": "reaches the northern territories of the Argentine Republic"
+      },
+      "why": "a limit (“reaches”): the book says how far the bird’s range goes; these territories are not marked by themselves"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "obtained by Durnford near Tucuman",
+       "to": "obtained by Durnford near Tucuman"
+      },
+      "why": "the neighbourhood of one place where a collector got the bird (“near”), not a land; the map marks no such place by itself"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "by White in Misiones",
+       "to": "by White in Misiones"
+      },
+      "why": "a place in those northern territories where a collector got the bird; the map marks no such place by itself"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole for the book’s line of range, “Central and South America”. Central America is not filled: the book names no single land of it. “About this map” lists what else the book names and the map does not mark.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Trinidad"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South America is filled from a book of 1888–89, and Trinidad for a sentence of Wikipedia’s. Mexico and Central America are not filled. The first line below names north-western Mexico as the end where the range begins, and no land between it and South America, so on the map Mexico would stand apart. Central America is named by the book only as a region, and by the third line only for the colour of the eye-ring. South America is filled whole, though the range ends at Uruguay and northern Argentina. The book’s “near Tucuman” and “in Misiones” are not marked by themselves.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "nd0",
+     "nd1",
+     "nd2",
+     "nd3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The range runs from north-western Mexico as far as Uruguay and northern Argentina. The bird is found on Trinidad too.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1888–89 calls it widely spread in Central and South America, and says it reaches “the northern territories of the Argentine Republic”.",
+      "on": [
+       "range2",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It has thirteen recognised subspecies. In Mexico, in Central America and in the north and west of South America, the ring round the eye is yellow; in the rest of South America it is red.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over most of its range there are plenty of these cuckoos.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It appears to put up quite well with disturbance by people, so long as woodland is left.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 says the Brazilians call it “Alma do gato”, which implies that it has the soul of a cat.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The reason the book gives is its voice: “a loud screaming cry”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the dry season, the article says, this cuckoo is often seen foraging for cocoa beans in peace next to small mammals; the common marmoset is one of them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "They can be seen together at columns of army ants, picking off the prey that the ants flush out.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A young squirrel cuckoo is out of its nest before it is able to fly.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1888–89 heads its account “Chestnut Cuckoo”, and describes the bird as “deep chestnut-red” above.",
+      "on": [
+       "H:s",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Mathurin Jacques Brisson, a zoologist from France, described the bird in 1760 from a specimen collected at Cayenne, in French Guiana. His French name for it was Le coucou de Cayenne.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus gave it the name Cuculus cayanus in 1766.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Today it is placed in the genus Piaya. The black-bellied cuckoo is in that genus too, and so is the Mexican squirrel cuckoo.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "This bird and the Mexican squirrel cuckoo were once counted as one species.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The little cuckoo looks like it, but is smaller and darker at the throat.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "about telling two birds apart; Size and look has its four tiles"
+  },
+  {
+   "say": "One subspecies of South America, P. c. mehleri, has outer tail feathers that are mainly brown, not black.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "a detail of one subspecies; the line on the eye-ring says how the subspecies differ"
+  },
+  {
+   "say": "Brisson also gave a Latin name, Cuculus cayanensis; his Latin names are not recognised, because they do not follow the two-name system.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the rules of naming are hard for a child of ten; Its names keeps the French name and Linnaeus’s"
+  },
+  {
+   "say": "For that edition Linnaeus added 240 species that Brisson had described before him.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "about a book, not about the bird"
+  },
+  {
+   "say": "A book of 1888–89: the tail feathers are brown beneath, more or less blackish, and all but the middle pair are broadly tipped with white.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s line on the tail says as much of the white tips"
+  },
+  {
+   "say": "A book of 1888–89 gives “wing 5·5, tail 10·5” with its length of 16·0 inches.",
+   "on": [
+    "size1"
+   ],
+   "why": "figures without a unit of their own; the tail stands on the page in the words of the book’s account"
+  },
+  {
+   "say": "A book of 1888–89 finds it, in its shyness, more like a Coccyzus than a Guira.",
+   "on": [
+    "habits2"
+   ],
+   "why": "two names of other birds that no source in hand explains; the shyness itself is shown"
+  },
+  {
+   "say": "A young bird’s bill is grey, and so is the ring round its eye; its iris is brown, and its tail shows less white.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; Size and look keeps the grown bird"
+  },
+  {
+   "say": "A book of 1888–89: in the north of Argentina the bird was got by Durnford near Tucuman and by White in Misiones.",
+   "on": [
+    "range2"
+   ],
+   "why": "two finds of collectors, of little use to a child; the box of the map lists both places"
+  },
+  {
+   "say": "René Lesson, a naturalist from France, set up the genus Piaya in 1830.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "the page ran long; Its names keeps the genus and the two birds that share it"
+  },
+  {
+   "say": "The subspecies differ a little in their feathers.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the line on the ring round the eye gives the one difference the article spells out for whole regions"
+  },
+  {
+   "say": "Linnaeus named it for the twelfth edition of his Systema Naturae, citing Brisson.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; the name and the year are shown"
+  },
+  {
+   "say": "The article gives the bird’s wide range as the reason for its status.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "the page ran long; the status stands in its tile with what it means"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Common squirrel cuckoo”, the revision of 23 November 2026: no sentence gives one, and neither do its lists, its captions or its box. Wikidata, item Q1270495: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 36: the length of one wing only (“wing 5·5”); no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The name: Wikipedia takes the English name from the bird’s way of moving in the trees; the book of 1888–89 tells of a Colombian name, squirrel-bird, and gives the chestnut colour as its reason. Both stand in the lead, each as its source’s; the book speaks of the Colombian name, not of the English one.",
+  "Feeding: the article has prey taken from the leaves and wasps caught in the air; the book has the bird feed chiefly, if not altogether, on the ground. Both are shown under Food.",
+  "Shy or bold: the article calls it fairly bold beside other cuckoos, though mostly met skulking; the book calls it very shy and retiring. Both are shown under Behaviour and voice.",
+  "On a perch: the article has it run and leap along branches; the book says it always looks awkward when perched. The first is the lead, the second stands under Behaviour and voice as the book’s.",
+  "The length: Wikipedia gives 40.5–50 cm. The book gives 16·0 inches in its description (40.6 cm, drawn on the ruler) and about 18 inches in its account (shown in the book’s words under the tail). The book’s two lengths differ; neither is corrected.",
+  "The voice: the article writes the calls out; the book knows a loud screaming cry. The article’s stands under Behaviour and voice, the book’s with the Brazilian name among the fun facts.",
+  "Days on the eggs: the article’s figure is shown. Wikidata has 18 days too, but its source is a work this site links and never copies, so it is not shown.",
+  "The clutch: the article’s two or three is shown. Wikidata’s “litter size” is 2.4, a number with a fraction and by its look a mean; it is not shown.",
+  "The card prints a wingspan of 63 cm; a page shows only the card’s nest, and no source in hand gives a wingspan.",
+  "The map, South America: the book’s line of range names the continent, and its account calls the bird widely spread there; the continent is filled whole by the rule of names, though the book itself has the bird reach only the north of Argentina and the article ends the range at northern Argentina and Uruguay. No sentence says where the bird is missing, so nothing is taken out. The line under the map says so.",
+  "The map, Central America: not filled. For the book its words name a region and no single land, and the set’s area of that name also holds Mexico. The article names Central America once, in its sentence on the eye-ring of the subspecies; a first form of the page filled the region for that sentence, a second reader held that the sentence names the land only in passing, and the fill was taken out. The line under the map says that the region is not filled.",
+  "The map, Mexico: not filled. The article’s range sentence names north-western Mexico as the northern end of the range, and the set has no area for that part. By the rule of names an end of a range is filled only where it joins the other fills; with Central America unfilled, Mexico would stand apart from South America. So the map shows less than the page’s lines say, and the line under the map says so.",
+  "The map, Argentina and Uruguay: named by the article as the southern end; both lie inside the book’s South America and get no fill of their own.",
+  "The map, Trinidad: the article names the island by itself, so the set’s area for Trinidad alone is filled, not Tobago.",
+  "The Mexican squirrel cuckoo: the article says it was once counted with this bird and does not say where it lives; it still has this bird’s range begin in north-western Mexico. The page follows the article and corrects nothing.",
+  "The cocoa beans: the sentence on the marmosets has the foraging in the dry season and for cocoa beans. It does not make plain whether the birds eat the beans or feed where the beans are, nor whether the small mammals beside them look for the beans too; the fun fact gives it as the article’s saying and adds nothing.",
+  "The marmosets and the army ants: the sentence on the ants says “together” without naming with whom; the page keeps the word and adds nothing.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The book’s year is given as its citation has it, 1888–89.",
+  "Quotation marks: on a page they mark an old book’s words. The calls and the French name of 1760 come from the article, so they are written without quotation marks.",
+  "Length: 57 statements and about 1,060 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 250 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

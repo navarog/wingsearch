@@ -1,0 +1,26 @@
+{
+ "bird": "Columbina inca",
+ "files": {
+  "sections/wikipedia/Inca_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Inca_dove",
+   "fetched": "2026-12-07T20:06:10Z",
+   "bytes": 137927,
+   "sha256": "5f43f88fc538d2e59b1e0f0e330f8d6558ce5dce41eef9366d4ed1eea4706919",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q680708.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q680708.json",
+   "fetched": "2026-12-05T00:41:55Z",
+   "bytes": 124678,
+   "sha256": "4081eaacd10a97f1440878b4ef63b399d7717b79560aa4324fb4d22be3fd0fba",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q680708.html": {
+   "url": "https://www.wikidata.org/wiki/Q680708",
+   "fetched": "2026-12-07T20:06:15Z",
+   "bytes": 454225,
+   "sha256": "6203546646c94f9eee4eccdbcf71f550e6673f80093d7f5b555e360fe96eab8b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

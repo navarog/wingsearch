@@ -1,0 +1,14 @@
+{
+ "bird": "Sternula nereis davisae",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimps",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: pointed head with a round eye and long feelers, segmented back, small legs underneath, a fan tail at the bottom (could also be: a prawn or a crayfish (less likely a crayfish, as no large claws are shown))",
+   "verdict": "fits",
+   "note": "The picture is plainly a curled shrimp seen from the side, with feelers, segmented back, small legs and fan tail, which is exactly what the word names.",
+   "round": "batch-15a"
+  }
+ ]
+}

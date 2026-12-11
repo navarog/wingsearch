@@ -1,0 +1,26 @@
+{
+ "bird": "Charadrius dubius",
+ "files": {
+  "sections/wikipedia/Little_ringed_plover.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_ringed_plover",
+   "fetched": "2026-12-07T20:04:00Z",
+   "bytes": 183010,
+   "sha256": "66a06058b48d1bf831fcad667b1085dccbea4ac7dbc20d47d2cb4827f643e492",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q18851.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18851.json",
+   "fetched": "2026-12-05T05:26:01Z",
+   "bytes": 205701,
+   "sha256": "5ea8654f34ad1ade3c3959048e429644a131dd7f8f3714adfc694ff1ea3c9c27",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q18851.html": {
+   "url": "https://www.wikidata.org/wiki/Q18851",
+   "fetched": "2026-12-07T20:04:05Z",
+   "bytes": 728066,
+   "sha256": "d6f676fabd485726116f14682c9c0561f4a5e73311e97aa6a54ce5002f9dbc5d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

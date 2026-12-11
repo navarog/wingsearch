@@ -1,0 +1,26 @@
+{
+ "bird": "Turdus philomelos",
+ "files": {
+  "sections/wikipedia/Song_thrush.html": {
+   "url": "https://en.wikipedia.org/wiki/Song_thrush",
+   "fetched": "2026-12-07T12:45:30Z",
+   "bytes": 379874,
+   "sha256": "58afda22a47181ef654be0c7801c0af738bfbb7e7dc73ce906529fc3c134e754",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26349.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26349.json",
+   "fetched": "2026-12-05T05:51:26Z",
+   "bytes": 194663,
+   "sha256": "bf14a0c44c0b9cc931897b2bddf9406ed58192bd594a96bc22639318ef1b56fa",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26349.html": {
+   "url": "https://www.wikidata.org/wiki/Q26349",
+   "fetched": "2026-12-07T12:46:07Z",
+   "bytes": 706030,
+   "sha256": "1a748b3faabee934023dd6400398e34778cc9e44a759c0c66d5b386f0e40a29a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

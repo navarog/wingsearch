@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals CINCLUS AQUATICUS. with full stop; second line Water-Ouzel or Dipper. with hyphen and full stop.",
+   "words": "CINCLUS AQUATICUS. Water-Ouzel or Dipper."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "To say that the Water-Ouzel never leaves the rivers springing from the high tors of Dartmoor and Derbyshire, the rocky rivers of Wales, Cumberland, Westmoreland, and Yorkshire, and all similar localities throughout England, Scotland, and Ireland, would be wrong; for, although the bird mostly frequents such situations, it is sometimes found in the small streams and rivers of other and less rocky parts of England."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "On the Continent, all countries of a mountainous character, from Spain and Italy to Norway and Lapland, are inhabited by Water-Ouzels."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print divides consi-derable at a line end; read as one word.",
+   "words": "Among fishermen it has a bad character, from their belief that it feeds upon the ova of the trout and salmon; hence in some parts of Scotland it is destroyed by every device: but the charge, in my opinion, has not been established, nor have I any reason, after taking considerable pains to investigate the subject, to believe that it is just."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "larvæ is printed with the ligature. A small raised speck stands after 'rather' on the paper; it is a blemish, not a mark of punctuation.",
+   "words": "I suspect that insects and their larvæ, with small shelled mollusks, constitute their principal food: and it may be that their labours in this way are rather beneficial than otherwise; for as many aquatic insects will attack the ova and fry, their destruction must be an advantage."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "In the diving-habits of the Water-Ouzel we find a seeming reversal of the law of gravitation; for as the living bird is lighter than water, how is it able to descend and sustain itself at the bottom?"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "manœuvre is printed with the ligature.",
+   "words": "It is, indeed, very interesting to observe this pretty bird walk down a stone, quietly descend into the water, rise again perhaps at the distance of several yards down the stream, and wing its way back to the place it had just left, to perform the same manœuvre the next minute, the silence of the interval broken by its cheerful warbling song."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "Long dash between 'rapid' and 'in fact' as in the words.",
+   "words": "The flight of the Water-Ouzel is straight, low, and rapid—in fact, much like that of the Kingfisher, which it also resembles in its solitary habits."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "It is, however, seldom found in the same situations, the latter being a frequenter of rivers flowing through a fertile country, while the Water-Ouzel resorts to the rapid and limpid streams which descend the mountain-sides and run through glens at their base."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "From these situations it retires, on the approach of spring, to its usual breeding-haunts, and commences the task of nidification in the month of April."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'oak- and other leaves' printed with the hanging hyphen as in the words.",
+   "words": "A nest, taken from the shelf of a rock overhanging the stream, sent to me by Colonel Watkyns in May 1858, containing four young birds, was of a domed form, with an opening in front less neatly constructed than the other part; it was outwardly formed of green moss very firmly matted or felted together, with a very distinct, thick lining or inner nest of grasses, within which again was a layer of dead oak- and other leaves."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The eggs are usually four or five in number, of a very delicate transparent pinky flesh-colour before being blown, after which they become of a pure white."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "They are of an elegant, lengthened form, somewhat pointed at the smaller end, one inch and an eighth in length, by three-quarters of an inch in breadth."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The young, when first hatched, and until leaving the nest, have the fleshy gape or sides of the mouth dilated to an extent not observable in other birds, the Starling and Hoopoe not excepted."
+  },
+  "plumage1-1": {
+   "same": true,
+   "words": "Its silky plumage is impervious to wet; and hence, when the bird returns to the surface, the pearly drops which roll off into the stream are the only evidence of its recent submersion."
+  },
+  "sexes1-1": {
+   "same": true,
+   "note": "'resorted to to distinguish' stands so in the print (to twice).",
+   "words": "Both sexes of the Water-Ouzel are so much alike that dissection must be resorted to to distinguish them with certainty; the female is, however, somewhat smaller in size."
+  }
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Larus delawarensis",
+ "common": "Ring-Billed Gull",
+ "card": {
+  "id": 208,
+  "common": "Ring-Billed Gull",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 122,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These gulls steal food and eggs from other birds and scavenge at garbage dumps.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 470,
+   "page": "990",
+   "lines": [
+    [
+     470,
+     19
+    ],
+    [
+     470,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "990",
+     "text_layer": "li. delawaren'sis. (Of Delaware.) Ring-billed Gull. Common American Gull.",
+     "text": "L. delawaren'sis. (Of Delaware.) Ring-billed Gull. Common American Gull.",
+     "differences": [
+      {
+       "text_layer": "li. delawaren'sis",
+       "scan": "L. delawaren'sis"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "L. delawarensis, “Ring-billed Gull”, “Common American Gull”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 470,
+   "page": "990",
+   "lines": [
+    [
+     470,
+     24
+    ],
+    [
+     470,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "990",
+     "text_layer": "Feet dusky bluish-green in dried state, greenish-yellow in life; edges of eyelids red; iris straw-yellow.",
+     "text": "Feet dusky bluish-green in dried state, greenish-yellow in life; edges of eyelids red; iris straw-yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 470,
+   "page": "990",
+   "lines": [
+    [
+     470,
+     42
+    ],
+    [
+     470,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "990",
+     "text_layer": "Length 19.75; extent 48.50; wing 14.75; bill above 1.70; gape 2.30; height at nostril 0.45; at angle 0.50; tarsus 2.10; middle toe 1.80.",
+     "text": "Length 19.75; extent 48.50; wing 14.75; bill above 1.70; gape 2.30; height at nostril 0.45; at angle 0.50; tarsus 2.10; middle toe 1.80.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 470,
+   "page": "990",
+   "lines": [
+    [
+     470,
+     43
+    ],
+    [
+     470,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "990",
+     "text_layer": "North America at large, one of the commonest species, both coastwise and in the interior; breeds in some of the U. S. but mainly in British America, to far north; extends S. in winter to Mexico and Cuba.",
+     "text": "North America at large, one of the commonest species, both coastwise and in the interior; breeds in some of the U. S. but mainly in British America, to far north; extends S. in winter to Mexico and Cuba.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 470,
+   "page": "990",
+   "lines": [
+    [
+     470,
+     46
+    ],
+    [
+     470,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "990",
+     "text_layer": "In summer this Gull is like the last, chiefly an inland species, nesting on lakes and marshes; but at other seasons it ranges coastwise.",
+     "text": "In summer this Gull is like the last, chiefly an inland species, nesting on lakes and marshes; but at other seasons it ranges coastwise.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 470,
+   "page": "990",
+   "lines": [
+    [
+     470,
+     47
+    ],
+    [
+     470,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "990",
+     "text_layer": "Eggs 2-3, usually 3, 2.40 X 1.70.",
+     "text": "Eggs 2–3, usually 3, 2.40 × 1.70.",
+     "differences": [
+      {
+       "text_layer": "2.40 X 1.70",
+       "scan": "2.40 × 1.70"
+      },
+      {
+       "text_layer": "2-3",
+       "scan": "2–3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size3",
+     "range3",
+     "nest1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 470,
+   "parts": [
+    [
+     "Primaries: 1st black,",
+     "transverse bar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 470,
+   "parts": [
+    [
+     "Adult in winter:",
+     "with dusky."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 470,
+   "parts": [
+    [
+     "Young, first winter:",
+     "the feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size3",
+  "range3",
+  "nest1",
+  "nest2"
+ ]
+}

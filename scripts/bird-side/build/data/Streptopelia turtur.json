@@ -1,0 +1,761 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Streptopelia turtur",
+ "common": "European Turtle Dove",
+ "card": {
+  "id": 123,
+  "common": "European Turtle Dove",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 51,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Turtle doves are a symbol of love in the Song of Solomon and the 12 Days of Christmas.",
+  "power": "Draw 1 new bonus card. Then gain 1 [die] from the birdfeeder, lay 1 [egg] on any bird, or draw 1 [card].",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 761,
+   "page": "485",
+   "lines": [
+    [
+     761,
+     2
+    ],
+    [
+     761,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 761,
+     "page": "485",
+     "text_layer": "THE TURTLE-DOVE. TuRTUR COMMUNIS, Sclby.",
+     "text": "THE TURTLE-DOVE. Túrtur commúnis, Selby.",
+     "differences": [
+      {
+       "text_layer": "TuRTUR COMMUNIS, Sclby",
+       "scan": "Túrtur commúnis, Selby"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Turtle-Dove”, Turtur communis, Selby: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n760/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 761,
+   "page": "485",
+   "lines": [
+    [
+     761,
+     4
+    ],
+    [
+     761,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 761,
+     "page": "485",
+     "text_layer": "The Turtle-Dove is only a summer-visitor to the British Islands, arriving in the southern districts about the end of April or early in May, according to the nature of the season.",
+     "text": "The Turtle-Dove is only a summer-visitor to the British Islands, arriving in the southern districts about the end of April or early in May, according to the nature of the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n760/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n760/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     8
+    ],
+    [
+     762,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "The Turtle-Dove has been obtained at Quickiock in Lapland, but it is rare to the north of the Baltic, though generally distributed throughout the rest of Europe, and especially abundant in the south at the periods of migration.",
+     "text": "The Turtle-Dove has been obtained at Quickiock in Lapland, but it is rare to the north of the Baltic, though generally distributed throughout the rest of Europe, and especially abundant in the south at the periods of migration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     11
+    ],
+    [
+     762,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "At that time it is also plentiful in Asia Minor, Palestine and Persia, and has been obtained as far east as Yarkand.",
+     "text": "At that time it is also plentiful in Asia Minor, Palestine and Persia, and has been obtained as far east as Yarkand.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     15
+    ],
+    [
+     762,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "Our bird occurs in Madeira and its islets, the Canaries, and Northern Africa; even breeding in Egypt, though there the more abundant species is T. isabellimis.",
+     "text": "Our bird occurs in Madeira and its islets, the Canaries, and Northern Africa; even breeding in Egypt, though there the more abundant species is T. isabellinus.",
+     "differences": [
+      {
+       "text_layer": "isabellimis",
+       "scan": "isabellinus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     17
+    ],
+    [
+     762,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "Its migrations extend to about lat. 12° N. in the Red Sea, and to the highlands of Abyssinia.",
+     "text": "Its migrations extend to about lat. 12° N. in the Red Sea, and to the highlands of Abyssinia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     20
+    ],
+    [
+     762,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "The nest, very slightly constructed of slender twigs, is usually at no great height from the ground, on the branches of a tree or a thick bush: sometimes an old nest of a Rook is utilized (H. S. Davenport).",
+     "text": "The nest, very slightly constructed of slender twigs, is usually at no great height from the ground, on the branches of a tree or a thick bush: sometimes an old nest of a Rook is utilized (H. S. Davenport).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     23
+    ],
+    [
+     762,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "The 2 eggs, laid late in May or early in June, are of a somewhat creamy-white and rather pointed at one end: measurements I \"2 by \"9 in.",
+     "text": "The 2 eggs, laid late in May or early in June, are of a somewhat creamy-white and rather pointed at one end: measurements 1·2 by ·9 in.",
+     "differences": [
+      {
+       "text_layer": "I \"2 by \"9 in",
+       "scan": "1·2 by ·9 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     25
+    ],
+    [
+     762,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "The parents take turns in the task of incubation, which lasts about a fortnight, and two broods are sometimes reared in the season.",
+     "text": "The parents take turns in the task of incubation, which lasts about a fortnight, and two broods are sometimes reared in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the mark after “sometimes” is a faint grey dot at the right-hand edge of the type, lighter than the ink of the letters; a like dot stands at other line ends of this page (after “members”, “rump”, “feathers”); it is a mark of the press or of the scan and no point of the text, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "are sometimes reared in",
+        "picture_has": "are sometimes. reared in (a small dot low after 'sometimes' at the line end)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. At the very end of the second line, close after 'sometimes', the picture shows a small dot at the foot of the line, like a full stop. A like dot stands at three other line ends of the same printed page (see look1-1 and food1-1), always at the right-hand edge of the type, so it is most likely a mark of the press (a risen space) and not a point of the text, and a full stop makes no sense there; but it cannot be read for certain, so it is reported and not passed. 'incubation' is divided at the line end. All letters and the other points agree.",
+      "words": "The parents take turns in the task of incubation, which lasts about a fortnight, and two broods are sometimes reared in the season.",
+      "then": "kept: enlarged to 300 %, the mark after “sometimes” is a faint grey dot at the right-hand edge of the type, lighter than the ink of the letters; a like dot stands at other line ends of this page (after “members”, “rump”, “feathers”); it is a mark of the press or of the scan and no point of the text, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     27
+    ],
+    [
+     762,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "The Turtle-Dove is partial to grain, pulse, and seeds, including those of numerous weeds; like other members of the family, it drinks regularly.",
+     "text": "The Turtle-Dove is partial to grain, pulse, and seeds, including those of numerous weeds; like other members of the family, it drinks regularly.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the mark after “members” is a faint grey dot at the right-hand edge of the type, lighter than the ink of the letters; a like dot stands at other line ends of this page (after “sometimes”, “rump”, “feathers”); it is a mark of the press or of the scan and no point of the text, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "like other members of the family",
+        "picture_has": "like other members. of the family (a small dot low after 'members' at the line end)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. At the very end of the second line, close after 'members', the picture shows a small dot at the foot of the line, like a full stop. A like dot stands at three other line ends of the same printed page (see look1-1 and nest5-1), always at the right-hand edge of the type, so it is most likely a mark of the press (a risen space) and not a point of the text, and a full stop makes no sense there; but it cannot be read for certain, so it is reported and not passed. All letters and the other points agree.",
+      "words": "The Turtle-Dove is partial to grain, pulse, and seeds, including those of numerous weeds; like other members of the family, it drinks regularly.",
+      "then": "kept: enlarged to 300 %, the mark after “members” is a faint grey dot at the right-hand edge of the type, lighter than the ink of the letters; a like dot stands at other line ends of this page (after “sometimes”, “rump”, “feathers”); it is a mark of the press or of the scan and no point of the text, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     29
+    ],
+    [
+     762,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "Its flight is rapid, and, when amongst trees, remarkably tortuous; the note is a low plaintive coo, uttered more especially by the cock bird.",
+     "text": "Its flight is rapid, and, when amongst trees, remarkably tortuous; the note is a low plaintive coo, uttered more especially by the cock bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     32
+    ],
+    [
+     762,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "The adult male has the head, nape, outer wing-coverts, rump and flanks bluish-ash; a conspicuous patch of black feathers tipped with white on each side of the neck; feathers of the mantle chiefly cinnamon-brown with dark centres; tail-feathers broadly tipped with white; throat and breast pale vinaceous; belly and under tail-coverts white.",
+     "text": "The adult male has the head, nape, outer wing-coverts, rump and flanks bluish-ash; a conspicuous patch of black feathers tipped with white on each side of the neck; feathers of the mantle chiefly cinnamon-brown with dark centres; tail-feathers broadly tipped with white; throat and breast pale vinaceous; belly and under tail-coverts white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the marks after “rump” and after “feathers” are faint grey dots at the right-hand edge of the type, lighter than the ink of the letters; like dots stand at other line ends of this page (after “sometimes”, “members”); they are marks of the press or of the scan and no points of the text, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "wing-coverts, rump and flanks",
+        "picture_has": "wing-coverts, rump. and flanks (a small dot after 'rump' at the line end)",
+        "class": "punctuation"
+       },
+       {
+        "words_have": "black feathers tipped with white",
+        "picture_has": "black feathers. tipped with white (a small dot low after 'feathers' at the line end)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. At the very end of the first line, close after 'rump', and at the very end of the second line, close after 'feathers', the picture shows a small dot like a full stop. Like dots stand at two other line ends of the same printed page (see food1-1 and nest5-1), always at the right-hand edge of the type, so they are most likely marks of the press (risen spaces) and not points of the text, and a full stop makes no sense in either place; but they cannot be read for certain, so they are reported and not passed. All letters and the other points agree.",
+      "words": "The adult male has the head, nape, outer wing-coverts, rump and flanks bluish-ash; a conspicuous patch of black feathers tipped with white on each side of the neck; feathers of the mantle chiefly cinnamon-brown with dark centres; tail-feathers broadly tipped with white; throat and breast pale vinaceous; belly and under tail-coverts white.",
+      "then": "kept: enlarged to 300 %, the marks after “rump” and after “feathers” are faint grey dots at the right-hand edge of the type, lighter than the ink of the letters; like dots stand at other line ends of this page (after “sometimes”, “members”); they are marks of the press or of the scan and no points of the text, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     37
+    ],
+    [
+     762,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "Length 11 '25; wing 6'8 in.",
+     "text": "Length 11·25; wing 6·8 in.",
+     "differences": [
+      {
+       "text_layer": "11 '25; wing 6'8 in.",
+       "scan": "11·25; wing 6·8 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 762,
+   "page": "486",
+   "lines": [
+    [
+     762,
+     37
+    ],
+    [
+     762,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 762,
+     "page": "486",
+     "text_layer": "Length 11 '25; wing 6'8 in.",
+     "text": "Length 11·25; wing 6·8 in.",
+     "differences": [
+      {
+       "text_layer": "11 '25; wing 6'8 in.",
+       "scan": "11·25; wing 6·8 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n761/mode/1up"
+   ],
+   "label": "Length",
+   "value": "11·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "28.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range5",
+     "range6",
+     "nest2",
+     "range7",
+     "nest3",
+     "nest4",
+     "nest5",
+     "food1",
+     "voice1",
+     "look1",
+     "size1",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 761,
+   "parts": [
+    [
+     "In Cornwall, Western",
+     "and Orkneys"
+    ],
+    {
+     "leaf": 762,
+     "p": "as well as to the Outer Hebrides.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 762,
+   "parts": [
+    [
+     "In Ireland, as",
+     "the increase."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 762,
+   "parts": [
+    [
+     "Departure for the",
+     "while Col."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 762,
+   "parts": [
+    [
+     "John Evans had",
+     "on record."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range5",
+  "range6",
+  "nest2",
+  "range7",
+  "nest3",
+  "nest4",
+  "nest5",
+  "food1",
+  "voice1",
+  "look1",
+  "size1",
+  "number1"
+ ]
+}

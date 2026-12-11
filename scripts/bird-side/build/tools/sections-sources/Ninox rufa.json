@@ -1,0 +1,26 @@
+{
+ "bird": "Ninox rufa",
+ "files": {
+  "sections/wikipedia/Rufous_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous_owl",
+   "fetched": "2026-12-07T16:32:01Z",
+   "bytes": 140561,
+   "sha256": "500b37b990efe97d8ccbc4275a349b65b3511cd7077b26e25f7316210a91487e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q373033.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q373033.json",
+   "fetched": "2026-12-05T03:05:59Z",
+   "bytes": 123339,
+   "sha256": "7d726929d7653fb1f87555fb35950b356c0f426948d2bd780ed1c21f327c1a55",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q373033.html": {
+   "url": "https://www.wikidata.org/wiki/Q373033",
+   "fetched": "2026-12-07T16:32:11Z",
+   "bytes": 439885,
+   "sha256": "6c1cf702453304efb46df2f6ddebd38619223c304a98962a60062d68561a252c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

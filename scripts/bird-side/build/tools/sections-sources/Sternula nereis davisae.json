@@ -1,0 +1,40 @@
+{
+ "bird": "Sternula nereis davisae",
+ "files": {
+  "sections/wikipedia/New_Zealand_fairy_tern.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Zealand_fairy_tern",
+   "fetched": "2026-12-07T21:33:40Z",
+   "bytes": 226770,
+   "sha256": "d381aa2dbd925c4005ab97557482afc4e68b659bfcbdf5e63001697c55de880c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q7015357.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7015357.json",
+   "fetched": "2026-12-05T05:48:56Z",
+   "bytes": 36530,
+   "sha256": "3239a92f1c97e2b081eb435d07430008ba3dcfb19d8b9f04cf9636d5f7799a4d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q7015357.html": {
+   "url": "https://www.wikidata.org/wiki/Q7015357",
+   "fetched": "2026-12-07T21:33:45Z",
+   "bytes": 178901,
+   "sha256": "936aae03a70b21d8fae013513f88019b336ed535bb2788c6b54d4479137313b3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q76328.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q76328.json",
+   "fetched": "2026-12-05T06:10:04Z",
+   "bytes": 128040,
+   "sha256": "083d2d5f51d82bcc98b51da4bda563e753517f108ccb8c824b7fad9092284a5b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q76328.html": {
+   "url": "https://www.wikidata.org/wiki/Q76328",
+   "fetched": "2026-12-07T21:33:50Z",
+   "bytes": 455764,
+   "sha256": "e25907099090dab664d51735547751ce603220f8a688d8d085f23cff72f7cc7a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,831 @@
+{
+ "bird": "Branta bernicla",
+ "slug": "brant",
+ "name": "Brant",
+ "sources": {
+  "wikipedia": "Brant_(goose)",
+  "wikidata": "Q27050"
+ },
+ "why": [
+  "The article opens with a small goose that nests on the tundra of the far north and winters by the sea, and the 1873 book’s liveliest words are about a nesting home so distant that hardly anyone had reached it. So the lead is the high Arctic, with the bird’s length and wings on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (57 sentences) and much of it tells where each of the three forms nests and winters, so Range carries the most: the map is filled from the book’s words and from six lands that sentences name, and the three lines under it go form by form. The book stands beside the article where it weighed, tasted or counted the bird, and in the map’s legend."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A small goose from the high Arctic",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a small goose. Its three subspecies all nest on the tundra of the high Arctic and winter on sea coasts of the temperate zone.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "55–66",
+         "unit": "cm",
+         "as": "55–66 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "106–121",
+         "unit": "cm",
+         "as": "106–121 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "others": [
+          {
+           "id": "span-wd",
+           "wd": "P2050"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "north1",
+      "say": "An 1873 book says its breeding-home lies in countries so distant that, with few exceptions, the hardiest sailors had failed to reach it.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "wt",
+        "fig": "0.88–2.2",
+        "unit": "kg",
+        "as": "0.88–2.2 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "wt-book",
+      "say": "An 1873 book gives the average weight of two birds as “three pounds and a quarter”.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its bill is short and stubby. Its black tail is the shortest any goose has, and under the tail it is pure white.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Both neck and head are black. On each side of the neck sits a small patch of white.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In winter it was once strictly a bird of the coast, and seldom left the tidal estuaries.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1b",
+      "say": "In recent decades it has begun to feed on farmland a short way inland, on winter-sown cereals and on grass.",
+      "on": [
+       "wp:Habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats almost nothing but plants.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "In the estuaries it favours above all sea lettuce (Ulva), a seaweed, and eelgrass (Zostera marina), among other water plants.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2b",
+      "say": "An 1873 book has it feed, it would seem, on Zostera marina in Ireland and Scotland and on Ulva latissima on the coast of Northumberland.",
+      "on": [
+       "food8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s2",
+        "from": "3–5"
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "23–24",
+        "unit": "days",
+        "as": "23 to 24 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bowl on the ground, lined with down and grass. It sits on a raised spot, close to water.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Habitat/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale olive or creamy white. Within a day of hatching the young can feed, swim and walk.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair stays together for life, yet in the egg-laying season many females also mate with other males.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Like most geese, they travel to their winter quarters as families. There the adults defend feeding ground around their young.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1873 book tells of companies of forty, fifty or sixty, and of flights of hundreds or, “speaking within bounds”, of thousands.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-SCT",
+       "IRL"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "England, in Scotland, and in Ireland",
+       "to": "England, in Scotland, and in Ireland"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "during November and the three following months",
+       "to": "during November and the three following months"
+      }
+     },
+     {
+      "area": [
+       "FRO",
+       "ISL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "at the Faroe Islands, and in Iceland",
+       "to": "at the Faroe Islands, and in Iceland"
+      }
+     },
+     {
+      "area": "su-NSV",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest4",
+       "from": "numerous all round Spitsbergen",
+       "to": "numerous all round Spitsbergen"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "In the eastern parts of America it is as numerous in winter as in our islands",
+       "to": "In the eastern parts of America it is as numerous in winter as in our islands"
+      },
+      "why": "a part of a continent (“the eastern parts”); the book’s words hold the name of no single land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "has not yet been found on the Pacific side of that continent",
+       "to": "has not yet been found on the Pacific side of that continent"
+      },
+      "why": "the book says, on Dr. Baird’s word, that the bird had not yet been found there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "it breeds in numbers on the coasts and islands of Hudson’s Bay and the Arctic Sea",
+       "to": "it breeds in numbers on the coasts and islands of Hudson’s Bay and the Arctic Sea"
+      },
+      "why": "a bay and a sea; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "it did not remain near Felix Harbour, Boothia, to breed",
+       "to": "it did not remain near Felix Harbour, Boothia, to breed"
+      },
+      "why": "the book reports Captain Ross: the bird did not stay there to breed; and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest2",
+       "from": "It was found breeding on Parry’s Islands",
+       "to": "It was found breeding on Parry’s Islands"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range5",
+       "from": "the Mediterranean is the limit of its occurrence in a southern direction",
+       "to": "it only occasionally appears in Algeria"
+      },
+      "why": "a sea named as a limit, and a land where, on Loche’s word, the bird appears “only occasionally”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“Lives” at the Faroe Islands and in Iceland stands for the book’s “summer months”; in Iceland, it adds, the bird “seems to be rare”.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p2/s3",
+      "from": "Siberia"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p3/s4",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Description/p4/s3",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Description/p3/s4",
+      "from": "U.S."
+     }
+    },
+    {
+     "area": "su-DNK",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Description/p3/s4",
+      "from": "Denmark"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Description/p4/s3",
+      "from": "Japan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1873 and, where marked “Wikipedia”, from the article. Where the article names a part, the land is filled whole: Russia in Asia for Siberia’s Arctic coasts, Canada for its north-east, the United States’ main part for its Atlantic coast. Nothing is filled for the book’s “eastern parts of America”, which name no single land, nor for America’s “Pacific side”, where it had the bird “not yet” found. Algeria is not filled: the book has the bird there “only occasionally”. Northern Ireland is not filled: the book names “Ireland” alone. Hudson Bay, the Arctic Sea, Boothia and the Parry Islands are not drawn: no area has those names.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "nd7",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Dark-bellied birds breed on Siberia’s Arctic coasts, in its centre and west, and winter on western Europe’s coasts, over half of them in southern England.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The main group of pale-bellied birds breeds in north-eastern Canada and winters on the United States’ Atlantic coast; two smaller groups winter in Denmark, Scotland, England and Ireland.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The black form breeds in eastern Siberia, Alaska and north-western Canada, and winters mostly on North America’s west coast; some in east Asia, chiefly Japan.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its three forms number about 250,000 (dark-bellied), about 250,000 (pale-bellied) and about 125,000 birds (black).",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3",
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s4",
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In 1931 a blight on eelgrass nearly wiped out the brant on North America’s east coast. The few survivors took sea lettuce into their diet, and brants have kept it since.",
+      "on": [
+       "wp:Habitat/p1/s2",
+       "wp:Habitat/p1/s3",
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People once took this goose and the barnacle goose for one species, and believed the bird and the barnacle to be one and the same creature.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In the 1100s nobody knew that birds migrate, and nobody had seen these geese nest. The legend died out only as the 18th century ended.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Until fairly recently, Catholics of County Kerry, in Ireland, were allowed this goose on a Friday: it counted as fish.",
+      "on": [
+       "wp:Taxonomy/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "An 1873 book’s writer was sent a pair from Ireland, tried the flesh, and found it “juicy and excellent”.",
+      "on": [
+       "food21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Branta, the name of its genus, is a Latin form of brandgás, Old Norse for “burnt (black) goose”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its second name, bernicla, means barnacle in Medieval Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account Bernicla brenta, “Brent Goose”. Brent goose is still one of its two English names.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The book reports Captain James C. Ross: in summer the bird is met with in the highest northern latitudes that had been visited.",
+   "on": [
+    "range4"
+   ],
+   "why": "left out for length; the lead keeps the book’s words on the distant breeding-home"
+  },
+  {
+   "say": "The book tells of a nest with two eggs that was brought on board ship from Ross Islet on Parry’s Expedition, perhaps the most northern land then visited by man.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the passage holds a prime sign (in its latitude) that no font of the build carries, and the generator refuses a page that rests on it; a request is written, and the page goes on without the passage"
+  },
+  {
+   "say": "The dark-bellied form is fairly evenly dark grey-brown; the pale-bellied has flanks and belly much paler than its back; the black is sharply black and white, with a bold white flank patch and bigger neck patches that nearly make a collar.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p4/s2"
+   ],
+   "why": "left out for length; the names of the three forms say the main thing"
+  },
+  {
+   "say": "Outside the nesting season its main foods include eelgrass, green algae and salt-marsh plants.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "eelgrass and a green seaweed stand in the line on the estuaries; left out for length"
+  },
+  {
+   "say": "When breeding it feeds on mosses, forbs and graminoids.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "two of the three words would need a gloss that the sentence does not give; left out for length"
+  },
+  {
+   "say": "In nesting time its home is low, wet tundra by the coast: it breeds and feeds there.",
+   "on": [
+    "wp:Habitat/p1/s9"
+   ],
+   "why": "the lead already has the tundra; left out for length"
+  },
+  {
+   "say": "Typically a grassy area is near the nest, and often a small pond.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Habitat/p1/s10"
+   ],
+   "why": "left out for length; the line on the nest keeps the bowl, its lining and the water"
+  },
+  {
+   "say": "An egg is 7.06–7.29 cm long and 4.72–4.74 cm wide.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "a ruler of its own in a part that has its four tiles; left out for length"
+  },
+  {
+   "say": "Pairs are territorial and show aggression to other brants.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "By the middle of the 1980s the world’s brants had grown more than ten-fold in number, to 400,000–500,000: possibly as many as the estuaries can carry.",
+   "on": [
+    "wp:Habitat/p1/s8"
+   ],
+   "why": "the article gives no start for the ten-fold growth, and its three forms taken together come to more than this figure today; the counts of the forms stand instead"
+  },
+  {
+   "say": "The black form’s count has swung between 100,000 (in 1987) and 200,000 (in 1981).",
+   "on": [
+    "wp:Description/p4/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Ireland’s brants suffered too when eelgrass collapsed there in the 1930s.",
+   "on": [
+    "wp:Habitat/p1/s5"
+   ],
+   "why": "left out for length; the blight of 1931 is told"
+  },
+  {
+   "say": "AEWA, an agreement on conserving the migratory waterbirds of Africa and Eurasia, applies to this goose.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "the sentence says only that the agreement applies; left out for length"
+  },
+  {
+   "say": "Its move to farmland may have been learned by following other kinds of geese, it has been suggested; a shortage of food may have pushed it too.",
+   "on": [
+    "wp:Habitat/p1/s7",
+    "wp:Habitat/p1/s8"
+   ],
+   "why": "two guesses about one change of habit; the change itself is told"
+  },
+  {
+   "say": "An 1873 book, on the word of Dr. Baird, said it had not yet been found on the Pacific side of America.",
+   "on": [
+    "range1"
+   ],
+   "why": "the line under the map tells it; said twice it only made Range longer"
+  },
+  {
+   "say": "An 1873 book sends whoever wants to see it wild, from November for four months, to the mouth of the Thames, the inland waters of Southampton and the low salt marshes of Sussex, Suffolk and Norfolk.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the map’s legend shows the book’s words for England, Scotland and Ireland with their season; the places lie in the book’s England and would only lengthen the page"
+  },
+  {
+   "say": "The book reports Dr. Richardson: it breeds in numbers on the coasts and islands of Hudson’s Bay and the Arctic Sea, and is rarely seen in the interior.",
+   "on": [
+    "range3"
+   ],
+   "why": "a bay and a sea the map cannot draw; the line under the map names them"
+  },
+  {
+   "say": "The book takes the Mediterranean for its southern limit, since Loche has it only occasionally in Algeria.",
+   "on": [
+    "range5"
+   ],
+   "why": "a limit and a land of stragglers; the line under the map names Algeria"
+  },
+  {
+   "say": "The book reports Faber: it reaches Iceland about the middle of April.",
+   "on": [
+    "range2"
+   ],
+   "why": "left out for length; the legend and the line under it carry the passage"
+  },
+  {
+   "say": "Of the two smaller groups of pale-bellied birds, one breeds in Svalbard, Franz Josef Land and north-eastern Greenland, the other on Canada’s far north-eastern islands; the second also winters in one small area of northern France.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "the line keeps to the lands the map fills; Franz Josef Land is no area of the map’s set, Greenland is named for its north-east only, a small part beside the land, and France for one district"
+  },
+  {
+   "say": "The dark-bellied birds that do not winter in southern England are spread from the north of Germany to the south-west of France; some black brants winter in Korea and China too.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p4/s3"
+   ],
+   "why": "Germany and France are the two ends of a stretch of coast, not lands named singly, and Korea and China come after Japan as lesser winter lands; the map has its six lands from sentences"
+  },
+  {
+   "say": "A fourth, grey-bellied form has been proposed for birds that breed in Canada’s central Arctic, on Melville Island mainly; it may instead be a mix of two of the forms.",
+   "on": [
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s3"
+   ],
+   "why": "a proposal without a formal description; left out for length"
+  },
+  {
+   "say": "Linnaeus gave Europe as the place his bird came from and in 1761 narrowed it to Sweden; the genus Branta dates from 1769 and holds six species.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "not worth a child’s while"
+  },
+  {
+   "say": "Gerald of Wales claimed he had seen such birds hang from timber, and John Gerard that he had seen them come out of shells.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the fun fact tells the legend and why it arose; left out for length"
+  },
+  {
+   "say": "The pair the book’s writer tasted was sent by the Earl of Enniskillen.",
+   "on": [
+    "food21"
+   ],
+   "why": "a name that adds nothing for a child; the line keeps Ireland and the verdict"
+  },
+  {
+   "say": "An oilfield, the Brent oilfield, got its name from this goose.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "a third fun fact; left out for length"
+  },
+  {
+   "say": "Carl Linnaeus formally described it in 1758 and named it Anas bernicla.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length; the book’s heading cites Linnaeus’s name, and the part keeps what the two names mean"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book (Gould, 1873) heads its account Bernicla brenta, Brent Goose: the card’s bird under an older name. Several of its passages report other men (Dr. Baird, Faber, Dr. Richardson, Captain Ross, Mr. Newton, Loche); where the page uses one, it says whose report it is. On the page the book stands in the lead (the distant breeding-home), in Size (the weight of two birds, in its own pounds), in Food, in Behaviour (the flocks), in a fun fact (the taste), in Its names and in the map’s legend.",
+  "The passage nest3 (the nest with two eggs from Ross Islet) cannot stand on the page: it holds a prime sign in its latitude, no font of the build carries that character, and the generator refuses a page that rests on the passage. A request is written. Ross Islet is therefore neither in the map’s list of places not drawn nor in the line under the map.",
+  "The map, the book’s part. England, Scotland and Ireland are filled as “Winters” for the book’s November and the three months after it. For the one name Ireland I first filled two areas of the set, Ireland and Northern Ireland, since the book’s Ireland of 1873 is the whole island; the second reader doubted Northern Ireland in round 601 (the book’s words do not name it), so it was taken out without argument, and the line under the map says that it is not filled. The Faroe Islands and Iceland are filled as “Lives” for the book’s summer months (the legend has no word for summer; the line under the legend says the season), although the book calls the bird rare in Iceland: by the ruling a land that a book calls rare is filled. Svalbard is filled as “Lives” for the book’s Spitsbergen.",
+  "The map, eastern America. The book has the bird numerous in winter in the eastern parts of America, words that hold the name of no land. The ruling’s table draws such words as Canada and the United States. I did not try that fill: both lands can rest on words of the article that hold their own names, the United States as a winter land (its Atlantic coast) and Canada as a breeding land (its north-east and north-west), and the generator lets no sentence paint over the whole of a book’s fill, so a ruled “Winters” on Canada would have kept the article’s “Breeds” off the map. The book’s words stay as a place not drawn, and the line under the map says so.",
+  "The map, the article’s part: six lands, each named singly in a sentence about the range. Russia in Asia for Siberia (clause part: the Arctic coasts of its centre and west), Canada (part: its north-east), Alaska (named), the main part of the United States (part: its Atlantic coast; Alaska is named apart), Denmark’s main part (named, a land of Europe) and Japan (named; the sentence gives it as the main winter land of the few that go to east Asia).",
+  "Lands the sentences name and the map leaves unfilled: Greenland (its north-east only, a small part beside the land), Franz Josef Land and Melville Island (no areas of the set), Germany and France (the two ends of a stretch of coast; France also for one district), Korea and China (after Japan, as lesser winter lands), Sweden and County Kerry (named in passing). No line of the page names any of them, except Ireland’s County Kerry in a fun fact, and Ireland is filled.",
+  "The book against the article: the book, on Dr. Baird’s word, had the bird not yet found on the Pacific side of America; the article has the black form breed in Alaska and winter mostly on that coast. The map follows the article there, and the line under the map says what the book said.",
+  "Wingspan: the article gives 106–121 cm, which stands on the ruler; Wikidata has 1.01 metre, below that span, shown in the box behind the figure as another source; the game card prints 114 cm, which a page does not show.",
+  "Weight: the article’s span stands as the figure; the book’s average of two birds stands in a line in the book’s own words and unit. That the two birds are the pair sent from Ireland is the builder’s reading of the book’s leaf; the passage itself says only “the two birds”, so the line says no more.",
+  "The clutch stands as Wikipedia’s own words (“3–5”): in the sentence the unit word comes seven words after the figure, too far for a figure’s eight words.",
+  "The sentence on where the nest lies is garbled in the article (its subject is missing); the line takes from it only the ground and the water.",
+  "The sentence on the black head and neck with a white neck patch stands twice, in the paragraphs of the dark-bellied and the pale-bellied form; of the black form the article says the patches are larger. The line cites the two sentences and does not speak of the black form.",
+  "Each line of Range and the line on numbers cites the first sentence of its form’s paragraph beside the sentence that carries the fact, because the latter names the form only as “it” or “the population”.",
+  "Numbers: the three forms come to about 625,000 birds as the article counts them, while another sentence puts the world’s birds at 400,000–500,000 for the middle of the 1980s. The two are of different times; the page shows the counts of the forms.",
+  "S3: one sentence of the article names the status, the same as Wikidata’s and without a year; it is in status_read. The sentence on the agreement AEWA names no status.",
+  "Food pictures: none. The build has no picture of eelgrass, seaweed or grass, so the foods are said in lines.",
+  "Length: 52 statements and 905 words on the face. The Range is long (eight places in the legend, a line under the legend and a line under the map that must name what is left out), so the other parts were cut to their plainest lines and 27 further facts stand under candidates."
+ ]
+}

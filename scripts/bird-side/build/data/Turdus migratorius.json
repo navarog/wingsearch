@@ -1,0 +1,1486 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Turdus migratorius",
+ "common": "American Robin",
+ "card": {
+  "id": 11,
+  "common": "American Robin",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 43,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Robins have been known to roost in groups of a hundred thousand or more.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 26,
+   "page": "14",
+   "lines": [
+    [
+     26,
+     13
+    ],
+    [
+     26,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 26,
+     "page": "14",
+     "text_layer": "AMERICAN ROBIN OR MIGRATORY THRUSH. ~ TurDvus MigrATorivs, Linn.",
+     "text": "AMERICAN ROBIN OR MIGRATORY THRUSH. Turdus migratorius, Linn.",
+     "differences": [
+      {
+       "text_layer": "~ TurDvus MigrATorivs",
+       "scan": "Turdus migratorius"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“American Robin or Migratory Thrush”, Turdus migratorius: the card’s bird, under the scientific name it still has",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n23/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name in capitals and small capitals (“TURDUS MIGRATORIUS”); it is set here with small letters. The mark the text layer has before it is a cross in pencil on the page, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 26,
+   "page": "14",
+   "lines": [
+    [
+     26,
+     16
+    ],
+    [
+     26,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 26,
+     "page": "14",
+     "text_layer": "The first land-bird seen by me, when I stepped upon the rugged shores of Labrador, was the Robin, and its joyful notes were the first that saluted my ear.",
+     "text": "The first land-bird seen by me, when I stepped upon the rugged shores of Labrador, was the Robin, and its joyful notes were the first that saluted my ear.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n23/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n23/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 31,
+   "page": "15",
+   "lines": [
+    [
+     31,
+     21
+    ],
+    [
+     31,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 31,
+     "page": "15",
+     "text_layer": "This bird breeds from North Carolina, on the eastern side of the Alleghany Mountains, to the 56th degree of north latitude, and perhaps still farther. On the western side of those mountains, it is found tolerably abundant, from the lower parts of Kentucky to Canada, at all times of the year; and, notwithstanding the snow and occasional severe winters of Massachusetts and Maine, flocks remain in those States the whole season. ‘Thousands, however, migrate into Louisiana, the Floridas, Georgia, and the Carolinas, where, in winter, one cannot walk in any direction without meeting several of them.",
+     "text": "This bird breeds from North Carolina, on the eastern side of the Alleghany Mountains, to the 56th degree of north latitude, and perhaps still farther. On the western side of those mountains, it is found tolerably abundant, from the lower parts of Kentucky to Canada, at all times of the year; and, notwithstanding the snow and occasional severe winters of Massachusetts and Maine, flocks remain in those States the whole season. Thousands, however, migrate into Louisiana, the Floridas, Georgia, and the Carolinas, where, in winter, one cannot walk in any direction without meeting several of them.",
+     "differences": [
+      {
+       "text_layer": "‘Thousands",
+       "scan": "Thousands"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n26/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 32,
+   "page": "16",
+   "lines": [
+    [
+     32,
+     3
+    ],
+    [
+     32,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "16",
+     "text_layer": "During the winter they feed on the berries and fruits of our woods, fields, gardens, and even of the ornamental trees of our cities and villages.",
+     "text": "During the winter they feed on the berries and fruits of our woods, fields, gardens, and even of the ornamental trees of our cities and villages.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 32,
+   "page": "16",
+   "lines": [
+    [
+     32,
+     14
+    ],
+    [
+     32,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "16",
+     "text_layer": "During summer and spring they devour snails and worms, and at Labrador I saw some feeding on small shells, which they probed or broke with ease.",
+     "text": "During summer and spring they devour snails and worms, and at Labrador I saw some feeding on small shells, which they probed or broke with ease.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 32,
+   "page": "16",
+   "lines": [
+    [
+     32,
+     24
+    ],
+    [
+     32,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "16",
+     "text_layer": "Whenever the sun shines warmly over the earth, the old males tune their pipe, and enliven the neighbourhood with their song.",
+     "text": "Whenever the sun shines warmly over the earth, the old males tune their pipe, and enliven the neighbourhood with their song.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 32,
+   "page": "16",
+   "lines": [
+    [
+     32,
+     34
+    ],
+    [
+     32,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "16",
+     "text_layer": "His lays are modest, lively, and ofttimes of considerable power; and although his song cannot be compared with that of the Thrasher, its vivacity and simplicity never fail to fill the breast of the listener with pleasing sensations. Every one knows the Robin and his song. Excepting in the shooting season, he is cherished by old and young, and is protected by all with anxious care.",
+     "text": "His lays are modest, lively, and ofttimes of considerable power; and although his song cannot be compared with that of the Thrasher, its vivacity and simplicity never fail to fill the breast of the listener with pleasing sensations. Every one knows the Robin and his song. Excepting in the shooting season, he is cherished by old and young, and is protected by all with anxious care.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 32,
+   "page": "16",
+   "lines": [
+    [
+     32,
+     40
+    ],
+    [
+     32,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "16",
+     "text_layer": "The nest of this bird is frequently placed on the horizontal branch of an apple-tree, sometimes in the same situation on a forest-tree",
+     "text": "The nest of this bird is frequently placed on the horizontal branch of an apple-tree, sometimes in the same situation on a forest-tree",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 33,
+   "page": "17",
+   "lines": [
+    [
+     33,
+     11
+    ],
+    [
+     33,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "17",
+     "text_layer": "Wherever it may happen to be placed, the nest is large and well secured. It is composed of dry leaves, grass, and moss, which are connected internally with a thick layer of mud and roots, lined with pieees of straw and fine grass, and occasionally a few feathers. ‘The eggs are from four to six, of a beautiful bluish-green, without spots. Two broods are usually raised in a season.",
+     "text": "Wherever it may happen to be placed, the nest is large and well secured. It is composed of dry leaves, grass, and moss, which are connected internally with a thick layer of mud and roots, lined with pieces of straw and fine grass, and occasionally a few feathers. The eggs are from four to six, of a beautiful bluish-green, without spots. Two broods are usually raised in a season.",
+     "differences": [
+      {
+       "text_layer": "pieees",
+       "scan": "pieces"
+      },
+      {
+       "text_layer": "‘The eggs",
+       "scan": "The eggs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 33,
+   "page": "17",
+   "lines": [
+    [
+     33,
+     25
+    ],
+    [
+     33,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "17",
+     "text_layer": "During the pairing season, the male pays his addresses to the female of his choice frequently on the ground, and with a fervour evincing the strongest attachment. I have often seen him, at the earliest dawn of a May morning, strutting around her with all the pomposity of a pigeon.",
+     "text": "During the pairing season, the male pays his addresses to the female of his choice frequently on the ground, and with a fervour evincing the strongest attachment. I have often seen him, at the earliest dawn of a May morning, strutting around her with all the pomposity of a pigeon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 33,
+   "page": "17",
+   "lines": [
+    [
+     33,
+     36
+    ],
+    [
+     33,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "17",
+     "text_layer": "The flight of the Robin is swift, at times greatly elevated and capable of being long sustained. During the periods of its migrations, which are irregular, depending upon the want of food or the severity of the weather, it moves in loose flocks over a space of several hundred miles at once, and at a considerable height.",
+     "text": "The flight of the Robin is swift, at times greatly elevated and capable of being long sustained. During the periods of its migrations, which are irregular, depending upon the want of food or the severity of the weather, it moves in loose flocks over a space of several hundred miles at once, and at a considerable height.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice14",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 34,
+   "page": "18",
+   "lines": [
+    [
+     34,
+     16
+    ],
+    [
+     34,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "18",
+     "text_layer": "It will follow its owner, and come to his call, peck at his finger, or kiss his mouth, with seeming pleasure. It is a long-lived bird, and instances are reported of its having been kept for nearly twenty years.",
+     "text": "It will follow its owner, and come to his call, peck at his finger, or kiss his mouth, with seeming pleasure. It is a long-lived bird, and instances are reported of its having been kept for nearly twenty years.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n29/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 34,
+   "page": "18",
+   "lines": [
+    [
+     34,
+     29
+    ],
+    [
+     34,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "18",
+     "text_layer": "The extent of migration of this bird, and its breeding from the Texas to the 56th degree of north latitude, and from the Atlantic coast to the Columbia river, seem to me to afford a strong argument against the necessity of migration in birds.",
+     "text": "The extent of migration of this bird, and its breeding from the Texas to the 56th degree of north latitude, and from the Atlantic coast to the Columbia river, seem to me to afford a strong argument against the necessity of migration in birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n29/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 37,
+   "page": "21",
+   "lines": [
+    [
+     37,
+     25
+    ],
+    [
+     37,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "21",
+     "text_layer": "Male with the bill yellow, the upper part and sides of the head black; upper parts dark grey, with an olivaceous tinge; quills blackish-brown, margined with light grey; tail brownish-black, the outer two feathers tipped with white; three white spots about the eye, throat white, densely streaked with black; lower part of fore neck, breast, sides, axillars, and lower wingcoverts reddish-orange; abdomen white; lower tail-coverts dusky, tipped with white. Female with the tints paler.",
+     "text": "Male with the bill yellow, the upper part and sides of the head black; upper parts dark grey, with an olivaceous tinge; quills blackish-brown, margined with light grey; tail brownish-black, the outer two feathers tipped with white; three white spots about the eye, throat white, densely streaked with black; lower part of fore neck, breast, sides, axillars, and lower wing-coverts reddish-orange; abdomen white; lower tail-coverts dusky, tipped with white. Female with the tints paler.",
+     "differences": [
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 37,
+   "page": "21",
+   "lines": [
+    [
+     37,
+     34
+    ],
+    [
+     37,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "21",
+     "text_layer": "Male, 10,14. Female, 9,13.",
+     "text": "Male, 10, 14. Female, 9, 13.",
+     "differences": [
+      {
+       "text_layer": "10,14",
+       "scan": "10, 14"
+      },
+      {
+       "text_layer": "9,13",
+       "scan": "9, 13"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habitat4",
+     "food2",
+     "food5",
+     "voice7",
+     "nest1",
+     "nest2",
+     "nest5",
+     "habits4",
+     "habits1",
+     "voice14",
+     "nest8",
+     "look1",
+     "size9"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice2",
+   "leaf": 26,
+   "parts": [
+    [
+     "The absence of",
+     "my situation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 26,
+   "parts": [
+    [
+     "That song brought",
+     "my youth,"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 31,
+   "parts": [
+    [
+     "So it was with",
+     "my search."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 31,
+   "parts": [
+    [
+     "But alas! how",
+     "the interior."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 31,
+   "parts": [
+    [
+     "The few straggling",
+     "the country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 31,
+   "parts": [
+    [
+     "Rivers, such as",
+     "shallow creeks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 31,
+   "parts": [
+    [
+     "Scarcely any of",
+     "left Eastport."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 31,
+   "parts": [
+    [
+     "On the western",
+     "of them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 31,
+   "parts": [
+    [
+     "While at Fayetteville,",
+     "breed there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 31,
+   "parts": [
+    [
+     "The weather was",
+     "that month."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 31,
+   "parts": [
+    [
+     "In all the Southern",
+     "is wonderful."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 31,
+   "parts": [
+    [
+     "Several persons may",
+     "with berries,"
+    ],
+    {
+     "leaf": 32,
+     "p": [
+      "and shoot the",
+      "each other."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 32,
+   "parts": [
+    [
+     "The holly, the",
+     "(Melia azedarach)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 32,
+   "parts": [
+    [
+     "When they feed",
+     "eating them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 32,
+   "parts": [
+    [
+     "Toward the approach",
+     "their stations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 32,
+   "parts": [
+    [
+     "They also now",
+     "the fields."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 32,
+   "parts": [
+    [
+     "The young also",
+     "become musical."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 32,
+   "parts": [
+    [
+     "By the 10th of",
+     "of winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 32,
+   "parts": [
+    [
+     "Then it is that",
+     "his passion."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 32,
+   "parts": [
+    "Every one knows the Robin and his song."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 33,
+   "parts": [
+    [
+     "Another, adds this",
+     "blacksmith’s anvil."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 33,
+   "parts": [
+    [
+     "I discovered one",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 33,
+   "parts": [
+    [
+     "To all such situations",
+     "sucks them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 33,
+   "parts": [
+    [
+     "It is composed",
+     "without spots."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 33,
+   "parts": [
+    "Two broods are usually raised in a season."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 33,
+   "parts": [
+    [
+     "The young are",
+     "and displeasure."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 33,
+   "parts": [
+    [
+     "Should you carry",
+     "of food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 33,
+   "parts": [
+    [
+     "Sometimes along a",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 33,
+   "parts": [
+    [
+     "Many of these",
+     "succeeding spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 33,
+   "parts": [
+    [
+     "During the periods",
+     "considerable height."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice11",
+   "leaf": 33,
+   "parts": [
+    [
+     "From time to",
+     "the flock."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice12",
+   "leaf": 33,
+   "parts": [
+    "Should the weather be calm, their",
+    {
+     "leaf": 34,
+     "p": [
+      "movements are continued",
+      "often heard."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 34,
+   "parts": [
+    [
+     "During heavy falls",
+     "more favourable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 34,
+   "parts": [
+    [
+     "In Massachusetts and",
+     "north winds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 34,
+   "parts": [
+    [
+     "In spring they",
+     "and pugnacious."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice13",
+   "leaf": 34,
+   "parts": [
+    [
+     "The gentle and",
+     "Southern States."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 34,
+   "parts": [
+    [
+     "It feeds on bread",
+     "of fruit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 34,
+   "parts": [
+    [
+     "Being equally fond",
+     "its prison."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 34,
+   "parts": [
+    [
+     "It suffers much",
+     "at once."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice15",
+   "leaf": 34,
+   "parts": [
+    [
+     "So much do certain",
+     "my recollection."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 34,
+   "parts": [
+    [
+     "In countries, like",
+     "of breeding."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 34,
+   "parts": [
+    [
+     "I have repeatedly",
+     "the latter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 34,
+   "parts": [
+    [
+     "Now, is it not",
+     "been less"
+    ],
+    {
+     "leaf": 35,
+     "p": "pressed by time in prosecuting their journey southward?",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 35,
+   "parts": [
+    [
+     "In consequence of",
+     "their nativity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 35,
+   "parts": [
+    [
+     "They may thus",
+     "allow them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 35,
+   "parts": [
+    [
+     "In the course",
+     "one brood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 35,
+   "parts": [
+    [
+     "Of this any one",
+     "their age."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 35,
+   "parts": [
+    [
+     "Thus I am inclined",
+     "vice versa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 35,
+   "parts": [
+    [
+     "This general rule",
+     "the old."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 35,
+   "parts": [
+    [
+     "I have, on many",
+     "the occupants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 35,
+   "parts": [
+    [
+     "In the Swallow",
+     "pectoral muscles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 35,
+   "parts": [
+    [
+     "I think, further,",
+     "else required."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 35,
+   "parts": [
+    [
+     "Another thought has",
+     "higher latitudes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 35,
+   "parts": [
+    [
+     "This difference I",
+     "afforded these"
+    ],
+    {
+     "leaf": 36,
+     "p": [
+      "birds for rearing",
+      "takes place."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 36,
+   "parts": [
+    [
+     "In times long",
+     "to food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 36,
+   "parts": [
+    [
+     "On the other",
+     "civilized men."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 36,
+   "parts": [
+    [
+     "Dr. T. M. Brewer",
+     "Rhode Island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 36,
+   "parts": [
+    [
+     "It appears to",
+     "strictly correct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 36,
+   "parts": [
+    [
+     "They are rather",
+     "their migrations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 36,
+   "parts": [
+    [
+     "In the gardens",
+     "other fruit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest19",
+   "leaf": 36,
+   "parts": [
+    [
+     "The Robin generally",
+     "the others."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 37,
+   "parts": [
+    [
+     "The stomach is",
+     "moderate thickness."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 37,
+   "parts": [
+    [
+     "The intestine is",
+     "4 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 37,
+   "parts": [
+    [
+     "It passes downwards",
+     "the rectum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 37,
+   "parts": [
+    [
+     "The coeca are",
+     "extremity 1 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 37,
+   "parts": [
+    [
+     "The cloaca is",
+     "an inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 37,
+   "parts": [
+    [
+     "The trachea is",
+     "half rings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 37,
+   "parts": [
+    "Biog., vol. il. p- 190; vol. v. p. 442."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habitat4",
+  "food2",
+  "food5",
+  "voice7",
+  "nest1",
+  "nest2",
+  "nest5",
+  "habits4",
+  "habits1",
+  "voice14",
+  "nest8",
+  "look1",
+  "size9"
+ ]
+}

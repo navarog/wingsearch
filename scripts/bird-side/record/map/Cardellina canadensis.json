@@ -1,0 +1,45 @@
+{
+ "bird": "Cardellina canadensis",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Eastern N. Am.",
+   "fact": "map1",
+   "why": "the book has it breeding “northward to the limit of trees”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern N. Am.",
+   "fact": "map1",
+   "why": "the book has it breeding “northward to the limit of trees”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "northern South America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "breeding in the Alleghanies from as far S. at least as the mountains of western N. Carolina",
+   "why": "a range of mountains and a southern limit (“from as far S. … as”); N. Carolina lies inside the United States, already filled as “Breeds”",
+   "fact": "nd1"
+  },
+  {
+   "words": "from the Middle States occasionally, from New England regularly, northward to the limit of trees",
+   "why": "two districts for which the map’s set has no area, and a northern limit",
+   "fact": "nd2"
+  },
+  {
+   "words": "in winter S. to Central and S Am.",
+   "why": "a limit (“S. to”): the book says how far south the bird goes in winter, not that it fills those lands",
+   "fact": "nd3"
+  }
+ ]
+}

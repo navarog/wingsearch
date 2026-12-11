@@ -1,0 +1,460 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chrysococcyx basalis",
+ "common": "Horsfield's Bronze-Cuckoo",
+ "card": {
+  "id": 296,
+  "common": "Horsfield's Bronze-Cuckoo",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 29,
+  "egg_limit": 0.0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "This cuckoo mainly lays eggs in fairywren nests, but it will also parasitize other small birds.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on a bird with a wingspan less than 30cm.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 640,
+   "page": "626",
+   "lines": [
+    [
+     640,
+     9
+    ],
+    [
+     640,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "626",
+     "text_layer": "Sp. 385. LAMPROCOCCYX BASALIS. NARROW-BILLED Bronze Cuckoo.",
+     "text": "Sp. 385. LAMPROCOCCYX BASALIS. Narrow-billed Bronze Cuckoo.",
+     "differences": [
+      {
+       "text_layer": "NARROW-BILLED Bronze Cuckoo.",
+       "scan": "Narrow-billed Bronze Cuckoo."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Lamprococcyx basalis, “Narrow-billed Bronze Cuckoo”: the card's bird under an older scientific name and an older English name",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n639/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 640,
+   "page": "626",
+   "lines": [
+    [
+     640,
+     25
+    ],
+    [
+     640,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "626",
+     "text_layer": "If the residents in the southern portion of Australia will examine the little Bronze Cuckoos which annually visit them in summer, they will find that they are of two distinct species.",
+     "text": "If the residents in the southern portion of Australia will examine the little Bronze Cuckoos which annually visit them in summer, they will find that they are of two distinct species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 641,
+   "page": "627",
+   "lines": [
+    [
+     641,
+     5
+    ],
+    [
+     641,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 641,
+     "page": "627",
+     "text_layer": "I have specimens of this species from South Australia and Moreton Bay, and I believe I may state that it is the Common Bronze Cuckoo of Tasmania, but of this I am not certain; the chances are that both it and the JZ. ducidus is found there.",
+     "text": "I have specimens of this species from South Australia and Moreton Bay, and I believe I may state that it is the Common Bronze Cuckoo of Tasmania, but of this I am not certain; the chances are that both it and the L. lucidus is found there.",
+     "differences": [
+      {
+       "text_layer": "JZ. ducidus",
+       "scan": "L. lucidus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 641,
+   "page": "627",
+   "lines": [
+    [
+     641,
+     18
+    ],
+    [
+     641,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 641,
+     "page": "627",
+     "text_layer": "Having said thus much about these little parasitic Cuckoos, I leave to the rising ornithologists of Australia the task of investigating the subject, and of informing the scientific world whether there be any differences in the eggs of the two birds, and the character of the plumage of their nestlings.",
+     "text": "Having said thus much about these little parasitic Cuckoos, I leave to the rising ornithologists of Australia the task of investigating the subject, and of informing the scientific world whether there be any differences in the eggs of the two birds, and the character of the plumage of their nestlings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 640,
+   "page": "626",
+   "lines": [
+    [
+     640,
+     32
+    ],
+    [
+     641,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "626",
+     "text_layer": "‘The other species is about the same size, but has a narrower bill, a highter-brown head, a paler-coloured back; the outer",
+     "text": "The other species is about the same size, but has a narrower bill, a lighter-brown head, a paler-coloured back; the outer",
+     "differences": [
+      {
+       "text_layer": "‘The other",
+       "scan": "The other"
+      },
+      {
+       "text_layer": "highter-brown",
+       "scan": "lighter-brown"
+      }
+     ]
+    },
+    {
+     "leaf": 641,
+     "page": "627",
+     "text_layer": "feathers of the tail strongly barred, as in the last, and the basal portion of the next three feathers on each side rufouschestnut, which colour must, I presume, show very conspicuously when the bird is flymg, or when sitting on a tree with its tail spread.",
+     "text": "feathers of the tail strongly barred, as in the last, and the basal portion of the next three feathers on each side rufous-chestnut, which colour must, I presume, show very conspicuously when the bird is flying, or when sitting on a tree with its tail spread.",
+     "differences": [
+      {
+       "text_layer": "rufouschestnut",
+       "scan": "rufous-chestnut"
+      },
+      {
+       "text_layer": "flymg",
+       "scan": "flying"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n639/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 641,
+   "page": "627",
+   "lines": [
+    [
+     641,
+     9
+    ],
+    [
+     641,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 641,
+     "page": "627",
+     "text_layer": "After a careful examination I have come to the conclusion that the stoutbilled bird is the C. plagosus of Latham, and that the narrowbilled one is identical with the Javan species to which Horsfield gave the appellation of C. dasalis.",
+     "text": "After a careful examination I have come to the conclusion that the stout-billed bird is the C. plagosus of Latham, and that the narrow-billed one is identical with the Javan species to which Horsfield gave the appellation of C. basalis.",
+     "differences": [
+      {
+       "text_layer": "stoutbilled",
+       "scan": "stout-billed"
+      },
+      {
+       "text_layer": "narrowbilled",
+       "scan": "narrow-billed"
+      },
+      {
+       "text_layer": "C. dasalis",
+       "scan": "C. basalis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 641,
+   "page": "627",
+   "lines": [
+    [
+     641,
+     26
+    ],
+    [
+     642,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 641,
+     "page": "627",
+     "text_layer": "Crown of the head and nape bronzy brown; over the eye a stripe of dull white; feathers of the back, wing-coverts, upper tail-coverts, and two centre tail-feathers dark shining green, edged with grey; wings brown, glossed with green and margined with grey; outer tail-feather on each side alternately and broadly barred with blackish brown and white; the three rest on each side rufous chestnut at the base, passing into green towards the extremity, and ending in blackish brown spotted with white; ear-coverts and sides of the neck brown; under surface buffy white, mottled with",
+     "text": "Crown of the head and nape bronzy brown; over the eye a stripe of dull white; feathers of the back, wing-coverts, upper tail-coverts, and two centre tail-feathers dark shining green, edged with grey; wings brown, glossed with green and margined with grey; outer tail-feather on each side alternately and broadly barred with blackish brown and white; the three rest on each side rufous chestnut at the base, passing into green towards the extremity, and ending in blackish brown spotted with white; ear-coverts and sides of the neck brown; under surface buffy white, mottled with",
+     "differences": []
+    },
+    {
+     "leaf": 642,
+     "page": "628",
+     "text_layer": "bars of pale brown on the throat, and strongly barred on the flanks with bronzy brown; under surface of the shoulder similarly but not so strongly barred.",
+     "text": "bars of pale brown on the throat, and strongly barred on the flanks with bronzy brown; under surface of the shoulder similarly but not so strongly barred.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n640/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n641/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range3",
+     "nest1",
+     "size1",
+     "name5",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 640,
+   "parts": [
+    "Trans., vol. xin. p. 179. malayanus, Raff. in Linn."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 640,
+   "parts": [
+    "Trans., vol. xin. p. 286. chalcites, Blyth, Journ."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 640,
+   "parts": [
+    "Av., tom. 1. p. 106, Chrysococcyx, sp. 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 640,
+   "parts": [
+    [
+     "Chrysococcyx lucidus, Gould,",
+     "figure young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 640,
+   "parts": [
+    [
+     "This bird may",
+     "the outer"
+    ],
+    {
+     "leaf": 641,
+     "p": [
+      "feathers of the",
+      "tail spread."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 641,
+   "parts": [
+    [
+     "Having the type",
+     "these conclusions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range3",
+  "nest1",
+  "size1",
+  "name5",
+  "size2"
+ ]
+}

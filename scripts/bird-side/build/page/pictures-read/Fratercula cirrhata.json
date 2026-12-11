@@ -1,0 +1,25 @@
+{
+ "bird": "Fratercula cirrhata",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf547",
+   "kind": "alt",
+   "text": "An old black-and-white picture of a bird’s head and neck, seen from the side and facing right. The bird is dark, with a pale face, a small eye and a big deep bill, and long pale tufts of feathers sweep back from its head over the neck.",
+   "agrees": true,
+   "remark": "The figure is a grey halftone of the head and neck of a dark bird in profile, bill pointing right, with a sharply bounded white face, a small pale eye and a large deep bill, and two long pale plumes running back from the face: the near one curls down across the neck, the far one lies along the top of the head. Everything the line says can be seen, and it says nothing that is not there. It leaves out that the bill prints dark with curved grooves near its tip, that the white of the face is a clean-edged mask against the dark head, that the background is plain and pale with the body cut off at the left edge, and that small initials stand at the lower left.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "coues1903-2-leaf547",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 1067, in the upper part of the page. The caption names L. A. Fuertes, and the picture is signed “LAF”.",
+   "agrees": true,
+   "remark": "The number printed at the top of the page is 1067, and the figure sits in the upper part of the page, on the right, with the text running down its left side. The caption printed under it reads 'FIG. 721. — Tufted Puffin. (L. A. Fuertes.)', and in the lower left quarter of the figure, on the pale ground under the neck, I read a tall narrow monogram of the letters L, A, F followed by two dots; the other three quarters carry no lettering. The author 'Coues' and the year 1903 cannot be seen on these pictures (the running head gives only 'ALCIDÆ — FRATERCULINÆ: SEA PARROTS.'), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}

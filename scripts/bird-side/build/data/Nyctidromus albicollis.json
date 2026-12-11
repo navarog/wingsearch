@@ -1,0 +1,343 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nyctidromus albicollis",
+ "common": "Common Pauraque",
+ "card": {
+  "id": 621,
+  "common": "Common Pauraque",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 56,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Diverse folklore traditions disagree about whether pauraques bring bad luck, rain, or love.",
+  "power": "All players may attract 1 hummingbird, starting with the player of your choice.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 43,
+   "page": "563",
+   "lines": [
+    [
+     43,
+     47
+    ],
+    [
+     43,
+     48
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "563",
+     "text_layer": "N. albicol'lis iiierrilli. (Lat. albus, wliite; coUum, neck. To Dr. J. C. Merrill, U. 8. A.) Mkruim/s I*AK.\\riiri:.",
+     "text": "N. albicol'lis merrilli. (Lat. albus, white; collum, neck. To Dr. J. C. Merrill, U. S. A.) Merrill’s Parauque.",
+     "differences": [
+      {
+       "text_layer": "iiierrilli",
+       "scan": "merrilli"
+      },
+      {
+       "text_layer": "wliite; coUum",
+       "scan": "white; collum"
+      },
+      {
+       "text_layer": "U. 8. A.",
+       "scan": "U. S. A."
+      },
+      {
+       "text_layer": "Mkruim/s I*AK.\\riiri:.",
+       "scan": "Merrill’s Parauque."
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "N. albicollis merrilli, “Merrill’s Parauque”: the form of the card's species in north-eastern Mexico and Texas",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n42/mode/1up",
+   "note": "the English name stands in small capitals in the print and is set here with small letters",
+   "of": "of the form merrilli",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 44,
+   "page": "564",
+   "lines": [
+    [
+     44,
+     17
+    ],
+    [
+     44,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "564",
+     "text_layer": "Length 13.00; extent 25.00; wing and tail, each, 7.50; tail graduated 1.00; tarsus 1.00; middle toe and claw 1.25.",
+     "text": "Length 13.00; extent 25.00; wing and tail, each, 7.50; tail graduated 1.00; tarsus 1.00; middle toe and claw 1.25.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n43/mode/1up"
+   ],
+   "of": "of the form merrilli",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 44,
+   "page": "564",
+   "lines": [
+    [
+     44,
+     21
+    ],
+    [
+     44,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "564",
+     "text_layer": "N. E. Mexico into Texas, where common in the valley of the Lower Eio Grande.",
+     "text": "N. E. Mexico into Texas, where common in the valley of the Lower Rio Grande.",
+     "differences": [
+      {
+       "text_layer": "Eio Grande",
+       "scan": "Rio Grande"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n43/mode/1up"
+   ],
+   "of": "of the form merrilli",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 44,
+   "page": "564",
+   "lines": [
+    [
+     44,
+     22
+    ],
+    [
+     44,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "564",
+     "text_layer": "Eggs 2, laid on the ground in woods or thickets; 1.25 X 0.92, creamy-bufl\" or salmon-color, splashed and spotted with pinkish, brown, and lilac; the markings generally profuse and evenly distributed, but sometimes mainly confined to the larger end, or quite faint over the whole surface; size also varying about 0.25 in length.",
+     "text": "Eggs 2, laid on the ground in woods or thickets; 1.25 × 0.92, creamy-buff or salmon-color, splashed and spotted with pinkish, brown, and lilac; the markings generally profuse and evenly distributed, but sometimes mainly confined to the larger end, or quite faint over the whole surface; size also varying about 0.25 in length.",
+     "differences": [
+      {
+       "text_layer": "1.25 X 0.92",
+       "scan": "1.25 × 0.92"
+      },
+      {
+       "text_layer": "creamy-bufl\"",
+       "scan": "creamy-buff"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n43/mode/1up"
+   ],
+   "of": "of the form merrilli",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 44,
+   "page": "564",
+   "lines": [
+    [
+     44,
+     26
+    ],
+    [
+     44,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "564",
+     "text_layer": "They are found in Texas from the middle of April through June.",
+     "text": "They are found in Texas from the middle of April through June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n43/mode/1up"
+   ],
+   "of": "of the form merrilli",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "nest1",
+     "range2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 44,
+   "parts": [
+    [
+     "Scapulars and tertiaries",
+     "terminal fields."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 44,
+   "parts": [
+    [
+     "Five outer primaries",
+     "in Chordeiles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 44,
+   "parts": [
+    [
+     "Next two lateral",
+     "and tawny."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 44,
+   "parts": [
+    [
+     "Another Texas specimen",
+     "tail 6.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 44,
+   "parts": [
+    [
+     "(N. albicoUis of",
+     "44; A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "nest1",
+  "range2"
+ ]
+}

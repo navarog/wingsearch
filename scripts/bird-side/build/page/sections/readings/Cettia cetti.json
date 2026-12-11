@@ -1,0 +1,1032 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cettia cetti",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is often hard to see, because it skulks, keeping out of sight. A loud song tells that it is there.",
+   "key_sha256": "3503c749a83e93def1a21fe7d8711f49df47cd0619c6e36a775e441f43b55c06",
+   "note": "The grounds say 'often difficult to […]' and 'signal their presence […]'; the line keeps the 'often'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The loud song comes in bursts and is a distinct one.",
+   "key_sha256": "6c52b0b2c03f07f4db5857a87aac6ab37af512a1767dd4c1ddf81298d28520d4",
+   "note": "The grounds say 'Their song is […]'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its structure is unique, and that allows these birds to keep from mating with birds of other species.",
+   "key_sha256": "c41a041f8306e968347d693076a318951f68b80cce73a54f472131f9684ea81e",
+   "note": "The grounds say the song 'has a unique […]'; 'Its' refers to the song of the line before.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book found that it strongly resembles the true wrens, both in its general outline and in its actions.",
+   "key_sha256": "5e8d7d2a714bebebf650f85a1168aa50eb04bcf4a02b0ecb40aa178b4d20816d",
+   "note": "Gould's 1837 Birds of Europe says 'in its general contour and also in its actions, it strongly resembles ... true Wrens'. 'Found' is a fair plain word, though Gould admits he could not settle where the bird belongs.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 13–14 cm",
+   "key_sha256": "1bd4e26d6c42f2d938e107850ab2b3c7d3efb950a7dcdc8d2a91289371990e78",
+   "note": "The grounds give 'approximately 13–14 cm ... from bill to tail'; 'about' keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "w-male",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 15 g",
+   "key_sha256": "fafea0241495d3e7be15adf70d5af18ad451e6b942377edc68f4aef8e414a64e",
+   "note": "The grounds say 'The male weighs […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "w-female",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 12 g",
+   "key_sha256": "dd021f908475f290ded2ba6dc57664545d713c84dee9b0d48dd551e7ce8d69c3",
+   "note": "The grounds say 'the female 12 g'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is dark reddish-brown or a rich chestnut; breast and throat are a pale grey-brown. A narrow stripe of pale grey arches over each black eye; the eyes stand out.",
+   "key_sha256": "e0b7bc1214fc18b76c049c86f13b065f6281c76f3e15b5fb04bf9e8a8c4b21e6",
+   "note": "The grounds say 'upperparts are a […]' and 'narrow pale grey […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book has it a deep rich brown above and greyish white below, with a faint line of greyish white over each eye.",
+   "key_sha256": "729e1a60f2233a28df1b0aeb41375721a3ebd462962d1a4c0b82b0b4519bd2fd",
+   "note": "Gould 1837 says 'upper surface of a deep rich brown', 'an obscure line of greyish white over each eye' and 'throat and under surface greyish white'; leaving out the brown tinge on the flanks is an allowed omission.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female have similar plumage. He is heavier than she is by 26% to 32%, and his wing is longer than hers by 11.2% to 13%.",
+   "key_sha256": "d8910dadf5101f70cfa78603121716e00fb298a3b4f176c26027b082a8d0307a",
+   "note": "The grounds say 'sexes have similar […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual home is thick, shrubby growth in damp places near rivers, marshes, lakes or ponds: close to them, but not in them.",
+   "key_sha256": "2d76927d32d224214e809578d3a907dd16bc92a9b6851c844d1de35880ab1b28",
+   "note": "The source says \"usually inhabits thick […]\". The line keeps the hedge \"usually\" and the \"close to but […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says that a M. Cantraine found it in the marshes of Ostia, on the borders of the Lake Castiglione, and generally in the neighbourhood of Rome.",
+   "key_sha256": "9f14affab68a0fbff469a672e806653641e7fd10a7cba281d18c8ee91443ca5c",
+   "note": "Gould's The Birds of Europe (1837) says \"M. Cantraine informs us that he has found it in the marshes of Ostia, on the borders of the Lake Castiglione, and in the neighbourhood of Rome generally\". The line matches that, and the source kind and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect-eater. Its prey is arthropods: larvae, for example, and small insects with soft bodies.",
+   "key_sha256": "ac69a32730e2644b7e6a8222f85ebaf604a9aa2a0058eb33329fdc0ca7ff684d",
+   "note": "The source says \"insectivorous, preying on […]\". The line keeps these as examples and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tiny insects are what it prefers, because it can digest those faster.",
+   "key_sha256": "79443cf32dce4d6139c3c7ac7f4d2c09c9a925c80ec8da7de642ae405419d34d",
+   "note": "The source says \"prefer tiny insects […]\". The line says the same, with the same reason.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "26ec50d540e1a478e35e59886d612d8a1c19c29ed21cc408ad97386a3d1a9a49",
+   "note": "The source says \"The clutch consists […]\". The number, span and name all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 16–17 days",
+   "key_sha256": "e26918aaf56134c100f19b40cbe5934b143ba9962e9ba2e56136d35995efed5f",
+   "note": "The source says the eggs \"hatch after 16 […]\". The figure matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: 14–16 days",
+   "key_sha256": "b77245d7c3f80a91a9028c4b7e63a87eb42535e796b2b461ed4fad7d70689c71",
+   "note": "The source says \"They fledge after […]\". The figure matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is an untidy cup of leaves and stems with a lining of hair, feathers and other fine stuff. It sits in thick, dense plants, usually about 30 to 45 cm above the ground.",
+   "key_sha256": "8650836695c3e01bef1ade4826d647b57015dd1bf486131a71aca54a8a3151c0",
+   "note": "The sources say \"untidy cup shaped nest ... leaves and stems ... lined with feathers […]\" and \"thick dense vegetation […]\". The line keeps both hedges, \"usually\" and \"around\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says, after a Professor Savi, that in Tuscany it builds in large thickets near the ground; the nest is of the leaves and stems of dried grasses.",
+   "key_sha256": "9454788d62ff03f25d05ed1dcab22c0612f990dcda3b4665c8f81c1c09efd107",
+   "note": "Gould (1837) says \"Professor Savi states that it is a common species in Tuscany, where it breeds, building in large thickets near the ground: the nest is composed of the leaves and stems of dried grasses\". The line gives this correctly and credits Savi.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are chestnut red. One is laid each day, early in the morning.",
+   "key_sha256": "70c813c18a8813fb6f280fc3d93c41533bca61ea08499bceaa2a9f2c1bba0fa0",
+   "note": "The source says \"laid in the […]\". The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1837 book, again after Savi, calls the eggs reddish brown, without spots.",
+   "key_sha256": "3e582317b0a95aa21efb80e5895d16adcf04915c9a0e7e818fc658f9b39a0ebc",
+   "note": "The 1837 Gould passage reports after Savi, in one sentence joined by a colon, that 'the eggs are of a reddish brown without spots'. The line keeps both the year and the attribution.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female alone builds the nest, and she sits on the eggs. Most of the feeding and brooding of the young is her work too.",
+   "key_sha256": "721bb0f682448353d8e837995a96a59dceea16f85a490467400c5cc9884a507b",
+   "note": "The grounds say the nest 'is built entirely […]', and the young 'are […]'. 'Most of' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer, setting up their territories takes most of the males’ time. While at it, they give little time to caring for eggs or young.",
+   "key_sha256": "2ec89dad66d4168b4c5838baaa1a1f891177acbd8c189ea6e82afaad0e3533f2",
+   "note": "This matches 'During the summer […]' and 'spend little amount […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After that, more than one female is usually drawn into a male’s territory.",
+   "key_sha256": "1233aa1c76e70779f64aa8541f8de4d104909912d88ab52738d4dd56bbdcb99b",
+   "note": "This matches 'Afterwards, the males […]'. The hedge 'usually' is kept, and the passive wording adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An important part falls to their song.",
+   "key_sha256": "a00cfe2a07b943bb8447a34fb3ab14f4fb240ce97b6a7cb432936e3ace386458",
+   "note": "This is a plain rewording of 'Their song plays […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For these warblers in Europe, two broods a year are normal. A bird first breeds at one year old.",
+   "key_sha256": "bcd512e69a290ae169c9a5bcbe1546fc44bc721f91260fc0d01dbecde3872bc7",
+   "note": "This matches 'In Europe Cetti's […]' and 'They first breed […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s11",
+    "wp:Breeding/p2/s12"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "From the 1837 book the map fills Sicily alone. The book’s Tuscany and its places near Rome have no area in the map’s set. Its wide regions, which it is only inclined to give the bird, and England, where it doubts a report, are not drawn for it.",
+   "key_sha256": "83a19c189a67aca7ef3b712b992e1e0c0414e3ef8acfdb2fddf2cd74baa12321",
+   "note": "Sicily being the only area filled from the book, and England and the wide regions not being drawn for it, both agree with the map grounds. But the claim that Tuscany and the places near Rome 'have no area in the map's set' is not carried: the set shown includes 'Italy (main part)', and the rule lets a part of an area fill it.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the south and west of Europe, in northwest Africa and in the east Palearctic, where Afghanistan and the northwest of Pakistan are its far end.",
+   "key_sha256": "b85beabfb9fe72d847af1a15bf94006d2a4a8ea9308673b4e4590dd8086ae571",
+   "note": "This matches 'breeds in southern […].'",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom had its first record in 1961, and the first breeding there came in 1972–73. By 2016 the count of territorial males stood at 3,450, spread through most of Wales and England.",
+   "key_sha256": "99d07636b3dd77687fd9461189a1bea1083b951fdd14bfda0b48993b71d3192e",
+   "note": "The grounds give 'first recorded in […]', and 'by 2016 there […]'. The line matches them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book feared that a report of one killed in England was a mistake. It was inclined to consider the bird strictly a native of the south and east of the European continent and of the north of Africa.",
+   "key_sha256": "ff91efad82249dc0e37ca19b1cd2210c323b952e1d136528e2ac636611493cc2",
+   "note": "Gould (1837) writes of Temminck's report that 'we fear that this eminent naturalist must have been misinformed' and 'We are inclined to consider this bird as strictly a native of the southern and eastern portions… and the northern regions of Africa'. The line keeps the hedge 'inclined'.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs in Europe, by an estimate: about 600,000–1,600,000 pairs",
+   "key_sha256": "0ec84800aa4189da36f91a107d58443b62eeb3947ea32409a775bd5e233cb1d8",
+   "note": "The source says \"estimated to be […]\" in Europe. The line keeps the estimate, the 'about' and the span.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across Europe its numbers have risen greatly since 1990.",
+   "key_sha256": "e6a2e3eb141338c5e59d2950ddeb72926cd8eb88f6a776855983b5de6ac165b5",
+   "note": "The source says \"has greatly increased […]\", which the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Italy’s and Turkey’s populations are known to be holding steady or growing. Greece is the exception: between 1990 and 2000 its population went down slightly.",
+   "key_sha256": "ecf248c04aaf1504e12663b459e9bfbf300f1015ea534aa61c28da493f239468",
+   "note": "The sources say \"known to be […]\" for Italy and Turkey, and \"decreased slightly between […]\" for Greece, the exception. The line keeps both hedges and the dates.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has ten tail feathers, where twelve is usual: that makes it unusual among passerine birds.",
+   "key_sha256": "8f6f52aeb12453ab6c5d0a2c10f038a3c8fb9aba862b1237cba8f827946be191",
+   "note": "The source says \"unusual among passerine […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird looks much like an adult, but its plumage is fresh and its tongue has two spots, dark or dark grey.",
+   "key_sha256": "ce43c6899626054ad4989ed39de9a4eb39dfff55c0eea02c9d092e67da7fd1ae",
+   "note": "The source says \"juveniles look similar […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus it belongs to, Cettia, was set up in 1834 by Charles Lucien Bonaparte, a French ornithologist who was a nephew of Napoleon.",
+   "key_sha256": "2215ea499a2ef07e5c41b1ded6c8679c5b846f2ecf963552d2a22b8220c5b1cc",
+   "note": "The source says \"genus Cettia that […]\", which the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name honours Francesco Cetti, an Italian zoologist of the 18th century.",
+   "key_sha256": "51d0ba620343c1d94c5f717c9e0b68a5074a4fd9ae151f16b1bbe7e442874583",
+   "note": "The source says \"named after the […]\", which the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coenraad Jacob Temminck described it in 1820 and coined the name Sylvia cetti for it.",
+   "key_sha256": "d80f4460fb0f1ce303aed7f265b212f22729f99d6b1523d3fed9a43846f532ca",
+   "note": "The sources say \"described in 1820 by ... Coenraad Jacob Temminck\" and \"Temminck coined the […]\". The line follows both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book heads its account “Cetti Warbler” and writes the scientific name with a question mark: Salicaria? Cetti.",
+   "key_sha256": "192affbb7354b632614331e55b0861c10511eca3f1ccea5394790327c045479f",
+   "note": "The ground is Gould's The Birds of Europe, 1837, so the source is a book of that year. Its heading reads \"CETTI WARBLER. Salicaria? Cetti.\", question mark included.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It could not settle to its satisfaction where the bird truly belongs, and placed it among the Reedlings, Salicariæ, for the time being.",
+   "key_sha256": "1aac66fca5855823c312df16f1f84b57467d948d078ebd08dccb8d612d241dee",
+   "note": "The book says \"have not been able satisfactorily to determine the true situation\" and \"the Reedlings, Salicariæ, among which we have provisionally placed it\". 'For the time being' renders 'provisionally'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "8ea7c64e2b80b96a1d9cce0bb36d53f8fe089466b0ccb63b431d3895f0afff0e",
+   "note": "\"Insects\" and \"larvae\" are both Wikipedia's words (\"small, soft-bodied […]\"), and the beetle is a stand-in. But coming right after \"a beetle stands for insects\", \"Both words\" can be read as calling \"beetle\" a word of Wikipedia's, which it is not.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it has been killed in England”, and the map does not draw it: the book itself doubts this report: it fears that Temminck was misinformed.",
+   "key_sha256": "685f41cc024277b217d5f136f9f788703e1328f25870a1da939470b2fcd0255f",
+   "note": "The book says \"we fear that this eminent naturalist must have been misinformed\" about Temminck's report \"that it has been killed in England\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the southern and eastern portions of the European continent and the northern regions of Africa”, and the map does not draw it: parts of two continents, told by directions, and the book says no more than that it is inclined to consider the bird a native there.",
+   "key_sha256": "09d32fc39242cb8ead2c7a6ea9881d7f087156a7dc542b35e353e5b7517825dc",
+   "note": "\"We are inclined to consider this bird as strictly a native of the southern and eastern portions of the European continent and the northern regions of Africa\": these are directions within two continents, and the line keeps the hedge \"inclined\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the marshes of Ostia, on the borders of the Lake Castiglione, and in the neighbourhood of Rome generally”, and the map does not draw it: marshes, the borders of a lake and the country round a city; no area of the map’s set has these names.",
+   "key_sha256": "b40b8fa6da91d3bdd2c2988df87eb6239fd1c251fffbf1768e3f093c7442eaf9",
+   "note": "\"the marshes of Ostia, on the borders of the Lake Castiglione, and in the neighbourhood of Rome generally\" are marshes, a lake's borders and a city's surroundings. The set shown has no area under these names.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a common species in Tuscany, where it breeds”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "0cd9b79f4824f3939460f2e19ad08c0f68a7eb19a70a377404ffa214c57b1fe3",
+   "note": "Tuscany (\"a common species in Tuscany, where it breeds\") is not among the area names the map shows, which have Italy (main part) and Sicily but no Tuscany.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sicily is filled from a book of 1837, every other land for a sentence of Wikipedia’s. For “southern and western Europe” the map fills Western Europe and thirteen lands of the south. The United Kingdom is filled only in the parts the article names; Scotland and Ireland are filled whole for a first breeding there (2023, 2022). The east Palearctic and northwest Africa have no area in the map’s set, and Afghanistan and Pakistan, the far end of the range, would stand apart from the other fills: these are not drawn.",
+   "key_sha256": "7a8511d79163491448473981e6bc7ef8a17d3e19beaa9fa164492c276c0f3948",
+   "note": "The map listing bears this out: Sicily comes from Gould 1837, and \"Western Europe\" plus thirteen southern lands (Portugal to Albania) are filled under Breeds. Scotland (2023) and Ireland (2022) are filled for a first breeding, and England and Wales for \"most of England […]\". That the east Palearctic and northwest Africa have no area in the set is the page's own account of its set, which is not given here.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sicily” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is abundant in Sicily”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bea00bed08264b21deaa79d11999e762e8a9e40f73b46e1089928aab46046fb9",
+   "note": "\"It is abundant in Sicily\": the book names the area and says the bird is found there, which carries Lives.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Italy”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cab947f39a599fbe4388daf573c4ad0c1c21c9c20c920fcb23935de98ac08a23",
+   "note": "\"The populations in […]\" says the bird has populations in Italy, without a hedge on its presence, which carries Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6562232d291540be82d844f533b44e24c6507adaffd2494c6ea80ef31f134889",
+   "note": "The same sentence, \"The populations in […]\", says the bird has populations in Turkey, which carries Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” is filled and listed under “Lives”, for these words of Wikipedia’s: “Greece”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e2b7b8180a2dedd660adf0ddea7fca38a24ee339b15a97e8df973bba63b1530f",
+   "note": "\"in Greece, where […]\" still states that a population lives in Greece, which carries Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “England” and “Wales” are filled and listed under “Lives”, for these words of Wikipedia’s: “England and Wales”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8c98e2d7f7db5cdf1613a10dcfc2299850c66adfe9d2c43c7b41fec2565b1a82",
+   "note": "\"distributed throughout most […]\" says the birds live in both lands. \"Most\" names a part, which the stated clause lets fill each land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Scotland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "616e74453e4f81a3ca39c571cbb96b1bfab4316f66b33c9924d7596adddf1594",
+   "note": "\"with the first […]\" says the bird has bred in Scotland, with no hedge, which carries \"Breeds\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9b125a90853ef0a31e4e59cfdbb1da2ef7ef93935e4f9e72d44d8c9e7781c1fe",
+   "note": "\"with the first […]\" in Ireland says the bird has bred there, which carries \"Breeds\". It is not clear whether the map's \"Ireland\" is the island or the state; the sentence names only \"Ireland\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Western Europe”, “Portugal (main part)”, “Spain (main part)”, “Andorra”, “Malta”, “San Marino”, “Vatican City”, “Slovenia”, “Croatia”, “Bosnia and Herzegovina (main part)”, “Serbia (main part)”, “Montenegro”, “North Macedonia” and “Albania” are filled and listed under “Breeds”, for these words of Wikipedia’s: “southern and western Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "006e6b6fc7e6c9944039b934afc3e5514ec3b321f4141a15db48cc6b5d78c86d",
+   "note": "\"breeds in southern […]\" is a broad range phrase. It does not name these countries or the area \"Western Europe\", so it is unclear that it carries a fill of each, Malta and the Vatican among them.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "14161c652feb984d1323a2bdb17ff870006e9e3f25b97893c97d1d5f2cec6497",
+   "note": "\"evaluated as secure\" names no Red List category and no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Loud, and hard to see",
+   "key_sha256": "ead932b002a7659a40983aa87ac420579e1428efef98360af6cf2181fd3ba917",
+   "note": "The grounds say \"often difficult to see\". The title \"hard to see\" drops \"often\", while \"Loud\" is carried by \"loud song\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "ca7bac1c0b4f5422efa9842710dab909785d826dc3ad621f988f040238f696fa",
+   "note": "Wikidata's \"wingspan: 17 centimetre\" is what \"Wings spread\" names.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "c362351a0632f4035837d7f1bb0f9debcd667460014ae6fd932de33f6c73cbb9",
+   "note": "The figure is Wikidata's: \"Wikidata's item of the bird (Q650114) says: wingspan: 17 centimetre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4579224c31c3c10a39fa10cd0ffa5bf4c2c9d695478f1fb4e6756fce865595b8",
+   "note": "Everything under the title is length, wingspan, weight, plumage or the sexes' differences, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "\"The game card: nest: bowl\" is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "young1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The female alone builds the nest and sits on the eggs, and she does most of the feeding and brooding of the young.",
+   "key_sha256": "e8b73446a00ffe41a31d5a4664e47a97ed8ebc2df5aa43fd922f14503e903894",
+   "note": "\"It is built […]\" carries 'alone' for the nest, and \"mainly fed and […]\" carries 'most'. But \"The eggs are […]\" does not say she alone sits on them, so the line's 'alone' reaches further than the grounds.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "From the 1837 book the map fills Sicily alone. Tuscany and the book’s places near Rome are not drawn: no area of the map’s set has those names. Nor are its wide regions, which it is only inclined to give the bird, nor England, where it doubts a report.",
+   "key_sha256": "19094a6360438b8585dbf0ca968792aeca26157f3a46800ab472cffc6a3e5850",
+   "note": "The book's words fill only Sicily (\"It is abundant in Sicily\"). Tuscany, Ostia and Rome appear under 'not drawn'. The wide regions come under \"We are inclined to consider\", and England under \"must have been misinformed\".",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1837 book feared that a report of one killed in England was a mistake. It was inclined to consider the bird strictly a native of southern and eastern Europe and of northern Africa.",
+   "key_sha256": "eb3b0d43b89c9ad2bc8f1ed894ca9867a78738d94f746b37ce4c0080c98bc6ff",
+   "note": "Matches \"we fear that this eminent naturalist must have been misinformed\" and \"inclined to consider this bird as strictly a native of the southern and eastern portions of the European continent and the northern regions of Africa\". The source is an 1837 book, as the line says.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its genus, Cettia, was set up in 1834 by Charles Lucien Bonaparte, a French ornithologist and a nephew of Napoleon.",
+   "key_sha256": "8d81c942fc50c09d0b2f1c1cb04bc8ce8cfd3c9cd2cca334a28bb2bd5cb83b5c",
+   "note": "Matches \"erected in 1834 […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “larvae” are Wikipedia’s words.",
+   "key_sha256": "f7812a04215264097ec076d1ec6bf73fd67419989f19b4305ca136311b1b5a78",
+   "note": "The beetle picture is judged a 'stand-in' for \"insects\". Both \"insects\" and \"larvae\" are in the sentence \"small, soft-bodied […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sicily is filled from a book of 1837, every other land for a sentence of Wikipedia’s. The article’s “southern and western Europe” is not drawn as a whole. Of the United Kingdom only the parts the article names are filled; Scotland and Ireland are filled whole for a first breeding there (2023, 2022). Not drawn: the east Palearctic and northwest Africa, which have no area in the map’s set, and Afghanistan and Pakistan, a far end of the range that would stand apart from the other fills.",
+   "key_sha256": "9718a5b2c8f94d2695cba7443b8b75ef30bb0cd1df3796e0252a978f3e949e93",
+   "note": "Sicily comes from Gould 1837 and the other fills from Wikipedia sentences. Scotland's fill rests on \"first breeding in […]\" and Ireland's on \"first breeding in 2022\". The broad regions and Afghanistan/Pakistan are listed as not drawn, which agrees with the map's description.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Loud, and often hard to see",
+   "key_sha256": "ff4e5ca41044a4ffc71f3249239a1ff1ae26043423d97a6d797c287b3cc4c2aa",
+   "note": "Rests on \"often difficult to […]\" and \"signal their presence […]\"; the 'often' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "Sicily is filled from a book of 1837, every other land for a sentence of Wikipedia’s. Europe is not filled as a whole, nor are the article’s words “southern and western Europe” drawn. The United Kingdom is filled in its named parts only; Scotland and Ireland are filled whole for a first breeding there (2023, 2022). Not drawn: the east Palearctic and northwest Africa, with no area in the map’s set, and Afghanistan and Pakistan, the range’s far end, which would stand apart from the other fills.",
+   "key_sha256": "6a64e2f9f0022ac8a14330f54c6b2c47b0d86c4992c5c07f8c9a0834a63afa3b",
+   "note": "The map's own words bear out what is filled: Sicily from Gould 1837; Italy, Turkey, Greece, England and Wales as Lives; Scotland (2023) and Ireland (2022) as Breeds for a first breeding. But the grounds do not give the map's set of names, so \"with no area in the map's set\" cannot be checked, and the reason that Afghanistan and Pakistan \"would stand apart from the other fills\" is stated nowhere in the grounds.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Sicily is filled from a book of 1837, every other land for a sentence of Wikipedia’s. Europe is not filled as a whole, nor are the article’s words “southern and western Europe” drawn. The United Kingdom is filled in its named parts only; Scotland and Ireland are filled whole for a first breeding there (2023, 2022). Also not drawn: the east Palearctic and northwest Africa, and Afghanistan and Pakistan, which the first line below names only as the range’s far end.",
+   "key_sha256": "267491f7dd74e32c236e21587117732c9b88535e89f9fc5422d8322b3ae439e2",
+   "note": "The map fills Sicily from Gould's 1837 book (\"It is abundant in Sicily\"). It fills Italy, Turkey, Greece, England and Wales, and fills Scotland and Ireland under Breeds, each from Wikipedia sentences (\"first breeding in […]\", \"first breeding in 2022\"). The map's list has no Europe, northwest Africa, east Palearctic, Afghanistan or Pakistan, which matches the note's \"not drawn\" claims and the first line's \"far end\" wording.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “larvae” are Wikipedia’s words.",
+   "key_sha256": "633beea6291be027ced8e7c9abb2e5c6eb8a826cd526506015dd938cc4ed950c",
+   "note": "The sentence says the bird preys on \"small, soft-bodied […]\", so both words are Wikipedia's. The insects picture is a beetle, rated a stand-in, and the note calls it one.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "It lives in Europe. Italy, Turkey and Greece each have a population of it.",
+   "key_sha256": "5be97749b598a76a325e498b58ae0db1b734ff4355177ef8280083f1ba06f10a",
+   "note": "The grounds say \"The current population […]…\". They also speak of \"The populations in […]\" and of Greece, \"where the […]\", so each of the three has a population.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cettia cetti",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Sicily is filled from a book of 1837, every other land for a sentence of Wikipedia’s. Europe, which the first line below names, is not filled as a whole: only the lands that the legend lists are. The United Kingdom is filled in its named parts only; Scotland and Ireland are filled whole for a first breeding there (2023, 2022).",
+   "key_sha256": "4275848ed53f1f8c0e8387356f6647a04a33696fdc00082187aac64d85611b8e",
+   "note": "The map fills Sicily from Gould's 1837 Birds of Europe (\"It is abundant in Sicily\") and its other lands from Wikipedia sentences. It fills only the listed lands, not Europe whole: England and Wales as Lives, and Scotland and Ireland as Breeds, for \"first breeding in […]\" and \"first breeding in 2022\".",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  }
+ ]
+}

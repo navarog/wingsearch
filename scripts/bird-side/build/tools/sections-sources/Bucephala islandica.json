@@ -1,0 +1,26 @@
+{
+ "bird": "Bucephala islandica",
+ "files": {
+  "sections/wikipedia/Barrow%27s_goldeneye.html": {
+   "url": "https://en.wikipedia.org/wiki/Barrow%27s_goldeneye",
+   "fetched": "2026-12-07T12:53:39Z",
+   "bytes": 189465,
+   "sha256": "a3c7add2b76a36b68efc4cb8dd8cbb3da6648e1d2c727ce67b0f9e0f64913a8b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q369767.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q369767.json",
+   "fetched": "2026-12-05T02:36:49Z",
+   "bytes": 165319,
+   "sha256": "a94cc1ff745739c7302de1679d8264113a562dbf8016232fa9e1eabd3f4684e8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q369767.html": {
+   "url": "https://www.wikidata.org/wiki/Q369767",
+   "fetched": "2026-12-07T12:54:16Z",
+   "bytes": 601313,
+   "sha256": "0caaba48c427ee164e3e77c4f7236bb4da89f351174353b679d4ec9ef4312366",
+   "licence": "CC0 1.0"
+  }
+ }
+}

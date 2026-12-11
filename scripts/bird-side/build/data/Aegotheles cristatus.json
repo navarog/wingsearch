@@ -1,0 +1,787 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aegotheles cristatus",
+ "common": "Australian Owlet-Nightjar",
+ "card": {
+  "id": 268,
+  "common": "Australian Owlet-Nightjar",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 28,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This small nocturnal bird is also known as the moth owl, but it is not an owl.",
+  "power": "When another player takes the “gain food” action, gain 1 [invertebrate] from the birdfeeder, if there is one, at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 93,
+   "page": "79",
+   "lines": [
+    [
+     93,
+     4
+    ],
+    [
+     93,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 93,
+     "page": "79",
+     "text_layer": "38. AGOTHELES NOVA-HOLLANDIA, Vig. and Horsf. ' Owxer NIGHTJAR.",
+     "text": "38. ÆGOTHELES NOVÆ-HOLLANDIÆ, Vig. and Horsf. OWLET NIGHTJAR.",
+     "differences": [
+      {
+       "text_layer": "AGOTHELES NOVA-HOLLANDIA, Vig. and Horsf. ' Owxer NIGHTJAR.",
+       "scan": "ÆGOTHELES NOVÆ-HOLLANDIÆ, Vig. and Horsf. OWLET NIGHTJAR."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Ægotheles Novæ-Hollandiæ, Vig. and Horsf.”, “Owlet Nightjar”: the card’s bird, the Australian Owlet-nightjar, under an older scientific name; the synonyms under the heading give “cristatus”",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n92/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 93,
+   "page": "79",
+   "lines": [
+    [
+     93,
+     22
+    ],
+    [
+     93,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 93,
+     "page": "79",
+     "text_layer": "This very interesting little Nightjar possesses a great range of habitat, being found in every part of Tasmania, and throughout the southern portion of Australia, from Swan River on the western coast to Queensland on the eastern; time, and the continued exploration of that vast country, can alone determine how far it may be found to the northward: it is a stationary species, inhabiting alike the densest brushes near the coast, and the more thinly-wooded districts of the interior.",
+     "text": "This very interesting little Nightjar possesses a great range of habitat, being found in every part of Tasmania, and throughout the southern portion of Australia, from Swan River on the western coast to Queensland on the eastern; time, and the continued exploration of that vast country, can alone determine how far it may be found to the northward: it is a stationary species, inhabiting alike the densest brushes near the coast, and the more thinly-wooded districts of the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n92/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 93,
+   "page": "79",
+   "lines": [
+    [
+     93,
+     30
+    ],
+    [
+     93,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 93,
+     "page": "79",
+     "text_layer": "While rambling in the Australian forests I had the good fortune to meet with more than an ordinary number of specimens of this curious bird.",
+     "text": "While rambling in the Australian forests I had the good fortune to meet with more than an ordinary number of specimens of this curious bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n92/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 93,
+   "page": "79",
+   "lines": [
+    [
+     93,
+     32
+    ],
+    [
+     94,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 93,
+     "page": "79",
+     "text_layer": "I also procured its eggs, and considerable information respecting its habits and actions, which differ most remarkably from those of the other members of",
+     "text": "I also procured its eggs, and considerable information respecting its habits and actions, which differ most remarkably from those of the other members of",
+     "differences": []
+    },
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "the family, and, on the other hand, assimilate so closely to those of the smaller Owls, that the English name of Owlet Nightjar has been assigned to it.",
+     "text": "the family, and, on the other hand, assimilate so closely to those of the smaller Owls, that the English name of Owlet Nightjar has been assigned to it.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n92/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n92/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     4
+    ],
+    [
+     94,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "During the day the bird resorts to the hollow branches or spouts as they are called, and the boles of the gum-trees, sallying forth as night approaches in quest of insects, particularly small Coleoptera.",
+     "text": "During the day the bird resorts to the hollow branches or spouts as they are called, and the boles of the gum-trees, sallying forth as night approaches in quest of insects, particularly small Coleoptera.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     7
+    ],
+    [
+     94,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "Its flight is straight, and not characterized by the sudden turns and descents of the Caprimulgyi.",
+     "text": "Its flight is straight, and not characterized by the sudden turns and descents of the Caprimulgi.",
+     "differences": [
+      {
+       "text_layer": "Caprimulgyi.",
+       "scan": "Caprimulgi."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     8
+    ],
+    [
+     94,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "On driving it from its haunts I have sometimes observed it to fly direct to a similar hole in another tree, but more frequently to alight on a neighbouring branch, perching across and never parallel to it.",
+     "text": "On driving it from its haunts I have sometimes observed it to fly direct to a similar hole in another tree, but more frequently to alight on a neighbouring branch, perching across and never parallel to it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     12
+    ],
+    [
+     94,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "When assailed in its retreat it emits a loud hissing noise, and has the same stooping motion of the head observable in the Owls; it also resembles that tribe of birds im its erect carriage, the manner in which it sets out the feathers round the ears and neck, and in the power it possesses of turning the head in every direction, even over the back, a habit it is constantly practising.",
+     "text": "When assailed in its retreat it emits a loud hissing noise, and has the same stooping motion of the head observable in the Owls; it also resembles that tribe of birds in its erect carriage, the manner in which it sets out the feathers round the ears and neck, and in the power it possesses of turning the head in every direction, even over the back, a habit it is constantly practising.",
+     "differences": [
+      {
+       "text_layer": "im its erect",
+       "scan": "in its erect"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     18
+    ],
+    [
+     94,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "A pair I had for some time in captivity frequently leapt towards the top of the cage, and had a singular mode of running or shuffling backwards to one corner of it.",
+     "text": "A pair I had for some time in captivity frequently leapt towards the top of the cage, and had a singular mode of running or shuffling backwards to one corner of it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     22
+    ],
+    [
+     94,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "While traversing the woods, the usual mode of ascertaining its presence is by tapping with a stone or a tomahawk at the base of the hollow trees, when the little inmate will almost invariably ascend to the outlet and peep over to ascertain the cause of disturbance.",
+     "text": "While traversing the woods, the usual mode of ascertaining its presence is by tapping with a stone or a tomahawk at the base of the hollow trees, when the little inmate will almost invariably ascend to the outlet and peep over to ascertain the cause of disturbance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     26
+    ],
+    [
+     94,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "If the tree be lofty or its hole inaccessible, it will frequently retire again to its hiding-place, and there remain until the annoyance be repeated, when it flies off to a place of greater security.",
+     "text": "If the tree be lofty or its hole inaccessible, it will frequently retire again to its hiding-place, and there remain until the annoyance be repeated, when it flies off to a place of greater security.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     29
+    ],
+    [
+     94,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "In these holes, without forming any nest, it deposits its eggs, which are four or five in number, perfectly white, nearly round, and about one inch and a line in length and eleven lines in breadth.",
+     "text": "In these holes, without forming any nest, it deposits its eggs, which are four or five in number, perfectly white, nearly round, and about one inch and a line in length and eleven lines in breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     32
+    ],
+    [
+     94,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "At least two broods are reared by each pair of birds during the year.",
+     "text": "At least two broods are reared by each pair of birds during the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 94,
+   "page": "80",
+   "lines": [
+    [
+     94,
+     34
+    ],
+    [
+     94,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "80",
+     "text_layer": "I have known the young to be taken in Tasmania in October, and in New South Wales I have procured eggs in January.",
+     "text": "I have known the young to be taken in Tasmania in October, and in New South Wales I have procured eggs in January.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 95,
+   "page": "81",
+   "lines": [
+    [
+     95,
+     1
+    ],
+    [
+     95,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 95,
+     "page": "81",
+     "text_layer": "Specimens from Tasmania, Swan River, South Australia, and New South Wales present considerable difference in the colour and markings of the plumage, but none, so far as I have yet seen, of sufficient importance to justify their separation into distinct species: in some the nuchal band and the circular mark on the head are very conspicuous, while in others scarcely a trace of these markings is observable; these variations do not appear to occur in certain localities only, but are generally found in all.",
+     "text": "Specimens from Tasmania, Swan River, South Australia, and New South Wales present considerable difference in the colour and markings of the plumage, but none, so far as I have yet seen, of sufficient importance to justify their separation into distinct species: in some the nuchal band and the circular mark on the head are very conspicuous, while in others scarcely a trace of these markings is observable; these variations do not appear to occur in certain localities only, but are generally found in all.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n94/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n94/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 95,
+   "page": "81",
+   "lines": [
+    [
+     95,
+     10
+    ],
+    [
+     95,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 95,
+     "page": "81",
+     "text_layer": "Little or no difference is apparent in the size or plumage of the sexes. In all the irides are blackish brown.",
+     "text": "Little or no difference is apparent in the size or plumage of the sexes. In all the irides are blackish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n94/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n94/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "nest1",
+     "food1",
+     "habits1",
+     "nest2",
+     "habits2",
+     "voice1",
+     "habitat3",
+     "nest3",
+     "size1",
+     "nest4",
+     "nest5",
+     "habitat4",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 93,
+   "parts": [
+    [
+     "Orn., vol. 11.",
+     "in p. 241."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 93,
+   "parts": [
+    "Supp., vol. i. p. 262, pl. 136."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 93,
+   "parts": [
+    [
+     "Class. of Birds,",
+     "Birds, p. 7."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 93,
+   "parts": [
+    "Teringing, Aborigines of the coast of New South Wales."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 93,
+   "parts": [
+    [
+     "Hgotheles Nove-Hollandiz, Gould,",
+     "ii. pL t."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "nest1",
+  "food1",
+  "habits1",
+  "nest2",
+  "habits2",
+  "voice1",
+  "habitat3",
+  "nest3",
+  "size1",
+  "nest4",
+  "nest5",
+  "habitat4",
+  "look1"
+ ]
+}

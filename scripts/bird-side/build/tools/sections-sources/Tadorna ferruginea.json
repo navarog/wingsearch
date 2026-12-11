@@ -1,0 +1,26 @@
+{
+ "bird": "Tadorna ferruginea",
+ "files": {
+  "sections/wikipedia/Ruddy_shelduck.html": {
+   "url": "https://en.wikipedia.org/wiki/Ruddy_shelduck",
+   "fetched": "2026-12-07T16:36:26Z",
+   "bytes": 246233,
+   "sha256": "7d2fd02b75da6fd6aa4fa119c6f5a2ecbdf786634bdd6a56235c8e1bd63f8370",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q170723.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q170723.json",
+   "fetched": "2026-12-05T05:27:34Z",
+   "bytes": 205630,
+   "sha256": "67a44f83334ed64c8ab6d23b3c6d62a59052ff4246005dc33ebcd1f46beeb614",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q170723.html": {
+   "url": "https://www.wikidata.org/wiki/Q170723",
+   "fetched": "2026-12-07T16:36:31Z",
+   "bytes": 720935,
+   "sha256": "89a1ffac7f16737acd6367cf8b43899473963e14658f22244356edab92c76d01",
+   "licence": "CC0 1.0"
+  }
+ }
+}

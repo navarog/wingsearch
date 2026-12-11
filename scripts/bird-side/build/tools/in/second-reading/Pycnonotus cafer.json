@@ -1,0 +1,71 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals, Æ as a ligature, full stop after HÆMORRHOUS and inside the closing bracket. A small speck stands above the second O of PYCNONOTUS; it looks like dirt on the page, not an accent.",
+   "words": "PYCNONOTUS HÆMORRHOUS. (THE MADRAS BULBUL.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print has 'Male.' before 'Length', outside the words given. All decimal points are raised points, as in the words.",
+   "words": "Length 7·6 to 8·0 inches; wing 3·75; tail 3·2; tarsus 0·85; mid toe and claw 0·85; hind toe and claw 0·6; bill to gape 0·78."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "Distribution.—This very common bird is found abundantly throughout the whole of the island to a general altitude of about 3500 feet, and in Uva ranges to about 5900 feet, its highest point being the neighbourhood of Hakgala, to which it extends from the Fort-MacDonald patnas, a portion of the Kandyan Province where many low-country birds are located."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It is most numerous in open and cultivated districts, particularly in the west and south of the island and in the maritime portions of the eastern and northern divisions."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'apparently' is divided at a line end (appa-rently).",
+   "words": "Of this Bulbul Jerdon says that it is one of the most common and generally-spread birds in the south of India, extending throughout the southern part of the peninsula to the Nerbudda river, and beyond it apparently to the north-west."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "A small raised dot stands directly after 'which' (before 'province'); it looks like a stray speck or a spot of ink, not a mark of punctuation, but it is there in the print.",
+   "words": "To the north-west it extends as far as Sindh, to the avifauna of which province Mr. Blanford has recently added it, stating that it is found in the deserts of Umarkot."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "Habits.—The Madras Bulbul affects gardens, compounds, cinnamon-plantations, the vicinity of roads, low jungle, open scrubby land, and the edges of forest."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "It is a fearless and very sprightly bird, most active and animated in its manners, erecting its conspicuous crest to full height as it sits on the top of a bush chirping to its companions."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "As a matter of fact, however, its notes have but little music in them; but it is constantly uttering its quick chirruping warble, which, in the breeding-season, is to a certain extent more melodious than at other times."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'Lantana' is in italics in the print (type style only).",
+   "words": "Its food consists of insects, as well as fruit and seeds of all kinds, the berry of the Lantana-plant being a favourite diet, a fact which conduces to the propagation and spreading of this horticultural pest."
+  },
+  "habitat8-1": {
+   "same": true,
+   "words": "In the evening little parties of this Bulbul assemble, and after a great deal of excitement and chattering they choose a roosting-place in some thick bush or umbrageous shrub."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Nidification.—In the western and southern portions of the island this bird breeds, as a rule, between January and May, and on the eastern side during the north-east rains at the end of the year."
+  },
+  "size7-1": {
+   "same": true,
+   "words": "Its nest is a loosely-made cup-shaped structure of fine twigs, grass, and bents, with a scanty lining of grass or vegetable fibre, fixed in the fork of a branch in low bushes a few feet from the ground."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The eggs are three or four in number, and vary somewhat in shape, the usual form being a pointed oval."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "Raised decimal points in the print, as in the words.",
+   "words": "They measure from 0·84 to 0·87 inch in length by 0·64 to 0·66 in breadth."
+  }
+ }
+}
