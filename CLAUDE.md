@@ -752,6 +752,16 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+`test/note-sheet.test.mjs` holds the notes sheet (`scripts/transform/wingspan-note-list.xlsx`, sheet `Birds`) and the card data to each other,
+because the notebook takes a bird's native name and appendix entry from that sheet by position (see "Data pipeline"):
+every row that has a name,
+a native name or a note carries the name of the bird with its id,
+every bird's `Note` and `Native name` in `master.json` are what its row holds,
+and it plants faults in copies of the sheet (two rows swapped,
+five rows turned by one,
+a note moved under names that stay,
+a name written with a letter that only looks the same,
+a row no bird has) and fails on one that is not found.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
@@ -9739,6 +9749,18 @@ when `additionalRulings` became row references).
 If you change it, re-verify that way before committing regenerated data: `git show HEAD:src/assets/data/<f>.json` into a temp dir, run the notebook, `cmp` each file.
 Beware chained assignment — pandas 3 copy-on-write makes `df['col'].loc[mask] = x` a silent no-op, which previously would have blanked `Nest type` on the 8 brood parasites.
 Use `df.loc[mask, 'col'] = x`.
+
+**The notes sheet is taken by position.**
+The notebook gives the bird with id N the `Native name` and the `Note` of row N of `wingspan-note-list.xlsx`,
+sheet `Birds`,
+and nothing sorts that sheet:
+its rows have to stand in the order of the sorted birds (by set, then by name),
+each named as the card list names it,
+and a bird that is added to the card list needs its row put in at its place.
+A row that does not stand at its bird gives its note to another bird with nothing looking wrong anywhere:
+five rows stood in an older order until December 2026,
+and Kea's appendix entry was shown on Kelp Gull's page.
+The notebook stops at such a row before it takes the two columns, and `test/note-sheet.test.mjs` holds the committed sheet and `master.json` to each other.
 
 Note `scripts/transform/wingspan-bonuscard-list.xlsx` is *not* read by the notebook — bonus card data comes from `wingspan-note-list.xlsx`.
 Only `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `extra-assets.json`, and `parameters.json` are consumed by the app; `goals.json` is generated but currently unused at runtime.
