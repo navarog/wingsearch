@@ -598,6 +598,21 @@ async function noteClosesUnderTheBar(page: Page, isMobile: boolean, ruling: Loca
   await crossLeavesTheCard(page, isMobile)
 }
 
+/**
+ * A card of the list asks for its bird's picture when it comes near the window, in the pass after the scroll that
+ * brought it there. This waits until every card of the list that stands within a window's height of the window
+ * is painted, and then for the frame in which the browser asks for what the pass painted.
+ */
+async function nearCardsHaveAsked(page: Page) {
+  await expect.poll(() => page.evaluate(() => [...document.querySelectorAll('.card-grid .card-tile')].filter(tile => {
+    const { top, bottom } = tile.getBoundingClientRect()
+    const art = tile.querySelector<HTMLElement>('app-bird-card .content-wrapper, app-hummingbird-card .content-wrapper')
+    // Within 40px of that line a card is asked nothing of, as in the tests of the wait itself.
+    return art && !/\/\d+\.webp/.test(art.style.backgroundImage) && top < 2 * innerHeight - 40 && bottom > -innerHeight + 40
+  }).length), 'cards of the list near the window that have not asked for their picture').toBe(0)
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+}
+
 test.describe('"English original"', () => {
   test.beforeEach(async ({ context, baseURL }) => {
     await madeUpSite(context)
@@ -621,6 +636,10 @@ test.describe('"English original"', () => {
       await expect(first.english).toBeHidden()
       const before = { text: await first.text.boundingBox(), button: await first.button.boundingBox() }
       expect(before.button.y).toBeGreaterThanOrEqual(before.text.y + before.text.height - 1)
+      // The scroll to the button can bring cards of the list near the window, and such a card asks for its bird's
+      // picture in the page's next pass. The network has rested once by now, so the wait for that is over at once:
+      // those pictures are asked for before the requests are counted.
+      await nearCardsHaveAsked(page)
       await page.waitForLoadState('networkidle')
       const asked = guard.requests.length
 
