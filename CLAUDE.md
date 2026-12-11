@@ -2211,6 +2211,11 @@ each named,
 each a button and no link,
 each fetching one file at a press,
 which is the build's workbook byte for byte under a name that says where it is from;
+a press on the note's line closing a box that is open;
+the button inside the note's line in a bonus card's dialog,
+with nothing else of the dialog in that line,
+at the project's size and in a window 850px wide,
+where its words take two lines and the dialog's column is full;
 the keyboard in the note and in the picker;
 no button and no request on an English page;
 the line that says a file could not be fetched,
@@ -4790,10 +4795,15 @@ No language file of the site has such a text today, so no card of today's eleven
 - **The mark's line begins with the button to the language's workbook** (see "The translation memory, and the files built from it").
   The mark ends the line as it always did.
   The button is written after the note's box and drawn at the line's start, so Tab goes from the mark through the open box to the button.
-  It is no part of the note: a press on it opens no box and closes none, and the keyboard on it shows none (`apart` of `NoteBox`, a control inside the note's element that is not the note's).
+  It is no part of the note: a press on it opens no box, and the keyboard on it shows none (`apart` of `NoteBox`, a control inside the note's element that is not the note's).
+  A press on it is a press elsewhere on the page: it closes a box that is open, and the file is saved all the same.
+  The keyboard that goes on to it from the box has left the note, and a box that the keyboard showed closes.
   It is not in the box: the box is about the card's texts, and `e2e/translation-note.spec.ts` holds it to a button for each row and one more.
   On a bird's page the button is one line from 320px of window.
-  In a bonus card's dialog on a phone it takes two lines, and the note's line is 39px tall there where it was 28px.
+  In a bonus card's dialog it takes two lines wherever the dialog's card is narrow, and the note's line is 39px tall there where it was 28px.
+  That is a window up to 390px wide and one of 600 to 900px; at 414 to 599px and from 999px it is one line (measured at fourteen widths from 320 to 1280px).
+  From 850px the line is an item of a column that is full there, and such an item is squeezed down to a least height that it names for itself.
+  So the line does not shrink (`flex-shrink: 0`): squeezed to its mark's 28px, it let the button's two lines reach 5px out of it above and below at 850 and 900px.
   The page's parts each name the site's face themselves, so the note's stylesheet has one variable for the face of its box and of this line.
 - **The footer has a sentence,
   in a language that has a machine's text and in no other** (`app-translation-footer`, `hasMachineText` in `machine-texts.ts`):

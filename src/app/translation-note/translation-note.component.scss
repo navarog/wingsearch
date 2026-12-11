@@ -18,6 +18,10 @@ $face: Jost, sans-serif;
     box-sizing: border-box;
     max-width: $measure;
     min-height: 28px;
+    // The line is as tall as what stands on it. In a bonus card's dialog it is an item of a column
+    // that can be full, and with a least height of its own such an item is squeezed down to it:
+    // the button to the language's texts, where it takes two lines, then reached out of the line.
+    flex-shrink: 0;
     margin-top: 10px;
     // The texts beside it are set light and wide; the note's own type is set below.
     line-height: 1;

@@ -2965,7 +2965,12 @@ no element of the page with the file's address,
 no request for a workbook before the press and one for each press,
 and the file the browser is handed to save,
 which has to be the build's workbook byte for byte under the name `wingsearch-<code>.xlsx`.
-On the note's line a press opens no box, and with the box open a press leaves it open.
+On the note's line a press opens no box, and with the box open a press saves the file and closes the box, as a press anywhere else on the page does.
+In a bonus card's dialog the button is held inside the note's line,
+with the card above the line and the rulings under it:
+at the project's size,
+and in a window 850px wide,
+where the button's words take two lines and the dialog's column is full (the test says of a bonus card's name that a machine wrote it).
 With the keyboard,
 Tab goes from the note's mark through the buttons of its open box to the button,
 and from the picker's search field through the rows to it;

@@ -41,6 +41,13 @@ const [CARD, NAME] = BUILT
   ? Object.entries(BUILT.birds as { [id: string]: { [text: string]: string } }).filter(([, entry]) => entry['Common name'])
     .map(([id, entry]) => [id, entry['Common name']])[0]
   : []
+/** A bonus card whose name the language has: said to be a machine's, the card's dialog has the note and its line the button. */
+const BONUS = BUILT
+  ? Object.entries((BUILT.bonuses ?? {}) as { [id: string]: { [text: string]: string } }).filter(([, entry]) => entry.Name)
+    .map(([id]) => id)[0]
+  : undefined
+/** The language's file with that card's name said to be a machine's. */
+const bonusFiles = () => ({ [LANGUAGE.code]: languageFile(LANGUAGE.code, { bonuses: { [BONUS]: { m: ['Name'] } } }) })
 /** The language's file with one text that is not printed, which is what brings the note and the footer's sentence. */
 const files = () => ({ [LANGUAGE.code]: languageFile(LANGUAGE.code, { birds: { [CARD]: { m: ['Common name'] } } }) })
 
@@ -111,7 +118,7 @@ test.beforeEach(async ({ context, baseURL }) => {
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
 })
 
-test('on the line of a card\'s note: a button, named, that fetches the one file and leaves the note as it was', async ({
+test('on the line of a card\'s note: a button, named, that fetches the one file, opens no box and closes an open one', async ({
   page, guard, baseURL,
 }) => {
   await openCard(page)
@@ -140,11 +147,14 @@ test('on the line of a card\'s note: a button, named, that fetches the one file 
   await expect(note(page).locator('.box')).toBeHidden()
   await expect(page.getByRole('dialog')).toBeVisible()
   await expect(failed(button)).toHaveText('')
-  // With the box open a press leaves it open, as a press in the box does.
+  // With the box open a press on the button is a press elsewhere on the page: the file is saved and the box is closed.
   await mark.click()
   await expect(note(page).locator('.box')).toBeVisible()
   expect((await saved(page, button)).suggestedFilename()).toBe(`wingsearch-${LANGUAGE.code}.xlsx`)
   expect(forWorkbooks(guard.requests).length, 'one request a press').toBe(2)
+  await expect(note(page).locator('.box')).toBeHidden()
+  await expect(mark).toHaveAttribute('aria-expanded', 'false')
+  await expect(page.getByRole('dialog')).toBeVisible()
 })
 
 test('under the list: a line of its own under the footer\'s sentence, whose button fetches the one file', async ({
@@ -295,6 +305,59 @@ test('without a connection a press says that the file could not be fetched, and 
   await context.setOffline(false)
   await isTheBuilt(await saved(page, button))
   await expect(failed(button)).toHaveText('')
+})
+
+// A bonus card's dialog: the note's line is an item of a column there, and the column can be full,
+// which it is in a window some 850px wide. The dialog's card is narrow in such a window, so the
+// button's words take two lines. The line is as tall as its button all the same: squeezed to the
+// height of its mark, it let the button's two lines reach out of it above and below.
+test.describe('in a bonus card\'s dialog', () => {
+  const sizes: [string, { width: number, height: number } | undefined][] =
+    [['at the project\'s size', undefined], ['at 850x800', { width: 850, height: 800 }]]
+  for (const [name, viewport] of sizes) {
+    test.describe(name, () => {
+      if (viewport) test.use({ viewport })
+
+      test('the button is inside the note\'s line, nothing else of the dialog reaches into the line, and a press fetches the file', async ({
+        page, isMobile,
+      }) => {
+        test.skip(!!viewport && isMobile, 'a window of that width is a desktop\'s')
+        test.skip(!BONUS, 'the language has no name of a bonus card')
+        const made = await withLanguages(page, LIST, bonusFiles())
+        await page.goto(here(page, `card/${BONUS}`))
+        await expect(page.locator('html')).toHaveAttribute('lang', LANGUAGE.code)
+        await expect(page.getByRole('dialog')).toBeVisible()
+        expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
+        const button = onTheLine(page)
+        await expect(button).toHaveCount(1)
+        await button.scrollIntoViewIfNeeded()
+        const at = await button.evaluate(node => {
+          const line = node.closest('app-translation-note')
+          const words = document.createRange()
+          words.selectNodeContents(node)
+          const edges = (element: Element) => (({ top, bottom }) => ({ top, bottom }))(element.getBoundingClientRect())
+          return {
+            button: edges(node), line: edges(line), mark: edges(line.querySelector('button.mark')),
+            lines: new Set([...words.getClientRects()].map(rect => Math.round(rect.top))).size,
+            above: line.previousElementSibling ? edges(line.previousElementSibling).bottom : null,
+            below: line.nextElementSibling ? edges(line.nextElementSibling).top : null,
+          }
+        })
+        // The window of 850px is here for the two lines: without them the test would hold nothing new.
+        if (viewport) expect(at.lines, 'the lines the button\'s words take in a dialog this narrow').toBe(2)
+        for (const [what, part] of Object.entries({ button: at.button, mark: at.mark })) {
+          expect(part.top, `the ${what}'s top, inside the note's line`).toBeGreaterThanOrEqual(at.line.top - 0.5)
+          expect(part.bottom, `the ${what}'s foot, inside the note's line`).toBeLessThanOrEqual(at.line.bottom + 0.5)
+        }
+        if (at.above !== null) expect(at.above, 'what stands above the line ends above it').toBeLessThanOrEqual(at.line.top + 0.5)
+        if (at.below !== null) expect(at.below, 'what stands under the line begins under it').toBeGreaterThanOrEqual(at.line.bottom - 0.5)
+        expect(await pressesMissed(page, '.cdk-overlay-container app-translation-note app-language-sheet button'))
+          .toEqual({ tried: 3, missed: [] })
+        await isTheBuilt(await saved(page, button))
+        await expect(page.getByRole('dialog')).toBeVisible()
+      })
+    })
+  }
 })
 
 // A first visit: the cookie question is unanswered and lies in the page. Every one of the three
