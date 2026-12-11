@@ -71,7 +71,7 @@ async function expectOnlyNames(told: Counted) {
 }
 
 const closeCard = async (page: Page) => {
-  await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
 }
 
@@ -627,24 +627,25 @@ test.describe('Birdle', () => {
     await rows(page).getByRole('button', { name: `Open the card of ${WRONG}`, exact: true }).click()
     await expect(cardPage(page).locator('h1')).toHaveText(WRONG)
     await expect(page).toHaveURL(/\/birdle$/)
-    await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+    await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
     await expect(cardPage(page)).toHaveCount(0)
 
     await guess(page, NAME)
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
-    // The day's bird's card, from the reveal, with its fold opened: a control of a card's page, which is counted as on any page.
+    // The day's bird's card, from the reveal, with a button of its bar's pair pressed: a control of a card's page, which is counted as on any page.
     await reveal(page).getByRole('button', { name: `Open the card of ${NAME}`, exact: true }).click()
     await expect(cardPage(page).locator('h1')).toHaveText(NAME)
     await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
-    await cardPage(page).locator('details.fold > summary').click()
-    await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+    await cardPage(page).getByRole('button', { name: 'Bird', exact: true }).click()
+    await expect(cardPage(page).locator('#page-bird')).toBeFocused()
+    await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
     await expect(cardPage(page)).toHaveCount(0)
     await page.waitForTimeout(2500)
 
     // Birdle's own line and the two guesses, as before there were names of screens.
     expect(told.plain()).toEqual([visit, opened, tried(1), tried(2, true)])
-    // Of use: the language, and the fold that was pressed. No screen, no card, nothing that says which.
-    expect(told.uses()).toEqual(['language-shown-en', 'card-words-fold'])
+    // Of use: the language, and the pair that was pressed with which of its two buttons it was. No screen, no card, nothing that says which bird.
+    expect(told.uses()).toEqual(['language-shown-en', 'card-page-jump', 'card-page-jump-bird'])
     expect(told.views()).toEqual([])
     expect(told.cards()).toEqual([])
     for (const count of told.counts) {
@@ -764,7 +765,7 @@ test.describe('Birdle', () => {
     }
 
     // From the list a card is counted by its number again: the tab's card is left for the list, and a tile is pressed.
-    await tab.locator('.card-page-panel').getByRole('button', { name: 'Close', exact: true }).click()
+    await tab.locator('.card-page-panel').getByRole('button', { name: 'Back', exact: true }).click()
     await expect(tiles(tab)).toHaveCount(18)
     await tiles(tab).first().click()
     await expect(tab).toHaveURL(/\/card\/\d+$/)
@@ -817,12 +818,16 @@ for (const views of ['', VIEWS])
     }, birds.map(card => card.number))
     expect(took, 'fifty cards in about five seconds').toBeLessThan(9000)
     // A control of the last card's page, pressed while cards wait: it does not wait behind them.
-    const fold = page.getByRole('dialog').locator('details.fold > summary')
+    // It is a button of the pair in the page's bar. Which of the two it was is a name that says
+    // which one, as a card's own is: it waits with the cards and leaves only where it finds room.
+    const PAIR = 'card-page-jump'
+    const WHICH = 'card-page-jump-bird'
+    const fold = page.getByRole('dialog').locator('app-card-page-bar .pair button').nth(1)
     const pressedAt = Date.now()
     await fold.evaluate((line: HTMLElement) => line.click())
     if (!views) {
-      await expect.poll(told.controls, { timeout: 3000 }).toEqual(['card-words-fold'])
-      expect(left.find(({ name }) => name === 'card-words-fold').at - pressedAt, 'the fold\'s name left with the next turn after its press').toBeLessThan(2500)
+      await expect.poll(told.controls, { timeout: 3000 }).toEqual([PAIR])
+      expect(left.find(({ name }) => name === PAIR).at - pressedAt, 'the pair\'s name left with the next turn after its press').toBeLessThan(2500)
     }
 
     // Until nothing more leaves: sixteen wait in a list at the most, four leave a second.
@@ -840,13 +845,13 @@ for (const views of ['', VIEWS])
       // The views: those that left while the cards were opened and the sixteen that waited, and fewer than fifty.
       expect(viewed, `views of a card that were sent, of fifty: ${viewed}`).toBeGreaterThanOrEqual(16)
       expect(viewed).toBeLessThan(50)
-      // The fold's name waited behind the views, or found the sixteen places taken: then its next press is counted.
+      // The pair's name waited behind the views, or found the sixteen places taken: then its next press is counted.
       if (!told.controls().length) {
         await fold.evaluate((line: HTMLElement) => line.click())
-        await expect.poll(told.controls, { timeout: 3000 }).toEqual(['card-words-fold'])
+        await expect.poll(told.controls, { timeout: 3000 }).toEqual([PAIR])
         await rests()
       }
-      expect(told.controls()).toEqual(['card-words-fold'])
+      expect(told.controls()).toEqual([PAIR])
     } else {
       expect(viewed).toBe(0)
     }
@@ -855,8 +860,12 @@ for (const views of ['', VIEWS])
       expect(left[first + 4].at - left[first].at, `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
     // The fixed names of what was drawn: the kind of card, and the two kinds of page the fifty birds have between them.
     const kinds = [...new Set(birds.map(card => card.part ? 'view-bird-part' : 'view-no-bird-part'))]
-    expect(sorted(left.map(({ name }) => name).filter(name => !/[0-9]/.test(name) && name !== 'wingsearch-view-card')))
-      .toEqual(sorted(['view-card-bird', ...kinds, 'card-words-fold']))
+    expect(sorted(left.map(({ name }) => name).filter(name => !/[0-9]/.test(name) && name !== 'wingsearch-view-card' && name !== WHICH)))
+      .toEqual(sorted(['view-card-bird', ...kinds, PAIR]))
+    // Which button it was left at most once, and never before the pair's own name.
+    const which = left.map(({ name }) => name).filter(name => name === WHICH)
+    expect(which.length).toBeLessThanOrEqual(1)
+    if (which.length) expect(left.findIndex(({ name }) => name === WHICH)).toBeGreaterThan(left.findIndex(({ name }) => name === PAIR))
     // With a views address no name of a screen and no card's own name left before the last view of the hurry had.
     if (views) {
       const names = left.map(({ name }) => name)

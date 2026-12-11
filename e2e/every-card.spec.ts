@@ -6,7 +6,7 @@ import { partFaults, PartRule } from '../src/app/fan-art/part-rule'
 // Every bird and every hummingbird card has a page, and each one is opened here, in English, at
 // both sizes: nothing may reach past its box sideways, no picture may be broken, no heading may be
 // empty, no part may be a heading with nothing under it, and the power the drawn card shows is in
-// words once beside it, as the last row under the fold. The "Fan art" part of every page is read by
+// words once beside it, as the last tile of the card in words. The "Fan art" part of every page is read by
 // its rule: no heading, credit or note in it that stands under no picture, and without a picture
 // the sentence that the bird has none, followed by the way to send one. And the beak of a bird's
 // Fan Art Pack card is told with the card's facts on the birds where it faces another way than the
@@ -144,10 +144,10 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
       await frame()
     }
   }
-  // What the card says is folded at every width, and on a phone the related rulings are too; both
-  // are looked at open.
-  const fold = sheet().querySelector<HTMLDetailsElement>('details.fold')
-  for (const folded of sheet().querySelectorAll<HTMLDetailsElement>(openFold ? 'details' : 'details.fold')) {
+  // What the card says in words stands open under its heading at every width. On a phone the
+  // related rulings are folded, and are looked at open.
+  const fold = sheet().querySelector<HTMLElement>('.in-words')
+  for (const folded of openFold ? sheet().querySelectorAll<HTMLDetailsElement>('details') : []) {
     if (folded.open) continue
     folded.querySelector('summary').click()
     await frame()
@@ -253,9 +253,11 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
     for (const line of caption.querySelectorAll('.credit, .source, .ground'))
       if (!line.textContent.trim()) found.push('an empty line in the plate\'s credit')
   }
-  if (fold?.open && paper.querySelectorAll('.fold .tile').length !== 8) found.push('the open fold does not hold eight tiles')
+  if (fold && paper.querySelectorAll('.in-words .tile:not(.power)').length !== 8) found.push('the card in words does not hold eight tiles')
+  for (const tile of paper.querySelectorAll('.in-words .tile'))
+    if (!tile.querySelector('dt')?.textContent.trim()) found.push('a tile of the card in words has no label')
   // The fan art: one part on every page, with the way to send a picture, and each picture in a place of its own shape.
-  if (paper.querySelectorAll(':scope > app-fan-art').length !== 1) found.push('the page does not have one "Fan art" part')
+  if (paper.querySelectorAll('app-fan-art').length !== 1 || !paper.querySelector('.bird-box > app-fan-art')) found.push('the page does not have one "Fan art" part')
   if (paper.querySelectorAll('app-fan-art .submit a[href^="https://github.com/navarog/wingsearch/issues/new?"]').length !== 1)
     found.push('the fan art has no way to send a picture')
   for (const piece of paper.querySelectorAll('app-fan-art .piece')) {
@@ -271,7 +273,7 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
   // The rule is handed the part's element, and so reads what the part draws beside the section
   // of its lines as well.
   const rule = (window as unknown as { partFaults: (part: Element, rule: object) => string[] }).partFaults
-  for (const part of paper.querySelectorAll(':scope > app-fan-art')) {
+  for (const part of paper.querySelectorAll('app-fan-art')) {
     for (const fault of rule(part, fanArtRule)) found.push(`in the fan art, ${fault}`)
     const shown = [...part.querySelectorAll<HTMLImageElement>('.piece img')].filter(picture => picture.naturalWidth > 0)
       .map(picture => picture.getAttribute('src'))
@@ -285,7 +287,7 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
       found.push('the sentence that the bird has no fan art is not in sight')
   }
   // The beak of the Fan Art Pack's card, where it counts another way than this card's: with the
-  // card's facts, in sight under the fold's line, both directions and which the beak filter uses.
+  // card's facts, in sight under the tiles of the card in words, both directions and which the beak filter uses.
   const beaks = [...paper.querySelectorAll('app-pack-beak .pack-beak')]
   if (beaks.length !== (otherBeak ? 1 : 0)) {
     found.push(otherBeak ? 'the page does not tell the beak of the bird\'s Fan Art card, which faces another way'
@@ -294,9 +296,10 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
   for (const beak of beaks) {
     const at = beak.getBoundingClientRect()
     if (!at.height || getComputedStyle(beak).visibility !== 'visible') found.push('the line about the Fan Art card\'s beak is not in sight')
-    if (!beak.closest('.head') || beak.closest('details') || paper.querySelector('app-fan-art').contains(beak))
+    if (!beak.closest('.in-words') || beak.closest('details') || paper.querySelector('app-fan-art').contains(beak))
       found.push('the line about the Fan Art card\'s beak is not with the card\'s facts')
-    if (fold && at.top < fold.getBoundingClientRect().bottom - 0.5) found.push('the line about the Fan Art card\'s beak lies on the fold')
+    const tiles = fold?.querySelector('app-card-tiles')
+    if (tiles && at.top < tiles.getBoundingClientRect().bottom - 0.5) found.push('the line about the Fan Art card\'s beak lies on the tiles')
     // Each of the two cards by its name, and after the name one or two beak symbols, or the word for a beak that faces neither way.
     const directions = [...beak.querySelectorAll('.direction')]
     const told = directions.map(direction => direction.textContent.replace(/\s+/g, ' ').trim())
@@ -313,23 +316,21 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
       found.push('the beak\'s line does not say which card the beak filter uses')
   }
 
-  // The power: what the drawn card says, in words once beside the card, as the last row under the
-  // fold. A hummingbird card has no power, and its page has no fold. (That the fold is closed when
-  // a page opens is held in card-page.spec.ts: here one page is moved from card to card, and the
-  // fold stays as the test left it.)
+  // The power: what the drawn card says, in words once beside the card, as the last tile of the
+  // card in words. A hummingbird card has no power, and its page has no such part.
   const said = (el: Element) => (el.textContent + ' ' + [...el.querySelectorAll('img')].map(img => img.alt).join(' '))
     .replace(/\s+/g, ' ').trim().toLowerCase()
   const onCard = paper.querySelector('.card-content .power-row .text')
   const rows = [...paper.querySelectorAll('.power')].filter(row => !row.closest('.card-content'))
   if (rows.length !== (onCard ? 1 : 0)) found.push(`the power is beside the card ${rows.length} times`)
   for (const row of rows) {
-    if (!fold || row !== fold.querySelector('.tiles')?.lastElementChild || fold.lastElementChild !== row.closest('app-card-tiles'))
-      found.push('the power is not the last row under the fold')
+    if (!fold || row !== fold.querySelector('.tiles')?.lastElementChild || !fold.contains(row.closest('app-card-tiles')))
+      found.push('the power is not the last tile of the card in words')
     if (said(row.querySelector('.power-text')) !== said(onCard)) found.push('the power\'s row does not say what the card says')
     if (row.scrollWidth > row.clientWidth) found.push('the power\'s words reach past their row')
-    // A page without the fold is named by the two lines about it, and not by an error of this reading.
+    // A page without the part is named by the two lines about it, and not by an error of this reading.
     const [box, frame] = [row.getBoundingClientRect(), fold?.getBoundingClientRect()]
-    if (!frame || !box.height || box.bottom > frame.bottom + 0.5) found.push('the power\'s row is not inside the open fold')
+    if (!frame || !box.height || box.bottom > frame.bottom + 0.5) found.push('the power\'s row is not inside the card in words')
   }
 
   // Pictures: the ones in the text, and the ones that are backgrounds (the bird itself is one).
@@ -349,10 +350,11 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
   for (const heading of document.querySelectorAll('mat-dialog-container :is(h1, h2, h3, h4)')) {
     const says = (el: Element) => (el.textContent + [...el.querySelectorAll('img')].map(img => img.alt).join('')).trim()
     if (!says(heading)) found.push(`an empty ${heading.tagName.toLowerCase()}`)
-    // A heading that is a fold's line has its part in the fold.
+    // A heading that is a fold's line (the related rulings', on a phone) has its part in the fold.
     const part = heading.parentElement.tagName === 'SUMMARY' ? heading.parentElement.parentElement : heading.parentElement
     const line = heading.parentElement.tagName === 'SUMMARY' ? heading.parentElement : heading
-    if (says(heading) && heading.tagName === 'H2' && says(part).length <= says(line).length)
+    // The headings of the page's containers and of its other parts, and the headings of what the container "Card" holds.
+    if (says(heading) && (heading.tagName === 'H2' || (heading.tagName === 'H3' && heading.closest('.card-box'))) && says(part).length <= says(line).length)
       found.push(`nothing under the heading "${heading.textContent.trim()}"`)
   }
   return found.map(problem => `${name} (${id}): ${problem}`)
@@ -408,7 +410,7 @@ test.describe('every card\'s page, in English', () => {
       expect(await visit(page, card, isMobile), `${card.name}, as the page is`).toEqual([])
       const found = await page.evaluate(({ rule, credit }) => {
         const faults = (window as unknown as { partFaults: (part: Element, rule: object) => string[] }).partFaults
-        const part = document.querySelector('.card-page .sheet > app-fan-art')
+        const part = document.querySelector('.card-page .sheet app-fan-art')
         const planted = (plant: (section: Element) => void) => {
           const copy = part.cloneNode(true) as Element
           plant(copy.querySelector('section'))
@@ -506,9 +508,9 @@ test.describe('the cards with the longest strings, in each other language', () =
       const problems: string[] = []
       for (const card of cards) problems.push(...await visit(page, card, isMobile, say))
       expect(problems).toEqual([])
-      // The fold's line is in the reader's language, at both sizes: the fold is there at every width.
-      expect(line, `the ${language} file translates the fold's line`).toBeTruthy()
-      await expect(page.locator('.card-page details.fold summary')).toHaveText(line)
+      // The heading over what the card says in words is in the reader's language, at both sizes.
+      expect(line, `the ${language} file translates the heading "The card in words"`).toBeTruthy()
+      await expect(page.locator('.card-page .in-words > h3')).toHaveText(line)
     })
   }
 })

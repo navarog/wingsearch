@@ -173,7 +173,7 @@ const CONTROLS = [
   'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-reset',
   'language-opened', 'language-spreadsheet',
   'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link',
-  'card-words-fold', 'related-rulings-fold', 'ruling-note',
+  'card-page-jump', 'list-link', 'related-rulings-fold', 'ruling-note',
   'bird-part-jump', 'bird-part-box', 'bird-map-switched',
   'link-species', 'link-source', 'fan-art-submit',
   'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
@@ -1749,7 +1749,7 @@ describe('CountService', () => {
         pass(100)
       }
       // The fold of the last card's page, pressed while sixteen views wait.
-      count.used('card-words-fold')
+      count.used('related-rulings-fold')
       pass(60000)
 
       const told = names(sent).slice(before)
@@ -1763,9 +1763,9 @@ describe('CountService', () => {
       // Then the cards that waited, the second to the seventeenth. The others found no room.
       expect(told.slice(36)).toEqual(birds.slice(1, 17).map(ownName))
       // The fold's name found the sixteen places of its list taken by views. Its next press is counted, at once.
-      expect(told).not.toContain('card-words-fold')
-      count.used('card-words-fold')
-      expect(names(sent).slice(before + told.length)).toEqual(['card-words-fold'])
+      expect(told).not.toContain('related-rulings-fold')
+      count.used('related-rulings-fold')
+      expect(names(sent).slice(before + told.length)).toEqual(['related-rulings-fold'])
     })
 
     it('never drop or delay another name for a card\'s own: sixteen cards wait apart, a control used meanwhile goes first', () => {
@@ -1780,9 +1780,9 @@ describe('CountService', () => {
       // Two controls pressed in the same moment leave at once, before any of it. The nest that was
       // pressed is a name that says which one, as a card's own is, and finds no room among them.
       count.used('filter-nest', 'platform')
-      count.used('card-words-fold')
+      count.used('related-rulings-fold')
       count.drawn('rulings')
-      expect(names(sent).slice(2)).toEqual(['filter-nest', 'card-words-fold'])
+      expect(names(sent).slice(2)).toEqual(['filter-nest', 'related-rulings-fold'])
       pass(60000)
 
       // Then the screens by their fixed names, and then the cards.
@@ -1841,7 +1841,7 @@ describe('CountService', () => {
       const before = sent.length
       const twenty: ControlName[] = [
         'filters-opened', 'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-reset',
-        'language-opened', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link', 'card-words-fold',
+        'language-opened', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link', 'list-link',
         'related-rulings-fold', 'ruling-note', 'link-species', 'link-source', 'fan-art-submit', 'rules-link', 'birdle-link',
       ]
       for (const control of twenty)
@@ -1887,7 +1887,7 @@ describe('CountService', () => {
       'filter-nest': Object.keys(query.nest).length, 'filter-beak': Object.keys(query.beak).length,
       'filter-expansions': Object.keys(query.expansion).length, 'filter-packs': Object.keys(query.promoPack).length,
       'filter-card-kinds': 3, 'filter-habitats': Object.keys(query.stats.habitat).length,
-      'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'search-typed': 4,
+      'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'card-page-jump': 2, 'search-typed': 4,
       'view-card-bird': birdCards.length, 'view-card-hummingbird': HummingbirdCards.length, 'view-card-bonus': BonusCards.length,
       'language-shown': LANGUAGE_CODES.length,
     }
@@ -1896,13 +1896,13 @@ describe('CountService', () => {
       ? new RegExp(`^${family}-[1-9][0-9]{0,3}$`)
       : family === SHOWN_IN ? new RegExp(`^${family}-[a-z]{2}$`) : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
 
-    it('is a fixed name of two lists, or a member\'s name of one of seventeen families, and each stands once', () => {
+    it('is a fixed name of two lists, or a member\'s name of one of eighteen families, and each stands once', () => {
       expect(VIEW_NAMES as readonly string[]).toEqual([
         'view-list', 'view-rulings', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus', 'view-bird-part', 'view-no-bird-part',
       ])
       for (const name of FIXED)
         expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
-      expect(FAMILIES.length).toBe(17)
+      expect(FAMILIES.length).toBe(18)
       expect(Object.keys(COUNTS)).toEqual(FAMILIES)
       for (const family of FAMILIES) {
         expect(familyNames(family).length).withContext(family).toBe(COUNTS[family])
@@ -1975,7 +1975,7 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(37)
+      expect(CONTROL_NAMES.length).toBe(38)
       expect(VIEW_NAMES.length).toBe(7)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))
     })

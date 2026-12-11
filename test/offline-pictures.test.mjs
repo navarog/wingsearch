@@ -33,6 +33,11 @@ const LEFT_TO_THE_VISIT = new Map([
   // was read. In the list, every visitor's worker would download an icon that no page of the site
   // draws.
   ['/assets/icons/pwa/180-apple-touch-icon-perch.png', 'the Home Screen icon for iOS: no page draws it'],
+  // The bar of a card's page draws the logo's bird from it, in a window from 860px wide, beside the
+  // site's name in letters. It is an icon of the installed app, and the worker fetches no such
+  // icon by itself (tools/card-pages/pwa-icons.test.mjs holds the build to that). Without the
+  // picture the bar is the site's name alone, and the link beside it works.
+  ['/assets/icons/pwa/192-any-perch.png', 'the logo\'s bird in the bar of a card\'s page: an icon of the installed app'],
 ]);
 // The pictures of the birds, in the regular art and in each pack: one per card. A visitor keeps
 // the ones their own visits have shown, and a card without its picture is drawn without one.

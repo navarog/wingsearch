@@ -47,7 +47,8 @@ const PANEL = [
 const LIST = ['link-source', 'card-link', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'link-source', ...(RULES_PAGE ? ['rules-link'] : [])]
 /** The names no control of the site sends as it is: the link to the rules question page, while the site has no such page. */
 const NOT_ON_THE_SITE = RULES_PAGE ? [] : ['rules-link']
-const PAGE = (phone: boolean) => ['card-words-fold', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit']
+const PAGE = (phone: boolean) => ['card-page-jump', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit',
+  ...(phone ? [] : ['list-link'])]
 const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
 const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
 /** A name no walk sends: no bird of the build has the map of sightings yet, and the test of it makes its own. */
@@ -90,12 +91,15 @@ async function expectOnlyNames(told: Counted) {
 }
 
 test('the walks of this file send every name of the list between them, and the map\'s test and the spreadsheet\'s the last two', () => {
-  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP, SHEET])
+  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET])
   // Every name of the list but one that no control of the site sends as it is (the link to a page the site does not have).
   expect([...walked].sort()).toEqual(CONTROL_NAMES.filter(name => !NOT_ON_THE_SITE.includes(name)).sort())
   // The fold of the related rulings is a phone's: a wide page shows those rulings open.
   expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET]).has(name)))
     .toEqual(['related-rulings-fold', ...NOT_ON_THE_SITE])
+  // The link to the list in the bar of a card's page is a wide window's: a phone's bar has "Back" and the pair.
+  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP, SHEET]).has(name)))
+    .toEqual(['list-link', ...NOT_ON_THE_SITE])
 })
 
 // One walk through every control of a screen, as a visitor with a pointer makes it, two buttons of
@@ -136,7 +140,7 @@ for (const [consent, who] of WHO) {
       await walked(told, LIST)
     })
 
-    test('a bird\'s page: its folds, the note beside a ruling and the links that leave the site', async ({ browser, baseURL, isMobile }) => {
+    test('a bird\'s page: the pair of its bar, its fold, the note beside a ruling, the links that leave the site and the link to the list', async ({ browser, baseURL, isMobile }) => {
       const told = await visitor(browser, baseURL)
       await staysHere(told.context)
       const said = listens()
@@ -410,6 +414,34 @@ test('Birdle\'s three buttons that open a sheet each say the sheet\'s name after
   await expect.poll(everything, { message: '"Your results"', timeout: 10_000 }).toEqual([...solved, ...loaded, 'birdle-sheet'])
   await page.waitForTimeout(1500)
   expect(everything()).toEqual([...solved, ...loaded, 'birdle-sheet'])
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
+// The bar of a bird's page has a pair of buttons, "Card" and "Bird", under one name. Each is pressed
+// after a load of its own: the pair's name, and after it which of the two it was.
+test('each button of the pair in the bar of a bird\'s page says the pair\'s name after a load of its own, and which of the two it was', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL)
+  const { page } = told
+  const PAIR = 'card-page-jump'
+  const pressed: string[] = []
+  for (const [button, part] of [['Bird', 'bird'], ['Card', 'card']] as const) {
+    await page.goto(`./card/${AVOCET}`)
+    const bar = page.locator('.card-page app-card-page-bar')
+    await expect(bar.getByRole('group', { name: 'Go to a part of this page', exact: true }).getByRole('button')).toHaveText(['Card', 'Bird'])
+    await bar.getByRole('button', { name: button, exact: true }).click()
+    await expect(page.locator(`#page-${part}`)).toBeFocused()
+    pressed.push(member(PAIR, part))
+    await expect.poll(told.controls, { message: `"${button}", after a load of its own`, timeout: 10_000 }).toEqual(pressed.map(() => PAIR))
+    await expect.poll(told.members, { timeout: 10_000 }).toEqual(pressed)
+    // A second press of the same button, and a press of the other: the pair's name is sent once for a
+    // page load, and which one it was once for each of the two.
+    await bar.getByRole('button', { name: button, exact: true }).click()
+  }
+  await page.locator('.card-page app-card-page-bar').getByRole('button', { name: 'Bird', exact: true }).click()
+  await expect.poll(told.members, { timeout: 10_000 }).toEqual([member(PAIR, 'bird'), member(PAIR, 'card'), member(PAIR, 'bird')])
+  await page.waitForTimeout(1500)
+  expect(told.controls()).toEqual([PAIR, PAIR])
   await expectOnlyNames(told)
   await leave(told)
 })
@@ -746,13 +778,14 @@ test.describe('what is never in a name', () => {
     await page.keyboard.press('Enter')
     const sheet = page.getByRole('dialog')
     await expect(sheet.locator('.sheet')).toBeVisible()
-    // The page holds back what it holds until it is whole, and what is not shown takes no keyboard.
-    await expect(sheet.locator('details.fold > summary')).toBeVisible()
-    await sheet.locator('details.fold > summary').focus()
+    // A button of the pair in the page's bar, which is there with the bar: Enter on it brings its container up to the bar.
+    const toBird = sheet.locator('app-card-page-bar').getByRole('button', { name: 'Bird', exact: true })
+    await expect(toBird).toBeVisible()
+    await toBird.focus()
     await page.keyboard.press('Enter')
-    await expect(sheet.locator('details.fold')).toHaveAttribute('open', '')
+    await expect(sheet.locator('#page-bird')).toBeFocused()
 
-    await sent(told, ['filters-opened', 'filter-food', 'filter-nest', 'filter-points', 'card-opened-bird', 'card-words-fold'])
+    await sent(told, ['filters-opened', 'filter-food', 'filter-nest', 'filter-points', 'card-opened-bird', 'card-page-jump'])
     await expectOnlyNames(told)
     await leave(told)
   })

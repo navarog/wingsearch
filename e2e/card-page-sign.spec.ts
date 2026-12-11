@@ -32,7 +32,7 @@ const LONGEST = { id: 281, name: 'Count Raggi\'s Bird-of-Paradise' }
 
 const dialog = (page: Page) => page.getByRole('dialog')
 const bar = (page: Page) => page.locator('.card-page app-card-page-bar')
-const cross = (page: Page) => bar(page).getByRole('button', { name: 'Close', exact: true })
+const cross = (page: Page) => bar(page).getByRole('button', { name: 'Back', exact: true })
 const sign = (page: Page) => page.locator('app-card-page-sign')
 const heldBack = (page: Page) => page.locator('.card-page.arriving')
 const frames = (page: Page) => page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)

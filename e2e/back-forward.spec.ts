@@ -107,9 +107,9 @@ test('Back and Forward still follow the address after the cards were left by the
   await openFromGrid(page, KINGFISHER)
   await followRulingLink(page, MOORHEN.id)
   await expectCard(page, MOORHEN)
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expectCard(page, KINGFISHER)
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expectList(page)
 
   await page.goForward()

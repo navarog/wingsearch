@@ -41,7 +41,7 @@ const expectNoCard = (page: Page) => expect(cardPage(page)).toHaveCount(0)
 async function expectOneCross(page: Page) {
   const bar = cardPage(page).locator('app-card-page-bar')
   await expect(bar.locator('button, a, [role="button"], [tabindex]')).toHaveCount(1)
-  await expect(bar.getByRole('button', { name: 'Close', exact: true }).locator('.cross')).toHaveText('×')
+  await expect(bar.getByRole('button', { name: 'Back', exact: true }).locator('.cross')).toHaveText('×')
   await expect(bar).not.toContainText('Birdle')
   await expect(bar).not.toContainText('All cards')
 }
@@ -294,18 +294,18 @@ test('every way out of the card ends on the puzzle\'s entry, with the game, the 
   const ways: [string, () => Promise<unknown>][] = [
     ['Back', () => page.goBack()],
     ['Escape', () => page.keyboard.press('Escape')],
-    ['the cross', () => cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()],
+    ['the cross', () => cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()],
     // The first stop of Tab in the card is the cross.
     ['Enter on the cross', async () => {
       await expect(page.locator('mat-dialog-container')).toBeFocused()
       await page.keyboard.press('Tab')
-      await expect(cardPage(page).getByRole('button', { name: 'Close', exact: true })).toBeFocused()
+      await expect(cardPage(page).getByRole('button', { name: 'Back', exact: true })).toBeFocused()
       await page.keyboard.press('Enter')
     }],
     ['Space on the cross', async () => {
       await expect(page.locator('mat-dialog-container')).toBeFocused()
       await page.keyboard.press('Tab')
-      await expect(cardPage(page).getByRole('button', { name: 'Close', exact: true })).toBeFocused()
+      await expect(cardPage(page).getByRole('button', { name: 'Back', exact: true })).toBeFocused()
       await page.keyboard.press('Space')
     }],
   ]
@@ -367,7 +367,7 @@ test('a page loaded again with a card open shows the card over the day\'s guesse
   expect(await stored(page)).toBe(kept)
   await expect(page.locator('app-daily-help dialog')).toBeHidden()
 
-  await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expectNoCard(page)
   expect(await place(page)).toEqual({ ...start, of: start.at + 2 })
   await expect(opener(page, guesses[1])).toBeFocused()
@@ -447,7 +447,7 @@ test('a finished game stays finished: the reveal\'s card and the bird\'s row ope
   const atTheFirst = await game(page)
   await opener(page, first).click()
   await expectCard(page, first)
-  await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expectNoCard(page)
 
   expect(await game(page)).toEqual(atTheFirst)
@@ -594,7 +594,7 @@ test('a link in the card to another card leads to that card\'s address; its cros
 
   const ways: [string, () => Promise<unknown>][] = [
     ['Back', () => page.goBack()],
-    ['the cross', () => cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()],
+    ['the cross', () => cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()],
     ['Escape', () => page.keyboard.press('Escape')],
   ]
   for (const [way, leave] of ways) {

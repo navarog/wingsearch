@@ -515,6 +515,8 @@ const FAMILIES = {
   'bird-part-box': [SECTIONS, 'the ids of the sections in the files of `src/assets/data/bird-side/`'],
   'bird-map-switched': [[.../export type View = ([^\n]*)/.exec(read('src/app/bird-sightings/map-frame.ts'))[1].matchAll(/'([^']*)'/g)].map(([, view]) => view),
     'the type `View` of `src/app/bird-sightings/map-frame.ts`'],
+  'card-page-jump': [[.../export const PAGE_PARTS = \[([^\]]*)\] as const/.exec(read('src/app/bird-card/card-page-parts.ts'))[1].matchAll(/'([^']*)'/g)].map(([, part]) => part),
+    '`PAGE_PARTS` in `src/app/bird-card/card-page-parts.ts`'],
   'search-typed': [['text', 'names', 'sentence', 'nothing'], '`SEARCH_KINDS` in `src/app/count-families.ts`'],
   'view-card-bird': [ids('src/assets/data/master.json'), '`id` in `src/assets/data/master.json`'],
   'view-card-hummingbird': [ids('src/assets/data/hummingbirds.json'), '`id` in `src/assets/data/hummingbirds.json`'],
@@ -582,6 +584,7 @@ test('every name a template or a component hands over is a name of the list, wri
 // says which card it was, so a pick is both, and the test picks a card after a load of its own
 // and holds the field's name and, after it, the card's number.
 const SEVERAL_OF_ONE_NAME = [
+  ['src/app/bird-card/card-page-bar/card-page-bar.component.html', 'card-page-jump', 2, 'each button of the pair in the bar of a bird\'s page says the pair'],
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
   ['src/app/page-plate/page-plate.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
@@ -632,6 +635,9 @@ test('a family is a fixed name and the values the site\'s data has for it: the l
   assert.deepEqual(written('MAP_VIEWS'), FAMILIES['bird-map-switched'][0], 'the views of a bird\'s two maps, against the frame\'s own type')
   assert.deepEqual(written('CARD_KINDS'), FAMILIES['filter-card-kinds'][0], 'the kinds of card a count chip switches, against the query\'s switches')
   assert.deepEqual(written('SEARCH_KINDS'), FAMILIES['search-typed'][0])
+  // The two containers of a bird's page are a list of a file of their own, which the page's bar reads too.
+  assert.deepEqual(FAMILIES['card-page-jump'][0], ['card', 'bird'], 'the containers the pair of a bird\'s page leads to')
+  assert.ok(families.includes('\'card-page-jump\': () => PAGE_PARTS'), 'count-families.ts reads the containers of a bird\'s page from their own list')
   // The others are read from the data where they are used, by these words.
   for (const from of ['Object.keys(query.colors)', 'Object.keys(query.food)', 'Object.keys(query.nest)', 'Object.keys(query.beak)',
     'Object.keys(query.expansion)', 'Object.keys(query.promoPack)', 'Object.keys(query.stats.habitat)', 'numbers(BonusCards)',

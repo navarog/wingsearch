@@ -94,7 +94,7 @@ const chip = (page: Page, alt: string) => page.locator('.stats-entry', { has: pa
  */
 const rested = (page: Page) => page.waitForTimeout(1200)
 const closeCard = async (page: Page) => {
-  await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
 }
 
@@ -291,19 +291,22 @@ export async function list(page: Page, said: Walked) {
   await expect(finder).toHaveCount(0)
 }
 
-/** A bird's page: its folds, the note beside a ruling, and every kind of link that leaves the site. */
+/** A bird's page: the pair of its bar, its fold, the note beside a ruling, every kind of link that leaves the site, and in a wide window the bar's link to the list. */
 export async function birdPage(page: Page, phone: boolean, said: Walked) {
   said.load()
   await page.goto(`./card/${AVOCET}`)
   const sheet = page.getByRole('dialog')
   await expect(sheet.locator('.sheet')).toBeVisible()
 
-  said.press('card-words-fold')
-  await sheet.locator('details.fold > summary').click()
-  await expect(sheet.locator('details.fold')).toHaveAttribute('open', '')
-  // Closed again: the same control.
-  said.press('card-words-fold')
-  await sheet.locator('details.fold > summary').click()
+  // The pair of the bar: "Bird" brings the container about the bird up to the bar.
+  const bar = sheet.locator('app-card-page-bar')
+  said.press('card-page-jump')
+  await bar.getByRole('button', { name: 'Bird', exact: true }).click()
+  await expect(sheet.locator('#page-bird')).toBeFocused()
+  // "Card", the other button: the same control.
+  said.press('card-page-jump')
+  await bar.getByRole('button', { name: 'Card', exact: true }).click()
+  await expect(sheet.locator('#page-card')).toBeFocused()
 
   // The species links under the card: two of them.
   const species = sheet.locator('app-species-links a')
@@ -346,6 +349,14 @@ export async function birdPage(page: Page, phone: boolean, said: Walked) {
   await credit.locator('.source a').click()
   said.press('link-source')
   await credit.locator('.licence a').click()
+
+  if (!phone) {
+    // In a wide window the bar begins with the logo's bird and the site's name, a link to the list.
+    // Last, because it leaves the card.
+    said.press('list-link')
+    await bar.getByRole('link', { name: 'Wingsearch: all cards', exact: true }).click()
+    await expect(sheet).toHaveCount(0)
+  }
 }
 
 /** The part about the bird at the end of a bird's page: a name of its row, a small "i", a source and the bird's pages elsewhere. */

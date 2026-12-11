@@ -40,7 +40,7 @@ const dialog = (page: Page) => page.getByRole('dialog')
 const cardPage = (page: Page) => page.locator('.card-page')
 const sheet = (page: Page) => page.locator('.card-page .sheet')
 /** What closes a card: the cross in the bar of a page, the button of a bonus card's dialog. Both are named "Close". */
-const close = (page: Page) => page.locator('mat-dialog-container').getByRole('button', { name: 'Close', exact: true })
+const close = (page: Page) => page.locator('mat-dialog-container').getByRole('button', { name: 'Back', exact: true })
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
 const entries = (page: Page) => page.evaluate(() => history.length)
 /** Which entry of the tab's history the browser is on, by the browser's own account (the Navigation API). */
@@ -628,7 +628,7 @@ const JUNGLEFOWL = { id: 417, name: 'Red Junglefowl' }
 const side = (page: Page) => page.locator('app-bird-side')
 /** A box of the part about the bird that is open. Its own button is named "Close" too, so the bar's cross is asked for by the bar. */
 const sideBox = (page: Page) => side(page).locator(':popover-open')
-const cross = (page: Page) => page.locator('app-card-page-bar').getByRole('button', { name: 'Close', exact: true })
+const cross = (page: Page) => page.locator('app-card-page-bar').getByRole('button', { name: 'Back', exact: true })
 const noteMark = (within: Locator) => within.getByRole('button', { name: 'About this text' }).first()
 const note = (page: Page) => page.locator('app-ruling-note .box:popover-open')
 /** The ways out with something still open over the page: the cross and Back. Escape is the open thing's own then. */
