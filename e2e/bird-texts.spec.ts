@@ -145,6 +145,16 @@ for (const { slug, id, name } of THREE) {
     // The part goes on saying that it is English: every text of it that is shown in the language says so itself.
     await expect(side(page)).toHaveAttribute('lang', 'en')
     const shown = await texts(page)
+    // Quoted words are the source's own: while the language's texts are shown, no statement that the page
+    // sets between quotation marks says the language.
+    const quoted = await side(page).evaluate(part => {
+      const beside = (node: Node | null) => node?.nodeType === Node.TEXT_NODE ? node.textContent : ''
+      return Array.from(part.querySelectorAll('[data-fact]'))
+        .filter(element => /“[^”]*$/.test(beside(element.previousSibling)) || /^[^“]*”/.test(beside(element.nextSibling)))
+        .map(element => ({ words: element.textContent, lang: element.getAttribute('lang') }))
+    })
+    expect(quoted.length, 'statements between quotation marks').toBeGreaterThan(0)
+    expect(quoted.filter(text => text.lang), 'statements between quotation marks that are shown in the language').toEqual([])
 
     // The English texts, in place: what each text was before a translation stood there.
     await mark(page).click()
@@ -180,15 +190,6 @@ for (const { slug, id, name } of THREE) {
     // The source's own words are as they were written: no passage and no licence's name says the language.
     expect(shown.filter(text => ['passage', 'licence', 'card'].includes(text.mark) && text.lang)).toEqual([])
     expect(shown.some(text => text.mark === 'passage')).toBe(true)
-    // Nor do quoted words: a text that the page sets between quotation marks is shown as it was written.
-    const quoted = await side(page).evaluate(part => {
-      const beside = (node: Node | null) => node?.nodeType === Node.TEXT_NODE ? node.textContent : ''
-      return Array.from(part.querySelectorAll('[data-fact]'))
-        .filter(element => /“[^”]*$/.test(beside(element.previousSibling)) || /^[^“]*”/.test(beside(element.nextSibling)))
-        .map(element => ({ words: element.textContent, lang: element.getAttribute('lang') }))
-    })
-    expect(quoted.length, 'statements between quotation marks').toBeGreaterThan(0)
-    expect(quoted.filter(text => text.lang)).toEqual([])
 
     // The box says what the part shows: that texts are left in English only where some are.
     const says = await box(page).locator('.texts-says p').allTextContents()

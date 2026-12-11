@@ -1149,6 +1149,10 @@ test('a word of Wikipedia\'s has a line where the page sets it without quotation
   assert.deepEqual(read('<p>He said “no”. <span data-fact="a">Plain words</span> and “yes”.</p>'), [['Plain words', false]])
   assert.deepEqual(read('<p><span data-fact="a">It says “far” there.</span></p>'), [['It says “far” there.', false]])
   assert.deepEqual(read('<p>“<span data-fact="a">One</span>” and <span data-fact="b">two</span></p>'), [['One', true], ['two', false]])
+  // The second statement of one quotation has no opening mark before it: the closing mark after it says it.
+  assert.deepEqual(read('<p>“<span data-fact="a">One call</span>, then <span data-fact="b">another call</span>”</p>'), [['One call', true], ['another call', true]])
+  // And a statement before a quotation is none: the mark after it opens one.
+  assert.deepEqual(read('<p><span data-fact="a">Plain words</span> “and quoted ones”</p>'), [['Plain words', false]])
 })
 
 test('where nothing can be written the builder says so, leaves the files as they are and fails nothing', t => {
