@@ -676,6 +676,9 @@ test('on a first visit, with the cookie question unanswered, every control of th
       await press(...await middle(arrow(page, 'Previous map')))
       expect(await state(page), `${width}px`).toEqual(SEEN_ON(bird))
     }
+    // The frame turns inside the press, so nothing it draws says that the page's next pass has run: two
+    // frames do, and what that pass could write is read after it.
+    await twoFrames(page)
     expect(await context.cookies(), `${width}px: no cookie is written`).toEqual([])
     expect(await stored(), `${width}px: nothing is kept`).toBe(before)
     await expectPath(page, `card/${bird.id}`)
