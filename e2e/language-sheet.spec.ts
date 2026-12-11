@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { Download, Locator, Page } from '@playwright/test'
-import { test, expect, tiles, pressesMissed, openFilters, languageButton } from './fixtures'
+import { test, expect, tiles, drawsCard, pressesMissed, openFilters, languageButton } from './fixtures'
 import { STAND_IN, TAG, events, heard, leave, visitor } from './analytics-stand-in'
 import { languageFile, manyLanguages, withLanguages, SITE_LANGUAGES } from './made-up-languages'
 
@@ -78,6 +78,8 @@ async function openCard(page: Page) {
   const made = await withLanguages(page, LIST, files())
   await page.goto(here(page, `card/${CARD}`))
   await expect(page.locator('html')).toHaveAttribute('lang', LANGUAGE.code)
+  // The language is written when its file arrives, before the page is drawn and marked as held back.
+  await drawsCard(page, CARD)
   await expect(page.getByRole('dialog').locator('.card-page.arriving')).toHaveCount(0)
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
 }
@@ -230,6 +232,8 @@ test('the keyboard: Tab comes to the button after the note\'s mark and after the
   await openPicker(page)
   // The panel's search field has the keyboard; the language's own name leaves few rows to go through.
   await page.keyboard.type(LANGUAGE.name)
+  // The rows follow the typing in the page's next pass: "Your languages" are gone once they have.
+  await expect(panel(page).locator('.rows.yours')).toHaveCount(0)
   const rows = await panel(page).locator('button.row').count()
   expect(rows).toBeGreaterThan(0)
   // The rows, and after the last of them the button.
@@ -392,6 +396,7 @@ test.describe('a first visit, with the cookie question unanswered', () => {
 
         await page.goto(here(page, `card/${CARD}`))
         await expect(page.locator('html')).toHaveAttribute('lang', LANGUAGE.code)
+        await drawsCard(page, CARD)
         await expect(page.getByRole('dialog').locator('.card-page.arriving')).toHaveCount(0)
         await page.waitForLoadState('networkidle')
         expect(forWorkbooks(guard.requests).length, 'the card\'s page asks for none').toBe(2)
@@ -521,6 +526,7 @@ for (const consent of [undefined, 'denied', 'granted'] as const) {
 
     await page.goto(here(page, `card/${CARD}`))
     await expect(page.locator('html')).toHaveAttribute('lang', LANGUAGE.code)
+    await drawsCard(page, CARD)
     await expect(page.getByRole('dialog').locator('.card-page.arriving')).toHaveCount(0)
     await page.waitForLoadState('networkidle')
     before = { attempts: told.attempts.length, events: events(told) }

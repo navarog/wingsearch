@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Locator, Page } from '@playwright/test'
-import { test, expect, tiles, birdTile, searchBox } from './fixtures'
+import { test, expect, tiles, birdTile, drawsCard, searchBox } from './fixtures'
 import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import { languageFile, withLanguages } from './made-up-languages'
@@ -113,6 +113,8 @@ async function open(page: Page, id: number, german_ = true, files = german(germa
   await page.goto(`./card/${id}?lang=de`)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   await expect(dialog(page)).toBeVisible()
+  // A bird's or a hummingbird's card opens as a page, which is in the document before it is drawn and marked as held back.
+  if (await dialog(page).locator('.card-page').count()) await drawsCard(page, id)
   await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
 }
@@ -207,7 +209,10 @@ for (const [name, kind] of Object.entries(KINDS)) {
       const filled = Object.keys(form(tab[0])).filter(part => !['at', 'template', 'title'].includes(part))
       expect(filled.filter(part => !FORM_IDS.includes(part)), 'parameters that are no field of the form').toEqual([])
     }
-    // Nothing on the page holds the form's address, and the box holds no link at all.
+    // Nothing on the page holds the form's address, and the box holds no link at all. The presses draw
+    // nothing that could be waited for, so the page's next pass is: it comes before the second frame,
+    // and what it could write is read after it.
+    await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
     await expect(box(page).locator('a, [href]')).toHaveCount(0)
     expect(await page.evaluate(() => document.documentElement.outerHTML.includes('translation.yml'))).toBe(false)
     // The box is still open, and none of this asked a server for anything.
@@ -217,7 +222,8 @@ for (const [name, kind] of Object.entries(KINDS)) {
     // A press on the mark puts the box away, and the tint with it.
     await mark(page).click()
     await expect(box(page)).toBeHidden()
-    expect(await tinted(page)).toEqual([])
+    // The box is put away inside the press, and the tint is taken off in the page's next pass.
+    await expect.poll(() => tinted(page)).toEqual([])
   })
 }
 
@@ -248,6 +254,8 @@ test('no tile of the list has a mark, also of a card whose page has one', async 
 test('the build as it is: a German card has no mark and the footer no sentence about translations', async ({ page }) => {
   await page.goto(`./card/${MACAW}?lang=de`)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+  // No mark is true of a page that is not drawn yet: the page first draws the card, and is then shown.
+  await drawsCard(page, MACAW)
   await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
   await expect(page.locator('app-translation-note')).toHaveCount(0)
   await expect(page.locator('footer .translated')).toHaveCount(0)
@@ -358,7 +366,7 @@ test.describe('"Show the English text"', () => {
     expect([...new Set(await tinted(page))].sort()).toEqual(['condition', 'explanation'])
 
     await swap(page).click()
-    expect(await texts(page, parts)).toEqual(before)
+    await expect.poll(() => texts(page, parts)).toEqual(before)
   })
 })
 
@@ -871,6 +879,7 @@ for (const consent of [undefined, 'denied', 'granted'] as const) {
     await noTabs(told.page)
     await told.page.goto(`./card/${BIRD.id}?lang=de`)
     await expect(told.page.locator('html')).toHaveAttribute('lang', 'de')
+    await drawsCard(told.page, BIRD.id)
     await expect(dialog(told.page).locator('.card-page.arriving')).toHaveCount(0)
     await told.page.waitForLoadState('networkidle')
     const before = { attempts: told.attempts.length, events: events(told) }

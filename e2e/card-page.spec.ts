@@ -665,7 +665,9 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       // The card is in the page and the links are not known yet: their place is held.
       await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
       await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(1)
-      expect(await place(), `the place held for the links of ${card.name}`).toBe(LINKS_PLACE)
+      // The dialog opens with an animation that scales it, and every place in it with it: the place is
+      // read until the dialog is at its size.
+      await expect.poll(place, `the place held for the links of ${card.name}`).toBe(LINKS_PLACE)
       // Without its symbols or its fonts the page shows the bar and the empty sheet. What is not held
       // back arrives, and four frames pass, in which a page that did not wait would show itself.
       await expect(scroller(page)).toBeVisible()

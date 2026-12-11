@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Locator, Page } from '@playwright/test'
 import { events, leave, visitor } from './analytics-stand-in'
-import { test, expect, expectPath, pressesMissed } from './fixtures'
+import { test, expect, expectPath, drawsCard, pressesMissed } from './fixtures'
 import { fromOwnServer } from './own-server'
 
 // The two places of a bird's page that lead to an issue form (src/app/bird-page-forms).
@@ -72,6 +72,8 @@ const returning = (context: BrowserContext, baseURL: string, more: Record<string
 async function open(page: Page, card: Card, part = false) {
   await page.goto(`card/${card.id}`)
   await expectPath(page, `card/${card.id}`)
+  // Before the page is drawn nothing in it waits for its links and it is not held back yet.
+  await drawsCard(page, card.id)
   await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(0)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   if (part) await expect(side(page).locator('#sources')).toBeAttached()
@@ -304,6 +306,7 @@ const says = (locator: Locator) => locator.evaluate(element =>
 async function openInGerman(page: Page, card: Card, part = false) {
   await page.goto(`card/${card.id}`)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+  await drawsCard(page, card.id)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   if (part) await expect(side(page).locator('#sources')).toBeAttached()
 }
@@ -355,6 +358,7 @@ test('in every other language of the site, as the build has it, the words are En
     await returning(context, baseURL, { language: code })
     await page.goto(`card/${HUMMINGBIRD.id}`)
     await expect(page.locator('html')).toHaveAttribute('lang', code)
+    await drawsCard(page, HUMMINGBIRD.id)
     await expect(page.locator('.card-page.arriving')).toHaveCount(0)
     // Each text in the language's words where its file has them, and in English, saying so, where it has not.
     for (const [selector, text] of [['h2', 'The bird'], ['.propose-none', NONE], ['a', PROPOSE], ['.propose-note', NOTE]]) {

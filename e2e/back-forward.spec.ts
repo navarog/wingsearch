@@ -21,7 +21,9 @@ async function expectCard(page: Page, card: { id: number, name: string }) {
   await expectPath(page, `card/${card.id}`)
   await expect(dialog(page)).toHaveCount(1)
   const title = dialog(page).locator('.card-content .title')
-  await expect(title).toHaveText(card.name)
+  // As a list: exactly one title, with the card's name. While one card goes and the next comes, two
+  // dialogs are in the page for a moment, and the same assertion with one text would end the test there.
+  await expect(title).toHaveText([card.name])
   // Scrolled back to the top, so the card itself is on screen and not the previous card's rulings.
   // On a phone that is the dialog content scrolling, not the card.
   await expect(title).toBeInViewport()

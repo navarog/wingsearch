@@ -70,6 +70,8 @@ test('the focused tile shows a focus ring, and a clicked one does not', async ({
   expect(await outline()).not.toBe('none')
 
   await page.keyboard.press('Enter')
+  // Escape waits for the card that Enter opens: sooner, nothing hears the key and the card opens after it.
+  await expect(dialog(page)).toHaveCount(1)
   await closeWithEscape(page, tile)
   await page.mouse.click(5, 5)
   await tile.click()
