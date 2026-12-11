@@ -45,7 +45,13 @@
         background-position: -35px -17.5px;
     }
 
+    // The name's box is as wide as the name is in the site's own face, whatever face draws it:
+    // while that face is on its way a font of the device draws the name wider, and the bar's
+    // controls after it are not to move when the face arrives.
     .site {
+        width: 5em;
+        overflow-x: clip;
+        white-space: nowrap;
         font-family: var(--ws-f-head);
         font-size: var(--ws-t-h3);
         line-height: 1;
@@ -54,6 +60,9 @@
     }
 }
 
+// A control's box has a least width in its own letters' size, which a short word is inside in the
+// site's face and in a font of the device, plain and bold: so nothing in the bar moves when the
+// face arrives or when a button of the pair is marked.
 button {
     font-family: var(--ws-f-text);
     font-size: var(--ws-t-small);
@@ -66,6 +75,7 @@ button {
 
 .back {
     flex: none;
+    min-width: 5.5em;
     min-height: 44px;
     padding: 0 14px;
     border: 2px solid var(--ws-band-edge);
@@ -83,7 +93,7 @@ button {
     border-radius: var(--ws-r-pill);
 
     button {
-        min-width: 64px;
+        min-width: 5em;
         min-height: 44px;
         padding: 0 var(--ws-s4);
         border: 0;

@@ -66,6 +66,16 @@
     padding: var(--ws-s4) var(--page-side) var(--ws-s6);
 }
 
+// From 761px the room beside the page is the ground's own and no part of the page: a click there
+// leaves the card. On a narrower screen the page is as wide as the screen, and nothing is beside it.
+@media (min-width: 761px) {
+    .sheet {
+        max-width: min(1180px, calc(100% - 2 * var(--page-side)));
+        padding-right: 0;
+        padding-left: 0;
+    }
+}
+
 // Until the card's symbols and the page's fonts are here the page is its ground with nothing on it.
 // Its content is laid out all the same and has its room: what arrives changes places inside the
 // page, and none of that is seen. `visibility`, not `display`: the fonts are only asked for by a

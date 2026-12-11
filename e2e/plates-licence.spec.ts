@@ -1,5 +1,5 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, ANALYTICS } from './fixtures'
+import { test, expect, searchBox, tiles, ANALYTICS, PARTS_OF_A_PAGE } from './fixtures'
 import { MADE_UP_1955_CREDIT, flatPicture } from './made-up-plate.mjs'
 import {
   ATTRIBUTION_CREDIT, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, OWN_WORK_CREDIT, SPEAKS_AS_HOLDER_CREDIT, WAIVED_CREDIT,
@@ -610,14 +610,14 @@ for (const [width, height] of [[1200, 800], [1424, 900]]) {
         await route.continue()
       })
       /** Where every part of the sheet begins, from the sheet's own top, and how tall the sheet is. */
-      const parts = () => page.locator('.card-page .sheet').evaluate(sheet => {
+      const parts = () => page.locator('.card-page .sheet').evaluate((sheet, partsOfAPage) => {
         const top = sheet.getBoundingClientRect().top
         const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
         return {
-          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
+          parts: [...sheet.querySelectorAll(partsOfAPage)].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
           sheet: Math.round(sheet.getBoundingClientRect().height * 10) / 10,
         }
-      })
+      }, PARTS_OF_A_PAGE)
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
       for (const id of TALLEST) {

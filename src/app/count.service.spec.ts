@@ -1165,10 +1165,10 @@ describe('CountService', () => {
       ])
     })
 
-    it('has a family for thirteen controls, and says the member in small letters, digits and hyphens', () => {
+    it('has a family for fourteen controls, and says the member in small letters, digits and hyphens', () => {
       expect(CONTROL_FAMILIES).toEqual([
         'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-expansions', 'filter-packs', 'filter-card-kinds',
-        'filter-habitats', 'bonus-filter', 'bird-part-jump', 'bird-part-box', 'bird-map-switched', 'search-typed',
+        'filter-habitats', 'bonus-filter', 'bird-part-jump', 'bird-part-box', 'bird-map-switched', 'card-page-jump', 'search-typed',
       ])
       const { count, sent, pass } = browse()
       count.visit('list')
@@ -1183,11 +1183,17 @@ describe('CountService', () => {
       count.used('bonus-filter', A.bonus)
       count.used('bird-map-switched', 'seen')
       pass(2000)
+      // The pair in the bar of a bird's page: one name for both buttons, and which of the two it was.
+      count.used('card-page-jump', 'bird')
+      pass(2000)
+      count.used('card-page-jump', 'card')
+      pass(2000)
 
       // Of two controls used in one moment both names leave before which one either was.
       expect(names(sent).slice(1)).toEqual([
         'filter-food', 'filter-food-wild-food', 'filter-food-no-food', 'filter-packs', 'filter-expansions', 'filter-packs-promo-ca',
         'filter-expansions-core', 'bonus-filter', 'bird-map-switched', `bonus-filter-${A.bonus}`, 'bird-map-switched-seen',
+        'card-page-jump', 'card-page-jump-bird', 'card-page-jump-card',
       ])
     })
 
@@ -1887,7 +1893,8 @@ describe('CountService', () => {
       'filter-nest': Object.keys(query.nest).length, 'filter-beak': Object.keys(query.beak).length,
       'filter-expansions': Object.keys(query.expansion).length, 'filter-packs': Object.keys(query.promoPack).length,
       'filter-card-kinds': 3, 'filter-habitats': Object.keys(query.stats.habitat).length,
-      'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'card-page-jump': 2, 'search-typed': 4,
+      'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'card-page-jump': 2,
+      'search-typed': 4,
       'view-card-bird': birdCards.length, 'view-card-hummingbird': HummingbirdCards.length, 'view-card-bonus': BonusCards.length,
       'language-shown': LANGUAGE_CODES.length,
     }
@@ -1944,7 +1951,7 @@ describe('CountService', () => {
         ...Object.keys(query.colors), ...Object.keys(query.food), ...Object.keys(query.nest), ...Object.keys(query.beak),
         ...Object.keys(query.expansion), ...Object.keys(query.promoPack), ...Object.keys(query.stats.habitat), ...Object.keys(query.stats),
         ...BonusCards.map(card => card.id), 'lead', 'size', 'habitat', 'food', 'nesting', 'behaviour', 'range', 'conservation', 'fun',
-        'names', 'sources', 'seen', 'text', 'sentence', 'nothing', ...LANGUAGE_CODES, A.birdWithPart, A.hummingbirdWithout,
+        'names', 'sources', 'seen', 'card', 'bird', 'text', 'sentence', 'nothing', ...LANGUAGE_CODES, A.birdWithPart, A.hummingbirdWithout,
         ...(NO_MEMBERS as (string | number)[]),
       ])]
       for (const control of [...CONTROL_NAMES, ...VIEW_NAMES, ...FAMILIES, ...NO_CONTROLS])

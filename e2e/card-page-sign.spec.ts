@@ -6,9 +6,10 @@ import { type Frame, type Shift, holdBack, watchThePage } from './page-watch'
 // symbols and the page's fonts are here (card-page.spec.ts), so for that time a visitor has the bar
 // and an empty sheet. Two things are held here about that time:
 //
-// - The bar has its cross from its first frame. It is a character of a font the device has; the
-//   close icon it replaced was a glyph of the icon font, one of the files that are late, so the bar
-//   stood empty, or spelt the icon's name out in letters, and a page that waited could not be left.
+// - The bar has its way out, "Back", from its first frame. It is a word, which a font of the device
+//   draws until the site's face is here, in a box that is as wide with either; a close icon was a
+//   glyph of the icon font, one of the files that are late, so the bar stood empty, or spelt the
+//   icon's name out in letters, and a page that waited could not be left.
 // - A sheet that has been empty for half a second says the card's name and "Loading…", faded in
 //   over the empty sheet, and tells a screen reader "Loading…" once. It takes no room and no press,
 //   and goes when the page is shown. A page that is shown sooner never shows it: on an ordinary
@@ -69,7 +70,7 @@ const signUp = (page: Page): Promise<Up> => page.waitForFunction(() => {
   const card = document.querySelector('.card-page')
   const bar = card.querySelector('app-card-page-bar')
   const hit = document.elementFromPoint(at.left + at.width / 2, at.top + at.height / 2)
-  const cross = rect(bar.querySelector('button.close'))
+  const cross = rect(bar.querySelector('button.back'))
   return {
     name: seen.querySelector('.sign-name').textContent,
     line: seen.querySelector('.sign-line').textContent,
@@ -92,7 +93,7 @@ const barPlaces = (page: Page) => bar(page).evaluate(el => Array.from(el.childre
   return [rect.left, rect.right, rect.top, rect.bottom]
 }))
 
-/** What the frames of one load say of the cross and the sign. */
+/** What the frames of one load say of "Back" and the sign. */
 function read(all: Frame[]) {
   const first = all.findIndex(frame => frame.shown)
   const held = first < 0 ? all : all.slice(0, first)
@@ -102,7 +103,7 @@ function read(all: Frame[]) {
   // a dialog fades in, and in the frame it is made in it is not seen at all.
   const inSight = all.find(frame => frame.barSeen > 0)
   return {
-    /** Frames in which the bar had no cross. */
+    /** Frames in which the bar had no "Back". */
     withoutCross: all.filter(frame => !frame.control).map(frame => Math.round(frame.after)),
     /** For how long the sheet was empty in sight: from the first frame the page is seen in to the first with its content. */
     emptyFor: first < 0 || !inSight ? Infinity : all[first].clock - inSight.clock,
@@ -127,7 +128,7 @@ function read(all: Frame[]) {
   }
 }
 
-test('a page whose files are late has its cross from the first frame, and after half a second says the card\'s name and "Loading…"',
+test('a page whose files are late has "Back" in its bar from the first frame, and after half a second says the card\'s name and "Loading…"',
   async ({ page }) => {
     await page.addInitScript(watchThePage)
     const connection = await slowConnection(page)
@@ -165,7 +166,7 @@ test('a page whose files are late has its cross from the first frame, and after 
 
     const load = read(await frames(page))
     expect(load.held.length, 'frames in which the sheet was empty').toBeGreaterThan(10)
-    expect(load.withoutCross, 'frames in which the bar had no cross, by when they came').toEqual([])
+    expect(load.withoutCross, 'frames in which the bar had no "Back", by when they came').toEqual([])
     // The half second is counted from the first frame in which the page can be seen, not from the
     // frame before it, in which the page is put into the document: how long the browser takes to
     // draw that one is the device's, and on a slow one the sign came a tenth of a second after the bar.
@@ -183,7 +184,7 @@ test('a page whose files are late has its cross from the first frame, and after 
 
 // The second card of a visit, reached by a ruling's link in the page that is open: the page is not
 // closed for it, the sheet is emptied and held back anew, and the sign is the next card's.
-test('an open page that moves to a card whose symbols are late has the cross all the while, and the next card\'s sign', async ({
+test('an open page that moves to a card whose symbols are late has "Back" all the while, and the next card\'s sign', async ({
   page,
 }) => {
   await page.goto(`card/${KINGFISHER.id}`)
@@ -193,7 +194,7 @@ test('an open page that moves to a card whose symbols are late has the cross all
   // The symbols the next card has and the first has not are late.
   const symbols = await holdBack(page, SYMBOLS)
   symbols.hold()
-  // With the focus on the cross. The link is followed without a press on it, which would take the focus.
+  // With the focus on "Back". The link is followed without a press on it, which would take the focus.
   await cross(page).focus()
   await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().dispatchEvent('click')
 
@@ -201,7 +202,7 @@ test('an open page that moves to a card whose symbols are late has the cross all
   expect(up.name).toBe(MOORHEN.name)
   expect(up.told).toBe('Loading…')
   await expect(cross(page)).toBeVisible()
-  // The cross is not held back with the sheet, so the focus it has stays with it.
+  // "Back" is not held back with the sheet, so the focus it has stays with it.
   await expect(cross(page)).toBeFocused()
   symbols.letGo()
   await expect(heldBack(page)).toHaveCount(0)
@@ -211,9 +212,9 @@ test('an open page that moves to a card whose symbols are late has the cross all
   expect(await barPlaces(page)).toEqual(up.bar)
 })
 
-// The point of the cross being there at once: a page that waits can be left. The sign lies over the
+// The point of "Back" being there at once: a page that waits can be left. The sign lies over the
 // page and must not be in the way of that.
-for (const way of ['the cross', 'Escape'] as const) {
+for (const way of ['"Back"', 'Escape'] as const) {
   test(`a page that waits can be left by ${way} while its sign is up`, async ({ page, isMobile }) => {
     const connection = await slowConnection(page)
     await page.goto('./')
@@ -240,7 +241,7 @@ for (const way of ['the cross', 'Escape'] as const) {
 }
 
 // Nothing is held back here: the files come as the local server sends them. A page that is shown
-// within the half second must show no sign and tell nothing, and the bar has its cross in every
+// within the half second must show no sign and tell nothing, and the bar has "Back" in every
 // frame. How long a page takes is the machine's, so a load that took longer is not held to the
 // first (it is held to the rule of the test above: no sign before the half second), and at least
 // one of the loads has to have been an ordinary one.
@@ -276,7 +277,7 @@ test('a page that is shown within half a second shows no sign and tells a screen
     expect(load.told, 'what the status line said').toEqual([])
   }
   for (const load of loads) {
-    expect(load.withoutCross, 'frames in which the bar had no cross').toEqual([])
+    expect(load.withoutCross, 'frames in which the bar had no "Back"').toEqual([])
     expect(load.soon, 'frames with the sign sooner than half a second after the page was first seen').toEqual([])
     expect(load.early, 'frames in which the sign was seen before its half second').toEqual([])
     expect(load.toldEarly, 'frames in which the line had words before the sign showed').toEqual([])
