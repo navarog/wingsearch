@@ -10106,39 +10106,20 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     the tests of the other state are skipped,
     so the browser tests of the filter shown run only on a build made with the flag set,
     which CI does not make.
-  - **In the panel** the switch's row goes, and what follows the promo packs is the "Bird display" field, with Reset after it (see "Asset packs").
-    Until the field was in the panel for every search text,
-    nothing took the row's place:
-    from 461px the open panel was 42px shorter without the switch and Reset stood 42px further up,
-    and up to 460px Reset went up beside the promo packs wherever it fitted there.
-    With the field,
-    from 461px the field stands under the promo packs and Reset under the field,
-    and the nest symbols and the four sliders,
-    which share the left-hand column's height,
-    stand further apart for it (at 1280x800 each slider 16.6px further from what is above it than while the field was hidden).
-    The promo packs stand 8px nearer to the Expansions list there than with the switch drawn: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
-    Up to 460px the right-hand column is a row that wraps:
-    up to 435px the field starts the line that Reset ends,
-    and from 436 to 460px the field fits beside the promo packs and Reset is alone on the line under it.
-    `margin-left: auto` keeps Reset at the right end of whichever line it is on, because a lone item of that row stands at the left.
-    Reset stood there at some widths while the switch was drawn:
-    from 454 to 460px,
-    alone under the line of the packs and the switch,
-    and up to 417px,
-    alone under the switch and the "Bird display" field,
-    which was then drawn only for one search text.
-    At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
-    The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts.
-    Those with the switch drawn were read while the language select stood in the panel's right-hand column.
-    The language picker's button stands there now and is as wide as the name of the language in use,
-    so those widths follow the language as well,
-    and they were not read again;
-    the two of the field without the switch were read again with the button there,
-    in English,
-    and were 451 and 452px while the select stood there;
-    `e2e/fan-art-filter.spec.ts` holds the rule,
-    Reset at the right end of its line up to 460px,
-    and not the widths.
+  - **In the form** the switch's row goes, and what follows the promo packs is the "Bird display" field, which ends the form (see "Asset packs").
+    Reset follows the field in the order of Tab and stands in the foot of the filters' frame, at the foot's right end, at every width (see "The band, the search row and the filters' frame").
+    While the filters were a panel Reset stood in the form itself,
+    after the field,
+    and where it stood by the window's width was read for that panel:
+    under the field from 461px,
+    and up to 460px,
+    where the right-hand column is a row that wraps,
+    at the right end of whichever line it was on.
+    The promo packs stand 8px nearer to the Expansions list than with the switch drawn: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
+    `e2e/fan-art-filter.spec.ts` holds the field to following the promo packs,
+    the foot to following the field,
+    and Reset to ending the foot on one line with the button that shows the cards,
+    at every width up to 460px.
   - **What the flag does not hide**:
     the card data's three columns and `fan-art.ts`,
     the strings and their rows in the language files and the workbooks,
@@ -10385,23 +10366,23 @@ so the field's box in the row is as tall as with a short name and nothing beside
 That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .assetPack-wrapper`):
 while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
 with the name on one line.
-Up to 435px it starts the line that Reset ends.
-From 436 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than at 435px.
-(Those two widths were read in English with the language picker's button in that column; while the language select stood there they were 451 and 452px.)
-**With the field in it the open panel is taller than it was while the field was hidden**: by 66px at 1280x800 and at 390x844 and by 26px at 320x568, measured on a first visit.
-From 461px the field stands where Reset stood, under the promo packs, and Reset under the field.
-The right-hand column holds the language picker's button too and is the taller of the panel's two columns there, so the panel grows by the field's whole row.
-**At 1280x800 Reset then ends 24px under the window's lower edge while the page is at its top**, where it ended 43px above it: the page has to be scrolled that far for the whole button.
-(While the language's control stood in the search row the left-hand column was the taller one, the panel grew by 35px, and Reset ended 26px above that edge.)
-From 379 to 460px Reset stood beside the promo packs while the field was hidden and is on the line under them now,
-so the panel is taller by more there (66px up to 435px, 63px from 436px) than up to 378px (26px).
-The closed panel and the first card are where they were.
+The field ends the form: Reset, which followed it while the filters were a panel, stands in the foot of the filters' frame (see "The band, the search row and the filters' frame").
+In a form up to 412px wide the right-hand column is a row that wraps,
+and the field stands beside the promo packs where it fits there and on the line under them where it does not;
+the widths at which it fits were read while the filters were a panel,
+and not again.
+While the filters were a panel,
+the open panel was taller with the field in it than while the field was hidden,
+by 66px at 1280x800 and at 390x844 and by 26px at 320x568,
+and at 1280x800 Reset ended 24px under the window's lower edge while the page was at its top;
+in the frame Reset is in a foot that stays in view,
+and those heights were not read again.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
 390 and 320px,
-the Fan Art toggle (while it is drawn),
-Reset and the panel to standing where they stand with "Silhouettes" chosen,
+the field and the Fan Art toggle (while it is drawn) to standing in the form where they stand with "Silhouettes" chosen,
+the form to being as large as with that name,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
 

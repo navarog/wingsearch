@@ -227,6 +227,11 @@ test('a language\'s rulings file is asked for when a ruling is first shown, once
   expect(await says(rulings.nth(1).locator('> span:not(.marks)')), 'a ruling without a translation').toBe('en ltr')
 
   // More rulings, in other places of the same visit: the file is not asked for again.
+  // The pointer still rests where the bird's tile was pressed, and on the page that opened that can
+  // be the line of the note on the card's texts, whose box shows under the mouse and takes the first
+  // Escape for itself. It is taken off the page's text, so that Escape is the card's.
+  await page.mouse.move(2, 2)
+  await expect(dialog(page).locator('app-translation-note .box.shown')).toHaveCount(0)
   await page.keyboard.press('Escape')
   await expect(dialog(page)).toHaveCount(0)
   await searchBox(page).fill(BONUS['Bonus card'])
