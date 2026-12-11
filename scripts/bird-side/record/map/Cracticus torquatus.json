@@ -1,0 +1,24 @@
+{
+ "bird": "Cracticus torquatus",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "all-year",
+   "words": "a permanent resident in New South Wales and South Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "all-year",
+   "words": "a permanent resident in New South Wales and South Australia",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Colonists of Swan River",
+   "why": "the book gives here a name that colonists used for the bird, which is a name and not a place; and Swan River is a river, for which the map’s set has no area",
+   "fact": "nd1"
+  }
+ ]
+}

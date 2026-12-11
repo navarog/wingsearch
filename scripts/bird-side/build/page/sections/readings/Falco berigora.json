@@ -1,0 +1,750 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco berigora",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have said that this falcon, like other firehawks of Australia, picks up burning sticks and drops them, to spread the fire and prey on the animals that flee.",
+   "key_sha256": "4e89c43418e7aa9ff4cf2b67fa34bdae616b26610edd209e0fc42c65eafcc769",
+   "note": "The grounds say brown falcons and […]\". The line keeps the hedge \"have been said\" as \"People have said\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "According to Audubon, the evidence is anecdotal: 14 first-hand accounts, from Aboriginal people, Australian firefighters and historical writings.",
+   "key_sha256": "bfa4133900351ca23de7b0e404743873655f77ab66369c8cfbfc7e96d9b598a0",
+   "note": "Audubon's words: \"anecdotal evidence ... personal testimonies by […] ... 14 firsthand narratives\". The line matches the source, the count and the three kinds of witness.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season one habit marks it out: it gives a loud, high cackle, like a hen that is laying, and screeches, as it flies.",
+   "key_sha256": "f0ae510f5321834503474e6279fe43d231c955eb5d28047fc01934113beb0af4",
+   "note": "The grounds read \"A distinctive aspect […] ... in the breeding season ... loud, high pitched […]\". The line keeps the season, the comparison and the time in flight.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s length: usually 40–50 cm",
+   "key_sha256": "8519adbfdfc439cc1a60ffdf111f1b7a764e19010295cb2c93ec9a735cea96d3",
+   "note": "The grounds say \"Adults are usually […]\". The name, the span, the unit and the hedge \"usually\" are all the sentence's.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of these falcons are pale, some dark, with various kinds in between. Either way, the upper parts and the wing’s covering feathers are usually dark brown.",
+   "key_sha256": "1e27478b7c5194df84e1c5dff36072c332bf07ae1bb7209944ff4b18bb597181",
+   "note": "The grounds give \"light and dark […]\" and \"Both morphs usually […]\". \"Either way\" refers to the pale and dark morphs, as \"Both morphs\" does, and \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below, a dark bird is mostly dark, though some light streaks are common; a pale bird is white with brown streaks, sometimes heavy, and may show strikingly white feathers under the tail.",
+   "key_sha256": "49c915aff45c3b1b3bcbfe1a32c6db5763a10f6ce591762187fe8ef7567818cd",
+   "note": "The grounds say \"predominantly dark under […]\", \"white underparts ... varyingly streaked with […]\" and pale birds \"may also have […]\". The line keeps every hedge.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically the head is red-brown with thin black streaks, the crown light and the chin off-white.",
+   "key_sha256": "fa02546c5c096ee8bc7bcc2d2ce808c05cfb4730a290981e07913e45cdf2e71f",
+   "note": "The grounds say \"typically have red […]\". The line keeps \"typically\" and every part.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings are red-brown with spots, their quills dark brown. The beak is light blue-grey, the eyes brown.",
+   "key_sha256": "5fa97d99528bba4f94bbd782c7ec7bfb123b99737d72028317e6e59d0a38f7a5",
+   "note": "The grounds say \"Wings are a […]\" and \"Beaks are light […]\". The line matches them.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats small mammals, house mice among them, and young rabbits in summer.",
+   "key_sha256": "10a570108d1f5cb21efc1eb3682fe973e15c33646f3f95917a03a5fb61ac388b",
+   "note": "The grounds say \"eats small mammals […]\" and \"young rabbits in […]\". The line matches them.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes small birds, lizards and snakes, and all sorts of animals without a backbone: above all beetles, crickets, grasshoppers and caterpillars.",
+   "key_sha256": "7a8ccabbfae60bc48851f732158a7c29991a56c8c929a199974639592f681c96",
+   "note": "The grounds say \"small birds, lizards […]\". \"Above all\" is a fair rendering of \"particularly\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, insects make up most of what it eats.",
+   "key_sha256": "ead40e24d7ab531f912d757c70e784c20fc12c4f781cd1c871c03176e713255b",
+   "note": "\"Insects form the […]\" carries \"most of what it eats\" in winter.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1848 book, on the birds of Van Diemen’s Land and New South Wales: their principal food is carrion, reptiles and insects, though they sometimes catch birds and small four-footed animals.",
+   "key_sha256": "50add073fce68dc77afafbcc2cef3c8be9e3c7ceff20e5ccf8d92d82cb260ef1",
+   "note": "The diet words match \"principal food consists of carrion, reptiles and insects\" and \"sometimes captures and preys upon birds and small quadrupeds\". But the book is The Birds of Australia; the grounds say only that this species is distributed over Van Diemen's Land and New South Wales, not that the book is about the birds of those lands.",
+   "rests_on": [
+    "food1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer cut several open and found their crops crammed with insects.",
+   "key_sha256": "1c526b0f702cb179f5b14b1c6ed246eb8f44a9de9a288a55f00df3557ce9d629",
+   "note": "\"the crops of several that I dissected were literally crammed with the latter kind of food\": the latter is insects.",
+   "rests_on": [
+    "food1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "53ea8b4bb0984e94a12d7806ac7671b5f6eed4532bef47a9cf553e8f156cb8c1",
+   "note": "\"lays between two […]\" matches 2–5 eggs.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from June to November. Its nest is usually an old one, a larger passerine’s or another kind of hawk’s; now and then it nests in a hollow limb of a tree.",
+   "key_sha256": "b730a8ea8c07689ac2973300781ae95ba9f54436a9da1da8455d0a763084b29c",
+   "note": "\"breed from June […]\": the months and both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book found it breeding in October and November in Van Diemen’s Land and New South Wales, with the nests on the highest branches of lofty eucalypts.",
+   "key_sha256": "bcc9e4c176cb9df9c2aa6f9d38b46669558adddad2ed5617d75295c5dda59284",
+   "note": "\"I discovered the Ieracidea Berigora breeding in the months of October and November both in Van Diemen's Land and New South Wales... on the highest branches of the lofty Eucalypti\" matches the line, and the grounds give 1848.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls those nests about the size of a crow’s, of sticks outside, lined with strips of stringy bark, leaves and the like.",
+   "key_sha256": "1c625fff6f096f8ad39a53243e5bfdc8608171234ee3aee7ea3a86401a41c058",
+   "note": "\"similar in size to that of a Crow, it is composed outwardly of sticks, and lined with strips of stringy bark, leaves, &c.\" carries the line.",
+   "rests_on": [
+    "size1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are spotted and blotched with red and brown.",
+   "key_sha256": "3c3983e0e7dc7f0266fdd0d936819cba79de532de2920d530f231097bf8dbd0c",
+   "note": "\"eggs that have […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the 1848 book the eggs of those nests most often have a buffy white ground, covered nearly all over with reddish brown.",
+   "key_sha256": "d9c73e1c425256a7c992ef9e5f1b32d4507867665a4a9b6cb347c94ac5fc270b",
+   "note": "The book says \"the prevailing colour is,—the ground buffy white, covered nearly all over with reddish brown\", which names the dominant colouring, and it stresses that the eggs \"vary so much in colour, that they are seldom found alike\". \"Most often\" turns this into a claim of frequency that the words may not carry.",
+   "rests_on": [
+    "size1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often gives a loud, cackling call.",
+   "key_sha256": "36e2ef9bab3e09a66d2637c0a690ade607f4ee4d34168a2f04ab1641660ebec5",
+   "note": "\"a loud cackle […]\" carries \"often gives a loud, cackling call\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book finds the birds of Van Diemen’s Land and New South Wales neither so bold nor so daring as the typical falcons.",
+   "key_sha256": "36c536daf75352839dfc3b125f210fca1818a40019b6bce1d359e64788208a1c",
+   "note": "The book says 'neither so bold nor so daring as the typical Falcons' of the species it calls 'universally distributed over Van Diemen's Land and New South Wales'. The 1848 book is correctly named.",
+   "rests_on": [
+    "habits1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Those birds, it says, hover much as true kestrels do, and often soar and skulk about like harriers.",
+   "key_sha256": "44f6551540ad043dd7637fcbf436926a87031d7a42caa995e6b400c710a0178e",
+   "note": "The line rests on 'partakes much of the habits and actions of the true Kestrils, particularly in the mode in which it hovers' and 'often soars and skulks about after the manner of the Harriers'. The 'often' is kept.",
+   "rests_on": [
+    "habits1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says its birds are generally met with in pairs, and perch after the morning meal on dead branches of nearby eucalypts until hungry again.",
+   "key_sha256": "9457f740d9201d2dcfa676aa5eae42f450f8c8c4d734afe8027e5106c123ce38",
+   "note": "The line keeps 'generally to be met with in pairs' and 'After the morning meal it perches on the dead branches of the neighbouring Eucalypti until hunger again impels it'. Leaving out the flocks is an omission, not a fault.",
+   "rests_on": [
+    "food2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania, for the book’s “Van Diemen’s Land”, and New South Wales are filled. The book’s western and north-western Australia and its downs near Yarrundi are not drawn.",
+   "key_sha256": "8f16339b4bf16a23f8bce429bee6dba1620748a11c374dafb652ea0df7ed6db1",
+   "note": "The map ground lists Tasmania and New South Wales as filled for the book's 'Van Diemen's Land and New South Wales'. It names western and north-western Australia and the downs near Yarrundi as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range3",
+    "name1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia and New Guinea are the home of this fairly large falcon.",
+   "key_sha256": "90c18ab0583f81fc5a0f63429064d779bcf5bd8fa3d1cec13d1ad83169b9469d",
+   "note": "The source says 'a relatively large […]'. 'Fairly large' is a plain rendering of 'relatively large'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western and north-western Australia, an 1848 book says, a nearly allied species represents this bird; its writer named it occidentalis.",
+   "key_sha256": "843654fd656c6ac7bb535ecbefb7a35898c2c9dc3ee1cd72c10bf04e9e9f9328",
+   "note": "The source says 'represented in western and north-western Australia by a nearly allied species, to which I have given the name of occidentalis'. The 1848 book is named as in the grounds.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To show its numbers, the writer of an 1848 book says he had frequently seen from ten to forty on a single tree.",
+   "key_sha256": "cf8964730844e382ac2f37f9c081b0c8f51b0ed385652756ede239e10eaf0048",
+   "note": "The source says 'To give an idea of the numbers ... I have frequently seen from ten to forty on a single tree'. The figures and the 'frequently' are kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Down on the ground, this falcon often chases insects.",
+   "key_sha256": "d69122f550b1d9d689954b85e0f7d062e7d1e811f6c9ecf249bd1641980df7cd",
+   "note": "In the source, 'often chase the […]' belongs to a sentence about winter, when 'Insects form the […]'. The line drops that winter frame and may read as true all year.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When hordes of caterpillars infest the newly sprung herbage, says an 1848 book, the birds it knew gather in flocks of many hundreds.",
+   "key_sha256": "28a4319d67ce51b2339c4ce7af9f4772fa81c82924b4e4c201e95fe7c3bd0a31",
+   "note": "The source says 'at those seasons when hordes of caterpillars infest the newly-sprung herbage it congregates in flocks of many hundreds'. The line matches it.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer saw this himself in the spring of 1840, on the downs near Yarrundi, on the Upper Hunter.",
+   "key_sha256": "312394b11fc5376c472eb58f7b99262738198313d40a4aa7502fcfde1e373b66",
+   "note": "The source says 'a fact I myself witnessed during the spring of 1840, when the downs near Yarrundi, on the Upper Hunter'. The time and place both match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1848 book the eggs differ so much in colour that they are seldom found alike, even in one nest.",
+   "key_sha256": "2040114ca172f7149dc57e0601d432a92223da1f793d96a738ba3cd228de293d",
+   "note": "Gould 1848 says the eggs \"vary so much in colour, that they are seldom found alike, even in the same nest\"; the line keeps \"seldom\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Berigora, the second word of its scientific name, has Aboriginal origins.",
+   "key_sha256": "f72cb8e7b5b729639910e482deb7ba90e8a0b650691fc2814e6d7ca2e5348822",
+   "note": "\"The species name […]\", and \"Falco berigora\" shows it is the second word of the name.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book gives “Berigora” as a name used by Aborigines of New South Wales.",
+   "key_sha256": "21b1f326be2e4e01643c68c1c2859a3dd4626a1e6b72c47dd1a111e8661f4963",
+   "note": "Gould 1848 gives \"Berigora, Aborigines of New South Wales.\"",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book heads its account “Ieracidea berigora. Brown Hawk.” and gives “Brown Hawk” as the name among the colonists of Van Diemen’s Land.",
+   "key_sha256": "787d34c8f3b941cf6e418119f36fda6251ddd5d8d99f6824410d47a7951bf0fa",
+   "note": "The 1848 book is headed \"IERACIDEA BERIGORA. Brown Hawk.\" and gives \"Brown Hawk, Colonists of Van Diemen's Land.\"",
+   "rests_on": [
+    "H:s",
+    "name22"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also gives the name “Orange-speckled Hawk of the Colonists”.",
+   "key_sha256": "3b62cc9ce362fc612758bbedcb1ff8f3c19e10272e0091967628a7d095fdab41",
+   "note": "The book gives \"Orange-speckled Hawk of the Colonists.\"",
+   "rests_on": [
+    "name21"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan that this page may show. Read for it: Wikipedia, “Brown falcon”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one. Gould, The Birds of Australia, vol. 1, 1848: none in the heading and the eleven passages held. Wikidata, item Q605547, as it stood on 14 November 2026: one wingspan, 101.5, whose only source is the Handbook of the Birds of the World, a work this site links and never copies; so this page does not show it.",
+   "key_sha256": "4d61b619dff163c933e19fbfcf290419ec763606064bfd9bfe7a01e2de6cd66c",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan, and no Gould passage does. Wikidata's only wingspan, 101.5, is sourced only to the Handbook of the Birds of the World, as the line says."
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Brown falcon”, the revision of 15 November 2026: no sentence speaks of either. Wikidata, item Q605547, as it stood on 14 November 2026: the status alone. Gould, The Birds of Australia, vol. 1, 1848: how many its writer saw at one time, and nothing on either, in the heading and the eleven passages held.",
+   "key_sha256": "d6bdb17ff3b2ed38d2639be553ccad3640cd9f044cae8282dccffda84ccd5314",
+   "note": "The article speaks of no threat and no rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata has only P141. Gould gives only \"from ten to forty on a single tree\", which matches \"how many its writer saw at one time\"."
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a flying beetle for “beetles”.",
+   "key_sha256": "94bbfa0e6e69772f1f67bc609f568e314ddcb847ba6ef8ad02d300ed24e99851",
+   "note": "Both pictures are held as stand-ins: the rodent the reader saw as \"a mouse or a rat\" stands for \"small mammals\", and the scarab-like flying beetle for \"beetles\". Both words stand in the diet sentences.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “represented in western and north-western Australia by a nearly allied species”, and the map does not draw it: the book says another species, as it counts them, lives there in the place of the bird of its account.",
+   "key_sha256": "f175ff2e183083c7382e7cbad39b1b6c51ad96430911ba28f5859cb29dd85b59",
+   "note": "Gould says the bird \"is represented in western and north-western Australia by a nearly allied species, to which I have given the name of occidentalis\". That is another species in its place, as the note says.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the downs near Yarrundi, on the Upper Hunter”, and the map does not draw it: downs near one place, where the writer saw the flocks in one spring: a district, not a land.",
+   "key_sha256": "2a95b8852a5b9c8939c9c491d612b2d50867602c5625d45c773f7602698ead92",
+   "note": "Gould saw the flocks \"during the spring of 1840, when the downs near Yarrundi, on the Upper Hunter, were infested\". That is one spring at a local district, not a land of the map.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania and New South Wales are filled from a book of 1848; New Guinea for a sentence of Wikipedia’s. Australia is not filled as a whole: that fill would cover the book’s two lands. The west and north-west of Australia are not drawn: the book has “a nearly allied species” there. The downs near Yarrundi, “on the Upper Hunter”, are not drawn: a district, not a land.",
+   "key_sha256": "46d51c1b9e2d254f220fd66f37a71333178ba47ca875233531e16960d63412ff",
+   "note": "The note matches the map and the grounds. The book's \"universally distributed over Van Diemen's Land and New South Wales\" fills two lands, Wikipedia's \"native to Australia […]\" fills New Guinea, the west and north-west are \"represented … by a nearly allied species\", and Yarrundi on the Upper Hunter is a district.",
+   "rests_on": [
+    "range3",
+    "wp:lead/p1/s1",
+    "name1",
+    "food2",
+    "wp:lead/p1/s1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “universally distributed over Van Diemen’s Land and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9dfb60a1961f269b235be65226407044cd714585b65df3cccb2f5478c6307c99",
+   "note": "\"Van Diemen's Land\" is the older name of Tasmania, and \"universally distributed over\" says the bird is found there, which is what Lives means.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “universally distributed over Van Diemen’s Land and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0cb769825dbf8ab34de2979e817d251f30c9ff5701a9761c54b117cba1e2d4ec",
+   "note": "The book names \"New South Wales\" directly and says the bird is \"universally distributed over\" it, which carries Lives. The 1848 colony was larger than the state, so the area as drawn holds nothing the words do not cover.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f6a99fba7e77d8669f23a6f848f6997074c66c99e0b4351c82cc1f0542ff0d81",
+   "note": "\"Native to Australia […]\" names New Guinea as the bird's land with no hedge. Under the ruling a name that holds several areas of the set fills all of them, here the PNG main part, Papua and Papua Barat.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The falcon said to spread fire",
+   "key_sha256": "c7df10edfe0a6d2685a12dfcccb381fe944a8c468b87d68768b1689f5832cf1a",
+   "note": "The title keeps the hedge of \"have been said […] … to spread fires\", and it claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "4eda83dcc20be1f5b2bbf443d564592e5386a2f81ac9d74584bf03794cfbd344",
+   "note": "Wikidata gives 506 gram, marked \"male organism\" with the role \"adult weight\", so \"a grown male, on Wikidata\" fits.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "00c30aad3159f59969fe24dbc97a9013098689b2bd3aa202e85d2206117a8467",
+   "note": "Wikidata gives 681.4 gram, marked \"female organism\" with the role \"adult weight\", so \"a grown female, on Wikidata\" fits.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "96003fb74c158392086e00b3cad25ba0695bbc22f271c20fd41d15ded5249f7e",
+   "note": "What stands under the title is length (\"usually 40 to […]\"), weights and plumage, beak and eye colours, so \"Size and look\" covers it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "ba75e82d3a08c3bdc7e19d694e40cdfecd19a96f2900484f67955decafaf5ecd",
+   "note": "The quoted words (\"two, and sometimes three in number\") are from John Gould's The Birds of Australia, vol. 1, 1848: a book, and of 1848.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "food3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1848 book, which has this bird spread over Van Diemen’s Land and New South Wales, says its principal food is carrion, reptiles and insects, though it sometimes catches birds and small four-footed animals.",
+   "key_sha256": "1ed33840ce8919ae5b900c5072714c4a2688a1c2bd8caf1adbc08ac129f23c9e",
+   "note": "Gould 1848 says 'universally distributed over Van Diemen’s Land and New South Wales' and 'its principal food consists of carrion, reptiles and insects', though it 'sometimes captures and preys upon birds and small quadrupeds'. The line keeps both the 'principal' and the 'sometimes'.",
+   "rests_on": [
+    "food1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the 1848 book the prevailing colour of those nests’ eggs is a buffy white ground, covered nearly all over with reddish brown.",
+   "key_sha256": "e9dbb6f92ce7005e5f9740220bf21c3ff7ce19fe7d00ab7c01cdec9412b892b7",
+   "note": "The 1848 book says of the eggs 'the prevailing colour is,—the ground buffy white, covered nearly all over with reddish brown'. The line keeps 'prevailing', so it does not hide that the eggs vary.",
+   "rests_on": [
+    "size1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In winter this falcon eats mostly insects, and it often chases them on the ground.",
+   "key_sha256": "c0454a92e3a46c219aa584791cb9ff1410d3839e8ae24beec3c8cc59156503f1",
+   "note": "The sentence says 'Insects form the […]'. 'Mostly' fairly renders 'the bulk', and 'often' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "603",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan that this page may show. Read for it: Wikipedia, “Brown falcon”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one. Gould, The Birds of Australia, vol. 1, 1848: none in the heading and the eleven passages held. Wikidata, item Q605547, as it stood on 14 November 2026: one wingspan, 101.5, whose only source is a handbook that this site links and never copies; so this page does not show it.",
+   "key_sha256": "8d9177b5d02f4f6f6fc305cb38738e75018ea0a273a92974a1da697bb13b191a",
+   "note": "No wingspan appears anywhere in the article: not in its sentences, the box, the captions or the Subspecies list. None of Gould's heading [s] and eleven passages give one either. Wikidata's only wingspan is P2050 \"101.5 Q174728\", \"stated in: Handbook of the Birds of the World\", which matches the line's \"one wingspan, 101.5, whose only source is a handbook\"; the grounds cannot show whether the site copies that handbook."
+  },
+  {
+   "bird": "Falco berigora",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The eggs the 1848 book knew differ so much in colour that they are seldom found alike, even in one nest.",
+   "key_sha256": "a2d32a845e65ac004b7f64568d98fe66c03de65012f07d93a79569385b39f9c4",
+   "note": "Gould's 1848 Birds of Australia, vol. 1, says the eggs \"vary so much in colour, that they are seldom found alike, even in the same nest\"; the line keeps this, the hedge \"seldom\" included, and the source and year match.",
+   "rests_on": [
+    "size1"
+   ]
+  }
+ ]
+}

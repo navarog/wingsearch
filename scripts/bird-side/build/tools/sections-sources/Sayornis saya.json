@@ -1,0 +1,26 @@
+{
+ "bird": "Sayornis saya",
+ "files": {
+  "sections/wikipedia/Say%27s_phoebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Say%27s_phoebe",
+   "fetched": "2026-12-08T00:10:14Z",
+   "bytes": 162186,
+   "sha256": "3f2c8f0431aa51d16c0274a8514567a2448192f02f0bbdfe34b32548eb3e018f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q204055.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q204055.json",
+   "fetched": "2026-12-05T02:46:43Z",
+   "bytes": 130444,
+   "sha256": "45c19f73fd912eb750d0662bc60a139a4a088ec1214168d95a16ebc8c8bc8bb1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q204055.html": {
+   "url": "https://www.wikidata.org/wiki/Q204055",
+   "fetched": "2026-12-08T00:10:24Z",
+   "bytes": 483329,
+   "sha256": "191b0f46ca932b487be7bb40037d1cc583692963247662f5111cf869090579e1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

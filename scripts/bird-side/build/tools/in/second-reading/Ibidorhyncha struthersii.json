@@ -1,0 +1,40 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines: IBIDORHYNCHA STRUTHERSI, in full capitals (ending in a single I), then Vig. in small italics; Red-billed Erolia. in bold upper and lower case.",
+   "words": "IBIDORHYNCHA STRUTHERSI, Vig. Red-billed Erolia."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "five-and-twenty with two hyphens, as in the words.",
+   "words": "It is very much to be regretted that even now, after a lapse of five-and-twenty years, no account has been received of the habits and economy of this singular form."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "unfrequent is so printed, as in the words.",
+   "words": "That its habitat is somewhat restricted is rendered pretty certain from the unfrequent occurrence of specimens in Indian collections."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The T of The (before southern) has a broken top bar in the print and looks a little like I, but reads as T. Nepaul is so spelt in the print, as in the words.",
+   "words": "The southern slopes of the Himalayas from Nepaul to our western frontier are probably the only parts of the country it frequents; at least it is from there only that I have received examples."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "Three semicolons (chest; greyish; coral-red;), horn-colour and coral-red with hyphens, characterized with z, as in the words.",
+   "words": "Considerable difference is observable in the breadth of the black band which crosses the chest; as also in the colouring of the face, which in some specimens is greyish; the bill too, in certain individuals, is reddish horn-colour instead of bright coral-red; the examples thus characterized may probably be females or young male birds which have not yet assumed their full plumage."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "No comma between lores and and throat; nine semicolons; coral-red with a hyphen; all as in the words.",
+   "words": "Forehead, top of the head, lores and throat black; neck pale cinereous, separated from the black of the head and face by a conspicuous streak of white; back and wings ashy grey; across the breast, extending upwards towards the back, a band of black, between which and the grey of the neck is a narrower band of white; under surface white; tail grey, irregularly barred with brownish black; outer feather on each side white, regularly barred with brownish black; these feathers and the next two or three are also tipped with brownish black; bill coral-red; feet red."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Plate has a capital P in the print, as in the words.",
+   "words": "The Plate represents the bird of the natural size, with a smaller figure in the distance."
+  }
+ }
+}

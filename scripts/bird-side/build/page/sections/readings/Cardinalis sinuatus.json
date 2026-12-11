@@ -1,0 +1,1097 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the desert cardinal. The name tells where it lives: in the south-west of North America, and often in dry regions.",
+   "key_sha256": "a1d33e977a9988f0fe35e210d31e9eea140679ee990de3415d2354212d1ef6ce",
+   "note": "The grounds say \"desert cardinal\" and that the name \"refers to it […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a medium-sized songbird with a red crest, red wings and a short, stout bill, and it closely resembles two birds of its own genus: the vermilion cardinal and also the northern cardinal.",
+   "key_sha256": "15a9ae2edd58cbdcaf72b686c464ee77caa597cfeb2c53899c1bff288ac1813d",
+   "note": "The grounds give \"medium-sized\", \"short, stout bill […]\" and \"closely resembles the […]\". The line matches them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s, which calls it the Texan Cardinal Bird, says it does not very closely resemble the Cardinal bird of the Northern States; yet its general form, most of all the long, handsome crest and the long tail, is strictly similar, and its habits are of the same general character.",
+   "key_sha256": "724b4e63baba89756733b940e7ea8ab2089a43531033c5b6d1570cd85eb1ced4",
+   "note": "Cassin (1853–55) names \"The Texan Cardinal Bird\" and writes \"not very closely resembling the beautiful Cardinal bird of the Northern States… general form, particularly its lengthened and handsome crest and long tail, are strictly similar… habits are of the same general character\". The line follows this, and \"1850s\" fits the grounds.",
+   "rests_on": [
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is yellow, stout and rounded, like a parrot’s.",
+   "key_sha256": "3ca806f7761081a931335aa236f483dc642534b0a28b70b93dffeba0a608596b",
+   "note": "The grounds say \"a yellow, parrot […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s calls the bill singularly different from that of any other bird of its genus.",
+   "key_sha256": "ca688652273d6b0a1c254cf5ccf2b565b17f788ef8f0a69c690482d9df31fa0e",
+   "note": "Cassin (1853–55) writes \"The bill… singularly different from that of any other bird of this genus\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, about: 21 cm",
+   "key_sha256": "b1b468ab1e81d8fbac9e49bc96bdb67b672b01c4ad2c42967ed08c667a5c54f7",
+   "note": "The grounds say \"the length for […])\". The line keeps the hedge \"about\" and the unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typical weight: 24–43 g",
+   "key_sha256": "b3e9ae35e17ad44a687dcdfa8dd281fd66a4fe690a901f92b117218d1683066a",
+   "note": "The grounds say \"the typical weight […])\". The number, span and the word \"typical\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the bird is brownish-gray; its breast and its mask are red.",
+   "key_sha256": "283118ddf1f420622326555c49a619eee08564463a8080df7d33f955d00bc5c5",
+   "note": "The grounds say \"predominantly brownish-gray […]\". \"Most of the bird\" is a fair plain word for \"predominantly\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plainest differences between a male and the northern cardinal lie in the colours. Females of the two kinds look much more alike, but the shape of the bill tells them apart.",
+   "key_sha256": "379055853e0db652d7f1ee109d507a0fbe1f590a4f86ccc438513e0d86a18e5f",
+   "note": "The grounds say \"most obvious differences […]\" and that the females \"resemble each other […]\". The line says no more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All year round it lives in mesquite thickets and desert scrub in three states of the United States, and at the edges of woodland in Mexico.",
+   "key_sha256": "027e7e4d8ff525a4cb101f528ace2d3d3ac5cc892898c229180c849c61e3e948",
+   "note": "The grounds say \"year-round resident […]\". Three states is correct, and the year-round claim covers both parts.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers to live along the beds of streams.",
+   "key_sha256": "1b1d5e17999ceb76b0df3da361b47d11401c29e33fbff771676323c58555bc9f",
+   "note": "The line matches \"prefers habitat along […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Dr Heermann, a traveller whose journal a book of the 1850s gives, found it quite common at one place, near the houses of people, where it frequented the hedges and trees.",
+   "key_sha256": "eb0ad40a69faeaaa7e1dc22313b74206ee9d02778c73db429c051b6da5b02697",
+   "note": "The quoted passage (Cassin, 1853–55, p. 205) carries \"in the vicinity of the habitations of man, we found it quite common, frequenting the hedges and trees\". But the grounds never name Dr Heermann, nor say the words come from a traveller's journal.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It snatches insects from trees. Seeds it picks mostly off grass stalks and the stalks of similar plants.",
+   "key_sha256": "23b7d7168ba9f306900fe7250e4cf0167be24a5da7674434a0c57044821c9ccf",
+   "note": "The line matches \"snatches insects from […]\". \"Mostly\" keeps the hedge \"predominantly\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cactus fruit is another food it goes looking for.",
+   "key_sha256": "b3d7d6b2c19f3a3f87f0e5b85d13886b9465e8ae4b6c84348c56f1078ce6888e",
+   "note": "The line matches \"It also seeks […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cotton fields gain from it: it helps to eat the cotton worms and weevils there.",
+   "key_sha256": "1fcd6ccba3fe5308f5796d00a8f85a090f20b80d5a55280e3362acbc9aefac0a",
+   "note": "The line matches \"a benefit to […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "6b421263d8870b0ee94c95c24959c27701016d4920fa9d054a2b21509b01f9aa",
+   "note": "The source says \"Clutches of two […]\". The figure drops the hedge \"most common\" and reads as the full range.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: 2 weeks",
+   "key_sha256": "89be1fee57fe2a78d21e0ddf18652153e103320312ff9eadecaaf89cb98c723c",
+   "note": "The figure matches \"an incubation period […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at which the chicks fledge: about 10 days",
+   "key_sha256": "2e6c342a2c7e75a7a299b213e2f5fba2d7ee7fdfb8d3ef8685feff23ef8a6fb5",
+   "note": "The figure matches \"The chicks fledge […]\". \"About\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds in dense shrub, where the nest is often hidden.",
+   "key_sha256": "037f31bea2288e396227e1d7e5fca11e8c7692965ae571fc395c934f959a7b39",
+   "note": "The line matches \"places its nest […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small nest, shaped like a cup or a bowl, of twigs, grass or pieces of bark from trees.",
+   "key_sha256": "4c758851e7922fccd484ce33ed83d71e0350776285f5c4cdcdee125f3b9dbf98",
+   "note": "The line matches \"small and forms […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is whitish, with gray or green specks.",
+   "key_sha256": "de831529763d55b09178740193613da5bdba352f55119379fa0bb9d673f6d4ab",
+   "note": "The grounds say \"the eggs are […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male feeds the female while the eggs are incubated.",
+   "key_sha256": "730509d50e7d6a7ec5bc7294afaaa021b8807936d827e744997c57b1d04fae64",
+   "note": "The grounds say \"During an incubation […].\"",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A newly hatched chick is helpless. Its bill is bright yellow, and the lining round its mouth is red. Male and female both tend the young.",
+   "key_sha256": "457fb4b24abf89b6b8cfd81880982437a7772ef065ade00dde5a8a40f854e427",
+   "note": "The grounds say the chicks \"are […]\", and \"both the male […].\"",
+   "rests_on": [
+    "wp:Reproduction/p2/s5",
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it uses songs to set up territories and to defend them. Females sing as well, in softer, duller notes.",
+   "key_sha256": "e60e93e706b9173d577d9ced35ed02e2d6a1622224f305a8c1ba9d5cf82d29b8",
+   "note": "The grounds say \"In breeding season […]\", and \"Females also sing […].\"",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its songs are the same as the northern cardinal’s, though not quite as loud.",
+   "key_sha256": "5da4c7494b0be17b802ee9909cae46fe33818a75bfbe865eec677571f1fd4a0a",
+   "note": "The grounds say \"The songs of […].\" The second ground names the northern cardinal as the other species.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the breeding season nears, the male sets up a territory and defends it: he chases intruders away, and he sings from a good lookout.",
+   "key_sha256": "0172edb3afb54032ef62d532587fdd4220a56beaf20043d1bb144855092888c5",
+   "note": "The grounds say \"territories are established […]\" and that he does it \"by chasing away […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While they forage, both sexes keep in touch with a regular call: a short “chip” or “cheep”.",
+   "key_sha256": "92bcadd44e1277ed21f24d8f569c6cb19238fb2ab5b356e34123cc3049b05bc2",
+   "note": "The grounds say \"A short 'cheep […].\"",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Dr Heermann, whose journal a book of the 1850s gives, wrote that it raises its crest as it moves actively about in search of food, and at intervals gives a clear, plaintive whistle, varied by a few detached notes.",
+   "key_sha256": "73fb61b81851d1bbf08b9878147a9963d3719e110f9145ac0276fa7fc5cf6019",
+   "note": "The quoted words and the book of 1853–55 (Cassin) match the grounds. But the grounds nowhere name Dr Heermann or a journal of his, so the line's credit to him is not carried.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas is filled whole and marked “All year” for the book’s word “resident”, though the book also says that the bird appears to be restricted to the southern part of the state. Mexico is filled whole, and so are two of its states that the book names, Tamaulipas and Nuevo León. The book also names the south-west of the United States, the city of Mexico, Ringgold Barracks, a river crossing, El Paso and the Rio Grande: they are not drawn.",
+   "key_sha256": "80f6aaf91293c5bb540dcfc5da41751e4545e7657712e41b196aa2f383a1aab6",
+   "note": "The line matches the legend and the rule: All year for Texas on \"resident in Texas\", and Lives for Mexico, Tamaulipas and Nuevo León. It rightly notes \"restricted to... the southern part of Texas\", and the places it lists as not drawn match the \"Named in the book, not drawn\" list; leaving out Arizona and New Mexico is an omission only.",
+   "rests_on": [
+    "range2",
+    "range15",
+    "range16",
+    "range12",
+    "range7",
+    "range8",
+    "habitat2",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States it lives in three states: the south-east of Arizona, about a third of New Mexico, in the south, and the south-western half of Texas.",
+   "key_sha256": "d1dcd9254fea095949af489daf55db0effcbdd9a33f39c4813e3c98b29d55dd2",
+   "note": "The grounds say it lives in \"Arizona, New Mexico […]\", in \"the southwestern half […]\". The line's \"about a third\" keeps the hedge \"roughly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To a book of the 1850s it appeared to be restricted to Mexico and the southern part of Texas, though its range, the book adds, might yet be found to reach farther north.",
+   "key_sha256": "5f77357d9c4adf8f985b2746c93da5d19a43566e250a69b55eabb497073db0df",
+   "note": "Matches 'appears to be restricted to Mexico and the southern part of Texas, though its northern range may yet be ascertained to extend farther'. The source is Cassin's 1853–55 book, so 'a book of the 1850s' is right.",
+   "rests_on": [
+    "range15"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico its range takes in areas from the west coast to the east, north of these three: Sierra Madre del Sur, the Isthmus of Tehuantepec and the Trans-Mexican Volcanic Belt. The Sierra Madre Occidental is left out.",
+   "key_sha256": "0707588e5e4a96d196e4c5502a47cb33b5a0f3e38d8c61a4748e02cd2b847eda",
+   "note": "Same three ranges, the same west-to-east coast span and the same exclusion of the Sierra Madre Occidental as the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate much, though now and then it may stray a little to the north of where it usually lives.",
+   "key_sha256": "75fa5e4886f1c848cda6af76c0f8ad724f9b485d9f3473c914b1ae5a4e449353",
+   "note": "'Relatively nonmigratory… may occasionally stray […]' is kept with its hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A single bird has reportedly turned up as far from its main range as Costa Mesa, in California’s Orange County.",
+   "key_sha256": "a2c85c0e79ed115804db490d1f22b6cc47935cf2cb8603834c9003967db4062e",
+   "note": "'An individual… has reportedly been […]'. The hedge 'reportedly' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have taken large areas of its habitat in the north of its range. Unlike the northern cardinal’s, its numbers appear to be falling slightly.",
+   "key_sha256": "c86c547fdc75435deb8d4bdfb8888e517c5bc74f9acc1b76b081a52057d4899e",
+   "note": "'Large areas… in its northern […]', with 'unlike with the […] hedge 'appear' is kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it gathers to feed in huge flocks, which sometimes number thousands. It comes to bird feeders, too.",
+   "key_sha256": "da5a47dcda428698ec4593ce7bfcda3e13bf568ffc51bcdb5be0a3ab96f8f4db",
+   "note": "'Visits bird feeders […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where its territories and the northern cardinal’s overlap, no disputes between the two species have been recorded.",
+   "key_sha256": "13471627a05a6fb7944d1085a606004db8ef53f2849803e70ee7d84fc3475100",
+   "note": "'Some territorial overlap […]' carries the line.",
+   "rests_on": [
+    "wp:Ecology/p1/s5",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Dr Heermann, a traveller whose journal a book of the 1850s gives, met his first one a little beyond the crossing of the San Pedro river. It sat on a bush and seemed weary and lost: probably a wanderer, he thought, for he saw no more until El Paso.",
+   "key_sha256": "7526873e59a83ebad46dc4d4b9366f7c42f738fa3a5a6e786741c64f183be659",
+   "note": "The quoted passage says only 'we observed the first specimen…'. It does not name Dr Heermann, nor call the text a traveller's journal, so those additions are not carried. The rest matches the words 'perched on a bush… weary and lost… probably a wanderer… until we reached El Paso'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Charles Lucien Bonaparte, an ornithologist, suggested pyrrhuloxia as the name of a new genus.",
+   "key_sha256": "a43f384e8278e71f3d1718839c0da3c6c2a9f0c4c70383946638a7f85d847192",
+   "note": "'Its name of […].'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He joined two names in one: Pyrrhula, the genus of the bullfinches, and Loxia, that of the crossbills, for he imagined the bird to stand between the two.",
+   "key_sha256": "3482b1bd35c51bdbe959472e9bb33e95766972068aa9842ff3754f46e2143807",
+   "note": "'Portmanteau of the […].'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s says that the bird has the general form and look of Cardinalis but a quite different bill, and that the naturalist who first described it, the Prince of Canino, placed it in a subdivision he named Pyrrhuloxia.",
+   "key_sha256": "7cbcac18c60ae0d6f6aa58963123289f0caf952eb4d0a7af90d42232b3fa5fdd",
+   "note": "Cassin, 1853–55, p. 206 says the bird is 'in general form and appearance presenting the characters of Cardinalis' but 'quite different in the form of the bill'. It adds that the Prince of Canino, who first described it, placed it in 'a subdivision which he names Pyrrhuloxia'. '1850s' fits 1853–55.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Pyrrhuloxia”, the revision of 6 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q166985, as it stood on 30 November 2026: no wingspan. Cassin, 1853–55, pp. 204–206: none in the passages held, which give only the total length of a skin.",
+   "key_sha256": "0689df4e5684fd638cfcf321ebe418080aa2429e2d25c188fe87995843a5daf4",
+   "note": "No sentence, list, table, caption or box line of the article gives a wingspan. Wikidata has no P2050 statement. Of Cassin's passages, only 'Total length of skin, about 8 inches' gives a size."
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first bar is Wikipedia’s length, given for both sexes. The second is the total length of a skin, which a book of the 1850s gives in inches.",
+   "key_sha256": "4baed75ed37d3f538b676cdefd299a8dc723e5a149bb34b207b1809378a32661",
+   "note": "Wikipedia: 'the length for […])'. Cassin: 'Total length of skin, about 8 inches'. The book is of 1853–55, so '1850s' fits.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cherries stand for “fruits”, a flying beetle for “insects”.",
+   "key_sha256": "53ca3ea11954eba3841ff40216be9e4f7b4f755bad1919c514244c10d8502ff7",
+   "note": "The cherry and flying-beetle pictures are both judged 'stand-in' for 'fruits' and 'insects'. The diet sentence names 'seeds, fruits, and insects'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the southwestern countries of this Republic”, and the map does not draw it: a region of the United States told by a direction (“southwestern”), not by a name; the map’s set has no area for such a part.",
+   "key_sha256": "588149354ae2312d0742686521fe8e5b1619f103ae81d216f64539d6673bd5f7",
+   "note": "The book's words are 'the southwestern countries of this Republic', a part of the United States told by direction with no name that the map's set could hold.",
+   "rests_on": [
+    "range16"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “northwardly extends to within the limits of the United States”, and the map does not draw it: a limit: the book says how far north the range reaches, not that the bird lives all through the United States.",
+   "key_sha256": "a7a0daefd6b4ce153dcdddd897b927e36787939a4749746741880b8e3f1a7ec4",
+   "note": "'whose range of locality northwardly extends to within the limits of the United States' says how far north the range reaches. It does not say the bird lives all through the United States.",
+   "rests_on": [
+    "range16"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “near the city of Mexico”, and the map does not draw it: a city, near which one man’s specimens were obtained; not a land the book gives as the bird’s range.",
+   "key_sha256": "dc3179cc64aedd54f2bd010e36ae77fcbffc9afe3c89de1ea2757fe0459c0fc4",
+   "note": "'His specimens were obtained near the city of Mexico' names a city where Bonaparte's specimens were got, not a range.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “at Ringgold Barracks”, and the map does not draw it: barracks, the place where one officer first observed the bird; no area of the map’s set has that name.",
+   "key_sha256": "44b1816b165bacc2179ede9fdb1c40dace15c475787df19c21b35ee2ef438696",
+   "note": "The book says 'Within the limits of the United States, this species was first observed by Capt. J. P. McCown … at Ringgold Barracks'. The note's 'the place where one officer first observed the bird' drops 'within the limits of the United States' and can be read as the first sighting anywhere.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the crossing of the San Pedro river. … perched on a bush, and seemed weary and lost, and was probably a wanderer, as no more were observed until we reached El Paso”, and the map does not draw it: a river crossing, near which one bird was seen that the writer thought probably a wanderer, and a place where the next were seen; no area of the map’s set has either name.",
+   "key_sha256": "f95263a5015d384417419ecdd78e1fa7654266d0f6e51fce0ff6be04c7a46005",
+   "note": "'the first specimen … but little beyond the crossing of the San Pedro river … probably a wanderer, as no more were observed until we reached El Paso' matches the note's account. Neither a river crossing nor El Paso is an area name.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Rio Grande river”, and the map does not draw it: a river, not a land; and the words are hearsay (“It is said to be”).",
+   "key_sha256": "d18493375f8ae0b1694662065a7af2eb81d3b493764f54dba252f07199ad1f2d",
+   "note": "'It is said to be quite common on the Rio Grande river' names a river, and it is reported hearsay ('It is said to be').",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas and Mexico, with two of Mexico’s states, are filled from a book of the 1850s; Arizona and New Mexico for a sentence of Wikipedia’s. Of the United States only these three states are filled, each of them whole, though the first line below gives the bird only a part of each: the south-western half of Texas, the south-east of Arizona and about a third of New Mexico. Mexico is filled whole, though the second line gives its range there limits. California, where one bird is reported, is not filled.",
+   "key_sha256": "9d7f70ccf88fb691c4f5a1c4d3837449d7e6075b7bce64c005d256efd0bf0b99",
+   "note": "The map fills Mexico, Tamaulipas and Nuevo León (Lives) and Texas (All year) from Cassin 1853–55, and Arizona and New Mexico from the Wikipedia sentence. The part-ranges ('southwestern half of […]'), the limits in Mexico and the single Costa Mesa, California, bird all match the grounds.",
+   "rests_on": [
+    "range2",
+    "range16",
+    "range12",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c9b3338be67d1409b6d2b9de6b480207df6104efc5f282aa51f52ad4e7f41bcf",
+   "note": "The book says 'resident in Texas, or of but limited migration during the coldest season'. That hedge leaves it unclear whether the bird stays the whole year, which is what the 'All year' legend word claims.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “another of the birds of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b816f211be0f0c5beb512e71a1b3272727101b0fc4d94b462da6585c033c3b2",
+   "note": "'another of the birds of Mexico whose range of locality northwardly extends' says the bird is found in Mexico, which carries 'Lives'. The book likely means only part of Mexico, which the rule allows.",
+   "rests_on": [
+    "range16"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tamaulipas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Mexico, particularly in the States of Tamaulipas and Nueva Leon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "03735b45facf580215fbcad0955b82991696c353d9442c6506b4a8ee8255b42c",
+   "note": "'In Mexico, particularly in the States of Tamaulipas ... Lieut. Couch observed it in considerable numbers' names Tamaulipas as a place where the bird is found, which carries 'Lives'.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nuevo León” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Mexico, particularly in the States of Tamaulipas and Nueva Leon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4b140f72e2bd9ce24040b06bfe4978c7b34956fa5235b27ce1248e41c19353ed",
+   "note": "'Nueva Leon' is an older spelling of Nuevo León, where the book says Couch 'observed it in considerable numbers', which carries 'Lives'.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “All year”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0b9a7759eb56ce81a2f17f8d2f9a754a5d11752f85f07096e92a22f1d59b1a00",
+   "note": "'a year-round resident ... in the U […]' carries 'All year' for Arizona, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “All year”, for these words of Wikipedia’s: “New Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ea9d4f5cac993723e2c719f235e1e8d30e914fb0a87ebabb6b90f7bb47ae03c5",
+   "note": "'a year-round resident ... in the U […] ... New Mexico' carries 'All year' for New Mexico, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cardinal of the desert",
+   "key_sha256": "51cd2dc5482c5d40d22abdb59ee2015a00fd6a2fedeffc88f7f97bf3541d1cb4",
+   "note": "The title rests on 'The pyrrhuloxia or […]' and the lines on the name and on its likeness to other cardinals. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "habits1",
+    "H:s",
+    "wp:Description/p2/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A skin in a book of the 1850s",
+   "key_sha256": "8d48d4e48c2766348fe512d9759945eb5d20b8639a112cbf940d210596ff6bed",
+   "note": "The row stands over 'Total length of skin, about 8 inches' from Cassin's 1853–55 book, which is a book of the 1850s.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1b2731df8dde9b2600dcfeb68fefc70988495e4222a2bbf45c7ea5a3fc45e686",
+   "note": "The part gives length (21 cm, skin about 8 inches), weight (24–43 g) and colours and bill. 'Size and look' claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The most common sizes of a clutch.",
+   "key_sha256": "814a5ad8768d14239d24c86d6a53875112e3cddfbebe2af0d0e352395c6ebff9",
+   "note": "The sentence says \"Clutches of two […]\", which matches a line naming the most common clutch sizes over 2–4 eggs.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the line only introduces what the card says of the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two of its songs, in Wikipedia’s words",
+   "key_sha256": "ac85146643b655089407cb2f7dc5a2f5b7bc0e83fb0f7693dc1279d2f88f8fa8",
+   "note": "The sentence names \"One song\" and \"another\", which makes two songs, and the block quotes Wikipedia's words as they stand.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Travellers whose words a book of the 1850s prints found it quite common at one place, near the houses of people, where it frequented the hedges and trees.",
+   "key_sha256": "f388526e72d9ef87dfa80b485a261a457b5499f2f2d80c6d03123d64188f45ac",
+   "note": "The book prints \"we found it quite common, frequenting the hedges and trees\" \"in the vicinity of the habitations of man\". \"On our road\" supports calling the writers travellers.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In words that a book of the 1850s prints, it raises its crest as it moves actively about in search of food, and at intervals gives a clear, plaintive whistle, varied by a few detached notes.",
+   "key_sha256": "b16454c085e6dcee2d8bf94fc72e7d4b85602a334eec86b40e188ea6411f5062",
+   "note": "The line follows \"Raising its crest erect as it moves actively about in search of food, it emits at intervals a clear, plaintive whistle, varied by a few detached notes\" closely.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Texas is filled whole for the book’s “resident in Texas”, though the book also says that the bird appears to be restricted to the southern part of the state. It is marked “Lives” and not “All year”, since the book adds “or of but limited migration during the coldest season”. Mexico is filled whole, and so are two of its states that the book names, Tamaulipas and Nuevo León. The book also names the south-west of the United States, the city of Mexico, Ringgold Barracks, a river crossing, El Paso and the Rio Grande: they are not drawn.",
+   "key_sha256": "71fa5b92da8b2c889bd4151b4b8647934cc93d8f6c38ebe3b030432dd1f74166",
+   "note": "\"Resident in Texas, or of but limited migration during the coldest season\" and \"appears to be restricted to Mexico and the southern part of Texas\" are given with their hedges. The places named but not drawn (southwestern countries, city of Mexico, Ringgold Barracks, San Pedro crossing, El Paso, Rio Grande) match the map's own list.",
+   "rests_on": [
+    "range2",
+    "range15",
+    "range16",
+    "range12",
+    "range7",
+    "range8",
+    "habitat2",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Travellers whose words a book of the 1850s prints met their first one a little beyond the crossing of the San Pedro river. It sat on a bush and seemed weary and lost: probably a wanderer, they thought, for they saw no more until they reached El Paso.",
+   "key_sha256": "298e21ad7f409cae3ea924ccc304c4aa6292e2eec62906b61af6bba267281257",
+   "note": "The line follows \"first specimen … but little beyond the crossing of the San Pedro river … seemed weary and lost, and was probably a wanderer, as no more were observed until we reached El Paso\". The hedge \"probably\" is kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “at Ringgold Barracks”, and the map does not draw it: barracks, the place where an officer first observed the bird within the United States; no area of the map’s set has that name.",
+   "key_sha256": "a957f362c66fe27fa5dc006be2c3a6d6dcc4bbed972933b39bccc443ae3afe31",
+   "note": "The book says \"first observed by Capt. J. P. McCown, of the United States Army, at Ringgold Barracks, in Texas\". A captain is an officer, and the place is not an area of the map's set.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Texas and Mexico, with two of Mexico’s states, are filled from a book of the 1850s; Arizona and New Mexico, as “All year”, for a sentence of Wikipedia’s. Of the United States only these three states are filled, each of them whole, though the first line below gives the bird only a part of each: the south-western half of Texas, the south-east of Arizona and about a third of New Mexico. Mexico is filled whole, though the second line gives its range there limits. California, where one bird is reported, is not filled.",
+   "key_sha256": "0c49a70e6d87514b0836f0094bc4de4efa5e5cce059278dc92a1f5fce8f2938f",
+   "note": "The map lists Texas, Mexico, Tamaulipas and Nuevo León under Lives, and Arizona and New Mexico under All year. Wikipedia gives \"southwestern half of […]\", and \"An individual … has reportedly been seen … Costa Mesa, California\"; the hedge \"reportedly\" is kept.",
+   "rests_on": [
+    "range2",
+    "range16",
+    "range12",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “resident in Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "679019d6c6038b54046a1e7b8278c02798901b5c6da6e6bf79d1eaa0c3fa7fd4",
+   "note": "\"Resident in Texas\" says the bird is found there, which carries Lives. The book elsewhere means only the southern part of Texas, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c34c7b330f338b79ffbf714b6e656d88778eab6f5dd7516a89694c9f5ce45cd6",
+   "note": "The label stands over \"Clutches of two […]\" and claims nothing more.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Texas and Mexico, with two of Mexico’s states, are filled from a book of the 1850s; Arizona and New Mexico, as “All year”, for a sentence of Wikipedia’s. The United States is filled in these three states only, and each of them whole, though the first line below gives the bird only a part of each: the south-western half of Texas, the south-east of Arizona and about a third of New Mexico. Mexico is filled whole, though the second line gives its range there limits. No other land of North America is filled, though the page’s first line gives the bird that continent’s south-west; California, where one bird is reported, is not filled.",
+   "key_sha256": "9306f21e1ae8420bc1dd9713cdd7ee470c5e8d3586f5100dd757d0937932e534",
+   "note": "The map legend lists Lives: Texas, Mexico, Tamaulipas, Nuevo León from Cassin's 1853–55 book and All year: Arizona, New Mexico from the 'year-round resident' sentence. The parts ('southwestern half of […]'), Mexico's limits, the south-west of North America and the single Costa Mesa, California bird all match the grounds, and California is not on the map. The grounds do not show the order of the page's lines, so 'first' and 'second line' could not be checked.",
+   "rests_on": [
+    "range2",
+    "range16",
+    "range12",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "It is also called the desert cardinal. The name tells where it lives: in the south-west of North America, and often in dry regions.",
+   "key_sha256": "3ae3e1e7252c8a1c462f7d334fb79ec5b1d5f8778d68474b50e337dff9bde1a6",
+   "note": "The source says the name \"refers to it […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "It is a medium-sized songbird with a red crest, red wings and a short, stout bill, and it closely resembles two birds of its own genus: the vermilion cardinal and also the northern cardinal.",
+   "key_sha256": "11d6e81ed6620d0f3011979c3fd0e09c78f6a0bdf2e9f307b38091ed4712af4e",
+   "note": "The grounds give \"medium-sized song bird\", \"short, stout bill […]\", and \"closely resembles the […]\". The line adds nothing to them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "Texas and Mexico, with two of Mexico’s states, are filled from a book of the 1850s; Arizona and New Mexico, as “All year”, for a sentence of Wikipedia’s. The United States is filled in these three states only, and each of them whole, though the first line below gives the bird only a part of each: the south-western half of Texas, the south-east of Arizona and about a third of New Mexico. Mexico is filled whole, though the second line gives its range there limits. No other land of North America is filled, though the page’s first line gives the bird that continent’s south-west; California, where one bird is reported, is not filled.",
+   "key_sha256": "c41832ffcc96eb1b843500fbe245772edb2d21e7cbd64c4085d545f5254f4099",
+   "note": "The map lists \"Lives: Texas, Mexico, Tamaulipas, Nuevo León\" from Cassin (1853–55) and \"All year: Arizona, New Mexico\" from the Wikipedia sentence, and it does not list California. The partial ranges (\"southwestern half of […]\"), the Mexican limits and the Costa Mesa report are all stated as the grounds give them.",
+   "rests_on": [
+    "range2",
+    "range16",
+    "range12",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "The cardinal of the desert",
+   "key_sha256": "18ecabc56e2cfaf2b536b851f9a96b84f7c2fe44b72dd3f298a0e1123ae52ff7",
+   "note": "The title restates the common name […]\", which the text under it explains. It claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "habits1",
+    "H:s",
+    "wp:Description/p2/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "song1",
+   "kind": "say",
+   "round": "950",
+   "verdict": "true",
+   "line": "One of its songs sounds clear and sharp. Another has a metallic sound.",
+   "key_sha256": "251ab7133f14a3b16124ea19b1178f5565a3c996bb684b9c2c7a888184916c7d",
+   "note": "The grounds say \"One song has […]'\"; the line keeps both songs and their qualities and adds nothing.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis sinuatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "950",
+   "verdict": "true",
+   "line": "While they forage, both sexes keep in touch with a regular call, a short one.",
+   "key_sha256": "cf27c1a026332558d57f72037b078af47c751396f2558a124f4fa923c9f52c09",
+   "note": "The grounds say \"A short 'cheep […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  }
+ ]
+}

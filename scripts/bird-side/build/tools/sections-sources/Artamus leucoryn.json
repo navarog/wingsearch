@@ -1,0 +1,40 @@
+{
+ "bird": "Artamus leucoryn",
+ "files": {
+  "sections/wikipedia/White-breasted_woodswallow.html": {
+   "url": "https://en.wikipedia.org/wiki/White-breasted_woodswallow",
+   "fetched": "2026-12-07T21:32:42Z",
+   "bytes": 162201,
+   "sha256": "4d88632bba55ecc5a147b4493de98636094f10455d6d887faeb828925dd69542",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q795046.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q795046.json",
+   "fetched": "2026-12-05T03:13:31Z",
+   "bytes": 112626,
+   "sha256": "cec97e69fd05d66fe2b177c114cbb5aeb4813ba03dcf90616529b4034ad77484",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q795046.html": {
+   "url": "https://www.wikidata.org/wiki/Q795046",
+   "fetched": "2026-12-07T21:32:53Z",
+   "bytes": 412484,
+   "sha256": "cbdc778443545e655b824799ca21a2cd8f18d3039e17ee032fcbe16f522a61bd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q81901938.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q81901938.json",
+   "fetched": "2026-12-05T03:07:26Z",
+   "bytes": 21402,
+   "sha256": "24ab542386bfa5415b3993d5de3b4c5543e83099d71134ead0521eef04f516cb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q81901938.html": {
+   "url": "https://www.wikidata.org/wiki/Q81901938",
+   "fetched": "2026-12-07T21:32:47Z",
+   "bytes": 122641,
+   "sha256": "143bb2757cb8f1d9595a3f605b2e601678e0e43c577dcf0cdf0f5c263a98ec48",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,782 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On breast, belly and sides its feathers are shaped like lances. Their tips are green, edged with crimson: together they look like splashes of blood.",
+   "key_sha256": "ec869b894fd5fa874ce17a0677f47cf4a0b946bca1f8526580f535d4861f50bc",
+   "note": "The grounds say \"on the breast […]\". The line keeps this; \"splashes\" for \"dashes\" is only plainer wording.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says the male’s breast feathers have a blotch of deep blood-red near the centre of either margin, so that the breast looks “stained with blood”.",
+   "key_sha256": "14f45bdd34b471f7e7e851871b083ecdd77dba79608019ac9fe0a94df3e53a75",
+   "note": "Gould's Birds of Asia, vol. 7, 1850–83, says \"the feathers of the breast with a blotch of deep blood-red near the centre of either margin, giving the part the appearance of being stained with blood\". The line names the right kind of source and years.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a rather small pheasant with a short tail, about 43 cm long: as big as a small fowl.",
+   "key_sha256": "cb5af8433d5e576ae4045ccc247ab9c89b1bd84791f262c0715c5e3bb67c4383",
+   "note": "The grounds say \"a relatively small […]\" and \"has the size […]\". The line keeps the hedge \"about\" and the same figure and unit.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, its plumage is the colour of dark ash, and the feathers have white shafts. The chin feathers are deep crimson.",
+   "key_sha256": "b9a3e6c684f0d6c6e30d2976d68b1c625e39caa66cae04ed7f2901ec25144f0b",
+   "note": "The grounds say \"The colour of […]\". The line says no more.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its black bill is short, convex and very strong, and it has a small crest of feathers of various colours.",
+   "key_sha256": "59b6a26cfc8661809cd143420e5f58fccc527fcc4b701be56d907fffec05934f",
+   "note": "The grounds say \"a short, convex […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike have red feet. Round the eye runs a ring of bare skin, typically crimson; in a few subspecies it is orange.",
+   "key_sha256": "98886a808f14bea65beb584bd06b2217940805516898c3a583c4012f0fc773df",
+   "note": "The grounds say \"Both males and […]\". The hedges \"typically\" and \"a few\" are kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is more evenly coloured: dull brown all over, often with some grey on the nape.",
+   "key_sha256": "2caa66ab889843bc941d6a10cad71030d307ff7ae0520d845428c01b01211498",
+   "note": "The grounds say \"Females are more […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "look4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1850–83 gives the female a rust-red face, ear-coverts and throat; the rest of her plumage is reddish brown, minutely freckled with black.",
+   "key_sha256": "6911f458214adf8e2ae1e38d44a6a26b88d36846de01fd471900cb439ca9ce0c",
+   "note": "Gould, 1850–83, says \"The female has the face, ear-coverts and throat rust-red; remainder of the plumage reddish brown, minutely freckled with black\". The line has the right source, years and words.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers coniferous forest or mixed forest, and scrubby ground near the snowline.",
+   "key_sha256": "562483722a530768353aa6c3918e964cbd70d821325cdfa5e0fc73ea2c981066",
+   "note": "The grounds say \"they prefer coniferous […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It shifts its range with the seasons: in summer it is found higher up.",
+   "key_sha256": "714d4fb6f6a4ff91df2306cb6b5b6e95d3ebe3e0109e58b1f4fe0af0ac3a47ee",
+   "note": "The grounds say \"They move their […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When snow builds up in autumn and winter, it moves to lower ground.",
+   "key_sha256": "45a574edd1f77479288a67c16d9d5a1748ac1856ab1ed3814b359b27366fc678",
+   "note": "The line matches 'With snow increasing […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on moss, ferns, lichens and the shoots of pines.",
+   "key_sha256": "c6018b3d6fa3c4199ad8957706e52d26c4c0fe29446ec1b61a9699e8751f7c5a",
+   "note": "The source lists 'moss, ferns, pine […]'. The line names the same four foods in another order.",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looking for food, it moves with the snow line.",
+   "key_sha256": "c39e999a910b9acf163be99f3bc07b3fe09b2fef825de892e3c75f70d6b27a0f",
+   "note": "The line matches 'move with the […]'.",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–14 eggs",
+   "key_sha256": "a3687080f5aa62c0ba21a6b0610c98a9e853b5663248444044e50919b6fbcdb4",
+   "note": "The figure matches 'The female lays […] ... eggs'. Calling the eggs one female lays a clutch is a fair plain reading.",
+   "rests_on": [
+    "wp:Ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "gap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From one egg to the next: 2–3 days",
+   "key_sha256": "49eccabbbaf0a417c8f4114c515e25e43d2981c2ee43e16d6a26803e5d5164a9",
+   "note": "The figure matches 'at intervals of […]'.",
+   "rests_on": [
+    "wp:Ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Incubation of the eggs: 27–33 days",
+   "key_sha256": "d9364964a0781fd2b5307dac08ec31258dcfeb83bf0b6537ed89d954ff5ab480",
+   "note": "The figure matches 'During the 27 […]'.",
+   "rests_on": [
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s eggs are yellowish white, speckled with brown.",
+   "key_sha256": "65cc82400a1087424afa82a4c8467c1d7b616c970867271392071966096dd828",
+   "note": "The line matches 'yellowish-white eggs […]'.",
+   "rests_on": [
+    "wp:Ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the eggs are incubated, it is the male’s job to keep other male pheasants out of the territory.",
+   "key_sha256": "dce5ee5ec7379324a0d6b00fc2f4eecc70019841d74177fc92404d397123be33",
+   "note": "The line matches 'the male is […]' during incubation.",
+   "rests_on": [
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mature females start to nest in early May: in brush, small caves, holes in trees near the ground, or under heaps of paddy straw with trees around.",
+   "key_sha256": "a98bd2eb88023632e1c75e6e97236a65e2f3fe05a8b6a2b0d3891a4ad15c4be0",
+   "note": "The time and all four places match 'In early May […].'",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow hollow shaped like a pot, which they dig and line with feathers, moss and pine needles.",
+   "key_sha256": "81990af650200b64525c2d66641a8b6c2d8393e878677f49093ed8a9092bc4ec",
+   "note": "The line matches 'excavate shallow pot […]'.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is monogamous, keeping to one mate, which the common pheasant is not.",
+   "key_sha256": "d355788f806488bc9d890ccb51391bdd1a500037a2443c7e41447e9e25462048",
+   "note": "\"Unlike the common […]\" carries both the monogamy and the contrast. \"Keeping to one mate\" is only a plain gloss.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes one year to become sexually mature.",
+   "key_sha256": "e4699f926488790556f3d380dee36b3dbfb9e12903e87310a3735ffedd683b94",
+   "note": "\"reaches sexual maturity […]\" matches the line.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season starts as April ends. Males then court by displaying before the females: they bite wattles, fly at one another breast to breast, or leap high with kicks towards the other’s bill.",
+   "key_sha256": "4570fe8407188922a7a332d5b7d8b39ac5f505d012b02dd1ea35dcdeb085e9cc",
+   "note": "\"begins at the […]\" and \"displaying in front […]\" carry the line. Only the order of the displays is changed.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Myanmar is filled whole, though its sentence names only the north. The great Himalayan range, named in the book, is not drawn.",
+   "key_sha256": "67242bc76189220540826357573435174a279366fe133bbec3f6dccc21ac1170",
+   "note": "The legend fills Myanmar for \"northern Myanmar\", so the whole land is filled from a sentence that names only the north. The map's words give \"Named in the book, not drawn: peculiar to the great Himalayan range.\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the lower Himalayas it is widespread: across the north and east of India, Nepal, Bhutan, the south of China and the north of Myanmar.",
+   "key_sha256": "f34fe11935afd5ded544ef39125496b611b1519c903621417ec80dd1ae73e418",
+   "note": "\"widespread in the […]\" is restated in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls it a bird “peculiar to the great Himalayan range”.",
+   "key_sha256": "44580e04eae42cfd013535396d6404f31e8e172fa53d7200d423b03141479b98",
+   "note": "Gould, The Birds of Asia, vol. 7, dated 1850–83, is a book of that span. It says \"peculiar to the great Himalayan range\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the mountains of Tibet, Sikkim and Nepal, of the north of Myanmar, and of the centre and south-centre of China.",
+   "key_sha256": "4da7d1e1f99f09462465ad6ea2668544776dbb4e0b3c8388d4abfeeb4465a8fe",
+   "note": "\"live in the […]\" names the same places. Only the order is changed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sikkim, in India, has it as its state bird.",
+   "key_sha256": "e6536f322670a9031b4a6cb5bd8ed4cc1cece76daeb3f0695e214e70378a92af",
+   "note": "\"the state bird […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Least Concern, a status it has had since 2009; its numbers worldwide are thought to be stable.",
+   "key_sha256": "274801baaa4f8391e24106976ffdade40126faa42d7148eefb25337c478451ea",
+   "note": "\"classified as Least […]\" carry the line. The hedge \"thought to be\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, over half of the birds are considered under threat: from loss and breaking-up of habitat, illegal hunting and disturbance by people.",
+   "key_sha256": "02bec6bb9bd56ffed7fac714ec2179bf3d170ae29069adede40418b0d12c520e",
+   "note": "\"However, more than […]\" carries the line. The hedge \"considered\" and all three causes are kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on the ground and sits rather long on its eggs, which leaves it especially easy to harm by trampling and by grazers wearing down its habitat.",
+   "key_sha256": "21f65672a919797d73f2fa344a4cfedb844f5413033882d0186aa83f77f221ed",
+   "note": "The grounds say \"ground-nesting habits […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sexes look so unlike that Major General Hardwicke, who first made the bird known, described them as distinct species, says a book of 1850–83. He called them cruentus and Gardneri.",
+   "key_sha256": "8d00ceb914474f29fdf96ecb5f767a127584b572a862636ce0514e6b310d433a",
+   "note": "Gould (1850–83) says Hardwicke, \"to whom we are indebted for our first knowledge of the species\", described the sexes \"as distinct, under the specific appellations of cruentus and Gardneri\". \"Specific appellations\" carries \"distinct species\".",
+   "rests_on": [
+    "name9"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Living so high has required adaptation: to a lack of oxygen (hypoxia) and to a great deal of ultraviolet radiation.",
+   "key_sha256": "6c152dfcab7a6d687839b5c97a2f90ae91c6a71a1ffddab7a6a8547df2a0bd83",
+   "note": "The sentence says \"distribution in inhospitable […]\". \"A great deal\" stands for \"high levels\".",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the blood partridge.",
+   "key_sha256": "7f82e3bc149300fe9351f9e5c37bca0cc2bdb0032b936871449f9eb28db40617",
+   "note": "The article says \"The blood pheasant […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 heads its account “Sanguine Francolin”.",
+   "key_sha256": "06643617328ce172f6a1b4e38997054cb2b0d69b9f519a043fbadc265219bdfc",
+   "note": "Gould, The Birds of Asia, 1850–83, heads the account \"ITHAGINIS CRUENTUS. Sanguine Francolin.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the pheasant family, the Phasianidae, and is the only species of its genus, Ithaginis.",
+   "key_sha256": "8d7532d890074cbe5d7df97370429cfca2aaacc2630009ba189791b7fab8f4ae",
+   "note": "The article says \"in the pheasant […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1850–83 finds it plainly right that Wagler made it the type of a genus of its own.",
+   "key_sha256": "86d3804229c796e134b850d6f372bb19d6ffef4bcd2d3e14fdbb7f3e3e049e74",
+   "note": "Gould writes \"the propriety therefore of Wagler's constituting it the type of a distinct genus is very apparent\". \"Plainly right\" renders \"propriety … very apparent\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies described: 12 subspecies",
+   "key_sha256": "9dcb05c77a6d31f241c0635cb80c3f86e5fa65f06b782002d4db1c578a2a8c64",
+   "note": "The article says \"Twelve subspecies have […]:\", and its list under Taxonomy has twelve entries.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many subspecies are valid is disputed; the counts of various authorities run between 11 and 15.",
+   "key_sha256": "104d84b078d4cbf759eed573dd1e81fc2220353273a91ff4a1a601832e61ad05",
+   "note": "The article says \"the number of […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Blood pheasant”, the revision of 8 May 2026: no sentence, list or caption gives one. Wikidata, item Q839539, as it stood on 6 September 2026: no mass. Gould, 1850–83, the unnumbered page of the account: none in the passages held.",
+   "key_sha256": "3fe3ffa6e5b8b8572c17c86ff5fb3fe09d4e7fd90ec063bfad6d0b25a2110fef",
+   "note": "No weight is given in the article's sentences, lists, captions or box; only \"the size of […]\" and a length of 43 cm. Wikidata has no P2067 (mass) statement, and the Gould passages held give no weight."
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Blood pheasant”, the revision of 8 May 2026: no sentence, list or caption gives one. Wikidata, item Q839539, as it stood on 6 September 2026: no wingspan. Gould, 1850–83, the unnumbered page of the account: none in the passages held.",
+   "key_sha256": "f75d8cad2759a04cd456f484337056340812426807c49616064d63f3f3fe7748",
+   "note": "The article gives only a length (\"about 17 in […]\") and no wingspan in any sentence, list, caption or the box. Wikidata lists no P2050, and Gould's passages say only \"of the natural size\", which is not a wingspan."
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “peculiar to the great Himalayan range”, and the map does not draw it: a range of mountains; the passage names no country with it.",
+   "key_sha256": "20f95433e272236ff6c7611a2e839f54b81edafe08ef835d4b6128c65e46de1e",
+   "note": "Gould's passage says only \"peculiar to the great Himalayan range\", a range of mountains, and names no country with it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. Myanmar is filled whole, though its sentence names only northern Myanmar. Beyond Sikkim, India is not filled, though the first line below gives the bird the north and east of India. Beyond Tibet (Xizang on the map), China is not filled, though the lines below give the bird its south, its centre and its south-centre. The Himalayas, named in the first line below and, as “the great Himalayan range”, in a book of 1850–83, are not drawn by themselves.",
+   "key_sha256": "8d4d4569124a1110f3524fd7bd10b1120160ba8d7b0832ae17443d8669cf799b",
+   "note": "The map's Lives list (Nepal, Sikkim, Xizang, Bhutan, Myanmar) rests on the Wikipedia sentences. Each claim holds: Myanmar from \"northern Myanmar\", \"North and East India\" with only Sikkim filled, \"South China\" and \"central and […]\" with only Xizang filled, and the Himalayas and Gould's range named but not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bda24762a178f6fb5f6566b5bd9adb8d682cb60d95afa006f8fda2afb7ab6da2",
+   "note": "\"Blood pheasants live […]\" names Nepal as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sikkim” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sikkim”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bd80921dfee737bb9a340d20a4e9bfdfa295e20d80eefab76991e094b9d38457",
+   "note": "\"live in the […]\" names Sikkim as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Xizang” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tibet”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ef667a50a23442c9f365f48fc31fd6db816db267f723ac773f4e53851541b30c",
+   "note": "\"live in the […] ... Tibet\" names Tibet, the same land as the map's Xizang, as a place where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bhutan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bhutan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "87a44ae80612bba1727e9c44f593f5286a0c19b755d41a3513fc292840239707",
+   "note": "\"widespread in the […] ... Bhutan\" names Bhutan as a place where the bird lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Myanmar”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4452fe684342aaaae487c4a1de6578fafb4d7450c30d88bfc1f8cf8a11d8cb13",
+   "note": "\"ranging across ... northern Myanmar\" says the bird lives in Myanmar, though only in its north. The whole-land fill follows the page's stated rule, and note-2 discloses it.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a105367efb55a73827e56c1d1c62479d23f518e5b745cce33a637842569c58a2",
+   "note": "\"currently classified as […]\" states the same status as Wikidata and gives no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bbad36cfd2b11ba23f140212a56dade52eb76eca5af200b6b73b33913b170c1d",
+   "note": "\"more than half […]...\" speaks of threats, not of any Red List status or year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "As if stained with blood",
+   "key_sha256": "ff80b0cc75b6253ff313704f8998d6d490144188c1dffe8f7643ceb88e21f9b3",
+   "note": "Gould's 1850–83 book says the male's breast feathers give 'the appearance of being stained with blood', and the other source has tips 'collectively resembling dashes […]'. The size lines beneath are general facts the part may hold.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size3",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "b417df584ddfa5c5e1e66030de17e04dcd59fb85b9588574636db942dd463311",
+   "note": "Everything under the title describes plumage, bill, crest, feet and eye-ring of male and female, so 'How it looks' claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Home and food",
+   "key_sha256": "005a234935ed46ae24c0b1935f6aecf8c93ea9ea1be219a7f7907c8e4ccaec95",
+   "note": "The lines cover habitat ('coniferous or mixed […]', seasonal moves) and food ('moss, ferns, pine […]'), which is what 'Home and food' names.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Ecology/p4/s1",
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces that value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone; Tibet stands on it as Xizang. Myanmar is filled whole, though its sentence names only northern Myanmar. India is not filled outside Sikkim, though the first line below gives the bird the north and east of India. China is not filled outside Tibet, though the lines below give the bird its south, its centre and its south-centre. The Himalayas, named in the first line below and, as “the great Himalayan range”, in a book of 1850–83, are not drawn by themselves.",
+   "key_sha256": "b39eb68ddc5c182048c666ebe3bf6f8c6fa2f317dcef09f7e595422cef8bbe94",
+   "note": "The map lists \"Lives: Nepal, Sikkim, Xizang, Bhutan, Myanmar\" and \"Named in the book, not drawn: peculiar to the great Himalayan range\", and each filled land comes from the Wikipedia sentences. These give only \"northern Myanmar\", \"North and East India\" (the first line below), \"South China\" and \"central and […]\", and the book is Gould's of 1850–83, so every claim of the note matches its grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Myanmar is filled whole, though its sentence names only the north. The great Himalayan range, named in the book, is not drawn.",
+   "key_sha256": "fa961a6605e7caa45dd43d55a5b01aea77d5e4edba1c3baf828471aa42ae5b20",
+   "note": "The legend fills Myanmar from the words “northern Myanmar”, so the whole country is filled from a sentence that names only its north. The map lists only Nepal, Sikkim, Xizang, Bhutan and Myanmar, so Gould's “great Himalayan range” is not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ithaginis cruentus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone; Tibet stands on it as Xizang. Myanmar is filled whole, though its sentence names only northern Myanmar. India is not filled outside Sikkim, though the first line below gives the bird the north and east of India. China is not filled outside Tibet, though the lines below give the bird its south, its centre and its south-centre. The Himalayas, named in the first line below and, as “the great Himalayan range”, in a book of 1850–83, are not drawn by themselves.",
+   "key_sha256": "7515120281e039261112894084cfc479d820728d2c5ae17dd495ed5caa3021c2",
+   "note": "Every legend entry is Wikipedia's words, and Tibet appears on the map as Xizang. India and China are filled only as Sikkim and Xizang, though the lines say “North and East India”, “South China” and “central and […]”; the Himalayas, named in the first line and by Gould (1850–83), are not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,909 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anser anser",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most breeds of farm goose descend from this wild bird. People had tamed it by 1360 BCE, if not earlier.",
+   "key_sha256": "8c9cffd3b0b32d35268e476c23e24d86a6b54066b92ffb9f5e16372b774e948b",
+   "note": "The grounds say 'ancestor of most […]'. 'By 1360 BCE, if not earlier' keeps the 'at least'.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 74–91 cm",
+   "key_sha256": "f9144ffa031740584b7ed1c7f13fe6393d3557f54473ef99be8323e745d36784",
+   "note": "The grounds say 'It is 74 […] ... long'. This is the body length, not the wing length.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 147–180 cm",
+   "key_sha256": "758fb272a0b7cfdba5963fa63c2ad9550d7d3c4020999bfb5d315c2d3dccdfad",
+   "note": "The grounds say 'The wingspan is […]'. The figure matches and is named as the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the biggest and bulkiest grey goose, yet lighter in build and nimbler than its farmyard relative.",
+   "key_sha256": "42b58d9e1e3321024cf3be902387b4468091bdabe46a9cbc8cf6e7fd0e03fd55",
+   "note": "The grounds say 'largest and bulkiest […]'. The superlative is kept within the grey geese, as the source has it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 2.16–4.56 kg",
+   "key_sha256": "b8e57646035cb4fed127ac4122020f4f39cf2dcc2f0c93e2aacb56a72386b2c2",
+   "note": "The grounds say 'It weighs 2.16 […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are generally the larger sex.",
+   "key_sha256": "5cbc124f8a4defd2d698b3ef5988865041bb53ee1ace79939ce01af9768437b2",
+   "note": "The grounds say 'Males are generally […]'. The line keeps the 'generally'.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "size2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A note printed in an 1873 book gives the weights of two Irish geese: the male ten pounds, the female seven pounds and a half.",
+   "key_sha256": "7d4817badc5c4ac9d154fd52bac2afea7e0aa1ff60827ca5a04d3081d0131dc2",
+   "note": "Gould's The Birds of Great Britain, vol. 5, 1873, prints a note of 'two Irish Grey Lag Geese': the male 'weighed ten pounds', the female 'seven pounds and a half'. The kind of source, the year and the figures all match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are greyish brown with pale edges. The bill is orange or pink, the legs pink.",
+   "key_sha256": "31e5d761582756a1d6f6d7ddfd0e71cd89b1241f9f8875e58b844c02f6bd92ec",
+   "note": "The grounds say the plumage is 'greyish brown' and 'patterned by the […]', with 'pink legs and […]'. The line only leaves details out.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places are moors dotted with lochs, fens, marshes and peat bogs, lake shores, and small islands some distance out at sea.",
+   "key_sha256": "112d1eedbe6f0b5a18885fb5cf6f43de6efe935785579f66f04d23bb5e82454e",
+   "note": "The grounds say 'moors with scattered […]'. The line keeps every habitat and adds none.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is often on estuaries, salt marshes, freshwater marshes, steppes, bogs, flooded fields, or pasture close to streams, rivers and lakes.",
+   "key_sha256": "cab0316aae4365fbe1ca1fa7b1e4987d36bb1d3b1b2f06e5f8068bfab66d1e51",
+   "note": "The grounds say 'In their winter […]'. 'Often' is a fair reading of 'frequent', and the list matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly plants, grasses above all, and often grazes on pastures among sheep or cows.",
+   "key_sha256": "c8aebe2771bcbb0c9bb966364c815be96c96a924d0c7cb4b6cbe51fb718eb06e",
+   "note": "The grounds say 'largely herbivorous', 'feed chiefly on grasses' and 'often found grazing […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it also picks up grain on stubble fields, and sometimes feeds on growing crops, most of all at night.",
+   "key_sha256": "8f4317154611f38bfad6500c2a6f796a07026eba6494701de8803b174edaa3e5",
+   "note": "The grounds say 'In wintertime … also glean grain […]'. The line keeps 'sometimes' and 'especially'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–6 eggs",
+   "key_sha256": "79ec2315511fcd3a35ae3cc8838400263f6f7e9d5498f27887eba9415788478c",
+   "note": "The grounds say 'A typical clutch […]'. 'Usually 4–6 eggs' carries that hedge.",
+   "rests_on": [
+    "wp:Behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "clutch2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch Another sentence has:: 3–5 eggs",
+   "key_sha256": "8cc395cf1021393031c3dc1016f7c9468c7bd62446a313fea029e068476ed66c",
+   "note": "The grounds say 'A clutch of […]', which matches 3–5 eggs. The label is garbled ('Another sentence has::') but claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fully fledged at: 8–9 weeks",
+   "key_sha256": "8b4d28f283c8c6e2d0effedd9eb307c287ef5e25b0d7412ea7dad510ff0e8894",
+   "note": "The grounds say 'become fully-fledged […]', which matches 8–9 weeks.",
+   "rests_on": [
+    "wp:Behaviour/p4/s8"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs start out creamy white and soon get stained. Most are laid a day apart.",
+   "key_sha256": "b67fc57a0fd88ca1c46254576be13636fd96bdce3d54eb097d122f84d7e6772a",
+   "note": "The grounds say 'creamy-white at […]'. 'Most are laid a day apart' keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p4/s4",
+    "wp:Behaviour/p4/s5"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest lies on the ground among reeds, low shrubs, rushes or heather, or on a floating raft of plants.",
+   "key_sha256": "08e43f217a92db66e6fe5d8a625ec2aeb7ae341936334c82712c6df7c12fea68",
+   "note": "The grounds say 'on the ground […]'. The line reorders these but adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits for about 28 days, the male on guard nearby. Soon after hatching the young can leave the nest; both parents care for them.",
+   "key_sha256": "91f8ad3b576d7456c2d86151f74781c2dcf7e4dc95bc80c999d24b3c75c41ab0",
+   "note": "The grounds say 'incubation, which lasts […]' and 'Both parents are […]'. The line matches all four.",
+   "rests_on": [
+    "wp:Behaviour/p4/s6",
+    "wp:Behaviour/p4/s7",
+    "wp:Behaviour/p4/s8"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs tend to stay together for years, most of them probably for life. Yet 5 to 8% split up and find new mates.",
+   "key_sha256": "5b9f9d97b1c9e4d1d9f8388f77cd1899ae737243d97aec5f5b21d6aee4648b96",
+   "note": "The grounds say 'long-term monogamous relationships', 'Most such pairs […]' and '5 to 8 […]'. The line keeps 'probably' and the figure.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A gander that has chased off a predator comes back to his mate with a “triumph call”: a ringing honk, then a deep cackle, neck stretched out level with the ground.",
+   "key_sha256": "24776d053660d77cedc9dc34e026b3603b1da243e30af66484556049aca21d59",
+   "note": "The grounds say 'After driving off […]'. The line matches.",
+   "rests_on": [
+    "wp:Behaviour/p5/s4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a loud cackle like a farm goose’s. A flock sounds like hounds baying.",
+   "key_sha256": "60adf58a54bb95612b63e2bab3edc172872ea0758ee4ceec1fa458b7a852a0a2",
+   "note": "\"loud cackling call […]\" and \"resembles the baying […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book names its northern part and the Hebrides. Its “Ireland” is drawn as Ireland and Northern Ireland.",
+   "key_sha256": "3e6fc174c0f318047799adfc583b7516c6e7f3da24166d936ef14fbb4dd47df2",
+   "note": "The legend gives the book's \"northern part of Scotland, the Hebrides\" as Scotland and \"sparingly seen in Ireland\" as Ireland and Northern Ireland, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its western race breeds in Iceland and in Europe’s north and centre; the eastern in Turkey, Romania and Russia, and far on to the east.",
+   "key_sha256": "7248bbefbfa30b74b380973709d43d5482d388a9219b300a24a934fc238ffd4b",
+   "note": "\"breeds in Iceland […]\"; dropping China is an allowed omission.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern birds often fly south for the winter, though many stay put. Iceland’s breeders winter in the British Isles.",
+   "key_sha256": "89e21a1e72eee3bee24ddd2c4b3e223f4a4d77c8e80d3890531111d61dead623",
+   "note": "The line keeps the hedge \"often migrating southwards\" and \"many populations are resident\", and \"Birds that breed […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Behaviour/p6/s5"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Great Britain it drew back north until wild pairs bred only in northern mainland Scotland and the Outer Hebrides. Feral populations, set up elsewhere in the 20th century, have now won back much of England.",
+   "key_sha256": "7af170fa58555651279d51095330e1de62cd4cca07cba1f3cecd743d74fd881d",
+   "note": "\"retreating north to […]\" and \"during the 20 […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn 1867 the writer of an 1873 book saw Grey Lags with broods at Lochs Shin and Merkland, enough to convince him it might be counted a common bird there.",
+   "key_sha256": "bb2a881932374230e326a16f510ddb7395937b66883b3bf6c0af0586bd24aad9",
+   "note": "Gould's 1873 book says \"in the autumn of 1867, I saw Grey Lags and their broods... they might be considered a common bird in those parts\"; leaving out the Reay Forest is an allowed omission.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In several areas its numbers have shot up, and there it has become a pest.",
+   "key_sha256": "0a1651124b48fe0c30d1ea52b313dc04736943f1f59ddb7a938fb2c2055b5bb3",
+   "note": "\"become a pest […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Orkney islands 300 pairs once bred. In 2009 the count was 10,000; in 2019, 64,000.",
+   "key_sha256": "4db6ae85f31a812cc7fe9b31844aa43ffb9008af95a2d778d02bfdd128aac130",
+   "note": "\"there were 300 […]\"; the neutral word \"count\" adds no unit the source lacks.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s5"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crops suffer so much there that the geese may now be hunted for most of the year.",
+   "key_sha256": "4e8efead9592fceb8d533f1864c524414cfafa4b5fae066338d40317ce7fd572",
+   "note": "\"Due to extensive […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s6"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Potatoes became greylag food in the 1940s. Today the bird regularly looks for the tubers on ploughed fields.",
+   "key_sha256": "234e8606e14209a6ef51c0cc77ce15a869b91073f194487daffaccc5f229b469",
+   "note": "The grounds place this \"in Britain\" (\"In the 1920 […]\"). The line drops that limit, so it can be read as true of the bird everywhere.",
+   "rests_on": [
+    "wp:Behaviour/p1/s8",
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Thomas Bewick’s day, geese were driven on foot to market in London in flocks a thousand strong, some 13 or 14 km a day.",
+   "key_sha256": "963549639444c1fc2631423ef9fe50a5f56c528c103ff7266cee2aa65eb35d40",
+   "note": "The grounds say geese were driven […]\" per day, in Thomas Bewick's time. Leaving out the festival and the East of England is no fault.",
+   "rests_on": [
+    "wp:In_human_culture/p3/s3"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some farmers painted sand and tar on the birds’ feet against wear from the road.",
+   "key_sha256": "c6715c25b665fab1b63798c89b5be4cc88ae337d4aacda47ed4986b058d20b7a",
+   "note": "The grounds say \"Some farmers painted […].\"",
+   "rests_on": [
+    "wp:In_human_culture/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 and put it among the ducks, as Anas anser.",
+   "key_sha256": "32b0269fa2deb3c295f78b3f341edea83512f3e4ea98533f3d0ab312496c3140",
+   "note": "The grounds say it was \"formally described […]\", who \"placed it with […]\" as \"Anas anser\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anser is the Latin word for “goose”.",
+   "key_sha256": "57e78a869e49cb3ff83b7d39f201507a7e9bddff0af5df60525d4646d83d4c72",
+   "note": "The grounds say the names are \"from anser […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Anser ferus”, with the English name “Grey Lag Goose”.",
+   "key_sha256": "726ef2d18a515a402f67ede48e6526d8c954d611dc963c6220ec17c9745f469f",
+   "note": "Gould's Birds of Great Britain, vol. 5, 1873, heads the account \"ANSER FERUS. Grey Lag Goose.\" The year and the kind of source match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, and a beetle for “insects”.",
+   "key_sha256": "9b8eb7c8a46c926fae7321cdf8943a45803e73196d860f01bbe4aa1aca2ea92d",
+   "note": "The cherry is under \"fruits\" and the flying beetle under \"insects\". Both are marked \"stand-in\", so \"stands for\" is a fair way to say it.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s10"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the British Islands in former times”, and the map does not draw it: the book speaks here of former times, not of its own day.",
+   "key_sha256": "13b283465b54b469a68add4f0da4a099363fe2ff82a95dc12a9099b3fc520b2e",
+   "note": "The book says \"However general its distribution may have been in the British Islands in former times, it is at present confined to…\". That is past range, not the book's own day.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the temperate and northern regions of the Old World; as yet it has not been found in any portion of the New”, and the map does not draw it: parts of the world, told by climate and direction, that name no single land; and the book says the bird has not been found in the New World.",
+   "key_sha256": "397dd4947b410b335630b851503786cd4463334a8c7bb0249387cd85aad9ee25",
+   "note": "\"the temperate and northern regions of the Old World\" names no single land. The book says \"as yet it has not been found in any portion of the New\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Lochs Shin and Merkland, as well as several parts of the Reay Forest”, and the map does not draw it: lochs and a forest, which are not lands; no area of the map’s set has these names.",
+   "key_sha256": "7637ffd6a4d1f8a212d167fc1531f881a14b5201c2c63b47a2ee1a0fb9fedcc1",
+   "note": "\"Lochs Shin and Merkland\" and \"the Reay Forest\" are local places in Scotland, and none is a name of the map's set as far as shown. Calling the Reay Forest \"not a land\" is loose, but the main reason holds. The set itself is not given, so I judged only the names shown.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “all along the shores of the Gulf of Bothnia up to Tornea”, and the map does not draw it: the shores of a gulf, and a limit (“up to”); the words name no land.",
+   "key_sha256": "62407b608d24c0cd16fd34bfcfae9614f9d2dba7c5cd349a645fb25df8a600c4",
+   "note": "\"all along the shores of the Gulf of Bothnia up to Tornea\" names the shores of a gulf, with a town as its limit, and names no land of the map's set.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Scotland and Ireland are filled from a book of 1873; England (whole, though the bird has much of it) and the lands under “Breeds” for sentences of Wikipedia’s. The rest of Great Britain and the British Isles is not filled: the book has the bird there only “in former times”. Europe is not filled whole: the first line below names its north and centre. Not drawn, as no lands of the map: the book’s “regions of the Old World”, its “portion of the New”, lochs, forest and gulf.",
+   "key_sha256": "fa21d6e731e8377988a34b480d6e23b8e9ee6f4b3ef4736d34086557a09de967",
+   "note": "The book does not plainly put the bird in the rest of the British Islands in former times. It says only 'However general its distribution may have been in the British Islands in former times', which is a hedge, so 'has the bird there only in former times' reads more than it says. The rest of the note matches the map's words.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "habits1",
+    "nest4",
+    "nest7",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s4",
+    "wp:Behaviour/p6/s5",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “at present confined to the northern part of Scotland, the Hebrides”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4562f263662d2f12bed2c8f2faede1d4d67cc0d36b531d12a84949652c77ecd9",
+   "note": "'at present confined to the northern part of Scotland, the Hebrides' says the bird is found in Scotland. The book means only the north and the Hebrides, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “may be sparingly seen in Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bb6a8abce6424a34bf9a26e6794ca1816b04f811bdbc7a186e75dc8d8d903aa1",
+   "note": "'may be sparingly seen in Ireland' is hedged ('may', 'sparingly'). It may mean only a scarce visitor, which the rule does not fill, rather than that the bird is found there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “may be sparingly seen in Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5c732dc49c81c7834803af1a4a6e7fbb573804d86e2ae6471ea455de21201163",
+   "note": "The book's 'Ireland' covers the island, so it holds Northern Ireland. But 'may be sparingly seen' is hedged and may mean only a scarce visitor, so 'Lives' is not clearly carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” is filled and listed under “Lives”, for these words of Wikipedia’s: “England”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f9a4b847fda16fbc0c825eaef83f2a46e70b478e698ca0444a30e12cd4b1199a",
+   "note": "'feral populations ... have now re […]' says the bird lives in England. 'much of' is a part, which the page's rule allows to fill the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Iceland”, “Norway (main part)”, “Sweden”, “Denmark (main part)” and “Finland” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland, Norway, Sweden, Denmark, Finland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e374ba42a6a67720d5eacfb7bd45943ee519b8f1b5905e7e1b87a7f9ab30a1f9",
+   "note": "'The nominate subspecies […]' names each land as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Poland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a634fa58d8bae22c245374e97eee89ab0307702995c0e52c69f0e9a24b4d2ac6",
+   "note": "'breeds in ... Poland' names Poland as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Romania”, “Germany” and “Netherlands (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Romania, Germany and the Netherlands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b7f176c27b0638a780cb59ffc5396c76edb794a43d57f71eb14f1b286a1770e3",
+   "note": "'breeds in ... Romania, Germany and […]' names these lands as breeding places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Turkey” and “Russia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Turkey, and Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fac7da155700e475dc3f151740873eeede6c502efcf4942a96b050d50af3fa97",
+   "note": "'rubrirostris ... breeds in Romania […]' names Turkey and Russia as breeding places.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wild bird behind most breeds of farm goose",
+   "key_sha256": "9c4253a1e70f0977e65e422d4420b29f0aeca8097911b57af8edc5be3ced603f",
+   "note": "'It is the […]' carries 'the wild bird behind most breeds of farm goose'. The title claims nothing more of the size lines beneath it.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8d622f53cfde55fbcb5d8489252016a8e1a9c2e207b309331d357f6a65132a72",
+   "note": "The title stands over the weight (2.16 to 4.56 kilograms), the line that males are generally larger, the 1873 book's weights, and the plumage, legs and bill. These are size and look, so it claims nothing more than its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "size1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces what the card prints about the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book names its northern part and the Hebrides. Nothing else is filled for the book.",
+   "key_sha256": "ab8739ce440f3f15506b0addee6fee8c04ce0fa08836ed6ad83f57b3d31f8f6f",
+   "note": "The legend fills Scotland under Lives for the book's words \"at present confined to the northern part of Scotland, the Hebrides\". Every other filled land rests on \"Wikipedia's words\", so nothing else is filled for the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Britain the greylag took to potatoes in the 1940s, after the pink-footed goose. It now regularly looks for the tubers on ploughed fields.",
+   "key_sha256": "7b202ced22430e0c2a204e7d9f8ac719f0752e2190c25f1cd335eefdbab435d7",
+   "note": "The grounds say the pink-footed goose took to potatoes \"in the 1920 […]\" and that the greylag \"followed […]\". The line keeps each of these.",
+   "rests_on": [
+    "wp:Behaviour/p1/s8",
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “may be sparingly seen in Ireland”, and the map does not draw it: the book hedges (“may be sparingly seen”): it does not plainly say that the bird lives there.",
+   "key_sha256": "f6a117de0d1b5893b39128c8e8b60d206c07e29f7d7645596597f47c46388453",
+   "note": "The book says only \"may be sparingly seen in Ireland\", which is a hedge. The map lists it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled from a book of 1873; England (whole, though the bird has much of it) and the lands under “Breeds” for sentences of Wikipedia’s. Ireland is not filled: the book says only that the bird “may be sparingly seen” there. The rest of the British Isles is not filled either: the book speaks of what the range “may have been in the British Islands in former times”, and the winter line below names no single land. Europe is not filled whole: the first line below names its north and centre. Not drawn, as no lands of the map: the book’s “regions of the Old World”, its “portion of the New”, lochs, forest and gulf.",
+   "key_sha256": "83ac720b9532b0ef961def025392d4a3a6b05b114c3a6bc7e623de9d2c4f9806",
+   "note": "The note matches the legend: Scotland is filled from Gould's 1873 book, and England (\"re-colonised much […]\") and the Breeds lands from Wikipedia. Ireland (\"may be sparingly seen\"), the \"British Islands in former times\", the winter line's \"British Isles\", Europe's \"north and centre\", the Old and New World, the lochs, the forest and the gulf are all left unfilled, as it says.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habits1",
+    "nest4",
+    "nest7",
+    "range1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s4",
+    "wp:Behaviour/p6/s5",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book names its northern part and the Hebrides. Nothing else is filled for the book.",
+   "key_sha256": "33cad23768462e752129eeed0b6f9a907817cae50b4bef4b88a6bbb84c270fe3",
+   "note": "The legend fills only Scotland for the book's words \"at present confined to the northern part of Scotland, the Hebrides\". Every other land is filled for Wikipedia's words. Under the rule, it is no fault that the book means only a part of Scotland.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Northern birds often fly south for the winter, though many stay put.",
+   "key_sha256": "23d0a625ad9885bac837dd547634b7cf108186a22f744ac2d4872087a66ee21c",
+   "note": "The source says \"birds from the […]\". The line keeps \"often\" and \"many\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Scotland is filled from a book of 1873; England (whole, though the bird has much of it) and the lands under “Breeds” for sentences of Wikipedia’s. Ireland is not filled: the book says only that the bird “may be sparingly seen” there; nor are the Baltic States, of which the sentence names no single land; nor is the rest of the British Isles, where the book speaks of what the range “may have been in the British Islands in former times”. Europe is not filled whole: the first line below names its north and centre. Not drawn, as no lands of the map: the book’s “regions of the Old World”, its “portion of the New”, lochs, forest and gulf.",
+   "key_sha256": "887c0ddb909646daab9b86089f03e58e4121c387ba8fff3b81f1fe62f0c38d01",
+   "note": "Each claim matches the grounds and the map. Scotland is filled from Gould 1873, England from \"re-colonised much […]\", and Ireland is unfilled for \"may be sparingly seen\". The Baltic States are named only as a group, and Europe is given as \"northern and central Europe\". The undrawn places (Old World, New, Lochs Shin and Merkland, Reay Forest, Gulf of Bothnia) are listed as the map shows them.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habits1",
+    "nest4",
+    "nest7",
+    "range1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Iceland”, “Norway (main part)”, “Sweden”, “Denmark (main part)” and “Finland” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland, Norway, Sweden, Denmark, Finland, the Baltic States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5f911be54f64c5c211ca29d84749526a07373bb55df27f9873e9be9b9ed68275",
+   "note": "The sentence says \"The nominate subspecies […]\" with no hedge. These are the nominate race's breeding lands, not a cut-off population.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book names its northern part and the Hebrides. Nothing else is filled for the book.",
+   "key_sha256": "809ae75340ae89bb9a1961b9970ec7408c00c86ed7b36c44f8d9b2db7c1b2769",
+   "note": "The legend fills only Scotland for the book's words \"at present confined to the northern part of Scotland, the Hebrides\". Every other fill rests on Wikipedia's words, so nothing else is filled for the book. The line rightly says the book names only part of Scotland.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Scotland is filled from a book of 1873; England (whole, though the bird has much of it) and the lands under “Breeds” for sentences of Wikipedia’s. Ireland is not filled: the book says only that the bird “may be sparingly seen” there; nor is the rest of the British Isles, where the book speaks of what the range “may have been in the British Islands in former times”. Europe is not filled whole: the first line below names its north and centre. Not drawn, as no lands of the map: the book’s “regions of the Old World”, its “portion of the New”, lochs, forest and gulf.",
+   "key_sha256": "13f367a3fb347619c859e1d4c08581d190ae50fe57306b956da72808c2851820",
+   "note": "Each claim matches its grounds. The 1873 book gives Scotland, Ireland \"may be sparingly seen\", and \"may have been in the British Islands in former times\"; Wikipedia gives \"re-colonised much […]\". The Old World, New World, lochs, forest and gulf are rightly listed as not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habits1",
+    "nest4",
+    "nest7",
+    "range1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anser anser",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the areas “Iceland”, “Norway (main part)”, “Sweden”, “Denmark (main part)”, “Finland”, “Estonia”, “Latvia” and “Lithuania” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland, Norway, Sweden, Denmark, Finland, the Baltic States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3829d83de7db228005fc5d8b3c333885fd1bcf21103c54d5cd559b281aa29424",
+   "note": "\"The nominate subspecies […]\" names each land as a breeding place, with no hedge and no cut-off population. The Baltic States are Estonia, Latvia and Lithuania.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

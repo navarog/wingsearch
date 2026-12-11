@@ -1,0 +1,977 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tadorna variegata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has the white head, on a chestnut body. The male’s head is black, and so is his barred body. Both are striking.",
+   "key_sha256": "bec7b973ff2628798e7e80729e02ebe3888421b3cdc36be86f40b2fa25ac65c6",
+   "note": "Grounds: \"the male has […]\" and \"Both the male […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, on average: 1.72 kg",
+   "key_sha256": "9a6d4023a20b13c0d93d0fc46f9211af14803f2a03860fa024d52c75eeab23fa",
+   "note": "Grounds: \"averaging 1.72 kg […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, on average: 1.29 kg",
+   "key_sha256": "e60f9f61177e8a176e54b70a293597ae7fef43c685fa5f1f4cf9f5a00fc1e328",
+   "note": "Grounds: \"averaging ... 1.29 kg (2.8 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their voices differ too. His call is a deep honk, zonk-zonk; hers is a penetrating zeek-zeek.",
+   "key_sha256": "24bd39f00c40d79ea239aae4f897a369d6b1fcee73a30235aa797d46d5b0a33e",
+   "note": "Grounds: \"The vocal calls […]\" and \"The male gives […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book: the drake bends his head down for a long, throaty “tuk-o-o-o”; the duck lifts hers and answers shrilly, “like the high note of a clarionet”.",
+   "key_sha256": "116d89afab02109e2a5277f258a321a065309a4964ca00bc0e4023a588646920",
+   "note": "Grounds: \"with his head bent downwards, utters a prolonged guttural note, tuk-o-o-o\" and \"elevating her head, responds to her mate with a shrill call, like the high note of a clarionet\". The ground gives the book as Buller's, 1888.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young male looks much like a grown one. A young female is smaller, and gets her white head in her first moult.",
+   "key_sha256": "3fc4cbcbf347aa1636577a83de8b99240d1046e8319e8ec7362cda80e666cc5c",
+   "note": "Grounds: \"Juvenile males look […]\" and \"The females assume […]\". Leaving out the white patch at the bill is no fault.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book tells of four young birds, all black on head and neck in their first feathers. In the autumn moult three of them got the female’s white head.",
+   "key_sha256": "486e84433b53c202d342f7d092572e4116d649ccee2a379bedb086fc9e716f1c",
+   "note": "Grounds: \"the other four moulted into the first feather-dress, in which stage they were all alike, having the head and neck black\" and \"In the autumnal moult three of them ... assumed the characteristic white head of the female\". The ground gives the book as Buller's, 1888.",
+   "rests_on": [
+    "young1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 63–71 cm",
+   "key_sha256": "6d412f3b5b7a414917927dbf66ae35e7d7c37c6d7dec084bfbb39bfe6eaf140b",
+   "note": "Grounds: \"measuring 63 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.09–2 kg",
+   "key_sha256": "bbad4c4a4aacfdf9ce5e20f46617802bc1c8d8599519a55fef8567143e8008cd",
+   "note": "Grounds: \"between 1.09 and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: about 90 cm",
+   "key_sha256": "e40f0b86c02da8f759bc538f50a859b161d46dde9c5bd348e541f454ee7d98a6",
+   "note": "Grounds: \"with a wingspan […]\". The line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the six species in its genus, Tadorna, this one is the largest.",
+   "key_sha256": "aad021ba307412552b173ea9b9e14523a9649e2fc911951393b882c42e8cacb4",
+   "note": "\"placed with five […]\" makes six, and \"the largest of […]\" carries \"the largest\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes wetland, tussock grassland and pasture best, whether on the mainland or on islands off the coast.",
+   "key_sha256": "c458ddb592c4ef325c25d38abc82ba79cdc9202c5c0119d6863610e65899516e",
+   "note": "\"Their preferred habitat […]\" is restated without addition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the North Island it is common around hilly farmland that has natural pools, farm dams and fertile riversides. On the South Island it can commonly be found by high-country lakes and in tussock river valleys.",
+   "key_sha256": "e46e2fb542f7c46be08b8c79469411553a2f732d51582a32075a9fbfce5d709e",
+   "note": "\"common around the […]\" and \"can commonly be […]\" are faithfully given. Leaving out the small numbers elsewhere is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book: at certain seasons large flocks move about the country, now to river-mouths and salt-marshes near the sea, now to grassy plains and lagoons inland.",
+   "key_sha256": "f879edb48d3d51593d4e181343b4627cedd31cb1eba2e0ee14f2f0b27a2cddf3",
+   "note": "Buller's 1888 History, second edition, says \"At certain seasons of the year it associates in large flocks, which migrate from one part of the country to another\", to \"river-mouths and salt-marshes near the sea-coast\" and then \"grassy plains and lagoons of the interior\". The source kind and year are right.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds eat mainly plants, and what they prefer is clover and the grasses of pastures.",
+   "key_sha256": "89bcf15691bfbf48b4fd4bedf11c5dd2c35598e08a77a9ac029d3ffbcf068f04",
+   "note": "\"The adults are […]\": the hedge \"primarily\" is kept as \"mainly\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds by day and can take many kinds of food: pasture crops, earthworms, insects, crustaceans, and the seed heads of weeds and grasses.",
+   "key_sha256": "e0456d5014fc66b66106d99cbc293b3eb0703ddf25ba2e119e018fdc22c42a56",
+   "note": "\"a diurnal omnivore\" carries \"feeds by day\". \"can feed on […]\" matches the list.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For their first five weeks the young eat mostly water insects. After that they graze on land.",
+   "key_sha256": "9a9754bac0dabd037b72dec2c186e268e12a5731694a39c17ada1659987286cf",
+   "note": "\"the young eat […]\" is restated, with the hedge \"mostly\" kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 5–15 eggs",
+   "key_sha256": "b3d38664e54298b98832ceb1f5d62a0c9a9f6ecbd429c43179ca0dc57266b51b",
+   "note": "\"Clutches usually range […]\" gives the same span, with the hedge \"usually\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 30–35 days",
+   "key_sha256": "792fe36d75367232047f9f08064ff15fe61883349d221542015051bcfe52bd06",
+   "note": "\"The incubation period […]\" gives the same span, and the name fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks until the young fledge, on average: 8 weeks",
+   "key_sha256": "d12ed72dbd0ef5fed240d6d4a75065785ebec1bd34613818c63828354a740997",
+   "note": "\"The fledging period […]\" gives the same figure, with \"on average\" kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest may be in a hollow log, in a hole in the ground or in a tree up to 20 m high, in a rabbit burrow, among tree roots or under a haystack.",
+   "key_sha256": "768e72175360775ca8684eba1421ad0b750a3ffebe9ceb729484f14e04f6bf36",
+   "note": "Every place the line names is in the grounds' list: hollow logs, in-ground holes, trees up to […] high, rabbit burrows, among tree roots and under haystacks. The 'may' matches 'can nest'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book: generally the nest lies among reeds and tussocks near the water’s edge, made of dry grass and deeply lined with feathers and down.",
+   "key_sha256": "fe12fbf4f4303e4628890740495776d243d6fe9ec0b017315dad6762369b6b58",
+   "note": "The 1888 Buller text says 'generally speaking, the nest, rudely formed of dry grass, and deeply lined with feathers and down, is placed among the reeds and tussocks near the water's edge'. The line keeps the hedge 'generally'.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the eggs are incubated, the female alone tends the nest, for 21 to 22 hours of each day. She leaves at dawn and at dusk, an hour each time, to feed.",
+   "key_sha256": "2a3dda2324350ebcd126cea19742d3f3304a8e366bbf59b6a747a3ba4689dcf9",
+   "note": "The grounds say 'only the female […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book: the eggs are a regular oval, perfectly smooth and yellowish cream, 2·6 inches long by 1·9 broad.",
+   "key_sha256": "daf6baad1ca7b2edab9468a02d87c9cfaac32d5533fefde35bd7c7ab3f825cc4",
+   "note": "The 1888 book gives 'regular ovoid form, measuring 2·6 inches in length by 1·9 in breadth, perfectly smooth on the surface, and of a yellowish cream-colour'. Figures, units and wording all match.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for a long time, often for life, and defends its territory.",
+   "key_sha256": "af4421165f93fb89bbfd928671f695cebc82e3aeddb2215c8856c4e77c5d7efe",
+   "note": "The grounds say 'long-term pair […]', and the line keeps 'often'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If one of the two dies, the other keeps the territory and finds a new mate.",
+   "key_sha256": "4750cb3d3013bb55e07c8530100d959a22ff1279a26b213ed06b334f2f53e02e",
+   "note": "The grounds say 'If one of […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book: one bird seems to keep watch while its mate feeds, and sounds a warning at the slightest alarm; both take wing at the first approach of danger.",
+   "key_sha256": "28f89c34b22c81a2494a05fd27ddef479fe4b8d72e07777eb761c5d3d9346e27",
+   "note": "The 1888 text says 'One bird appears to keep watch while its mate is feeding; and on the slightest alarm it sounds its note of warning ... taking wing on the first approach of danger.' The line keeps 'appears' as 'seems'.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From December to February the birds moult. Flocks then gather at traditional sites: open water, with high and open hillsides all round.",
+   "key_sha256": "3f507bf889231925f3f86a55ba5504e3f2f31580670b917b946e854a5e6ada14",
+   "note": "The grounds give 'moulting season lasts […]' and 'gather in open […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Māori hunted them then, while they could not fly, and left them alone in the breeding seasons, to keep their numbers up.",
+   "key_sha256": "89029d24872b515adfca9a598624dfa8c34ff6c6613b3eab8e73d163e422c388",
+   "note": "The grounds say 'Māori did not […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island is filled whole, though the 1888 book says the bird’s range there ended at latitude 39° S. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "c86749a63dbc5028cbffccccc7096bee0d72a37aa6b53293e3323de5907a4ad3",
+   "note": "The map fills the North Island under 'Lives', while the 1888 book says 'its range does not extend beyond lat. 39° S.' The map's 'Named in the book, not drawn' list holds the book's places: Wairarapa, Ruataniwha, the 39° S limit, Petane, Upper Manawatu and Upper Waimakariri.",
+   "rests_on": [
+    "habitat1",
+    "nest7",
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives nowhere but New Zealand, and no other waterfowl is spread so widely there.",
+   "key_sha256": "627198df5f18434b0a2f291ebf6f874145c9c9d73e4ac747eee14f765ba1ada3",
+   "note": "The grounds say 'endemic to New Zealand' and 'the most widely […]'. The line says the same.",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on the North Island, the South Island and islands off the coast, such as Great Barrier Island, Stewart Island, Little Barrier Island and Kapiti Island.",
+   "key_sha256": "dc92802a8af35f70c36d968ba56a85dff27cde9c5896719b0ec50e994904f3db",
+   "note": "The grounds read 'They inhabit the […]'. Only the order of the islands differs.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are highest in the North Island, Taranaki, Poverty Bay, Hawke’s Bay and Tongariro National Park. Wellington and Waikato have scattered populations.",
+   "key_sha256": "25d5a0d0550b79a4b9da4193cdb813ea083f30724f6084bff8dcc6a82f22412f",
+   "note": "The grounds read 'most numerous in […]', with 'scattered populations' in Waikato and Wellington. The places are only reordered.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is uncommon on the Canterbury Plains. High up in the mountains it is generally absent.",
+   "key_sha256": "2bb5da2f62ee412a4268624818d5a64ba274091cf30b2f44c0329edf824141f2",
+   "note": "The grounds read 'uncommonly found on […]'. The line keeps the hedge 'generally'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888 found it all over the South Island. On the North Island, it says, the range ended at latitude 39° S.",
+   "key_sha256": "2408d6703fa8611d92963e055abb1437b6d37325775965e6037c322f349dbe3c",
+   "note": "Buller's second edition of 1888 says 'spread all over the South Island' and that in the North Island 'its range does not extend beyond lat. 39° S.'. The kind of source and the year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its numbers are stable, at 600,000 to 700,000. Before settlers cleared forest for pasture, the birds were far fewer.",
+   "key_sha256": "3b6d4108813f2812b1e5a77a6ab55eda0f7becd3b5bb6be3f92df335b70d995f",
+   "note": "The grounds give 'stable populations' and 'a population in […]', and say numbers were 'much smaller during […]' before land was cleared for pastures. The line drops the IUCN attribution but keeps the range.",
+   "rests_on": [
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People hunt it as a game bird all over New Zealand. The season usually opens on May’s first Saturday and closes on 31 July.",
+   "key_sha256": "98d564f7ce925baef947eb8c9544c907638341ad01f6e477a5babccf1bcbf313",
+   "note": "The grounds read 'seasonally hunted as […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Hunting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It once had no predators. Now animals that people brought in, weasels and stoats among them, can threaten some smaller populations.",
+   "key_sha256": "de14a306b916eb08d7839224b775690961e5d4273b34cfdc46e92c7d1bb63faa",
+   "note": "The grounds read 'originally had no […]'. The line keeps 'some' and 'can'.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A typical life: about 2.3 years",
+   "key_sha256": "ae5cd419f8858ce0597233570392f2b120a0291953712fca560ae4f4ee836136",
+   "note": "The grounds read 'They typically live […]'. The line keeps the hedge as 'about' and the figure is the same.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longest life known: 23 years",
+   "key_sha256": "7b92a144004b1d2df771150b65047f707ee21590d94f0d390bc5f4c25cdc25cb",
+   "note": "The grounds read 'the longest-lived […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a predator comes near their young, the parents play hurt: they run off in a crouch, lifting and dropping half-open wings. Once the predator follows, one parent goes back to the young.",
+   "key_sha256": "3f9ad5907390d5c5e9d7684de7392e457e8afaae87ff0ebb6f106fed47e3bb4c",
+   "note": "Matches \"broken wing display\", \"run away from […]\" and \"one of the […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1888 book was fooled himself: he followed a duck that feigned a disabled wing for a hundred yards or more before he saw the trick.",
+   "key_sha256": "e4d74119aac1b55b1fa7274de4fc4d8e53ae39050e3a784ba287177f71b26b0e",
+   "note": "Buller 1888: \"so completely deceived by a Paradise Duck feigning a disabled wing, that I have followed it for a hundred yards or more ... before discovering the ruse\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest with more than 12 eggs is, most times, the shared nest of two females.",
+   "key_sha256": "482a6904ac6ff17390496f4f96d4d1c3fb30b72f566738b1fd51274ff92af707",
+   "note": "The source says \"most clutches numbering […]\", and the line keeps the hedge as \"most times\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In April 1773 Georg Forster, who went along on James Cook’s second voyage, drew a female of this duck in water-colour at Dusky Sound. That picture, kept at London’s Natural History Museum, is now the holotype of the species.",
+   "key_sha256": "5c2b693639f9e465a7284a01d28af7c7dc93371f54b7d07d4c5e587fb120751e",
+   "note": "The grounds give a water-colour by Georg Forster, who accompanied Cook's second voyage, of a female drawn \"in April […]\". They say it is \"now the holotype\" and is held […].",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Māori name is pūtangitangi. Other common names are paradise duck, painted duck, pari, parry and parrie.",
+   "key_sha256": "2e09d7156033e8009048cfbf8997278cbab7177773e925730754f05788847abb",
+   "note": "The grounds give \"pūtangitangi in Māori\", \"also known as […]\" and \"Other common names […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book writes Putangitangi, and Putakitaki in the South Island; the colonists, it says, called it the “Paradise Duck”.",
+   "key_sha256": "928db9a9cace91c0d2b7927f33ea4b0f550be2820c38bbc0bc972e8aa7040358",
+   "note": "Buller 1888: \"Putangitangi; Putakitaki in the South Island; 'Paradise Duck' of the colonists\".",
+   "rests_on": [
+    "native1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, described it for science in 1789 and named it Anas variegata. The second word is from the Latin for “variegated”.",
+   "key_sha256": "427c1f411f00ef537696542cc6b73f0c211506699f2d017fe244d3dad0ec3c4f",
+   "note": "The grounds say it was \"formally described […]\" with the \"binomial name […]\". They give variegata as \"from the Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book heads its account Casarca variegata, the New-Zealand Sheldrake.",
+   "key_sha256": "2f9e777930a3c6cca3b562c4254b29ba94f85d3d4c4e69110df0b309eda3425c",
+   "note": "The heading in Buller 1888 reads \"CASARCA VARIEGATA. (NEW-ZEALAND SHELDRAKE.)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Seeds” is from a record of what one bird in Canterbury ate.",
+   "key_sha256": "b90667ad59e57ca5be8f141f79f0daf2544361d87708f9eccaba4f5d0133a0e0",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a stand-in. The ground given for \"seeds\" is \"An extensive record […] ... leaves and seeds\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “abundant in the Wairarapa and in the Ruataniwha plains”, and the map does not draw it: two districts of the North Island that are no areas of the map’s set; the island itself is filled.",
+   "key_sha256": "41249734957b7f845c821034c46041c4040b0e68340fcdcb0d518e57d28963ef",
+   "note": "The book does say \"in the North Island, although abundant in the Wairarapa and in the Ruataniwha plains\". However, the grounds give neither the map's set of areas nor any sign that the North Island is filled. The book also limits the bird there to south of \"lat. 39° S.\", so \"the island itself is filled\" is not carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its range does not extend beyond lat. 39° S., or, in other words, it ceases to be met with after passing the Petane district”, and the map does not draw it: a limit: the latitude, and the district on the east coast, where the book says the bird’s range ends.",
+   "key_sha256": "999ce8ab4f85ca7f7f392aa8ad04295a2e49a85b8ea9dd2728880157f3488243",
+   "note": "The book says \"its range does not extend beyond lat. 39° S., or, in other words, it ceases to be met with after passing the Petane district, on the east coast\". That is a limit of the range, and the line calls it so.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Upper Manawatu”, and the map does not draw it: named for one instance, a single pair nesting in a cliff over the river there; a river’s upper country is not filled.",
+   "key_sha256": "9e9d2b653e379f420923fa749587bbeaa3a88ebe5c08ebfe90d7b2732269f8ce",
+   "note": "The book says \"in one instance, in the Upper Manawatu, I found a pair breeding in a small cavern in the face of a sandstone cliff overhanging the river\". The line says only that.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Upper Waimakariri”, and the map does not draw it: named for one brood met with there; a river’s upper country is not filled.",
+   "key_sha256": "36fbef1668fa0a469c03f667963bd80f76f53b4e6ef0973e0ffcb2315b1f372e",
+   "note": "The book says Enys met, \"in the Upper Waimakariri\", \"with a brood of thirteen young birds\". That is one brood, as the line says.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1888: the North Island and the South Island, each whole; of New Zealand, no more is filled. Today, the lines below say, the bird lives on both islands. The small islands and the regions named below have no fill of their own.",
+   "key_sha256": "41e4121d04359cb74ffb23ed38d442dcc46a223ddcfc1c39b0cd5936f1d07d85",
+   "note": "The map lists \"Lives: South Island (New Zealand), North Island (New Zealand)\" from the 1888 book. The article says \"They inhabit the […]...\", and the regions named are not filled.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some birds live much longer than is typical.",
+   "key_sha256": "ccada7e17d706c24431c6fb09c26c1f747ce687d5d3b104e0f70104f589e8532",
+   "note": "The article says \"They typically live […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “spread all over the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ad41a504f874f5be8a23df4dbfeee617a8df3fe75f0bde94fe9878be61846b4f",
+   "note": "The book says \"It is spread all over the South Island\", which says the bird is found throughout that area.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the North Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "83d79720054213e1c87764369923f3ea0e6f61b1dbb0009ecfd07431901f640e",
+   "note": "The book says \"in the North Island, although abundant in the Wairarapa and in the Ruataniwha plains, its range does not extend beyond lat. 39° S.\", so the bird is found there. The book means only the southern part of the island, which is no fault under the page's rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "178ec611e28b7596ad658803836ae33f49a7c55b52162ea7a221e933e4e9fa53",
+   "note": "The sentence says \"today the IUCN […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bb38c39a3cd7daf3cdec881a28ffd9e29ab9dda2954bf5f68f07b94d754edc5d",
+   "note": "The sentence says the IUCN considers it \"a species of […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black head, white head",
+   "key_sha256": "9dd0a105d706e5de84e5845bbdeb6b89cfdb6a4a61a97ef25bd2dced173bcfa8",
+   "note": "The article says \"the male has […]\", and the sections beneath speak of how the sexes differ.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3",
+    "voice1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "young1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "2351f85f6df88c71bb2e86d8c5290b48bab3633b23b0acaa7d8621f7948b4ba1",
+   "note": "The sentence gives \"measuring 63 to […] ... in length\", so the row name \"Its length\" fits the figure 63–71 cm.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "1760d22432a01f7fc8f6f544022d296995aaf78b73e8e7ccd2e7b8811ace5472",
+   "note": "The sentence gives \"a wingspan of […]\"; \"Its wings, spread\" names the wingspan and the figure keeps the hedge (\"about\").",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically 8 to 10.",
+   "key_sha256": "6f130ff2693cb5a5c543b9e645da217e271d3afe464c79555b998e71b5ae2810",
+   "note": "The source says \"Clutches usually range […]\"; the line repeats \"typically 8 to […] its hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book says:",
+   "key_sha256": "025a37099e211e6b3354a5d66f40c3d21bcd0bbb4e1a6e7f6d406e1bd5b0fd70",
+   "note": "The ground is Buller's A History of the Birds of New Zealand, second edition, 1888, a book, so \"An 1888 book\" is right; it says \"from five to nine\".",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is just what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "559ecfbee1e0360573c1dfb47e5f2dd68e5c6662ec9355ea556a6eaeb0bf796f",
+   "note": "The part holds the IUCN status, population, hunting and predator lines, and the life spans (\"around 2.3 years\", \"23 years\"); \"Conservation and life span\" claims nothing beyond these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:Hunting/p1/s2",
+    "wp:Threats_and_conservation/p1/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “abundant in the Wairarapa and in the Ruataniwha plains”, and the map does not draw it: the book names these two districts as parts of the North Island, where it found the bird abundant, not as lands of their own.",
+   "key_sha256": "bad0d4076e0e2c74e10fcccf9db29f67cc80650d94f213b047ec1edc13bda35b",
+   "note": "The book says \"in the North Island, although abundant in the Wairarapa and in the Ruataniwha plains\", so it does place both within the North Island and calls the bird abundant there. Calling the Ruataniwha plains a \"district\" is plainer wording, not an added claim.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1888: the North Island and the South Island, each whole; of New Zealand, no more is filled. Today, the lines below say, the bird lives on both islands. The other places those lines name have no fill of their own: Stewart Island, Kapiti Island and the two Barrier Islands, Taranaki, Poverty Bay, Hawke’s Bay, Tongariro National Park, Wellington, Waikato and the Canterbury Plains.",
+   "key_sha256": "57d8fb877ace385027cc6cc320f0b6929a39fe868724fd857f02cff951b6d2f9",
+   "note": "The map's rule lists only 'Lives: South Island (New Zealand), North Island (New Zealand)', so the note's account of the fill is right. The modern lines do say 'They inhabit the […]', and the other places they name have no fill of their own. The North Island is filled whole although the book means only its part south of 'lat. 39° S.' (Wairarapa, Ruataniwha plains); the rule allows this, and the note claims only the fill, not that the book covered the whole island.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "A book of 1888 found it all over the South Island. On the North Island, it says, the bird was plentiful in the Wairarapa and on the Ruataniwha plains, but its range did not reach beyond latitude 39° S.",
+   "key_sha256": "e3081a0b92272ac64b4f0122f465a868b1aae40f2e834114093341f8d4fae7b0",
+   "note": "The book says \"spread all over the South Island\" and, of the North Island, \"abundant in the Wairarapa and in the Ruataniwha plains, its range does not extend beyond lat. 39° S.\" The line restates this faithfully, with the right kind of source and year (Buller, 1888).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tadorna variegata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Filled from a book of 1888: the North Island and the South Island, each whole; of New Zealand, no more is filled. Today, the lines below say, the bird lives on both islands. The other places those lines name have no fill of their own: Stewart Island, Kapiti Island and the two Barrier Islands, Taranaki, Poverty Bay, Hawke’s Bay, Tongariro National Park, Wellington, Waikato and the Canterbury Plains.",
+   "key_sha256": "92514a836216a2c54c13c61c214c06d4c956cde67b6a1171b475472d3ce84c99",
+   "note": "The map fills only \"Lives: South Island (New Zealand), North Island (New Zealand)\", each as a whole area; the book itself limits the North Island range to south of 39° S, but the note describes the fill and does not claim the book says the whole island. The modern lines name both islands as inhabited, and every other place the note lists (Stewart, Kapiti, Little and Great Barrier, Taranaki, Poverty Bay, Hawke's Bay, Tongariro, Wellington, Waikato, Canterbury Plains) stands in those lines with no fill of its own.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  }
+ ]
+}

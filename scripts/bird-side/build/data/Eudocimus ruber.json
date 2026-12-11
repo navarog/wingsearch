@@ -1,0 +1,330 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eudocimus ruber",
+ "common": "Scarlet Ibis",
+ "card": {
+  "id": 674,
+  "common": "Scarlet Ibis",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 100,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "These birds will feed in both saltwater and freshwater, but the young need freshwater prey.",
+  "power": "Tuck 1 [card] from your hand behind this bird to draw 1 [card]. You may reset the bird tray first.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-6",
+   "leaf": 95,
+   "page": "53",
+   "lines": [
+    [
+     95,
+     17
+    ],
+    [
+     95,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 95,
+     "page": "53",
+     "text_layer": "SCARLET IBIS. +Ipis rupRA, Linn.",
+     "text": "SCARLET IBIS. IBIS RUBRA, Linn.",
+     "differences": [
+      {
+       "text_layer": "+Ipis rupRA, Linn.",
+       "scan": "IBIS RUBRA, Linn."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Scarlet Ibis”, “Ibis rubra, Linn.”: the card’s bird, the Scarlet Ibis, under its older scientific name",
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n76/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 95,
+   "page": "53",
+   "lines": [
+    [
+     95,
+     22
+    ],
+    [
+     95,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 95,
+     "page": "53",
+     "text_layer": "This opinion, however, is quite erroneous, and I have found the Scarlet Ibis less numerous than even the Glossy Ibis; indeed I have not met with more than three individuals in a state of liberty, in the whole range of the United States.",
+     "text": "This opinion, however, is quite erroneous, and I have found the Scarlet Ibis less numerous than even the Glossy Ibis; indeed I have not met with more than three individuals in a state of liberty, in the whole range of the United States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n76/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n76/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 96,
+   "page": "54",
+   "lines": [
+    [
+     96,
+     3
+    ],
+    [
+     96,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "54",
+     "text_layer": "It is said that the habits of this bird are very similar to those of the White Ibis, of which I give you a long account; but, as I have not had opportunities of observing them, I judge it better to abstain from offering any remarks on this subject.",
+     "text": "It is said that the habits of this bird are very similar to those of the White Ibis, of which I give you a long account; but, as I have not had opportunities of observing them, I judge it better to abstain from offering any remarks on this subject.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n77/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 96,
+   "page": "54",
+   "lines": [
+    [
+     96,
+     13
+    ],
+    [
+     96,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "54",
+     "text_layer": "Bill, feet, and bare parts of head, pale lake; plumage bright scarlet, excepting the quills, which are white, and the terminal portion of the outer four primaries, which are bluish-black.",
+     "text": "Bill, feet, and bare parts of head, pale lake; plumage bright scarlet, excepting the quills, which are white, and the terminal portion of the outer four primaries, which are bluish-black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n77/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 96,
+   "page": "54",
+   "lines": [
+    [
+     96,
+     15
+    ],
+    [
+     96,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "54",
+     "text_layer": "Young in first plumage with the bill and feet brownish-grey, the bare parts of the head pale flesh-colour; plumage of head, neck, and upper parts, brownish-grey, of lower, white.",
+     "text": "Young in first plumage with the bill and feet brownish-grey, the bare parts of the head pale flesh-colour; plumage of head, neck, and upper parts, brownish-grey, of lower, white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n77/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 96,
+   "page": "54",
+   "lines": [
+    [
+     96,
+     12
+    ],
+    [
+     96,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "54",
+     "text_layer": "Accidental. Three specimens seen by me in Louisiana.",
+     "text": "Accidental. Three specimens seen by me in Louisiana.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n77/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "habits1",
+     "size1",
+     "size2",
+     "range4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 95,
+   "parts": [
+    [
+     "It was supposed",
+     "United States."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 95,
+   "parts": [
+    [
+     "Wrtson’s figure, I",
+     "and which"
+    ],
+    {
+     "leaf": 96,
+     "p": "was kept for some time in Peale’s Museum in Philadelphia.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "habits1",
+  "size1",
+  "size2",
+  "range4"
+ ]
+}

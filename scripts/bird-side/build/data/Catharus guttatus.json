@@ -1,0 +1,830 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Catharus guttatus",
+ "common": "Hermit Thrush",
+ "card": {
+  "id": 146,
+  "common": "Hermit Thrush",
+  "set": "core",
+  "points": 7.0,
+  "wingspan_cm": 30,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Hermit thrushes tend to nest on the ground in the western US and in trees in the East.",
+  "power": "Player(s) with the fewest birds in their [forest] gain 1 [die] from birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 61,
+   "page": "29",
+   "lines": [
+    [
+     61,
+     12
+    ],
+    [
+     61,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "29",
+     "text_layer": "HERMIT THRUSH. --Turpus sotirarius, Wis. PLATE CXLVI.—Mate anp Femate.",
+     "text": "HERMIT THRUSH. Turdus solitarius, Wils. PLATE CXLVI.—Male and Female.",
+     "differences": [
+      {
+       "text_layer": "--Turpus sotirarius, Wis.",
+       "scan": "Turdus solitarius, Wils."
+      },
+      {
+       "text_layer": "Mate anp Femate.",
+       "scan": "Male and Female."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Hermit Thrush”, Turdus solitarius of Wilson: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n48/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name and the words after the plate's number in capitals and small capitals; they are set here with small letters. The cross the text layer has before the scientific name is a faint mark on this copy's page, not print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 61,
+   "page": "29",
+   "lines": [
+    [
+     61,
+     15
+    ],
+    [
+     61,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "29",
+     "text_layer": "This, kind reader, is another constant resident in the Southern States, more especially those of Mississippi and Louisiana, where it abounds during the winter months, and is found in considerable numbers during spring and summer.",
+     "text": "This, kind reader, is another constant resident in the Southern States, more especially those of Mississippi and Louisiana, where it abounds during the winter months, and is found in considerable numbers during spring and summer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n48/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 61,
+   "page": "29",
+   "lines": [
+    [
+     61,
+     18
+    ],
+    [
+     61,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "29",
+     "text_layer": "In the lower parts of Kentucky, Indiana and Tennessee, it is also observed during spring and summer; but it becomes scarcer as you advance towards the Middle Districts, where a few are occasionally seen about the low woodlands of the Atlantic shores.",
+     "text": "In the lower parts of Kentucky, Indiana and Tennessee, it is also observed during spring and summer; but it becomes scarcer as you advance towards the Middle Districts, where a few are occasionally seen about the low woodlands of the Atlantic shores.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n48/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 61,
+   "page": "29",
+   "lines": [
+    [
+     61,
+     22
+    ],
+    [
+     61,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "29",
+     "text_layer": "Except during winter, this Thrush prefers the darkest, most swampy, and most secluded cane-brakes along the margins of the Mississippi, where it breeds and spends the summer, retiring to higher lands during the period when the alluvial grounds are covered with the water which, during freshets, generally inundates these low cane-brakes and swampy retreats.",
+     "text": "Except during winter, this Thrush prefers the darkest, most swampy, and most secluded cane-brakes along the margins of the Mississippi, where it breeds and spends the summer, retiring to higher lands during the period when the alluvial grounds are covered with the water which, during freshets, generally inundates these low cane-brakes and swampy retreats.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n48/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 62,
+   "page": "30",
+   "lines": [
+    [
+     62,
+     6
+    ],
+    [
+     62,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 62,
+     "page": "30",
+     "text_layer": "All the nests of the Hermit Thrush which I have found were in every instance placed lower on the branches of trees than those of the Wood Thrush, seldom above seven or eight feet from the ground, and sometimes so low that I could easily look into them.",
+     "text": "All the nests of the Hermit Thrush which I have found were in every instance placed lower on the branches of trees than those of the Wood Thrush, seldom above seven or eight feet from the ground, and sometimes so low that I could easily look into them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 62,
+   "page": "30",
+   "lines": [
+    [
+     62,
+     11
+    ],
+    [
+     62,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 62,
+     "page": "30",
+     "text_layer": "They were smaller, and had no mud or plaster of any kind, but were extremely compact, the outer parts being formed of coarse dry weeds, and here and there a withered leaf, the interior composed of a long delicate kind of grass, which is found growing along the edges of canebrakes.",
+     "text": "They were smaller, and had no mud or plaster of any kind, but were extremely compact, the outer parts being formed of coarse dry weeds, and here and there a withered leaf, the interior composed of a long delicate kind of grass, which is found growing along the edges of cane-brakes.",
+     "differences": [
+      {
+       "text_layer": "canebrakes",
+       "scan": "cane-brakes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 62,
+   "page": "30",
+   "lines": [
+    [
+     62,
+     15
+    ],
+    [
+     62,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 62,
+     "page": "30",
+     "text_layer": "This grass is arranged in a circular manner, to the whole extent of its length, and gives the inner part of the nest of this bird a remarkable appearance of neatness and finish. ‘The female lays from four to six eggs, of a light blue colour, sprinkled with dark dots towards the large end.",
+     "text": "This grass is arranged in a circular manner, to the whole extent of its length, and gives the inner part of the nest of this bird a remarkable appearance of neatness and finish. The female lays from four to six eggs, of a light blue colour, sprinkled with dark dots towards the large end.",
+     "differences": [
+      {
+       "text_layer": "‘The female",
+       "scan": "The female"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 62,
+   "page": "30",
+   "lines": [
+    [
+     62,
+     18
+    ],
+    [
+     62,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 62,
+     "page": "30",
+     "text_layer": "The first set are laid early in April, the second about the middle of June; for, in Lower Louisiana, this species rears two broods in the year.",
+     "text": "The first set are laid early in April, the second about the middle of June; for, in Lower Louisiana, this species rears two broods in the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 62,
+   "page": "30",
+   "lines": [
+    [
+     62,
+     29
+    ],
+    [
+     62,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 62,
+     "page": "30",
+     "text_layer": "In fact, its food is altogether composed of different fruits and berries, which are at all seasons abundant in our woods.",
+     "text": "In fact, its food is altogether composed of different fruits and berries, which are at all seasons abundant in our woods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 62,
+   "page": "30",
+   "lines": [
+    [
+     62,
+     33
+    ],
+    [
+     62,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 62,
+     "page": "30",
+     "text_layer": "It arrives in the States of New Jersey and New York between the end of April and the middle of May, generally in a desultory manner, and, throwing itself into the depths of the forests, there spends the summer months, frequenting the lowest and most shady thickets.",
+     "text": "It arrives in the States of New Jersey and New York between the end of April and the middle of May, generally in a desultory manner, and, throwing itself into the depths of the forests, there spends the summer months, frequenting the lowest and most shady thickets.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-3",
+   "leaf": 63,
+   "page": "31",
+   "lines": [
+    [
+     63,
+     25
+    ],
+    [
+     63,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 63,
+     "page": "31",
+     "text_layer": "Length 7 inches",
+     "text": "Length 7 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n50/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n50/mode/1up"
+   ],
+   "label": "Length",
+   "value": "7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 62,
+   "page": "30",
+   "lines": [
+    [
+     62,
+     1
+    ],
+    [
+     62,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 62,
+     "page": "30",
+     "text_layer": "This Thrush is most frequently seen on the ground, where it hops with the same movements employed by the well-known little Red-breast of Europe, in other words, before it hops its breast almost comes in contact with the ground, the tail is a little raised, the wings droop, and after hopping, it runs a few steps, erects its head, and looks around.",
+     "text": "This Thrush is most frequently seen on the ground, where it hops with the same movements employed by the well-known little Red-breast of Europe, in other words, before it hops its breast almost comes in contact with the ground, the tail is a little raised, the wings droop, and after hopping, it runs a few steps, erects its head, and looks around.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 63,
+   "page": "31",
+   "lines": [
+    [
+     63,
+     19
+    ],
+    [
+     63,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 63,
+     "page": "31",
+     "text_layer": "The general colour of the upper parts is light yellowish-brown, changing on the rump and tail into dull yellowish-red.",
+     "text": "The general colour of the upper parts is light yellowish-brown, changing on the rump and tail into dull yellowish-red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n50/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 63,
+   "page": "31",
+   "lines": [
+    [
+     63,
+     23
+    ],
+    [
+     63,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 63,
+     "page": "31",
+     "text_layer": "Under parts greyish-white, the neck and breast spotted with dark brown.",
+     "text": "Under parts greyish-white, the neck and breast spotted with dark brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n50/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "habitat2",
+     "size1",
+     "habitat4",
+     "nest2",
+     "nest3",
+     "food2",
+     "habitat6",
+     "number1",
+     "habits1",
+     "looks1",
+     "looks2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 61,
+   "parts": [
+    [
+     "The flight of",
+     "short distance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 61,
+   "parts": [
+    [
+     "In this respect,",
+     "greater elevation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 61,
+   "parts": [
+    "III. 5",
+    {
+     "leaf": 62,
+     "p": [
+      "This Thrush is",
+      "around. ."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 62,
+   "parts": [
+    [
+     "These nests were",
+     "Thrush are."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 62,
+   "parts": [
+    [
+     "The female is",
+     "nest observed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 62,
+   "parts": [
+    [
+     "The young run",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 62,
+   "parts": [
+    [
+     "As soon as the",
+     "is pre-eminent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 62,
+   "parts": [
+    [
+     "The former is,",
+     "it feeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 62,
+   "parts": [
+    "Its song is sometimes agreeable."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 63,
+   "parts": [
+    "Biog., vol. i. p. 303; vol. v. p. 445."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 63,
+   "parts": [
+    [
+     "Feet rather long;",
+     "second joint."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 63,
+   "parts": [
+    [
+     "Length 7 inches,",
+     "tarsus 13."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 63,
+   "parts": [
+    [
+     "The branches so",
+     "these birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 63,
+   "parts": [
+    "The common name of it is Robin Wood."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 63,
+   "parts": [
+    [
+     "It seldom grows",
+     "to feed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "habitat2",
+  "size1",
+  "habitat4",
+  "nest2",
+  "nest3",
+  "food2",
+  "habitat6",
+  "number1",
+  "habits1",
+  "looks1",
+  "looks2"
+ ]
+}

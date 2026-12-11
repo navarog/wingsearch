@@ -1,0 +1,853 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mistletoe berries are its main food. The seeds pass through the bird, and so it spreads them.",
+   "key_sha256": "6a17ce86e76bd8cff1ce6e99c4a9f1ab1ce85abbd684a952887d66ae3ee82dd8",
+   "note": "\"eats mainly the […]\" carries both sentences, and \"mainly\" is kept as \"main food\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mistletoe gets its water and nutrients from the tree it is joined to.",
+   "key_sha256": "2ffa3ce77c6615153fb3b4a75f721d27aed1a9501d894060ad0d5eba2263cba8",
+   "note": "\"water and nutrients […]\" carries the line in plainer words.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "eat-mis",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mistletoe fruit, of feeding watched: 85%",
+   "key_sha256": "7d94e04dcb8f4574645e456ec4b11f8b76ab8d1033fae041bcf9116cd892daa1",
+   "note": "\"accounting for 85 […]\": the figure and the name \"of feeding watched\" match.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "eat-art",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Creatures the article calls arthropods: 13%",
+   "key_sha256": "1d0cb3facb80f1d9539cd85a4d243ea200fa8cbf19b1bee460043c2701a0246c",
+   "note": "\"Arthropods formed 13%\": the figure and the name match.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mistletoe seed is through the bird in 4 to 25 minutes.",
+   "key_sha256": "e48fa7bd5417dc813a9ebd5e2893cb6bf1bab7428ca72aea83d79fc924abb3bf",
+   "note": "\"between four and […]\" matches the span.",
+   "rests_on": [
+    "wp:Feeding_adaptations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it perches along a branch and leaves a string of seeds on it. They are stickier than other birds’ droppings, which helps them bond strongly with the branch.",
+   "key_sha256": "2f72872e5201a8248134592f0d10993e561fa94180d3f0f22bc1ade4fdcfc406",
+   "note": "\"sometimes stand facing […]\" and \"stickier than other […]\" carry the line, and \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Feeding_adaptations/p3/s2",
+    "wp:Feeding_adaptations/p3/s4"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls this bird the Swallow Dicæum. Its writer could not find out whether it came to a mistletoe-like plant for the “sweet and juicy berries”, and gave insects as its chief food.",
+   "key_sha256": "f37d016e64f62fad4e6dd90f3beeeacd7faebf89bbf495dc5bd4b162dfb3fcd4",
+   "note": "Gould's Handbook of 1865 (pp. 581–582) gives \"Swallow Dicæum\" and \"Whether the bird is attracted to this misseltoe-like plant... I could not ascertain; its chief food is insects\". The line leaves out his hedge \"may occasionally vary its food\", which is only an omission.",
+   "rests_on": [
+    "H:s",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 9–10 cm",
+   "key_sha256": "5717d74181676f5b18f8ea12e5d033102d01ad99214de0198838e04c71b54090",
+   "note": "\"9–10 cm […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 7.5–11 g",
+   "key_sha256": "4282a4aa462192acf0c87ddfe9306e14ad20569c099cb96c34901b20d7933a49",
+   "note": "\"7.5–11 g […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s chest is red, with a little more red under the tail. Above he is glossy blue-black, and a black stripe runs down the middle of his white belly.",
+   "key_sha256": "64cc71467e39a7566b9ada838858627ed0e0c59d66b1d2479b576597a4e8dc3e",
+   "note": "\"glossy blue-black […]\" matches, and it is said of the male.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is dark grey on top and light grey underneath. Her throat is white, and under her tail is a faint tinge of pinkish red.",
+   "key_sha256": "dc24d0a4245a4f802e2f0f55d5747c48d6ce7370a0502648c0940e8d838a4f11",
+   "note": "Grounds: \"dark grey above […]\". \"A faint tinge\" fairly renders \"just a touch\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its black bill measures just over a centimetre. It is thin, sharp at the tip and bent a little downward.",
+   "key_sha256": "0fa50e78e4d7923e33bbef0fd535a6e676ad53b195f54158698e82e576d0c49a",
+   "note": "Grounds: \"bill ... black; the bill […]\". The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly lives where eucalypts of any kind are the main trees, in forest and woodland, from the dry inland to the rain forests of the coast.",
+   "key_sha256": "bb322ede3aee0623c617a72ae7ada9d217d31590bbd6307dc342d86ddb1ab907",
+   "note": "Grounds: \"mostly occur in […]\". The hedge \"mostly\" is kept; leaving out the winter clause is allowed.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book says it keeps almost wholly to the topmost branches of the loftiest trees, and is “extremely partial” to tall Casuarinas, above all those on the banks of creeks and rivers.",
+   "key_sha256": "6e2d3ea2d137be8c79d96ce7349d1f311b1541d8c64b96188a841cd98bb5a85b",
+   "note": "The grounds are Gould's Handbook, 1865: \"confine itself almost exclusively to the topmost branches of the loftiest trees\" and \"lofty Casuarinæ, to which trees it is extremely partial, particularly to those growing on the banks of creeks and rivers\". The source kind, the year and the wording all match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A mistletoe fruit is about 12 mm long and 7 mm across: large for so tiny a bird. But for its head and its body, its mouth opens wide; so it can grasp the fruit and swallow it.",
+   "key_sha256": "1d0ea29e26a3e1f84c4beb7ef88c59afa2a77d4df9bcae97d3065ec4c065508b",
+   "note": "The figures (\"about 12 mm ... long by 7 mm ... in diameter\") and \"large berries relative […]\" are right. But \"But for its head and its body, its mouth opens wide\" reads as \"except for its head and body\", which garbles \"a large gape […]\".",
+   "rests_on": [
+    "wp:Feeding_adaptations/p2/s1",
+    "wp:Feeding_adaptations/p2/s2",
+    "wp:Feeding_adaptations/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its stomach is small and its gut short. The fruit is ground and digested as little as can be, and the seeds get through quickly. An insect-eater of about the same weight, the inland thornbill, has a longer gut.",
+   "key_sha256": "66ec472c3f044298e508668ea650ff0370cacb12d472d8724cea21c8fb40da12",
+   "note": "The stomach, the grinding and the quick passage match the grounds. The grounds compare only \"the mean length […]\" (55 vs 88 mm), so saying the thornbill \"has a longer gut\" can be read as more than they carry.",
+   "rests_on": [
+    "wp:Feeding_adaptations/p1/s1",
+    "wp:Feeding_adaptations/p1/s2",
+    "wp:Feeding_adaptations/p1/s8",
+    "wp:Feeding_adaptations/p1/s10"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one study, seeds needed 2.3 times as long to get through a spiny-cheeked honeyeater. Five months on, 43% more seedlings had come up from the mistletoebird’s seeds than from the honeyeater’s.",
+   "key_sha256": "a4124874c4202ca485a2bd08ab3887647626b4f3bf2bed1b796d86d6378e69fd",
+   "note": "Grounds: \"it took 2.3 […] ... than ... through the mistletoebird […]\". The line matches; leaving out the place and the mistletoe species is allowed.",
+   "rests_on": [
+    "wp:Feeding_adaptations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "gut-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its small intestine, mean length: 55 mm",
+   "key_sha256": "a16458371c874dec4fdcd5a0478032088d6d0a6db8f0badfed71a6e9a43ad97a",
+   "note": "Grounds: \"mean length of […] ... in the mistletoebird\".",
+   "rests_on": [
+    "wp:Feeding_adaptations/p1/s10"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "gut-t",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An inland thornbill’s, mean length: 88 mm",
+   "key_sha256": "e95192a10ecc262eb04dfe019e049524e82a0b4efce8c877450973dd9372fa63",
+   "note": "Grounds: \"88 mm ... in the thornbill\". The sentence before it names that bird as the inland thornbill, and the figure is of the small intestine, as the row's name says.",
+   "rests_on": [
+    "wp:Feeding_adaptations/p1/s10"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "48eb284f7de510e4e77eb4b98d4970a1a4da1f221025704674f8089c26f995e1",
+   "note": "Grounds: \"a clutch of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–12 days",
+   "key_sha256": "dc004dfd7a3bf98152e86ab80fa58dbe5764280bec113d61294b53ec588434f2",
+   "note": "\"Incubation period is […]\" matches the figure, its span and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and oval, 17 mm by 11 mm. The female sits on them; males have been recorded on the nest while she is away.",
+   "key_sha256": "bc54549eef32e091d1cafbbeea9cffce47109f24a8ced760d0b4cabb72b179a9",
+   "note": "\"white eggs, each […] ... oval in shape\" and \"Incubation is by […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book has the eggs dull white with very minute spots of brown, and “nine lines long by five and a half lines broad”.",
+   "key_sha256": "24960ea738183ce28891365e10366f7b7290c760ab90415a3fef22af53c7ed47",
+   "note": "Gould's 1865 Handbook says \"dull white, with very minute spots of brown ... nine lines long by five and a half lines broad\"; the quotation, the source kind and the year are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest has the shape of a pear, with a slit in the side as the door. It hangs hidden among leaves, from a thin level branch or an outer twig. Spider webs, wool, plant down and spiders’ egg sacs usually go into it.",
+   "key_sha256": "e39b97e57ee4458207fc88accc2785311832619fb94c10cf3b46767ba38a759e",
+   "note": "\"pear shaped with […]\" and \"suspended from an […]\" carry the line, and the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book calls it a beautiful, purse-like nest, made of a white cotton-like stuff from the seed-vessels of many plants.",
+   "key_sha256": "e771465c44b469efe8c7de62cb1305290252f2f280d57b553c5e2c225cac8266",
+   "note": "Gould 1865 says \"beautiful purse-like nest is composed of the white cotton-like substance found in the seed-vessels of many plants\"; the line leaves out only the trees it hangs in.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest; the male goes with her but helps only very occasionally. Both parents feed the young, mainly the female.",
+   "key_sha256": "e2d46f5e06e57afebaad47e42b19c9e7e0d77fc47bc1f5f775705595723a035a",
+   "note": "\"built by the […]\" and \"fed by both […]\" match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks get arthropods first, then little by little the pulp of mistletoe berries. Once ready to leave the nest, at about two weeks, they get 80% of their food as pulp.",
+   "key_sha256": "7fd6e4ee6df93bb464329339fd291a71cdd50c37fe0d71b9cb2b7452d7128f69",
+   "note": "\"initially fed arthropods […]\" and \"After about two […]\" carry the line, with the \"about\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s14",
+    "wp:Breeding/p1/s15",
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is usually alone or in twos, occasionally in a small family group or a flock. It flies fast, and is usually seen high in the treetops or over them.",
+   "key_sha256": "ef6d4dac5e944e7fd2d84e16acf26c76c01b5b3bd52bd5eb9f87c1fbc63a770d",
+   "note": "The source says the birds are \"usually seen […]\". By dropping \"flying\", the line \"usually seen high in the treetops\" can be read as being about where the bird is generally seen, perched or not.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perched, it also sings. One song is a whistle, “wissweet wissweet”, given over and over.",
+   "key_sha256": "87a58d52ca4d22e5fa74363689c1a803759e271fc309ca4383860c8ab428fc6c",
+   "note": "\"Songs while perched […]\" matches the line, and \"One song\" keeps the \"include\".",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book calls its song very animated and long, but uttered so inwardly that one almost has to stand beneath the bird’s tree to hear it.",
+   "key_sha256": "5b46ed330d0f7626c7bba5520697ba4a7a15baa391babef440f2ebeee7463522",
+   "note": "Gould 1865 says \"a very animated and long-continued strain, but is uttered so inwardly, that it is almost necessary to stand beneath the tree\"; the line is a faithful paraphrase of it.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship the male holds his body level and sways from one side to the other, fluttering his wings, flicking his tail and showing flashes of red.",
+   "key_sha256": "00f3c19237526fc1d1dc4d8f305160f4b5adc45e16372ef0f6180111b7d710f5",
+   "note": "Matches 'with a horizontal […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "court1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair nests by itself and may bring up as many as 3 broods in a season. Breeding falls between August and April, usually when the mistletoe is in fruit.",
+   "key_sha256": "ac4f00ad7862f6220389ddcbb54c8c777083cd8bdde5164c0cb1b801e70751e3",
+   "note": "'nest solitarily and […]' and 'from August to April … but usually coincides […]'. The hedges 'up to' and 'usually' are kept, and leaving out 'depending where in Australia' is an allowed omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, for the book’s words on the Australian continent. The Lower Namoi and the colonies, which the book also speaks of, are not drawn.",
+   "key_sha256": "268649ace24e9730625a4fe3187c0b41489f6b692d215a927143a3bae24d1587",
+   "note": "The book says the range would appear to extend to 'all parts of the Australian continent', and the map rule fills Australia (main part) under Lives. The Lower Namoi and 'either of the colonies' are listed as named in the book but not drawn.",
+   "rests_on": [
+    "voice2",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Australia is its home, but not Tasmania and not the driest deserts. It also lives on Indonesia’s eastern Maluku Islands, in the Arafura Sea.",
+   "key_sha256": "d857780ba26b664af566b0c454d55f288948016196baeafb02a9795861f71140",
+   "note": "Matches 'native to most […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania has no mistletoes, though they are common on Australia’s mainland.",
+   "key_sha256": "4b6644338049d40d0fcad435511a89bf32717e76284a218e0a2399780c61401a",
+   "note": "Matches 'Although common on […].'",
+   "rests_on": [
+    "wp:Habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a wanderer. Its moves are generally short ones, and go with the fruiting of the mistletoe.",
+   "key_sha256": "1d4e46cb864b76bb2c73d34d98b44ef41ddceec3192356a844c7e048aa85dcf4",
+   "note": "'nomadic where movement […]'. 'Generally short' renders 'generally local' and keeps the hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Too much mistletoe badly harms its host trees or kills them. So people tried to wipe out the bird, which they saw as spreading it.",
+   "key_sha256": "3897b13169bf192f3c88f14d60a734a5a3ee66a4cfac943ff8e79dd9d64dba40",
+   "note": "'Areas of excessive infestation … badly damages or […]' and 'The reaction to […]'.",
+   "rests_on": [
+    "wp:Threats_and_human_interaction/p1/s5",
+    "wp:Threats_and_human_interaction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By his own claim, one Australian farmer of the 1930s destroyed more than 1,200 mistletoebirds in six years. People no longer actively go after the birds.",
+   "key_sha256": "067a21bdf80b9001c9da5a8d61c8d325e31e6779525a1941adbde3c88d645e39",
+   "note": "Matches 'One farmer in […].' The claim is kept as a claim.",
+   "rests_on": [
+    "wp:Threats_and_human_interaction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It imitates other birds’ voices. The mulga parrot has been recorded, and more than 25 species of the group called passerines.",
+   "key_sha256": "0f277b0fa158ad656cf18c06deea2d693d8211e362f96166b90d3d0692b4e074",
+   "note": "'vocally mimic other birds' and 'recorded mimicking the […]'. The line's 'has been recorded' is terse but, in context, refers to mimicry.",
+   "rests_on": [
+    "wp:Other_characteristics/p1/s2",
+    "wp:Other_characteristics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird cannot do without the mistletoe. The mistletoe could do without the bird.",
+   "key_sha256": "5bd3a8ef6e251ca77f1c80a0ab3488ba2741c55bcbf617b78d850aefadabbfed",
+   "note": "Matches 'the mistletoebird needs […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_evolution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia has had mistletoe for a long time. This bird is a newcomer from South-East Asia, thought to have begun settling Australia some two million years ago.",
+   "key_sha256": "c4d1efb0e65f8c708732dc11b21ce02e639978095fd5ed3a1bfd0d5e0ce4a927",
+   "note": "The grounds say mistletoe \"has been […] the bird is \"a geologically […]\"; the line keeps both \"thought\" and \"about\" (as \"some\").",
+   "rests_on": [
+    "wp:Taxonomy_and_evolution/p2/s4",
+    "wp:Taxonomy_and_evolution/p1/s5",
+    "wp:Taxonomy_and_evolution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1865 a writer believed that by far most Australians did not know this “beautiful little bird”, though there was scarcely an estate in the colonies where it might not be found.",
+   "key_sha256": "b590c671da949cffe0e28d80b8140c3a75247e0057d50b27deb35c73ee9b8d2f",
+   "note": "Gould's 1865 Handbook says \"By far the greater number of the Australians are, I believe, unacquainted with this beautiful little bird, yet there is scarcely an estate in either of the colonies in which it may not be found\". \"In the colonies\" plainly renders \"either of the colonies\", and dropping \"permanent resident or occasional visitor\" is only an omission.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, hirundinaceum, comes from Hirundo, the swallow’s name. It points to the bird’s wings, long and pointed like a swallow’s.",
+   "key_sha256": "1c722e95120b7d096627c9171c1071bcc81c9d67c1175eb9e3cbbfe7d23addc8",
+   "note": "\"The specific epithet […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_evolution/p4/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the mistletoe flowerpecker. Its family, the flowerpeckers, has 54 species.",
+   "key_sha256": "7f744ce922a508498abe22e305458ca801ab599d64ff8c30245d570d4ee1ab5c",
+   "note": "The grounds give \"also known as […]\" and \"one of 54 […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_evolution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three subspecies are recognised. They live in different places and differ in details of their feathers, mainly the males’.",
+   "key_sha256": "92eaaf192a2799b6958d2e5c376ffb70a8a3d56a7cf845914cc2f58d1eb0480b",
+   "note": "\"There are three […]\"; the line keeps the hedge \"primarily\" as \"mainly\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Mistletoebird”, the revision of 20 June 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q538383, as it stood on 14 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 581–583: none.",
+   "key_sha256": "9d56a84bfcf7fbeb0924c87381fc707c079a740d687fefed7fbf77ad752255bb",
+   "note": "No wingspan stands in any sentence, list, caption or the box of the article. Wikidata lists no P2050 statement, and none of the Gould passages gives one."
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shares of the feeding that was watched. The small rest: other berries, insects and nectar.",
+   "key_sha256": "a57505d8d07c275b22cfce37e2bf1a3462885114889a2ab37e5ee8019f0f7154",
+   "note": "\"accounting for 85 […]\" and \"Arthropods formed 13 […]\" carry both the shares and the rest.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A flying beetle stands for “insects”.",
+   "key_sha256": "635fff1483ab2b44fbbf91ae151f57f556b01faa95f8199295a56070b5e4df43",
+   "note": "Both \"berries\" and \"insects\" stand in Wikipedia's sentences. The picture under \"insects\" is a flying beetle, and the reader's check marks it a stand-in.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the Lower Namoi”, and the map does not draw it: no area of the map’s set has that name; the book gives it as the place where its writer found the bird breeding.",
+   "key_sha256": "fc3184dadee53dd52a7e2767e8251091665a66bc23278534dc404f2c4349e284",
+   "note": "The book does say \"I found it breeding on the Lower Namoi\", so the reason given is right. But the map's set of area names is not among the grounds, so that no area has that name cannot be checked here.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “either of the colonies”, and the map does not draw it: the book’s words here do not say which colonies are meant.",
+   "key_sha256": "15be075e2490820da68513036f2c66d8c2873db56028a8efe71b29f8cc4a78f4",
+   "note": "The book's words \"scarcely an estate in either of the colonies\" do not name which colonies are meant.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1865 and shows the whole Australian mainland, the driest deserts too. Tasmania stays plain. The first line below has the bird missing from both. Indonesia’s eastern Maluku Islands, in the same line, are not drawn: its sentence names only that part of the island group.",
+   "key_sha256": "5d1c64710a1bb4a3feb75e3d2b48809768c38e1c8cc3feb7ac2cec430a831eb3",
+   "note": "The map rests on Gould's 1865 words \"all parts of the Australian continent\", which fill the whole mainland including the deserts, and the page line says \"not Tasmania and not the driest deserts\". But the reason given for leaving the eastern Maluku Islands undrawn (\"its sentence names only that part\") is not carried by the grounds, since the map is filled from the book, which does not name Maluku.",
+   "rests_on": [
+    "voice2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “all parts of the Australian continent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b9f15c4080b7559888b62153d6ef563412453874cc759d2d4386e265b6b3bc6c",
+   "note": "Gould says \"the range of this species extends to all parts of the Australian continent\". That names the Australian mainland as a place where the bird is found, which fits \"Lives\" for \"Australia (main part)\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird that spreads mistletoe",
+   "key_sha256": "5983e3af70b20195fe15d5a0220ceaebff1372fa9ccfcc6cc0cba730849b99b1",
+   "note": "Wikipedia says it \"is a vector […]\", which carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Habitat/p1/s5",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Feeding_adaptations/p1/s4",
+    "wp:Feeding_adaptations/p3/s2",
+    "wp:Feeding_adaptations/p3/s4",
+    "H:s",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, for a grown bird:",
+   "key_sha256": "b3aa38050e1d0c19945dbf08681397818ed8522a19cbb042e2955561aaef63df",
+   "note": "Wikidata gives \"mass: 8.5 gram\" with the role \"adult weight\", so \"for a grown bird\" holds.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "db4a1de0a1045a861f0f06243f9d1770cdba4c3d438d931c60e05f926be20e29",
+   "note": "Everything under the title is the bird's length, weight and plumage (\"9–10 cm\", \"7.5–11 g\", the colours of male and female, the bill), so \"Size and look\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most familiar call, in Wikipedia’s words",
+   "key_sha256": "44f079f068073904ce61e3d9b76f62816e100a2975a2bf8470207871934fbbbf",
+   "note": "Wikipedia says \"their most familiar […]\", and the block quotes those words as they stand.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A mistletoe fruit is about 12 mm long and 7 mm across: large for so tiny a bird. But its mouth opens wide, compared with its head and its whole body, so it can grasp the fruit and swallow it.",
+   "key_sha256": "937934f7bc7f7319a183c6d99d1cce74d372652e1efc78e69775b89691424bcd",
+   "note": "The grounds say \"large gape relative […]\" and give fruit \"about 12 mm ... long by 7 mm ... in diameter\", \"large berries relative […]\". The line keeps the hedge and the figures.",
+   "rests_on": [
+    "wp:Feeding_adaptations/p2/s1",
+    "wp:Feeding_adaptations/p2/s2",
+    "wp:Feeding_adaptations/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its stomach is small and its gut short. The fruit is ground and digested as little as can be, and the seeds get through quickly. An insect-eater of about the same weight, the inland thornbill, has a longer small intestine.",
+   "key_sha256": "f6643d5f7f3b6f550bfb57675e2e7a2dcefdf6a1bc3e03e92498ac71059896eb",
+   "note": "The grounds say \"small muscularized stomach […] seeds. Both birds weigh \"approximately 7 g\", and the mean small intestine is […] against 88 mm, so the thornbill's is longer.",
+   "rests_on": [
+    "wp:Feeding_adaptations/p1/s1",
+    "wp:Feeding_adaptations/p1/s2",
+    "wp:Feeding_adaptations/p1/s8",
+    "wp:Feeding_adaptations/p1/s10"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is usually alone or in twos, occasionally in a small family group or a flock. It flies fast, and is usually seen flying, high in the treetops or over them.",
+   "key_sha256": "2869a256f5ff6cd043551a766ba87255cc781c9180a71c3a9ed5887bd4c4a29d",
+   "note": "The grounds say \"usually occur singularly […] \"flight is swift\", \"usually seen flying […]\". The hedges are kept; leaving out the mixed-species flocks is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the Lower Namoi”, and the map does not draw it: a single place in the interior of the country, where the writer found the bird breeding; the book’s words name no land with it.",
+   "key_sha256": "a7a7b44c237c7f6edce71cee8cff420ce558d854efda0688f619328a33b009d6",
+   "note": "Gould writes \"I found it breeding on the Lower Namoi, which proves that the interior of the country is inhabited by it\" and names no colony there. The map account lists \"Named in the book, not drawn: the Lower Namoi\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 and shows the whole Australian mainland, the driest deserts too. Tasmania stays plain. The first line below has the bird missing from both. Indonesia’s Maluku Islands are not drawn: the book does not name them, and that line names only the eastern ones.",
+   "key_sha256": "570faea83f442f167580f8f52907ca8aa78261c75cfed4faea503178c9ec89c3",
+   "note": "The 1865 book says the range \"extends to all parts of the Australian continent\", and the map fills \"Australia (main part)\". Wikipedia's line says \"absent from Tasmania […] names only the \"eastern Maluku Islands\", which the book does not name.",
+   "rests_on": [
+    "voice2",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

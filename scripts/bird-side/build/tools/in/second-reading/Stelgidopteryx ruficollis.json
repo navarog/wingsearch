@@ -1,0 +1,28 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in two lines of capitals, as given.",
+   "words": "32. STELGIDOPTERYX RUFICOLLIS (Vieill.). (RED-NECKED SWALLOW.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 5·0, 4·3 and 2·0. The print sets the dash after 'Description.' without spaces (width of spaces not counted).",
+   "words": "Description. — Above brown, head darker, rump paler; wings and tail blackish brown, coverts edged with pale brown, external secondaries margined with whitish; beneath pale ashy brown; throat rufous; middle of belly pale yellowish; crissum white, tipped with black: total length 5·0 inches, wing 4·3, tail 2·0."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 5·0.",
+   "words": "total length 5·0 inches"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Mr. Barrows tells us that this species is abundant in Entrerios throughout the summer, arriving from the north early in August, and is said to nest in holes in banks."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Hab. South America."
+  }
+ }
+}

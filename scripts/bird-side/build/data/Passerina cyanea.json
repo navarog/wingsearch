@@ -1,0 +1,1067 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passerina cyanea",
+ "common": "Indigo Bunting",
+ "card": {
+  "id": 155,
+  "common": "Indigo Bunting",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Indigo buntings are almost always found on forest edges.",
+  "power": "Gain 1 [invertebrate] or [fruit] from the birdfeeder, if available.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 220,
+   "page": "96",
+   "lines": [
+    [
+     220,
+     20
+    ],
+    [
+     220,
+     21
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "96",
+     "text_layer": "IN D1G:0 (BUNT ENG +-Spiza cYANEA, Wils.",
+     "text": "INDIGO BUNTING. SPIZA CYANEA, Wils.",
+     "differences": [
+      {
+       "text_layer": "IN D1G:0 (BUNT ENG +-Spiza cYANEA, Wils.",
+       "scan": "INDIGO BUNTING. SPIZA CYANEA, Wils."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Indigo Bunting”, “Spiza cyanea, Wils.”: the card’s bird, the Indigo Bunting, under an older scientific name",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n161/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 220,
+   "page": "96",
+   "lines": [
+    [
+     220,
+     23
+    ],
+    [
+     220,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "96",
+     "text_layer": "The species here presented for inspection is best known to the Creoles of Louisiana by the name of Petit Papebleu. ‘This is in accordance with the general practice of the first settlers of that State, who named all the Finches, Buntings, and Orioles, Papes; and all the Warblers and Fly-catchers, Grassets.",
+     "text": "The species here presented for inspection is best known to the Creoles of Louisiana by the name of Petit Papebleu. This is in accordance with the general practice of the first settlers of that State, who named all the Finches, Buntings, and Orioles, Papes; and all the Warblers and Fly-catchers, Grassets.",
+     "differences": [
+      {
+       "text_layer": "‘This is in",
+       "scan": "This is in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n161/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n161/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 225,
+   "page": "97",
+   "lines": [
+    [
+     225,
+     3
+    ],
+    [
+     225,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "97",
+     "text_layer": "It spreads far and wide over the United States, extending from the borders of our Atlantic shores to those of our great lakes.",
+     "text": "It spreads far and wide over the United States, extending from the borders of our Atlantic shores to those of our great lakes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 225,
+   "page": "97",
+   "lines": [
+    [
+     225,
+     5
+    ],
+    [
+     225,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "97",
+     "text_layer": "It is not a forest bird, but prefers the skirts of the woods, the little detached thickets in and along the fields, the meadows, the gardens, and orchards, and is frequently seen hopping along, or perched on a fence, from which it does not disdain to send forth its pretty little song.",
+     "text": "It is not a forest bird, but prefers the skirts of the woods, the little detached thickets in and along the fields, the meadows, the gardens, and orchards, and is frequently seen hopping along, or perched on a fence, from which it does not disdain to send forth its pretty little song.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 225,
+   "page": "97",
+   "lines": [
+    [
+     225,
+     9
+    ],
+    [
+     225,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "97",
+     "text_layer": "The highest top of a detached tree is, however, preferred for this purpose, and the Indigo-bird is to be observed perched on this pinnacle, singing at short intervals for half an hour at a time.",
+     "text": "The highest top of a detached tree is, however, preferred for this purpose, and the Indigo-bird is to be observed perched on this pinnacle, singing at short intervals for half an hour at a time.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 225,
+   "page": "97",
+   "lines": [
+    [
+     225,
+     11
+    ],
+    [
+     225,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "97",
+     "text_layer": "Its song is at first loud and clear, falling in cadences to avery low key.",
+     "text": "Its song is at first loud and clear, falling in cadences to a very low key.",
+     "differences": [
+      {
+       "text_layer": "to avery low",
+       "scan": "to a very low"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 225,
+   "page": "97",
+   "lines": [
+    [
+     225,
+     12
+    ],
+    [
+     225,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "97",
+     "text_layer": "The whole consists of eight or ten notes.",
+     "text": "The whole consists of eight or ten notes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n164/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 226,
+   "page": "98",
+   "lines": [
+    [
+     226,
+     3
+    ],
+    [
+     226,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "98",
+     "text_layer": "The nest of the Indigo-bird is usually fixed amongst the rankest stalks of weeds or grass, now and then amongst the stems of a briar, or even ina small hollow in a decayed tree.",
+     "text": "The nest of the Indigo-bird is usually fixed amongst the rankest stalks of weeds or grass, now and then amongst the stems of a briar, or even in a small hollow in a decayed tree.",
+     "differences": [
+      {
+       "text_layer": "even ina small",
+       "scan": "even in a small"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 226,
+   "page": "98",
+   "lines": [
+    [
+     226,
+     7
+    ],
+    [
+     226,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "98",
+     "text_layer": "It is formed of coarse grasses, hemp stalks, and flax, and is lined with slender grasses.",
+     "text": "It is formed of coarse grasses, hemp stalks, and flax, and is lined with slender grasses.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 226,
+   "page": "98",
+   "lines": [
+    [
+     226,
+     8
+    ],
+    [
+     226,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "98",
+     "text_layer": "The female lays from four to six eggs, which are blue, with a spot or two of purple at the larger end.",
+     "text": "The female lays from four to six eggs, which are blue, with a spot or two of purple at the larger end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 226,
+   "page": "98",
+   "lines": [
+    [
+     226,
+     10
+    ],
+    [
+     226,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "98",
+     "text_layer": "Towards fall, the young congregate into loose flocks or parties of eight or ten individuals, and proceed southward.",
+     "text": "Towards fall, the young congregate into loose flocks or parties of eight or ten individuals, and proceed southward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 226,
+   "page": "98",
+   "lines": [
+    [
+     226,
+     12
+    ],
+    [
+     226,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "98",
+     "text_layer": "Two broods are generally raised in a season.",
+     "text": "Two broods are generally raised in a season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 226,
+   "page": "98",
+   "lines": [
+    [
+     226,
+     13
+    ],
+    [
+     226,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 226,
+     "page": "98",
+     "text_layer": "The food of the Indigo-bird consists of small seeds of various kinds, as well as insects, some of which it occasionally pursues on wing with great vigour.",
+     "text": "The food of the Indigo-bird consists of small seeds of various kinds, as well as insects, some of which it occasionally pursues on wing with great vigour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 227,
+   "page": "99",
+   "lines": [
+    [
+     227,
+     7
+    ],
+    [
+     227,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 227,
+     "page": "99",
+     "text_layer": "Distributed throughout the United States during summer.",
+     "text": "Distributed throughout the United States during summer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n166/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 227,
+   "page": "99",
+   "lines": [
+    [
+     227,
+     29
+    ],
+    [
+     227,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 227,
+     "page": "99",
+     "text_layer": "Length 54 inches, extent of wings 74; bill along the ridge 4, along the gap nearly 4; tarsus #.",
+     "text": "Length 5¼ inches, extent of wings 7½; bill along the ridge ⅓, along the gap nearly ½; tarsus ¾.",
+     "differences": [
+      {
+       "text_layer": "Length 54 inches",
+       "scan": "Length 5¼ inches"
+      },
+      {
+       "text_layer": "wings 74;",
+       "scan": "wings 7½;"
+      },
+      {
+       "text_layer": "ridge 4,",
+       "scan": "ridge ⅓,"
+      },
+      {
+       "text_layer": "nearly 4;",
+       "scan": "nearly ½;"
+      },
+      {
+       "text_layer": "tarsus #.",
+       "scan": "tarsus ¾."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n166/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-3",
+   "leaf": 227,
+   "page": "99",
+   "lines": [
+    [
+     227,
+     29
+    ],
+    [
+     227,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 227,
+     "page": "99",
+     "text_layer": "Length 54 inches",
+     "text": "Length 5¼ inches",
+     "differences": [
+      {
+       "text_layer": "Length 54 inches",
+       "scan": "Length 5¼ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n166/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n166/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5¼",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habitat1",
+     "voice2",
+     "voice3",
+     "voice4",
+     "voice5",
+     "nest1",
+     "habitat4",
+     "nest2",
+     "habits1",
+     "nest3",
+     "food1",
+     "range6",
+     "size4",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 220,
+   "parts": [
+    [
+     "They made an",
+     "New Orleans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 223,
+   "parts": [
+    "a States of JE Laarvage 4."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 225,
+   "parts": [
+    [
+     "The Indigo-bird arrives",
+     "latter bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 225,
+   "parts": [
+    [
+     "The bird now",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 225,
+   "parts": [
+    [
+     "The whole of",
+     "from observation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 225,
+   "parts": [
+    "It requires three years to attain this perfect state."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 226,
+   "parts": [
+    [
+     "In all cases",
+     "its sides."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 226,
+   "parts": [
+    [
+     "I have frequently",
+     "in Europe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 226,
+   "parts": [
+    [
+     "They are placed",
+     "wild sarsaparilla."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 226,
+   "parts": [
+    [
+     "It grows in Louisiana,",
+     "be found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 226,
+   "parts": [
+    [
+     "I observed this",
+     "in July."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 226,
+   "parts": [
+    [
+     "He further states",
+     "alight upon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 226,
+   "parts": [
+    "One year they raised a second brood."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 226,
+   "parts": [
+    [
+     "The nest is usually",
+     "and hair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 226,
+   "parts": [
+    [
+     "The eggs, four",
+     "or mark."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 226,
+   "parts": [
+    [
+     "I have never",
+     "existing there,"
+    ],
+    {
+     "leaf": 227,
+     "p": [
+      "although my observations",
+      "eight nests."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 227,
+   "parts": [
+    [
+     "The second brood",
+     "it, lightish-blue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 227,
+   "parts": [
+    "Biog., vol. i. p. 377; vol. v. p. 503."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 227,
+   "parts": [
+    [
+     "Feet of ordinary",
+     "arched, acute."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 227,
+   "parts": [
+    "Bill lighter, irides and feet as in the adult."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 227,
+   "parts": [
+    "Bill, irides and feet as in the last."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 228,
+   "parts": [
+    "Amer., vol. i. p. 212.—PrentTanpria Potyeynia, Linn."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 228,
+   "parts": [
+    [
+     "A climbing shrubby",
+     "long petiole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 228,
+   "parts": [
+    [
+     "It has been my",
+     "the male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 228,
+   "parts": [
+    [
+     "That enterprising naturalist",
+     "rarely seen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 228,
+   "parts": [
+    [
+     "It possesses lively",
+     "moderatesized trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 228,
+   "parts": [
+    [
+     "Its nest, which",
+     "found it on"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habitat1",
+  "voice2",
+  "voice3",
+  "voice4",
+  "voice5",
+  "nest1",
+  "habitat4",
+  "nest2",
+  "habits1",
+  "nest3",
+  "food1",
+  "range6",
+  "size4",
+  "number1"
+ ]
+}

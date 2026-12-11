@@ -1,0 +1,873 @@
+{
+ "bird": "Aythya marila",
+ "slug": "greater-scaup",
+ "name": "Greater Scaup",
+ "sources": {
+  "wikipedia": "Greater_scaup",
+  "wikidata": "Q26635"
+ },
+ "why": [
+  "The lead is the dive: Wikipedia introduces the bird as a diving duck and says how deep it goes, and the game card’s own line is about its dives and its rafts. The book’s account has no figure among its text, so the page has no picture and opens with the lead and a ruler of the dives.",
+  "The 1873 book knows the bird as a winter visitor to Britain and names lands from Iceland to India; its weight of a female and its clutch stand in the book’s own words and units. The map takes most of Range: the book’s places, and five from sentences of Wikipedia’s for the lands where it nests and for Japan."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The diving duck",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Greater Scaup is a duck that dives. It goes under water to fetch its food, and eats it once it is back on top.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How deep it dives",
+        "stat": {
+         "id": "dive",
+         "fig": "0.5–6",
+         "unit": "m",
+         "as": "0.5–6 m",
+         "on": [
+          "wp:lead/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "An exceptional dive",
+        "other": true,
+        "stat": {
+         "id": "deep",
+         "fig": "10",
+         "unit": "m",
+         "as": "exceptionally 10 m",
+         "on": [
+          "wp:lead/p4/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its webbed feet and its weight are what let it dive so far down. One dive may last as long as a minute.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Greater scaup gather in big groups known as “rafts”. One raft can hold thousands of birds.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "39–56",
+        "unit": "cm",
+        "as": "39–56 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "71–84",
+        "unit": "cm",
+        "as": "71–84 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "726–1,360",
+        "unit": "g",
+        "as": "726–1,360 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book, of a female:",
+        "stat": {
+         "id": "weight-book",
+         "word": "size2",
+         "from": "weight 2lbs. 7 oz.",
+         "to": "weight 2lbs. 7 oz."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s head is dark and shines green or purple as the light falls on it; his breast is black, his back pale grey, his belly white. A female is brown for the most part and has a white patch on her face.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Description/p1/s3",
+       "wp:lead/p2/s3",
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In summer it lives on low, marshy tundra and on islands in lakes of fresh water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it is found in bays and estuaries on the coast, and sometimes on lakes inland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s5",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main foods are molluscs, water plants and insects that live in water.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the summer months it also eats small water crustaceans. On fresh water it takes roots, stems, leaves and seeds, and plants such as pondweeds and sedges.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–9",
+        "unit": "eggs",
+        "as": "six to nine olive-buff-coloured eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "from five to eight eggs",
+         "to": "from five to eight eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "24–28",
+        "unit": "days",
+        "as": "24–28 days",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow hollow. The female makes it and lines it with her own down.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1873 book, of Iceland: a slight nest of a few grass stems, thickly lined with down, set among thick plants or on bare stones by a freshwater lake.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are olive-buff in colour. An egg is 6.2–6.9 cm long and 4.1–4.5 cm wide.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The ducklings hatch covered in down. They can soon walk, swim and find their own food, but flying has to wait until they are 40 to 45 days old.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The birds court between late winter and early spring, while they travel back north to breed. A drake whistles, softly and quickly, to make the hens notice him.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Breeding/p1/s5",
+      "from": "a raspy",
+      "to": "call note"
+     },
+     "lead_in": "The female’s call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Once the eggs are laid, the drake leaves the female. Together with other drakes he moves to a big, out-of-the-way lake and moults there.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How fast it can fly",
+       "stat": {
+        "id": "speed",
+        "fig": "121",
+        "unit": "km/h",
+        "as": "up to 121 km/h",
+        "on": [
+         "wp:Human_interactions/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "ISL",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "In Iceland the Scaup breeds freely",
+       "to": "In Iceland the Scaup breeds freely"
+      }
+     },
+     {
+      "area": [
+       "su-ENG",
+       "su-SCT",
+       "su-WLS"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "the maritime portion of Britain",
+       "to": "the maritime portion of Britain"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "range3",
+       "from": "strictly a winter visitant",
+       "to": "strictly a winter visitant"
+      }
+     },
+     {
+      "area": "GRL",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habits1",
+       "from": "found in Greenland",
+       "to": "found in Greenland"
+      }
+     },
+     {
+      "area": [
+       "su-NLD",
+       "AUT",
+       "HUN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "habitat2",
+       "from": "especially abundant in Holland",
+       "to": "Austria, Hungary"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "Sutherlandshire",
+       "to": "Sutherlandshire"
+      },
+      "why": "one report of a female with her young, from June 1834, which the book itself thinks may be a mistake"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest6",
+       "from": "In Lapland",
+       "to": "In Lapland"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits1",
+       "from": "the whole of the northern regions of America",
+       "to": "China, and Japan"
+      },
+      "why": "parts of two continents told by a direction and a latitude, and the two ends of a span (“from … to …”): not lands named for themselves, and no area of the map’s set has such a name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "as far south as Amoy, in China",
+       "to": "as far south as Amoy, in China"
+      },
+      "why": "a limit (“as far south as”), not a place named for itself"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range5",
+       "from": "in all parts of Southern Europe",
+       "to": "in all parts of Southern Europe"
+      },
+      "why": "a region named as a whole; the book names no single land of it here"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range5",
+       "from": "in Algeria",
+       "to": "Africa north of the line"
+      },
+      "why": "these are lands of Africa, another continent than the Southern Europe named just before them; the map leaves that whole continent plain"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range6",
+       "from": "In India it is scarce",
+       "to": "only found on the northern hills"
+      },
+      "why": "scarce there and found only on the northern hills, a small part of the land, so the land is left plain"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "habitat2",
+       "from": "Turkey",
+       "to": "Turkey"
+      },
+      "why": "named with Austria and Hungary, after “the southern part of the European continent”: the book may mean the Turkey in Europe of its day, which is not the land the map has under that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Whole lands are filled where the book means less: England, Scotland and Wales for Britain’s coasts, and Austria and Hungary for their river parts. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "habitat1",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Scandinavia"
+     }
+    },
+    {
+     "area": [
+      "su-RUE",
+      "su-RUA"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern Russia and Siberia"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "CA-region-northern-canada",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern Canada"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Japan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1873; the places marked “Wikipedia” are added from sentences of the article. Among the places the book names and the map leaves plain are Southern Europe as a whole, Algeria and other parts of Africa (another continent, which no line below names) and India (scarce there and, by a Mr. Jerdon’s report, only on the northern hills). Russia is filled in Europe and in Asia for the article’s “northern Russia and Siberia”, and all Japan for its coast. Canada is filled in its north only and the United States in Alaska only, the parts the article names. The other winter places of the second line below are coasts and seas, not lands of the map.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "map6",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "nd8",
+     "nd5",
+     "nd6",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests right round the top of the world, within the Arctic Circle. Its breeding lands in summer are Iceland, Scandinavia, Siberia and the north of Russia, northern Canada and Alaska.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In autumn it sets off south. It winters on the Atlantic and Pacific coasts of North America, on the coasts of north-west Europe, on the Black and Caspian Seas, and along the coast of Japan.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1873 book: in Britain it is strictly a winter visitor. It arrives from the north in autumn and spreads along the coast, into bays, estuaries and the mouths of the great rivers.",
+      "on": [
+       "range3",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers have been going down since the 1980s. Some of the main causes are loss of habitat, contaminants, changes in the places where it breeds, and fewer females surviving.",
+      "on": [
+       "wp:lead/p4/s3",
+       "wp:Conservation/p1/s4",
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "As of 2018, the number of mature greater scaup in the whole world was estimated at 4.9 to 5.2 million.",
+      "on": [
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Greater scaup often get caught in fishing nets, and every year large numbers drown there.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One April, four greater scaup were reported to have swallowed leopard frogs. The frogs, a kind about 5 centimetres long, were hibernating in a roadside pond until the ducks dredged them out.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Distilleries once pumped used grain out to sea, and huge flocks often came to feed on it in winter, notably in Scotland’s Firth of Forth. Pollution control has ended the supply.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1873 book: no lover of good food would think of buying a scaup for the table. Beside ducks that eat grass, the flesh of this mollusc-eating bird is strong, fishy and tough.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Scotland and the north of England, “scaup” or “scalp” means a bed of shellfish, a place where these birds typically feed during the winter. The name most likely comes from that word; it could also copy “scaup scaup”, the call the duck makes when mating.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Europe people call it just “scaup”. In North America it is informally called “bluebill”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account “Scaup Duck”, a name first found in 1678, and gives the scientific name Fuligula marila.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is a fifth heavier and a tenth longer than the lesser scaup, its close relative, and the two are hard to tell apart in the field.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1"
+   ],
+   "why": "a comparison with a bird this page does not show; the page was at 60 statements"
+  },
+  {
+   "say": "From an aircraft the two scaups look nearly alike, so counts from the air take them together.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "a fact about the counting; the page was at 60 statements"
+  },
+  {
+   "say": "An estimated three quarters of North America’s greater scaup breed in Alaska.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a good figure, but Range has its three lines; the map marks Alaska as a breeding land"
+  },
+  {
+   "say": "The lake a drake moults on may be several hundred kilometres off: some go from the north of Scandinavia all the way to a big lake in the Netherlands, the IJsselmeer.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page was at 60 statements; the line on the moult keeps to the lake"
+  },
+  {
+   "say": "Pairs nest close to one another in big colonies, mostly by water: on islands, on shores or on rafts of floating plants.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "Nesting has its four tiles; the 1873 book’s line says where a nest stands"
+  },
+  {
+   "say": "An 1873 book calls it a fine showy species: the males’ large dark-green heads and hoary-grey backs against the brown bodies and white faces of the females.",
+   "on": [
+    "range4"
+   ],
+   "why": "the article’s line on the look says as much, in more detail"
+  },
+  {
+   "say": "An 1873 book gives the eggs as a uniform clay-brown, two inches and three-eighths long and one inch and five-eighths broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "the egg’s size stands in the article’s centimetres; the book’s length lies a little under the article’s span and its colour differs (told in the doubts)"
+  },
+  {
+   "say": "An 1873 book: in Lapland a Mr. Wheelwright found it not uncommon and often met with it breeding, on low ground and on the fell-meadows.",
+   "on": [
+    "nest6"
+   ],
+   "why": "Range has its three lines; the map cannot draw Lapland"
+  },
+  {
+   "say": "Small numbers stay the whole year in Iceland, and in the Aleutian Islands too.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "Range has its three lines; the map has no area for the Aleutian Islands"
+  },
+  {
+   "say": "It has bred now and then in the north of Scotland.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "a hedged record; the 1873 book’s one report from Sutherlandshire is of the same kind and is not drawn"
+  },
+  {
+   "say": "A greater scaup breeds from two years of age, though it may start to nest at one.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "It is hunted in six lands of Europe, the United Kingdom, France and Germany among them, and in Iran.",
+   "on": [
+    "wp:Human_interactions/p1/s2"
+   ],
+   "why": "a list of lands about people’s hunting; it would name lands the map does not fill"
+  },
+  {
+   "say": "On the Great Lakes, zebra mussels can carry selenium into the birds, which can leave a female unable to breed.",
+   "on": [
+    "wp:Threats/p3/s4"
+   ],
+   "why": "hard for a child of ten; Conservation has its four tiles"
+  },
+  {
+   "say": "Linnaeus described it in 1761 as Anas marila; marila is taken from a Greek word that means embers of charcoal, or the dust of coal.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "Its names keeps the English names; the page was at 60 statements"
+  },
+  {
+   "say": "The bill is light blue; the small nail at its tip is black.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "would explain “bluebill”, but the page was at 60 statements"
+  },
+  {
+   "say": "Its hunters are foxes, owls, coyotes, raccoons, skunks and people.",
+   "on": [
+    "wp:Threats/p1/s1"
+   ],
+   "why": "a list; Conservation keeps the fall in numbers, the count and the nets"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The dive: the opening of the article gives a span of half a metre to 6 m and, as an exception, 10 m; a sentence under Feeding gives 6 to 10 metres as the deepest. The page shows the first on a ruler and takes from the second only the minute under water, the webbed feet and the weight.",
+  "The weight: Wikipedia’s 726–1,360 g stands on the face. The 1873 book’s weight of a female, 2 lbs 7 oz, is shown beside it in the book’s own words and units and is not converted; it lies inside Wikipedia’s span.",
+  "The wingspan: Wikipedia’s 71–84 cm stands alone. Wikidata’s 0.82 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 77.",
+  "The clutch: Wikipedia has six to nine eggs, the 1873 book five to eight (a Mr. Proctor’s report from Iceland). Both are shown.",
+  "The eggs: Wikipedia calls them olive-buff and 6.2–6.9 cm long; the 1873 book calls them a uniform clay-brown and two inches and three-eighths long, which is a little under Wikipedia’s span. The article’s stands on the face, the book’s among the candidates.",
+  "The decline: one sentence says greater scaup numbers have fallen since the 1980s; the sentences under Conservation speak of scaup, greater and lesser counted together, and give the causes for that fall. The line cites all three.",
+  "The world count (4.9 to 5.2 million mature birds, as of 2018) is Wikipedia’s; the sentence joins it to a North American survey of 2010 that counted both scaups, which the page does not show.",
+  "Wikidata’s six statements “endemic to” name wetlands and reserves in India, each with a link as its reference. The bird is not endemic to any of them by either other source, and the page shows none.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same twice and names no year of a listing. A third sentence is found by the words “at risk”: it speaks of selenium, not of a status.",
+  "The lead: the dive is taken as what the bird is known for. The article opens with it and the game card’s own line is about its dives and its rafts.",
+  "The map, the book’s fills: Iceland (breeds), Britain as England, Scotland and Wales (winters), Greenland (lives), Holland as the Netherlands’ main part, Austria and Hungary (lives). A first draft drew Britain as the United Kingdom; a second reader read that false, since Britain does not cover Northern Ireland. The Austria and Hungary of 1873 were wider lands than those of today’s map; the fills follow the names.",
+  "The map, “the northern regions of America”: a first draft took the words as a region of North America named as a whole and drew Canada and the United States for them, by the ruling of 7 Dec 2026 for such words. A second reader read both fills false (a region and a direction, not the name of either land; the book’s sense is the far north), so the fill was taken out and the words stand among those not drawn. North America is on the map only for Wikipedia’s sentence: Alaska and Northern Canada as breeding lands. Its winter coasts are not drawn.",
+  "The map, Southern Europe: not drawn, and this is a case between two rulings, named in the hand-back, with a request. The set has an area of that very name; filled (the rule of names), it was read true, but the set counts Spain and Portugal whole in it, so the Canary Islands, Madeira and the Azores would be filled too, against the ruling of 7 Dec 2026 that draws a land of Europe as its main part. Drawing the fifteen lands instead, five as their main parts, was tried in the third round: a second reader read all fifteen false, since a region’s name is not the name of a land. A sentence under the legend that named the three island groups was worded three times and read doubt, false, false (the reader is not shown what the area holds). So the region is left plain, the box says that the book names no single land of it, and the line under the map says that it is left plain.",
+  "The map, not drawn: Algeria and Africa north of the equator (another continent, named by the old book alone: the ruling of 7 Dec 2026 on far lands; the reason in the box had to be worded without the ruling, which its reader is not shown, and the line under the map says that no line of the page names Africa); India (the book calls the bird scarce there and knows it only on the northern hills, a small part of the land; the article does not name India); Amoy in China (a limit); Lapland (no area of the set); the northern regions of America and the span from Norway to Siberia, China and Japan (a direction, a latitude, ends of a range); Turkey (a second reader doubted that the Turkey of 1873 is the land of today’s map); Sutherlandshire (one report the book itself doubts).",
+  "The map, from Wikipedia: Norway’s main part and Sweden for Scandinavia, Russia in Europe and Russia in Asia for its north and Siberia (Kaliningrad, which the set keeps apart, stays plain), Alaska, Northern Canada (the set has that part) as breeding lands, and Japan whole for its coast as a winter land. Not added: Ireland and Denmark, which the article names as winter lands and no line of the page names; the Aleutian Islands (no area of the set); the winter coasts of North America, of which the article names only ends (a Canadian province in the north-west, Florida and others) that would stand apart from the other fills.",
+  "Length: 60 statements and about 1,150 words on the face, above the aim of 1,000; the map’s legend with its nine rows (fifteen areas by name) and the two lines under it take about 280 of them.",
+  "The map, Greenland: filled as “Lives” for the book’s words, which rest on a Professor Reinhardt. The article does not name Greenland; it lies beside Iceland and northern Canada, which the article names, so it is no far land in the sense of the ruling of 7 Dec 2026."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s3",
+   "why": "the same status as Wikidata’s (least concern); the only date in it is of the fall in numbers, not of a listing"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Threats/p3/s4",
+   "why": "it states no status: its words tell of a danger from selenium in mussels on the Great Lakes, not of a listing"
+  }
+ ]
+}

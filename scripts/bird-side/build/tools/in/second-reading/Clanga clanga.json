@@ -1,0 +1,38 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Number and Latin name in bold, English name in italics; three full stops as in the words.",
+   "words": "1205. Aquila maculata. The Large Spotted Eagle."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All six decimal points are raised points in the print, as in the words. The figure 4 after tarsus is a little broken in the print but reads as 4. A colon after 2·5 and a long dash after female, as in the words.",
+   "words": "Length of a male about 26 inches; tail 10·5; wing 19·5; tarsus 4; bill from gape 2·5: of a female—length 27·5; tail 11·5; wing 20·5."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Common throughout India and Northern Burma in damp tracts near water; not found in Ceylon, and rare in Tenasserim."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Both decimal points are raised points; the one in 2·65 stands rather high and the 6 is a little worn but reads as 6. The i of India and of greyish is printed without a clear dot (worn type), still the letter i.",
+   "words": "It breeds on trees from April to June in Northern India, and as far south as the Tapti, and appears to lay a single greyish-white egg, profusely spotted and blotched with yellowish brown, and measuring about 2·65 by 1·98."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Elsewhere two to three eggs are said to be laid."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Palæarctic is printed with the ligature æ, as in the words.",
+   "words": "Throughout the greater part of the Palæarctic region."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The i of bird is printed without a clear dot (worn type), still the letter i. A speck stands before occasionally at the line start; it is not a mark of punctuation.",
+   "words": "A sluggish bird, living chiefly on frogs in India, but occasionally preying on small mammals, lizards, &c."
+  }
+ }
+}

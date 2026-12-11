@@ -1,0 +1,74 @@
+{
+ "bird": "Oreortyx pictus",
+ "fills": [
+  {
+   "area": "US-WA",
+   "kind": "lives",
+   "words": "Washington; extension in the latter State recent, partly natural, but artificially assisted",
+   "fact": "map1",
+   "why": "the book tells of the bird’s recent extension in “the latter State”, which is Washington",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "California",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "British Columbia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "lives",
+   "words": "Baja Peninsula",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-BCS",
+   "kind": "lives",
+   "words": "Baja Peninsula",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ID",
+   "kind": "lives",
+   "words": "Idaho",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NV",
+   "kind": "lives",
+   "words": "Nevada",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OR",
+   "kind": "lives",
+   "words": "eastern Oregon",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the mountainous parts of the Pacific coast region from California",
+   "why": "a region told by a coast, not filled under that name; “from California” is the start of a “from … to”, a limit",
+   "fact": "nd1"
+  },
+  {
+   "words": "lately introduced also on Vancouver Island",
+   "why": "an island to which, the book says, the bird had lately been brought; it is not filled under that name",
+   "fact": "nd2"
+  }
+ ]
+}

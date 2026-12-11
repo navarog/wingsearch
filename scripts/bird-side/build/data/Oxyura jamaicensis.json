@@ -1,0 +1,534 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Oxyura jamaicensis",
+ "common": "Ruddy Duck",
+ "card": {
+  "id": 213,
+  "common": "Ruddy Duck",
+  "set": "core",
+  "points": 0.0,
+  "wingspan_cm": 48,
+  "egg_limit": 5.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "To display for mates, male slap their blue bills on their chests and run across the water.",
+  "power": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 426,
+   "page": "946",
+   "lines": [
+    [
+     426,
+     5
+    ],
+    [
+     426,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "946",
+     "text_layer": "E. jamaicen'sis. (Lat. of or pertaining to Jamaica, whence the bird was originally described by Latham as the Jamaica Shoveller, 1785; Anas jamaicensis Gm. 1788; Anas ruhida WiLS. 1814. E. ruhida of most authors, as of all former editiims of the Key. Fig. 665.) Ruddy Duck",
+     "text": "E. jamaicen'sis. (Lat. of or pertaining to Jamaica, whence the bird was originally described by Latham as the Jamaica Shoveller, 1785; Anas jamaicensis Gm. 1788; Anas rubida Wils. 1814. E. rubida of most authors, as of all former editions of the Key. Fig. 665.) Ruddy Duck",
+     "differences": [
+      {
+       "text_layer": "Anas ruhida WiLS.",
+       "scan": "Anas rubida Wils."
+      },
+      {
+       "text_layer": "E. ruhida",
+       "scan": "E. rubida"
+      },
+      {
+       "text_layer": "editiims",
+       "scan": "editions"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Ruddy Duck”, E. jamaicensis (the genus Erismatura): the card’s bird under its older genus",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 426,
+   "page": "946",
+   "lines": [
+    [
+     426,
+     32
+    ],
+    [
+     426,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "946",
+     "text_layer": "Length 15.00-17.00; extent 20.00-24.00; wing 5.50-6.00; tail 3.50; tarsus 1.25; middle toe and chiw 2.60; bill 1.50 along culmen, 0.90-0.95 wide.",
+     "text": "Length 15.00–17.00; extent 20.00–24.00; wing 5.50–6.00; tail 3.50; tarsus 1.25; middle toe and claw 2.60; bill 1.50 along culmen, 0.90–0.95 wide.",
+     "differences": [
+      {
+       "text_layer": "chiw",
+       "scan": "claw"
+      },
+      {
+       "text_layer": "15.00-17.00",
+       "scan": "15.00–17.00"
+      },
+      {
+       "text_layer": "20.00-24.00",
+       "scan": "20.00–24.00"
+      },
+      {
+       "text_layer": "5.50-6.00",
+       "scan": "5.50–6.00"
+      },
+      {
+       "text_layer": "0.90-0.95",
+       "scan": "0.90–0.95"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 426,
+   "page": "946",
+   "lines": [
+    [
+     426,
+     33
+    ],
+    [
+     426,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "946",
+     "text_layer": "A curious and interesting Duck, abundant in North America at large, wintering in the U. S. and beyond to the West Indies and South America; breeding over much of its range, as in parts of western U. S. and from N. border of the U. S. northward, and in West Indies and Guatemala.",
+     "text": "A curious and interesting Duck, abundant in North America at large, wintering in the U. S. and beyond to the West Indies and South America; breeding over much of its range, as in parts of western U. S. and from N. border of the U. S. northward, and in West Indies and Guatemala.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 426,
+   "page": "946",
+   "lines": [
+    [
+     426,
+     47
+    ],
+    [
+     426,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "946",
+     "text_layer": "Nest bulky, usually among reeds, etc., in a slough; eggs 9-14, very large for the bird, about 2.40 X 1-80, less elliptical than usual, finely granular, buffy white.",
+     "text": "Nest bulky, usually among reeds, etc., in a slough; eggs 9–14, very large for the bird, about 2.40 × 1.80, less elliptical than usual, finely granular, buffy white.",
+     "differences": [
+      {
+       "text_layer": "2.40 X 1-80",
+       "scan": "2.40 × 1.80"
+      },
+      {
+       "text_layer": "9-14",
+       "scan": "9–14"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 426,
+   "page": "946",
+   "lines": [
+    [
+     426,
+     36
+    ],
+    [
+     426,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "946",
+     "text_layer": "It is an expert diver, and swims well under water, when its rudder comes into use, like a Cormorant's; it is held cocked up when not in use, so that this Duck does not slope down behind as most do on the water.",
+     "text": "It is an expert diver, and swims well under water, when its rudder comes into use, like a Cormorant’s; it is held cocked up when not in use, so that this Duck does not slope down behind as most do on the water.",
+     "differences": [
+      {
+       "text_layer": "Cormorant's",
+       "scan": "Cormorant’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 426,
+   "page": "946",
+   "lines": [
+    [
+     426,
+     39
+    ],
+    [
+     426,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "946",
+     "text_layer": "When alarmed, it sometimes sinks quietly backward into the water, like a Grebe; but some other Sea Ducks, as the Harlequin, will do the same.",
+     "text": "When alarmed, it sometimes sinks quietly backward into the water, like a Grebe; but some other Sea Ducks, as the Harlequin, will do the same.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 426,
+   "page": "946",
+   "lines": [
+    [
+     426,
+     8
+    ],
+    [
+     426,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "946",
+     "text_layer": "called also by more fanciful and absurd names than any other, the Scoters not excepted.",
+     "text": "called also by more fanciful and absurd names than any other, the Scoters not excepted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 426,
+   "page": "946",
+   "lines": [
+    [
+     426,
+     9
+    ],
+    [
+     426,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "946",
+     "text_layer": "Tlie following is Trumbull's list, for the most part: Dumpling Duck. Daub Duck. Deaf Duck. Fool Duck. Sleepy Duck. Butter Duck. Butter-ball. Butterbowl. Batter-scoot. Blather-scoot. Bladder-scoot or Blatherskite. Saltwater Teal. Brown Diving Teal. Widgeon Coot. Creek Coot. Sleepy Coot. Booby Coot. Bumble-bee Coot. Quill-tailed Coot. Heavy-tailed Duck. Quilltail. Stiff-tail. Pin-tail. Bristle-tail. Stick-tail. Spine-tail. Dip-tail Diver. Ruddy Diver. Dun Diver. Dun-bird. Mud-dipper, Dopper, or Dapper. Spoon-billed Butter-ball. Spoonbill. Broad-billed Dipper. Broad-bill. Hard-headed Broad-bill. Blue-bill. Sleepy Brother. Sleepy-head. Toughhead. Hickory-head. Steel-head. Bull-neck. Leather-back. Paddy-whack. Stub-and-twist. Lightwood-knot. Shot-pouch. Water-partridge. Dinkey. Dickey. Paddy. Noddy. Booby. Rook.",
+     "text": "The following is Trumbull’s list, for the most part: Dumpling Duck. Daub Duck. Deaf Duck. Fool Duck. Sleepy Duck. Butter Duck. Butter-ball. Butter-bowl. Batter-scoot. Blather-scoot. Bladder-scoot or Blatherskite. Salt-water Teal. Brown Diving Teal. Widgeon Coot. Creek Coot. Sleepy Coot. Booby Coot. Bumble-bee Coot. Quill-tailed Coot. Heavy-tailed Duck. Quill-tail. Stiff-tail. Pin-tail. Bristle-tail. Stick-tail. Spine-tail. Dip-tail Diver. Ruddy Diver. Dun Diver. Dun-bird. Mud-dipper, Dopper, or Dapper. Spoon-billed Butter-ball. Spoonbill. Broad-billed Dipper. Broad-bill. Hard-headed Broad-bill. Blue-bill. Sleepy Brother. Sleepy-head. Tough-head. Hickory-head. Steel-head. Bull-neck. Leather-back. Paddy-whack. Stub-and-twist. Lightwood-knot. Shot-pouch. Water-partridge. Dinkey. Dickey. Paddy. Noddy. Booby. Rook.",
+     "differences": [
+      {
+       "text_layer": "Tlie following",
+       "scan": "The following"
+      },
+      {
+       "text_layer": "Butterbowl",
+       "scan": "Butter-bowl"
+      },
+      {
+       "text_layer": "Saltwater",
+       "scan": "Salt-water"
+      },
+      {
+       "text_layer": "Quilltail",
+       "scan": "Quill-tail"
+      },
+      {
+       "text_layer": "Toughhead",
+       "scan": "Tough-head"
+      },
+      {
+       "text_layer": "Trumbull's",
+       "scan": "Trumbull’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the point after “BOWL” stands on the foot of the line like the point after “BATTER-SCOOT” beside it; the point after “RUDDY DIVER” is the same round point printed a little above the foot of the line, between names that are each closed with a full stop; both are full stops, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Butter-bowl. Batter-scoot.",
+        "picture_has": "BUTTER-BOWL· BATTER-SCOOT.",
+        "class": "punctuation"
+       },
+       {
+        "words_have": "Ruddy Diver. Dun Diver.",
+        "picture_has": "RUDDY DIVER· DUN DIVER.",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain, and about the height of two points only: the point after BOWL (start of the third line) and the point after RUDDY DIVER (seventh line) stand a little above the foot of the line and look like raised points, where the other points of the list stand on the line; they may be full stops that printed high. All 55 names agree in letters, hyphens, capitals (small capitals with larger initials, type style) and order; 'or' twice in small roman letters; the comma after MUD-DIPPER and after DOPPER agree; curly apostrophe in Trumbull's. Four names are divided at a line end after their hyphen, so the picture cannot show whether the hyphen belongs to the word: BUTTER-/BOWL, SALT-/WATER, QUILL-/TAIL, TOUGH-/HEAD (the second part begins with a small capital each time). The R of CREEK is slightly damaged but reads R.",
+      "words": "The following is Trumbull’s list, for the most part: Dumpling Duck. Daub Duck. Deaf Duck. Fool Duck. Sleepy Duck. Butter Duck. Butter-ball. Butter-bowl. Batter-scoot. Blather-scoot. Bladder-scoot or Blatherskite. Salt-water Teal. Brown Diving Teal. Widgeon Coot. Creek Coot. Sleepy Coot. Booby Coot. Bumble-bee Coot. Quill-tailed Coot. Heavy-tailed Duck. Quill-tail. Stiff-tail. Pin-tail. Bristle-tail. Stick-tail. Spine-tail. Dip-tail Diver. Ruddy Diver. Dun Diver. Dun-bird. Mud-dipper, Dopper, or Dapper. Spoon-billed Butter-ball. Spoonbill. Broad-billed Dipper. Broad-bill. Hard-headed Broad-bill. Blue-bill. Sleepy Brother. Sleepy-head. Tough-head. Hickory-head. Steel-head. Bull-neck. Leather-back. Paddy-whack. Stub-and-twist. Lightwood-knot. Shot-pouch. Water-partridge. Dinkey. Dickey. Paddy. Noddy. Booby. Rook.",
+      "then": "kept: enlarged to 300 %, the point after “BOWL” stands on the foot of the line like the point after “BATTER-SCOOT” beside it; the point after “RUDDY DIVER” is the same round point printed a little above the foot of the line, between names that are each closed with a full stop; both are full stops, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "nest1",
+     "nest3",
+     "habits1",
+     "habits2",
+     "name1",
+     "name2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 426,
+   "parts": [
+    [
+     "Bill and edges",
+     "dusky webs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 426,
+   "parts": [
+    [
+     "In this state",
+     "of head."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 426,
+   "parts": [
+    [
+     "Up to the time",
+     "and falls."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 426,
+   "parts": [
+    "Nat. xii, 1878, p. 123, fig.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 426,
+   "parts": [
+    [
+     "Nest bulky, usually",
+     "ruhida, A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 427,
+   "parts": [
+    [
+     "(Gr. vojxo^. nomas,",
+     "bill ordinary.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "nest1",
+  "nest3",
+  "habits1",
+  "habits2",
+  "name1",
+  "name2"
+ ]
+}

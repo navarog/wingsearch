@@ -1,0 +1,26 @@
+{
+ "bird": "Petroica goodenovii",
+ "files": {
+  "sections/wikipedia/Red-capped_robin.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-capped_robin",
+   "fetched": "2026-12-07T16:34:06Z",
+   "bytes": 286390,
+   "sha256": "762eed06be7a468dc51174ba4f70cdf45f7a7dc102237f6c808e9938cdfe4e71",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1083073.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1083073.json",
+   "fetched": "2026-12-05T03:05:28Z",
+   "bytes": 126388,
+   "sha256": "33f8a420605f7bdf149f4d0bc36d3371a6ff2b9e16c90e1eaa821bc182acfa77",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1083073.html": {
+   "url": "https://www.wikidata.org/wiki/Q1083073",
+   "fetched": "2026-12-07T16:34:16Z",
+   "bytes": 457916,
+   "sha256": "05e3f6382d9dbbc9293187d907694d13798984f69ca71755bffb26af8c33d4f6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

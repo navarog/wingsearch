@@ -1,0 +1,457 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Vultur gryphus",
+ "common": "Andean Condor",
+ "card": {
+  "id": 604,
+  "common": "Andean Condor",
+  "set": "americas",
+  "points": 1.0,
+  "wingspan_cm": 260,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "Once associated with the Incan sun god, this huge bird remains an important symbol in South America.",
+  "power": "When another player tucks a [card] on their turn, draw 1 [card] from the deck at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 128,
+   "page": "90",
+   "lines": [
+    [
+     128,
+     27
+    ],
+    [
+     128,
+     28
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 128,
+     "page": "90",
+     "text_layer": "313. SARCORHAMPHUS GRYPHUS (Linn.). (GREAT CONDOR.)",
+     "text": "313. SARCORHAMPHUS GRYPHUS (Linn.). (GREAT CONDOR.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Great Condor”, Sarcorhamphus gryphus: the card’s Andean Condor under its older genus",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n127/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 128,
+   "page": "90",
+   "lines": [
+    [
+     128,
+     32
+    ],
+    [
+     128,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 128,
+     "page": "90",
+     "text_layer": "Description.— General plumage glossy black; greater wing-coverts margined with ashy; neck-ruff white; head, neck, and centre of chest bare; head, with a large caruncle, black; throat wattled; chest with a pendent wattle: whole length 38-0 inches, wing 29-0, tail 14-0.",
+     "text": "Description.—General plumage glossy black; greater wing-coverts margined with ashy; neck-ruff white; head, neck, and centre of chest bare; head, with a large caruncle, black; throat wattled; chest with a pendent wattle: whole length 38·0 inches, wing 29·0, tail 14·0.",
+     "differences": [
+      {
+       "text_layer": "Description.— General",
+       "scan": "Description.—General"
+      },
+      {
+       "text_layer": "length 38-0 inches",
+       "scan": "length 38·0 inches"
+      },
+      {
+       "text_layer": "wing 29-0",
+       "scan": "wing 29·0"
+      },
+      {
+       "text_layer": "tail 14-0",
+       "scan": "tail 14·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n127/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n127/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 128,
+   "page": "90",
+   "lines": [
+    [
+     128,
+     35
+    ],
+    [
+     128,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 128,
+     "page": "90",
+     "text_layer": "length 38-0 inches",
+     "text": "length 38·0 inches",
+     "differences": [
+      {
+       "text_layer": "length 38-0 inches",
+       "scan": "length 38·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n127/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n127/mode/1up"
+   ],
+   "label": "Length",
+   "value": "38·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "96.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 128,
+   "page": "90",
+   "lines": [
+    [
+     128,
+     37
+    ],
+    [
+     128,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 128,
+     "page": "90",
+     "text_layer": "Andes of South America, and adjacent ranges in La Plata.",
+     "text": "Andes of South America, and adjacent ranges in La Plata.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n127/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n127/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 600 %, the mark after “America” is a comma, its head on the line and its tail under it; no point stands above it at the height of the small letters; the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "South America, and adjacent",
+        "picture_has": "South America; and adjacent (comma with a small dot above it, set close to the a)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The mark after 'America' is a comma with a small, lighter dot directly above it, so that it looks like a semicolon set without the usual space before it. It may be a comma with a speck over it; it cannot be read for certain, so it is reported and not passed. Everything else agrees.",
+      "words": "Andes of South America, and adjacent ranges in La Plata.",
+      "then": "kept: enlarged to 600 %, the mark after “America” is a comma, its head on the line and its tail under it; no point stands above it at the height of the small letters; the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 129,
+   "page": "91",
+   "lines": [
+    [
+     129,
+     3
+    ],
+    [
+     129,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 129,
+     "page": "91",
+     "text_layer": "In the territory of Chupat, D urn ford met with it at Ninfas Point in November, and tells us that when the colonists are hunting in the neighbourhood of the sea-coast the Condor is the first of the birdscavengers to make its appearance after game has been killed.",
+     "text": "In the territory of Chupat, Durnford met with it at Ninfas Point in November, and tells us that when the colonists are hunting in the neighbourhood of the sea-coast the Condor is the first of the bird-scavengers to make its appearance after game has been killed.",
+     "differences": [
+      {
+       "text_layer": "D urn ford met",
+       "scan": "Durnford met"
+      },
+      {
+       "text_layer": "the birdscavengers",
+       "scan": "the bird-scavengers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 129,
+   "page": "91",
+   "lines": [
+    [
+     129,
+     7
+    ],
+    [
+     129,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 129,
+     "page": "91",
+     "text_layer": "During his subsequent excursion to the Sengel river in the interior, t!ie Condor was commonly observed throughout the journey wherever the rocks were high and steep.",
+     "text": "During his subsequent excursion to the Sengel river in the interior, the Condor was commonly observed throughout the journey wherever the rocks were high and steep.",
+     "differences": [
+      {
+       "text_layer": "t!ie Condor",
+       "scan": "the Condor"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 129,
+   "page": "91",
+   "lines": [
+    [
+     129,
+     9
+    ],
+    [
+     129,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 129,
+     "page": "91",
+     "text_layer": "Several pairs were noticed nesting on Nov. 16th, but the nests could not be reached.",
+     "text": "Several pairs were noticed nesting on Nov. 16th, but the nests could not be reached.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 129,
+   "page": "91",
+   "lines": [
+    [
+     129,
+     11
+    ],
+    [
+     129,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 129,
+     "page": "91",
+     "text_layer": "My own experience of the Condor is restricted to seeing one individual, flying above the sea-shore, south of the Rio Negro.",
+     "text": "My own experience of the Condor is restricted to seeing one individual, flying above the sea-shore, south of the Rio Negro.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: the cut-out given to the second reading missed the first letter of the line at its left edge (the text layer places the line’s beginning too far right); cut wider and enlarged to 300 %, the line begins “vidual, flying above”; the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "one individual, flying",
+        "picture_has": "one indi- / idual, flying",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The word is divided 'indi-' at the end of the first line; the second line begins at the very left edge of the cut-out with 'idual,' and the v is not in the picture (the cut-out is cut too close on the left, or the letter is wanting). All the other words are there and agree, 'sea-shore' with its hyphen within the line.",
+      "words": "My own experience of the Condor is restricted to seeing one individual, flying above the sea-shore, south of the Rio Negro.",
+      "then": "kept: the cut-out given to the second reading missed the first letter of the line at its left edge (the text layer places the line’s beginning too far right); cut wider and enlarged to 300 %, the line begins “vidual, flying above”; the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range1",
+     "range2",
+     "habitat1",
+     "nest1",
+     "habitat2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 128,
+   "parts": [
+    [
+     "La-Plata Reise, ii.",
+     "(Central Patagonia)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "range1",
+  "range2",
+  "habitat1",
+  "nest1",
+  "habitat2"
+ ]
+}

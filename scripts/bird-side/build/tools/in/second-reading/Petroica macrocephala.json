@@ -1,0 +1,60 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines in capitals, each closed by a full stop; the second in round brackets with a hyphen in SOUTH-ISLAND.",
+   "words": "MYIOMOIRA MACROCEPHALA. (SOUTH-ISLAND TOMTIT.)"
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult male. Similar to M. toitoi, except in the colour of the under surface, which is pale lemon-yellow instead of being white, deepening to orange where it meets the black of the fore neck, and fading away into yellowish white on the vent and under tail-coverts; the white frontal spot, moreover, is somewhat less distinct than in the former bird."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All decimal points stand raised in the print (5·4, 8·5, 3·2, 2·2, ·35, ·55, ·7, ·8, ·7), as in the words.",
+   "words": "Total length 5·4 inches; extent of wings 8·5; wing, from flexure, 3·2; tail 2·2; bill, along the ridge ·35, along the edge of lower mandible ·55; tarsus ·7; middle toe and claw ·8; hind toe and claw ·7."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "The print divides 'lemon-' / 'yellow' at a line end. A small dark speck below the w of 'yellow' is a blemish of the paper, not a printed mark.",
+   "words": "Female. Similar to the female of M. toitoi, but having the breast and abdomen washed with very pale lemon-yellow, and the wing-bar tinged with fulvous."
+  },
+  "look3-1": {
+   "same": true,
+   "note": "'underparts' is printed as one word, as in the words.",
+   "words": "Individuals vary much both in size and in the tone of their colouring, some males having the underparts of a uniform pale lemon-yellow, others rich canary-yellow, deepening into orange on the breast."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "First word printed with a large initial and small capitals (type style only). The apostrophe in Cook's is the curved printer's form, as in the words.",
+   "words": "This Tomtit is the South-Island representative of the preceding species, which is only found north of Cook’s Strait."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It appears, however, to enjoy a wider geographical range; for I obtained specimens at the Chatham Islands, and the Antarctic Expedition brought some from the Auckland Islands."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print divides 'cater-' / 'pillars' at a line end.",
+   "words": "The stomachs of all those I opened were crammed with small diptera, coleoptera, and caterpillars, showing the strictly insectivorous character of this species."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The habits of this bird are similar to those of its northern ally (M. toitoi), except that it appears to be less recluse in its nidification; for it is a common thing to find its somewhat elaborate nest, and often in exposed situations, a favourite location being under the head of the ti (Cordyline australis)."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "There is much variation in nests from different localities, but a very typical example in my collection is of a rounded basket-shape, with a thick foundation, measuring four inches across the top, with a maximum depth of a little over three inches."
+  },
+  "size6-1": {
+   "same": true,
+   "words": "It is composed of moss, dry leaves, roots of umbelliferous plants, minute fragments of bark and other vegetable substances, compactly bound together; and the cup, which is fully an inch and a half in depth, is thickly lined with soft tree-moss."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "Raised points in ·75 and ·6, as in the words.",
+   "words": "The eggs, which are generally three in number, but occasionally four, are ovoido-conical, measuring ·75 inch in length by ·6 in breadth; they are white, with a broad freckled zone of purplish brown at the larger end, and with the whole surface dusted or minutely freckled with paler brown; sometimes without the zone, and beautifully speckled all over with various shades of brown."
+  }
+ }
+}

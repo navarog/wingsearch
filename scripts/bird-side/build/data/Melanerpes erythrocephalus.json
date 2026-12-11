@@ -1,0 +1,1198 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Melanerpes erythrocephalus",
+ "common": "Red-Headed Woodpecker",
+ "card": {
+  "id": 203,
+  "common": "Red-Headed Woodpecker",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 43,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These woodpeckers store nuts, seeds, and insects in wood or under bark.",
+  "power": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-4",
+   "leaf": 520,
+   "page": "274",
+   "lines": [
+    [
+     520,
+     11
+    ],
+    [
+     520,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 520,
+     "page": "274",
+     "text_layer": "THE RED-HEADED WOODPECKER. +Picus ERYTHROCEPHALUS, Linn.",
+     "text": "THE RED-HEADED WOODPECKER. PICUS ERYTHROCEPHALUS, Linn.",
+     "differences": [
+      {
+       "text_layer": "+Picus ERYTHROCEPHALUS, Linn.",
+       "scan": "PICUS ERYTHROCEPHALUS, Linn."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Red-headed Woodpecker”, “Picus erythrocephalus, Linn.”: the card’s bird under its older genus",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n399/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 520,
+   "page": "274",
+   "lines": [
+    [
+     520,
+     18
+    ],
+    [
+     520,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 520,
+     "page": "274",
+     "text_layer": "The Red-heads (by which name this species is usually designated) may be considered as residents of the United States, inasmuch as many of them remain in the Southern Districts during the whole winter, and breed there in summer.",
+     "text": "The Red-heads (by which name this species is usually designated) may be considered as residents of the United States, inasmuch as many of them remain in the Southern Districts during the whole winter, and breed there in summer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n399/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 525,
+   "page": "275",
+   "lines": [
+    [
+     525,
+     18
+    ],
+    [
+     525,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "275",
+     "text_layer": "He alights on the roof of the house, hops along it, beats the shingles, utters a cry, and dives into your garden to pick the finest strawberries which he can discover.",
+     "text": "He alights on the roof of the house, hops along it, beats the shingles, utters a cry, and dives into your garden to pick the finest strawberries which he can discover.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n402/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n402/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 525,
+   "page": "275",
+   "lines": [
+    [
+     525,
+     38
+    ],
+    [
+     525,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "275",
+     "text_layer": "But to return:—They feed on apples as well as on other fruit, and carry them off by thrusting into them their sharp bills when open, with all their force, when they fly away to a fence-stake or a tree, and devour them at leisure.",
+     "text": "But to return:—They feed on apples as well as on other fruit, and carry them off by thrusting into them their sharp bills when open, with all their force, when they fly away to a fence-stake or a tree, and devour them at leisure.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n402/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n402/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 525,
+   "page": "275",
+   "lines": [
+    [
+     525,
+     41
+    ],
+    [
+     525,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "275",
+     "text_layer": "They have another bad habit, which is that of sucking the eggs of small birds.",
+     "text": "They have another bad habit, which is that of sucking the eggs of small birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n402/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n402/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 527,
+   "page": "277",
+   "lines": [
+    [
+     527,
+     3
+    ],
+    [
+     527,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 527,
+     "page": "277",
+     "text_layer": "If no motion is observed in the bark, the Woodpecker gives a smart rap with its bill, and bending its neck sidewise lays its head close to it, when the least crawling motion of a beetle or even a larva is instantly discovered, and the bird forthwith attacks the tree, removes the bark, and continues to dig until it reaches its prey, when it secures and swallows it.",
+     "text": "If no motion is observed in the bark, the Woodpecker gives a smart rap with its bill, and bending its neck sidewise lays its head close to it, when the least crawling motion of a beetle or even a larva is instantly discovered, and the bird forthwith attacks the tree, removes the bark, and continues to dig until it reaches its prey, when it secures and swallows it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 527,
+   "page": "277",
+   "lines": [
+    [
+     527,
+     14
+    ],
+    [
+     527,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 527,
+     "page": "277",
+     "text_layer": "In Louisiana and Kentucky, the Red-headed Woodpecker rears two broods each year; in the Middle Districts more usually only one.",
+     "text": "In Louisiana and Kentucky, the Red-headed Woodpecker rears two broods each year; in the Middle Districts more usually only one.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 527,
+   "page": "277",
+   "lines": [
+    [
+     527,
+     15
+    ],
+    [
+     527,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 527,
+     "page": "277",
+     "text_layer": "The female lays from two to six eggs, which are pure white and translucent, sometimes in holes not more than six feet from the ground, at other times as high as possible.",
+     "text": "The female lays from two to six eggs, which are pure white and translucent, sometimes in holes not more than six feet from the ground, at other times as high as possible.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 527,
+   "page": "277",
+   "lines": [
+    [
+     527,
+     22
+    ],
+    [
+     527,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 527,
+     "page": "277",
+     "text_layer": "The Red-headed Woodpecker is found in all parts of the United States.",
+     "text": "The Red-headed Woodpecker is found in all parts of the United States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food12",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 527,
+   "page": "277",
+   "lines": [
+    [
+     527,
+     34
+    ],
+    [
+     527,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 527,
+     "page": "277",
+     "text_layer": "The number of insects of all sorts destroyed by this bird alone is incalculable, and it thus affords to the husbandman a full return for the mischief which it commits in his garden and fields.",
+     "text": "The number of insects of all sorts destroyed by this bird alone is incalculable, and it thus affords to the husbandman a full return for the mischief which it commits in his garden and fields.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n404/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat10",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 528,
+   "page": "278",
+   "lines": [
+    [
+     528,
+     19
+    ],
+    [
+     528,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "278",
+     "text_layer": "Breeds from Texas to Nova Scotia, and throughout the interior to the head waters of the Missouri; thence to Lake Huron.",
+     "text": "Breeds from Texas to Nova Scotia, and throughout the interior to the head waters of the Missouri; thence to Lake Huron.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n405/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n405/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 528,
+   "page": "278",
+   "lines": [
+    [
+     528,
+     21
+    ],
+    [
+     528,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "278",
+     "text_layer": "Great numbers spend the winter in Louisiana.",
+     "text": "Great numbers spend the winter in Louisiana.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n405/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n405/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 528,
+   "page": "278",
+   "lines": [
+    [
+     528,
+     39
+    ],
+    [
+     528,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "278",
+     "text_layer": "Length 9 inches, extent of wings 17; bill along the ridge 1, along the gap 14; tarsus 1.",
+     "text": "Length 9 inches, extent of wings 17; bill along the ridge 1, along the gap 1⅓; tarsus 1.",
+     "differences": [
+      {
+       "text_layer": "the gap 14;",
+       "scan": "the gap 1⅓;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n405/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n405/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 528,
+   "page": "278",
+   "lines": [
+    [
+     528,
+     39
+    ],
+    [
+     528,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "278",
+     "text_layer": "Length 9 inches",
+     "text": "Length 9 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n405/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n405/mode/1up"
+   ],
+   "label": "Length",
+   "value": "9",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 520,
+   "page": "274",
+   "lines": [
+    [
+     520,
+     22
+    ],
+    [
+     520,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 520,
+     "page": "274",
+     "text_layer": "Their migration takes place under night, is commenced in the middle of September, and continues for a month or six weeks.",
+     "text": "Their migration takes place under night, is commenced in the middle of September, and continues for a month or six weeks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n399/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range6",
+     "voice3",
+     "food4",
+     "nest3",
+     "food8",
+     "nest7",
+     "size2",
+     "habitat6",
+     "food12",
+     "habitat10",
+     "range5",
+     "size5",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 520,
+   "parts": [
+    [
+     "You have now,",
+     "about them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 520,
+   "parts": [
+    [
+     "The greater number,",
+     "farther south."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 520,
+   "parts": [
+    [
+     "They then fly",
+     "their flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 520,
+   "parts": [
+    [
+     "The note which",
+     "of sight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 520,
+   "parts": [
+    [
+     "This note is",
+     "good humour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 520,
+   "parts": [
+    [
+     "At dawn of day,",
+     "their journey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 525,
+   "parts": [
+    [
+     "They find a superabundance",
+     "their broods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 525,
+   "parts": [
+    [
+     "The little labour",
+     "their families."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 525,
+   "parts": [
+    [
+     "When alighted on",
+     "their cunning."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 525,
+   "parts": [
+    [
+     "Should you approach",
+     "excellent sport."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 525,
+   "parts": [
+    [
+     "I would not recommend",
+     "quantity besides."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 525,
+   "parts": [
+    [
+     "When one has",
+     "an instant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 525,
+   "parts": [
+    [
+     "When fatigued, he",
+     "his young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 525,
+   "parts": [
+    [
+     "It is impossible",
+     "one day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 526,
+   "parts": [
+    [
+     "The corn, as",
+     "upon it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 526,
+   "parts": [
+    [
+     "No sooner have",
+     "is uttered."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 526,
+   "parts": [
+    [
+     "When passing from",
+     "graceful manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 526,
+   "parts": [
+    [
+     "They move upwards,",
+     "wont to do."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 526,
+   "parts": [
+    [
+     "In this manner",
+     "on wing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 526,
+   "parts": [
+    [
+     "It is seldom",
+     "little deeper."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 526,
+   "parts": [
+    [
+     "These holes are",
+     "the eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 526,
+   "parts": [
+    [
+     "The great number",
+     "another spot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 526,
+   "parts": [
+    [
+     "So few green",
+     "an occurrence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 527,
+   "parts": [
+    [
+     "All Woodpeckers are",
+     "of trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 527,
+   "parts": [
+    [
+     "This manner of",
+     "be found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 527,
+   "parts": [
+    [
+     "Should they, at",
+     "their bill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 527,
+   "parts": [
+    [
+     "At this time",
+     "the farmers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 527,
+   "parts": [
+    [
+     "During the first",
+     "the sexes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 527,
+   "parts": [
+    [
+     "Its flesh is",
+     "scarcely eatable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 527,
+   "parts": [
+    [
+     "If not picked",
+     "be imagined."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 527,
+   "parts": [
+    [
+     "In Kentucky and",
+     "following manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 527,
+   "parts": [
+    [
+     "As soon as the",
+     "highest twigs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 527,
+   "parts": [
+    "The Woodpeckers alight by preference on the pole, and",
+    {
+     "leaf": 528,
+     "p": [
+      "while their body",
+      "off dead."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 528,
+   "parts": [
+    [
+     "According to Dr.",
+     "Columbia river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 528,
+   "parts": [
+    [
+     "MELANERPES ERYTHROCEPHALUS, Red-headed",
+     "and Rich."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 528,
+   "parts": [
+    "Biog., vol. i. p. 141; vol. v. p. 536.: Male, 9,17."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 528,
+   "parts": [
+    [
+     "Feet short; tarsus",
+     "arched, acute."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 529,
+   "parts": [
+    [
+     "The young, when",
+     "feet bluish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 529,
+   "parts": [
+    [
+     "The tongue is",
+     "obliquely backwards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 529,
+   "parts": [
+    [
+     "The cesophagus is",
+     "33 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 529,
+   "parts": [
+    [
+     "The stomach is",
+     "breadth 1 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 529,
+   "parts": [
+    [
+     "The contents of",
+     "of quartz."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 529,
+   "parts": [
+    [
+     "The intestine is",
+     "34 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 529,
+   "parts": [
+    "length 104 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 529,
+   "parts": [
+    [
+     "The trachea is",
+     "well ossified."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range6",
+  "voice3",
+  "food4",
+  "nest3",
+  "food8",
+  "nest7",
+  "size2",
+  "habitat6",
+  "food12",
+  "habitat10",
+  "range5",
+  "size5",
+  "number1"
+ ]
+}

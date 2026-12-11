@@ -1,0 +1,854 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eurypyga helias",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it spreads its wings all the way, bright eyespots show on them, in black, yellow and red.",
+   "key_sha256": "0aa1d8e449ed055e094798aa6a1cbeb5630b987bd9885fb5466c571fddf21dd9",
+   "note": "Grounds: 'with wings fully […]'. The colours are only reordered.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its colouring is generally subdued, with fine line patterns in brown, grey and black.",
+   "key_sha256": "128b6b9c09764517d8c005dc8237f974ff5661471f1afad779dd567da5e6012f",
+   "note": "Grounds: 'a generally subdued […]'. The hedge 'generally' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it a cryptic bird.",
+   "key_sha256": "73303b9be3fe5df9108b47a603152b5ffbfe3b447274d384cb476ac7c32f5dd7",
+   "note": "The article sentence reads 'They are cryptic birds', so the attribution to Wikipedia's article holds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it feels threatened, it displays its large wings, and their pattern looks like eyes.",
+   "key_sha256": "723c7df148fa6b892bbcabdab7c495a84701baea140b4922b674ff3cf30f1b20",
+   "note": "Grounds: 'display their large […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is long and pointed, and black on top.",
+   "key_sha256": "22624a7fe0e1e44347f0a60da2565b992438eb827d3e5f9134b81eae78cb3c1a",
+   "note": "Grounds: 'a long and […]'. The line leaves out the hallux, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "East of the Andes, South America’s lowland subspecies is mainly brown above. Its legs are orange-yellow, and so is the lower half of its bill.",
+   "key_sha256": "49884f2406be8c4520fab9a9844f39ee185c400aa02f6db8b31f45e3781034ab",
+   "note": "Grounds: 'subspecies found in […]'. 'Lower half of its bill' is a plain wording of 'lower mandible', and 'mainly' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of the other two subspecies are greyer on top, and sometimes have redder legs and bills.",
+   "key_sha256": "bd246140aa74fe2bbd7266d17a52fb1b8d8b9af8f2c58e60e592a0c6ed6a0810",
+   "note": "Grounds: 'The two other […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male and a grown female can be told apart by small differences: the patterns of the feathers on head and throat.",
+   "key_sha256": "3bd642b62b6a1a38fb87f1b3fb917242df78dfb5fdc7553713f9af6a67dc6a6e",
+   "note": "Grounds: 'Male and female […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is humid forest in the tropics of the Americas.",
+   "key_sha256": "fc31f53b83178759106382d5633c1bed471ae8e59fa1b6e65375e70519672bd3",
+   "note": "Grounds: 'found in the […]' and 'bird of tropical […]'. 'Tropics of the Americas' is a plain rendering of 'Neotropical'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Generally the forest has an open understorey, and water is near: a pond, a lagoon, a stream or a river.",
+   "key_sha256": "68ef2a7aa70459a0b0ec6495c1d9a61382d1c0b8ec1fab10fc7b2dd442a28b2a",
+   "note": "Grounds: 'generally with an […]'. 'Generally' is kept and the list of waters matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies, in Peru, lives at heights of: 800–1,830 m",
+   "key_sha256": "a1529c0f0f31a848bfb2c5a0818253f874f0add6f7c385dc1f59871a96d45ec1",
+   "note": "The grounds say E. h. meridionalis is found in south-central Peru 'at altitudes of […]'. The number, unit and span all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This subspecies is called E. h. meridionalis. Its range is more restricted: the lower subtropical zone on the eastern slope of the Andes, in south-central Peru.",
+   "key_sha256": "e93d57715381097ea91b552c7b98e7c412b8856df9f7f46c60e569bff35f9a27",
+   "note": "The line restates 'more restricted distribution […]' and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of animals. Insects are an important part of its food.",
+   "key_sha256": "ed75e71ba08ab2d0c4b8881d08651ff6709c80b5fe44053179ada874eff7fc1e",
+   "note": "This matches 'consumes a wide […]' and 'Insects form an […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the insects it takes are moths, water beetles, katydids, cockroaches and the larvae of dragonflies.",
+   "key_sha256": "b44909be195445b17fc5bbbc66b56a2384a421d729c303e842238dcbdf67daeb",
+   "note": "Every insect named is in the source list: 'cockroaches, dragonfly larvae, ... katydids, water beetles […]'. Leaving out flies is allowed, and 'Among' keeps the list open.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiders and earthworms are prey too.",
+   "key_sha256": "0d53f9d6f572bad8d7e5fa6e4b970ef2307d48dd6e5a70fa565fcd6487f53542",
+   "note": "The source's 'Other invertebrate prey […]' names both spiders and earthworms.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lizards, toads, frogs, tadpoles, eels and fish are taken as well.",
+   "key_sha256": "db7e844073861a46489053790c771037aa3e1dedb3868c582bfd7d7db0bf3d0a",
+   "note": "Each animal is in 'vertebrate prey including […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "0b57e77b76e87588417552282ae547d098d6c049b12db09b5aa942ed28932da1",
+   "note": "The figure rests on 'lay two eggs', which gives 2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "disp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high its display flights go: 10–15 m",
+   "key_sha256": "26e7cb22e8328232c01e303fc231629a7d15bff9817ee24fa5d35bb60184a0f0",
+   "note": "This matches 'flight displays 10 […]'. The span and unit are the same, and the figure is of the display height.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is open, and built in a tree.",
+   "key_sha256": "1755794e2e5a9c259e2fb685413376c6082aec8b3576da4bb33557d84cf83fd2",
+   "note": "This matches 'They build open […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are marked with blotches.",
+   "key_sha256": "ebbda68401699b2d92bbb72ef234bed7d5f9a979875eec31d74b16cae2609346",
+   "note": "This matches 'two eggs with […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After they hatch, the young spend several weeks in the nest.",
+   "key_sha256": "5fd48892efb14890b71a4a9548336b1e8be5f595a2e187e35f20c48585a0960d",
+   "note": "The grounds say the young \"remain in the […]\". The line leaves out \"precocial\" but adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting starts early in the wet season. Before that, the birds make display flights high in the forest’s canopy.",
+   "key_sha256": "048cb702ad7acbb20064b6e1cafaaf941c276fae643ff8788f12224f4c0e9379",
+   "note": "The grounds say they \"start nesting in […]\". \"High in the canopy\" plainly renders this, and \"before that\" follows the source's order.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It shows its eyespots to others of its kind, in courtship displays and in threat displays.",
+   "key_sha256": "eb0d0fc9e5fb94c134133fc62c00aba4bca31b9e41ed41263c25cd5caf0e17db",
+   "note": "The grounds say the eyespots \"are shown to […]\". The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are also used to startle animals that might prey on it.",
+   "key_sha256": "71dfda7a08a292c3bb5962af4842d6f0a11b5a8b35eab90d81e4674cd9aa5802",
+   "note": "The grounds say the eyespots are \"used to startle […]\". \"Animals that might prey on it\" keeps the hedge of \"potential\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata lists it as active by day.",
+   "key_sha256": "616e19aa44ab8190dce93afd0c2aa48fd136e0a5e80d190ea3f6771910af599d",
+   "note": "Wikidata states \"diel cycle: diurnality\", which means active by day, and the line rightly names Wikidata as its source.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru and Ecuador are filled whole, though the sentences name only south-central Peru and western Ecuador. Brazil is filled whole, as one end of the range.",
+   "key_sha256": "e95291a1c2aff87fbd816fefe33959f069143ad4ed4467ea7a3c5d5f73da69b5",
+   "note": "The legend fills Peru for \"south-central Peru\", Ecuador for \"western Ecuador\" and Brazil for \"Brazil\", and the sentence \"range extends from […]\" makes Brazil one end. The line describes this correctly and claims nothing about Guatemala.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in South America and in Central America. Its range runs from Guatemala to Brazil.",
+   "key_sha256": "9c2fe3d0e488b4c088973bc30a3c007b5c72cfb8002aa8cf3ae060307f8b3c29",
+   "note": "The grounds say \"found in Central […]\". The line restates both.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "One subspecies, E. h. helias, lives east of the Andes, where South America’s tropical lowlands lie: in the basins of the Orinoco and the Amazon, and in the Pantanal.",
+   "key_sha256": "bbb981b8d4c7fd8559579c90855c23c7e7b912c64497d78bbc5574a427ccc1a7",
+   "note": "The grounds say \"east of the […]\". The line's gloss \"where South America's tropical lowlands lie\" can be read as a geographic claim that the lowlands lie east of the Andes, which the source does not make.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another subspecies, E. h. major, lives at various heights. Its range begins in southern Guatemala, passes through Central America and then the Chocó, and ends in western Ecuador.",
+   "key_sha256": "2c87dcabf86c827f50a50c76fc67eae1d8166e98ceb9587d4a279b149662a9b0",
+   "note": "The grounds say \"found at various […]\". The line matches this, including the order of places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may also live in southern Mexico. By tradition it is reported from Chiapas, on the Atlantic slope; yet no specimen is known, and no record is recent.",
+   "key_sha256": "0856c67433c71ef0687ebc5c126cbe5c26a5dde162cd73ac81ffc15203c92512",
+   "note": "The line keeps the hedge of \"may also be […]\". It also matches \"traditionally reported from […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sunbitterns are said to fish with bait or lures, which bring their prey within striking distance. So far, only captive birds have been seen doing it.",
+   "key_sha256": "2c9cba678fae5caa1854e1d68129a193279d1f684610d4dc99c632c472f79409",
+   "note": "The grounds say 'described as fishing […]' and 'only been observed […]'. The line keeps both, including the hedge 'so far'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are one of 12 bird species, from five families, described as fishing this way. By the common definition, it counts as tool use.",
+   "key_sha256": "67d9dbc389ca8bc83deb6d6ef72edfe8655ee5e2e053b6c35c864f2c4e027edb",
+   "note": "The grounds give 'one of 12 […]' and 'falls within the […]'. The line matches both.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The kagu, a bird of New Caledonia, seems to be its closest living relative: studies of molecules seem to confirm it.",
+   "key_sha256": "f362d250f825d1a4dc738cd2e1b93db3a76fcaff6ebce2b78c66a3e539d3810d",
+   "note": "The grounds say 'Molecular studies seem […] name the kagu 'of New Caledonia'. The line keeps the hedge 'seem'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The kagu’s wing display is similar.",
+   "key_sha256": "f6a259c93e6438d6dc59a9efda6dd3550578a3321eaff6f53fab5a1591589a83",
+   "note": "The grounds say the two birds 'have a similar […]', which the line restates.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Wyoming, USA, the Green River Formation has given science a fossil bird of the sunbittern’s family: a full skeleton. It is the group’s oldest fossil and the only one known.",
+   "key_sha256": "2970014ecf31a23b67e937e456a5fe1e8384818b4db575ea3ad95384b6c4c0e9",
+   "note": "The grounds give a fossil eurypygid 'from the Green […]', and 'the oldest and […]'. The line drops 'indeterminate', which is an omission, not an addition.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It suggests that birds of this family once ranged much farther north. A 2003 dissertation gave it an unofficial name, Eoeurypyga olsoni, but as yet it remains unnamed.",
+   "key_sha256": "ca0d2e34083ffce54a41a642cdfc60bafb00fd80e9293b48b1a04452937739cb",
+   "note": "The grounds say it 'suggests that eurypygids […]'. The line keeps all of this.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only member of its genus, Eurypyga, and of its family, the Eurypygidae.",
+   "key_sha256": "5d0836dc01dd547bc28577d7b8618fd2d226d7e3f1f857b5f76df3bffe9b0a19",
+   "note": "The ground says 'the sole member […] ... and genus Eurypyga'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The family’s name is sometimes spelled Eurypigidae.",
+   "key_sha256": "a30974fb3b7904d078d41d1a6b16cb698fc181328ef0cb9dd24f663e47f27ad4",
+   "note": "The ground says '(sometimes spelled Eurypigidae)', and the line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Split into: 3 subspecies",
+   "key_sha256": "ec22ccc93b9b65f755d9a2b4aa729513224a2120bbe633dc198e532491271057",
+   "note": "The ground says 'The three subspecies […]', so the figure 3 matches.",
+   "rests_on": [
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be counted as two species, E. major and E. helias. Today they are one species, and its subspecies vary considerably.",
+   "key_sha256": "166d2e9070f8b4ff59fd37b773ba9c967d9b5c0e22858511a105ed2be2764f48",
+   "note": "The ground says 'formerly treated as […]'. The line's 'used to be counted ... Today they are one' reads as the same taxonomic treatment.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By tradition it was placed in a group called the Gruiformes, but that was always held to be preliminary. It is probably not one of them.",
+   "key_sha256": "54ab18885d71571cdb567d150f83b4590ed75a8367f54fa931b026fea4090d60",
+   "note": "Both parts are in the grounds: \"traditionally placed in […]\" and \"They are probably […]\". The hedge \"probably\" is kept, and leaving out the parenthesis on Metaves is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The clade Eurypygiformes holds both it and the kagu.",
+   "key_sha256": "9596530a464e91349839fa509c999156b598d1bf0a14da6cc95434b555ec75a8",
+   "note": "The lead says \"both species being […]\", meaning the sunbittern and the kagu.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Sunbittern”, the revision of 23 October 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q601107, as it stood on 24 November 2026: no wingspan.",
+   "key_sha256": "428d913e89e1d00c4c2092606202adfa9b2c884cd9c070166f73ed7e093ac664",
+   "note": "No sentence, box row, list item or caption of the article gives a wingspan. The Wikidata statements listed have no P2050."
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: what endangers the bird as a species, or whether its numbers rise or fall. Read for it: Wikipedia, “Sunbittern”, the revision of 23 October 2026: it speaks of predators that the bird startles and of the bird’s own threat displays, but of no danger to the species, and it gives no count and no trend. Wikidata, item Q601107, as it stood on 24 November 2026: the status alone.",
+   "key_sha256": "c3d2598bd260c600e2a3e5893c09615408330337585aeb7766ce8393a6944c4b",
+   "note": "The article speaks only of eyespots \"used to startle […]\" and of threat displays. It names no danger to the species and gives no count or trend. Wikidata has only P141, least concern; the article's box shows a status too, which the line does not deny."
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flies are among the insects it takes; crabs, shrimps and frogs are other prey.",
+   "key_sha256": "4eab08d716895827b5b2c722f7f7d0dcd0fef97d46275793615e6a931dd6e572",
+   "note": "\"flies\" is among the insects \"being taken\". \"Other invertebrate prey […] \"vertebrate prey including ... frogs\" carry \"other prey\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s. Guatemala, the other end of the range, is not filled: it would stand apart from the three lands that are. Central America and South America are not filled as wholes; only the lands a sentence names are. Mexico is left plain, since the article says only that the bird may live in its south, with old reports from Chiapas. The Andes, the Chocó, the Pantanal and the basins of the rivers have no area of their own. Wyoming, where a fossil was found, and New Caledonia, the land of the kagu, are no places of the living sunbittern.",
+   "key_sha256": "3dcb556d843d660602019539f43731938d72f58cf381175c4251a3aba3081cc9",
+   "note": "The map lists Lives: Brazil, Peru, Ecuador, and its frame stops at 8° N, so Guatemala, named as an end of the range, would stand apart. The rest matches the grounds: Mexico only \"may also be present\" with Chiapas reports and \"no specimens\"; Wyoming is named for a fossil; New Caledonia is named for the kagu.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "dc6aff1d9b51b1de2a1a3af0869a0ea8fb7f3e3503342130befbfb054fa2b08f",
+   "note": "\"The sunbittern's range […]\" names Brazil as an end of the range the bird lives in.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “south-central Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3ecc2438246ba397600022e75a3186b7f06b79cc1ed4eefd1790c178b33eead2",
+   "note": "The sentence says meridionalis is \"found along the […]\". This covers only part of Peru, which the stated clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Ecuador”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "e2d660bff3c8c83b399c29ef5a7e7abb26fd0937595671820ba9abc902d92f15",
+   "note": "The sentence says E. h. major […] ... ranging from southern Guatemala ... to western Ecuador\". Western Ecuador is the end of a range where the bird is found, though it is only part of the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eyespots on its wings",
+   "key_sha256": "f0704a91acdb582900da54d5155b53b48170967097df3d4a07446312c4ddac99",
+   "note": "The grounds under the title say the wings \"with wings fully […]\" and have \"a pattern that […]\". The title claims no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "85c1d4b127373cc7b75eb0bbafe36c0e05f495aaf52110286b414cf0b7256dff",
+   "note": "The title stands over Wikidata's 'mass: 227 gram', marked 'adult weight', so 'How heavy' names the figure correctly.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for a grown bird.",
+   "key_sha256": "1a2844e32c698e0860bf085cbe5b27bafe7a7abdd901ed3e6fc28eea95145452",
+   "note": "Wikidata gives the 227 g with the role 'adult weight', so 'Wikidata's figure, for a grown bird' is carried.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b1f2f0754b666c65749dd1c2728dbed8d4bbe6c975f568204708b5d2cb7851ba",
+   "note": "The part holds the adult mass of 227 g and the lines on bill, legs, upperparts and the head and throat patterns, so 'Size and look' claims nothing beyond them.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Told apart by plumage and by size.",
+   "key_sha256": "ab0a8e11a6b490d5901bfd2e861a4d2ef1ffa47133f3ef84a8aa0abd5a8a8c2c",
+   "note": "The sentence says 'The three subspecies […].'",
+   "rests_on": [
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and family",
+   "key_sha256": "4bbb922bd1725fc97a9c38839b6a3606ec91351bd6e5f0a25f3ef6e7426672e5",
+   "note": "Under it stand the genus and family names, the spelling 'Eurypigidae', the subspecies, the former split into two species, the Gruiformes placement and the clade Eurypygiformes. All of these are names and family matters.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Subspecies/p1/s2",
+    "wp:Subspecies/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One subspecies, E. h. helias, lives east of the Andes, across tropical lowland of South America: in the basins of the Orinoco and the Amazon, and in the Pantanal.",
+   "key_sha256": "01f3ff125de68d98014f9a9633c876a8c6452142e04d247dcd210b6e441e10a2",
+   "note": "The source says \"found east of […]\", and the line says only this in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled only for sentences of Wikipedia’s. Guatemala, the other end of the range, is not filled: it would stand apart from the three lands that are. Central America and South America are not filled as wholes; only the lands a sentence names are. Mexico is left plain, since the article says only that the bird may live in its south, with old reports from Chiapas. The Andes, the Chocó, the Pantanal and the basins of the rivers have no area of their own. Wyoming, where a fossil was found, and New Caledonia, the land of the kagu, are no places of the living sunbittern.",
+   "key_sha256": "3cb08ef7a2613cd38c33d06129a6884212310bfbde586753aeec39d38b1d7434",
+   "note": "Most of the note is carried: the map fills Brazil, Peru and Ecuador; Mexico rests on \"may also be present\"; Wyoming is only a fossil site and New Caledonia only the kagu's land. But Guatemala is named as range (\"from Guatemala to Brazil\", \"southern Guatemala\"), and the reason given for leaving it unfilled (\"it would stand apart\") is not stated by any ground; it is only hinted at by the picture's frame of 8° N to 36° S.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s, and only in Brazil, Peru and Ecuador. Guatemala, where the range begins (one sentence names its south), is not filled; nor are the lands between it and Ecuador, which the sentences do not name one by one. Central America and South America are not filled as wholes. Mexico is left plain: the article says only that the bird may live in its south, with old reports from Chiapas. The Andes, the Chocó, the Pantanal and the river basins have no area of their own. Wyoming, where a fossil was found, and New Caledonia, the kagu’s land, are no places of the living sunbittern.",
+   "key_sha256": "bf3f09612de7034ff3d5c4aff2df21bc2bcd2af49933a6caa263cf70340a09e9",
+   "note": "The map lists only \"Lives: Brazil, Peru, Ecuador\". The grounds carry each claim: \"from southern Guatemala […]\" names no lands between one by one; \"may also be […]\" and \"traditionally reported from […]\" support leaving Mexico plain; Wyoming is named only for a fossil and New Caledonia only as the kagu's land. The parenthesis \"one sentence names its south\" holds, though \"from Guatemala to Brazil\" also names Guatemala whole, which the note does not deny.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eurypyga helias",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Flies are among the insects it takes; crabs, shrimps and frogs are other prey.",
+   "key_sha256": "57530f6f90b3404e3cadde4be550d9ae77027872cd7e01356a5ccefe64f7c2b4",
+   "note": "The grounds list flies among the insects taken ('cockroaches, dragonfly larvae, flies…'), crabs and shrimps as 'other invertebrate prey', and frogs among the vertebrate prey. All four pictures were judged to fit their words.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  }
+ ]
+}

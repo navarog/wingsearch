@@ -1,0 +1,52 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Peet-weet. Teeter-tail.",
+     "picture_has": "Peet-weet· Teeter-tail.",
+     "class": "punctuation"
+    }
+   ],
+   "note": "After PEET-WEET the point stands above the foot of the line (a raised point), unlike the full stops after the other names of the row, which sit on the line; it may be a full stop that printed high, but as printed it is raised. Seen and not counted as differences: the stress mark after macula is printed as a slanted prime-like stroke where the words give a straight apostrophe (the mark is present in both); the italic i of macularia shows no dot (worn, looks like a dotless i); SAND- ends the first line and LARK. begins the second, so the hyphen of Sand-lark cannot be told from a line-end division in this picture. The names are set in small capitals with larger initials, which agree with the capitals of the words.",
+   "words": "A. macula'ria. (Lat. macularia, spotted. Figs. 584, 585.) Spotted Sandpiper. Sand-lark. Peet-weet. Teeter-tail. Tip-up. Tilt-up.",
+   "then": "kept: enlarged to 300 %, the point after “PEET-WEET” is the same round point as after “LARK”, “TEETER-TAIL” and “TIP-UP” in the same line, printed a little above the foot of the line; it closes a name as theirs do, it is a full stop, and the first reading stands. Two readers have now named this place, and it was looked at enlarged both times"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "♂: Length 7.25–7.60; extent 13.00–13.50; wing 3.80–4.00; bill, tarsus, and middle toe with claw, each 0.95–1.00. ♀: Length 7.60–7.90; extent 13.50–14.00; wing 3.90–4.10."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Nest a slight affair of dried grasses, on the ground, often in field or orchard, but generally near water; eggs normally 4, exceptionally 2, 3, or 5, pointed, creamy, buffy, or clay-colored, blotched with blackish and neutral tint; about 1.30 × 1.00 or rather less."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "These and Kildeer’s eggs are the ones oftenest found in amateur cabinets, doing duty for those of most small waders; and the bird itself is the best known of its tribe, under the familiar names above given, and others equally picturesque, alluding to its habit of balancing on its legs with a see-saw movement of the hind parts of the body."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "conduct-ing is divided at a line end; the dash after parts is a long dash with a space on each side, as in the words.",
+   "words": "It is amusing to see the male perform during the mating season, swelling with amorousness and self-sufficiency, puffing up his plumage till he looks twice as big as usual, facing about this way and that, saluting all points of the compass with his hinder parts — for such is the original way the Tip-up has of conducting his courtships."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "North America at"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "large, extremely common everywhere near water, and breeding throughout the country; winters in the Southern States and beyond to Brazil; casual in Europe."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "clock work is printed as two words, as in the words; the dash after it is a long dash with a space on each side.",
+   "words": "As often as the Teeter-tail stops running, the fore parts are lowered a little, the head is drawn in, the legs are slightly bent, while the tail bobs up with a jerk and is drawn down again with the regularity of clock work — as if the tail were spring-hinged, always liable to fly up, and"
+  },
+  "habits4-2": {
+   "same": true,
+   "words": "requiring constant presence of mind to keep it down decently."
+  }
+ }
+}

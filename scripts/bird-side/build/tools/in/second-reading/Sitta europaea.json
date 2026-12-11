@@ -1,0 +1,69 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The print reads 'Sitta Europea' with a plain e and no ligature, as the words have it.",
+   "words": "COMMON NUTHATCH. Sitta Europea, Linn. La Sitelle torchepot."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'dis-' / 'persed' is divided at a line end; read as the one word 'dispersed'.",
+   "words": "As far as our recollection serves us, the continent of Europe is the only division of the globe to which this species belongs; nevertheless, the members of the genus Sitta, although limited in number, are widely dispersed, but appear to be more particularly attached to the northern and higher latitudes, or to such portions of the tropical countries as from their elevation enjoy a cold or temperate climate."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'manoeuvre' is printed with the oe ligature, as in the words.",
+   "words": "The habits by which the species of the genus Sitta are characterized are not a little singular, and in many respects agree with those of the Woodpecker; they differ, however, in this remarkable circumstance, that the Nuthatch is not only capable of running up the trunk of a tree with great agility and quickness, but of descending also, head downwards, with equal facility, a manœuvre which the Woodpecker is incapable of performing."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "As the feathers of the tail are short and very soft, this instrument is of no use as an agent in climbing; and in this respect the Nuthatch differs, not only from the Woodpeckers, but also from the Creepers, to whom the tail is of main importance."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "The present beautiful bird is spread throughout the greater part of Europe, and is common in many of the wooded districts."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The print goes on with a comma after 'localities' (', while in others ...'); that is after the last word given and is not compared.",
+   "words": "In our own island it is abundant in some localities"
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'over' / 'shadow' is divided at a line end; the hyphen after 'over' has slipped low, to the foot of the line, but it is a line-end division and the word is read as 'overshadow'.",
+   "words": "Woods and plantations are its favourite haunts, especially where aged oak and other forest-trees overshadow the underwood."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Active and alert, it is ever in motion, now flitting from tree to tree, now traversing the bark in quest of food, or hammering at some decayed part in order to dislodge the insects which have mined their way beneath."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "In the spring the call-note of the Nuthatch is a clear shrill whistle; at other times the bird is silent."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest consists of a few dried leaves, which constitute a bed in the hole of a tree for the reception of the eggs, which are from five to seven in number, and of a greyish white spotted with reddish brown."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'assi-' / 'duous' is divided at a line end; read as the one word 'assiduous'.",
+   "words": "The female is assiduous in her task, and defends her nest with her bill and wings, hissing at the same time in token of anger and distress."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "In winter the Nuthatch often resorts to orchards and gardens in search of food, but does not migrate."
+  },
+  "food21-1": {
+   "same": true,
+   "note": "'fis-' / 'sure' is divided at a line end; read as the one word 'fissure'.",
+   "words": "The strokes of its bill are smart and strong, and may be heard for a considerable distance; it is thus that it shivers the hard covering of the hazel-nut, which it first fixes in some chink or fissure, and works at it with the head downwards; apparently to increase the mechanical effect of the blow."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "Between 'rufous' and 'brown' a small short mark stands at the foot of the line, lower than the hyphen of 'tail-feathers' in the same cut-out. It looks like a risen space or a blemish and not like a hyphen, but it cannot be told for certain; the words have 'rufous brown' with no mark.",
+   "words": "The whole of the upper surface of a fine blueish grey; the quills and base of the tail-feathers, except the two middle ones, being black; the outer one on each side having a black spot near the tip; a black band passes from the bill through the eye; and down the sides of the neck, where it ends abruptly near the shoulders; throat whitish; the under surface rufous brown, becoming of a chestnut on the flanks; bill and tarsi black; irides hazel."
+  }
+ }
+}

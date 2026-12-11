@@ -1,0 +1,958 @@
+{
+ "bird": "Chaetura pelagica",
+ "slug": "chimney-swift",
+ "name": "Chimney Swift",
+ "sources": {
+  "wikipedia": "Chimney_swift",
+  "wikidata": "Q912863"
+ },
+ "why": [
+  "The lead is the chimney: the bird is named for it, the article has nearly every nest in something people built, and the 1903 book already tells how it left the hollow trees. A child can look up at a chimney and know what may be inside.",
+  "Where the sources give numbers they are drawn: length, spread wings and tail on one ruler, the saliva gland out of season and in it, the average life against the oldest swift known. Habitat was thin and stands with Range under “Where it lives”. The book names no figure, so the page has no picture. The map is the 1903 book’s for the United States, with eastern Canada and South America from one sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The nest in the chimney",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This swift usually sticks its nest inside a chimney. Nearly every nest today is in something people built.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Before European colonists came to North America, it nested in hollow trees. A nest is still put in one now and then.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1903 book says it has mostly forsaken the ways of its ancestors, who bred in hollow trees.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Chimneys may have helped it: its numbers may have grown when European settlers brought chimneys to North America.",
+      "on": [
+       "wp:Conservation_status/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Like every swift, it cannot perch on anything flat. It clings to upright surfaces instead.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Behavior/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12–15",
+        "unit": "cm",
+        "as": "12 to 15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "word": "size1",
+          "from": "Length about 5.00 or rather more",
+          "to": "Length about 5.00 or rather more"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "27–30",
+        "unit": "cm",
+        "as": "27 to 30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "word": "size1",
+          "from": "extent about 12.50",
+          "to": "extent about 12.50"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "17–30",
+        "unit": "g",
+        "as": "17 to 30 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its tail",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "4.8–5.5",
+         "unit": "cm",
+         "as": "4.8 to 5.5 cm",
+         "on": [
+          "wp:Description/p4/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its upper side is dark, a sooty olive; below it is greyish brown, with a much paler throat. Males and females wear the same plumage.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "The shaft of each of its ten tail feathers ends in a sharp, stiff point, up to 1.3 cm past the vane. The points help it prop itself against an upright wall.",
+      "on": [
+       "wp:Description/p4/s2",
+       "wp:Description/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "“Flies” and “ants” are Wikipedia’s words."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Flying insects, as a share of its food",
+       "stat": {
+        "id": "food95",
+        "fig": "95",
+        "unit": "%",
+        "as": "95 percent",
+        "on": [
+         "wp:Feeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts on the wing, like every swift: mostly flying insects, and also spiders that float through the air on their threads.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:lead/p2/s1",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "By researchers’ estimate, a pair feeding three young eats, each day, the weight of at least 5,000 to 6,000 insects the size of a housefly.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "typically lays 4–5 eggs",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–5, seldom 6",
+         "to": "4–5, seldom 6"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "hatch",
+        "fig": "19",
+        "unit": "days",
+        "as": "19 days",
+        "on": [
+         "wp:Breeding/p3/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For its nest it snaps sticks off trees as it flies. With lots of its own saliva it glues them into a shallow bracket on an upright wall.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book finds the nest shaped like half a saucer, 3 or 4 inches across, with no soft lining.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A gland’s longer side, out of season",
+        "stat": {
+         "id": "gland1",
+         "fig": "7",
+         "unit": "mm",
+         "as": "7 mm",
+         "on": [
+          "wp:Breeding/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "A gland’s longer side, when breeding",
+        "other": true,
+        "stat": {
+         "id": "gland2",
+         "fig": "14",
+         "unit": "mm",
+         "as": "14 mm",
+         "on": [
+          "wp:Breeding/p2/s5"
+         ]
+        }
+       }
+      ],
+      "note": "One saliva gland of a grown bird."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, smooth and a little glossy, long and elliptical. Each weighs nearly a tenth of what the female weighs.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents sit on them. The young hatch naked, blind and helpless, and leave the nest a month later.",
+      "on": [
+       "wp:Breeding/p3/s6",
+       "wp:Breeding/p3/s7",
+       "wp:Breeding/p3/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is seldom alone. It usually hunts two or three together, and after the breeding season hundreds or even thousands sleep in one huge roost.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It drinks and bathes without landing: its beak skims the water, or its breast smacks into it for a moment, and it flies on, shaking its feathers.",
+      "on": [
+       "wp:Behavior/p1/s4",
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Disturbed at rest, it claps its wings loudly against its body, once or twice. When a big roost is disturbed, this can make a loud “thundering” sound.",
+      "on": [
+       "wp:Behavior/p1/s8",
+       "wp:Behavior/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a twitter: a quick run of hard, high chirps. Now and then it gives one chirp alone.",
+      "on": [
+       "wp:Voice/p1/s1",
+       "wp:Voice/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "breeds throughout its North American range",
+       "to": "breeds throughout its North American range"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "adjoining British Provinces",
+       "to": "adjoining British Provinces"
+      },
+      "why": "no area of the map’s set has that name, and the book does not say which provinces it means"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "N. to lat. 54° in the interior",
+       "to": "W. to the Great Plains"
+      },
+      "why": "limits (“N. to”, “W. to”), told by a line of latitude and by plains; neither is an area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "S. in winter to Central America",
+       "to": "S. in winter to Central America"
+      },
+      "why": "a limit (“S. … to”): the book says how far south the bird goes in winter; Central America is an end of the range, not a place of its own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States, without Alaska and Hawaii, and eastern Canada are each filled whole, though the sources name a part of each. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "habitat1",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-region-eastern-canada",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Canada"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States, without Alaska and Hawaii, is filled from a book of 1903 that says “Eastern U. S.”. A sentence of Wikipedia’s adds eastern Canada, naming its southern reaches, and South America, the winter land; Peru lies inside it. Central America, the book’s southern end in winter, is not filled; nor is Western Europe, where a storm carried some swifts.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "nd3",
+     "rng1",
+     "rng1b",
+     "ff1",
+     "ff1b",
+     "con2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It comes to breed over much of the eastern United States and in the south of eastern Canada. It spends the winter in South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Few come to the western United States in summer: it is rare there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book has it migrating in March, April, September and October, and breeding mostly in June and July.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Humid forests, wooded slopes, savanna and open country: it is found over them all.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "vulnerable since 2018; before that near threatened, and until 2010 least concern.",
+      "on": [
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "About 7,700,000 are estimated to be alive, yet numbers have fallen steeply over most of its range.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Storms on migration can hit it hard. In 2005 Hurricane Wilma carried swifts north to Atlantic Canada and across to Western Europe; over 700 were found dead.",
+      "on": [
+       "wp:Conservation_status/p3/s2",
+       "wp:Conservation_status/p3/s3",
+       "wp:Conservation_status/p3/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An average life",
+        "stat": {
+         "id": "life",
+         "fig": "4.6",
+         "unit": "years",
+         "as": "4.6 years",
+         "on": [
+          "wp:Breeding/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "The oldest swift known",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "14",
+         "unit": "years",
+         "as": "more than 14 years",
+         "on": [
+          "wp:Breeding/p4/s1"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Nobody knew where it spends the winter until 1944. Then bands put on swifts in North America turned up in Peru: a native Peruvian was wearing them as a necklace.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A 1903 book could say only that it went south in winter to Central America.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its two wings often seem to beat out of step. Studies with photographs and stroboscopes have shown that they beat together.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Pilots have met it over a mile up in the sky. One swift was at 2,200 m.",
+      "on": [
+       "wp:Behavior/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it first, in 1758, and named it Hirundo pelagica: he took it for a swallow.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Chaetura, its genus name, joins two Ancient Greek words, for “bristle” or “spine” and for “tail”. It fits the spiny tail.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book heads its account “Chimney Swift” and adds two more names: Chimney “Swallow” and “Chimney Sweep”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Pelagica is from a Greek word that means “of the sea”; the name is thought to point to the bird’s wandering life, not to the sea itself.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ],
+   "why": "stood under Its names at first; the page ran long, and the meaning is told as a guess"
+  },
+  {
+   "say": "Some food it picks off the leaves of trees, hovering by the ends of branches.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "the page ran long; Food keeps the hunt in the air"
+  },
+  {
+   "say": "In the United States nobody may take a bird or a nest out of a chimney without a permit from the federal government.",
+   "on": [
+    "wp:Conservation_status/p1/s6",
+    "wp:Conservation_status/p1/s7"
+   ],
+   "why": "stood under the lead at first; the page ran long"
+  },
+  {
+   "say": "In 1915 Althea Sherman of Iowa, who had taught herself ornithology, had a tower built much like a chimney, 28 feet tall, and watched swifts nest in it for over fifteen years.",
+   "on": [
+    "wp:History_of_observation/p1/s2",
+    "wp:History_of_observation/p1/s3",
+    "wp:History_of_observation/p1/s4"
+   ],
+   "why": "was a fun fact at first; about a person more than about the bird, and long to tell"
+  },
+  {
+   "say": "A 1903 book: where the country is still wild, it goes to hollow trees by thousands to roost.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; the lead has the book on hollow trees already"
+  },
+  {
+   "say": "In the air its shape is often called a “cigar with wings”, words that Roger Tory Peterson used first.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It can swing its back toe to the front, for a better grip.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "the page ran long; Size and look keeps the tail"
+  },
+  {
+   "say": "It is an important hunter of pests, red imported fire ants among them.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The noise of clapped wings is thought to scare off animals that might hunt it.",
+   "on": [
+    "wp:Behavior/p1/s10"
+   ],
+   "why": "the page ran long; the line on the clapping stands"
+  },
+  {
+   "say": "The first breeding birds are in the southern United States by the middle of March, and in Canada between late April and the middle of May.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the book’s months of migration say much the same, and Range is full"
+  },
+  {
+   "say": "It mostly flies quite high, and lower when the weather is cold or rainy.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "the page ran long; the pilots’ record among the fun facts tells how high"
+  },
+  {
+   "say": "Why the numbers fall is largely unclear; one idea is that pesticides used before 1950 changed which insects there are.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "a guess, hedged twice in the article; the page ran long"
+  },
+  {
+   "say": "The year after Hurricane Wilma, roost counts in Quebec were down by 62 percent.",
+   "on": [
+    "wp:Conservation_status/p3/s5"
+   ],
+   "why": "the page ran long; the line on the storm stands"
+  },
+  {
+   "say": "Its very fast flight, full of quick turns, makes the wings seem all the more out of step.",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "the fun fact on the wingbeats is enough"
+  },
+  {
+   "say": "The swallow mistake lived on far into the 19th century; Audubon, for one, wrote “Chimney Swallow”.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the 1903 book’s own list of names shows the same"
+  },
+  {
+   "say": "Its nearest relative is Vaux’s swift; ice sheets are believed to have parted the two for thousands of years, and a wide gap still lies between them.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s7"
+   ],
+   "why": "needs ice ages and the making of species explained; too much for a child of ten on a full page"
+  },
+  {
+   "say": "Small patches of bristly black feathers stand before each eye; the bird can change their angle, which may cut glare.",
+   "on": [
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s3"
+   ],
+   "why": "the page ran long; Size and look keeps the tail"
+  },
+  {
+   "say": "It can focus its two eyes together, or just one of them by itself.",
+   "on": [
+    "wp:Description/p5/s6"
+   ],
+   "why": "weighed as a fun fact; the necklace, the wingbeats and the pilots won"
+  },
+  {
+   "say": "The bill is tiny, about 5 mm along its ridge, but the mouth opens very wide, back to below the eyes.",
+   "on": [
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Folded, the wings reach up to 3.8 cm past the tail.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the ruler already sets the tail against the wings"
+  },
+  {
+   "say": "It normally pairs for life; a small share of birds change partners.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; Nesting keeps the nest, the glue and the eggs"
+  },
+  {
+   "say": "A few nests are in airshafts, cisterns, wells or dark corners of buildings that are little used.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the lead says “something people built” and names the chimney"
+  },
+  {
+   "say": "A 1903 book: the eggs are pure white and narrowly elliptical, 0.70 to 0.80 long by 0.53 broad.",
+   "on": [
+    "nest3"
+   ],
+   "why": "agrees with the article’s line on the eggs; the book’s measure names no unit"
+  },
+  {
+   "say": "A 1903 book calls it migratory and very abundant in summer.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a note on numbers in 1903; Conservation keeps to what the article says of today"
+  },
+  {
+   "say": "While breeding, it makes half or more of its hunting flights within 0.5 km of the nest, though it goes up to 6 km away.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "It sometimes hunts beside swallows, and one was seen trying to rob a purple martin of a dragonfly.",
+   "on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s5"
+   ],
+   "why": "a single record; Food is full"
+  },
+  {
+   "say": "Merlins, peregrine falcons and Mississippi kites are fast enough to catch a grown swift in the air.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "the page ran long; Conservation keeps the storm and the fall in numbers"
+  },
+  {
+   "say": "On migration its loose flocks hold 6 to 20 birds.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "Behaviour keeps the hunting parties and the roosts"
+  },
+  {
+   "say": "Lights at night change how swifts enter their roosts, a study in New Jersey and around New York found.",
+   "on": [
+    "wp:Conservation_status/p2/s2"
+   ],
+   "why": "hard to tell plainly: the sentence says only that the entry was affected, not how"
+  },
+  {
+   "say": "Canada’s committee on wildlife at risk had it on its list for several years.",
+   "on": [
+    "wp:Conservation_status/p1/s5"
+   ],
+   "why": "a country’s listing told as past and as likely to come; named among the status sentences read"
+  },
+  {
+   "say": "Stray birds have been recorded in Greenland, in Portugal, in the United Kingdom and on islands of the Caribbean.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "strays are no part of the range, and the map does not fill them"
+  },
+  {
+   "say": "Six swifts carried off by Hurricane Wilma reached Great Britain, the most seen there in one year.",
+   "on": [
+    "wp:Conservation_status/p3/s3"
+   ],
+   "why": "the line on the storm is long enough"
+  },
+  {
+   "say": "In 1899 a Mary Day, in New Jersey, watched a pair nest in a chimney and counted 19 days of sitting.",
+   "on": [
+    "wp:History_of_observation/p1/s1"
+   ],
+   "why": "the 19 days stand as a figure under Nesting"
+  },
+  {
+   "say": "Its English name tells of the place it likes to nest in and of its fast flight.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ],
+   "why": "the lead says as much about the chimney"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 12 to 15 cm; the 1903 book has “Length about 5.00 or rather more”. The book’s passage names no unit (its measures are in inches by its own usage; 5 inches would be 12.7 cm, inside the article’s span), so the book’s words stand only behind the “i”.",
+  "The wingspan: Wikipedia gives 27 to 30 cm; the book has “extent about 12.50”, which in inches would be about 31.8 cm, a little above the article’s span; the game card prints 36 cm. Wikipedia’s stands on the face, the book’s words behind the “i”, and the card’s figure is not shown.",
+  "The weight: Wikipedia’s span of 17 to 30 g stands on the face. Wikidata’s 23.6 gram (marked as an adult weight, with a paper as its source) lies inside it and is not shown: the page ran long.",
+  "The clutch: the article has 4–5 as the typical clutch, with sizes from 2 to 7; the 1903 book has “4–5, seldom 6”. Both are shown.",
+  "The winter: the 1903 book takes the bird south in winter to Central America; the article says it winters in South America, which was learned only in 1944. Both are told (the first fun fact), and the map follows the article.",
+  "Hollow trees: the 1903 book still has the bird using hollow trees in wild districts and roosting there by thousands; the article says a nest in a tree is now rare. The lead tells the book’s words as the book’s.",
+  "The status: Wikidata has vulnerable, from the Red List’s edition 2021.3. The article states the same status and adds the years of two changes (2010 and 2018), so the status tile carries a second line. The sentence on Canada’s listing is named in status_read: a country’s own list, told as past and as likely to come.",
+  "The map, the United States: the book’s “Eastern U. S.” is drawn as the main part of the United States, whole, as the first layout drew the same words for another bird and as the map rulings of 7 Dec 2026 draw a region of the United States named as a whole. The west, where the article has the bird only as a rare summer visitor, is filled with the rest.",
+  "The map, Canada: the book’s “adjoining British Provinces” is not drawn (no area has that name). The article’s sentence names the south of eastern Canada; the set has an area “Eastern Canada” (Ontario, Quebec and the four Atlantic provinces), which is filled whole by the clause “part”. Canada is thus filled in that part only.",
+  "The map, the winter: South America is filled whole as “Winters” for the article’s sentence that names only the continent. Peru, where the ringed birds were found in 1944, lies inside it and is not marked by itself. Central America is not filled: the book gives it as a southern limit in winter, and the article names it only where it tells this swift from another.",
+  "The map, strays: the article names seven lands for vagrants only (Greenland, Portugal and the United Kingdom among them, and four islands or island groups of the Caribbean); none is filled, and no line of the page names them. Western Europe and Atlantic Canada, reached by storm-driven birds in 2005, are named in a line of Conservation and not filled for it.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality” (the article says as much of its feeding; not worth a tile).",
+  "The saliva glands: the article gives each gland as two measures (7 mm by 2 mm, then 14 mm by 5 mm). The ruler shows the first of each pair, which is the longer.",
+  "The lead’s first line: a first wording had the nest in a chimney flatly; a second reader missed the article’s hedge (typically a chimney), so the line now says “usually”.",
+  "The gland ruler: a first wording named the rows only “a saliva gland”; a second reader held that 7 mm and 14 mm could then be read as the gland’s whole size, so each row is now named as the gland’s longer side.",
+  "The line under the legend: a first wording said the United States is filled whole; a second reader held that against the legend’s “main part”, so the line now says “without Alaska and Hawaii”.",
+  "Length: 57 statements and about 1,000 words on the face, with a map and three rulers. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s5",
+   "why": "Canada’s own committee and Act, not the Red List; a listing told as past and as likely to come, with no year"
+  }
+ ]
+}

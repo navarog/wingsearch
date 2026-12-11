@@ -1,0 +1,14 @@
+{
+ "bird": "Rhea americana",
+ "readings": [
+  {
+   "icon": "delapouite/cabbage",
+   "word": "cabbage",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a round head of leafy vegetable seen from the side: wrapped outer leaves, a frilly leaf edge on top, a leaf with a midrib and side veins in the middle (could also be: a head of lettuce; cabbage or lettuce cannot be told apart here, cabbage slightly likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a round head of wrapped, veined leaves that I named cabbage at a glance before seeing the word; it could equally be a head of lettuce, but nothing in it speaks against cabbage.",
+   "round": "icons-7a-1"
+  }
+ ]
+}

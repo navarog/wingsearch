@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two printed lines: '315. ARDEA COCOI, Linn.' and '(COCOI HERON.)'; capitals, comma, full stops and brackets agree.",
+   "words": "315. ARDEA COCOI, Linn. (COCOI HERON.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (36·0, 18·0, 7·0) are raised points in the print, as in the words. The picture goes on with 'Female similar.', which is after the last word given and was not compared.",
+   "words": "Description.—Above grey; head above, wings, and tail plumbeous black; beneath white, neck and sides of belly striped with black: whole length 36·0 inches, wing 18·0, tail 7·0."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 36·0 in the print, as in the words.",
+   "words": "length 36·0 inches"
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The hairline of the n in the first word 'In' is faint, so the letter looks a little like 'u'; the two upright strokes are clear and I read 'In'. Everything else is sharp.",
+   "words": "In size, form, and colour the Cocoi closely resembles the Common Heron of Europe; in flight, language, and feeding-habits the two species are identical, albeit inhabiting regions so widely separated."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In the southern part of South America it is not seen associating with its fellows, nor does it breed in heronries; but this may be owing to the circumstance that in the temperate countries it is very thinly distributed, and it is highly probable, I think, that in the hotter regions, where it is more abundant, its habits may not appear so unsocial."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Though they are always seen fishing singly, they pair for life, and male and female are never found far apart, but haunt the same stream or marsh all the year round."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Azara says that in Paraguay, where it is very scarce, it goes in pairs and breeds on trees."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'soli-' / 'tary' is divided at a line end; read as one word 'solitary'.",
+   "words": "On the pampas it makes its solitary nest amongst the rushes, and lays three blue eggs."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'Ardea cocoi' is in italics in the print (type style, not counted).",
+   "words": "I am convinced that the Ardea cocoi sees as well by day as other diurnal species; the streams on the level pampas are so muddy that a fish two inches below the surface is invisible to the human eye, yet in these thick waters the"
+  },
+  "size2-2": {
+   "same": true,
+   "words": "Herons fish by night and by day."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The line begins with 'Hab.' before the first word given; not compared.",
+   "words": "North and South America."
+  }
+ }
+}

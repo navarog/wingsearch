@@ -1,0 +1,23 @@
+{
+ "bird": "Cochlearius cochlearius",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a broad domed shell on top, two round eyes below it, and two big pincers held up in front; no walking legs drawn (could also be: the front end of a lobster or crayfish with its two claws (less likely); at a very quick look a round face with two eyes)",
+   "verdict": "fits",
+   "note": "The picture shows a crab from the front, with domed shell, two eyes and two raised pincers, which is the thing the word names.",
+   "round": "702"
+  },
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimp",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: a pointed head with a round eye and long feelers, a ringed back, small legs under the body and a tail fan (could also be: a small crayfish or langoustine (less likely, as no big claws are shown))",
+   "verdict": "fits",
+   "note": "The picture shows a curled shrimp with eye, feelers, ringed back, small legs and tail fan, exactly what the word names.",
+   "round": "702"
+  }
+ ]
+}

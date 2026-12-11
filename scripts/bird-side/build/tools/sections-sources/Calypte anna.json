@@ -1,0 +1,26 @@
+{
+ "bird": "Calypte anna",
+ "files": {
+  "sections/wikipedia/Anna%27s_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Anna%27s_hummingbird",
+   "fetched": "2026-12-08T00:07:44Z",
+   "bytes": 312313,
+   "sha256": "136f6f9e93f04c437aacb979850730fd48dbe83b34eacfd78ec651185594b341",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q564265.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q564265.json",
+   "fetched": "2026-12-05T02:36:03Z",
+   "bytes": 147686,
+   "sha256": "6926e698a1fc7c585791b303dfa15625bf2c6c0ecf070a3ed13af62de5cf01da",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q564265.html": {
+   "url": "https://www.wikidata.org/wiki/Q564265",
+   "fetched": "2026-12-08T00:07:54Z",
+   "bytes": 537175,
+   "sha256": "d3f243ec350251749a66bdaa302418dac3081060cb9d6fbcdbe898372773b8e0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as in the words; Latin name in small capitals (type style) with accents on the second A of CHARADRIUS and the A of PLUVIALIS; comma before Linnæus, which has the ligature.",
+   "words": "THE GOLDEN PLOVER. Charádrius pluviális, Linnæus."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Golden Plover breeds in the British Islands, but it is most plentifully and generally distributed on its migrations and during the colder months of the year."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Færoes with the ligature, as in the words.",
+   "words": "In summer the Golden Plover has been found on Jan Mayen and in Greenland; while it is a regular visitor to Iceland, the Færoes and Northern Europe, and breeding as far south as the moors of Brabant, Luxembourg, Germany, and sparingly in Switzerland."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Over the rest of the Continent it occurs on migration, passing the cold season in the basin of the Mediterranean, and wandering to Madeira as well as down the coast of Africa to Cape Colony."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small speck stands high after 'and' before 'inhabits' (a blemish, not a mark of punctuation). 'C. dominicus' in italics (type style).",
+   "words": "It visits Novaya Zemlya, and inhabits the tundras of Siberia as far east as the Yenesei, but there the smaller C. dominicus (the subject of the next article) predominates, and becomes its representative in Eastern Siberia."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In winter our Golden Plover has been found in Turkestan, Baluchistan and Sind."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Colon after 'brownish-black'; raised point in 1·4.",
+   "words": "The slight and scantily-lined depression which serves for a nest is usually in short grass or heather, though often where the ground is quite bare; the eggs, 4 in number, are large in proportion to the size of the bird, and are of a yellowish stone-colour handsomely blotched and spotted with rich brownish-black: measurements 2 by 1·4 in."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Incubation, in which the male takes an important part, commences towards the end of April even on the bleak moors of Northumberland, but is later in Northern Europe; the young run as soon as they are hatched, though unable to fly for a month or five weeks."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "larvæ with the ligature.",
+   "words": "The food consists of insects and their larvæ, worms, slugs, small molluscs, the fry of the common mussel, and a little vegetable matter."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'tlüi' in italics with two dots over the u; 'tirr-pēē-yŏu' in italics with a bar over the two e's (it looks like one long bar across both) and a small curved mark (breve) over the o. The marks are small but read as the words give them.",
+   "words": "The note is a clear whistling tlüi, often heard by night over large towns at the times of passage; the spring-call being described by Mr. Abel Chapman as tirr-pēē-yŏu."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'axillaries white' in italics (type style). The hyphen in 'oak-leaf' is faint but there.",
+   "words": "In spring the adult male has the forehead white; crown, nape and mantle blackish, profusely spotted with gamboge-yellow, the markings on the inner secondaries being of an oak-leaf pattern; tail barred with brown; above the eye a white line which continues down each side to the neck and even to the flanks; under parts black; axillaries white; bill, legs and feet black; no hind-toe."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in 7·5.",
+   "words": "Length 11 in.; wing 7·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 11 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 7·5.",
+   "words": "wing 7·5 in."
+  }
+ }
+}

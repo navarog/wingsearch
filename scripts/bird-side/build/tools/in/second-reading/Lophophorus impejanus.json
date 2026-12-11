@@ -1,0 +1,42 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The print has IMPEYANUS with a Y, as the words have.",
+   "words": "LOPHOPHORUS IMPEYANUS. Monaul."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The first word is set as a capital T followed by small capitals (THE), the opening of the article; taken as type style.",
+   "words": "The native habitat of this fine bird is the hilly regions of Upper India generally; but chiefly in those portions of the Himalayas which range between seven and ten thousand feet above the level of the sea."
+  },
+  "voice7-1": {
+   "same": true,
+   "note": "Read line by line. 'unsuccessful' is divided at a line end (unsuc-cessful); 'Governor-General' with hyphen, 'native- and English-bred' with the hanging hyphen, 'Regent’s Park' with a curly apostrophe, colons after 'Europe' and 'sportsman'.",
+   "words": "It is somewhat singular that this gorgeously plumaged gallinaceous bird should not, like the Common Pheasant, have long since been naturalized in Europe: Lady Impey endeavoured to introduce living examples into this country in the latter part of the last century, but unfortunately the attempt was unsuccessful; had it been otherwise, it is highly probable that by this time it might have become an ornament of our woods and an object of pursuit to the sportsman: what Lady Impey failed to do, has, however, been accomplished by others; Lord Hardinge, late Governor-General of India, brought many living examples of both sexes to England, some of which are in the possession of His Royal Highness Prince Albert, and a pair grace the fine collection of birds at the Zoological Gardens in the Regent’s Park; and at this time, June 1850, both native- and English-bred individuals may be seen in the aviary of the Earl of Derby at Knowsley; a circumstance which tends to prove that were its introduction attempted on a large scale, it would be successful."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "I am indebted to the Earl of Derby for the following interesting account of the success which has attended the rearing of one or two broods of Monauls in his Lordship’s menagerie, and at the moment of going to press with this paper, I hear that a batch of young from seven eggs is daily expected."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "A broken egg, kindly transmitted to me by his Lordship’s direction, is of a pale buff with small spots of reddish brown or chestnut, about two inches and three-quarters in length by about one inch and seven-eighths in breadth, and, as his Lordship observes, is very similar in appearance to the egg of the Capercailzie."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "'back- and wing-coverts' with the hanging hyphen, as in the words.",
+   "words": "The male has the crest, head and throat metallic bronzy green; middle of the neck purple, glossed with a coppery hue becoming paler or yellowish on the lower part, and all exceedingly brilliant and iridescent; back- and wing-coverts rich purple, each feather tipped with bronzy green; across the lower part of the back a broad band of pure white; primaries black; under surface and thighs dull black glossed with green; tail cinnamon-brown; irides brown; bill dark horn-colour; orbits blue; legs and feet greenish ash."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "A small mark stands above the line after 'feather' and looks a little like an apostrophe; it is a speck on the paper.",
+   "words": "The female buffy brown, each feather striped and spotted with deep brown; chin white; quills black; secondaries alternately barred with black and red; bill, orbits, irides and feet as in the male."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The Plate represents the two sexes about two-thirds of the natural size, from a spirited sketch in oil, taken by Mr. Wolf from the living birds in the Gardens of the Zoological Society."
+  }
+ }
+}

@@ -1,0 +1,858 @@
+{
+ "bird": "Pycnonotus cafer",
+ "slug": "red-vented-bulbul",
+ "name": "Red-Vented Bulbul",
+ "sources": {
+  "wikipedia": "Red-vented_bulbul",
+  "wikidata": "Q509455"
+ },
+ "why": [
+  "The lead is what the article opens with and spends most on: a bird of South Asia that people carried to many other lands, where it is counted among the worst invaders. The dated stories (Fiji, New Zealand) stand there; what it does in those lands stands under Conservation.",
+  "The 1880 book knew the bird at home in Ceylon, under an older name: its measures in inches, its nest, eggs, food, voice and evening roost are told as the book’s. The map is filled from the book alone and shows India; Sri Lanka, Burma, the rest of South Asia and the lands people took the bird to are named under the map and left plain. No picture: the packet names no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Carried round the world",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its home is South Asia, but people have taken this bulbul to a good many places round the world. It has settled in Fiji, Tonga and Argentina, and in parts of Samoa, the Cook Islands and the USA.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "One list names the 100 worst invaders among the world’s species. This bulbul is on it.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Labourers from India brought it to Fiji in 1903, and it spread widely there.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "New Zealand wiped its bulbuls out in a campaign of 1955, yet birds are still reported there now and then.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "Auckland had a wild population in the 1950s, and another found in 2006; both were wiped out. When more birds turned up in 2013, the authorities promised $1000 to anyone whose information got one caught.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5",
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20",
+        "unit": "cm",
+        "as": "about 20 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A short crest makes its head look square-ish. Dark brown feathers in a scaly pattern cover the body; the head is darker still, or black.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The rump (the lower back) is white and the vent (the patch under the tail) is red; the long black tail has a white tip.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bookm",
+      "say": "An 1880 book on Ceylon’s birds calls it the Madras Bulbul, and gives its length as 7·6 to 8·0 inches.",
+      "on": [
+       "H:s",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on farmland and plains, in open forest and in dry scrub.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The 1880 book finds it in gardens and cinnamon plantations, by roads, in low jungle, on open scrubby land and at the edges of forest.",
+      "on": [
+       "habitat6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits” and a beetle for “insects”; both are Wikipedia’s words. “Seeds” is an 1880 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Flower petals and nectar are on its menu too, and now and then a house gecko.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1880 book: insects, and fruit and seeds of all kinds; the berry of the Lantana plant is a favourite.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "By eating those berries, the book says, it helps that garden pest to spread.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three eggs in a typical clutch",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1880 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "three or four in number",
+         "to": "three or four in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days until hatching",
+       "stat": {
+        "id": "hatch",
+        "fig": "14",
+        "unit": "days",
+        "as": "about 14 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s6"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Nest height, in bushes",
+       "stat": {
+        "id": "height",
+        "fig": "2–3",
+        "unit": "m",
+        "as": "around 2–3 m",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small, flat cup. The birds make it of spider web and small dry twigs, and sometimes work in metal wire.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book: a loosely made cup of fine twigs and grass, in the fork of a branch of a low bush, a few feet from the ground.",
+      "on": [
+       "size7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: a pale pink with dark red spots, which crowd closest at the wide end.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1880 book measured eggs: 0·84 to 0·87 inch long, 0·64 to 0·66 broad.",
+      "on": [
+       "nest6",
+       "size8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Breeding runs from June to September. The birds can have more than one clutch in a year.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1880 book calls it fearless and very sprightly, most active and animated: it sits on top of a bush, crest raised to full height, chirping to its companions.",
+      "on": [
+       "habitat7"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "In the evening, says the book, little parties gather and, after much excitement and chattering, choose a thick bush to roost in.",
+      "on": [
+       "habitat8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its usual call has been written down as “ginger beer”. It also makes several sharp calls of one note each, sounding like “pick”.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The 1880 book finds little music in its notes, but hears its quick, chirruping warble constantly.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "When it calls in alarm, many other kinds of birds usually respond and take heed.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Both parents bring food. In the first few days they swallow the chicks’ droppings, which come in little sacs; later they carry the sacs away and drop them elsewhere.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s7",
+       "wp:Behaviour_and_ecology/p3/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat4",
+       "from": "in the south of India",
+       "to": "in the south of India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat4",
+       "from": "to the Nerbudda river",
+       "to": "to the Nerbudda river"
+      },
+      "why": "a limit (“to”), and a river"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "as far as Sindh",
+       "to": "as far as Sindh"
+      },
+      "why": "a limit (“as far as”)"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "the deserts of Umarkot",
+       "to": "the deserts of Umarkot"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "size5",
+       "from": "throughout the whole of the island",
+       "to": "throughout the whole of the island"
+      },
+      "why": "the words hold no name of a land; only the book’s title says which island is meant"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole, though the book’s words, given as Jerdon’s, speak of its south. “The island” of the book is Ceylon, today’s Sri Lanka: the book is about Ceylon’s birds. Those words hold no land’s name, so Sri Lanka is not filled. The Nerbudda river and Sindh, limits in the book, are not drawn.",
+    "on": [
+     "habitat4",
+     "size5",
+     "range4"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1880 alone and shows India. Sri Lanka, the Ceylon of that book, stays plain, because the book’s words say only “the island”. Burma and the rest of South Asia, named in the first line below, stay plain too: no words of the book fill them. So do the lands where this page tells of the bird as brought in, wiped out or an invader: Fiji, Tonga, Argentina, parts of Samoa, of the Cook Islands and of the USA, Hawaii, New Zealand and New Caledonia. Sindh, a limit in the book, is not drawn.",
+    "of": [
+     "map1",
+     "nd4",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "lead1",
+     "lead3",
+     "lead4",
+     "con1b",
+     "con2",
+     "con2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "At home it lives across South Asia, and eastward as far as Burma. It stays there all year and breeds there.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The 1880 book found it abundant over the whole of Ceylon, in general up to about 3500 feet, and in Uva up to about 5900 feet.",
+      "on": [
+       "size5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "For India the book gives Jerdon’s words: one of the most common and widespread birds of the south. To the north-west, it adds, the bird reaches as far as Sindh.",
+      "on": [
+       "habitat4",
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is counted a pest, for its habit of spoiling fruit crops.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s9"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Hawaii two chemicals were used to keep it off cultivated orchids, but the birds learn to avoid them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In New Caledonia it is an invader. A 2018 study found native species giving way to it, while other species brought in from outside did not.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "On Oahu, in Hawaii, this bulbul and the red-whiskered bulbul prey on the orange form of a butterfly; so over 20 years its white form has grown in number.",
+      "on": [
+       "wp:Behaviour_and_ecology/p8/s1",
+       "wp:Behaviour_and_ecology/p8/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In scrub of southern India, what mainly kills fledglings, young birds just out of the nest, is predators, heavy rain and fire.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One pair nested inside a bus that was in regular use. Another nest was found afloat, on a mat of the leaves of water hyacinth.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Apart from humans, this bulbul was one of the first animals found to be unable to make vitamin C for itself.",
+      "on": [
+       "wp:Behaviour_and_ecology/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Later it turned out that a great many other birds cannot make it either.",
+      "on": [
+       "wp:Behaviour_and_ecology/p6/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In India of the 1800s people often kept these birds in cages as pets, or to fight. A bird was held on a finger by a thread, and fighters would seize each other’s red feathers.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In Assam, a state of India, male birds were made to fight as a show at the Bihu festival, in the time of Ahom rule. A ban came in January 2016.",
+      "on": [
+       "wp:In_culture/p4/s1",
+       "wp:In_culture/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam0",
+      "say": "Its English name says “red-vented”, and its vent is indeed red. A phrase of Eha’s, which Hugh Whistler called immortal, speaks of the red patch on the seat of the bird’s trousers.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:In_culture/p2/s1",
+       "wp:In_culture/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Cafer”, in its scientific name, is a newer Latin word for South Africa. Yet this bulbul does not live in Africa.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s9",
+       "wp:Taxonomy_and_systematics/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In 1760 a French zoologist, Brisson, described it from a specimen he wrongly believed came from South Africa’s Cape of Good Hope.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1880 book’s scientific name for it is Pycnonotus hæmorrhous. Today haemorrhous names the Sri Lankan race of the bird.",
+      "on": [
+       "H:s",
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Tonga got the bird in 1943, and by 1957 it was common on Samoa.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "two more dates of the same story; the lead keeps Fiji and New Zealand"
+  },
+  {
+   "say": "It was brought to Melbourne around 1917 and not seen there after 1942; on the Canary Islands it was first seen to breed in 2018.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s8"
+   ],
+   "why": "two more lands for the line under the map to name, and less of a story than Fiji or New Zealand"
+  },
+  {
+   "say": "Male and female look much alike; a young bird is duller than an adult.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long; Size and look keeps the crest, the colours and the book’s measures"
+  },
+  {
+   "say": "A study of 54 places in India concluded that plant cover decides more than anything else where the bird is found.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long, and the finding is hard to picture for a child of ten"
+  },
+  {
+   "say": "The 1880 book: most numerous in open and cultivated districts.",
+   "on": [
+    "range2"
+   ],
+   "why": "the book’s line on gardens and scrub says as much"
+  },
+  {
+   "say": "It has been seen eating the leaves of a plant, Medicago sativa.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "one sighting, and a plant name a child does not know"
+  },
+  {
+   "say": "It matters as a spreader of seeds; the plant Carissa spinarum is the example given.",
+   "on": [
+    "wp:Behaviour_and_ecology/p5/s1"
+   ],
+   "why": "the line on Lantana already tells of seeds it spreads"
+  },
+  {
+   "say": "The 1880 book has it breed in the west and south of Ceylon between January and May as a rule, and on the eastern side at the end of the year, in the north-east rains.",
+   "on": [
+    "range5"
+   ],
+   "why": "Nesting is full; the difference from the article’s months is told in the doubts"
+  },
+  {
+   "say": "Breeding was once seen in February too, in Tamil Nadu.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ],
+   "why": "one case; Nesting is full"
+  },
+  {
+   "say": "Now and then the birds build inside a house, or use a hole in a bank of mud; nests in tree holes and in safe hollows of people’s buildings are noted too.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ],
+   "why": "the bus and the floating nest are the more surprising places"
+  },
+  {
+   "say": "A cuckoo, the pied crested one, is named as this bulbul’s brood parasite.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s9"
+   ],
+   "why": "“brood parasite” needs explaining, and the sentence does not say what the cuckoo does"
+  },
+  {
+   "say": "It calls all year; calls for greeting, begging, flight and roosting and alarm calls of two kinds have been told apart.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s2"
+   ],
+   "why": "the page ran long; the voice has two lines and the book’s"
+  },
+  {
+   "say": "Hugh Whistler wrote that people in India often tame the bird and take it round the bazaars on a string, tied to a finger or to a small perch.",
+   "on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p3/s1"
+   ],
+   "why": "the fun fact on cage birds says nearly the same from two other sentences"
+  },
+  {
+   "say": "Linnaeus named it Turdus cafer in 1766; today it stands in the genus Pycnonotus, which dates from 1826.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s10"
+   ],
+   "why": "names and years of naming; the mistake in the name is the part a child would repeat"
+  },
+  {
+   "say": "The place its first specimen is said to come from was later moved to Sri Lanka, and in 1952 to Pondicherry in India.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s8"
+   ],
+   "why": "a matter for specialists"
+  },
+  {
+   "say": "Races of the Himalayas have the bigger crest and more streaks below; the article tells the other races apart by hood, mantle and belly.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s12"
+   ],
+   "why": "a list of races and feather tracts; not for a child of ten"
+  },
+  {
+   "say": "It breeds with two other bulbuls where they meet, and two races once named from Burma are now taken for such crosses.",
+   "on": [
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14",
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "hybrids need more explaining than the page has room for"
+  },
+  {
+   "say": "Birds that are all dark or partly white have been noted.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "“melanistic” and “leucistic” are the article’s words; the page cannot explain them from its sources"
+  },
+  {
+   "say": "It hosts blood parasites, like most birds, and some bird lice have been described from it.",
+   "on": [
+    "wp:Behaviour_and_ecology/p7/s1",
+    "wp:Behaviour_and_ecology/p7/s5"
+   ],
+   "why": "not worth a child’s while"
+  },
+  {
+   "say": "Blanford had lately added the bird to the birds of Sindh, the 1880 book says, finding it in the deserts of Umarkot.",
+   "on": [
+    "range4"
+   ],
+   "why": "the line under the map says that Sindh is a limit and is not drawn; the detail is the book’s report of another man’s"
+  },
+  {
+   "say": "Where it belongs by nature, it is seldom found in old, full-grown forest.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "cut for length; Habitat keeps the article’s list of country and the book’s"
+  },
+  {
+   "say": "Eight races, or subspecies, are recognised.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "cut for length; a bare number of races says little to a child"
+  },
+  {
+   "say": "It can spread seeds of plants that are invaders themselves, Lantana camara for one.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s11"
+   ],
+   "why": "the 1880 book’s line on the Lantana berry says the same, and is the older witness"
+  },
+  {
+   "say": "The 1880 book gives more measures: wing 3·75, tail 3·2, and the usual shape of the egg, a pointed oval.",
+   "on": [
+    "size1",
+    "nest6"
+   ],
+   "why": "cut for length; the length and the egg’s measures stand"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight. Wikipedia’s article gives no figure for one; the words “body weight” stand there only in the title of a paper listed under “Further reading”.",
+   "looked": "Wikipedia, “Red-vented bulbul”, the revision of 18 November 2026: no sentence, table or caption gives a weight; the list “Further reading” names a paper of 1982 with “body weight” in its title, and the article gives no figure from it. Wikidata, item Q509455, as it stood on 14 November 2026: no mass. Legge, 1880, pp. 482–484: none among the passages held.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The old name: the 1880 book (Legge, on the birds of Ceylon) treats the bird as Pycnonotus hæmorrhous, the Madras Bulbul. The article has haemorrhous as the Sri Lankan race of today’s species. The page says so once under Size and look, where the book is first quoted, and again under Its names.",
+  "The length: Wikipedia’s about 20 cm stands on the face; the book’s 7·6 to 8·0 inches (19.3 to 20.3 cm) agrees and is told in a line in the book’s own units, since the passage is a quotation and no figure.",
+  "The wingspan: the article gives none. Wikidata’s 0.26 metre has a reference of its own (a paper on a wind farm in the Western Ghats) and is shown as Wikidata’s; the game card prints 28 cm, which is not shown.",
+  "The clutch: Wikipedia has a typical clutch of two or three, the 1880 book three or four. Both are on the face. Wikidata’s “litter size” is 2.4, a number with a fraction, and is not shown.",
+  "Days on the eggs: Wikipedia’s about 14 days is shown. Wikidata’s 12 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown.",
+  "The height of the nest: the article has nests in bushes at around 2–3 m; the 1880 book has them in low bushes a few feet from the ground. Both are on the face, each as its source’s.",
+  "The breeding months: the article gives June to September (and one February case, from Tamil Nadu); the 1880 book, for Ceylon, January to May in the west and south and the end of the year in the east. The article’s months stand in Nesting; the book’s are among the candidates.",
+  "New Zealand: the opening dates the successful campaign to 1955; the body puts birds in Auckland during the 1950s, exterminated since, and names 2006 and 2013. The page gives each as its sentence has it and does not join them.",
+  "The USA: the opening names the USA only by parts of it; the body names Hawaii and Oahu. The line under the map says “parts … of the USA” and names Hawaii by itself.",
+  "The nest on the card is a bowl; the article says small flat cups and the book a cup-shaped structure. The card’s word is named as the card’s.",
+  "Wikidata’s four statements “endemic to” name four reserves in India, each with a web address as its reference. A bird cannot be endemic to four places at once, and the article has it across South Asia: none is shown.",
+  "The map, the book’s part: India is filled whole for “in the south of India”, words the book gives as Jerdon’s; the set has a region called South (India), but the book takes the bird on to the Nerbudda and north-west to Sindh, and the ruled row “Western U. S.” fills the land for a compass part. Sri Lanka was first filled for the book’s “the whole of the island”; a second reader doubted it (round 601), since the words hold no name of a land and only the book’s title says that the island is Ceylon. That fill was taken out, the words stand among the places not drawn, and the line under the legend says so. The Nerbudda river, Sindh and Umarkot are not drawn for the book.",
+  "The map, the article’s part: no place rests on a sentence. “South Asia” in the opening’s sentence was tried as a fill of the set’s region Southern Asia (“Lives”, clause “named”): the generator built it and a second reader passed it (round 605), but the checker was red, because the region’s paths lie over the book’s India (“in the page’s own style the path a-su-INX is not filled as “None””, and the same for a-IN-LD). The set’s region is also not the article’s South Asia: by the frame the map picked for it (41° E to 101° E) it reaches west beyond Pakistan. The fill was taken out. A question for the builder: whether a region named as a whole follows the ruled rows (its lands, one by one) or the set’s region, and how such a fill can stand beside a book’s fill inside it.",
+  "The map, Burma: not filled. It was first filled for the opening’s sentence, as an end of the range that joins India (clause “end”); a second reader doubted that an end is a place where the bird lives (round 601). It was then filled for the sentence on hybrids in the east of Myanmar (clause “part”), and Sri Lanka for the sentence that names its race (clause “named”); a second reader doubted both, as lands named in passing (round 602). All were taken out; the line under the map says that Burma stays plain.",
+  "The map, the lands people took the bird to (Fiji, Tonga, Argentina, parts of Samoa, of the Cook Islands and of the USA, Hawaii, New Zealand, New Caledonia): not filled, by the builder’s note that an introduced, cut-off population outside the old range is not filled; each is named in the line under the map, with “parts of” where the article says so.",
+  "“Vent” and “rump” are the article’s words, and “vent” stands in the bird’s name. No sentence says where on the bird they are, nor that the bird is named for its vent (a second reader doubted a line that said so). The page glosses both words in brackets (the patch under the tail; the lower back): the glosses are the page’s own, what the words mean, and a second reader passed them. Under Its names the page sets the name beside the red vent and gives Eha’s phrase about the seat of the trousers, which stands in Whistler’s words in the article.",
+  "The labourers who brought the bird to Fiji in 1903 are “indentured” in the article; the page leaves the word out, having no source for a gloss.",
+  "The name “cafer”: the article gives it as a Neo-Latin word that means South Africa, says that the bird is not found in Africa, and that Brisson wrongly believed his specimen came from the Cape. It does not say outright that the name comes from that mistake (a second reader doubted a line that did); the page sets the three facts side by side.",
+  "Conservation: the status is Wikidata’s (Least Concern, the Red List’s edition 2021.3). No sentence of the article names a Red List status; the box beside the article gives the same status, Least Concern, and the page cites sentences alone. The part tells what the article says of the bird as a pest and an invader, and the one sentence on what kills young birds.",
+  "The fights of cage birds (India in the 1800s, Assam until 2016) are told as history, in the article’s terms.",
+  "The weight: the article gives none. The generator finds the word in the title of a paper under “Further reading” and refuses a plain “not found”, so the note in the sources reads “Not shown” and says exactly where the words stand and that no figure is given.",
+  "Length: 59 statements and about 1,240 words on the face, above the guide’s aim; the cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

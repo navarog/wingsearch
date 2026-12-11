@@ -1,0 +1,929 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Platalea ajaja",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This wading bird is pink, and it gets the colour from what it eats. The pink is canthaxanthin, a pigment of the kind called carotenoids.",
+   "key_sha256": "071cd6199eeb074c2c0c8d589e2267a58f5a5ed893bf1ecd8b751d0209d7cfc5",
+   "note": "Grounds: \"social wading bird\" and \"pink color is […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American flamingo gets its pink the same way.",
+   "key_sha256": "700ab0ddf2df8523b63685d892f1202e5e3428a8fd6a376c22cd2bf9f4c1137c",
+   "note": "Grounds: \"Like the American […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pink can be anything from pale to bright magenta. That depends on the bird’s age, on the place, and on whether it is breeding.",
+   "key_sha256": "4de13d389ed62e7249dd71fcafb110d16cba9e94dfba898a5d64c47208cb67d7",
+   "note": "Grounds: \"range from pale […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is shaped like a spoon, and with it the bird sifts through mud with ease.",
+   "key_sha256": "627cb0a8a3a3d600a9989ad6f3f9b2461c753a4ba4b4214720069e8cdfab2853",
+   "note": "Grounds: \"the spoon-shaped […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of 1888–89 the pink is “pale rose-pink”, and the tail-coverts and the lesser wing-coverts are “intense carmine”.",
+   "key_sha256": "49199df7fa23b73ee85a40aeeebd23c22035c1608b3c8acfc5762611f2bf3790",
+   "note": "Sclater and Hudson's Argentine Ornithology (1888–89) has \"rest of plumage pale rose-pink\" and \"lesser wing-coverts and upper and lower tail-coverts intense carmine\". The book and the year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 71–86 cm",
+   "key_sha256": "1bc70b31ec530eb32979fed5b2a193e678dfa68e0287d77110d3c8a4de2c4f28",
+   "note": "Grounds: \"71–86 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 120–133 cm",
+   "key_sha256": "f965c9e781b6ea54444aab88244e473a304568eace7a177f8c8bb39e0f7bfb18",
+   "note": "Grounds: \"a 120–133 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.2–1.8 kg",
+   "key_sha256": "89ef9e74d6bb453585e1ace745bac8713f25718b1ea16c0d32fff2e8d9823711",
+   "note": "Grounds: \"a body mass […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "culmen",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill (the culmen): 14.5–18 cm",
+   "key_sha256": "1ba5d1a67a18c064e8133e0a9da4f2a5f02fce60ca3977829a7b3b488a5a7a77",
+   "note": "Grounds: \"the culmen measures […])\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A grown bird has a bare, greenish head. Its neck, back and breast are white, the rest is deep pink, and the bill is grey. Male and female do not differ in any significant way.",
+   "key_sha256": "f7ed10f221bd953d1c9deb6ee2150674d69bad5785c53cb3ceaf8ac943a0dcdb",
+   "note": "The source has \"bare greenish head […])\", but the line states the greenish head without the breeding exception, so it can be read as always true. The rest is carried: white neck, back […], otherwise deep pink, \"The bill is grey\", and \"no significant sexual dimorphism\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds, the head turns golden buff and the middle of the breast carries a pink tuft of feathers.",
+   "key_sha256": "85e93a039951e751567abb82cc3fdc024d2726cd7fd92e5df65c6596f2d0d75c",
+   "note": "The grounds say the head is \"golden buff\" when […] the breast has \"a tuft of […]\". The line says only this.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "lookb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives it a yellowish grey bill, pale pink feet and an orange-buff tail, and these measures:",
+   "key_sha256": "a623e31ae8ef8db2f31a39a77eff457a64b24bf97e0ceadecc7938e82601cfcf",
+   "note": "The book (Sclater and Hudson, Argentine Ornithology, 1888–89) gives \"bill yellowish grey\", \"feet pale pink\" and \"tail orange-buff\", followed by its measures. The year and kind of source match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for its food in shallow water, which may be fresh or lie by the coast.",
+   "key_sha256": "1f621a61c7d7f5f80d785bfd4402cd483e087d09b3eca7d3d563100bb80cd028",
+   "note": "The ground says it \"feeds in shallow […]\", which is what the line restates.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Florida Bay the count of nests goes up and down with how much fresh water there is and how deep the sea water stands, while wetland is turning into open sea.",
+   "key_sha256": "5f0d2f81c3db5ce42856edd16a1456a5b96bf41ebcdcb7951e619a267cbffd03",
+   "note": "The ground says \"The number of […]\". The line keeps this, including the place, Florida Bay.",
+   "rests_on": [
+    "wp:Distribution/p4/s1",
+    "wp:Distribution/p4/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats crustaceans, mollusks, frogs and newts, insects of the water and bits of plants. It also takes very small fish, minnows for example, which larger wading birds pass over.",
+   "key_sha256": "bd074b443f51df559256d5de1e299d92aaa6e5f671354f7884221a03c0917ec7",
+   "note": "The ground lists crustaceans, plant material, aquatic […]\". The line has all of these and adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Researchers in Brazil found seeds, mollusks, crustaceans, insects and fish in its diet there, all of it gathered in fresh water.",
+   "key_sha256": "981be22d2de0582ced0d3d6b3bd400a762808fdc72148fa4a39280ae28e1ee0c",
+   "note": "The ground says that in Brazil the diets were fish, insects, crustaceans […]\". The line matches.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To feed, it walks steadily through shallow water and sweeps its bill to the left and to the right. It often does so in a group.",
+   "key_sha256": "bc970f8adff2ef276c0620d92f1d9febb32c772b123c601aa40aeb81c5d5e382",
+   "note": "The ground says \"swinging its bill […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of small flocks that feed near together, wading up to their knees and “sweeping their long flat beaks from side to side”.",
+   "key_sha256": "0cca42efda3fdb47a91a6868b91a38847c341447ef646389788a1f9b6ad8e4a7",
+   "note": "The book says it is \"usually seen in small flocks\" that \"all feed near together, wading up to their knees and sweeping their long flat beaks from side to side\". The quote is exact, and the line does not claim the flocks are always small.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "3673d433184a64e5536ba0187db73e30a04b7b813098aaa2add7386d0bba6ce8",
+   "note": "The ground says \"laying two to […] matches 2–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds its nest in a shrub or a tree, often a mangrove.",
+   "key_sha256": "18b735a6758e040bfff97721a52018192bcf745d0c4acd95a354674d4a629be6",
+   "note": "The ground says it \"nests in shrubs […]\", and the line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs have brown markings on a whitish ground.",
+   "key_sha256": "a187b97a64b6586579c554e42cffb76fe243cba5a3a340c3e56e288d7ad66a8b",
+   "note": "The grounds say the eggs are \"whitish with […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "nestb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1888–89 was told that the bird breeds in the marshes of the pampas, but was never able to find a nest.",
+   "key_sha256": "0138a5dfb215ad066f86b2e29d83cecb5f0b4c773a2b8abc022fb2f98406aa5b",
+   "note": "The book of 1888–89 has \"I have been told that it breeds in the marshes there, but I have never been able to find a nest\", where \"there\" is the pampas. The line matches it, and the year and kind of source are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has a white head with feathers on it, and its pink is paler.",
+   "key_sha256": "c3b7ec93587b14ad033cd24a32ade34a1e5a0964b670ccb9de0ab2d5981a9a05",
+   "note": "The grounds say \"Immature birds have […]\"; the line keeps all of this.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "pred1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Raccoons, bald eagles, turkey vultures and invasive fire ants sometimes kill the young in the nest.",
+   "key_sha256": "9afda7ec8559a3851f3e0eb9ae5c58b0d2df893ce26fa39ee6e112f1898db6bb",
+   "note": "\"Nestlings are sometimes […]\": the line names the same four killers and keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a social bird. Apart from the way it looks for food, little is known of how it behaves.",
+   "key_sha256": "5e03b13700ace9d82e698033634fcb93e2ef9449e201da9775f2de19299507d2",
+   "note": "The grounds call it \"a social wading bird\" and say \"Little is known […]\"; the line says both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight a spoonbill holds its neck stretched out, which herons do not. It flaps in groups of stiff, shallow beats, with glides in between.",
+   "key_sha256": "ce48ad62e376a959b3c4aea421dca506837752e9338ae5acfc3e737970e7ffbe",
+   "note": "\"Unlike herons, spoonbills […]\" and \"alternate groups of […]\": the line says both and adds nothing.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both continents are filled whole for the book’s line “North and South America”; its account says that the bird “is found in both Americas”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "ed7149f1c6267c0848b6e66ca0b0b44f954f69d6120b54a571f433eec8c21761",
+   "note": "The book's line \"North and South America\" and its account \"is found in both Americas\" carry Lives for both continents; under the rule, filling each whole when the book may mean only part is no fault. The places named but not drawn (Straits of Magellan, Patagonia/Rio Negro, the pampas) are listed as the line says.",
+   "rests_on": [
+    "range3",
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it lives in South America, for the most part on the eastern side of the Andes. It is also found in regions by the coast: in Mexico, in Central America, in the Caribbean and along the United States’ Gulf Coast.",
+   "key_sha256": "67f5cec802e8f6f2e73978ceb41d29f3e6b4dd31ff4ee716c841bc497bdd5420",
+   "note": "\"Generally\" is kept as \"As a rule\" and \"mostly east of […]\" as \"for the most part on the eastern side\". The coastal regions named are the same: Caribbean, Central America […] US Gulf Coast.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Atlantic side it is found from the middle of Florida’s coast northward, at least as far as Myrtle Beach in South Carolina.",
+   "key_sha256": "1a66ed16a1cfc632a4f3dff851e72307123ce34c9cfa2c404d78a2e2ab4febf6",
+   "note": "The grounds say \"from central Florida's […]\"; the line keeps \"at least\" and leaves out the refuge's name, which is allowed.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida, Texas and the south-west of Louisiana are the parts of the United States where it is locally common.",
+   "key_sha256": "ca93878f6cc9d8389e4484b0e7af2061e42facadc53b0edb7ca1fc252eb03748",
+   "note": "The grounds say \"In the United […]\"; the line keeps \"locally common\" and names the same three areas.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a resident that breeds in North America as well as South America.",
+   "key_sha256": "9fdd6d149ddc9ad37efe1260ab2584001050fa27d3e1cf34ff8e831058f2a50c",
+   "note": "The ground says \"It is a […].\" The line says the same thing in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it is found in both Americas and ranges south to the Straits of Magellan.",
+   "key_sha256": "df9f85572a84c9896b2288fce7c08d7a420497485c21d2b9a1a144d49d7dbff9",
+   "note": "Sclater and Hudson's Argentine Ornithology, vol. 2, 1888–89, says \"found in both Americas and ranges south to the Straits of Magellan\". The kind of source and the year are right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "rngb2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer thinks it rare in Patagonia, having met with none on the Rio Negro, but calls it abundant on the pampas.",
+   "key_sha256": "5dcbb15973603f750db72877fe52dbb5f27ceb532949223b45c0bf84a41b160f",
+   "note": "The book says \"in Patagonia it is, I think, rare, for on the Rio Negro I did not meet with it\" and \"On the pampas it is abundant\". The hedge \"I think\" is kept as \"thinks\".",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People hunted it for its plumes in the 1700s and the 1800s, and that almost wiped the species out.",
+   "key_sha256": "7d03d06a5f165f4be6a31ba40655e61fcbf74e2130ecc4dbd65d3c2f13e4e2b4",
+   "note": "The ground says \"Plume hunting in […].\" The 1700s and 1800s are the same centuries, and \"almost\" is kept.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1",
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After decades of work to protect it, and with the climate changing, its range has grown a great deal in the twenty-first century.",
+   "key_sha256": "a93ac3e994859c46f205d31826d59b6f5798c2678cc49c85208072db47c6850a",
+   "note": "The ground says \"following decades of […]\". \"A great deal\" renders \"considerably\".",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "old1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A banded bird found in 2022 was 18 years old: the oldest wild spoonbill known.",
+   "key_sha256": "6bbbb9808fbcc7a4b1019bb5e38093146c750967f4e959111a7fe50c2d5ce47d",
+   "note": "The ground says \"In 2022, an […].\" The hedge \"known\" is kept.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egrets often trail a spoonbill that is looking for food. The spoonbill stirs up the bottom, and prey becomes easier for the egret to get.",
+   "key_sha256": "ffdf4d2a408bc6e28e76b9d3fc199de7659656bb99b69fe53845cf211d149a4c",
+   "note": "The ground says spoonbills \"are often […]\" and the \"disturbance of the […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of a spoonbill kept as a pet on an “estancia” for seven years. It was very docile and spent the day roaming the grounds with the poultry.",
+   "key_sha256": "7dd2c38ccbd1c488760a63fa5b83e68b7517c88570ed5e79109230d0cbbe5e16",
+   "note": "The book says \"kept one of these birds as a pet on his estancia for seven years. It was very docile, and would spend the day roaming about the grounds, associating with the poultry\". The line matches it.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At meal-time, the book says, it always came to the dining-room, stood at one end of the table and caught in its beak any morsel thrown to it.",
+   "key_sha256": "79ae33ce2b9857fd4cabc423fcc9de3776edefd7a936e2800b7bf8e32e2043de",
+   "note": "The book says \"invariably presented itself in the dining-room at meal-time... take its station at one end of the table, and dexterously catch in its beak any morsel thrown to it\". \"Always\" renders \"invariably\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In July 2023 a spoonbill was sighted in Wisconsin. Until then the state’s last known record was a dead bird of 1845, 178 years before.",
+   "key_sha256": "3d567e57eeff7837addbf5c4fe18770c321a3ed3e61c5b1279e3f1fd0fccdb62",
+   "note": "The ground says the last known record was \"a deceased specimen […]\" and that the bird \"reappeared 178 years […] one \"was sighted... on 27 July 2023\". The line leaves out the place details, which is no fault.",
+   "rests_on": [
+    "wp:Distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758. He gave it the scientific name it still has, Platalea ajaja.",
+   "key_sha256": "5945727e14cc83d2a8a4c08065959e2b13f0030ac6bcb954097156682c3ffa3a",
+   "note": "The ground says the bird was formally described […]. 'The name it still has' is a plain rendering of 'current'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin, Platalea means “broad”: the name points to the bill’s striking shape. Ajaja goes back to what the Tupi language called the bird, as Georg Marcgrave, a German naturalist, reported it.",
+   "key_sha256": "9770c3704364936633b382d0b36040e58acaf4c25de2d8cf627c8abfb14327a0",
+   "note": "The grounds say Platalea is Latin for \"broad\", referring to […]. They say ajaja is from the Tupi name as reported by Marcgrave, whom the second ground calls the German naturalist […].",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is sometimes given a genus of its own, Ajaia.",
+   "key_sha256": "619273229930122855aeed1ee3fe2a76aee06da359e1a0c03308dcdf2e004c9c",
+   "note": "The ground says 'sometimes placed in […]', and the line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Ajaja rosea”, and in English “Roseate Spoonbill”.",
+   "key_sha256": "f5b19771147e0a08c66be22c085bf2c81de7d90c4fc521cc652a9e85a837d577",
+   "note": "The ground's heading is 'AJAJA ROSEA, Reichenb. (ROSEATE SPOONBILL.)' in Sclater and Hudson's Argentine Ornithology, vol. 2, 1888–89. The kind of source and the years match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nearest relative is the yellow-billed spoonbill, and the other way round: so found a 2010 study of the spoonbills’ DNA.",
+   "key_sha256": "4ba4ce6e141840cda828a557af0b1dcf81f93faf53624f020b13a7a8eb2cedb4",
+   "note": "The ground says a 2010 study […] found the roseate and […]'. 'DNA' is a plainer word for mitochondrial DNA.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans” and a beetle for “insects”. All four words are Wikipedia’s.",
+   "key_sha256": "ed31ef42c3615a1f417473f5946c8175dacde3ad2b74e8134545271447065d1a",
+   "note": "The pictures are named delapouite/shrimp under 'crustaceans' and delapouite/flying-beetle (read as a scarab beetle, a stand-in) under 'insects'. The words crustaceans, insects, frogs and seeds all stand in the quoted Wikipedia sentences.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “ranges south to the Straits of Magellan”, and the map does not draw it: a limit (“south to”), and the limit is a strait: the book says how far south the bird goes.",
+   "key_sha256": "769dc42cb86730ee80ba92cba90dbf943446155af12f2c63bc24b95006dea33c",
+   "note": "The book says 'ranges south to the Straits of Magellan', which is a southern limit, and the limit it names is a strait.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Patagonia it is, I think, rare, for on the Rio Negro I did not meet with it”, and the map does not draw it: the map marks no place named Patagonia by itself, and the Rio Negro is a river; the book thinks the bird rare there, which is not missing.",
+   "key_sha256": "22ccd41670741a575f7a9f73fee5cccf9eb5441ddae2bb65a44a6070442df39e",
+   "note": "The book says 'in Patagonia it is, I think, rare, for on the Rio Negro I did not meet with it'. Rarity is not absence, the Rio Negro is a river, and Patagonia is not an area the map marks by itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the pampas it is abundant”, and the map does not draw it: plains, which the map does not mark by themselves.",
+   "key_sha256": "e0f6f221b2f3be3d94a79ba15487322796276fb4cbc23f30268acb829543104a",
+   "note": "The book says 'On the pampas it is abundant'; the pampas are plains, which the map does not mark by themselves.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both continents are filled whole from a book of 1888–89, for its line “North and South America”. That paints more than the lines below tell: in South America they place the bird for the most part on the eastern side of the Andes, and elsewhere they speak of regions by the coast. Wisconsin, where a fun fact of this page tells of one sighting in 178 years, is not set apart from the fill. The book’s Straits of Magellan, Patagonia, Rio Negro and pampas are a strait, a region where it thinks the bird rare, a river and plains: the map marks no such place by itself.",
+   "key_sha256": "39ddf0f00068ff6b70fe7e23f8869aad30b501abb740dce69c6fd99b6ae589c2",
+   "note": "The map fills North and South America from the book's 'North and South America'. The Wikipedia lines do say 'mostly east of […] 'coastal regions'. The Wisconsin fact (dead bird of 1845, next sighting 178 years later in 2023) and the book's strait, region, river and plains are described as the grounds give them.",
+   "rests_on": [
+    "range3",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North and South America”. The legend’s word rests on: “is found in both Americas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0a6cc45940be41be50f18eee18b03616253743f6370fcc8143c4db4688b36d26",
+   "note": "The book says \"North and South America\" and \"is found in both Americas\", which names North America as a place the bird is found and supports \"Lives\". The book surely means only part of the area, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “North and South America”. The legend’s word rests on: “is found in both Americas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e1e0e2bd8eb7f2a40337d0861121454970983d462895012fdc452fce01d81fe3",
+   "note": "\"Is found in both Americas\" names South America as a place the bird is found, so \"Lives\" holds. \"Rare\" in Patagonia is not \"missing\", and the book means only part of the area, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7d8500c60b8678e7704fd339b90937e8797d3fbb924d05a1722e22ea1418d379",
+   "note": "\"Currently considered not threatened\" states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pink from its food",
+   "key_sha256": "a67ebd43d359501d95b72fef3075afe3140239cfa5180a1643da62bd533078ea",
+   "note": "\"The roseate spoonbill's […]\" carries \"Pink from its food\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Behavior/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "28f4e01603b4af2c7206c892d43398238a88402cacaac70fd8d4876f4aa14011",
+   "note": "\"is 71–86 […]\" is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2b453d0a74f459a24dd3a0ee265f45cd4bd6bc668d759f4ec19e2bd43b39ff9d",
+   "note": "\"a 120–133 […]\" is the span of the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "76ba793bd2e7e73fbc6713c22167be65aae9ff6ffb2c39f999e9d633dc656dee",
+   "note": "Under the title stand the measures (length, wingspan, mass, culmen) and the plumage description, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A usual flock, in a book of 1888–89",
+   "key_sha256": "7ff8096e3babb578a82558693750de8f3760898a163c8a2d2d4f7685375e13f2",
+   "note": "\"It is usually seen in small flocks of from half a dozen to twenty individuals\" supports \"A usual flock\", and the book's dates are 1888–89.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A grown bird has a bare head, greenish except when it breeds. Its neck, back and breast are white, the rest is deep pink, and the bill is grey. Male and female do not differ in any significant way.",
+   "key_sha256": "14a43e837ca1169eb5ff9226aa59e0320a99e897c03a2703ca7f3ac1a9f2fe57",
+   "note": "The line matches the grounds: \"Adults have a […] ... otherwise a deep pink\", \"The bill is grey.\" and \"no significant sexual dimorphism\". Leaving out the breeding tuft is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "73cc46030a8dceb4bb698573e8d43507370cb286fc9e4a8d529b0de14c5a49b6",
+   "note": "Everything under the title is size (length, wingspan, mass, culmen, the 1888–89 measures) or appearance (head, plumage, bill, feet, tail colours), so \"Size and look\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Both continents are filled whole from a book of 1888–89, for its line “North and South America”. That paints more than the lines below tell: in South America they place the bird for the most part on the eastern side of the Andes, and elsewhere they speak of regions by the coast. Wisconsin, where a fun fact of this page tells of a single sighting after 178 years without a record, is not set apart from the fill. The book’s Straits of Magellan, Patagonia, Rio Negro and pampas are a strait, a region where it thinks the bird rare, a river and plains: the map marks no such place by itself.",
+   "key_sha256": "4d93ae4916d177b357d0327cf198e8255d0fc0f877b9a32a672e0dc5e9fe1c62",
+   "note": "The map fills 'Lives: North America, South America' from the book's 'North and South America', while the article says 'mostly east of […]'. The Wisconsin record ('deceased specimen in 1845… reappeared 178 years later… sighted') lies inside the North America fill, and the map lists the Straits, Patagonia ('I think, rare'), Rio Negro and pampas as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range3",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans” and a beetle for “insects”. All four words are Wikipedia’s.",
+   "key_sha256": "4ea6fa4a99b3d5243036e29727844e705c8d90fce432ff9ca803acb09e5cf420",
+   "note": "All four words, \"crustaceans\", \"insects\", \"frogs\" and \"seeds\", appear in the cited sentences (\"feeds on crustaceans… frogs\"; \"fish, insects, crustaceans […]\"). The pictures are a shrimp and a scarab beetle, and \"stands for\" fits the beetle being judged a stand-in for insects.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "As a rule it lives in South America, for the most part on the eastern side of the Andes, and also in regions by the coast: in Mexico, in Central America, in the Caribbean and along the United States’ Gulf Coast.",
+   "key_sha256": "0e2cb60eb3b33ac622652277c02e41ae78cff7a07762f3214e19a12d1434bcd5",
+   "note": "\"Generally ... occurs in South […]\" carries every part of the line. \"As a rule\" and \"for the most part\" keep the hedges \"Generally\" and \"mostly\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea ajaja",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "Both continents are filled whole from a book of 1888–89, for its line “North and South America”. That paints more than the lines below tell: in South America they place the bird for the most part on the eastern side of the Andes, and elsewhere they speak of regions by the coast. Wisconsin, where a fun fact of this page tells of a single sighting after 178 years without a record, is not set apart from the fill. The book’s Straits of Magellan, Patagonia, Rio Negro and pampas are a strait, a region where it thinks the bird rare, a river and plains: the map marks no such place by itself.",
+   "key_sha256": "fa3b515d3b3ce144c06bd9bca7c31dbd6947238350b440afbf3f65ac4f0515b8",
+   "note": "The book's line \"North and South America.\" (Sclater and Hudson, 1888–89) and the map's \"Lives: North America, South America\" match the note. Its warnings fit the grounds: the article says \"mostly east of […] \"coastal regions\", and the Wisconsin record (\"1845 ... reappeared 178 years […]\") lies inside the North America fill. The strait, Patagonia (\"rare\"), the river and the pampas stand under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range3",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Distribution/p2/s5"
+   ]
+  }
+ ]
+}

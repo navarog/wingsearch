@@ -1,0 +1,1113 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Porphyrio martinicus",
+ "common": "Purple Gallinule",
+ "card": {
+  "id": 191,
+  "common": "Purple Gallinule",
+  "set": "core",
+  "points": 7.0,
+  "wingspan_cm": 56,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "With its long toes, this bird can walk on lily pads without sinking.",
+  "power": "All players draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-5",
+   "leaf": 222,
+   "page": "128",
+   "lines": [
+    [
+     222,
+     5
+    ],
+    [
+     222,
+     7
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "128",
+     "text_layer": "PURPLE GALLINULE. +~GALLINULA MARTINICA, Linn. PLATE CCCIII.—Mate.",
+     "text": "PURPLE GALLINULE. Gallinula martinica, Linn. PLATE CCCIII.—Male.",
+     "differences": [
+      {
+       "text_layer": "+~GALLINULA MARTINICA",
+       "scan": "Gallinula martinica"
+      },
+      {
+       "text_layer": "Mate.",
+       "scan": "Male."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Purple Gallinule”, Gallinula martinica, Linn.: the card's bird under an older name",
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n177/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name and the word “Male” in capitals and small capitals; they are set here with small letters. The mark before the scientific name on the scan is a cross in pencil, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 222,
+   "page": "128",
+   "lines": [
+    [
+     222,
+     8
+    ],
+    [
+     222,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "128",
+     "text_layer": "Reader, although you may think it strange, I candidly assure you that I have experienced a thousand times more pleasure while looking at the Purple Gallinule flirting its tail while gaily moving over the broad leaves of the water-lily, than I have ever done while silently sitting in the corner of a crowded apartment, gazing on the flutterings of gaudy fans and the wavings of flowing plumes.",
+     "text": "Reader, although you may think it strange, I candidly assure you that I have experienced a thousand times more pleasure while looking at the Purple Gallinule flirting its tail while gaily moving over the broad leaves of the water-lily, than I have ever done while silently sitting in the corner of a crowded apartment, gazing on the flutterings of gaudy fans and the wavings of flowing plumes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n177/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 222,
+   "page": "128",
+   "lines": [
+    [
+     222,
+     17
+    ],
+    [
+     222,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "128",
+     "text_layer": "Methinks I now see the charming creature gliding sylphlike over the leaves that cover the lake, with the aid of her lengthened toes, so admirably adapted for the purpose, and seeking the mate, who, devotedly attached as he is, has absented himself, perhaps in search of some secluded spot in which to place their nest.",
+     "text": "Methinks I now see the charming creature gliding sylph-like over the leaves that cover the lake, with the aid of her lengthened toes, so admirably adapted for the purpose, and seeking the mate, who, devotedly attached as he is, has absented himself, perhaps in search of some secluded spot in which to place their nest.",
+     "differences": [
+      {
+       "text_layer": "sylphlike",
+       "scan": "sylph-like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n177/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 227,
+   "page": "129",
+   "lines": [
+    [
+     227,
+     6
+    ],
+    [
+     227,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 227,
+     "page": "129",
+     "text_layer": "The Purple Gallinule is a constant resident in the United States, although peculiar to our southern districts, where I have met with it at all seasons. It is in the Floridas, the lower parts of Alabama, and among the broad marshes bordering the Gulf of Mexico, in Lower Louisiana, that I have observed its habits. Beyond the Carolinas eastward, it is only met with as an accidental straggler.",
+     "text": "The Purple Gallinule is a constant resident in the United States, although peculiar to our southern districts, where I have met with it at all seasons. It is in the Floridas, the lower parts of Alabama, and among the broad marshes bordering the Gulf of Mexico, in Lower Louisiana, that I have observed its habits. Beyond the Carolinas eastward, it is only met with as an accidental straggler.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 227,
+   "page": "129",
+   "lines": [
+    [
+     227,
+     11
+    ],
+    [
+     227,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 227,
+     "page": "129",
+     "text_layer": "It never, I believe, ascends the Mississippi beyond Memphis, where indeed it is but rarely seen; but between Natchez and the mouths of the great river, it is abundant on all the retired bayous and small lakes. The southern portions of Georgia are also furnished with it; but in South Carolina it is rare. Proceeding south-westward along the Gulf of Mexico, I have found it as far as Texas, where it breeds, as well as in Louisiana, where I observed it coming from the south in May, 1837.",
+     "text": "It never, I believe, ascends the Mississippi beyond Memphis, where indeed it is but rarely seen; but between Natchez and the mouths of the great river, it is abundant on all the retired bayous and small lakes. The southern portions of Georgia are also furnished with it; but in South Carolina it is rare. Proceeding south-westward along the Gulf of Mexico, I have found it as far as Texas, where it breeds, as well as in Louisiana, where I observed it coming from the south in May, 1837.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 227,
+   "page": "129",
+   "lines": [
+    [
+     227,
+     21
+    ],
+    [
+     227,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 227,
+     "page": "129",
+     "text_layer": "In the summer months, the Purple Gallinules remove with their broods to the prairies or large savannahs bordering the bayous or lakes on which they have bred, and remain in those places, which are generally covered with thick and tall grass, until the beginning of September, when the vegetation haying been dried up by the intense heat and drought, neither food nor sufficient concealment can be obtained.",
+     "text": "In the summer months, the Purple Gallinules remove with their broods to the prairies or large savannahs bordering the bayous or lakes on which they have bred, and remain in those places, which are generally covered with thick and tall grass, until the beginning of September, when the vegetation having been dried up by the intense heat and drought, neither food nor sufficient concealment can be obtained.",
+     "differences": [
+      {
+       "text_layer": "haying",
+       "scan": "having"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 227,
+   "page": "129",
+   "lines": [
+    [
+     227,
+     29
+    ],
+    [
+     227,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 227,
+     "page": "129",
+     "text_layer": "During all this while, its notes are as frequently heard as during the breeding season. They resemble the delicate whistling sounds of the Blue-winged Teal during its residence with us.",
+     "text": "During all this while, its notes are as frequently heard as during the breeding season. They resemble the delicate whistling sounds of the Blue-winged Teal during its residence with us.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 227,
+   "page": "129",
+   "lines": [
+    [
+     227,
+     34
+    ],
+    [
+     227,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 227,
+     "page": "129",
+     "text_layer": "On the approach of winter, all the Purple Gallinules leave the savannahs, and betake themselves to the immediate vicinity of ponds, bayous, or rivers, where through experience they become shy, vigilant, and cunning. They seldom remove from one place to another, or travel at all, unless by night, although in sequestered parts they feed both on land and on the water by day.",
+     "text": "On the approach of winter, all the Purple Gallinules leave the savannahs, and betake themselves to the immediate vicinity of ponds, bayous, or rivers, where through experience they become shy, vigilant, and cunning. They seldom remove from one place to another, or travel at all, unless by night, although in sequestered parts they feed both on land and on the water by day.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 228,
+   "page": "130",
+   "lines": [
+    [
+     228,
+     4
+    ],
+    [
+     228,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "130",
+     "text_layer": "At this period their calls are almost incessantly heard during the whole night, and are elicited during the day by any musical or remarkable noise.",
+     "text": "At this period their calls are almost incessantly heard during the whole night, and are elicited during the day by any musical or remarkable noise.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 228,
+   "page": "130",
+   "lines": [
+    [
+     228,
+     6
+    ],
+    [
+     228,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "130",
+     "text_layer": "The nest is generally placed among a kind of rushes that are green at all seasons, round, very pithy, rarely more than five feet high, and grow more along the margins of ponds than in the water itself. The birds gather many of them, and fasten them at the height of two or three feet, and there the nest is placed. It is composed of the most delicate rushes, whether green or withered, and is quite as substantial as that of the Common Gallinule, flattish, having an internal diameter of eight or ten inches, while the entire breadth is about fifteen.",
+     "text": "The nest is generally placed among a kind of rushes that are green at all seasons, round, very pithy, rarely more than five feet high, and grow more along the margins of ponds than in the water itself. The birds gather many of them, and fasten them at the height of two or three feet, and there the nest is placed. It is composed of the most delicate rushes, whether green or withered, and is quite as substantial as that of the Common Gallinule, flattish, having an internal diameter of eight or ten inches, while the entire breadth is about fifteen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 228,
+   "page": "130",
+   "lines": [
+    [
+     228,
+     13
+    ],
+    [
+     228,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "130",
+     "text_layer": "The eggs, which are from five to seven, rarely more, are very similar to those of the Common Gallinule, being of a light greyish-yellow, spotted with blackish-brown. The young are at first quite black, and covered with down. They are fully fledged by the first of June, when, as I have said, they and their parents remove to the wet savannahs in the neighbourhood.",
+     "text": "The eggs, which are from five to seven, rarely more, are very similar to those of the Common Gallinule, being of a light greyish-yellow, spotted with blackish-brown. The young are at first quite black, and covered with down. They are fully fledged by the first of June, when, as I have said, they and their parents remove to the wet savannahs in the neighbourhood.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 228,
+   "page": "130",
+   "lines": [
+    [
+     228,
+     19
+    ],
+    [
+     228,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "130",
+     "text_layer": "The jerking motions of the tail of this bird, whenever it is disturbed, or attracted by any remarkable object, are very quick, and so often repeated as to have a curious appearance. It runs with great speed, and dives with equal address, often moving off under water with nothing but the bill above. The lightness and ease with which it walks on the floating plants are surprising, for in proceeding they scarcely produce any perceptible disturbance of the water.",
+     "text": "The jerking motions of the tail of this bird, whenever it is disturbed, or attracted by any remarkable object, are very quick, and so often repeated as to have a curious appearance. It runs with great speed, and dives with equal address, often moving off under water with nothing but the bill above. The lightness and ease with which it walks on the floating plants are surprising, for in proceeding they scarcely produce any perceptible disturbance of the water.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 228,
+   "page": "130",
+   "lines": [
+    [
+     228,
+     27
+    ],
+    [
+     228,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "130",
+     "text_layer": "The flight of this species is less swift than that of the Common Gallinule, or of the Rails, unless when it is travelling far, when it flies high, and advances in a direct course by continued flappings; but when it is in its breeding or feeding grounds, its flight is slow and short, seldom exceeding thirty or forty yards, and with the legs hanging down; and it alights among the herbage with its wings spread upwards in the manner of the Rails. It often alights on the low branches of trees and bushes growing over the water, and walks lightly and gracefully over them.",
+     "text": "The flight of this species is less swift than that of the Common Gallinule, or of the Rails, unless when it is travelling far, when it flies high, and advances in a direct course by continued flappings; but when it is in its breeding or feeding grounds, its flight is slow and short, seldom exceeding thirty or forty yards, and with the legs hanging down; and it alights among the herbage with its wings spread upwards in the manner of the Rails. It often alights on the low branches of trees and bushes growing over the water, and walks lightly and gracefully over them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 228,
+   "page": "130",
+   "lines": [
+    [
+     228,
+     40
+    ],
+    [
+     228,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "130",
+     "text_layer": "The Purple Gallinule not unfrequently alights on ships at sea.",
+     "text": "The Purple Gallinule not unfrequently alights on ships at sea.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 229,
+   "page": "131",
+   "lines": [
+    [
+     229,
+     6
+    ],
+    [
+     229,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "131",
+     "text_layer": "Itis easily kept alive if fed with bread soaked in milk; and on this food I have known several that remained in good health for years.",
+     "text": "It is easily kept alive if fed with bread soaked in milk; and on this food I have known several that remained in good health for years.",
+     "differences": [
+      {
+       "text_layer": "Itis",
+       "scan": "It is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n182/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 229,
+   "page": "131",
+   "lines": [
+    [
+     229,
+     7
+    ],
+    [
+     229,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "131",
+     "text_layer": "In Louisiana, where it is called Rale Bleu, its flesh is not held in much estimation",
+     "text": "In Louisiana, where it is called Rale Bleu, its flesh is not held in much estimation",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n182/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 229,
+   "page": "131",
+   "lines": [
+    [
+     229,
+     20
+    ],
+    [
+     229,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "131",
+     "text_layer": "Male, 134, 214.",
+     "text": "Male, 13½, 21½.",
+     "differences": [
+      {
+       "text_layer": "134, 214",
+       "scan": "13½, 21½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n182/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 229,
+   "page": "131",
+   "lines": [
+    [
+     229,
+     21
+    ],
+    [
+     229,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 229,
+     "page": "131",
+     "text_layer": "Breeds and resides from Texas to South Carolina. Stragglers are seen as far as Massachusetts. Up the Mississippi to Memphis. Rather common in Louisiana and Florida.",
+     "text": "Breeds and resides from Texas to South Carolina. Stragglers are seen as far as Massachusetts. Up the Mississippi to Memphis. Rather common in Louisiana and Florida.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n182/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits3",
+     "nest2",
+     "range1",
+     "habitat2",
+     "food1",
+     "nest5",
+     "habitat5",
+     "voice3",
+     "size1",
+     "nest6",
+     "habits4",
+     "food3",
+     "range9",
+     "food4",
+     "voice4",
+     "size6",
+     "range7"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 222,
+   "parts": [
+    [
+     "Would that I",
+     "glossy plumage!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 222,
+   "parts": [
+    [
+     "Now both birds",
+     "for a time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 222,
+   "parts": [
+    [
+     "Now, side by",
+     "removed +"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 227,
+   "parts": [
+    [
+     "On the thick",
+     "to disperse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 227,
+   "parts": [
+    [
+     "It is in the",
+     "its habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 227,
+   "parts": [
+    [
+     "The southern portions",
+     "is rare."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 227,
+   "parts": [
+    [
+     "Proceeding south-westward along",
+     "May, 1837."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 227,
+   "parts": [
+    [
+     "Having studied the",
+     "my observation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 227,
+   "parts": [
+    [
+     "The young birds",
+     "of spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 227,
+   "parts": [
+    [
+     "They resemble the",
+     "with us."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 227,
+   "parts": [
+    [
+     "At this season",
+     "Rallus carolinus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 227,
+   "parts": [
+    [
+     "They seldom remove",
+     "water by day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 227,
+   "parts": [
+    [
+     "I have found young",
+     "and they"
+    ],
+    {
+     "leaf": 228,
+     "p": [
+      "have been observed",
+      "other places."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 228,
+   "parts": [
+    [
+     "The birds gather",
+     "is placed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 228,
+   "parts": [
+    [
+     "It is composed",
+     "about fifteen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 228,
+   "parts": [
+    [
+     "When swimming in",
+     "the feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 228,
+   "parts": [
+    [
+     "It often alights",
+     "over them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 228,
+   "parts": [
+    [
+     "While at the",
+     "several live"
+    ],
+    {
+     "leaf": 229,
+     "p": [
+      "individuals by the",
+      "on board."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 229,
+   "parts": [
+    [
+     "Mr. Poinsrer a",
+     "Carolina, in May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 229,
+   "parts": [
+    [
+     "My friend Bacuman",
+     "in winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 229,
+   "parts": [
+    [
+     "The extreme limit",
+     "been procured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 229,
+   "parts": [
+    "Rather common in Louisiana and Florida."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 229,
+   "parts": [
+    [
+     "In a male bird",
+     "and lacerated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits3",
+  "nest2",
+  "range1",
+  "habitat2",
+  "food1",
+  "nest5",
+  "habitat5",
+  "voice3",
+  "size1",
+  "nest6",
+  "habits4",
+  "food3",
+  "range9",
+  "food4",
+  "voice4",
+  "size6",
+  "range7"
+ ]
+}

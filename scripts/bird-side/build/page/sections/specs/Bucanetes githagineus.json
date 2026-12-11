@@ -1,0 +1,696 @@
+{
+ "bird": "Bucanetes githagineus",
+ "slug": "trumpeter-finch",
+ "name": "Trumpeter Finch",
+ "sources": {
+  "wikipedia": "Trumpeter_finch",
+  "wikidata": "Q559883"
+ },
+ "why": [
+  "The bird is named for its song, in English and in its genus name alike, and both the article and the old book say so; the lead is therefore the song. No source in hand gives a length, a weight or a wingspan, so the page has no ruler of the bird’s size and no picture (the packet names no figure of the book).",
+  "The article is short (42 sentences, some of them twice). Its numbers are few: the clutch, the height of a nest off the ground and two sizes of flock, which stand as figures and as one ruler. The book, John Gould’s of 1850–83, gives the old names and one sentence of range; the map takes two lands from it and the rest from the article’s sentences."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tin-trumpet song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small finch is mostly a desert bird. Its song is a nasal, buzzing trill that sounds like a tin trumpet.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "John Gould’s book of 1850–83 calls the song peculiar and says it gave the bird its name of Trumpeter.",
+      "on": [
+       "voice21"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Bucanetes, the name of its genus, says the same thing: it goes back to an Ancient Greek word for “trumpeter”.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a small bird with long wings, a big head and a short bill that is very thick.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In summer the male’s bill is red and his head and neck are grey; above he is pale brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "His tail, rump and breast are pink, and the tail ends in dark feathers.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Young birds, females and winter males look like the breeding male, only very washed out.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in desert and half-desert, and along the edges of deserts.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "John Gould’s book of 1850–83 calls it essentially a bird of the Desert region.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It can also be met on mountain slopes, at field edges, on treeless stony plains, and on vast open steppe where the hills are dry and bare and the scrub is low and thin.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In North Africa’s desert regions it may also be seen in villages and gardens. Where the desert is open sand, it is often at oases.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "On the Canary Islands the birds make their nests on plains of sand, among scrub that stands salt and drought, and in more usual places too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s6",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly plants: small seeds, and the buds and shoots of grasses and of low plants that hug the ground.",
+      "on": [
+       "wp:Behaviour/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Some of its food is insects, mostly grasshoppers.",
+      "on": [
+       "wp:Behaviour/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behaviour/p1/s5",
+        "from": "normally 4–6 eggs"
+       }
+      },
+      {
+       "kicker": "How high a nest may sit",
+       "stat": {
+        "id": "nest-h",
+        "fig": "6",
+        "unit": "m",
+        "as": "as high as to six metres",
+        "on": [
+         "wp:Behaviour/p1/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest. It is a simple one: plant stems, twigs, fibres and down, loosely put together.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The nest lies in a shallow dip in the ground, shaded by a rock, a bush or a tuft of grass. One may also be up in a wall or a pipe, off the ground.",
+      "on": [
+       "wp:Behaviour/p1/s3",
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Breeding lasts from February to June, and a male has one mate. The eggs of one nest are normally four to six.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It can stay in one place all year, spread out from it, or wander like a nomad.",
+      "on": [
+       "wp:Behaviour/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The smaller flocks",
+        "stat": {
+         "id": "flock",
+         "fig": "20",
+         "unit": "birds",
+         "as": "up to 20 individuals",
+         "on": [
+          "wp:Behaviour/p1/s9"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Larger flocks, rarely this big",
+        "other": true,
+        "stat": {
+         "id": "flock-big",
+         "fig": "1,000",
+         "unit": "birds",
+         "as": "rarely reaching 1,000 birds",
+         "on": [
+          "wp:Behaviour/p1/s9"
+         ]
+        }
+       }
+      ],
+      "note": "The larger flocks can gather outside the breeding season; often most of their birds are young."
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It can also go about in pairs.",
+      "on": [
+       "wp:Behaviour/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ESC",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "it ranges from the Canary Islands",
+       "to": "it ranges from the Canary Islands"
+      }
+     },
+     {
+      "area": "EGY",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habits1",
+       "from": "Egypt",
+       "to": "Egypt"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "the Mediterraneo-Persic Subregion",
+       "to": "the Mediterraneo-Persic Subregion"
+      },
+      "why": "a region as naturalists of the book’s day divided the world, not a land with borders of its own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "throughout the whole of North-western Africa",
+       "to": "throughout the whole of North-western Africa"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits1",
+       "from": "Nubia, and Arabia",
+       "to": "Nubia, and Arabia"
+      },
+      "why": "no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habits1",
+       "from": "extending to Palestine",
+       "to": "extending to Palestine"
+      },
+      "why": "a limit (“extending to”): the book says how far the range reaches"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habits1",
+       "from": "eastwards as far as Scinde",
+       "to": "eastwards as far as Scinde"
+      },
+      "why": "a direction and a limit (“as far as”): the book says how far east the range reaches"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Canary Islands and Egypt are filled whole from the book’s words. The other places that the book names are not drawn.",
+    "on": [
+     "habits1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MAR",
+      "DZA",
+      "TUN",
+      "LBY",
+      "SAH"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "North Africa"
+     }
+    },
+    {
+     "area": "su-ESX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "southern Spain"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1850–83: the Canary Islands and Egypt. Filled for sentences of Wikipedia’s: five lands of North Africa, and Spain’s main part, though its sentence names only the south. Mauritania, Mali and Chad are not filled: the sentence gives them only as how far south the range reaches. Sudan, Ethiopia and Djibouti are not filled: their birds are cut off from the rest. Iraq, Yemen, Oman, Turkey, Armenia, Iran, Kazakhstan and India are not filled: each is an end of the range and joins no filled land. England and north-western Europe are not filled: birds reached them in one irruption. The book’s North-western Africa, Nubia, Arabia and Mediterraneo-Persic Subregion are not drawn: the map has no area of those names. Palestine and Scinde are not drawn: the book gives them as how far the range reaches.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "ff2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range starts on the Canary Islands and crosses North Africa to the east. Southwards it reaches Mauritania, Mali and Chad; Sudan, Ethiopia and Djibouti have populations cut off from the rest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "From Egypt its range goes on east as far as Iraq. It reaches Turkey and Armenia in the north, and Oman and Yemen in the south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "From Iran it ranges northwards as far as Kazakhstan, and eastwards as far as India.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Southern Spain is new ground for it: the first proof of breeding there dates from 1971.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Birds that spread over from North Africa join the ones in Spain and help to keep that population going.",
+      "on": [
+       "wp:Behaviour/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To find water to drink, it will fly quite a long way late in the afternoon and in the evening.",
+      "on": [
+       "wp:Behaviour/p1/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One summer, in 2005, a striking number of these finches burst into north-western Europe, and several got as far as England.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On the Canary Islands it flocks together with Spanish sparrows and common linnets.",
+      "on": [
+       "wp:Behaviour/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Hinrich Lichtenstein, a German naturalist, described it in 1823 and named it Fringilla githaginea. His specimen had been collected in Upper Egypt.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it shares the genus Bucanetes with the Mongolian finch. Jean Cabanis introduced that genus in 1851.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The word githagineus is Latin. It is made from Githago, which is the corn cockle. Temminck believed the bird got its name from that plant’s.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "John Gould’s book of 1850–83 heads its account “Erythrospiza githaginea. Trumpeter Bullfinch”, and says the bird was also known as the Desert-Bullfinch, a name that tells where it lives.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Its writer found “Bullfinch” somewhat of a misnomer, since bullfinches generally have gay plumage.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Stray birds have turned up north of the lands where it breeds.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the flight of 2005, among the fun facts, tells of such strays with a year and a land; left out for length"
+  },
+  {
+   "say": "Four subspecies of it are recognised.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the article names them only in a list, which a page does not cite; a bare number tells a child little"
+  },
+  {
+   "say": "The same book adds that a Mr. Dresser had collected several accounts of the song.",
+   "on": [
+    "voice21"
+   ],
+   "why": "the passages held do not give those accounts, so the line would tell a child nothing of the song"
+  },
+  {
+   "say": "Wadis, gorges, ravines and cliffs are among its places too.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length; Habitat has its four tiles"
+  },
+  {
+   "say": "The fibres may be animal hair or grass, and sometimes there are feathers.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "left out for length; the line on the nest names what it is built of"
+  },
+  {
+   "say": "Portugal’s Algarve once had a population that had started from cage birds which got away.",
+   "on": [
+    "wp:Taxonomy/p4/s3"
+   ],
+   "why": "a population that the article tells as past, begun by cage birds; naming Portugal would ask for one more clause under the map, which is long already"
+  },
+  {
+   "say": "John Gould’s book of 1850–83 has it ranging from the Canary Islands through all North-western Africa, Egypt, Nubia and Arabia, on to Palestine and east as far as Scinde.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the map’s legend shows the book’s words for the two lands it fills, and the line under the map tells of the other names; said a third time it only made the part longer"
+  },
+  {
+   "say": "Great Britain has had strays (the first two in 1971, one in Suffolk, one in Sutherland), and so have Austria, Germany, Sweden and Denmark.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "a row of lands with strays only; the flight of 2005 that reached England is the livelier fact, and each land named would have to be named again under the map"
+  },
+  {
+   "say": "Outside Spain it may be a regular migrant in the south of Europe: flocks are on record from Malta and from Italy.",
+   "on": [
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "a guess of the article’s (“possibly”); left out for length"
+  },
+  {
+   "say": "The breeding birds of Europe live where no trees stand and the thin scrub is less than a metre high.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "Habitat has its four tiles; the line names Europe, of which the map fills only Spain’s main part"
+  },
+  {
+   "say": "The Greek word behind Bucanetes comes in turn from one for a spiral trumpet or horn; Githago is built from a word for coriander and an ending that means resembling.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "word history two steps back; not worth a child’s while"
+  },
+  {
+   "say": "Wikidata has it as endemic to Desert National Park, with a web address as its reference.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "not shown: the article and the book give the bird a range from the Canary Islands to India, so it cannot be confined to one park; the statement looks like a mistake of the item’s"
+  },
+  {
+   "say": "The game card gives a wingspan of 24 cm, grassland as its habitat and seeds as its food.",
+   "on": [
+    "card:nest"
+   ],
+   "why": "a page shows only the nest of what the card prints"
+  },
+  {
+   "say": "The book places it in what naturalists of its day called the Mediterraneo-Persic Subregion.",
+   "on": [
+    "habits1"
+   ],
+   "why": "a term of old zoogeography; the line on the Desert region says the same more plainly"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Trumpeter finch”, the revision of 15 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q559883, as it stood on 30 November 2026: none. Gould, The Birds of Asia, vol. 5, 1850–83: none in the heading and the four passages held."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Trumpeter finch”, the revision of 15 November 2026: no sentence, list, caption or box gives a weight. Wikidata, item Q559883, as it stood on 30 November 2026: no mass. Gould, The Birds of Asia, vol. 5, 1850–83: none in the heading and the four passages held."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Trumpeter finch”, the revision of 15 November 2026: no sentence names a threat or says that its numbers rise or fall. Wikidata, item Q559883, as it stood on 30 November 2026: the status, and nothing on either. Gould, The Birds of Asia, vol. 5, 1850–83: nothing on either in the heading and the four passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero. The packet says such a page opens with its lead and a ruler; the lead here has no ruler, because no source in hand gives a figure of the bird’s size or of its song. The one ruler of the page (two sizes of flock) stands under Behaviour.",
+  "The map, from the book (Gould, 1850–83, one sentence of range). “it ranges from the Canary Islands” fills the Canary Islands, the area the set has for that far part of Spain (ruling 1 of 7 Dec 2026). The words are the start of a stretch; they are filled because the book has the bird there and the builder’s note weighs the name so. The reader of round 601 took them so too (the start of the range, not a bare outer limit). “Egypt” fills Egypt. Both are named by the article too, so ruling 2 (a far land that only an old book names) does not touch them.",
+  "The map, what the book names and is not drawn: “the whole of North-western Africa” (a region told by a direction; the set’s Northern Africa is another, wider area, which holds Egypt and Sudan, and the book names Egypt apart); Nubia and Arabia (old names of regions: Arabia is the whole peninsula, not the state of Saudi Arabia, so it is no older or shorter name of an area of the set); Palestine (the table of the rulings has this word as not drawn; here it is also a limit, “extending to”); Scinde (a limit, and a province the set does not have); the Mediterraneo-Persic Subregion (a naturalists’ region).",
+  "The map, from sentences. “North Africa” is filled as Morocco, Algeria, Tunisia, Libya and Western Sahara: the set’s area Northern Africa without Egypt (the book’s own fill, which a sentence may not paint over) and without Sudan (the same sentence gives Sudan only populations cut off from the rest). I was not sure of this: the sentence names the region whole and none of the five lands; the reader of round 601 passed it. Spain’s main part is filled by the clause “part” for the south of Spain (rulings 1 and 4); the line under the map says which part. Mauritania, Mali and Chad were filled at first by the clause “end” (they are the southern end of the breeding range and touch Algeria, Western Sahara and Libya); the reader of round 601 doubted that a limit carries a fill of three whole lands, so the fill was taken out and the line under the map says why. By the guide’s clause they would be filled.",
+  "The map, lands of sentences left unfilled. Mauritania, Mali and Chad: see above. Sudan, Ethiopia and Djibouti: cut-off populations. Iraq, Yemen, Oman, Turkey, Armenia, Iran, Kazakhstan and India: each is named as an end of a range, and none touches a land that is filled in its own right; together some of them would touch one another, but a group of ends that leans only on itself still stands apart from the map’s other fills. So the map shows nothing of the bird in Asia, less than the page’s lines say; the line under the map says so land by land. The article’s central Asia (an area of the set by that name, though the article’s plainly reaches from Iran to India) is given only as where a stretch of range lies, and its southern Asia as where the range ends; neither is filled, and no line of the page names them. Great Britain and six other lands of Europe have only strays; Italy and Malta stand under “possibly”; Portugal’s population came from escaped cage birds and is told as past.",
+  "The clutch: the article gives four to six eggs with the word “normally”. “Normally” is no hedge the generator knows for a figure, so the article’s own three words stand under “Eggs in a clutch”, marked as Wikipedia’s, and the hedge stays on the face.",
+  "The height of a nest: the article writes the figure with a slip of the pen, which the box behind the figure shows as written; the figure is six metres, with “as high as”.",
+  "The article’s first sentence on the naming has “formerly described”, most likely meant as “formally”; the page says only that Lichtenstein described the bird in 1823.",
+  "Three sentences of the article’s part on names stand twice (in its first and in its second paragraph); the page cites the first of each.",
+  "Wikidata’s “endemic to: Desert National Park” has a reference of its own and could be shown by the rules, but it is against everything else in hand; it is not shown (see candidates).",
+  "The status: no sentence of the article speaks of one (the article’s box does, and a page cites sentences alone), so nothing stands beside Wikidata’s and status_read is empty.",
+  "Food picture: “seeds” under the grain was read before as fitting; no new pair. Grasshoppers are said in a line.",
+  "The book’s passage on the song says that a Mr. Dresser has collected several accounts of it; the passages held do not give them. The page keeps to what the passage itself says of the song (that it is peculiar, and that the name Trumpeter comes from it); the clause on Mr. Dresser stands under candidates.",
+  "Conservation is thin: the status, and what the article says of the bird’s spread into Spain. A note in the sources says that no threat and no trend was found."
+ ]
+}

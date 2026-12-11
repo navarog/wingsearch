@@ -1,0 +1,942 @@
+{
+ "bird": "Delichon urbicum",
+ "slug": "western-house-martin",
+ "name": "Western House Martin",
+ "sources": {
+  "wikipedia": "Western_house_martin",
+  "wikidata": "Q26055"
+ },
+ "why": [
+  "The lead is the mud nest on people’s houses: the article ties both of the bird’s names to its use of buildings, and the 1873 book has it love to be among us. A child can look for the cup of mud under a roof.",
+  "The book has no picture and no measures, so the numbers are the article’s: length against spread wings, the two heights of the hunt, the days on the eggs and in the nest. The map is the book’s Europe, Britain and Spain, with four lands from sentences of Wikipedia’s; Its names tells once that the martins of the far east are counted apart today, which the book of 1873 already doubted."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The mud nest on the house",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This martin sticks a closed cup of mud under the eaves of a building, or in a place like that, and usually nests in colonies. Its everyday name and its scientific name both have to do with this use of what people build.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "At first it was a bird of cliffs and caves. Some colonies still nest on cliffs, under a rock that hangs over.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A book of 1873 assumes as much: before there were houses, it must have sought the sides of rocks and cliffs. It adds that martins were still building in the rocks of the vale of Neath.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Today it mostly uses things people have built, such as houses and bridges. Unlike the barn swallow, which goes inside barns and stables, it builds on the outside of buildings where people live.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A book of 1873 finds the Martin by far the most familiar of the species it compares: it “apparently loves to be among us, and seems to court our intimacy and friendship more than the others”.",
+      "on": [
+       "habits4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13",
+        "unit": "cm",
+        "as": "13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "26–29",
+        "unit": "cm",
+        "as": "26–29 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "18.3",
+        "unit": "g",
+        "as": "averaging 18.3 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, it is steel-blue with a white rump. Below it is white, the undersides of the wings too, and even its short legs are covered in white down.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look much the same. The young are sooty black; white tips and edges mark some feathers of their wings.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "What it likes best is open land where the plants are low, for example farmland, meadows and pasture, and preferably close to water.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high in mountains, at least",
+       "stat": {
+        "id": "alt",
+        "fig": "2,200",
+        "unit": "m",
+        "as": "up to at least 2,200 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is far more a bird of towns than the barn swallow. It will even nest in a city centre, provided the air there is clean enough; clean-air laws have let it breed in the middle of big cities such as London.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Conservation_status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food3",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is an 1873 book’s word. “Flies” and “ants” are Wikipedia’s words; the ants are flying ants, an important food in the winter lands."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It catches insects in the air, as the other swallows and martins do, and as the swifts do, which are not their relatives. Where it breeds, much of what it eats is aphids and flies.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "In the breeding season, on average",
+        "stat": {
+         "id": "hunt-b",
+         "fig": "21",
+         "unit": "m",
+         "as": "average height of 21 m",
+         "on": [
+          "wp:Diet/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "In its winter lands",
+        "other": true,
+        "stat": {
+         "id": "hunt-w",
+         "fig": "50",
+         "unit": "m",
+         "as": "over 50 m",
+         "on": [
+          "wp:Diet/p2/s3"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "How high it hunts. In the breeding season it hunts lower when conditions are wet."
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It usually hunts within 450 m of its nest. It will also follow a plough, or large animals, for the insects they disturb.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "Four or five white eggs are usually",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are normally sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14–16",
+        "unit": "days",
+        "as": "normally lasts 14–16 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days more until the chicks leave",
+       "stat": {
+        "id": "nestl",
+        "fig": "22–32",
+        "unit": "days",
+        "as": "a further 22–32 days",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a closed cup, neatly made and fixed under a ledge; its narrow opening is at the top. Male and female both build it from pellets of mud that they carry in their beaks, and line it with hair, grass or other soft stuff.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, and it is mostly the female who sits on them.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "broods",
+      "say": "A pair normally raises two broods a year. The same nest serves for the second, and is mended and used again in later years.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It tends to breed in colonies, and one nest may touch the next. A typical colony has fewer than 10 nests, but colonies of thousands of nests are on record.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "House sparrows often try to take over a nest while it is being built; if they manage it, the martins build again somewhere else. Once a nest is finished, its entrance is too small for a sparrow to take it.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A book of 1873: if its mud nest is destroyed, it at once begins another near the same place, or on the other side of the house.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a noisy bird, above all at its breeding colonies. The male sings the whole year: a soft twitter of tuneful chirps. The alarm call is a shrill “tseep”.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "every part of Europe",
+       "to": "every part of Europe"
+      }
+     },
+     {
+      "area": [
+       "su-ENG",
+       "su-SCT",
+       "su-WLS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "all parts of Britain",
+       "to": "all parts of Britain"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "voice2",
+       "from": "goes to Spain",
+       "to": "goes to Spain"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "from the shores of the Mediterranean to Uleabourg",
+       "to": "from the shores of the Mediterranean to Uleabourg"
+      },
+      "why": "a span from a sea to a town (“from … to …”); neither is an area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice2",
+       "from": "in my opinion, it proceeds still further south to Morocco",
+       "to": "in my opinion, it proceeds still further south to Morocco"
+      },
+      "why": "only the writer’s opinion (“in my opinion”) of where the bird goes on to; an opinion is not filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "voice3",
+       "from": "Amoorland, Kamtschatka, and even China",
+       "to": "Amoorland, Kamtschatka, and even China"
+      },
+      "why": "the book questions the reports from these lands and feels assured that the bird is not found there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "throughout Persia, to the confines of India",
+       "to": "throughout Persia, to the confines of India"
+      },
+      "why": "the book says only that the bird may reach so far, and that it has no direct evidence"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest2",
+       "from": "in the vale of Neath",
+       "to": "in the vale of Neath"
+      },
+      "why": "a valley; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole for the 1873 book’s “every part of Europe”; Britain is drawn as England, Scotland and Wales, and Spain as its main part. The Faroe Islands and Iceland, which the book names as the northern end of the range, have no place of their own in the legend. The other places the book names and the map does not draw are listed under “About this map”.",
+    "on": [
+     "habitat2",
+     "habitat1",
+     "voice2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MAR",
+      "TUN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Morocco",
+      "to": "Tunisia"
+     }
+    },
+    {
+     "area": "DZA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Algeria"
+     }
+    },
+    {
+     "area": "sub-eastern-africa",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "East Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe, Britain (England, Scotland and Wales) and Spain are filled from a book of 1873, as “Lives”: the book has the bird all over Europe in summer and does not say there that it nests; the first line below says it breeds in Europe. Sentences of Wikipedia’s fill Morocco, Tunisia and Algeria (whole, for its north), the only lands of north Africa that are filled, and Eastern Africa (whole): a sentence gives East Africa as an example of the tropical parts of the winter range. Africa south of the Sahara as a whole, south-western Asia and west-central Asia are not drawn: the sentences name them only as wide parts of a continent. The eastern end of the breeding range, at the Yenisei and in central Mongolia, lies far from every fill and is not drawn; nor are the lands named in the last line below, for stray birds and for records of migrants that stayed to breed.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Europe, in west-central Asia and in north Africa. Eastward it breeds as far as the Yenisei River and central Mongolia; in Africa it nests in northern Algeria, Tunisia and Morocco. For the winter it flies to Africa south of the Sahara and to south-western Asia.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds that breed in Europe come back from April to May. Nest building starts at different times: in North Africa in late March, in Lapland not until mid-June.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A book of 1873 calls it a summer visitor only, arriving generally about the middle of April: later than the Sand-Martin and the Swallow, earlier than the Swift.",
+      "on": [
+       "arrive1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Stray birds have turned up as far east as Alaska and as far west as the Azores, Bermuda and Newfoundland, and one was recorded in Colombia. In South Africa and Namibia, some migrants are on record as having stayed and bred rather than fly back north.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s3",
+       "wp:Distribution_and_habitat/p5/s4",
+       "wp:Distribution_and_habitat/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Britain, leading conservation groups have moved its status to amber, a sign of medium concern there; numbers in Europe and Britain point to a decline.",
+      "on": [
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large, and Europe alone is estimated to hold 22 to 47 million of the birds. How its numbers change across the world has not been measured, though there are signs that they go up and down.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People have helped it greatly in the past: cleared forests made the open country it prefers, and houses gave it plenty of safe places to nest.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Competition from house sparrows, too little mud for building, farm pesticides that poison it, and poor weather can each bring numbers down. Since 1970, wide declines have been reported from northern and central Europe.",
+      "on": [
+       "wp:Conservation_status/p2/s5",
+       "wp:Conservation_status/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1873 tells of a pair that fed its four young no fewer than 307 times on one bright sunny day, from 4.25 in the morning until 8.10 in the evening. On a later, dull and rainy day they fed them only 212 times.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then, young birds from the year’s first brood help to feed the chicks of the second.",
+      "on": [
+       "wp:Breeding/p3/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On average it beats its wings 5.3 times a second. A barn swallow’s wings beat 4.4 times a second.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Now and then it goes by other names: northern house martin, or common house martin. In Europe especially, people say just house martin.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described it in 1758 as Hirundo urbica. In 1854 Frederic Moore and Thomas Horsfield placed it in the genus it has now, Delichon.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Delichon is made by shuffling the letters of chelīdōn, the ancient Greek word for a swallow. Urbicum is Latin and means “of the town”; until 2004 it was written urbica, through a mistake about Latin grammar.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "House martins that breed east of the Yenisei were once counted as this bird. Now they are a species of their own, the Siberian house martin, split off for differences in form and in voice.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A book of 1873, which calls the bird Chelidon urbica, doubted that it lives in “Amoorland, Kamtschatka, and even China”, and thought the martins there were probably another species.",
+      "on": [
+       "H:s",
+       "voice3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1873 sees a blush of flesh-colour through the nearly transparent shell of the white eggs.",
+   "on": [
+    "nest7"
+   ],
+   "why": "cut for length; the eggs’ colour is told from the article"
+  },
+  {
+   "say": "A book of 1873: the male is slightly smaller than the female and his tail is less forked.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "cut for length; the small disagreement with the article is told in the doubts"
+  },
+  {
+   "say": "A book of 1873 gives the lining of the nest as a layer of straws, sometimes wool, and last a number of feathers.",
+   "on": [
+    "nest7"
+   ],
+   "why": "the article’s lining is on the page, and Nesting is full"
+  },
+  {
+   "say": "A book of 1873 counts four or five eggs.",
+   "on": [
+    "nest7"
+   ],
+   "why": "the same as the article’s figure, which stands on the face"
+  },
+  {
+   "say": "A book of 1873: one or two broods a year, as the season is more or less kind.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the article’s two broods are on the page"
+  },
+  {
+   "say": "A book of 1873 believes that the same bird comes back to the very spot where it was left in peace the year before.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a belief of the writer’s, resting on a note that is not among the passages"
+  },
+  {
+   "say": "A book of 1873 finds its flight more laboured than the Swallow’s, and its white rump very conspicuous as it glides away.",
+   "on": [
+    "food1"
+   ],
+   "why": "the white rump is told from the article; the lead is full"
+  },
+  {
+   "say": "In Britain a book of 1873 found it as numerous on the bleakest mountain sides as in the warm lowlands, wherever people had houses.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "cut for length; the article’s figure for the mountains is shown"
+  },
+  {
+   "say": "It is likelier than other swallows of Eurasia to be near trees, which give it insects and roosts.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "It does not normally roost in reed beds, as migrating barn swallows like to.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "about what it does not do"
+  },
+  {
+   "say": "In its winter lands it is seen less than the barn swallow: it flies higher and wanders more.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "cut for length; the ruler of the hunt shows the greater height"
+  },
+  {
+   "say": "It crosses the Mediterranean and the Sahara on a broad front, feeding in the air and usually flying by day.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "“broad front” needs explaining; Range keeps three lines"
+  },
+  {
+   "say": "In 1974 heavy snow and cold caught the migrants: in and around the Swiss Alps several hundred thousand lay dying or dead.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ],
+   "why": "a sad record of one year; Conservation is full"
+  },
+  {
+   "say": "The first barn swallows are back some days before it; above all in poor weather, it then hunts over big fresh waters before it goes to the nests.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A nest sits where a wall meets an overhang, as under the eaves of a house, so that it can hold on to both.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "cut for length; the lead says where the nest is"
+  },
+  {
+   "say": "The mud goes on layer after layer and is fetched from puddles, streams or ponds.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "An egg weighs 1.7 g and measures 1.9 cm by 1.33 cm on average.",
+   "on": [
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "a detail; Nesting has three figures already"
+  },
+  {
+   "say": "Young that have left the nest are fed by their parents for a week or so more; for weeks afterwards they gather in growing flocks.",
+   "on": [
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p4/s8"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Nine eggs in ten hatch, and 60–80% of the chicks live to fly; third broods happen, but late chicks often starve.",
+   "on": [
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "the page had passed 60 statements; the starving chicks are not for this page"
+  },
+  {
+   "say": "Most live less than five years, though birds of 10 and of 14 years are on record; each year 40–60% of the adults that nest in the west of the range die.",
+   "on": [
+    "wp:Breeding/p4/s7",
+    "wp:Breeding/p4/s4"
+   ],
+   "why": "cut for length; would have been a ruler under Conservation"
+  },
+  {
+   "say": "Most have left the west and the middle of Europe when October ends.",
+   "on": [
+    "wp:Breeding/p4/s9"
+   ],
+   "why": "cut for length; Range tells when they come"
+  },
+  {
+   "say": "A pair, once formed, stays together for life, yet many chicks have another father.",
+   "on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "It often crosses with the barn swallow.",
+   "on": [
+    "wp:Breeding/p6/s1"
+   ],
+   "why": "needs “hybrid” explained; the fun facts are things the bird does every year"
+  },
+  {
+   "say": "The hobby, a falcon, hunts it, but its skill in the air saves it from most hunters; fleas and mites live on it.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p2/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Shakespeare describes its nests on Macbeth’s castle; old tales, which are not true, have it wall up a sparrow in a nest.",
+   "on": [
+    "wp:In_literature_and_culture/p1/s2",
+    "wp:In_literature_and_culture/p5/s1"
+   ],
+   "why": "about people’s stories; the three fun facts are things the bird does"
+  },
+  {
+   "say": "It flies at 11 metres a second, as swallows and martins typically do.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the build has no unit for it, and the wing beats are the better fact"
+  },
+  {
+   "say": "Its eyes are brown, its small bill black, its toes pink.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "cut for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird: Gould’s “Chelidon urbica. House-Martin.” is the card’s bird under an older scientific name, the house martin of Britain and Europe. The book itself doubts the reports from the Amur country, Kamchatka and China and takes those martins for another species; the article counts the martins east of the Yenisei as a species of their own today. The page says so once, under Its names, and the map fills no land for the book outside Europe.",
+  "The wingspan: Wikipedia’s 26–29 cm stands on the face. Wikidata has 0.29 metre (its source is a paper on flight speeds), the upper end of that span; it is not shown. The card prints 28.",
+  "Days on the eggs: Wikipedia’s 14–16 days stand on the face, with the article’s “normally” in the name over the figure. Wikidata has 15 days (its source: the British Trust for Ornithology), inside the span; it is not shown.",
+  "The clutch: Wikipedia and the 1873 book both say four or five; the article’s stands as the figure. Wikidata’s “litter size” of 5 has no reference but an import from the Russian Wikipedia and is not shown, though the packet’s tool marks it as showable.",
+  "The sexes: the article calls them similar; the 1873 book has the male slightly smaller with a less forked tail, otherwise alike. The page says they look much the same; the book’s line is among the candidates.",
+  "The broods: the article has normally two a year and third broods not rare; the book one or two, by the season. The article’s stands on the face.",
+  "The subspecies: the article’s opening counts two, its Taxonomy says the Siberian house martin was split off as a species, and its Description still speaks of that bird as a race of this one. The page gives no count of subspecies and tells the split under Its names.",
+  "The weight is an average in the article; the page says so in the name over the figure. The height in mountains carries “up to” and, in its name, “at least”, as the sentence has both.",
+  "The hunting height of the breeding season is an average in the article; the row’s name says so.",
+  "The article gives the size of the range without the square of its unit; the figure is not shown.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. Its next sentence tells of an amber listing by conservation groups in Britain: shown beside the status, as what the article says, since it is a listing of one country that stands today.",
+  "The article’s opening says the bird is not threatened across the world; the generator does not take that sentence for one that speaks of a status, and the page rests no line on it.",
+  "The map, Europe: the book’s “every part of Europe” fills the continent (the ruled row for Europe named as a whole), as “Lives”. A first form drew it as “Breeds” for the book’s “everywhere a summer sprite” (the row for a visitor of a season); a second reader called that false: a summer bird is not said to nest. The article has the bird breed in Europe, and the first line under the map says so; a sentence may not paint over a book’s whole fill. In the map’s set Europe holds Iceland and the Faroe Islands, which the book names only as the northern end of the range: the line under the legend names them. A place among those not drawn was doubted twice for the two (they are painted with Europe) and was taken out.",
+  "The map, Britain: “all parts of Britain” is drawn as England, Scotland and Wales, “Lives”. A first form drew the United Kingdom as “Breeds” for the book’s one or two broods a year; a second reader doubted that those words are said of Britain, and twice that Britain takes in Northern Ireland. Ireland, part of the book’s British Islands, is painted with Europe.",
+  "The map, Spain and Morocco: the book has the bird go to Spain and, in the writer’s opinion, on to Morocco for the winter. Spain is drawn as its main part, “Lives”, inside the filled Europe; Morocco is not filled for an opinion. Morocco, Tunisia and Algeria are filled as “Breeds” for the article’s sentence, Algeria whole for its north.",
+  "The map, the winter: the article names Africa south of the Sahara and south-western Asia, for which the map’s set has no area, and East Africa as one tropical part of the winter range, for which it has “Eastern Africa”. That area alone is filled as “Winters” (clause “part”: the sentence has the bird mainly in its higher areas); it holds Madagascar and other islands that no sentence names. The line under the map says that the rest of the winter lands is not drawn.",
+  "The map, the east: west-central Asia, the Yenisei River and central Mongolia are not drawn (no area of that name; a river; an end of the range far from every fill). Russia in Asia is not filled for the article’s Eurosiberia: the word is no area’s name, and the land east of the Yenisei is the Siberian house martin’s. Persia and India (the book’s “may”, with no evidence) and the Amur country, Kamchatka and China (where the book feels assured the bird is not found) are not filled.",
+  "The map, single records: Alaska, Newfoundland, Bermuda, the Azores and Colombia are named for stray birds, Namibia and South Africa for records of migrants that stayed to breed; none is filled.",
+  "No sentence of the article is a quotation of a work of the Cornell Lab; the article names two of its works only among the identifiers at its foot. Nothing was left unused for that rule.",
+  "Length: 60 statements and about 1570 words on the face; the map with its legend, its two lines and the places not drawn takes a good part of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s4",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,729 @@
+{
+ "bird": "Neochen jubata",
+ "slug": "orinoco-goose",
+ "name": "Orinoco Goose",
+ "sources": {
+  "wikipedia": "Orinoco_goose",
+  "wikidata": "Q905268"
+ },
+ "why": [
+  "The article singles out no one thing. What a child would repeat is that this goose nests in holes, and the card’s nest type says the same; so the lead is the nest hole, and the size, the look, the food and the journeys follow with the article’s figures.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and one weight, and on the card’s nest. Its map is filled for the one sentence that follows the range from land to land, each land with its clause; the status tile tells what the article says of the years before 2025."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The goose that nests in holes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This goose makes its nest in a hole: a natural one, or one that people have made.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In trees it uses hollows that nature made, for example where a limb was lost or the wood rotted, rather than holes made by other hole-nesting species.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "There are a few reports of nests in dense grass on the ground, but nesting that way seems to be rare.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "61–76",
+        "unit": "cm",
+        "as": "61 to 76 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "1.8",
+         "unit": "kg",
+         "as": "about 1.8 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "1.3",
+         "unit": "kg",
+         "as": "about 1.3 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The males are the heavier birds."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male is off-white on the head, the neck and the breast. The wings are black and show a wide white patch, the speculum.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An orange band lies across his upper back and runs on to the flanks and to each side of the breast.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The bill is black above and mostly red below. Feet and legs are a bright salmon red.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A grown female is patterned much like the male, with less orange on her flanks. Her feet and legs are not bright red but more of a dull orange.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In the wet season it lives on wet savanna and at the edge of big freshwater wetlands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the dry season, oxbow lakes and river beaches of the Amazon Basin are added to the places where it is found.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seed heads"
+       }
+      }
+     ],
+     "tiles_note": "An ear of grain stands for “seed heads”, which are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a plant-eater: for the most part it eats leaves and seed heads, above all those of grasses.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It also eats algae that grow in still water along rivers and oxbow lakes.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food mostly by day, in open places near water, but it feeds at night as well.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "At dawn and at dusk, birds move between the places where they feed and those where they rest.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s2",
+        "from": "averaging seven eggs"
+       },
+       "whose": "One study’s figure, for nests without another female’s eggs."
+      },
+      {
+       "kicker": "Weight at hatching",
+       "stat": {
+        "id": "hatch",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure; the item calls it the birth weight."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The breeding season differs from place to place and with the rains.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "South of the Equator, nesting falls between April and November, which is mostly a dry season.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Most of Venezuela’s geese nest in the wet season, from July to August; some choose other times.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "While the eggs are being sat on, the male guards the female.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair forms a strong bond and stays together all year round.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "In the breeding season they are fiercely territorial: they guard their own ground.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mig1",
+      "say": "In the Llanos of Venezuela it stays all year round; possibly it does so in Colombia too.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "mig1b",
+      "say": "Some of Bolivia’s geese do not migrate either. Whether other groups migrate, and how, is not known.",
+      "on": [
+       "wp:Migration/p1/s2",
+       "wp:Migration/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a very vocal bird. In the breeding season the male whistles high and honks from the throat, and the female cackles loudly.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "su-ECD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "central Brazil"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Ecuador’s mainland, Peru and Brazil are filled whole, though the sentence names only the east of Ecuador and of Peru and the middle of Brazil.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled for one sentence of Wikipedia’s alone, which follows the range from Venezuela southwards. Ecuador is drawn as its mainland. Left plain, though the lines below speak of them: Argentina (the sentence names only its far north), Guyana (named only for a cut-off group on its border with Brazil) and Paraguay (only strays on record). Uruguay, Suriname, French Guiana and Chile are plain as the four countries without the goose.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in every country of mainland South America but four: Uruguay, Suriname, French Guiana and Chile.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Paraguay, though, the American Ornithological Society’s South American committee has records of it only as a stray.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It ranges from Venezuela southwards: through Colombia, the east of Ecuador and of Peru, and Bolivia, down to the far north of Argentina. A broad band also runs across the middle of Brazil.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A group cut off from the rest lives where northern Brazil meets Guyana.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "To Manú National Park",
+        "stat": {
+         "id": "trip1",
+         "fig": "700",
+         "unit": "km",
+         "as": "700 km",
+         "on": [
+          "wp:Migration/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Along the Río Juruá",
+        "other": true,
+        "stat": {
+         "id": "trip2",
+         "fig": "1,000",
+         "unit": "km",
+         "as": "almost 1,000 km",
+         "on": [
+          "wp:Migration/p1/s3"
+         ],
+         "q": "nearly"
+        }
+       }
+      ],
+      "note": "How far some of the geese travel: some from the Llanos de Moxos into Peru, to breed there; others within western Brazil."
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "From 2004 to 2025 the IUCN rated this goose Near Threatened; since 2025 it has been moved down to Least Concern.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown birds, by an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "15,000–40,000",
+        "unit": "birds",
+        "as": "15,000 – 40,000 mature individuals",
+        "on": [
+         "wp:Status/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large. Its numbers are slowly going down.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Loss of habitat seems to be the main cause; hunting may play a small part too.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Efforts to protect it should centre on river edges, on sandy beaches along the main river channels and on the routes it migrates along.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes a female lays her eggs in the nest of another Orinoco goose.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In one study, nests where that had happened held about 19 eggs on average.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The goose may find itself competing for a nest hole with parrots and owls.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its young peep softly, a little like chickens.",
+      "on": [
+       "wp:Vocalization/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "How to classify it is not settled. For the International Ornithological Committee and for BirdLife International’s handbook it is the only bird of its genus, Neochen.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Going by a study that came out in 2014, two other authorities put it with the Andean goose in Oressochen, a genus name brought back into use.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is monotypic: the species is not divided into subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Two relatives are known as fossils, N. debilis and Neochen pugil. They were described from South American sites of the Pleistocene, an age of the Earth long past.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The male also whistles shrilly and gives a string of reedy, hollow-sounding whistles; the female also honks low in the throat.",
+   "on": [
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "left out for length; a second reader had passed the line, and Behaviour keeps the calls of the breeding season"
+  },
+  {
+   "say": "Male and female alike have a nasal honk that stands out.",
+   "on": [
+    "wp:Vocalization/p1/s4"
+   ],
+   "why": "left out for length; Behaviour tells the calls of the breeding season"
+  },
+  {
+   "say": "It is a waterfowl of the tribe Tadornini, in the subfamily Anserinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two words of science that tell a child of ten little; Its names has the genus, which is where the lists differ"
+  },
+  {
+   "say": "The two bodies that keep this goose in Neochen set the Andean goose in another genus, Chloephaga.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "a fact about another bird"
+  },
+  {
+   "say": "The male’s nape has faint buff streaks and his breast buff scallops; his back is grey with white scallops, a dark brown crescent lies behind the flanks, and the feathers under the tail are white.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; the look keeps what is seen from afar: the pale front, the black and white wings, the orange band, the bill and the feet"
+  },
+  {
+   "say": "The female has a drab tinge on crown and nape, and darker scallops where the belly meets her sides.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The IUCN’s map of the range takes in French Guiana and Suriname, where the committee has no records.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the opening counts both among the four countries without the goose, and nothing is read from a map of someone else’s; the page tells the committee’s word on Paraguay only"
+  },
+  {
+   "say": "The travelling geese may spread disease: two parasites do well in fields where the geese stop to feed, infected birds can pass them on to other birds or to people, and the goose’s meat is eaten in Brazil and in Bolivia.",
+   "on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s4",
+    "wp:Migration/p2/s5"
+   ],
+   "why": "a matter of parasites and of people’s health, hedged at every step; not what a child asks first about a goose"
+  },
+  {
+   "say": "In nests that held another female’s eggs, a larger share of the clutch did well.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the sentence’s measure is hard to say plainly and truly in one line; the fun fact keeps the count of eggs"
+  },
+  {
+   "say": "In one study, nests without another female’s eggs held seven eggs on average.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "it stands under Nesting as the clutch, in the article’s own three words; the fun fact gives only the other count"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Orinoco goose”, the revision of 17 October 2026: no sentence gives one, and its box gives none. Wikidata, item Q905268, as it stood on 15 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The lead: the article names no one thing the bird is known for. The nest hole was chosen: the card’s nest type is “cavity”, and the article gives the holes three sentences.",
+  "Paraguay: the opening counts every mainland country but four among the bird’s countries, which takes Paraguay in; the part on distribution says one committee has it there only as a vagrant, while the IUCN’s map takes Paraguay in. The page tells the opening’s count and, right under it, the committee’s word; the map leaves Paraguay plain (a hedge).",
+  "French Guiana and Suriname: the opening has them among the four countries without the goose; the part on distribution says the IUCN’s map takes them in and the committee has no records. The page follows the opening; nothing is read from a map of someone else’s.",
+  "The clutch: the article has only one study’s two averages, seven for nests without another female’s eggs and about 19 for nests with them. The first stands under Nesting in the article’s own three words, since “averaging” is no hedge a figure can carry; the second is in a fun fact. Wikidata’s “litter size” of 7.7 is no whole number and is not shown.",
+  "The weights: the article gives about 1.8 kg for males and about 1.3 kg for females. Wikidata’s 1.825 kg (a grown male) and its 29 days on the eggs cite a printed handbook, the forerunner of a work this site links and never copies; neither is shown. The article gives no days on the eggs.",
+  "The weight at hatching: Wikidata’s 63 g is marked “birth weight” and cites a paper on birds’ body sizes; the page shows it as Wikidata’s and says what the item calls it.",
+  "The wingspan: the card prints 107 cm; neither the article nor the item gives one, so a note in the sources says it was not found.",
+  "The status: the item has two statements, near threatened (the Red List’s edition 2021.3, normal rank) and least concern (edition 2025.2, preferred rank). The page shows the preferred one. The article gives the earlier status with its years and the newer one with 2025; both stand beside Wikidata’s, in the page’s words.",
+  "The voice: the article gives the calls inside quotation marks, and its paragraph cites Birds of the World, a work this site links and never copies. So the page shows no block of those words and no call written out; it says in words of its own what kind of sounds they are.",
+  "“Monotypic” is said as “not divided into subspecies”; the article gives the word alone.",
+  "The Llanos de Moxos: the article does not say in which land they lie (it speaks of Bolivia’s birds in the sentence before); the page names them without a land.",
+  "Spellings: the article once writes the bird’s name with two letters swapped, and one other word wrongly; nothing of either is shown.",
+  "The map rests on one sentence. Filled as “lives”: Venezuela (clause: end; the sentence lets the range start there, and it joins Colombia and Brazil), Colombia (named), Ecuador’s main part for the sentence’s eastern Ecuador (part), Peru for eastern Peru (part), Bolivia (named), Brazil for central Brazil (part; the set has Brazil’s states, the sentence names none). Six areas.",
+  "Ecuador is drawn as its main part and not with the Galápagos: the sentence means the east of the mainland and the opening speaks of mainland countries. The ruling on main parts was given for Europe; this is the guide’s smallest area that holds the name, and it is named in the hand-back as a question.",
+  "Not filled: Argentina (the sentence names only its far north, a small part beside the land, and the set’s areas of Argentina are not named; the narrower of two clauses was taken, and the line under the map says so); Guyana (named for a cut-off population on the border); Paraguay (vagrant only). Colombia has a “possibly” in another sentence, which speaks of staying all year there, not of being there: the fill rests on the sentence that names it outright.",
+  "The food picture: an ear of wheat under the article’s words for the seed heads it eats. A reader of pictures has yet to hold it against the words; the build holds no picture of leaves, which are said in a line."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p1/s3",
+   "why": "it speaks of the IUCN’s map of the range and of a committee’s records, and states no status"
+  }
+ ]
+}

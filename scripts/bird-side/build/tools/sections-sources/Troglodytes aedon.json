@@ -1,0 +1,26 @@
+{
+ "bird": "Troglodytes aedon",
+ "files": {
+  "sections/wikipedia/Northern_house_wren.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_house_wren",
+   "fetched": "2026-12-08T00:09:58Z",
+   "bytes": 236271,
+   "sha256": "239b584baeb8be8ead030cb58eee24de91d81af5988f71bbdb640d948315d9cd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q524799.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q524799.json",
+   "fetched": "2026-12-05T02:42:45Z",
+   "bytes": 136977,
+   "sha256": "07155668ce0ee136d2c655a32d3e1ace63c52ead3f0db724a9bb06ffddc5125b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q524799.html": {
+   "url": "https://www.wikidata.org/wiki/Q524799",
+   "fetched": "2026-12-08T00:10:09Z",
+   "bytes": 509688,
+   "sha256": "83765143ff66bca8a15396e8fccda2b5fee3ef10d969ea1131dd2a1e294d0d82",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,421 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Platalea ajaja",
+ "common": "Roseate Spoonbill",
+ "card": {
+  "id": 210,
+  "common": "Roseate Spoonbill",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 127,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This bird's unusually shaped bill helps it feel prey in the water.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 154,
+   "page": "114",
+   "lines": [
+    [
+     154,
+     21
+    ],
+    [
+     154,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "114",
+     "text_layer": "331. AJAJA ROSEA, Eeichenb. (ROSEATE SPOONBILL.)",
+     "text": "331. AJAJA ROSEA, Reichenb. (ROSEATE SPOONBILL.)",
+     "differences": [
+      {
+       "text_layer": "ROSEA, Eeichenb.",
+       "scan": "ROSEA, Reichenb."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Roseate Spoonbill”, Ajaja rosea: the card’s bird under its older name",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 154,
+   "page": "114",
+   "lines": [
+    [
+     154,
+     28
+    ],
+    [
+     154,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "114",
+     "text_layer": "Description. — Head bare; neck, back, and breast white; tail orange-buff, with the shafts deep pink and inner webs stained with pink; rest of plumage pale rose-pink: lesser wing-coverts and upper and lower tail-coverts intense carmine; neck with a tuft of twisted plumes, light carmine; sides of breast pale creamy buff; bill yellowish grey; head greenish, space round the eye and gular sac orange; feet pale pink: whole length 30'0 inches, wing 15-0, tail 5-0.",
+     "text": "Description.—Head bare; neck, back, and breast white; tail orange-buff, with the shafts deep pink and inner webs stained with pink; rest of plumage pale rose-pink; lesser wing-coverts and upper and lower tail-coverts intense carmine; neck with a tuft of twisted plumes, light carmine; sides of breast pale creamy buff; bill yellowish grey; head greenish, space round the eye and gular sac orange; feet pale pink: whole length 30·0 inches, wing 15·0, tail 5·0.",
+     "differences": [
+      {
+       "text_layer": "Description. — Head",
+       "scan": "Description.—Head"
+      },
+      {
+       "text_layer": "rose-pink: lesser",
+       "scan": "rose-pink; lesser"
+      },
+      {
+       "text_layer": "length 30'0 inches",
+       "scan": "length 30·0 inches"
+      },
+      {
+       "text_layer": "wing 15-0",
+       "scan": "wing 15·0"
+      },
+      {
+       "text_layer": "tail 5-0",
+       "scan": "tail 5·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 154,
+   "page": "114",
+   "lines": [
+    [
+     154,
+     36
+    ],
+    [
+     154,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "114",
+     "text_layer": "The Roseate Spoonbill is found in both Americas and ranges south to the Straits of Magellan, but in Patagonia it is, I think, rare, for on the Rio Negro I did not meet with it.",
+     "text": "The Roseate Spoonbill is found in both Americas and ranges south to the Straits of Magellan, but in Patagonia it is, I think, rare, for on the Rio Negro I did not meet with it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 154,
+   "page": "114",
+   "lines": [
+    [
+     154,
+     38
+    ],
+    [
+     154,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "114",
+     "text_layer": "On the pampas it is abundant, and I have been told that it breeds in the marshes there, but I have never been able to find a nest.",
+     "text": "On the pampas it is abundant, and I have been told that it breeds in the marshes there, but I have never been able to find a nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 154,
+   "page": "114",
+   "lines": [
+    [
+     154,
+     40
+    ],
+    [
+     155,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "114",
+     "text_layer": "It is usually seen in small flocks of from half a dozen to twenty individuals, which all feed near together, wading up to",
+     "text": "It is usually seen in small flocks of from half a dozen to twenty individuals, which all feed near together, wading up to",
+     "differences": []
+    },
+    {
+     "leaf": 155,
+     "page": "115",
+     "text_layer": "their knees and sweeping their long flat beaks from side to si(L« a< thry advance.",
+     "text": "their knees and sweeping their long flat beaks from side to side as they advance.",
+     "differences": [
+      {
+       "text_layer": "to si(L« a< thry advance",
+       "scan": "to side as they advance"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 154,
+   "page": "114",
+   "lines": [
+    [
+     154,
+     35
+    ],
+    [
+     154,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "114",
+     "text_layer": "North and South America.",
+     "text": "North and South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 155,
+   "page": "115",
+   "lines": [
+    [
+     155,
+     2
+    ],
+    [
+     155,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "115",
+     "text_layer": "An English acquaintance of mine kept one of these birds as a pet on his estancia for seven years. It was very docile, and would spend the day roaming about the grounds, associating with the poultry, but invariably presented itself in the dining-room at meal-time, where it would take its station at one end of the table, and dexterously catch in its beak any morsel thrown to it.",
+     "text": "An English acquaintance of mine kept one of these birds as a pet on his estancia for seven years. It was very docile, and would spend the day roaming about the grounds, associating with the poultry, but invariably presented itself in the dining-room at meal-time, where it would take its station at one end of the table, and dexterously catch in its beak any morsel thrown to it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "nest1",
+     "food1",
+     "range3",
+     "habits2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 154,
+   "parts": [
+    [
+     "Xomencl. p. 127;",
+     "Bahia Blanca)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 155,
+   "parts": [
+    [
+     "I believe that",
+     "well-known Ajaja."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 155,
+   "parts": [
+    [
+     "I have shot one",
+     "the finger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 156,
+   "parts": [
+    [
+     "The woodcut of",
+     "Zoological Society."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "nest1",
+  "food1",
+  "range3",
+  "habits2"
+ ]
+}

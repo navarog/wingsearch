@@ -1,0 +1,26 @@
+{
+ "bird": "Conopophila albogularis",
+ "files": {
+  "sections/wikipedia/Rufous-banded_honeyeater.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous-banded_honeyeater",
+   "fetched": "2026-12-07T15:16:08Z",
+   "bytes": 111011,
+   "sha256": "186487b3ab1d2175d0990f50fbeab17177f0834e4a8bcb592a213fd00728b44f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q915993.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q915993.json",
+   "fetched": "2026-12-05T03:06:04Z",
+   "bytes": 111807,
+   "sha256": "a89fd8d8b55075b31fadc28ec1aee7586b52b8a468b14f80d4c8282896a83ebd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q915993.html": {
+   "url": "https://www.wikidata.org/wiki/Q915993",
+   "fetched": "2026-12-07T15:16:18Z",
+   "bytes": 405553,
+   "sha256": "9d62dbf937a12c1e2daf601bd6daec66dedb4b963cf979462f08b46516a6a0e0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

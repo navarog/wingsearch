@@ -1,0 +1,1099 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This kingfisher is often seen sitting in plain view on a tree, a post or some other lookout near water, before it dives in head first after a fish.",
+   "key_sha256": "dcab59f8e4f34f9f32b263fbec4ba854a3a85aedfc2eb4a85e4ce3a34cc299ab",
+   "note": "Matches 'often seen perched […]', and keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying, at its fastest: 72 km/h",
+   "key_sha256": "b28933b83989eef2e59ec240782266c8f0e7b8253c16f752bfdad15f83478156",
+   "note": "'can fly up […])'. 'At its fastest' carries the 'up to', and the figure and unit match.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "dive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A speed it can hit the water at: 40 km/h",
+   "key_sha256": "4f15054cccd1e71a31fc952621cb45f33114cc6f634e88021a8a5088e91cbcd5",
+   "note": "'can dive into […])'. 'A speed it can hit the water at' matches the figure and the 'can'.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls its feathers compact and oily, made to resist the water that the birds constantly plunge into after fish.",
+   "key_sha256": "e650a884df8d7ddcdff0c60e729df0a08f51b76cf6a20767e3c8e19e188cc880",
+   "note": "Coues, Key to North American Birds, 1903: 'plumage compact and oily to resist water, into which the birds constantly plunge after their finny prey'. The kind of source and the year are right.",
+   "rests_on": [
+    "food1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 28–35 cm",
+   "key_sha256": "3c56b37baa8873ece0df0f40baba3fefb96acba82c9104c5c33682d947d6e615",
+   "note": "'measures from 28 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 48–58 cm",
+   "key_sha256": "2696ab972dc6c36fa01af333f9e9f112231c3a63d5c0111b82495433cfa20cc2",
+   "note": "'with a wingspan […])'. The figure is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it can weigh: 113–178 g",
+   "key_sha256": "0c7486791d8b38cdb77487f3fbbf78c4f7a483a18ca6fea416e877e29517f06b",
+   "note": "'It can weigh […]'. The span and the 'can' are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a stocky bird of middling size, with a big head, a shaggy crest and a long, heavy bill. The bill is black, and grey at its base.",
+   "key_sha256": "3a3c00a80a8fdde126612290e2ee330d646febe90f61e444d7654bf1736a13e6",
+   "note": "Matches 'stocky, medium-sized bird', 'large head with […]' and 'long, heavy bill […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically a grown female is a little bigger than a grown male.",
+   "key_sha256": "5e309e2a47f09271c4befd384253d1d0a326424b733624ddac11dd5f3d7e2851",
+   "note": "Matches 'The adult female […]', with 'typically' kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female share a slate-blue head, a big white collar, a wide blue band on the chest and white underparts. The female has a second band as well, a rufous one, on her upper belly and down her flanks.",
+   "key_sha256": "3a63589ab4666b0adabdf34b86e405ec8d7ffe9a6db7436472e4ec16530e4575",
+   "note": "Matches 'Both sexes have […]' and 'rufous band across […]'.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish is its main food, a 1903 book says. But in the way of its family, the book goes on, it devours many other animals too, such as small snakes, lizards, frogs, toads, crawfish, grasshoppers, crickets and beetles.",
+   "key_sha256": "2f1664b9417f65437c45198b22bd2c315fb6141c40105ae2a3ee38105f863e2c",
+   "note": "The book's words carry it: \"Although fish forms the main fare… devouring many other animals, as small snakes, lizards, frogs, toads, crawfish, grasshoppers, crickets, beetles, etc.\" The line's \"such as\" keeps the open end of \"etc.\"",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats other things too: berries, insects, molluscs, reptiles and amphibians, and small crustaceans, small birds and small mammals.",
+   "key_sha256": "143f2d6711d52a4b0c938f947550aa029e789f74987aec3febf7d8f4983bf0a3",
+   "note": "The line gives the same eight things as \"It also eats […]\", only in another order.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1903 book often saw the bird away from water in the West, where it could get no fish at all.",
+   "key_sha256": "39e941502e389e2eb72942e7c74b62f2e7e1d3cdd01caf1c0829117cb2589e92",
+   "note": "This matches \"I have often seen it away from water in the West, where no fish could be had\", and the hedge \"often\" is kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–8 eggs",
+   "key_sha256": "3db4f0958d369d4fb15d3b4273ab286b7a1e977ff8df4a2a0ba9afcc148d8f56",
+   "note": "This matches \"The female lays […]\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep the nest tunnel goes: 0.9–1.8 m",
+   "key_sha256": "e6b59fcdf2971234b49dd471131fb11f69da3d5f2270b5fb68109ee4127acde7",
+   "note": "This matches \"Its burrow-like […] same span and unit, said of the nest's depth.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nest is a long, level tunnel that both parents dig into the bank of a river or into a bank of sand.",
+   "key_sha256": "bda34ff4cd9cad226b40c6a5296b02271cf09a2a44dae75b16a0ea15089145ac",
+   "note": "\"Horizontal tunnel… excavated by both parents\" carries \"level\", but the other ground says the tunnel \"often slopes uphill\". A plain \"level\" sits uneasily with that, and \"long\" rests on the second ground.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s1",
+    "wp:Ecology_and_behaviour/p5/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays the eggs. Then mother and father share the work of sitting on them and of feeding the young.",
+   "key_sha256": "db20e6f22225248a5672f7f48899ecff7ebaab1b600fc52d935f3612d11f0982",
+   "note": "This matches \"The female lays… and both adults […]\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs crystal white and says they are laid at the widened far end of the tunnel.",
+   "key_sha256": "35c4b1f4d1ddec2d47bde022db51832082421bf13dfb4e0048d732fd2dbda019",
+   "note": "The book's words carry it: \"crystal white subspheroidal eggs… at the enlarged extremity of the tunnel\". \"Widened far end\" fairly renders \"enlarged extremity\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the burrow in the face of cut banks of earth. Sometimes, it says, the eggs can almost be reached at arm’s length; at other times they may be “three to five yards under ground”.",
+   "key_sha256": "70d330b4a59fa5fb0c8ff711c0ddbec640dd4bc2346dfca53929168b3fdc8c4f",
+   "note": "This matches \"in the face of cut-banks of earth… sometimes the eggs can almost be reached at arm's length, and again they may be three to five yards under ground\", and the quote is exact.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As it flies about the place where it lives, it often gives a rattling call that is typical of it.",
+   "key_sha256": "ac78349a86e0485d32b973ec9cdc4a229f353c5e03c6c36b103d7a76b2a54b38",
+   "note": "This matches \"As the kingfisher […]\"; \"often\" stands for \"frequently\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To a 1903 book its loud rattling notes were as familiar a sound along the streams as the noise of a mill-dam or of machinery.",
+   "key_sha256": "d58e194791d040531229dc55f5efcd580e6801fad5f6558080816ae2cd3e6817",
+   "note": "Matches \"loud rattling notes are as familiar sounds along our streams as the noise of the mill-dam or the machinery\". The grounds give the 1903 date and show the source is a book.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it eats its catch, it has been seen pounding it on the perch or on the ground. That stuns the prey and kills it.",
+   "key_sha256": "5059a7af22a576878c4bff8f0f760e543b9f4293c921eea98eeae8fc79465677",
+   "note": "Matches \"has been observed […]\". Saying the pounding stuns and kills the prey is a plain rewording of the stated purpose.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the breeding season a male may strongly defend the space right around the nest. He chases off other belted kingfishers, and predators as well.",
+   "key_sha256": "a82bde26310da08a3dee540be035c2c8f3e9db7c71758e6d0626fb57675c3d58",
+   "note": "The grounds hedge both parts: \"males may also exhibit… chasing away conspecifics […]\". The line's second sentence, \"He chases off other belted kingfishers, and predators as well\", stands on its own without the \"may\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "“N. Am.” is the book’s short word for North America. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for such words, each whole, and no other land of the continent",
+   "key_sha256": "57453ff0ddfe3811abc13f8e38ced9c280c809325a9fe428c08712a6ec0b15c8",
+   "note": "\"N. Am.\" for North America is borne out by the book's words. The grounds given here show nothing of a ruling of 7 Dec 2026 or of which lands the map fills, so that part cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “N. Am., common everywhere”, which names the whole continent. The map fills less: Canada and the main part of the United States, each whole, by a ruling of 7 Dec 2026 for this page’s maps. “About this map” lists the book’s other words of place, which are not drawn.",
+   "key_sha256": "34417dff0311350111c5d089c99bd19265f03b0099d664fce891f115402fb913",
+   "note": "The legend shows Lives: \"N. Am., common everywhere\" filled as Canada, United States (main part). The map lists \"Named in the book, not drawn: only forced southward by freezing of the waters; away from water in the West\". The ruling's date is not itself in the grounds.",
+   "rests_on": [
+    "range1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds over the greater part of North America, in Canada and in the United States, Alaska included, beside inland waters or on coasts. In most of its range it is the only kingfisher there is.",
+   "key_sha256": "66f60abe96c6b61b4ca5d1a01c8fc7e6060c06828b87b896c1c54470347227be",
+   "note": "Matches \"The only kingfisher […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter, birds from the north of the range move to the West Indies, Central America, Mexico and the south of the United States. It is a rare visitor to the north of Colombia, of Venezuela and of the Guianas.",
+   "key_sha256": "b586f18e3c4e1252182ec5d4c3e379b46e83323548b5add14ec450f27bd937fa",
+   "note": "Matches \"migrate from the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration some may stray far out from land. The bird has turned up by accident on several islands, Hawaii and the Azores among them, and as a vagrant, extremely rare, in Greenland, Ireland and the United Kingdom, which has five records since 1908.",
+   "key_sha256": "7f2abdcab56912a8e36552d62c9af068565844c34b30aaee331bc294edc8040a",
+   "note": "Matches \"may stray far […]… Hawaii, the Azores\" and \"extremely rare vagrant in… Greenland, Ireland… the United Kingdom […]… since 1908\". The line keeps the \"may\" and leaves things out without adding any.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the water freezes, in the north of its range, it leaves; in warmer parts it stays all year. A few may hang on in the north through even the coldest winters, though not in the Arctic, if some water stays open.",
+   "key_sha256": "a4cc344d0aefc6c8221ca0b522f209aae785ced6133ddc078cd8c7b58e680d01",
+   "note": "Matches \"leaves northern parts […]\" and \"A few individuals […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book put it the same way: the bird is resident, or is only forced southward when the waters freeze.",
+   "key_sha256": "c4f222becfcb97786a432c00e0057eb8359386956576bbc0c5c6ff6cd6cbfd44",
+   "note": "Matches \"resident or only forced southward by freezing of the waters\" in a 1903 book. \"The same way\" fairly links it to the prior line on leaving when the water freezes.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it common everywhere in North America.",
+   "key_sha256": "a1511aabb608df3672bcf87b738e7dd6bcae5e8755e495ad66d121f0ef21d762",
+   "note": "Coues 1903, vol. 2, p. 573: \"N. Am., common everywhere\". The line keeps the source's kind and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few belted kingfishers together are known as a “rattle”, in keeping with their rattling call. Two more words for such a little group: a “concentration” and a “kerfuffle”.",
+   "key_sha256": "e3971a554478fda91bf7c330555e70f6d3a4b43ec70472b7a6db7879d77109af",
+   "note": "\"Accordingly, a small […]\" follows the sentence on its \"characteristic rattling call\". \"A few\" is a plain wording of \"a small group\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s1",
+    "wp:Ecology_and_behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest tunnel often slopes uphill. One possible reason: in a flood, air stays trapped in the raised end, and the chicks there can survive.",
+   "key_sha256": "b5041de01052162c11f9cf8dc9c65993f883bb2ef51749262ae6e88635bf28eb",
+   "note": "\"often slopes uphill\" and \"One possible reason … the chicks can […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p5/s1",
+    "wp:Ecology_and_behaviour/p5/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that a swallow’s hole is sometimes made bigger to suit a kingfisher.",
+   "key_sha256": "c22b68783a8ba8eb8116a2a778e8137c695e11eb594fde73942f9ce6a6b12865",
+   "note": "Coues 1903, p. 574: \"the holes of Swallows are sometimes enlarged to suit the Kingfisher\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, gave the bird its scientific name in 1758, in the tenth edition of his book Systema Naturae. He called it Alcedo alcyon.",
+   "key_sha256": "e2ceb993be127564ac7a9506b8e080192f0ddc7348fb5e001f1ca564b314bcc6",
+   "note": "\"Swedish naturalist Carl […]\" and \"introduced the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Megaceryle, which Johann Jakob Kaup, a German naturalist, set up in 1848. The name joins megas, Ancient Greek for “great”, to Ceryle, a genus that existed already.",
+   "key_sha256": "7f6d68e50be08425cd5f217b4df0969a3219c72167639aeab1ae3e598b16f029",
+   "note": "\"erected by German […]\" and \"from the Ancient […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word alcyon means “kingfisher” in Latin.",
+   "key_sha256": "a4ba71b8d24186ead46641cb2edfa35d67ebc1adf52b15d19bf99227e22106c6",
+   "note": "\"The specific name […]\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book sets the bird under the short name “C. (S.) al'cyon”, explains alcyon as Latin for a kingfisher, and calls it the Belted Kingfisher.",
+   "key_sha256": "e9aab0b07453a7bb547221d087f29b52ef38f799fa350530b55734da50305fef",
+   "note": "Coues 1903, p. 573: \"C. (S.) al'cyon. (Lat. alcyon, a kingfisher. …) Belted Kingfisher.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No living bird is closer kin to it than the ringed kingfisher. In all likelihood the two come from an African bird of the genus Megaceryle that colonised the Americas.",
+   "key_sha256": "62c63dd69f722a40823c0083840c80e5d150d40b58d6a19f6095b457774b9f0f",
+   "note": "\"closest living relative […]\" and \"in all probability […]\". The line keeps the hedge as \"in all likelihood\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Belted kingfisher”, the revision of 22 November 2026: no sentence speaks of either. Wikidata, item Q736052, as it stood on 27 November 2026: the status, and nothing on either. Coues, 1903, vol. 2, pp. 573–574: only that the bird was common everywhere.",
+   "key_sha256": "58951aa849ec6871c7d0829a1e1b80aa5507bc7d8ce6645478459ba35d6f8793",
+   "note": "No sentence, list, caption or box row of the article names a threat or a rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata has only the status (P141), and the Coues passages give \"common everywhere\" and nothing on threats or trends."
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A frog stands for “amphibians”, and an insect that could as well be a grasshopper stands for “crickets”. “Small snakes” and “crickets” are a 1903 book’s words; “amphibians” and “berries” are Wikipedia’s.",
+   "key_sha256": "446de8f9c24f561988a04ec8808a7cedac80dd975a1c024014b97508af0834f3",
+   "note": "The grounds mark the frog as a stand-in for 'amphibians' and the grasshopper-like insect as a stand-in for 'crickets'. 'Small snakes' and 'crickets' stand in Coues 1903, and 'amphibians' and 'berries' stand in the Wikipedia sentence.",
+   "rests_on": [
+    "habitat1",
+    "wp:Ecology_and_behaviour/p1/s2",
+    "habitat1",
+    "wp:Ecology_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only forced southward by freezing of the waters”, and the map does not draw it: a direction (“southward”): the book names no land that the bird is driven to.",
+   "key_sha256": "fe626c6c3ba04f40758d265fc0ff797d58b55b510373ad30da9668035faf11a8",
+   "note": "Coues says only 'resident or only forced southward by freezing of the waters'. That is a direction, and no land is named.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “away from water in the West”, and the map does not draw it: a part of the continent told by a direction (“the West”); nothing is filled under that name.",
+   "key_sha256": "22762a9b7defb111f3647c07c09f151ee5b04743994017eea4e5938d044c423c",
+   "note": "Coues says 'I have often seen it away from water in the West'. 'The West' is a part of the continent given by a direction, not an area of the map.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled from a book of 1903, each whole: the book says “N. Am.”, and a ruling of 7 Dec 2026 for the maps draws such words as these two lands. Alaska is marked “Breeds”, and Mexico, the seven lands of Central America and the Caribbean (the West Indies of the lines below) are marked “Winters”, for sentences of Wikipedia’s. The first line below has the bird breed in Canada and the rest of the United States too; on the map they keep the book’s “Lives”. The south of the United States is not marked “Winters” by itself. Venezuela, Colombia and the Guianas are not filled: the bird is only a rare visitor to their north. Hawaii, the Azores, Greenland, Ireland and the United Kingdom are not filled: only stray birds reach them.",
+   "key_sha256": "01145c350d1a934464f49a3f5aca448fa96a4ba0fa2f3660243bf7fe95e2d1a7",
+   "note": "Each claim matches the grounds: 'N. Am.' under the 7 Dec ruling, 'including Alaska' for breeding, and 'Mexico, Central America […]'. The 'rare visitors to […]' and the accidental and vagrant records for Hawaii, the Azores, Greenland, Ireland and the UK also match.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “N. Am., common everywhere”. The legend’s word rests on: “N. Am.” is the book’s short word for North America. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for such words, each whole, and no other land of the continent. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1afee4a5f8b1d3c5e3a5557874fc534077cbcad9ae5c66dc3f16afd8a182e03e",
+   "note": "'N. Am., common everywhere, resident' says the bird is found in North America. By the ruling of 7 Dec 2026 such words fill Canada whole under 'Lives'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “N. Am., common everywhere”. The legend’s word rests on: “N. Am.” is the book’s short word for North America. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for such words, each whole, and no other land of the continent. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4867d0601b49ba90a5c57c20a83a7738cc81e665a6fee0a053e9a68088660b92",
+   "note": "'N. Am., common everywhere, resident' says the bird is found in North America. By the ruling of 7 Dec 2026 such words fill the main part of the United States whole under 'Lives'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b73944d705095e7a4bd25515811e3b0c6c0af4eaa0360733abed7404e37f4be3",
+   "note": "'breeding habitat is ... within Canada and […]' names Alaska as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "24931b12d1e2e842e4874565da9216717c2e8d949b6559f6e543fc967afb48c4",
+   "note": "'They migrate ... to the southern […], ... in winter' names Mexico as a wintering place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "218cc2cebaa02e0e586c2302fb903263bbf9b04adcca55b63b0683501395ee91",
+   "note": "'migrate ... to ... Central America ... in winter' names only the region. By the ruling of 6 Dec 2026, a name that holds several areas of the set fills each of them, so all seven countries are filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “the West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "289110b1307356946633016ce307c912db082dc8e6b2442468ed5619c97c0a63",
+   "note": "'migrate ... to ... the West Indies […]'. 'The West Indies' is another name for the Caribbean islands, and they are named as a wintering place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plunge for fish",
+   "key_sha256": "21335ec44813a6bf728e47db7c318d3332c7ae5b061550090f29be5481267e83",
+   "note": "The title matches what stands under it: 'perched prominently... before plunging in […]', the 25 mph (40 km/h) dive 'while catching its prey', and the 1903 book's 'constantly plunge after their finny prey'.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wp:Ecology_and_behaviour/p2/s1",
+    "wp:Ecology_and_behaviour/p2/s1",
+    "food1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "202f915d839eb1c7128e871108329cd0faffae0ed1fd9a5cbcb15b5a65ca1254",
+   "note": "The ground 'measures from 28 […]' gives the 28–35 cm figure as the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "15d5cf8861dff90d0f7a62db531268a665346b99c77376868be58b710e7a2dd1",
+   "note": "The ground 'with a wingspan […]' makes 'Its wings, spread' a plain wording of wingspan, not of the wing alone.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1a1ecf5b1bc8f5345e2c582125044c41944f771bc7418d90ebfbe70d1cbef73d",
+   "note": "Everything under the title is length, wingspan, weight (113–178 g), head, crest, bill, the size of the sexes and their colours, so it is all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "58607084e6fe5a60d6ae0a8c694189d08b292872418df50fe72adc2020161a34",
+   "note": "The ground is Coues, Key to North American Birds, 1903, p. 574, a book of 1903, and the quote 'oftenest 6 or 8 in number' is its own words.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it burrow to a depth of",
+   "key_sha256": "ebe9508600cc0f5561de935d2a740ab25e7e5622d0e58122d84ae6c94b6db204",
+   "note": "Coues 1903, p. 573, says 'burrows to the depth of 6 or 8 feet in the ground'; the label and the figure follow it.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "73ad42ee58f6617d3ef9aa697fd49df683f38dd6725e83eb44d92618212f7d2a",
+   "note": "What stands under the title is the rattling call, the 1903 'loud rattling notes', pounding prey on the perch, and the male's territoriality: all behaviour and voice.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s1",
+    "size3",
+    "wp:Ecology_and_behaviour/p1/s3",
+    "wp:Ecology_and_behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "d372c8f47a7c6de347b57bcb289ac594b3cc9ca4fd4bb46fa1f93e49ba35ee8d",
+   "note": "What stands under the title is all range: breeding across Canada and the US including Alaska, winter moves, vagrancy, permanent residence, and Coues's 'N. Am., common everywhere'. The title claims no more than that.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "food2",
+    "range1",
+    "food2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The nest is a long tunnel that both parents dig into the bank of a river or into a bank of sand.",
+   "key_sha256": "4219fe26c6532ae4459e45e72a59b7609ae6fa26350ea535fbc8d2f4dc0ed36b",
+   "note": "The grounds say \"a horizontal tunnel […]\" and \"a long tunnel\". The line drops only \"horizontal\" and \"often slopes uphill\", which is an allowed omission.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s1",
+    "wp:Ecology_and_behaviour/p5/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the breeding season a male may strongly defend the space right around the nest, chasing off other belted kingfishers and predators alike.",
+   "key_sha256": "38a709e9ef3b66d7d4e032ebfd03f663bc4e9d2fc2546cbe684c7ffba5a057aa",
+   "note": "The line keeps the source's hedge \"males may also […]\". It also keeps \"chasing away conspecifics […]\" in plainer words.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "“N. Am.” is the book’s short word for North America. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: the United States (main part) and Canada are filled, each whole, and no other land of the continent",
+   "key_sha256": "bf3ef91f24a818cbe841f5a7bb775cde0f4f752bb8e89e29b31a2aed8efdb789",
+   "note": "\"N. Am.\" in a book titled Key to North American Birds reads as North America. The line openly states the 7 Dec 2026 ruling as the page's own rule and claims no more of the book than \"N. Am.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “N. Am., common everywhere”. The legend’s word rests on: “N. Am.” is the book’s short word for North America. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: the United States (main part) and Canada are filled, each whole, and no other land of the continent. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "28a90a98f241492ecb4b971947117d6a011a38ece15785b72e133be6bc89a65d",
+   "note": "\"N. Am., common everywhere, resident\" says the bird is found throughout North America, which takes in Canada, so the fill under \"Lives\" holds by the ruling. The book also says northern birds may be \"forced southward by freezing of the waters\", so the whole fill goes past what the book means; the rule allows that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “N. Am., common everywhere”. The legend’s word rests on: “N. Am.” is the book’s short word for North America. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: the United States (main part) and Canada are filled, each whole, and no other land of the continent. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0d63136f378411e0408a5031626fda9e76b11d8db9ad5e60a27af8c5842ca4b6",
+   "note": "\"N. Am., common everywhere\" covers the main part of the United States, and the 7 Dec 2026 ruling fills it whole under \"Lives\". \"Lives\" (it is found there) matches \"common everywhere\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4abf7e6ce62ea235e2504983031d8351333127ad343ee4363241030afd528d61",
+   "note": "Everything under the title is behaviour or voice: \"rattling call\", \"loud rattling notes\", pounding prey \"against its perch\", and territoriality \"in the […]\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s1",
+    "size3",
+    "wp:Ecology_and_behaviour/p1/s3",
+    "wp:Ecology_and_behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f2f15499edcb264e3a84cc7a4cd41e5349b49a379f94d396f3708a0d436fb0b2",
+   "note": "Everything under the title is about range: the breeding range \"across most of […]\", wintering in \"Mexico, Central America […]\", vagrant records, residency, and the map. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "food2",
+    "range1",
+    "food2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "“N. Am.” is the book’s short word for North America, and the map fills the continent whole for it",
+   "key_sha256": "50f57881d01b7f599db818c4e1f347ba9909e98f7ede77d08e6ade413dfaff45",
+   "note": "The book writes “N. Am., common everywhere”, and “N. Am.” is the short form of North America. The line describes how the map fills the continent and claims nothing about the bird beyond these words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book says “N. Am., common everywhere”, which names the whole continent, and the map fills North America whole for it, as one continent. “About this map” lists the book’s other words of place, which are not drawn.",
+   "key_sha256": "0400eec6780c15d73e3890e5eb5467ad2ec6700e3293f1c9ba555ab93fefc97d",
+   "note": "The book's words are “N. Am., common everywhere”. The map's account lists “Named in the book, not drawn: only forced southward by freezing of the waters; away from water in the West”, which matches the book's other place words.",
+   "rests_on": [
+    "range1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "North America is filled whole, as one continent, from a book of 1903 that says “N. Am., common everywhere”. Alaska is marked “Breeds”, and Mexico, the seven lands of Central America and the Caribbean (the West Indies of the lines below) are marked “Winters”, for sentences of Wikipedia’s. The first line below has the bird breed in Canada and the rest of the United States too; on the map they keep the book’s “Lives”. The south of the United States is not marked “Winters” by itself. Greenland is filled with the continent, though the lines below have only stray birds reach it. Venezuela, Colombia and the Guianas are not filled: the bird is only a rare visitor to their north. Hawaii, the Azores, Ireland and the United Kingdom are not filled: only stray birds reach them.",
+   "key_sha256": "ac96492cbcb6358d87548b435ab24fdcdffb94454e1150dc090f375e5514796a",
+   "note": "Every part of the note matches its grounds: the legend (Alaska breeds; Mexico, the seven Central American lands and the Caribbean winter), Wikipedia's breeding sentence (“within Canada and […]”), the wintering sentence (“southern United States”), “rare visitors to […]”, and the vagrant sentence (“accidental visitor … Hawaii, the Azores”, “extremely rare vagrant in … Greenland, Ireland … United Kingdom”).",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am., common everywhere”. The legend’s word rests on: “N. Am.” is the book’s short word for North America, and the map fills the continent whole for it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0c42c473fee5ea5efb977d2105eabe3711e6f8317097396d92c9668db7b2f370",
+   "note": "“N. Am., common everywhere” names North America by a shorter name and says the bird is found there, which is what “Lives” means. “Everywhere” covers every land the area holds, so no part of the area falls outside the book's words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "46fa0e11562551e5c95f924207fd348728b32f4da14ab9cac2eab694a8bf53d4",
+   "note": "The title stands over the range lines and the map, which say where the bird breeds, winters, stays and strays (“common everywhere” in N. Am.; breeding across Canada and the US; wintering south). “Where it lives” claims nothing beyond them.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "food2",
+    "range1",
+    "food2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book says “N. Am., common everywhere”, which names the whole continent, and the map fills North America whole for it, as one continent. “About this map” lists the book’s other words of place, which are not drawn.",
+   "key_sha256": "5d9b3bbfb42f85f8b7a829adb21163bb9cc786deab38859e5b97ebe85590cb17",
+   "note": "The book's words “N. Am., common everywhere” name North America as a place where the bird is found, which carries the Lives fill. The other place words, “only forced southward by freezing of the waters” and “away from water in the West”, stand in the map's list as named in the book and not drawn.",
+   "rests_on": [
+    "range1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "North America is filled whole, as one continent, from a book of 1903 that says “N. Am., common everywhere”. Canada, the main part of the United States and Alaska are marked “Breeds”, and Mexico, the seven lands of Central America and the Caribbean (the West Indies of the lines below) are marked “Winters”, for sentences of Wikipedia’s. The south of the United States is not marked “Winters” by itself. Greenland keeps the continent’s “Lives”, though the lines below have only stray birds reach it. Venezuela, Colombia and the Guianas are not filled: the bird is only a rare visitor to their north. Hawaii, the Azores, Ireland and the United Kingdom are not filled: only stray birds reach them.",
+   "key_sha256": "87d2d851ae5ca0bc444a92d5f8923f975492bc9097483db4cf406b1cf41c400b",
+   "note": "Each claim matches the map's list and the sentences: Breeds rests on “Canada and the […]”, Winters on “Mexico, Central America […] south of the US is not in the Winters list. “rare visitors to […]” and the vagrant records for Hawaii, the Azores, Greenland, Ireland and the UK carry the rest; Greenland's place in the filled continent is consistent with the picture's span.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the areas “Canada”, “United States (main part)” and “Alaska” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada and the United States including Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3419abb7bdcbedd0d276430a07e0037426ec5bfc8afff7c56157170fda14c433",
+   "note": "“breeding habitat is […]” names all three lands as breeding places. The hedge “most” falls on North America, not on these lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megaceryle alcyon",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "620",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "6a87599c5ac314bddb0bcac596e5f3d2760b84e691710302c6a311a0145cb6e1",
+   "note": "The title “Where it lives” stands over the book's range words, the map's legend and the Wikipedia sentences on breeding, wintering, residency and vagrancy, all of which say where the bird lives. It claims nothing beyond them.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "food2",
+    "range1",
+    "food2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  }
+ ]
+}

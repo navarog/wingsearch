@@ -1,0 +1,402 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cettia cetti",
+ "common": "Cetti's Warbler",
+ "card": {
+  "id": 69,
+  "common": "Cetti's Warbler",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 17,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "These birds often hide in deep brush, but reveal themselves with a loud song.",
+  "power": "This bird counts double toward the end-of-round goal, if it qualifies for the goal.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1837-2",
+   "leaf": 269,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     269,
+     0
+    ],
+    [
+     269,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "unnumbered page",
+     "text_layer": "CETTI WARBLER. Salicaria? Cetti. La Bec-fin bouscarle, ou Cetti.",
+     "text": "CETTI WARBLER. Salicaria? Cetti. La Bec-fin bouscarle, ou Cetti.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Cetti Warbler”, Salicaria? Cetti: the card’s bird under an older name",
+   "scan": "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1837-2",
+   "leaf": 269,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     269,
+     3
+    ],
+    [
+     269,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "unnumbered page",
+     "text_layer": "We have not been able satisfactorily to determine the true situation of this curious little Warbler: in its general contour and also in its actions, it strongly resembles the species of the genus Zroglodytes, or true Wrens, while at the same time it possesses many characters that ally it to the Reedlings, Sadicarie, among which we have provisionally placed it.",
+     "text": "We have not been able satisfactorily to determine the true situation of this curious little Warbler: in its general contour and also in its actions, it strongly resembles the species of the genus Troglodytes, or true Wrens, while at the same time it possesses many characters that ally it to the Reedlings, Salicariæ, among which we have provisionally placed it.",
+     "differences": [
+      {
+       "text_layer": "Zroglodytes",
+       "scan": "Troglodytes"
+      },
+      {
+       "text_layer": "Sadicarie",
+       "scan": "Salicariæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1837-2",
+   "leaf": 269,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     269,
+     6
+    ],
+    [
+     269,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "unnumbered page",
+     "text_layer": "M.'Temminck states in his Manuel that it has been killed in England; but on this pomt we fear that this eminent naturalist must have been misinformed, as we ourselves have never been able to ascertain the existence of any authenticated British-killed specimen.",
+     "text": "M. Temminck states in his Manuel that it has been killed in England; but on this point we fear that this eminent naturalist must have been misinformed, as we ourselves have never been able to ascertain the existence of any authenticated British-killed specimen.",
+     "differences": [
+      {
+       "text_layer": "M.'Temminck",
+       "scan": "M. Temminck"
+      },
+      {
+       "text_layer": "this pomt",
+       "scan": "this point"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1837-2",
+   "leaf": 269,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     269,
+     8
+    ],
+    [
+     269,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "unnumbered page",
+     "text_layer": "We are inclined to consider this bird as strictly a native of the southern and eastern portions of the European continent and the northern regions of Africa.",
+     "text": "We are inclined to consider this bird as strictly a native of the southern and eastern portions of the European continent and the northern regions of Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1837-2",
+   "leaf": 269,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     269,
+     10
+    ],
+    [
+     269,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "unnumbered page",
+     "text_layer": "M. Cantraine informs us that he has found it in the marshes of Ostia, on the borders of the Lake Castiglione, and in the neighbourhood of Rome generally.",
+     "text": "M. Cantraine informs us that he has found it in the marshes of Ostia, on the borders of the Lake Castiglione, and in the neighbourhood of Rome generally.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1837-2",
+   "leaf": 269,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     269,
+     11
+    ],
+    [
+     269,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "unnumbered page",
+     "text_layer": "It is abundant in Sicily, and Professor Savi states that it is a common species in Tuscany, where it breeds, building in large thickets near the ground: the nest is composed of the leaves and stems of dried grasses, and the eggs are of a reddish brown without spots.",
+     "text": "It is abundant in Sicily, and Professor Savi states that it is a common species in Tuscany, where it breeds, building in large thickets near the ground: the nest is composed of the leaves and stems of dried grasses, and the eggs are of a reddish brown without spots.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1837-2",
+   "leaf": 269,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     269,
+     16
+    ],
+    [
+     269,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "unnumbered page",
+     "text_layer": "All the upper surface of a deep rich brown, passing into blackish brown on the quills and tail-feathers; an obscure line of greyish white over each eye; throat and under surface greyish white, with a tinge of brown on the flanks; beak and feet brown.",
+     "text": "All the upper surface of a deep rich brown, passing into blackish brown on the quills and tail-feathers; an obscure line of greyish white over each eye; throat and under surface greyish white, with a tinge of brown on the flanks; beak and feet brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1837-2",
+   "leaf": 269,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     269,
+     15
+    ],
+    [
+     269,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "unnumbered page",
+     "text_layer": "The sexes appear to be perfectly similar in the colouring of their plumage, which may be briefly described.",
+     "text": "The sexes appear to be perfectly similar in the colouring of their plumage, which may be briefly described.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIGoul/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "range2",
+     "habitat1",
+     "nest1",
+     "size1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "voice1",
+  "range1",
+  "range2",
+  "habitat1",
+  "nest1",
+  "size1",
+  "look1"
+ ]
+}

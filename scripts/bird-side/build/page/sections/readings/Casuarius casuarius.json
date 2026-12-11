@@ -1,0 +1,914 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the world’s largest birds, and it cannot fly. Only ostriches are heavier.",
+   "key_sha256": "9a47391029a9d82561c51f9d020f9f6267a9943a062a6959b656c2d6d1409b09",
+   "note": "Grounds: \"large, flightless\" and \"among the largest […]\". The line says just this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male: 29.2–55 kg",
+   "key_sha256": "698f9d32b7c11602e8d32204efc9b2c7af7070f79b51ff32066fe51d933736b7",
+   "note": "Grounds: males weigh \"between 29.2–55 kg\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, up to: 76 kg",
+   "key_sha256": "c6f574975e903ed931703eda9eca5b417c03934540e53f75db6793f0f23c72b0",
+   "note": "Grounds: \"Adult female birds […] … to 76 kg\". \"A grown female, up to: 76 kg\" matches the upper bound.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest of today, on record: about 85 kg",
+   "key_sha256": "858dbe8c3648c3c42fc73206b2086cbeb701a90520f4439f63535d22669a920f",
+   "note": "Grounds: \"the largest contemporary […]\". The hedge \"about\" keeps \"around\", and \"of today, on record\" matches \"contemporary … recorded\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall it usually stands: 1.5–1.8 m",
+   "key_sha256": "22494575f052593160561510e3682416de4f34a8a4662c3a70571224dbf0792e",
+   "note": "Grounds: \"Typically, the bird […] … in height\". \"Usually\" keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "jump",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it can jump: nearly 2 m",
+   "key_sha256": "5feb8ea641e6caabc00261406fc5df3f0aed988878a13765aea8621e8b55844e",
+   "note": "Grounds: \"jump nearly 2 m … vertically\". The hedge \"nearly\" is kept.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "run",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are powerful: it can run as fast as 50 km/h. It is a strong swimmer too, able to cross rivers and streams.",
+   "key_sha256": "ce58293832a20f839ba672d06d8ca7d88d12be3bb85f90b29448cd32d4dffe71",
+   "note": "Grounds: \"With powerful legs … run at speeds […]\" and \"strong swimmers capable […]\". \"As fast as\" means the same as \"up to\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "sex",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is the larger bird, and the dominant one; the weight of a grown female can start at 46.7 kg. Her casque is longer, her bill larger, and the bare parts of her body brighter in colour.",
+   "key_sha256": "27f5e1cfde73d18add94eeea95398290c40d5aaa1c7918a43484b8b2bc85a8b9",
+   "note": "Grounds: \"the female is […]\" and \"Adult female birds […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "look",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird wears stiff, bristly black feathers. Its face is blue and its neck long; two red wattles hang at its throat, and a brown casque, like a horn, sits on top of its head.",
+   "key_sha256": "643d851a5bf41f28d049f178bfe200c59d9796548d3d87b5024e640a115210d9",
+   "note": "Grounds: \"stiff, bristly black […] … two red wattles … hanging down around […]\" and \"A horn-like […] … sits atop the head\". The line only leaves out the red cape and the measurements.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its first few months a young one wears soft, fuzzy, striped plumage. The casque and the grown bird’s plumage need around 4–5 years to develop fully.",
+   "key_sha256": "c389d17781228f105c2f93c5c234465b1f4b783e624837482aa489c2039581f5",
+   "note": "Grounds: \"juveniles with soft […]\" and \"around 4–5 […]\". The hedge \"around\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "casque",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its casque, in height: 13–20 cm",
+   "key_sha256": "e298a81e851b883266fa0b1395ee135b234c6ae96aeb705d1b492fa3c542c853",
+   "note": "The ground says 'measuring 13 to […]', which gives the same span, unit and dimension.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 9.8–19 cm",
+   "key_sha256": "5319777b20f21c128295a757f0f6d4b6de126f013d64ff9b9a2edd097ef90a6c",
+   "note": "The ground says 'The bill can […]', and the line gives the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "wattle",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wattle, in length: up to 18 cm",
+   "key_sha256": "3dfc955702c0c9acb554925d5e27f17cb0bc7ed5cecbbfc7d8a8b1bec0dfcad1",
+   "note": "The ground says 'two red wattles […]'. The line keeps 'up to' and says it of one wattle, which fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "claw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its inner toe’s claw: up to […]",
+   "key_sha256": "43248487453e025a1ea65b17098e56dfc9fa21c62db9d724dba14b39720b0286",
+   "note": "The ground says 'a dagger-like […]', which gives the same figure, hedge and part.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in tropical rainforest. It may also use savannah forest or mangrove stands close by.",
+   "key_sha256": "3ada39a1af9e2769b128e9a15629890f04dadb6788ddbcd6db2664529a4b413e",
+   "note": "The ground says 'mainly inhabits tropical […]'. The line keeps both 'mainly' and 'may'.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers land that lies below a certain height: 1,100 m in Australia, 500 m in New Guinea.",
+   "key_sha256": "7a80a33263d11857d13a100e94f66e47a40a899a75e731feb0bcf557b5b0c966",
+   "note": "The ground says 'prefers elevations below […] ... in New Guinea', and the line gives the same figures and places.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the forest floor it looks for seeds and fruit that have fallen. Some fruits and seeds that are poisonous to other animals it can digest safely.",
+   "key_sha256": "f1b6085710d90d6cafa26aedea77edcca0dc25f77c3123f3aeddac084f4b5d27",
+   "note": "The ground says 'forage on the […]'. The line keeps 'some'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It also eats fungi, some insects and other small creatures such as snails. Small animals such as frogs, fish, small birds and small mammals are eaten too, and so is carrion.",
+   "key_sha256": "e9e8b4f269b774c07436d5af7575427456b33eeb084784c8cd80d2a3d64ad41a",
+   "note": "The ground says 'other invertebrates (such […])' without saying they are small, so 'other small creatures' adds 'small'. The vertebrate part ('small vertebrates (such […]' match.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When there is little to eat, cassowaries, wild ones and kept ones alike, have been watched swallowing earth. Perhaps they are after extra minerals.",
+   "key_sha256": "3f1cf68186d20a6f546a21ed6d191457ec00514dedee9085d97dce1c59d240ea",
+   "note": "The ground says 'When food is […]'. The line keeps the hedge 'perhaps'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "c0cf51544e787e356c02aeb58ca5a8b54e5fae841b805e8845a951cf2fd27df7",
+   "note": "The ground says 'A clutch of […]', and the line gives the same span.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 50 days",
+   "key_sha256": "bcb039a007634ffbb6ae9c2594e7fdb5f6f4e63bc82b7737132bf029753e39c3",
+   "note": "\"The incubation period […]\": the hedge \"around\" is kept as \"about\", and the figure and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the male’s work: a mattress of plant stuff that he builds on the ground. Its thickness lets moisture drain off, away from the eggs.",
+   "key_sha256": "5f90858719f4eea809d7d06f6e4b12fe55bdc62f03efe17adb37850dbdb6ea11",
+   "note": "\"The male builds […]\" and \"thick enough to […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are his to sit on as well, and he alone raises the chicks.",
+   "key_sha256": "84320f7ff43dcdf1eeca699dd907dd192e7e7c8ba30920fa4fec31bc9246ae75",
+   "note": "\"The male also […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "nest-t",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, thick: 5–10 cm",
+   "key_sha256": "56eda04d88aa92945fe1dd1bfd8f50a11582a712726b2660c39bfd301b90d605",
+   "note": "\"5 to 10 […]\" matches the figure, the unit and the name.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "egg-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg, in length: 11.8–15.8 cm",
+   "key_sha256": "f51c8028bf94baea35a087dbc77f1c6280efa60eb2b006d3b10c6b5682ef908d",
+   "note": "\"measuring 11.8–15.8 […]\" matches the figure, the span and the name.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, wide: up to 100 cm",
+   "key_sha256": "ba8596e7a74f44efd4bcdfc0a044adb5dba5e1f060a6b8fc6ba7642e3e94379a",
+   "note": "\"up to 100 […]\" matches, and the hedge \"up to\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are bright pea-green at first, and the colour fades with age. Their surface is grainy.",
+   "key_sha256": "040618b4981f42d87b98fe3d37f6cb230318cbbefd44d459a2154594fd0f156c",
+   "note": "\"granulated surface and […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks hatch fully feathered. Within hours they can move about and explore.",
+   "key_sha256": "082727e09360ff38f219cb94754713bcc32d66ceb8bd7fa2c871baa1925918b9",
+   "note": "\"Chicks hatch precocial […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird that lives alone. Pairs form only for the breeding season. That is in spring or late winter, though the time varies a great deal.",
+   "key_sha256": "90b124821d99105765fddb0f8daf6570f183c0b91fb4dc8d4bba4fea4c0a2511",
+   "note": "\"a solitary bird […])\": the order of the seasons is swapped but the meaning and the hedge are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the mating season it gives a call like thunder. The rest of the time it hisses and rumbles.",
+   "key_sha256": "97e321374ad632ea077757790db022e7ff5c31725bf2715772ac0497103074fa",
+   "note": "\"a thunderous call […]\" carries the line.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a name for being dangerous to people and to other animals, and is often thought aggressive. It can kick with great force and leap quite high, and its claws are like blades.",
+   "key_sha256": "7dab9c7485bc68a64aa287d7664a23cbdeb08b1111d3f3281354d72476a8d92d",
+   "note": "Matches 'reputation for being […]', 'often regarded as aggressive' and 'can jump quite […]'; the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p1/s1",
+    "wp:Interaction_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet it rarely ends in death: just two people are reported to have been killed since 1900.",
+   "key_sha256": "63921aead14dfd086937b109f6f6457b6cb531a41c872b94e34e7137efe18bfa",
+   "note": "Matches 'deadly encounters ... are rare' and 'Only two human […]'; 'reported' is kept.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p1/s3",
+    "wp:Interaction_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 2003 study looked at 221 attacks by these birds; 150 were on people. Of those, 75% were by birds that people had fed.",
+   "key_sha256": "2e9c3771051e7aadf5448537dee9de27757b80c7be032c9a048625b28c24f1d0",
+   "note": "Matches 'A 2003 historical […]'.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p1/s5"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book, which calls this bird the Australian Cassowary (Casuarius australis), speaks only of the northern part of Australia; the map fills Australia whole. No land is filled for the book’s “New Guinea and the neighbouring islands”; “About this map” says why.",
+   "key_sha256": "4d97074a584c8edfb515b5edbcb3b56731aae8a3af03c756744d6ce40edea641",
+   "note": "The 1865 Gould book gives 'CASUARIUS AUSTRALIS ... AUSTRALIAN CASSOWARY' and places this bird only in 'the northern part of Australia'. It names New Guinea only for a 'previously described species', and the map text lists 'Named in the book, not drawn: New Guinea and the neighbouring islands', which supports the 'About this map' remark.",
+   "rests_on": [
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Indonesia, in Papua New Guinea and in the north-east of Australia.",
+   "key_sha256": "570f7c4e0ac563c0461ee47ad06faa36f242293456ee9e718680f99c4f46ae7d",
+   "note": "Matches 'distributed in Indonesia […]'.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1865 no specimen of this bird had yet come before science. The writer of that year’s book did not doubt that it lived in northern Australia all the same:",
+   "key_sha256": "f38f1fa269fdbed69a7637d97bde5f7d55918f4ac5d160e123e07bfcf61eb342",
+   "note": "Matches 'no specimen of this bird has been brought before the scientific world, we cannot, I think, doubt that a species of this form does really exist in the northern part of Australia'. The line places this in the 1865 book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He left one question open: was this a species already described from New Guinea and the islands near it, or an entirely new one?",
+   "key_sha256": "0aaefff153cd77ee5a64518d0e8848a46ccdaa34b756c29c55f24cbf7218e621",
+   "note": "Matches 'whether it be identical with some previously described species inhabiting New Guinea and the neighbouring islands, or entirely new, must remain for the present an open question'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2018 the IUCN rated the species Least Concern. Under Australia’s federal law, the birds of Australia are listed as Endangered.",
+   "key_sha256": "87fdfbc11a8be80c44558d10f96054a80bf9e8aec513c9ab067d172389da50ef",
+   "note": "Matches 'evaluated as Least […] ... IUCN' and 'The Australian population […])'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "pop-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "All of them, a 2002 study’s estimate: 10,000–20,000 birds",
+   "key_sha256": "515d61daf4eede5a7565ed9edb0ace5a12f430756a9021a13570dd8608b936e4",
+   "note": "Matches 'between 10,000 and […]'; the figure is the whole count, set apart from the 1,500–2,500 in Australia.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "pop-a",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia, estimated in June 2023: about 5,000 birds",
+   "key_sha256": "b6e2812d659c6aedd0ce902f8093e72792782d1c6666719979b5c5806cd25bbc",
+   "note": "Matches 'published ... in June 2023 […]'; 'about' keeps 'around'.",
+   "rests_on": [
+    "wp:Conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its habitat keeps shrinking, partly through logging, and in some areas it is hunted too much. Feral animals eat its eggs, and birds die on the roads. Road-building, hunting and feral animals are the worst of it.",
+   "key_sha256": "75d9486d176dee56050b3aae0c7e3b5a908b85610aacf310f9e07273c30e3c22",
+   "note": "The grounds carry 'ongoing habitat loss […])', 'overhunting in some areas', 'feral animals eating […]' and 'Road-building, feral […].' The hedges 'some' and 'in some areas' are kept as 'partly' and 'in some areas'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feeding by people can draw cassowaries to places where people live. That raises the risk that a vehicle hits them, a major cause of death for this bird.",
+   "key_sha256": "54b5fa6d3917bf06f27b59055e0eda0a2491b8432c56bb0f02cdf6d817b03b01",
+   "note": "The grounds say 'Feeding by humans […].' The line keeps 'can' and 'a major cause'.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p4/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 2021 study showed that large reserves had let the species recover. In March 2023 the authors of another study judged that it no longer meets the EPBC Act’s criteria for a threatened species.",
+   "key_sha256": "4cf8ef3ca5e98befb0f0b625bd42ef7253c305b34949cddc2b5fff5c446920bf",
+   "note": "The grounds say 'extensive reservation had […] that a March 2023 study listed species 'which the […].' Leaving out the journal's name is no fault.",
+   "rests_on": [
+    "wp:Conservation/p3/s5",
+    "wp:Conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2026 scientists found that its casque glows under ultraviolet light, in patterns unlike those of the northern cassowary.",
+   "key_sha256": "23978d0fbe1947f804dba31fe9da28d95b9d3cdc31699f5e28d5d84d9dd73d8c",
+   "note": "The grounds say 'In 2026, scientists […].'",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An article of 2017 suggested that the bunyip of myth may go back to meetings between Aboriginal people and this bird.",
+   "key_sha256": "4445f9c538a36c78d9230f99d001b36c0c73e6a84807004e3df0f6ac5b28187a",
+   "note": "The grounds say 'In a 2017 […].' The line keeps 'suggested' and 'may'.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p5/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Queensland’s road department has tried out a system that uses AI to notice these birds near a road, together with warning signs.",
+   "key_sha256": "9ab0350c7b3c5d89e526188a9100f90b8e22325ab1de5e6a8ceda3d0af4ab177",
+   "note": "The grounds say 'Department of Transport […].'",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deadly accidents may have dropped by up to a third. But a lower speed limit came in around the same time, and may have muddled the numbers.",
+   "key_sha256": "e35777662bac04e59b6d601ee163d4fd43c2e2dfa3b119e9cb9c5dbda50fc085",
+   "note": "The grounds say 'may have resulted […].' Both hedges and 'as much as' are kept.",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus was the first to describe it, in 1758, from a specimen that came from Seram; he named it Struthio casuarius. Casuarius comes from kesuari, what the bird is called in Malay.",
+   "key_sha256": "d63f519f2811a79922f18b2ddea8e5831686310419604c91e5c59ba458f68270",
+   "note": "The grounds say 'first described by […]' and 'Casuarius casuarius is […].'",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other English names are double-wattled cassowary, two-wattled cassowary and Australian cassowary.",
+   "key_sha256": "63233ea399c1bf20e171f6cc0c87ff38d195e29fb9ae811155ba6e321d96bf3d",
+   "note": "The grounds name the common names 'double-wattled cassowary […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three species of cassowary are alive today. The other two are the northern cassowary and the dwarf cassowary. Cassowaries and emus belong to one family.",
+   "key_sha256": "9d066fcb423df13adae44c299506d63f29783447434a913c998ab44777475f56",
+   "note": "The grounds say 'one of the […]' and 'both being in […].'",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Southern cassowary”, the revision of 20 November 2026: no sentence gives one, nor does its box, a list, a table or a caption; the article calls the bird flightless. Wikidata, item Q375790, as it stood on 14 November 2026: no wingspan. Gould, 1865, p. 206: the one passage held gives no measure.",
+   "key_sha256": "91e435a9dd3dcc8770a44e42e943efdcf117c622c361317a9869ab18997095f1",
+   "note": "No sentence, box row, list, table or caption of the article gives a wingspan, and the lead calls the bird \"flightless\". Wikidata has no P2050. The book's passages give no measure, though the file holds two (a heading [s] and [range1]), not \"one\"."
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "800e714f9258a1b00176a2f9ad47c70264bc1490a377b99d675649c5be60b335",
+   "note": "The picture under \"fruits\" shows cherries, held as a \"stand-in\". The diet sentence names \"fallen fruit\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “New Guinea and the neighbouring islands”, and the map does not draw it: the book names them as the home of a species described before, and leaves open whether this bird is the same: it does not say that this bird lives there.",
+   "key_sha256": "cf5acf48c8929e391ef5c67b3cadc353e7751b8ddd1ab97c6dfa20c6f47b65ce",
+   "note": "Gould names \"some previously described species inhabiting New Guinea and the neighbouring islands\" and says whether this bird is identical \"must remain for the present an open question\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia is filled from a book of 1865: whole, though the book speaks of its northern part and Wikipedia’s article of the north-east alone. Indonesia and Papua New Guinea are filled whole for a sentence of Wikipedia’s, which names the two lands and no part of either.",
+   "key_sha256": "9ce556b2e5fce1bceb2adf0a62485209b4edd2434544d637e19fd7fa5b6337e0",
+   "note": "The book says \"the northern part of Australia\" and Wikipedia says \"northeastern Australia\". The sentence \"distributed in Indonesia […]\" names Indonesia and Papua New Guinea whole, and the map lists all three under Lives.",
+   "rests_on": [
+    "range1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 2002 study put Australia’s share at 1,500 to 2,500 birds.",
+   "key_sha256": "fdef31c07d2090b20ec27d53098be07f52d847deaf210d1566c46a032e72d1f9",
+   "note": "\"between 10,000 and […]\". \"Put ... at\" keeps the sense of an estimate.",
+   "rests_on": [
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a species of this form does really exist in the northern part of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a63479a7dc99ea905220591db27b2983637c5a825f1fc647deb17cc239fc3b8f",
+   "note": "The book says \"a species of this form does really exist in the northern part of Australia\", which names Australia as a place where the bird is found. It means only the northern part, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "36fb5efb8515b563735b36f895a94185955e7d1c390f9750a4357ac41e9a48bc",
+   "note": "\"The southern cassowary […]\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Papua New Guinea” is filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "72dd8dceebcf67b63e45cd5cc3da8d73b7830d0ea69029b3eca022a6c8dfdb14",
+   "note": "\"distributed in ... Papua New Guinea\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bc36b765d58f96dfc70612ebf65e51cddaa6ce7c8aa195fc1ab996e48b5abf81",
+   "note": "\"listed as Endangered […]\" is a national and state listing, not a Red List status.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cff70d3c39ba9242e99ddb607fc49077d10e50d945afa2c7851506b96386a10f",
+   "note": "The Nature Conservation […]) statuses are a state's law and concern populations, not the bird's Red List status.",
+   "rests_on": [
+    "wp:Conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8d3a101af50b8ee36e8c880bba9a9792cbd444130b8338a67ae061afd469fea0",
+   "note": "The sentence speaks only of species that no longer meet […] under the EPBC Act, an Australian law, and not of a Red List (IUCN) status. It states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "be182dd644d67e138eca836771b3f6fb583b8a3757f79185d5ed4fd9e6202980",
+   "note": "The sentence says only that the team looked at species listed as […]. That listing is under the EPBC Act, so it states no Red List status of the bird.",
+   "rests_on": [
+    "wp:Conservation/p3/s7"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A giant that cannot fly",
+   "key_sha256": "ca1017d5b8c6182c8550477648c541346684ab958b6aa54fe35dddddfaf8314b",
+   "note": "The grounds say the bird is \"a large […]\" and \"among the largest […]\". \"A giant that cannot fly\" claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "bceff1d7b7e6e90c4dd98a8cf289ebb9a5b5890b54724919b5081915e82185fe",
+   "note": "What stands under the title gives the bird's size (weights, casque, bill, wattle and claw measures) and its look (plumage, blue face, red wattles, brown casque). The title fits that and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Breeding/p2/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It also eats fungi, some insects and other animals without a backbone, such as snails. Small animals such as frogs, fish, small birds and small mammals are eaten too, and so is carrion.",
+   "key_sha256": "15f3c645fa06ca5b0e3e7c24348d7c35a15cf82bdaf7c581430d40b044006c95",
+   "note": "The grounds read \"fungi, and some […]\". The line keeps the hedge \"some insects\", puts 'invertebrates' and 'vertebrates' in plainer words, and leaves out eggs and nestlings, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Casuarius casuarius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "When the 1865 book was written, no specimen of this bird had yet come before science. Its writer did not doubt, all the same, that such a bird lived in northern Australia:",
+   "key_sha256": "111285414ee8229e3da5a7678d3efc7ba049e064976318a76004e050d8d45d86",
+   "note": "The book's words carry the line: \"Although no specimen of this bird has been brought before the scientific world, we cannot, I think, doubt that a species of this form does really exist in the northern part of Australia\" (Gould, Handbook, 1865). \"Did not doubt\" fairly renders \"we cannot, I think, doubt\" as the writer's own stance, and leaving out the open question of the bird's identity is an allowed omission.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

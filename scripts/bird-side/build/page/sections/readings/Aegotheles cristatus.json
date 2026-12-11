@@ -1,0 +1,833 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No night bird in Australia is smaller, and none is more common.",
+   "key_sha256": "3b76f27888a7d651fa4376686bb4a3e8e73511f15f3f7d89d5d6e695c8a33253",
+   "note": "The grounds say \"the smallest nocturnal […]\" and \"the most common […]\"; the line says just that.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it the Owlet Nightjar. Its habits, the writer says, differ most remarkably from those of its family and come so close to those of the smaller owls that it was given that English name.",
+   "key_sha256": "4bf8407fac067e7871a3d77084dc0f45301672ee8fabd783f08e8be2f173e6bd",
+   "note": "Gould's 1865 Handbook gives the heading \"OWLET NIGHTJAR\". It says its habits \"differ most remarkably from those of the other members of the family\" and \"assimilate so closely to those of the smaller Owls, that the English name of Owlet Nightjar has been assigned to it\".",
+   "rests_on": [
+    "H:s",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "owl1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like the owls, says the 1865 book, it holds itself upright, sets out the feathers round its ears and neck, and can turn its head in every direction, even over its back: a habit it is constantly practising.",
+   "key_sha256": "fdee808c08b1e32393a6f6dca662bfe76d8ab8d5e68a6eb2d5782b7183323a9f",
+   "note": "The book says it \"resembles that tribe of birds in its erect carriage, the manner in which it sets out the feathers round the ears and neck, and in the power... of turning the head in every direction, even over the back, a habit it is constantly practising\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 21–25 cm",
+   "key_sha256": "61e9ead3ac34365c62c6e194c2a39741798ca21c690b3cb4b55b54e798980e64",
+   "note": "The sentence says \"It is 21 […]\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is grey above and white with bars in front. On its head, dark and pale make a clear pattern.",
+   "key_sha256": "8080071a0953e12a03ba2b3b5e6cd9237a4f34041b136cd8310ce762e892deba",
+   "note": "The sentence gives \"grey upperparts and […]\"; the line is a plain restatement.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "eyes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eyes are big and dark. Unlike those of many other night birds, they do not shine back when a light falls on them.",
+   "key_sha256": "fe6f26a8f8f16e766791d79d9402806d2387a9ad9914893f6c9d81d0293db014",
+   "note": "The sentence gives \"large dark eyes […]\"; the line keeps \"many\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "morph",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In northern Australia a female can also be rufous, a reddish colour. That form is missing from the coast of the south-east. Desert birds are paler overall.",
+   "key_sha256": "c5145c12d957dab2726b7cf004b0917957ecf0cfb1cca29ce894dabb7a4ba7be",
+   "note": "The grounds say \"In northern Australia […]\", that it \"is not found […]\", and that plumage is \"overall […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of country, such as mallee scrub, open woodland and tropical woodlands, and now and then rainforest, open grassland or mangroves.",
+   "key_sha256": "808a4e7601f7cd9f66a1a4e9e1e91284a9fc9afff6d87587613068bc78884595",
+   "note": "The habitats listed match the source. The line keeps the source's \"occasionally\" for mangroves, open grasslands […], as \"now and then\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "adapted",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is built for open woodland: its wings are more pointed and its feet larger than those of most of its family, which live in dense forest.",
+   "key_sha256": "0534c6be399ac9a11642214c7518a41a7aad57aa02b476f1dfd929ec8448ffba",
+   "note": "The source says \"adapted to live […]\". The line keeps \"most\" and only leaves out the caveat about some individuals in Queensland and […].",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "hab-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found it alike in the densest brushes near the coast and in the thinly wooded country inland.",
+   "key_sha256": "cd82cd60e4f3e26ed6e5f495f29c49c7a2ed41a577c37c7ae5328b4d550b20b3",
+   "note": "Gould's 1865 book says it inhabits \"alike the densest brushes near the coast, and the more thinly-wooded districts of the interior\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "towns",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia it also turns up in suburbs and at the edges of towns. A study there found it more likely in places with rivers or other waterways than in places without.",
+   "key_sha256": "62f0056af0dde246f9f033b9e582bc5c6f1460e5672601b131d26e550e971dc0",
+   "note": "Matches \"can be found […]\" and \"a study in […].\"",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "eat-line",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects of most kinds are its food, above all ants, grasshoppers and beetles.",
+   "key_sha256": "2419c9bec8cb6c679de758737c6d9ec8d4d73af5ccfc18364441fdbd30af00f5",
+   "note": "Matches \"feeds on most […]\". Only the order of the three is changed.",
+   "rests_on": [
+    "wp:Hunting_and_diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "eat-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: by day it keeps to hollow branches and the boles of the gum-trees, and it sets out as night comes on in search of insects, particularly small beetles.",
+   "key_sha256": "5f363ca934c25ecb347513e659937be762c91beae3c214c1dda2a8498b687b01",
+   "note": "The grounds give Gould's Handbook to the Birds of Australia, 1865, a book. \"hollow branches ... and the boles of the gum-trees, sallying forth as night approaches in quest of insects, particularly small Coleoptera\" is rendered faithfully, with Coleoptera as beetles.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts at night from a perch: it dives off and snatches an insect out of the air, from the ground, or from a trunk or a branch, as a flycatcher would.",
+   "key_sha256": "1ba3d9ae5350636cb834e0f543df8d4d680559537362e8d733627f8cb7f894c9",
+   "note": "Matches \"feeds at night […].\"",
+   "rests_on": [
+    "wp:Hunting_and_diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "moon",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is considered “lunarphilic”: a bird that prefers to hunt on nights when the moon shines. It hunts at dawn and dusk too.",
+   "key_sha256": "8f99c9032090c86aedfb3fe58ada3b207e84118a41b05953985c75afc71fa93b",
+   "note": "Matches \"considered 'lunarphilic', which […]).\"",
+   "rests_on": [
+    "wp:Hunting_and_diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "fullmoon",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On nights of full moon, though, it hunts less: only enough to meet its need for energy. The likely reason: it is rather small, and predators catch it more often than they catch its relatives.",
+   "key_sha256": "719e231c5fcf642b3fc91ccce1ccba7bc416ee917d9d0e8901df71aa2705fc7f",
+   "note": "Matches \"relatively small ... higher rates of […].\" The hedge \"likely\" is kept.",
+   "rests_on": [
+    "wp:Hunting_and_diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "ffc5610d88c1e73363940c277d0e539ff0af7bbaef11466fb12c1702d7f486b0",
+   "note": "Matches \"Three or four […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "down",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days a chick wears its white down: about 10 days",
+   "key_sha256": "cbd2d63a3c984e59c6a44e3c65afa0468e802534fd07cd64c387c439752c8ae4",
+   "note": "Matches \"dense white down […]\". The figure is the span of the white down, and \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "nest-line",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is mostly in a hole in a tree, though other holes and crevices serve too. The two birds of a pair both bring leaves into it.",
+   "key_sha256": "f6f11b42888be2ad10f4e143bd3587a8cf5bef96f4ba3f3b5d243ba1d3fa0132",
+   "note": "Matches \"nests mainly in […]\". The hedge \"mainly\" becomes \"mostly\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "nest-leaves",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eucalyptus leaves are added often. It is thought that they work as a helpful insect-killer.",
+   "key_sha256": "e3043ca1502bb1caffcb693350fde94c8562b7b566c586a3f7e8e508758dc493",
+   "note": "Matches \"It is thought […]\". Both the hedge and \"frequent\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "eggs-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says the eggs are laid in such holes with no nest made, and are perfectly white and nearly round. Their size, in the book’s own measures:",
+   "key_sha256": "bb0028dfcacfbdcff58fca237254e51867c280e2e9a669b3d30e51f22df29d2b",
+   "note": "The grounds say \"In these holes, without forming any nest, it deposits its eggs, which are … perfectly white, nearly round\", and Gould's Handbook is dated 1865. The line leaves out the number of eggs, which is allowed.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs are thought to stay together for life. They breed from August to December; both parents feed the chicks, which are fledged, ready to fly, after a month.",
+   "key_sha256": "0cd2fe567511423d2f03a9644ab93cb1821befa497d25b88d50b151bf753e177",
+   "note": "The grounds say \"thought to mate […]\" and \"Both the adults […]\". The hedge \"thought\" is kept, and \"ready to fly\" is only a plain gloss of \"fledge\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "broods-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says each pair rears at least two broods in the year. Its writer knew of young taken in Tasmania in October, and got eggs in New South Wales in January.",
+   "key_sha256": "a169572b00460ed57c7841f10ab874d91b750b0f437141920583dc7a5e68aa17",
+   "note": "The grounds say \"At least two broods are reared by each pair … during the year\" and \"young to be taken in Tasmania in October, and in New South Wales I have procured eggs in January\" (1865).",
+   "rests_on": [
+    "nest4",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "torpor1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is well known for often going into torpor: a state in which the body turns down its workings, its heartbeat and its temperature. In the Australian winter this often happens every day.",
+   "key_sha256": "5307a2e8c9c5658a3e01806005680d99ea4d7267ad612f69bf82a8f036a85ba5",
+   "note": "The grounds say \"well known for […]\" and \"reducing the body's […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Torpor/p1/s1",
+    "wp:Torpor/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "torpor2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually this happens once in a day, about dawn, and lasts 3 to 4 hours. It tends to happen when the air is colder than 6.8 °C, though it may happen with the air as warm as 14.5 °C.",
+   "key_sha256": "dc23b298e83deafb8de03098e7d774a12d98e3bd5b2367fa55ac516470ef3652",
+   "note": "The grounds say \"usually enter torpor […]\" and \"tend to enter […]\". The hedges and figures match.",
+   "rests_on": [
+    "wp:Torpor/p1/s2",
+    "wp:Torpor/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "move",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From one roost to the next, on average: about 300 m",
+   "key_sha256": "010c4c258925dc306b3667f5e711b07a424a34d3d864586ccf90f037bb92694e",
+   "note": "The grounds say \"On average they […]\". Both \"on average\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Roosting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "stay",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days between moves, on average: 9 days",
+   "key_sha256": "6d575dd0ed64dd16fc70579347f4f15d4fe295f303c621d583a7f145163c9250",
+   "note": "The grounds say \"On average they […] … every nine days\", which matches the name and the figure.",
+   "rests_on": [
+    "wp:Roosting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "threat",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disturbed, it is often quiet and passive. A few people have told of birds that flattened themselves or puffed up to look bigger, swayed from side to side, opened the mouth wide and hissed.",
+   "key_sha256": "e2318e121765acd93f16b134a83c9061b9a8be93ad3b668421c6f93daa604477",
+   "note": "The grounds say \"often quiet and […]\" and \"a few anecdotal reports … flattening themselves or […] … and hissing\". The line leaves out the pink gape, which is allowed.",
+   "rests_on": [
+    "wp:Threat_display/p1/s1",
+    "wp:Threat_display/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "hiss-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: attacked in its hiding-place, it gives out a loud hissing noise.",
+   "key_sha256": "f9b5ed58d104d0b3c86cd1c8c1f2b56cef02c0e9708b57648ef420a977c3dfc5",
+   "note": "The grounds say \"When assailed in its retreat it emits a loud hissing noise\" (1865), and \"attacked in its hiding-place\" is a fair plain rendering.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of its southern portion and cannot yet say how far north the bird is found. Swan River and Queensland, which it names as the two ends, are not drawn as places of their own.",
+   "key_sha256": "ab760ae710369b8742311a98f51cc1dbb02f5bac1b6039e5923055055c2add96",
+   "note": "The legend fills \"Australia (main part)\" for \"throughout the southern portion of Australia\", and the line itself says the book means only the south and that \"time … can alone determine how far it may be found to the northward\". The map's text lists \"from Swan River … to Queensland\" as named in the book but not drawn, which matches the line.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found right across Australia, and in the south of New Guinea too.",
+   "key_sha256": "47890d753a801b003f9f063a1735d97dfbf3434294641b99394dad0878fe4009",
+   "note": "'found in open […]'. The line leaves out the habitat, which is allowed, and 'right across' matches 'across'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it a stationary species. How far north it lived, the book could not yet say:",
+   "key_sha256": "c4a3604b4171f3a3a31dac67304961befebc69ec46030c05e65f451a95e293ff",
+   "note": "Gould's Handbook, 1865: 'it is a stationary species' and 'time... can alone determine how far it may be found to the northward'. The kind of source and the year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Logging, and clear-cutting for building and timber, take away places where it can nest and roost. Bush and forest fires, which climate change has made fiercer and more frequent, are a serious danger to the trees it uses.",
+   "key_sha256": "09fb29d09d278d1424f2136af0b5015aca8ffe177fcb6d35d4d3c901fef89a9a",
+   "note": "'threatened by logging […]' and fires 'increased in intensity […]'. 'Building' is a plain word for 'development', and 'serious danger' is a fair rendering of 'significant risk'.",
+   "rests_on": [
+    "wp:Status_and_management/p1/s2",
+    "wp:Status_and_management/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Introduced predators such as cats and foxes are a danger to it. Pesticides are a risk to its food, since it eats mainly insects.",
+   "key_sha256": "4f1d827c924e0abe46e7ee8d4940077a739d6329edb6d619cfc56fd5d94cf8e9",
+   "note": "'predation risk from […]' and 'Because they are […]'. 'Mainly' keeps the hedge of 'primarily'.",
+   "rests_on": [
+    "wp:Status_and_management/p1/s3",
+    "wp:Status_and_management/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an adaptable bird, and people put up nest boxes for it.",
+   "key_sha256": "8bd785665760f1683126d2376a36b2781e83dfa284fd9787f0b245f1dfa287bd",
+   "note": "'Australian owlet-nightjars […]'.",
+   "rests_on": [
+    "wp:Status_and_management/p1/s1",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells how people found one: they tapped with a stone or a tomahawk at the foot of a hollow tree. Then, it says:",
+   "key_sha256": "64814394201a021a7b6ab187d262747baefde0b49f1a1f23151b2a77ecd8fee3",
+   "note": "Gould 1865: 'the usual mode of ascertaining its presence is by tapping with a stone or a tomahawk at the base of the hollow trees'. The line describes the method and claims no more than the book does.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Tasmania it has been recorded roosting in forestry boom gates. Now and then, when such a gate is opened, a bird that was roosting inside is sent flying.",
+   "key_sha256": "fe83150aa1226e8c2fd1b94b75f0c53d94f7c403b3325ee2aceb383a2e7d3d26",
+   "note": "'there are records […]... that were roosting inside'. 'Now and then' keeps the hedge of 'occasionally'.",
+   "rests_on": [
+    "wp:Roosting/p2/s1",
+    "wp:Roosting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is itself hunted by a bat: the ghost bat, another meat-eater of the night.",
+   "key_sha256": "4b52f5c91298a44443fcc901b814d7ddab3a76a2166225a488a1919b3d843170",
+   "note": "'The species is […]'.",
+   "rests_on": [
+    "wp:Hunting_and_diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the fairy owl or the moth owl. To the Warlpiri people, in whose culture it has an important place, it is Jarlajirrpi.",
+   "key_sha256": "c13f48fc12c4fa17c490187d0b0bf79c8c521fb9f78e6d90891c1ddd883f62b7",
+   "note": "'colloquially known as […]' and 'have an important […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George Shaw, an English naturalist, formally described it in 1790 as Caprimulgus cristatus, from a specimen that came from New South Wales.",
+   "key_sha256": "b3a80549575a5e66c3eb05a29f0b53a5ba1452e48e5f09ca0da276254799edd5",
+   "note": "'formally described as […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1865 book the scientific name is Ægotheles Novæ-Hollandiæ, not today’s Aegotheles cristatus.",
+   "key_sha256": "1c70e025939dac4acf8fbb09b66b52fff33a1aa18477bd87a23d3c2de56a4761",
+   "note": "The 1865 Gould heading reads \"ÆGOTHELES NOVÆ-HOLLANDIÆ\", and Wikipedia gives today's name as \"Aegotheles cristatus\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cristatus is Latin. It can mean “tufted”, “plumed” or “crested”.",
+   "key_sha256": "7a87e289e93096bd1d9808bf19ee0f1ffd4a2fae7f4edd00bc09ed4ff179e5c6",
+   "note": "Wikipedia: \"cristatus is Latin […]\"\". The line keeps all three senses, in another order.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Australian owlet-nightjar”, the revision of 5 October 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q781928, as it stood on 14 November 2026: no mass. Gould, 1865, pp. 79–81: the passages held of the bird’s account give no weight.",
+   "key_sha256": "ade1ba5ae1ace698010ff7d4976b227cc69eca0205cbbb4c8704a1eee4b109f0",
+   "note": "No weight stands in any sentence, list, caption or the box of the article. Wikidata has no P2067 statement, and the Gould passages (pp. 79–81) give no weight."
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Australian owlet-nightjar”, the revision of 5 October 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q781928, as it stood on 14 November 2026: no wingspan. Gould, 1865, pp. 79–81: the passages held of the bird’s account give no measure of the wings.",
+   "key_sha256": "8787bcee770146a54c4559e18d8f9a5328bdc6798b77a3d9141d25f0f3bf1aa6",
+   "note": "The article speaks only of \"more pointed wings\" and gives no wingspan anywhere. Wikidata has no P2050, and the Gould passages give no measure of the wings."
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”. The three words are Wikipedia’s.",
+   "key_sha256": "2411bc3a0745639db7095fff82b33838f67d580c1ad28e965ea317ac626c61b1",
+   "note": "The picture under \"beetles\" is described as like an Egyptian scarab and is held as a stand-in. \"beetles, grasshoppers and ants\" are the words of Wikipedia's sentence \"It feeds on […].\"",
+   "rests_on": [
+    "wp:Hunting_and_diet/p1/s6",
+    "wp:Hunting_and_diet/p1/s6",
+    "wp:Hunting_and_diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Swan River on the western coast to Queensland on the eastern”, and the map does not draw it: the two ends of a stretch (“from … to …”): a river, whose name no area of the map’s set has, and a state that gets no fill of its own inside the mainland, which is filled.",
+   "key_sha256": "d6aa87483be3be333ac6951026c9b102cf6d983862d3c402e5e21d80153d6755",
+   "note": "\"from Swan River ... to Queensland\" gives the two ends of a stretch: a river and a state. The map fills \"Australia (main part)\" and gives Queensland no fill of its own.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “how far it may be found to the northward”, and the map does not draw it: a direction, and the book says that only time and exploration can tell how far.",
+   "key_sha256": "c2947c9ffd5ac366af7e9b8a02e0680814f4f985fd37b1e5a5ff82b164af90db",
+   "note": "Gould: \"time, and the continued exploration of that vast country, can alone determine how far it may be found to the northward\". This is a direction, left open as the note says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865, which names Tasmania and the south of Australia. New Guinea is not drawn: the first line below has the bird in its south.",
+   "key_sha256": "a3458773ec068ff066d5477fd12b66c63197c95d617aa44982eb3e592726754d",
+   "note": "The map lists Lives: Australia (main part) and Tasmania, from Gould 1865's \"every part of Tasmania\" and \"southern portion of Australia\". New Guinea is not filled, and Wikipedia's line has the bird \"in southern New Guinea\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “throughout the southern portion of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "12ee03ad99b8a781fe592d465cec3ac7d6f4533cc5772acfb8400859dc52fb14",
+   "note": "Gould says the bird is \"found ... throughout the southern portion of Australia\", which names Australia apart from Tasmania. The book means only the south, but the rule allows filling the whole area, and \"found\" fits Lives.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “being found in every part of Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a636dd8f14c62c5986aebcac9527a8561bf299b5380ebfe3ff9d220b308c0960",
+   "note": "Gould: \"being found in every part of Tasmania\". This names the area and says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4fd47f1f7a711c7404c1684eef52061ba36c481d1a3a7ec5501547458ef99c62",
+   "note": "The ground says only \"it is not […]\". It names no other Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "121546a3e07fac845a25ccc8031320409e11b5ef4951c9880fffb7c8d0aa8675",
+   "note": "\"are considered a […]\" matches least concern and gives no newer year.",
+   "rests_on": [
+    "wp:Status_and_management/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s smallest night bird",
+   "key_sha256": "6a37f68797bee2bc7e2adac223146b6f2dda1cd033646a27c8733535ee1d14ba",
+   "note": "\"It is the […]\" carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "H:s",
+    "nest1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6b084bb2b6fc6922025cf818dce818c7d1639631e094f31c83ac75b2eeb5a5c5",
+   "note": "Under the title stand the length \"21–25 cm long\" and the plumage, eye and morph descriptions, all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "3728d70debc875192f3d7f1933709c3bffeeae584304d2eb319b1c2d6ec0fc8e",
+   "note": "The quotation is from John Gould's Handbook to the Birds of Australia, 1865, a book. It says the eggs are \"four or five in number\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the female sits on them",
+   "key_sha256": "bb5b7fa9ce5f40731bc769e0f17030ebf3f99e2cacb96fe544f306d9380117b0",
+   "note": "\"incubated by the […]\" carries the name and the figure.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grey down comes next, and then a young bird’s feathers.",
+   "key_sha256": "9c89ad089003a42627ee4cc6e61ccf62d8858c6741e4ae5278e1201bc14c1424",
+   "note": "\"replaced by grey […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main calls grown birds appear to have, in Wikipedia’s words",
+   "key_sha256": "07903269bec4c10b9098b62aadacd82717913c3ae97767c304b04265fddfff53",
+   "note": "\"Adult Australian owlet […]\" keeps the hedge \"appear to\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9a76c9a8e19154a011e6d2deca8ecc71e78080e0aa23b3fffe0a2e535195654f",
+   "note": "Under the title stand torpor, roost moves and the reaction to disturbance, which are behaviour, and the calls and hissing, which are voice.",
+   "rests_on": [
+    "wp:Torpor/p1/s1",
+    "wp:Torpor/p2/s1",
+    "wp:Torpor/p1/s2",
+    "wp:Torpor/p1/s5",
+    "wp:Roosting/p1/s2",
+    "wp:Roosting/p1/s2",
+    "wp:Threat_display/p1/s1",
+    "wp:Threat_display/p1/s3",
+    "habits2",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegotheles cristatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”. The three words are Wikipedia’s.",
+   "key_sha256": "7b7e08e109221c7aa932a69f27b0a26edff34ad48e63b14b8793665cf4c33f84",
+   "note": "The picture is described as a beetle that looks like an Egyptian scarab and is held as a stand-in for \"beetles\", so calling it a scarab beetle that stands for beetles is fair. The words beetles, grasshoppers and ants are all in the sentence \"It feeds on […].\"",
+   "rests_on": [
+    "wp:Hunting_and_diet/p1/s6",
+    "wp:Hunting_and_diet/p1/s6",
+    "wp:Hunting_and_diet/p1/s6"
+   ]
+  }
+ ]
+}

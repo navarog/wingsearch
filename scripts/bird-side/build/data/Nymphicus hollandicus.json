@@ -1,0 +1,807 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nymphicus hollandicus",
+ "common": "Cockatiel",
+ "card": {
+  "id": 280,
+  "common": "Cockatiel",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 32,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Australia banned the export of cockatiels and other birds in 1894 because of poaching for the pet trade.",
+  "power": "Discard 1 [seed] to choose a [card] from the tray and tuck it behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     0
+    ],
+    [
+     189,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "NYMPHICUS NOVA&-HOLLANDIA, wae, Cockatoo Parrakeet.",
+     "text": "NYMPHICUS NOVÆ-HOLLANDIÆ, Wagl. Cockatoo Parrakeet.",
+     "differences": [
+      {
+       "text_layer": "NOVA&-HOLLANDIA, wae,",
+       "scan": "NOVÆ-HOLLANDIÆ, Wagl."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Nymphicus novæ-hollandiæ, Wagler, “Cockatoo Parrakeet”: the card’s bird, the Cockatiel, under its older name",
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     9
+    ],
+    [
+     189,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "Tue interior portion of the vast continent of Australia may be said to possess a Fauna almost peculiar to itself, but of which our present knowledge is extremely limited.",
+     "text": "The interior portion of the vast continent of Australia may be said to possess a Fauna almost peculiar to itself, but of which our present knowledge is extremely limited.",
+     "differences": [
+      {
+       "text_layer": "Tue interior",
+       "scan": "The interior"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     12
+    ],
+    [
+     189,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "‘The beautiful and elegant bird forming the subject of the present Plate is one of its denizens; I have it is true seen it cross the great mountain ranges and breed on the flats between them and the sea; still this is an unusual occurrence, and the few there found compared to the thousands observed on the plains stretching from the interior side of the mountains, proves that they have as it were overstepped their natural boundary.",
+     "text": "The beautiful and elegant bird forming the subject of the present Plate is one of its denizens; I have it is true seen it cross the great mountain ranges and breed on the flats between them and the sea; still this is an unusual occurrence, and the few there found compared to the thousands observed on the plains stretching from the interior side of the mountains, proves that they have as it were overstepped their natural boundary.",
+     "differences": [
+      {
+       "text_layer": "‘The beautiful",
+       "scan": "The beautiful"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     16
+    ],
+    [
+     189,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "Its range is extended over the whole of the southern portion of Australia, and being strictly a migratory bird, it makes a simultaneous movement southward to within one hundred miles of ite coast in September, arriving in the York district near Swan River in Western Australia precisely at the same time that it appears on the Liverpool Plains in the eastern portion of the country.",
+     "text": "Its range is extended over the whole of the southern portion of Australia, and being strictly a migratory bird, it makes a simultaneous movement southward to within one hundred miles of the coast in September, arriving in the York district near Swan River in Western Australia precisely at the same time that it appears on the Liverpool Plains in the eastern portion of the country.",
+     "differences": [
+      {
+       "text_layer": "miles of ite coast",
+       "scan": "miles of the coast"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     19
+    ],
+    [
+     189,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "After breeding and rearing a numerous progeny, the whole again retire northwards in February and March, but to what degree of latitude towards the tropics they wend their way I have not been able satisfactorily to ascertain.",
+     "text": "After breeding and rearing a numerous progeny, the whole again retire northwards in February and March, but to what degree of latitude towards the tropics they wend their way I have not been able satisfactorily to ascertain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     26
+    ],
+    [
+     189,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "It would appear to be more numerous in the eastern division of Australia than in the western.",
+     "text": "It would appear to be more numerous in the eastern division of Australia than in the western.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     27
+    ],
+    [
+     189,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "During the summer of 1839 it was breeding in all the apple-tree (4ngophora) flats on the Upper Hunter, as well as on all similar districts on the Peel, and other rivers which flow northwards.",
+     "text": "During the summer of 1839 it was breeding in all the apple-tree (Angophora) flats on the Upper Hunter, as well as on all similar districts on the Peel, and other rivers which flow northwards.",
+     "differences": [
+      {
+       "text_layer": "(4ngophora)",
+       "scan": "(Angophora)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     28
+    ],
+    [
+     189,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "After the breeding-season is over it congregates in immense flocks before taking its departure.",
+     "text": "After the breeding-season is over it congregates in immense flocks before taking its departure.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     29
+    ],
+    [
+     189,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "I have seen the ground quite covered by them while engaged in procuring food, and it was not an unusual circumstance to see hundreds together on the dead branches of the gum-trees in the neighbourhood of water, a plentiful supply of which would appear to be essential to its existence; hence we may reasonably suppose that the interior of the country is not so sterile and inhospitable as is ordinarily imagined, and that it yet may be made available for the uses of man.",
+     "text": "I have seen the ground quite covered by them while engaged in procuring food, and it was not an unusual circumstance to see hundreds together on the dead branches of the gum-trees in the neighbourhood of water, a plentiful supply of which would appear to be essential to its existence; hence we may reasonably suppose that the interior of the country is not so sterile and inhospitable as is ordinarily imagined, and that it yet may be made available for the uses of man.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     36
+    ],
+    [
+     189,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "When roused from the ground it flies up into the nearest tree, almost invariably selecting a dead branch, upon which it frequently perches lengthwise.",
+     "text": "When roused from the ground it flies up into the nearest tree, almost invariably selecting a dead branch, upon which it frequently perches lengthwise.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     40
+    ],
+    [
+     189,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "Its form admirably adapts it for terrestrial progression, hence it is enabled readily to procure the seeds of the various grasses, upon which it almost solely subsists.",
+     "text": "Its form admirably adapts it for terrestrial progression, hence it is enabled readily to procure the seeds of the various grasses, upon which it almost solely subsists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     47
+    ],
+    [
+     189,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "It breeds in the holes of gum and other trees growing on the flats and in the cecinotnirced of water.",
+     "text": "It breeds in the holes of gum and other trees growing on the flats and in the neighbourhood of water.",
+     "differences": [
+      {
+       "text_layer": "the cecinotnirced of",
+       "scan": "the neighbourhood of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     48
+    ],
+    [
+     189,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are white, five or six im number, one inch long by three quarters of an inch broad.",
+     "text": "The eggs are white, five or six in number, one inch long by three quarters of an inch broad.",
+     "differences": [
+      {
+       "text_layer": "six im number",
+       "scan": "six in number"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     49
+    ],
+    [
+     189,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "The male has the forehead, crest and cheeks lemon yellow; ear-coverts rich reddish orange; back of the neck, two centre tail-feathers, and the external margins of the primaries brownish grey; back, shoulders, all the under surface and outer tail-feathers greyish chocolate brown, the shoulders and flanks being the darkest; a white mark extends from the shoulders lengthwise down the centre of the wing; irides dark brown; bill bluish lead-colour, lighter on the under side of the lower mandible; legs and feet bluish grey.",
+     "text": "The male has the forehead, crest and cheeks lemon yellow; ear-coverts rich reddish orange; back of the neck, two centre tail-feathers, and the external margins of the primaries brownish grey; back, shoulders, all the under surface and outer tail-feathers greyish chocolate brown, the shoulders and flanks being the darkest; a white mark extends from the shoulders lengthwise down the centre of the wing; irides dark brown; bill bluish lead-colour, lighter on the under side of the lower mandible; legs and feet bluish grey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 189,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     189,
+     42
+    ],
+    [
+     189,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "unnumbered page",
+     "text_layer": "Asa cage-bird this species is particularly interesting, becoming readily domesticated, playful and amusing.",
+     "text": "As a cage-bird this species is particularly interesting, becoming readily domesticated, playful and amusing.",
+     "differences": [
+      {
+       "text_layer": "Asa cage-bird",
+       "scan": "As a cage-bird"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n188/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "habitat2",
+     "nest1",
+     "range2",
+     "nest2",
+     "nest3",
+     "food1",
+     "habits3",
+     "food2",
+     "nest4",
+     "size1",
+     "size2",
+     "habits5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 189,
+   "parts": [
+    "Orn., vol. i. p. 102.—Gmel."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 189,
+   "parts": [
+    "Syn., vol. i. p. 250.—Ib."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 189,
+   "parts": [
+    "Hist., vol. ii. p. 174, No.88.—Shaw, Zool., vol. viii."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 189,
+   "parts": [
+    "R. Gray, List of Gen. of Birds, 2nd Edit., p. 66."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 189,
+   "parts": [
+    "Class. of Birds, vol. ii. p. 305."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 189,
+   "parts": [
+    "Zool. vol. ii. 2nd sp., Pl. 112., female."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 189,
+   "parts": [
+    [
+     "The flight of",
+     "long protracted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 189,
+   "parts": [
+    [
+     "It is by no means",
+     "the table."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 189,
+   "parts": [
+    [
+     "I have never",
+     "in New ."
+    ]
+   ],
+   "why": "read on the picture and not kept: the print itself has a stray point after “New” at the line’s end (“New . / South Wales.”), and no fix corrects the book; the chooser had also ended the passage at that point, in the middle of the sentence"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "habitat2",
+  "nest1",
+  "range2",
+  "nest2",
+  "nest3",
+  "food1",
+  "habits3",
+  "food2",
+  "nest4",
+  "size1",
+  "size2",
+  "habits5"
+ ]
+}

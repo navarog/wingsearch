@@ -1,0 +1,64 @@
+{
+ "bird": "Oxyura leucocephala",
+ "fills": [
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "the eastern countries of Europe, being very abundant in Russia",
+   "fact": "map1"
+  },
+  {
+   "area": "POL",
+   "kind": "lives",
+   "words": "Poland, Hungary, and Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "HUN",
+   "kind": "lives",
+   "words": "Poland, Hungary, and Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "AUT",
+   "kind": "lives",
+   "words": "Poland, Hungary, and Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "Spain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "breeds",
+   "words": "North Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-western-asia",
+   "kind": "lives",
+   "words": "Western Asia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "lives",
+   "words": "Central Asia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in Germany, France, and Holland it may be considered unknown",
+   "why": "the book says the bird may be considered unknown in these three lands, and a land where the bird is missing is not filled",
+   "fact": "nd1"
+  }
+ ]
+}

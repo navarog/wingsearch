@@ -1,0 +1,33 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads: L. delawaren(stress mark)sis. (Of Delaware.) RING-BILLED GULL. COMMON AMERICAN GULL. The stress mark is a slanted tick (prime) in the print; the words give it as a straight apostrophe, same place. English names in small capitals with large initials, compared as type style.",
+   "words": "L. delawaren'sis. (Of Delaware.) Ring-billed Gull. Common American Gull."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Feet dusky bluish-green in dried state, greenish-yellow in life; edges of eyelids red; iris straw-yellow."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "All figures agree. The decimal points in '48.50' and '0.50' are weakly inked and paler than the others; they look to stand on the baseline like the rest but cannot be read for certain at this size. A grey speck stands above 'tarsus' between the lines (not print).",
+   "words": "Length 19.75; extent 48.50; wing 14.75; bill above 1.70; gape 2.30; height at nostril 0.45; at angle 0.50; tarsus 2.10; middle toe 1.80."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A very small dot stands close after 'commonest' at the baseline (print looks like 'commonest. species'); it is smaller and paler than the full stops of the page and looks like a speck, but it cannot be ruled out for certain as a mark. Everything else agrees; no comma after 'U. S.' in print, as in the words.",
+   "words": "North America at large, one of the commonest species, both coastwise and in the interior; breeds in some of the U. S. but mainly in British America, to far north; extends S. in winter to Mexico and Cuba."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In summer this Gull is like the last, chiefly an inland species, nesting on lakes and marshes; but at other seasons it ranges coastwise."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'Eggs 2-3' with an en dash, '2.40 x 1.70.' with baseline points and a true multiplication cross.",
+   "words": "Eggs 2–3, usually 3, 2.40 × 1.70."
+  }
+ }
+}

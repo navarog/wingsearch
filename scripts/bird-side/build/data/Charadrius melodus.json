@@ -1,0 +1,1301 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Charadrius melodus",
+ "common": "Piping Plover",
+ "card": {
+  "id": 490,
+  "common": "Piping Plover",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 38,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These shorebirds vibrate the sand as a wave passes to lure invertebrates to the surface.",
+  "power": "Roll any 1 [die] up to 3 times. If you roll at least 1 [invertebrate], cache 1 [invertebrate] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-5",
+   "leaf": 391,
+   "page": "223",
+   "lines": [
+    [
+     391,
+     12
+    ],
+    [
+     391,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "223",
+     "text_layer": "THE PIPING PLOVER. +CHARADRIUS MELODUs, Ord. PLATE CCCXXI.—Mate anp Femate.",
+     "text": "THE PIPING PLOVER. Charadrius melodus, Ord. PLATE CCCXXI.—Male and Female.",
+     "differences": [
+      {
+       "text_layer": "+CHARADRIUS MELODUs",
+       "scan": "Charadrius melodus"
+      },
+      {
+       "text_layer": "Mate anp Femate.",
+       "scan": "Male and Female."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Piping Plover”, Charadrius melodus, Ord: the card's bird",
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 391,
+   "page": "223",
+   "lines": [
+    [
+     391,
+     15
+    ],
+    [
+     391,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "223",
+     "text_layer": "During the spring and summer months, this pretty little Plover is found on the sandy beaches of our extensive coasts, from the southern point of the Floridas to the confines of Maine.",
+     "text": "During the spring and summer months, this pretty little Plover is found on the sandy beaches of our extensive coasts, from the southern point of the Floridas to the confines of Maine.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 391,
+   "page": "223",
+   "lines": [
+    [
+     391,
+     17
+    ],
+    [
+     391,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "223",
+     "text_layer": "As you proceed towards Labrador, you find it in every suitable place, as far as the Magdeleine Islands, on the sands of which I saw many that were paired and had eggs on the 11th of June, 1833.",
+     "text": "As you proceed towards Labrador, you find it in every suitable place, as far as the Magdeleine Islands, on the sands of which I saw many that were paired and had eggs on the 11th of June, 1833.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 391,
+   "page": "223",
+   "lines": [
+    [
+     391,
+     20
+    ],
+    [
+     391,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "223",
+     "text_layer": "It breeds on all parts of the eastern coast of the United States, wherever the locality is adapted to its habits.",
+     "text": "It breeds on all parts of the eastern coast of the United States, wherever the locality is adapted to its habits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 391,
+   "page": "223",
+   "lines": [
+    [
+     391,
+     21
+    ],
+    [
+     391,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "223",
+     "text_layer": "On the 3d of May, this bird was found with eggs on the Keys of the Floridas; about a month later, you may meet with it in the States of Maryland, New Jersey, and New York.",
+     "text": "On the 3d of May, this bird was found with eggs on the Keys of the Floridas; about a month later, you may meet with it in the States of Maryland, New Jersey, and New York.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 391,
+   "page": "223",
+   "lines": [
+    [
+     391,
+     24
+    ],
+    [
+     391,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "223",
+     "text_layer": "Those which leave the south at the approach of spring, return to it about October; and during the whole winter you may find them on the sandy - beaches, from South Carolina to the western coast of the Floridas.",
+     "text": "Those which leave the south at the approach of spring, return to it about October; and during the whole winter you may find them on the sandy beaches, from South Carolina to the western coast of the Floridas.",
+     "differences": [
+      {
+       "text_layer": "sandy - beaches",
+       "scan": "sandy beaches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 391,
+   "page": "223",
+   "lines": [
+    [
+     391,
+     26
+    ],
+    [
+     391,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "223",
+     "text_layer": "The species, therefore, may be considered as resident with us.",
+     "text": "The species, therefore, may be considered as resident with us.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 391,
+   "page": "223",
+   "lines": [
+    [
+     391,
+     31
+    ],
+    [
+     392,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "223",
+     "text_layer": "In autumn, they go in flocks of twenty or thirty individuals,",
+     "text": "In autumn, they go in flocks of twenty or thirty individuals,",
+     "differences": []
+    },
+    {
+     "leaf": 392,
+     "page": "223",
+     "text_layer": "and at times associate with other species, particularly the Turnstone, in whose company I have found them abundantly on the coast of Florida, in the winter months, They never proceed to any distance inland, even along the sandy margins of our largest rivers; nor are they seen along very rocky shores or places covered with deep mud.",
+     "text": "and at times associate with other species, particularly the Turnstone, in whose company I have found them abundantly on the coast of Florida, in the winter months. They never proceed to any distance inland, even along the sandy margins of our largest rivers; nor are they seen along very rocky shores or places covered with deep mud.",
+     "differences": [
+      {
+       "text_layer": "winter months, They",
+       "scan": "winter months. They"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n310/mode/1up",
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 392,
+   "page": "224",
+   "lines": [
+    [
+     392,
+     6
+    ],
+    [
+     392,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "224",
+     "text_layer": "The favourite breeding stations of this species are low islands, mostly covered with drifting sand, having a scanty vegetation, and not liable to inundation.",
+     "text": "The favourite breeding stations of this species are low islands, mostly covered with drifting sand, having a scanty vegetation, and not liable to inundation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 392,
+   "page": "224",
+   "lines": [
+    [
+     392,
+     8
+    ],
+    [
+     392,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "224",
+     "text_layer": "In such a place many pairs may be found, with nests thirty or forty yards apart.",
+     "text": "In such a place many pairs may be found, with nests thirty or forty yards apart.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 392,
+   "page": "224",
+   "lines": [
+    [
+     392,
+     9
+    ],
+    [
+     392,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "224",
+     "text_layer": "The nest is sometimes placed at the foot of a tuft of withered grass, at other times in an exposed situation.",
+     "text": "The nest is sometimes placed at the foot of a tuft of withered grass, at other times in an exposed situation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 392,
+   "page": "224",
+   "lines": [
+    [
+     392,
+     10
+    ],
+    [
+     392,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "224",
+     "text_layer": "A cavity is merely scooped out in the soil, and there are deposited in it four eggs, which are in a great measure hatched by the heat which the sand acquires under the influence of a summer sun; but in rough weather, and always by night, the female is careful to sit upon them.",
+     "text": "A cavity is merely scooped out in the soil, and there are deposited in it four eggs, which are in a great measure hatched by the heat which the sand acquires under the influence of a summer sun; but in rough weather, and always by night, the female is careful to sit upon them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 392,
+   "page": "224",
+   "lines": [
+    [
+     392,
+     16
+    ],
+    [
+     392,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "224",
+     "text_layer": "The eggs, which are four, and have their points placed together, measure one inch and one-eighth by seven and a half eighths, are pyriform, broad, and flatly rounded at the larger end, and tapering directly to the smaller, which is also rounded.",
+     "text": "The eggs, which are four, and have their points placed together, measure one inch and one-eighth by seven and a half eighths, are pyriform, broad, and flatly rounded at the larger end, and tapering directly to the smaller, which is also rounded.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 392,
+   "page": "224",
+   "lines": [
+    [
+     392,
+     21
+    ],
+    [
+     392,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "224",
+     "text_layer": "Only one brood is raised in the season.",
+     "text": "Only one brood is raised in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 392,
+   "page": "224",
+   "lines": [
+    [
+     392,
+     21
+    ],
+    [
+     392,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "224",
+     "text_layer": "The young, which go abroad immediately after they are hatched, run with remarkable speed, and, at the least note of the parent bird indicative of danger, squat so closely on the sand that you may walk over them without seeing them.",
+     "text": "The young, which go abroad immediately after they are hatched, run with remarkable speed, and, at the least note of the parent bird indicative of danger, squat so closely on the sand that you may walk over them without seeing them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 392,
+   "page": "224",
+   "lines": [
+    [
+     392,
+     36
+    ],
+    [
+     392,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 392,
+     "page": "224",
+     "text_layer": "The flight of this Plover is extremely rapid, as well as protracted.",
+     "text": "The flight of this Plover is extremely rapid, as well as protracted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 393,
+   "page": "225",
+   "lines": [
+    [
+     393,
+     5
+    ],
+    [
+     393,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "225",
+     "text_layer": "Their notes, which are so soft and mellow as nearly to resemble those of the sweetest songster of the forest, reach your ear long before you have espied the Piping Plover.",
+     "text": "Their notes, which are so soft and mellow as nearly to resemble those of the sweetest songster of the forest, reach your ear long before you have espied the Piping Plover.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 393,
+   "page": "225",
+   "lines": [
+    [
+     393,
+     8
+    ],
+    [
+     393,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "225",
+     "text_layer": "At the approach of autumn, this species becomes almost mute, the colour of the plumage fades; and it is then very difficult for you to perceive one that may be only a few yards off, until it starts and runs or flies before you.",
+     "text": "At the approach of autumn, this species becomes almost mute, the colour of the plumage fades; and it is then very difficult for you to perceive one that may be only a few yards off, until it starts and runs or flies before you.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 393,
+   "page": "225",
+   "lines": [
+    [
+     393,
+     15
+    ],
+    [
+     393,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "225",
+     "text_layer": "Their food consists of marine insects, minute shell-fish, and small sand-worms.",
+     "text": "Their food consists of marine insects, minute shell-fish, and small sand-worms.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 393,
+   "page": "225",
+   "lines": [
+    [
+     393,
+     22
+    ],
+    [
+     393,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "225",
+     "text_layer": "From sos along the whole coast, to the Magdeleine Islands, Gulf of St. Lawrence, breeding everywhere.",
+     "text": "From Texas, along the whole coast, to the Magdeleine Islands, Gulf of St. Lawrence, breeding everywhere.",
+     "differences": [
+      {
+       "text_layer": "From sos along",
+       "scan": "From Texas, along"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 393,
+   "page": "225",
+   "lines": [
+    [
+     393,
+     23
+    ],
+    [
+     393,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "225",
+     "text_layer": "Great numbers spend the winter from South Carolina to the mouths of the Mississippi.",
+     "text": "Great numbers spend the winter from South Carolina to the mouths of the Mississippi.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n312/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 394,
+   "page": "226",
+   "lines": [
+    [
+     394,
+     25
+    ],
+    [
+     394,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "226",
+     "text_layer": "Length to end of tail 74 inches, to end of claws 7, to end of wings 63; extent of wings 15}",
+     "text": "Length to end of tail 7¼ inches, to end of claws 7, to end of wings 6¾; extent of wings 15½",
+     "differences": [
+      {
+       "text_layer": "tail 74 inches",
+       "scan": "tail 7¼ inches"
+      },
+      {
+       "text_layer": "wings 63;",
+       "scan": "wings 6¾;"
+      },
+      {
+       "text_layer": "wings 15}",
+       "scan": "wings 15½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n313/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n313/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size22",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 394,
+   "page": "226",
+   "lines": [
+    [
+     394,
+     28
+    ],
+    [
+     394,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "226",
+     "text_layer": "Weight 3 oz.",
+     "text": "Weight 3 oz.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n313/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n313/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest1",
+     "habits1",
+     "nest2",
+     "range2",
+     "range3",
+     "habitat1",
+     "nest4",
+     "nest5",
+     "nest6",
+     "nest7",
+     "size1",
+     "nest9",
+     "voice1",
+     "habits2",
+     "voice4",
+     "habits3",
+     "food1",
+     "nest10",
+     "range5",
+     "size21",
+     "size22"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest3",
+   "leaf": 391,
+   "parts": [
+    [
+     "While migrating eastward,",
+     "the neighbourhood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 392,
+   "parts": [
+    [
+     "Her mate is extremely",
+     "his station."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 392,
+   "parts": [
+    [
+     "If taken up in",
+     "old bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 392,
+   "parts": [
+    [
+     "It is true you",
+     "she feels."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 392,
+   "parts": [
+    [
+     "It passes through",
+     "the shores."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 393,
+   "parts": [
+    "At this season they are less shy than before."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 393,
+   "parts": [
+    [
+     "During winter they",
+     "after them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 393,
+   "parts": [
+    "CHARADRIUS MELODUS, Ord, Bonap."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 393,
+   "parts": [
+    "Pipinc PiLover, Charadrius melodus, Aud."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 393,
+   "parts": [
+    "Biog., vol. iii. p. 154; vol. v. p. 578."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 393,
+   "parts": [
+    [
+     "Feet of moderate",
+     "outer connected"
+    ],
+    {
+     "leaf": 394,
+     "p": [
+      "with the middle",
+      "little dilated."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 394,
+   "parts": [
+    "Feet brownish-yellow; claws dusky."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 394,
+   "parts": [
+    [
+     "Length to end",
+     "its claw 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 394,
+   "parts": [
+    "tail 74 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 394,
+   "parts": [
+    "Length to end of tail 7 inches, extent of wings 143."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 394,
+   "parts": [
+    "tail 7 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 394,
+   "parts": [
+    [
+     "The young, previous.",
+     "dusky claws."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 395,
+   "parts": [
+    [
+     "The csophagus is",
+     "other species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 395,
+   "parts": [
+    [
+     "The stomach rather",
+     "longitudinal ruge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 395,
+   "parts": [
+    [
+     "Intestine 12 inches",
+     "little enlarged."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 395,
+   "parts": [
+    [
+     "Cocca 1 inch",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 395,
+   "parts": [
+    [
+     "Trachea 1 inch",
+     "70, cartilaginous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest1",
+  "habits1",
+  "nest2",
+  "range2",
+  "range3",
+  "habitat1",
+  "nest4",
+  "nest5",
+  "nest6",
+  "nest7",
+  "size1",
+  "nest9",
+  "voice1",
+  "habits2",
+  "voice4",
+  "habits3",
+  "food1",
+  "nest10",
+  "range5",
+  "size21",
+  "size22"
+ ]
+}

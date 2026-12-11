@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'PARADISEA RAGGIANA,' followed by 'Sclater.' in italic, then 'Marquis de Raggi’s Bird of Paradise.' with a curly apostrophe.",
+   "words": "PARADISEA RAGGIANA, Sclater. Marquis de Raggi’s Bird of Paradise."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The opening word is set 'TAKING' in small capitals after a capital T (type style at the start of the text); the words give 'Taking'.",
+   "words": "Taking it all in all, I consider this the grandest Paradise-bird that has been discovered since Wallace sent home the startling and singular Semioptera."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Both apostrophes in 'd’Albertis’s' are curly in the print, as in the words.",
+   "words": "That so large and splendid a species should have remained totally unknown up to the period of Signor d’Albertis’s visit to the southern parts of New Guinea serves to show the probability that other treasures remain for future explorers in this great unknown land."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "That the Paradisea raggiana holds a place in the south of New Guinea, as the P. papuana does in the north, is very evident."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small speck stands above the a of 'that' in 'certain that it is'; it looks like a blemish of the paper or scan, not an accent.",
+   "words": "It is also quite certain that it is a bird equally common in all the parts yet visited by Signor d’Albertis, Captain Moresby, and other travellers; naturalists therefore need not fear that our collections will long remain without examples."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Would that this enterprising traveller could set our minds at rest by letting us know something of the nidification, colouring of the eggs, &c."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Bill pale blue; feet lead-colour with a pinky tint; forehead and throat beautiful green, almost metallic; crown, sides, and neck fine orange-yellow; this fine yellow also extends across the throat, separating the green from the rich maroon of the chest (which is very intense); all the upper and under surface reddish brown, with a distinct mark of yellow on the shoulders; long flank-feathers splendid blood-red, becoming brown towards the ends, the extremities of which are dirty white; the two long filamentous feathers narrow, and terminating in a spatula like that of P. papuana in form."
+  },
+  "len-1": {
+   "same": true,
+   "note": "The printed line goes on after 'inches' with ', wing 7, tail 6, tarsi 2¼.'; not compared.",
+   "words": "Total length from bill to tail 14 inches"
+  },
+  "wing-1": {
+   "same": true,
+   "note": "The printed line goes on after 'wing 7' with ', tail 6, tarsi 2¼.'; not compared.",
+   "words": "Total length from bill to tail 14 inches, wing 7"
+  }
+ }
+}

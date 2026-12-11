@@ -1,0 +1,52 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "314. PHALACROCORAX BRASILIANUS (Gm.). (BRAZILIAN CORMORANT.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (30·0, 12·0, 6·0) are raised points. The print goes on with 'Female' after the last word given.",
+   "words": "Description.—Black; feathers edged with metallic green; bill and naked skin of the face yellow: whole length 30·0 inches, wing 12·0, tail 6·0."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 30·0, as in the words.",
+   "words": "length 30·0 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Hab.' before the words.",
+   "words": "Sea-coasts and inland waters of Central and South America."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Curly double quotation marks round abundant resident in the print, as in the words.",
+   "words": "Azara tells us that this Cormorant is not uncommon in Paraguay, and Mr. Barrows found it an “abundant resident” at Concepcion in Entrerios."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In the vicinity of Buenos Ayres several well-known authorities have met with it, and Durnford found it common and resident in Chupat."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "Viguá has its acute accent in the print as in the words.",
+   "words": "The name of Brazilian Cormorant, which naturalists have bestowed on this species, is certainly inappropriate and misleading, since the bird is very abundant in La Plata, where the native name for it is Viguá; and it is also very common in the Patagonian rivers."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'reluc-' / 'tantly' is divided at a line end.",
+   "words": "It always rises reluctantly and with great labour, and has a straight rapid flight, the wings beating incessantly."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'indi-' / 'viduals' is divided at a line end.",
+   "words": "By day it is a silent bird, but when many individuals congregate to roost on the branches of a dead tree overhanging the water they keep up a concert of deep, harsh, powerful notes all night long, which would cause any person not acquainted with their language to imagine that numerous pigs or peccaries were moving about with incessant gruntings in his neighbourhood."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "It is always seen swimming, sinking its heavy body lower and lower down in the water when approached, until only the slanting snake-like head and neck are visible; or else sitting on the bank, or on a dead projecting branch, erect, and with raised beak, and never moving from its statuesque attitude until forced to fly."
+  }
+ }
+}

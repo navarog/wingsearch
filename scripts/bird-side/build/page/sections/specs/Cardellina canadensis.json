@@ -1,0 +1,863 @@
+{
+ "bird": "Cardellina canadensis",
+ "slug": "canada-warbler",
+ "name": "Canada Warbler",
+ "sources": {
+  "wikipedia": "Canada_warbler",
+  "wikidata": "Q27076004"
+ },
+ "why": [
+  "The lead is the necklace: the article opens its description with the second name the bird has for the dark band on its chest, and a child who sees the bird sees that band first. The white rings round the eyes stand beside it.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the two shares of the breeding birds, Canada’s against the United States’. The song stands in a block of Wikipedia’s own words, since a song written out cannot be said otherwise. No figure is set for this bird (the 1903 book’s heading points to a Fig. 199, but the packet names no figure on the leaves of its passages), so the page has no picture. The map is the book’s for Canada and for the United States, with South America from one sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The necklace",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Dark streaks cross its chest in a band, like a necklace. For that band it sometimes goes by the name “necklaced warbler”.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Male and female look nearly the same. His necklace is darker and stands out more, and his tail is longer.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It wears “spectacles” too: white rings round the eyes, the most striking mark on its face.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12–15",
+        "unit": "cm",
+        "as": "12–15 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "word": "size2",
+          "from": "Length 5.25–5.50",
+          "to": "Length 5.25–5.50"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "17–22",
+        "unit": "cm",
+        "as": "17–22 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "word": "size2",
+          "from": "extent 7.75–8.25",
+          "to": "extent 7.75–8.25"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "9–13",
+        "unit": "g",
+        "as": "9–13 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Chest, throat and belly are yellow, the back dark grey. The tail is white underneath; it has no bars on the wings and no spots on the tail.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Young birds are coloured much like adults, only duller, with fainter marks on the face.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Summer and winter alike, it lives in moist thickets.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Aspen forests are what it frequents in the north-west of the range. In the middle it is found in swamps and wetlands with forest. Southward it lives in mountain thickets of rhododendron.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In New England it was found to be a “disturbance specialist”: it moves into patches of forest recovering after wind throw or the removal of timber.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is insects, among them moths, flies, mosquitoes, beetles and smooth caterpillars.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Spiders, snails and worms come on top, and fruit too, at least in some seasons.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It flushes insects out of the leaves and catches them in flight, more often than other warblers do. It also searches among fallen leaves on the ground.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "four to five eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "eggs 3–5",
+         "to": "eggs 3–5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12",
+        "unit": "days",
+        "as": "about 12 days",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest in dense cover, on the ground or very near it. Moss often covers a nest.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book finds the nest in the grass or weeds of wet woods.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs: white, dotted and blotched with reddish-brown and other shades.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Young birds that have left the nest go on needing their parents: two to three weeks more.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its calls are low “chup” sounds.",
+      "on": [
+       "wp:Song/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "A study of 2013 showed two ways of singing in males: slow, regular, set songs, mostly by day; and fast, uneven, varied songs with chirps between them, at dawn and near another male.",
+      "on": [
+       "wp:Song/p2/s1",
+       "wp:Song/p2/s2",
+       "wp:Song/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair keeps together for at least one season. From pairs seen on migration it was concluded that they stay together for good, but male and female winter at different heights, which speaks against it.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book has it breeding “northward to the limit of trees”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "nest1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "breeding in the Alleghanies",
+       "to": "the mountains of western N. Carolina"
+      },
+      "why": "a range of mountains and a southern limit (“from as far S. … as”); N. Carolina lies inside the United States, already filled as “Breeds”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "from the Middle States occasionally",
+       "to": "northward to the limit of trees"
+      },
+      "why": "two districts for which the map’s set has no area, and a northern limit"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "in winter S. to Central and S Am.",
+       "to": "in winter S. to Central and S Am."
+      },
+      "why": "a limit (“S. to”): the book says how far south the bird goes in winter, not that it fills those lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern N. Am.”. The map fills more than those words cover: Canada and the main part of the United States, each whole, as “Breeds”.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The “Breeds” fills rest on a 1903 book’s “Eastern N. Am.”; South America is filled whole for a sentence of Wikipedia’s that names only its north. Central America, the book’s other winter end, is not filled; nor is Mexico, which the birds cross.",
+    "of": [
+     "map1",
+     "mapw1",
+     "nd3",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Canada, breeding season",
+        "stat": {
+         "id": "share-can",
+         "fig": "82",
+         "unit": "%",
+         "as": "82%",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "United States, breeding season",
+        "other": true,
+        "stat": {
+         "id": "share-us",
+         "fig": "18",
+         "unit": "%",
+         "as": "18%",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of the whole population."
+     }
+    },
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Summer is spent in Canada and the north-east of the United States, winter in the north of South America.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The summer range in Canada runs from Yukon’s south-east to Nova Scotia. High in the Appalachians the bird nests down to Georgia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The winter range begins in Guyana and bends round the north and west of the Andes’ crest to the north-west of Bolivia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It travels by night, by way of the Texas coast and southern Mexico, and reaches its winter grounds between late September and early October.",
+      "on": [
+       "wp:Migration/p1/s3",
+       "wp:Migration/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and age",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "in Canada, the committee for endangered wildlife has assessed it as “threatened”.",
+      "on": [
+       "wp:Status/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Numbers lost each year",
+       "stat": {
+        "id": "decline",
+        "fig": "3.2",
+        "unit": "%",
+        "as": "3.2 percent",
+        "on": [
+         "wp:Status/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Oldest one known, at least",
+       "stat": {
+        "id": "oldest",
+        "fig": "8",
+        "unit": "years",
+        "as": "at least 8 years old",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Estimates differ: Partners in Flight puts the world’s Canada Warblers at 4 million, the American Bird Conservancy at 1.5 million.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Among its threats: forests broken into pieces, deer that browse the undergrowth too hard, acid rain, and the spreading woolly adelgid, which kills fir and hemlock trees.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It has federal protection in the United States and in Canada.",
+      "on": [
+       "wp:Status/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is among the last birds to reach its breeding grounds and among the first to go again. It may stay only two months.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 2000 a female was watched singing in Virginia; or else it was a year-old male that had failed to moult, which nobody had ever observed.",
+      "on": [
+       "wp:Song/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "John James Audubon pictured it in his Birds of America, on Plate 73, under the name “Bonaparte’s Flycatching-Warbler”.",
+      "on": [
+       "wp:In_art/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The French zoologist Brisson described the bird in 1760; the specimen he worked from had been collected in Canada.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1766 Carl Linnaeus took it into his own book, with the scientific name Muscicapa canadensis.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book calls it the Canadian Fly-catching Warbler, and Bonaparte’s Sylvan Flycatcher too; canadensis, it notes, is Latin for “of Canada”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "One of the New World warblers, this small songbird is boreal: a bird of the north.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long; the lead keeps to the necklace and the spectacles, and the card’s name says what kind of bird it is"
+  },
+  {
+   "say": "Before the eye there is a line of yellow, pointing to the beak.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the white rings are the mark the sentence calls the most striking"
+  },
+  {
+   "say": "For the winter it prefers places at middle and upper heights.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In South America’s tropics it joins other birds in mixed flocks to look for food, usually in the denser foliage.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "the page ran long; the sentence gives the height in feet alone, which a page does not turn into metres"
+  },
+  {
+   "say": "The article has the chicks stay in the nest about 10 days after they hatch.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "a sentence of the next paragraph says nobody knows how old the young are when they go; the article is at odds with itself, so the page shows no figure for it (told in the doubts)"
+  },
+  {
+   "say": "Twice a Canada Warbler has turned up in Europe: a dying male caught in Iceland in 1973, and a young bird watched for five days in Ireland in 2006.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "a record of two stray birds; the three fun facts are things the bird does or that were done with it, and the map’s line would have to name two more lands"
+  },
+  {
+   "say": "In 1947 a worm new to science was found in one Canada Warbler from Virginia.",
+   "on": [
+    "wp:Diseases_and_parasites/p1/s1"
+   ],
+   "why": "one specimen and a hard name; not a fact about how the bird lives"
+  },
+  {
+   "say": "In the south of the breeding range cowbirds are frequent parasites of its nests.",
+   "on": [
+    "wp:Diseases_and_parasites/p1/s2"
+   ],
+   "why": "the sentence does not say what a nest parasite does, and the page cannot explain it from its sources; Nesting is full"
+  },
+  {
+   "say": "The article lists stumps, hummocks, masses of roots, banks of streams and logs with moss as what a nest is made of.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the sentence reads like a list of places for a nest but says the nests are made of them; the page keeps to the moss"
+  },
+  {
+   "say": "Males get to the breeding grounds in May’s first two weeks.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; the fun fact on the short summer says how late the bird comes"
+  },
+  {
+   "say": "Young birds that are on their own spend nearly all their time low down: on the ground, in bushes, in the understory.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "When they hover to pick food, as they do now and then, males on the breeding grounds tend to go higher up than females.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "a fine point of feeding; the page ran long"
+  },
+  {
+   "say": "A study in northern Minnesota found it at the edge where shrubs meet forest, not in mature forest and not in open shrubby fields.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "one study in one place; Habitat keeps the three kinds of forest and New England’s patches"
+  },
+  {
+   "say": "It may be kept from higher ground where the habitat it needs gives out and another warbler, the black-throated blue, competes with it.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ],
+   "why": "a guess of the article’s, hard for a child of ten"
+  },
+  {
+   "say": "Most phrases of the song turn up in both ways of singing, which is known of no other warbler of its family.",
+   "on": [
+    "wp:Song/p2/s4"
+   ],
+   "why": "the page ran long; the line on the two ways of singing is long already"
+  },
+  {
+   "say": "The singing bird of 2000 repeated one song that had 12 or 13 notes, and sang shorter ones made of the five or six notes it begins with.",
+   "on": [
+    "wp:Song/p3/s2"
+   ],
+   "why": "the page ran long; the fun fact keeps to who sang"
+  },
+  {
+   "say": "It gave no response when its own song was played back to it, nor to a recorded male.",
+   "on": [
+    "wp:Song/p3/s3"
+   ],
+   "why": "the page ran long; the fun fact keeps to who sang"
+  },
+  {
+   "say": "The oldest one known, a male, turned up in Quebec in 1982, seven years after it was banded.",
+   "on": [
+    "wp:Breeding/p5/s1"
+   ],
+   "why": "the age stands as a figure; the place and the years are behind its “i”"
+  },
+  {
+   "say": "Boreal forest holds the nests of 60–65% of them at the least: in Canada, round the Great Lakes, in New England and along the Appalachians.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a second share beside the 82 and 18 of the ruler would confuse; Range names the same lands"
+  },
+  {
+   "say": "Its range in the United States runs from the north of Minnesota to the north of Pennsylvania and east to Long Island in New York.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; three more names of states under a map that fills the whole land"
+  },
+  {
+   "say": "Survey data show the yearly fall all over its breeding range; the Northeast has the greatest declines.",
+   "on": [
+    "wp:Status/p2/s2"
+   ],
+   "why": "the page ran long; the yearly fall stands as a figure"
+  },
+  {
+   "say": "Its genus today is Cardellina, a name that Charles Lucien Bonaparte introduced in 1850.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "the page ran long; Its names keeps who described the bird and what the old book calls it"
+  },
+  {
+   "say": "A 1903 book calls it an abundant and beautiful woodland species.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a judgement of 1903; today the article reports a fall in numbers"
+  },
+  {
+   "say": "The female on Audubon’s plate perches on a magnolia branch which Joseph Mason painted.",
+   "on": [
+    "wp:In_art/p1/s2"
+   ],
+   "why": "the page ran long; a second reader had read the line true"
+  },
+  {
+   "say": "The plate of Audubon’s book was engraved and coloured in London by Robert Havell Jr.; the painting itself was bought by a historical society in New York.",
+   "on": [
+    "wp:In_art/p1/s3",
+    "wp:In_art/p1/s4"
+   ],
+   "why": "about the picture more than about the bird"
+  },
+  {
+   "say": "The species has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length and the spread wings: Wikipedia gives 12–15 cm and 17–22 cm. The 1903 book’s length of 5.25–5.50 inches (13.3–14.0 cm) and extent of 7.75–8.25 inches (19.7–21.0 cm) lie inside both; they stand behind the “i” of the two figures. The card prints a wingspan of 19 cm.",
+  "The clutch: Wikipedia has four to five eggs, the 1903 book 3–5. Both are shown.",
+  "The young in the nest: one sentence of the article gives about 10 days in the nest after hatching, and a sentence of the next paragraph says nobody knows how old the young are when they go. The article is at odds with itself and no other source in hand settles it; the page shows no figure for it and keeps only the weeks the young still need their parents.",
+  "The nest: the article’s sentence on stumps, hummocks, logs and masses of roots says that a nest is made of them, which reads like a slip for the places where a nest sits. The page does not use the list; it is among the candidates.",
+  "The song: the article’s sentence on the song has lost its subject (the noun is missing after its first word); the section is headed Song. A second reader, given the sentence alone, doubted that the block is the song and not a call, and then that it is the voice in general; the block is led in as a sound of the bird.",
+  "Wikidata’s only mass is 1.56 gram, marked “birth weight”; a weight at birth is not shown. The adult’s weight is Wikipedia’s.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. Canada’s committee has assessed the bird as threatened: a country’s own listing, shown beside the status as the article’s.",
+  "The numbers: the article gives two estimates of all the birds, 4 million and 1.5 million, from two bodies; the page names both and ranks neither.",
+  "The map, North America: the book’s “Eastern N. Am.” is drawn as Canada and the main part of the United States, each whole, by the ruling of 7 Dec 2026 on those very words. “Breeds” is drawn because the book has the bird breeding from North Carolina’s mountains north to the limit of trees; the south and the west of the United States are filled with the rest, though neither source has it nest there. Alaska and Hawaii are not filled: the first layout drew the same words of the same book so for another bird. The two fills were read true with the ruling named in the legend. The line under the legend was refused by a second reader, who judged by the rule of names, while it said that the words are drawn as these lands; it now says that the map fills more than the words cover.",
+  "The map, the winter: the book gives Central and South America after “S. to”, a limit, so no fill rests on it. South America is filled whole as “Winters” for the article’s opening sentence, which names its north (clause “part”: the map’s set has no area for the north of that continent). Another sentence runs the winter range from Guyana to the north-west of Bolivia: two ends that would stand apart, not filled by themselves; they lie inside the filled continent. Central America is not filled: no sentence names a land of it as a winter land.",
+  "The map, lands on the way: Mexico is named only as a stage of the route south and is not filled; Texas lies inside the filled United States. Panama (pairs seen on migration), Iceland and Ireland (two stray birds) and Quebec (the oldest bird) are named in sentences whose lands the page’s lines do not repeat.",
+  "The shares of the breeding birds: the rows of the ruler were first named for the two lands alone; a second reader doubted names that left out the breeding season, and each row now says it.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: 57 statements and about 990 words on the face, at the upper end of the guide’s span for a page with a map and rulers; the legend, with the ruling it names, and the two lines under it take about 120 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p2/s4",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

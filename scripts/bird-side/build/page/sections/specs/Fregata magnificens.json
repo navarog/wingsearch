@@ -1,0 +1,949 @@
+{
+ "bird": "Fregata magnificens",
+ "slug": "magnificent-frigatebird",
+ "name": "Magnificent Frigatebird",
+ "sources": {
+  "wikipedia": "Magnificent_frigatebird",
+  "wikidata": "Q647512"
+ },
+ "why": [
+  "What the article tells first of the look of this bird is the male’s red throat pouch: so the lead is the pouch, with the bird’s size beside it, for it is the largest of its family.",
+  "The bird’s old book is Audubon’s The Birds of America (vol. 7, 1840–44), which knew it as the Frigate Pelican or Man-of-War-Bird. Its measures stand in its own inches, pounds and ounces beside the article’s metric figures, and its words carry what it tells best: the chase after other birds, the nest, the flight, and the range of the Florida Keys and the Gulf of Mexico. The page has no picture. The map is filled from the book for Florida and Texas, and from sentences of the article for the breeding places (the Caribbean, Mexico and Ecuador as the two ends of the Pacific coast, the Galápagos) and for Brazil, the end of the range on the Atlantic side; one ruler under Behaviour sets a flight of today beside the limit an old sea journal gave."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red balloon",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male has a bright red pouch on his throat. He blows it up like a balloon to win a mate.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "He shows it off in the breeding season. A female then comes down to the male she has picked.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "2.17–2.44",
+        "unit": "m",
+        "as": "2.17–2.44 m",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "89–114",
+        "unit": "cm",
+        "as": "89–114 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No other frigatebird is as big.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "bk1",
+      "say": "An 1840–44 book, which calls the bird the Frigate Pelican or Man-of-War-Bird, gives its measures in inches:",
+      "on": [
+       "H:s",
+       "size13"
+      ]
+     },
+     "more": {
+      "id": "bk1q",
+      "quote": "size13",
+      "from": "Length to end of tail 41 inches",
+      "to": "extent of wings 86"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.1–1.59",
+        "unit": "kg",
+        "as": "1.1–1.59 kilograms",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1840–44 book says:",
+        "stat": {
+         "id": "weight-book",
+         "word": "size30",
+         "from": "Weight 3 lbs. 6 oz.",
+         "to": "Weight 3 lbs. 6 oz."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "For so large a seabird it is lightly built. Its wings are long and narrow, its tail is deeply forked, and its feathers are brownish-black.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The male is black all over. The female is black too, but her breast and the sides of her lower neck are white.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives over warm seas off America: in the tropics and the subtropics.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It nests on islands and cays where mangroves grow.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2c",
+      "say": "An 1840–44 book saw them gather on the Florida Keys about the middle of May, in flocks of fifty to five hundred pairs or more.",
+      "on": [
+       "habits4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "eat1",
+      "say": "Its main foods are squid, fish, crustaceans and jellyfish.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eat2",
+      "say": "For a dead fish or a crab, an 1840–44 book says, it comes down to the water as gulls do, wings held high and beating until its bill has done the work. Then it rises at once into the air and devours its prey.",
+      "on": [
+       "food13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rob1",
+      "say": "It is a robber too. It pecks at other seabirds until they bring up the meal they have eaten.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rob1b",
+      "say": "Then it dives and catches the food before it can hit the water.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chase1",
+      "say": "An 1840–44 book names the birds that must feed it: the Cayenne Tern, other terns and several small gulls. It forces them to drop the fish they have just caught, or to bring it up.",
+      "on": [
+       "food17",
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "chase1q",
+      "quote": "food2",
+      "from": "comes from on high",
+      "to": "velocity of a meteor"
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s1",
+        "from": "one clear white egg"
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "50–60",
+        "unit": "days",
+        "as": "50 to 60 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "The nest is a shallow platform of twigs and branches. It is built on the tops of bushes and trees.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "An 1840–44 book says the nests are usually on trees that hang over the water. They are flattish and not very large: sticks laid across each other, about two inches high.",
+      "on": [
+       "nest4",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1b",
+      "say": "The male and the female both sit on the egg.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Once the chick is out of the egg, the father leaves. The mother stays and feeds the young bird for almost a year.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "An 1840–44 book says the young are covered with yellowish-white down and look at first as if they had no feet. They do not leave the nest until they can follow their parents on the wing.",
+      "on": [
+       "size3",
+       "nest6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Day and night it stays in the air.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It rides up on rising warm air, now and then as far up as 2,500 m, then comes down close to the sea, again and again.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A flight before it lands",
+        "stat": {
+         "id": "dist",
+         "fig": "223",
+         "unit": "km",
+         "as": "up to 223 km",
+         "on": [
+          "wp:Description/p3/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Said to go no further from land than",
+        "other": true,
+        "stat": {
+         "id": "leagues",
+         "fig": "97",
+         "unit": "km",
+         "as": "97 km",
+         "on": [
+          "wp:History_and_etymology/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The second figure stands in the article as 20 leagues, with 97 km beside it in brackets."
+     }
+    },
+    {
+     "line": {
+      "id": "jrn1",
+      "say": "That second figure is an old one. It comes from the journal of Columbus’s voyage of 1492, which says the bird does not go further from land than 20 leagues.",
+      "on": [
+       "wp:History_and_etymology/p1/s1",
+       "wp:History_and_etymology/p1/s2",
+       "wp:History_and_etymology/p1/s3",
+       "wp:History_and_etymology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "An 1840–44 book held its power of flight to be greater than that of perhaps any other bird. On the ground, the same book says, these birds move with great difficulty.",
+      "on": [
+       "habits12",
+       "habits8"
+      ]
+     },
+     "more": {
+      "id": "snd1",
+      "say": "In the air it is silent. At its nest it makes rattling sounds of several kinds. The only note the 1840–44 book’s writer heard from these birds was a rough croak.",
+      "on": [
+       "wp:Description/p2/s3",
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-FL",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "Resides constantly on and about the Florida Keys",
+       "to": "where it breeds in vast numbers on trees"
+      }
+     },
+     {
+      "area": "US-TX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "Ranges over the Gulf of Mexico, Bays of Texas",
+       "to": "Ranges over the Gulf of Mexico, Bays of Texas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "rarely travels farther eastward than the Bay of Charleston in South Carolina",
+       "to": "rarely travels farther eastward than the Bay of Charleston in South Carolina"
+      },
+      "why": "a limit: the book says the bird rarely goes beyond it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range5",
+       "from": "rarely seen to the eastward of North Carolina",
+       "to": "rarely seen to the eastward of North Carolina"
+      },
+      "why": "a limit: the book says the bird is rarely seen beyond it"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Florida is filled whole for the Florida Keys, and Texas for its bays; the Gulf of Mexico is a gulf, not a land, and is not filled. Nor are South Carolina and North Carolina: the book names them as limits that the bird rarely passes.",
+    "on": [
+     "range4",
+     "range5",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-caribbean",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "the Caribbean"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "su-ECD",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "su-ECG",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Status/p1/s3",
+      "from": "Galápagos Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Florida and Texas are filled whole from a book of 1840–44, which names the Florida Keys and the bays of Texas. The Caribbean, Mexico, the mainland of Ecuador and the Galápagos Islands are filled as breeding places for sentences of Wikipedia’s. Mexico and the mainland of Ecuador are the two ends of a stretch of Pacific coast: both are filled, and the lands between, which the sentence does not name, stay plain. Another sentence tells the whole range by its ends, as a range over the sea off the two coasts; its ends in the south are Peru and the south of Brazil. It does not say that the bird lives in either land, and neither Peru nor Brazil is filled. Plain too: Cape Verde, where the birds are thought to be very few, and North Carolina, the book’s limit.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rngb",
+     "con3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "On the Pacific side its range runs from Peru north to northern Mexico; on the Atlantic side from Florida to the south of Brazil.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its breeding places: the Caribbean and Florida; and, on the Pacific side, the coast between Ecuador and Mexico, with the Galápagos Islands.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Codrington Lagoon, on Barbuda, holds a colony that is among the largest in the world.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngb",
+      "say": "An 1840–44 book had it all year about the Florida Keys and ranging over the Gulf of Mexico, but rarely seen east of North Carolina.",
+      "on": [
+       "range4",
+       "range5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "About two thousand of these birds have their nests on the Galápagos Islands. One study, of 2011, found that they differ from the other birds of their species in their genes and in their build.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "con1c",
+      "say": "One disaster, or harm done by people, could wipe them out.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The birds of Cape Verde are thought to be very few, and close to dying out.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ffm",
+      "say": "An 1840–44 book tells of one that was fifty yards above the sea when it spied a porpoise in full chase, launched itself towards the spot, and in passing seized the mullet that had escaped.",
+      "on": [
+       "food4"
+      ]
+     },
+     "more": {
+      "id": "ffmb",
+      "say": "The fish was too large for its gullet, and the bird rose with it, munching it all the while.",
+      "on": [
+       "food4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At up to 153 kilometres an hour, it is among the fastest of all the world’s birds.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff4",
+      "say": "An 1840–44 book says these birds rob each other’s nests of what they are made of, and snap dry twigs off the trees as they fly swiftly past, with a single grasp of the bill.",
+      "on": [
+       "nest2",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "French sailors called the bird La Frégate, the frigate: a fast warship. The word frigatebird comes from that.",
+      "on": [
+       "wp:History_and_etymology/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "To English sailors frigatebirds were Man-of-War birds; William Dampier used that name in his book of 1697.",
+      "on": [
+       "wp:History_and_etymology/p4/s3",
+       "wp:History_and_etymology/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "At first it was held to be the same species as Fregata aquila. In 1914 Gregory Mathews, an ornithologist from Australia, proposed counting it as a species of its own, Fregata magnificens.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "There are two subspecies; before 2022 they were counted as one.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "a matter of naming that a child would not ask first; the list that names the two is no sentence of the article"
+  },
+  {
+   "say": "A study found that Pacific and Atlantic birds have lately mixed, probably across the narrow land of Panama, which stops most tropical seabirds.",
+   "on": [
+    "wp:Taxonomy/p3/s4",
+    "wp:Taxonomy/p3/s5"
+   ],
+   "why": "hedged in the article, and a tale of genes that is hard for a child of ten; the Galápagos birds’ difference is told under Conservation"
+  },
+  {
+   "say": "The Galápagos birds have passed on no genes to the mainland birds, nor taken any from them, for some hundreds of thousands of years.",
+   "on": [
+    "wp:Taxonomy/p3/s7"
+   ],
+   "why": "left out for length; Conservation says that these birds are unlike the others"
+  },
+  {
+   "say": "Birds that stay aloft day and night beat their wings 2.84 times a second and move over the ground at 10 km an hour.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the sentence does not make plain whether its word for a mean covers the speed too, and a child would set the 10 km an hour against the 153 of the fun fact"
+  },
+  {
+   "say": "It has no white spur under the wing, by which it is told from other frigatebirds; a young bird shows a patch shaped like a diamond on its belly.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "marks for a birdwatcher with the other species at hand"
+  },
+  {
+   "say": "What one bird eats depends on the food to be had, on the way it likes to hunt, and on its sex and age.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "true of many birds and not a thing a child would repeat"
+  },
+  {
+   "say": "Of the four other frigatebirds, the Ascension frigatebird is its nearest relative, a study of genes showed.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "Its names keeps to the names"
+  },
+  {
+   "say": "Dampier wrote in 1697 that the bird is as big as a kite, black, with a red neck, and builds in trees or, where there are none, on the ground.",
+   "on": [
+    "wp:History_and_etymology/p5/s1",
+    "wp:History_and_etymology/p5/s3"
+   ],
+   "why": "an old writer’s account; the page’s old writer is now the 1840–44 book, which watched the bird itself"
+  },
+  {
+   "say": "The text of the 15th century writes the bird’s name as rabiforçado.",
+   "on": [
+    "wp:History_and_etymology/p3/s1"
+   ],
+   "why": "an old spelling adds little for a child"
+  },
+  {
+   "say": "The breeding places need protecting if the species is to recover.",
+   "on": [
+    "wp:Status/p2/s2"
+   ],
+   "why": "the sentence stands in the paragraph on Cape Verde and does not say plainly whether it means those birds or all"
+  },
+  {
+   "say": "It is widespread across the tropical part of the Atlantic.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "the first line of Range gives both oceans with their ends"
+  },
+  {
+   "say": "Frigatebirds take fish from the surface of the sea while they fly, and often these are flying fish.",
+   "on": [
+    "wp:lead/p2/s4"
+   ],
+   "why": "the sentence speaks of frigatebirds as a family, not of this bird; the 1840–44 book’s account of this bird at the water stands in its place, and its tale of the mullet among the fun facts"
+  },
+  {
+   "say": "When sunlight falls on the male’s black shoulder feathers, they shine purple.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out when the book’s lines came in and the page passed 60 statements"
+  },
+  {
+   "say": "An 1840–44 book: the feathers are brownish-black and shine green and purple, green most on the head and purple on the back.",
+   "on": [
+    "size29"
+   ],
+   "why": "the article has the shine purple and sets it against another frigatebird’s green; told in the doubts, and left out for length"
+  },
+  {
+   "say": "She is a little bigger than he is. Her wings have a brown band, and there is a blue ring round her eye.",
+   "on": [
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out to keep the page at 60 statements when the map took in two more places"
+  },
+  {
+   "say": "The second word of the scientific name is Latin. It means “splendidly” and comes from magnificus, “grand”.",
+   "on": [
+    "wp:History_and_etymology/p7/s1"
+   ],
+   "why": "left out to keep the page at 60 statements when the map took in two more places; the English name says as much"
+  },
+  {
+   "say": "A young bird has a white head and is white underneath.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; the book’s chick in its yellowish-white down is told under Nesting"
+  },
+  {
+   "say": "It breeds in colonies, in trees.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "the book’s flocks of fifty to five hundred pairs on the Florida Keys say as much, with numbers"
+  },
+  {
+   "say": "On average the egg measures 68 mm by 47 mm.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "left out for length; the one egg and its days stand as figures"
+  },
+  {
+   "say": "Two groups of islands have populations too: Cape Verde, out in the Atlantic, and the Galápagos, in the Pacific.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the Galápagos stand among the breeding places and under Conservation, Cape Verde under Conservation and under the map"
+  },
+  {
+   "say": "Strays have turned up far outside its usual range: in England, Spain and Denmark, on the Isle of Man, and in British Columbia, Nova Scotia and the Magdalen Islands.",
+   "on": [
+    "wp:Distribution/p2/s1"
+   ],
+   "why": "a list of lands where single birds were seen; Range keeps its third place for the book’s account of the range"
+  },
+  {
+   "say": "Because the Galápagos birds are so different, the article says, the bird’s status may have to be looked at again.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "left out for length; the line on the Galápagos birds says how they differ and what could happen to them"
+  },
+  {
+   "say": "Elsewhere the article says that the birds of Cape Verde once bred there and are probably gone by now.",
+   "on": [
+    "wp:History_and_etymology/p3/s3"
+   ],
+   "why": "the article is not at one with itself here; the page keeps the sentence of its part on status, and the doubts tell the rest"
+  },
+  {
+   "say": "In 1492, on his first crossing of the Atlantic, Christopher Columbus sailed past the Cape Verde Islands and met these birds there. His journal says of the frigatebird that it makes boobies throw up their food, and then eats it.",
+   "on": [
+    "wp:History_and_etymology/p1/s1",
+    "wp:History_and_etymology/p1/s2",
+    "wp:History_and_etymology/p1/s3",
+    "wp:History_and_etymology/p2/s1"
+   ],
+   "why": "the journal of 1492 stands under Behaviour with its 20 leagues, and the robbing is told under Food from the article and from the 1840–44 book, which saw it done"
+  },
+  {
+   "say": "It is a seabird, yet the journal of Columbus’s voyage says it does not settle on the sea; Dampier wrote in 1697 that it lives on fish and yet never lands on the water.",
+   "on": [
+    "wp:History_and_etymology/p1/s1",
+    "wp:History_and_etymology/p1/s2",
+    "wp:History_and_etymology/p1/s3",
+    "wp:History_and_etymology/p2/s2",
+    "wp:History_and_etymology/p4/s4",
+    "wp:History_and_etymology/p5/s2"
+   ],
+   "why": "two old journals’ word; the fun facts now tell what the 1840–44 book saw the bird do"
+  },
+  {
+   "say": "Jean-Baptiste du Tertre, a naturalist from France, explained the name in 1667, when he described this bird.",
+   "on": [
+    "wp:History_and_etymology/p4/s2"
+   ],
+   "why": "left out for length; the line on the French sailors’ name tells where the word comes from"
+  },
+  {
+   "say": "Two other names for this bird: man o’ war, and frigate petrel.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page already tells the Man-of-War name twice, as the English sailors’ and as the 1840–44 book’s"
+  },
+  {
+   "say": "In 1738 Eleazar Albin, an English naturalist and illustrator, used the name Frigate Bird in a book of his, which had a picture of the male with his red pouch. In Spanish today the name of a frigatebird is rabihorcado: “forked tail”.",
+   "on": [
+    "wp:History_and_etymology/p6/s1",
+    "wp:History_and_etymology/p6/s2",
+    "wp:History_and_etymology/p3/s2"
+   ],
+   "why": "left out when the book’s lines came in and the page passed 60 statements"
+  },
+  {
+   "say": "An 1840–44 book’s other measures, in inches: to the end of the wings 37, to the end of the claws 24¾, the bill 5½ along the back, the tarsus ¾, the middle toe 2¼ and its claw 10/12.",
+   "on": [
+    "size13"
+   ],
+   "why": "the page quotes the measures as far as the spread of the wings; the rest are parts of the bird that a child of ten would have to be told first"
+  },
+  {
+   "say": "An 1840–44 book: they are as sociable as vultures, spend most of the day on the wing in search of food, and gather in large flocks to roost; its writer sailed past mangrove keys where hundreds sat seemingly sound asleep.",
+   "on": [
+    "habits2",
+    "food1",
+    "habits9"
+   ],
+   "why": "against the article, which has the bird in the air by day and by night; the page follows the article, and the doubts tell both"
+  },
+  {
+   "say": "An 1840–44 book: before nesting they fly at a great height over the islands where they bred in earlier seasons, courting for hours, then settle on the mangroves and mend old nests or build new ones.",
+   "on": [
+    "nest1"
+   ],
+   "why": "Nesting has its four tiles; the lead tells the courting as the article has it"
+  },
+  {
+   "say": "An 1840–44 book: when the birds sit, their long wings and tail reach more than a foot beyond the nest.",
+   "on": [
+    "nest5"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "An 1840–44 book: they eat the small young of the Brown Pelican and of other birds with flat, open nests while the parents are away; their own young are eaten in the same way by the Turkey Buzzard.",
+   "on": [
+    "food15"
+   ],
+   "why": "a grim line for a child’s page, and Food has its four tiles"
+  },
+  {
+   "say": "An 1840–44 book: it rarely travels farther than the Bay of Charleston in South Carolina, and is plentiful at all seasons between the two capes at the ends of the Florida peninsula.",
+   "on": [
+    "range2"
+   ],
+   "why": "the line under the map’s legend names South Carolina as a limit; the book’s line in Range tells the Florida Keys, the Gulf and the other limit, and the legend holds its words on Texas"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird: Audubon’s account is headed with two English names, the Frigate Pelican and the Man-of-War-Bird. In his day one name was given to the large frigatebirds of several seas; the article tells that this bird was first held to be Fregata aquila and was proposed as a species of its own in 1914. The birds he watched were those of the Florida Keys and the Gulf of Mexico, which are this bird. The page says once, where it first uses the book (Size and look), what the book calls the bird. The book’s scientific name stands in no passage in hand and is not given.",
+  "The measures: the book gives 41 inches to the end of the tail, 86 inches for the spread of the wings, and a weight of 3 lbs. 6 oz. Reckoned in metric they are about 104 cm, 218 cm and 1.53 kg, each inside the article’s span. The article’s figures stand on the face; the book’s stand in its own words and units and are not turned into metric, since the passages are quotations and no measured numbers of the data.",
+  "Day and night: the article has the bird in the air by day and by night. The 1840–44 book has it on the wing for the greater part of the day and roosting in large flocks, hundreds asleep on a mangrove key. The page follows the article; the book’s roost is among the candidates.",
+  "The voice: the article has the bird silent in flight and rattling at its nest; the book calls it extremely silent and heard one rough croaking note. One line tells the article’s two things and, as the book’s, the one note its writer heard.",
+  "The nest and the young: the article has the nest on top of bushes and trees, the book on trees that hang over the water; the article has the mother feeding the young bird for almost a year after the father leaves, the book says only that the young grow slowly and stay in the nest until they can fly. Each is told as its source’s.",
+  "The colours: the article has the male’s shoulder feathers shine purple and sets that against the green of another frigatebird; the book sees green and purple, green most on the head and purple on the back. Neither is on the face; both are among the candidates.",
+  "The Cape Verde birds: the article speaks of them three ways. Its opening counts them among the populations of today; the part on names has them probably gone; the part on status has them very few and near their end. The page tells the last, under Conservation and in the line under the map; the other two are among the candidates.",
+  "The speed: the opening gives a top speed of 153 km an hour. The part on the look gives 10 km an hour over the ground for birds that stay in the air day and night. The page shows the first as a fun fact and keeps the second among the candidates. The two could not stand on a ruler: the opening writes the unit with miles in brackets in its middle, and the generator finds no km/h in words cut from it (a request is written).",
+  "The ruler: the checker asks for a bar on a page that shows figures, and the article has only one pair of figures in one unit that the generator takes: the 223 km of a flight before landing, and the 97 km that stand in brackets after the 20 leagues of the journal of 1492. They are not the same kind of distance (one is flown, the other is a limit from land that an old sailor’s journal gives). The row says “said to”, the note says how the figure is written, and the line right under the ruler says whose word it is. The book’s measures cannot stand on a ruler: they are words of a quotation.",
+  "The height of 2,500 m stands in a line with its hedge, not as a figure.",
+  "The robbing: the opening says it of frigatebirds in general, with a “sometimes”; the part on feeding says without a hedge that this species is such a robber, and the 1840–44 book saw it rob terns and gulls. The line in Food rests on the part on feeding, the line after it on the book. Fish caught on the wing: the opening’s sentence says that of frigatebirds as a family, so the line that rested on it is gone; the page tells instead what the book saw this bird do at the water, and the family’s sentence is among the candidates.",
+  "The Galápagos birds: that they differ in genes and build is the finding of one study of 2011, which the article’s part on taxonomy names; the line says so.",
+  "The clutch: the article writes the one egg in a word, not in a digit, and a digit with its unit would read “1 eggs”; so the clutch stands as four of the article’s own words, marked as Wikipedia’s. The count of the Galápagos birds is written in words too and stands in a line, not as a figure. The book’s passages in hand say nothing of the egg.",
+  "Wikidata: the mass of 88 g is marked as a weight at birth and is not shown as the bird’s weight; the wingspan of 230.5 cm cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown; the four foods have no reference and are not shown; “active by day” has a reference but is not shown, for the article has the bird in the air by day and by night. The card prints a wingspan of 231 cm, inside the article’s 2.17 to 2.44 m.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it (least concern). The article says the same in one sentence, with no year, and adds that it may need another look because of the Galápagos birds; three more sentences of its part on status speak of those birds or of Cape Verde in words that sound like a status and are, as read here, plain words about a population.",
+  "The old journals: the article quotes the journal of Columbus’s first voyage (kept in a copy of the 1530s) and Dampier’s book of 1697. The page keeps the journal’s 20 leagues under Behaviour and Dampier’s use of the sailors’ name under Its names; what else they say is among the candidates.",
+  "The map, the book’s part: Florida is filled as “Breeds” for the book’s words on the Florida Keys, where it has the bird all year and nesting in vast numbers; Texas is filled as “Lives” for its bays, over which the book has the bird ranging. Each is filled whole, as a part named by a book fills its land. Texas is named by the book alone. It is filled because it borders Mexico and lies on the stretch of coast, from Florida round to Brazil, that the article gives as the bird’s Atlantic range; if that is held too wide, Texas goes out and the book’s words stay under the map. South Carolina and North Carolina are limits that the bird rarely passes and are not filled. The Gulf of Mexico is a sea.",
+  "The map, the article’s part: the sentence that lists the breeding places fills the Caribbean (“Breeds”, the land named) and, as the two ends of the stretch of Pacific coast it gives, Mexico and the mainland of Ecuador (“Breeds”, each whole though the sentence speaks of their coast). The lands between those two ends are not named and stay plain, and the line under the map says so. That sentence has a work of the Cornell Lab’s as its footnote; it sets no words in quotation marks and writes out no call, and the page takes from it the three lands’ names for the legend, as from any sentence, and its facts in the page’s own words. The Galápagos Islands are filled as “Breeds” for the sentence of the part on status that has about two thousand birds nesting there. The opening’s sentence on the range gives each coast by its two ends: Brazil is filled as “Lives” for its south, the end on the Atlantic side, though it lies far from the other fills; Florida, the other Atlantic end, is the book’s fill; Mexico, the northern end on the Pacific side, is a breeding place on the map already. Peru, the fourth end, was filled at first as an end; a second reader doubted the fill (round 621), since the sentence does not say whether the range reaches into Peru or stops at it, and it was taken out. Later it was tried once more with the sentence’s words for the Pacific side in the legend, and doubted again on the same ground (round 631). Brazil, the end on the Atlantic side, had been read true as an end that joins the other fills (round 621); with Peru plain it joins none, and the guide does not fill an end that would stand apart. Tried as a named part of the land (the clause “part”), its fill was doubted too (round 632): the sentence speaks of the sea off the coast and gives the south of Brazil as a limit. A doubt is not argued with: neither end of that sentence is filled, and the line under the map says so of both, with the one reason. Barbuda, with its colony, lies in the Caribbean, which is filled.",
+  "The map, what a line names and the map leaves out: Peru and Brazil (the two southern ends of a range told over the sea; the sentence does not say that the bird lives in either, as told above); Cape Verde (the article has its birds very few, or gone); North Carolina and South Carolina (the book’s limits); the Gulf of Mexico (no land). The lands where only strays were seen are named among the candidates and not on the face.",
+  "No food pictures: the build holds no picture of a fish, a squid or a jellyfish, and a lone shrimp or crab for one food of several would give it too much weight. The foods are said in lines.",
+  "Length: 60 statements. The lines that went out when the book came in are among the candidates, each with its reason."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "it says only that the birds of one island group might deserve a status of their own; it names no status and no year"
+  }
+ ]
+}

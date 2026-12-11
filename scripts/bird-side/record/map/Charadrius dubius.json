@@ -1,0 +1,83 @@
+{
+ "bird": "Charadrius dubius",
+ "fills": [
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "it is found in Germany",
+   "fact": "map5"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "it certainly inhabits Provence and Italy",
+   "fact": "map6"
+  },
+  {
+   "area": "MLT",
+   "kind": "lives",
+   "words": "it is common in Malta and Gozo, where it arrives in March",
+   "fact": "map7"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "as well as in India and China, it is a regular migrant",
+   "fact": "map2"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "as well as in India and China, it is a regular migrant",
+   "fact": "map2"
+  },
+  {
+   "area": "con-africa",
+   "kind": "lives",
+   "words": "it is also found in Africa",
+   "fact": "map3"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "On the continent of Europe it is numerous",
+   "why": "the book means the mainland, which it sets against the British Islands; an area for the mainland alone is not in the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "In the British Islands",
+   "why": "the book calls the bird seldom seen there and a merely accidental visitor: a straggler, and such a place is not filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "it occasionally visits Sweden in summer",
+   "why": "by the book’s word an occasional visitor there, in summer, which may be no more than a straggler; a land named with such a hedge is not filled",
+   "fact": "nd8"
+  },
+  {
+   "words": "Central Europe",
+   "why": "a part of a continent, for which the map’s set has no area",
+   "fact": "nd4"
+  },
+  {
+   "words": "Provence",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "Ornithologie de la Savoie",
+   "why": "the title of another writer’s book, and no area of the map’s set has the name Savoie",
+   "fact": "nd6"
+  },
+  {
+   "words": "tolerably abundant in Corfu in April and May, particularly in the Val de Corissia and Potamo, but only remaining a few days",
+   "why": "an island for which the map’s set has no area, and the birds stayed there only a few days",
+   "fact": "nd7"
+  },
+  {
+   "words": "plentiful on the Nile",
+   "why": "a river, not a land; it runs inside the filled Africa",
+   "fact": "nd1"
+  }
+ ]
+}

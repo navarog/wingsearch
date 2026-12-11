@@ -1,0 +1,997 @@
+{
+ "bird": "Corvus coronoides",
+ "slug": "australian-raven",
+ "name": "Australian Raven",
+ "sources": {
+  "wikipedia": "Australian_raven",
+  "wikidata": "Q1584072"
+ },
+ "why": [
+  "The lead is the throat hackles: the article’s opening has them as what sets this raven apart from Australia’s other crows and ravens, and its description says that raised they make the bird look bearded. The packet names no figure of the book, so the page has no picture and the lead carries a ruler of the bird’s length against its spread wings.",
+  "The book (Gould, 1848) knew one crow for all Australia, where five species are counted today: the lead says that once, every line of the book’s is told as the book’s, and the map is filled for the book only in the lands its words name. Where the article gives numbers they are drawn: the days at the nest, the two sizes of flock, the share that die young."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The raven with a beard",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No bird of the crow family in Australia is bigger. Long feathers on its throat, called hackles, mark it off from its relatives, the Australian crow among them; on a grown bird they are easy to see.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "When it raises its hackles, as it does when calling, the bird looks bearded. None of Australia’s other four species of the family has hackles as long.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "46–53",
+         "unit": "cm",
+         "as": "46–53 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "100",
+         "unit": "cm",
+         "as": "100 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Australia has five species of crow and raven, three of them ravens, and they are very hard to tell apart.",
+      "on": [
+       "wp:Vocalisations/p1/s7",
+       "wp:Description/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A book of 1848 by John Gould has its “White-eyed Crow” living in every part of Australia then explored. In 1865 he knew just one species of the crow family in Australia; today there are five.",
+      "on": [
+       "H:s",
+       "habitat1",
+       "wp:Taxonomy_and_naming/p1/s7",
+       "wp:Vocalisations/p1/s7",
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "650",
+        "unit": "g",
+        "as": "around the 650 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is black all over, bill, mouth and tongue too. Its feathers are glossy, though not on the underparts, with a sheen from blue-purple to blue-green as the light changes.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eyes",
+      "say": "Eye colour changes with age: blue-grey in a nestling, dark brown between 4 and 15 months, then hazel with a blue inner ring until 2 years and 10 months. A grown bird’s eyes are white.",
+      "on": [
+       "wp:Description/p3/s5",
+       "wp:Description/p3/s6",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eyes-b",
+      "say": "A book of 1848 found the eyes white in some birds and brown in others.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It must have water within reach, and trees, or else buildings, for perching and roosting.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It likes best eucalypt forest, and farmland with trees close by. Heath and mangroves are places where it is found too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In some cities it has taken very well to living beside people. In Sydney, Perth and Canberra no bird of the crow family is commoner.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rabbit",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s8",
+        "from": "young rabbits"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat4",
+        "word": "food2",
+        "from": "grain",
+        "to": "grain"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects”, “berries” and “grain” are an 1848 book’s words; “young rabbits” is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals, and more meat than smaller birds of the crow family. In summer insects are a large part of its food, in autumn it eats more plants, and in winter over half is flesh.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A book of 1848 tells of Western Australia in May and June: there its crow gathered in families of twenty to fifty and was very destructive to farmers’ seed crops.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Most of the mammals it eats are carrion, animals found dead: many kinds are too big for a raven to kill. Young rabbits, though, are prey it often takes.",
+      "on": [
+       "wp:Feeding/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6",
+        "unit": "eggs",
+        "as": "up to six eggs",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ],
+        "q": "up to"
+       },
+       "whose": "Most often five; four is usual too.",
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "three or four in number",
+         "to": "three or four in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "20",
+        "unit": "days",
+        "as": "roughly 20 days",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ],
+        "q": "about"
+       },
+       "whose": "Only the female sits."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is generally big and untidy: a platform or bowl made of sticks, with a lining of grass, bark and feathers. It is generally placed in a tall tree, never near the ground.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1848 has the nest large, made of sticks, and usually near the top of the largest gum-trees.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "label": "Age when it leaves the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "40–45",
+         "unit": "days",
+         "as": "40–45 days",
+         "on": [
+          "wp:Breeding/p3/s14"
+         ]
+        }
+       }
+      ],
+      "note": "Once out of the nest, the young stay with their parents another three to four months."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An egg measures 45 by 30 mm. Its colour is bluish-green or pale green, splotched darker in brown, olive and blackish.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its territorial call is “ah-ah-aaaah”: slow, high, and ending on a note that is held long. It calls from a perch in plain view, body level with the ground and hackles ruffled.",
+      "on": [
+       "wp:Vocalisations/p1/s1",
+       "wp:Vocalisations/p1/s3",
+       "wp:Vocalisations/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "A book of 1848 likens its croak to the Carrion Crow’s, but with the last note “lengthened to a great extent”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call2",
+      "say": "Listening is the easiest way to tell Australia’s five species apart. But the long last note is no sure sign: the other species have been recorded making it too.",
+      "on": [
+       "wp:Vocalisations/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "Pairs generally stay together for life. A breeding pair and its brood can hold a territory as large as about 120 hectares, and stays in it the whole year.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "pair1b",
+      "say": "Birds of prey, foxes and even people that come in are chased, dive-bombed and, occasionally, struck on the back.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A smaller flock",
+        "stat": {
+         "id": "flock-s",
+         "fig": "8–30",
+         "unit": "birds",
+         "as": "8–30 birds",
+         "on": [
+          "wp:Behaviour/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "A larger flock",
+        "other": true,
+        "stat": {
+         "id": "flock-l",
+         "fig": "300",
+         "unit": "birds",
+         "as": "up to 300 birds",
+         "on": [
+          "wp:Behaviour/p1/s4"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "A smaller flock stays inside some 260 square kilometres; a larger one may go hundreds of kilometres to find food."
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-NSW",
+       "AU-TAS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "In New South Wales and Van Diemen’s Land",
+       "to": "usually seen in pairs"
+      }
+     },
+     {
+      "area": "AU-WA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "food1",
+       "from": "In Western Australia",
+       "to": "in pairs or singly"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "Every part of Australia yet explored",
+       "to": "Every part of Australia yet explored"
+      },
+      "why": "the whole land; the book goes on to name parts of it, and the map keeps to named parts"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "Port Essington, Swan River",
+       "to": "Port Essington, Swan River"
+      },
+      "why": "by their names a port and a river: neither is a land that the map fills"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the 1848 book the map fills New South Wales, Western Australia and Tasmania, the book’s “Van Diemen’s Land”, each whole. Its “Every part of Australia yet explored” is not drawn as one land: three species of raven and two of crow are told apart in Australia today, and the north-western crow, once named as a form of this bird, is now known as the Australian crow.",
+    "on": [
+     "habits1",
+     "food1",
+     "habitat1",
+     "wp:Description/p2/s6",
+     "wp:Taxonomy_and_naming/p2/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Victoria"
+     }
+    },
+    {
+     "area": "AU-SA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "eastern South Australia"
+     }
+    },
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "central Queensland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "A book of 1848 fills New South Wales, Western Australia and Tasmania; sentences of Wikipedia’s fill Victoria, South Australia and Queensland. Each is filled whole, though Wikipedia’s lines below name only the south of Western Australia and the east of South Australia, and have fewer birds in the north. Tasmania, the book’s Van Diemen’s Land, rests on the book alone: no line from Wikipedia below names it. The Northern Territory is left plain: Wikipedia names it only where windmills may have helped the bird to spread. Port Essington and Swan River, which the book names, are no areas of the map’s set.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is common all over eastern Australia and in the south of Western Australia; a thin band of range that crosses the Nullarbor Plain joins the two. In the north the birds are fewer and more scattered; from Rockhampton, in central Queensland, southwards they become more common.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is found all through New South Wales, though it is uncommon in the state’s north-east, and across Victoria and the east of South Australia. In Western Australia it reaches as far north as the Wooramel River.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1848 has its White-eyed Crow in “every part of Australia yet explored”, and names Port Essington, Swan River, Van Diemen’s Land, New South Wales and Western Australia.",
+      "on": [
+       "H:s",
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The raven sometimes nests on windmills, which lets it live where tall trees are lacking. Windmills may have helped it to spread in the Northern Territory and North Queensland.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large, the bird is abundant, and its numbers are rising.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s11"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Ravens that died before they were a year old (research of the 1950s and the 1960s)",
+       "stat": {
+        "id": "firstyear",
+        "fig": "64",
+        "unit": "%",
+        "as": "64%",
+        "on": [
+         "wp:Relationship_with_humans/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lamb1",
+      "say": "It often gets the blame when young lambs are lost, and ravens sometimes die by shooting or poison, generally at the hands of farmers.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s6",
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lamb1b",
+      "say": "Scientists who watched in the south-east of the country found that it rarely killed a healthy lamb, though sick ones were more likely to be attacked. Among the lambs it mostly eats droppings (often straight from the lamb), afterbirth or lambs born dead.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s7",
+       "wp:Relationship_with_humans/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Ravens are known to have carried golf balls off fairways, possibly taking them for eggs.",
+      "on": [
+       "wp:Feeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It has been seen dunking hard biscuits in water until they are soft and soggy, and pieces of meat too.",
+      "on": [
+       "wp:Feeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Before it eats a centipede, it takes off the head.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Thomas Horsfield and Nicholas Aylward Vigors first described it, in 1827. They thought it looked very like Europe’s carrion crow, and its species name, coronoides, means “crow-shaped”.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s1",
+       "wp:Taxonomy_and_naming/p1/s2",
+       "wp:Taxonomy_and_naming/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1848 heads its account “White-eyed Crow”. Other names sometimes seen are Kelly, southern crow and southern raven.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy_and_naming/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "That book’s writer found it so much in between the Carrion Crow and the Raven of his own island that he could hardly say which it was nearer to. He chose to place it among the true crows.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The Eora and Darug people of the Sydney Basin called it wugan. For the Noongar people, in the south-west of Australia, it was Waardar, “the Watcher”.",
+      "on": [
+       "wp:Taxonomy_and_naming/p4/s5",
+       "wp:In_Indigenous_culture/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p2/s11",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Relationship_with_humans/p1/s4",
+   "why": "it states no status and no listing: it says that young birds, not yet grown, are the likeliest to die"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Bristles cover part of the upper half of its bill, and may reach 3 cm. The heavy bill has a slightly hooked tip and outmeasures the head.",
+   "on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ],
+   "why": "the page stood at 60 statements; Size and look keeps the colours and the eyes"
+  },
+  {
+   "say": "Adelaide and Melbourne have the little raven in its place, and Brisbane has the Torresian crow.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s10"
+   ],
+   "why": "left out for length; the line on cities keeps the three where this raven is the commonest of its family"
+  },
+  {
+   "say": "Where little ravens live as well, this raven keeps to the more wooded places.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The Australian Alps have few of them: the little raven lives there instead.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "a range of mountains, no land of the map’s set; left out for length"
+  },
+  {
+   "say": "Wikidata has a grown bird’s weight at 630 g.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "close to the article’s figure of about 650 g, which stands on the face; told in the doubts"
+  },
+  {
+   "say": "Birds as large as starlings and young galahs have been reported among its kills.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "left out for length; the line on mammals and young rabbits stands"
+  },
+  {
+   "say": "Among small creatures it often eats spiders, millipedes, grasshoppers, cicadas and caterpillars.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "a list; the centipede of that sentence is the third fun fact"
+  },
+  {
+   "say": "It drinks often: when the weather is hot, as many as ten times in a day.",
+   "on": [
+    "wp:Feeding/p1/s9"
+   ],
+   "why": "a fourth fun fact; three are the most a page holds"
+  },
+  {
+   "say": "It has been recorded using a fence post as an anvil: it bashes snails against it and then eats them.",
+   "on": [
+    "wp:Feeding/p2/s7"
+   ],
+   "why": "a fourth fun fact; it was read true in round 601 and gave way to the centipede when the page had to lose a statement"
+  },
+  {
+   "say": "Now and then it has been seen hiding carrion or a kill in a hole close by, to keep it.",
+   "on": [
+    "wp:Feeding/p2/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In towns it has learnt to eat scraps: at school playgrounds, rubbish tips and the bins of shops.",
+   "on": [
+    "wp:Feeding/p2/s11"
+   ],
+   "why": "left out for length; Habitat says that it lives well beside people in some cities"
+  },
+  {
+   "say": "It breeds from July to September wherever it lives, though its range spans 19 degrees of latitude.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "left out for length; Nesting has its four tiles"
+  },
+  {
+   "say": "A new nest is generally built every year: an old one is caked with droppings, and often falls apart inside a year.",
+   "on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "The sticks of the platform are 30–60 cm long; the lining may be 5 cm thick at most.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "figures of the nest; the ruler of Nesting shows the days instead"
+  },
+  {
+   "say": "The highest nest of any bird of the crow family recorded in Australia stood on top of Sydney’s AWA Tower.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the sentence does not say that the nest was this raven’s"
+  },
+  {
+   "say": "The pair builds together; the female does the lining with what the male fetches.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Chicks hatch blind, naked and helpless; at 35–36 days of age they have all their feathers.",
+   "on": [
+    "wp:Breeding/p3/s9",
+    "wp:Breeding/p3/s13"
+   ],
+   "why": "the ruler of Nesting keeps two rows"
+  },
+  {
+   "say": "A pair raises one brood a year; a second clutch may follow when the first is lost early.",
+   "on": [
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "When they are 4 or 5 months old the young part from their parents and go with a flock.",
+   "on": [
+    "wp:Behaviour/p1/s3"
+   ],
+   "why": "the line under the ruler of Nesting says how long the young stay with their parents"
+  },
+  {
+   "say": "It starts to breed when three years old; on average it then has four to five more years to live. One bird, ringed when already grown, was caught again alive 12 years 5 months afterwards.",
+   "on": [
+    "wp:Behaviour/p2/s6",
+    "wp:Behaviour/p2/s8"
+   ],
+   "why": "left out for length; Conservation shows the share that die in their first year"
+  },
+  {
+   "say": "On the ground it generally walks, and hops when in a hurry.",
+   "on": [
+    "wp:Behaviour/p3/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Wedge-tailed eagles prey on it at every age; the little eagle takes nestlings, and a powerful owl has been recorded killing grown birds.",
+   "on": [
+    "wp:Parasites_and_predators/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In parts of Western Australia it is a declared pest of farming, so that shooting it on private land in the country is legal there.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s15"
+   ],
+   "why": "a law of one state, under an “if” of its own (other means are to be tried first); left out for length"
+  },
+  {
+   "say": "It is useful to farmers too: it clears away carrion and eats insects that could harm crops.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s14"
+   ],
+   "why": "left out for length; the lamb story has two lines already"
+  },
+  {
+   "say": "It bites the tail of a sleeping lamb and walks behind when the lamb wakes; a healthy lamb runs off or butts it.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s11",
+    "wp:Relationship_with_humans/p1/s12"
+   ],
+   "why": "hard to tell briefly, and grim for a child of ten"
+  },
+  {
+   "say": "There are two subspecies, an eastern and a western. A study of 2012 found them nearly as far apart as two full species, and its authors proposed counting them so.",
+   "on": [
+    "wp:lead/p1/s7",
+    "wp:Evolution_and_systematics/p1/s5",
+    "wp:Evolution_and_systematics/p1/s6"
+   ],
+   "why": "needs “subspecies” explained; the page already has to tell of five species and one old one"
+  },
+  {
+   "say": "Aboriginal myths have Crow as a trickster and an ancestor; the Kulin of central Victoria knew him as Waa.",
+   "on": [
+    "wp:In_Indigenous_culture/p1/s1",
+    "wp:In_Indigenous_culture/p1/s2"
+   ],
+   "why": "said of Crow, not of this species alone; Its names keeps two names that the article gives for this raven"
+  },
+  {
+   "say": "In 1926 “Australian raven” was made the bird’s official name.",
+   "on": [
+    "wp:Taxonomy_and_naming/p4/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1848 book calls the plumage “rich shining purplish black”, with the long throat feathers slightly glossed with green, and bill and feet black.",
+   "on": [
+    "size2"
+   ],
+   "why": "the colours on the face are the article’s, of today’s bird; the book’s are of its wider crow, and its words on the eyes are shown"
+  },
+  {
+   "say": "An 1848 book: in New South Wales and Van Diemen’s Land its crow is usually seen in pairs, now and then in small flocks; at Port Essington it is less abundant than elsewhere in Australia.",
+   "on": [
+    "habits1",
+    "habits2"
+   ],
+   "why": "the map’s legend shows the first of these words; the rest adds little"
+  },
+  {
+   "say": "An 1848 book lists its crow’s food: insects, carrion of all kinds, berries, seeds, grain and other plant matter.",
+   "on": [
+    "food2"
+   ],
+   "why": "three of the book’s words stand under the food pictures"
+  },
+  {
+   "say": "An 1848 book has the eggs very long in form, pale dull green, blotched and freckled all over with umber-brown, about one inch and three-quarters long by one inch and an eighth broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s egg, measured in millimetres, stands on the face; of the book’s the count of eggs is shown"
+  },
+  {
+   "say": "An 1848 book gives “Crow of the Colonists” among the bird’s names.",
+   "on": [
+    "name4"
+   ],
+   "why": "the four words can be read two ways (the colonists’ crow, or “Crow” as the colonists’ name for it); the page does not choose"
+  },
+  {
+   "say": "Wikidata: diel cycle: diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is named only by an item number, and the fact (a bird of the day) is plain from the article’s lines on when it feeds"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird is wider than the card’s. The heading’s note in the proved data says that Gould’s species takes in the crows and ravens of every part of Australia he knew, and the article says that Gould counted one species in 1865 where five are told apart now. The lead says the difference once, as two facts side by side (one species for Gould, five today); every line of the book’s is told as the book’s, of “its crow” or “its White-eyed Crow”. A first wording said outright that the book’s words are about a wider bird than this page’s; second readers doubted it twice (the 1848 passages do not say “one species” in so many words, and the conclusion was the page’s own), so the line now keeps to what the passages and the sentence say.",
+  "The map, the whole land: the book has its crow in every part of Australia then explored. By the rule of names that would fill the mainland whole. It is not drawn (ruling 5, C, of 7 Dec 2026): the article says that the crow of north-western Australia, once named as a subspecies of this bird, is the Australian crow of today, and it gives this raven’s own range part by part. The mainland is filled only in the states that the book or a sentence names: New South Wales and Western Australia for the book, Victoria, South Australia and Queensland for sentences.",
+  "The map, Tasmania: filled for the book’s “Van Diemen’s Land” (rule of names; the older name of the same land), and for nothing else. The article gives the raven’s range state by state, names Kangaroo Island, Rottnest Island and Lord Howe Island, and never names Tasmania; nor does it say which bird lives there, so ruling 5 (C), which keeps a land plain only where the article itself says that its bird is counted apart, does not reach it. The line under the map says that Tasmania rests on the book alone. Left to the builder as a decision: no source in hand says that today’s Australian raven lives in Tasmania, and none says that it does not; the hand-back gives what the writer recommends.",
+  "The map, the Northern Territory: left plain. The book’s Port Essington is no area of the map’s set; the article names the territory once, in a sentence about windmills that says they may have helped the bird to spread there and in North Queensland. A land named in passing, under a “may”, is not filled; the line under the map says so and the last line of Range tells the sentence.",
+  "The map, Queensland: filled whole for the sentence’s “central Queensland” (clause “part”; ruling 6). The same sentence has the bird common all over eastern Australia, fewer and scattered northwards (a few lone sightings on Cape York), and commoner from Rockhampton southwards; the first line of Range tells this, and the line under the map says that the north has fewer birds.",
+  "The map, South Australia and Western Australia: each filled whole, though the article names the east of South Australia with the Eyre Peninsula and the Nullarbor Plain, and of Western Australia the south, as far north as the Wooramel River. Western Australia is the book’s fill (“In Western Australia”); a sentence may not name it again.",
+  "The map, small things: the Australian Capital Territory, an area of its own inside New South Wales, is not filled: the article names Canberra, a city, and no source names the territory. Kangaroo Island and Rottnest Island are no areas of the set and lie inside filled states. Lord Howe Island is only visited by a rare vagrant and is no area of the set either; the page does not name it. Melbourne, Adelaide, Brisbane, Sydney and Perth are cities.",
+  "The reasons in “About this map”: “Every part of Australia yet explored” is listed as not drawn because the book goes on to name parts and the map keeps to named parts; the fuller reason (five species today) stands in the line under the legend, whose reader is given the article’s sentences. Port Essington and Swan River are listed together as a port and a river by their names; a first reason (“no area of the map’s set has either name”) was doubted by a reader who is not given the set.",
+  "The weight: the article has about 650 g, Wikidata 630 g for a grown bird (its source is a paper on body sizes). The article’s stands on the face; Wikidata’s is among the candidates. Wikidata’s other mass, 22 g, is marked as a weight at birth and is not shown.",
+  "The wingspan: the article’s 100 cm stands on the ruler of the lead; the game card prints 100 as well.",
+  "The clutch: the article has up to six eggs, usually four or five and most often five; the 1848 book three or four. Both are shown, the book’s right under the figure. Wikidata’s “litter size” of 3.9 is no whole number and is not shown.",
+  "Days on the eggs: the article’s figure of about 20 days is shown. Wikidata’s 20 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The eyes: the page follows the article’s description (blue-grey in the nestling, dark brown from the fourth to the fifteenth month, hazel with a blue inner ring until 2 years and 10 months, then white). The article’s opening gives the hazel stage as lasting until roughly two and a half to three years; the two do not quite agree, and the page keeps the description’s. The 1848 book’s “irides in some white, in others brown” is shown as the book’s; that the difference is one of age is the article’s, not the book’s.",
+  "The call: the 1848 book marks its crow’s croak by a last note “lengthened to a great extent”. The article says the drawn-out last note was long held to be this raven’s alone and has since been recorded from the other species. Both are shown, one under the other.",
+  "The lambs: the article’s opening calls the killing of lambs exceedingly rare; the part on people says that healthy lambs were rarely killed where scientists watched, in one region, and that sick ones were attacked more readily. The page follows the second, which says where it was seen. The opening’s sentence on food and lambs is two sentences run together in the pinned copy and is not cited.",
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture was opened.",
+  "Quotations of the Cornell Lab’s works: no sentence of the pinned article is set in quotation marks as a quotation of one (the article names eBird and Birds of the World only in its links and its identifiers); nothing had to be left unused for that.",
+  "The food pictures: “insects” under the beetle (a stand-in, named under the pictures), “berries” under the raspberry and “grain” under the wheat are pairs already read; “young rabbits” under the rabbit is a new pair for this page, noted for the reader of pictures. The build has no picture for carrion, which both sources name; it is said in a line.",
+  "The name “Crow of the Colonists” in the book’s list of names is not shown: it can be read two ways. The book’s words on which British bird it stands nearest to are told under Its names; the article says that Vigors and Horsfield likened it to the carrion crow of Europe.",
+  "Not used from Wikidata: the range map image (no source of its own, and a file of someone else’s), “endemic to: Australian continent” (no source), and “diel cycle: diurnality” (its source is given only as an item number).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. A second sentence that the generator took for one about a status says only that birds not yet grown are the likeliest to die; both are in status_read.",
+  "Length: 59 statements and about 1,480 words on the face, above the guide’s aim; Range takes about 400 of them (the legend with the book’s two phrases, the line under it and the line under the map, which has six lands to account for). Cut for length, and kept among the candidates: the bill and its bristles, the cities where other species take its place, the list of small prey, the snail and the fence post, the nest’s figures, the chicks, the life span, the predators, the pest law, the subspecies."
+ ]
+}

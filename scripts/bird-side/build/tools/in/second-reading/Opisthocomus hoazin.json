@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "Another very wonderful bird is the Hoatzin (Opisthocomus hoazin) of South America."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It seems to be a survival on the earth of some ancient form, for it possesses features quite different from those of the birds of the present day, and it is also probably the surviving representative of a type once widely distributed over the earth, as Professor Milne-Edwards informs me that the bones of his genus Filholornis, from the phosphate deposits of Chaux in the south of France, can only be compared with those of Opisthocomus, and hence it would seem that Hoatzins of some kind or another formerly lived in Europe."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Cracidæ has the ligature in the print, as in the words.",
+   "words": "In appearance the Hoatzin is like a Game-bird, and it was for many years considered to belong to the family of Curassows (Cracidæ), which inhabit the South American continent."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The single species of the genus Opisthocomus is an inhabitant of the rivers of Amazonia and the northern portion of South America from Guiana to Ecuador and"
+  },
+  "voice1-2": {
+   "same": true,
+   "words": "Peru."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The double quotation marks round Stink Bird are curly in the print, as in the words.",
+   "words": "Here it lives entirely by the side of the water, being apparently nowhere a rare bird in these South American countries, though, owing to the disagreeable smell which emanates from it, it is known in some places as the “Stink Bird” and is nowhere captured as an article of food."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The double quotation marks round all fours, are curly in the print, with the comma inside, as in the words.",
+   "words": "These little people use the claws on their wings as if they were hands, and when disturbed they crawl out of the nest on “all fours,” as Mr. Quelch tells us, and not only try to escape by clinging on to every little twig which offers itself, pulling themselves out of danger by the use of bill, feet, and wings, but, if upset in the water, they will swim and dive with great rapidity into the thick bushy growth on the sides of the rivers, into which they cannot be pursued."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "It builds a nest of sticks on the thin branches overhanging the water, and the eggs are not white as in the case of the Curassows, but are of a creamy-buff colour with dark"
+  },
+  "nest2-2": {
+   "same": true,
+   "note": "Rallidæ has the ligature in the print, as in the words.",
+   "words": "spots, and closely resemble those of the Rallidæ or Family of Rails."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The bird has also other Ralline properties, for it is also able to swim well, while the young, if forced to take to the water, both dive and swim as to the manner born."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The double quotation marks round reptilian are curly in the print, as in the words.",
+   "words": "The Hoatzin is often spoken of as a “reptilian” bird, as it exhibits certain characters which are certainly reptilian."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "The reason for this peculiar arrangement is now recognized as a provision for the enormous crop with which the Hoatzin is provided."
+  },
+  "cap1-1": {
+   "same": true,
+   "note": "Small print under a figure, but readable.",
+   "words": "The Hoatzin (Opisthocomus hoazin)."
+  }
+ }
+}

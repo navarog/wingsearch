@@ -1,0 +1,543 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cariama cristata",
+ "common": "Red-Legged Seriema",
+ "card": {
+  "id": 665,
+  "common": "Red-Legged Seriema",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 90,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "Because it hunts snakes and rodents, farmers sometimes encourage the presence of this bird.",
+  "power": "Discard 1 [seed] to reset the birdfeeder. If you do, gain all [seed] from the birdfeeder, if available, and cache all [rodent] from the birdfeeder on this bird, if available.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 205,
+   "page": "161",
+   "lines": [
+    [
+     205,
+     19
+    ],
+    [
+     205,
+     20
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "161",
+     "text_layer": "383. CARIAMA CRISTATA (Linn.). (CRESTED CARIAMA.)",
+     "text": "383. CARIAMA CRISTATA (Linn.). (CRESTED CARIAMA.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Crested Cariama”, Cariama cristata: the card’s bird under the book’s English name",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 205,
+   "page": "161",
+   "lines": [
+    [
+     205,
+     24
+    ],
+    [
+     205,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "161",
+     "text_layer": "Description. — Plumage yellowish grey, with numerous narrow darker and lighter cross bands; lower belly not banded; wings and tail blackish brown, with broad white cross bands; breast with pale shaft- stripes: front crested; bill and feet reddish: whole length 32-0 inches, wing 14-0, tail 14-0.",
+     "text": "Description. — Plumage yellowish grey, with numerous narrow darker and lighter cross bands; lower belly not banded; wings and tail blackish brown, with broad white cross bands; breast with pale shaft-stripes: front crested; bill and feet reddish: whole length 32·0 inches, wing 14·0, tail 14·0.",
+     "differences": [
+      {
+       "text_layer": "shaft- stripes",
+       "scan": "shaft-stripes"
+      },
+      {
+       "text_layer": "32-0 inches",
+       "scan": "32·0 inches"
+      },
+      {
+       "text_layer": "wing 14-0",
+       "scan": "wing 14·0"
+      },
+      {
+       "text_layer": "tail 14-0",
+       "scan": "tail 14·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 205,
+   "page": "161",
+   "lines": [
+    [
+     205,
+     27
+    ],
+    [
+     205,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "161",
+     "text_layer": "whole length 32-0 inches",
+     "text": "whole length 32·0 inches",
+     "differences": [
+      {
+       "text_layer": "32-0 inches",
+       "scan": "32·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up"
+   ],
+   "label": "Whole length",
+   "value": "32·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "81.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 205,
+   "page": "161",
+   "lines": [
+    [
+     205,
+     30
+    ],
+    [
+     205,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "161",
+     "text_layer": "The Crested Cariama is a native of the Campos of the interior of Brazil, where it is well known as the \" Seriema.\"",
+     "text": "The Crested Cariama is a native of the Campos of the interior of Brazil, where it is well known as the “Seriema.”",
+     "differences": [
+      {
+       "text_layer": "\" Seriema.\"",
+       "scan": "“Seriema.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 205,
+   "page": "161",
+   "lines": [
+    [
+     205,
+     35
+    ],
+    [
+     205,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "161",
+     "text_layer": "The Cariama lives on the ground among the high grasses of the Campos, where the traveller frequently hears its loud screaming cry as he rides along the tracks.",
+     "text": "The Cariama lives on the ground among the high grasses of the Campos, where the traveller frequently hears its loud screaming cry as he rides along the tracks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 206,
+   "page": "162",
+   "lines": [
+    [
+     206,
+     2
+    ],
+    [
+     206,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "162",
+     "text_layer": "It breeds in low bushes; and lays two roundish, spotted eg-ffs, which in colour somewhat resemble those of the Crakes and Rails.",
+     "text": "It breeds in low bushes; and lays two roundish, spotted eggs, which in colour somewhat resemble those of the Crakes and Rails.",
+     "differences": [
+      {
+       "text_layer": "eg-ffs",
+       "scan": "eggs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 205,
+   "page": "161",
+   "lines": [
+    [
+     205,
+     29
+    ],
+    [
+     205,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "161",
+     "text_layer": "Hab. Campos of S.E. Brazil and Paraguay.",
+     "text": "Hab. Campos of S.E. Brazil and Paraguay.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 205,
+   "page": "161",
+   "lines": [
+    [
+     205,
+     31
+    ],
+    [
+     205,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "161",
+     "text_layer": "Hence it extends into the open districts of Paraguay, and, it is said, into the adjoining parts of the Argentine Republic, though we are not able at present to give any exact authority for this statement.",
+     "text": "Hence it extends into the open districts of Paraguay, and, it is said, into the adjoining parts of the Argentine Republic, though we are not able at present to give any exact authority for this statement.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 205,
+   "page": "161",
+   "lines": [
+    [
+     205,
+     37
+    ],
+    [
+     206,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "161",
+     "text_layer": "It feeds principally upon insects and cater-",
+     "text": "It feeds principally upon insects and cater-",
+     "differences": []
+    },
+    {
+     "leaf": 206,
+     "page": "162",
+     "text_layer": "pillars, but also eats berries and fleshy fruits, and, it is said, snakes and other reptiles.",
+     "text": "pillars, but also eats berries and fleshy fruits, and, it is said, snakes and other reptiles.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n204/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 206,
+   "page": "162",
+   "lines": [
+    [
+     206,
+     5
+    ],
+    [
+     206,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "162",
+     "text_layer": "This bird is often brought alive to Europe, and examples may always be seen in the Gardens of the Zoological Society of London. Here they have paired and nested on more than one occasion, but have not succeeded in rearing their young.",
+     "text": "This bird is often brought alive to Europe, and examples may always be seen in the Gardens of the Zoological Society of London. Here they have paired and nested on more than one occasion, but have not succeeded in rearing their young.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "name1",
+     "voice1",
+     "nest1",
+     "range2",
+     "range3",
+     "food3",
+     "habits1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 205,
+   "parts": [
+    "It feeds principally upon insects and cater- VOL."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 205,
+   "parts": [
+    "M",
+    {
+     "leaf": 206,
+     "p": [
+      "pillars, but also",
+      "other reptiles."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 206,
+   "parts": [
+    [
+     "C5o J This bird",
+     "of London."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "name1",
+  "voice1",
+  "nest1",
+  "range2",
+  "range3",
+  "food3",
+  "habits1"
+ ]
+}

@@ -1,0 +1,1020 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand’s only falcon defends its nest with attacks and loud noise. It mostly goes for people, dogs, cats and swamp harriers, but also for horses and helicopters that intrude.",
+   "key_sha256": "58b51554ddd404cb958df47e18118ffb8b5caf55eae3d08beb988a4242070405",
+   "note": "Grounds say 'New Zealand's only falcon', it defends 'with loud noise […]', and it 'mostly attack[s] swamp harriers, people […]'. Leaving out 'other large birds' is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "def-far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A threat’s distance from the nest: over 100 m",
+   "key_sha256": "d98b0fc978d36546b5c9d825155170c44068e372eaffacbbc814661c95503348",
+   "note": "The sentence says it defends its nest 'from threats over […]'. The name 'A threat's distance from the nest' can be read as saying threats are generally over 100 m away, rather than that defence reaches threats that far off.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "def-male",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far off a male defends: up to 500 m",
+   "key_sha256": "64f874499ef5490f871b820233d0f92a6b6b755866db7a208f0f4d30ea7a9877",
+   "note": "'the male will […]': the hedge 'up to', the figure and the subject all match.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book reports a nesting-place on bare soil with two downy young, where “the old birds were very bold in defence of their offspring”.",
+   "key_sha256": "75e8e6ec1a0e6ed949930a3e08ffcf518d9c8291d8107f8d8b08733bd8da2a0c",
+   "note": "The 1888 Buller book: 'a nesting-place on the bare soil', 'two young Hawks covered with grey down', and 'the old birds were very bold in defence of their offspring'.",
+   "rests_on": [
+    "nest6",
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book, which calls the bird the “Quail-Hawk”, has an eye-witness’s tale: one swooped down on a man carrying a dead pigeon and struck it out of his hands.",
+   "key_sha256": "bdf901b051bbabb13d59a282809619ef94a46036e5500c2ccb5171e2941b6a05",
+   "note": "The 1888 book's heading reads 'HARPA NOVÆ ZEALANDIÆ. (QUAIL-HAWK.)'. A 'credible eye-witness' says it 'swooped down upon a man who was carrying a dead Pigeon, and, striking the bird forcibly out of his hands'.",
+   "rests_on": [
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average wingspan, eastern females: 83 cm",
+   "key_sha256": "b5145fcb21dd8e920971182c44c734949a48f15c5adf3e40a23946103c618113",
+   "note": "'The eastern form… has an average […]… in females'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average wingspan, eastern males: 72 cm",
+   "key_sha256": "945a2baf36dcf04d326c45ad80a4d34e06a4e27d627cd385bc818ec3beb022da",
+   "note": "'…and 72 cm […], given as an average wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "w-f-east",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, eastern form: 450–600 g",
+   "key_sha256": "eade3539b910cff49b53c2e6d69ee65904458733acce98e6d668377ad6ce749e",
+   "note": "'Females of the […]'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "w-f-bush",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, bush form: 400–500 g",
+   "key_sha256": "27566ba3ae016b8522c76554d5e68cbaa9a61fe49e30168c76490af9fa9fb440",
+   "note": "'females of the […]'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "w-m-east",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, eastern form: 300–350 g",
+   "key_sha256": "1f0b0ea4b04ed4232d036a364b6ec9348e49543d69f970530eff48213e813d60",
+   "note": "'Males of the […]'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "w-m-bush",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, bush form: 250–300 g",
+   "key_sha256": "646614be4ff1c1b3529b08064a50f28c32cda98a3e4a6969bf420c575640f975",
+   "note": "The sentence 'Males of the […]' gives this figure for males of the bush form, with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are smaller: about two-thirds as big as females.",
+   "key_sha256": "4ad67bb5137866c4b761867ffd4f1a8ad7901e8e64d618c076cace801738abd6",
+   "note": "'Male New Zealand […]' carries the line, and the hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book gives its bird a length of 19 inches, the adult female 19·5: “a slight difference in the size”.",
+   "key_sha256": "125d29999a1a493fd6465354704df231a64bdea6a5e6245fb6cb5272eff348fa",
+   "note": "Buller's second edition of 1888 gives 'Extreme length 19 inches' and, for the adult female, 'Extreme length 19·5', with 'there is a slight difference in the size'. The line rightly does not say the first bird is the male.",
+   "rests_on": [
+    "size1",
+    "size13"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown falcon is black, grey or barred reddish-brown on its crown, nape and back. White bars cross its black tail, and dark streaks run down its cream breast.",
+   "key_sha256": "2e8b1873e101097453d949d1fd27d141c6053f0c5a04dd4dcdf98b618604094d",
+   "note": "This matches 'black, barred rufous […]' and 'breast is cream […]'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The falcon has three forms, which differ in size, colour and home. The eastern falcon, larger and paler, lives in open country; the bush falcon, smaller and darker, mainly in forest.",
+   "key_sha256": "e509a3e558613dfddcb77bad81358321f312769b2171154cb118ba1f069c2371",
+   "note": "The grounds say the forms 'differ in size […]'. They also say the eastern falcon […]' in 'open country and steppes', and the bush falcon 'smaller and darker' and 'primarily lives in forests', which the line keeps as 'mainly'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book counts two species where Wikipedia’s article has forms of one: the larger “Quail-Hawk” of its account, which a collector found on the plains and lower hills, and a smaller “Bush-Hawk”, found near the summits of wooded ranges.",
+   "key_sha256": "4d4dbf1b4e57767fc2dd987309d1ceeb7436e59d65e85392d7121a3e7cb7a738",
+   "note": "Buller (1888) speaks of 'both species' and 'the smaller species' (Harpa ferox). Reischek 'invariably found the Quail-Hawk on the plains and lower ranges of hills, and the Bush-Hawk near the summits of the wooded ranges'. The line leaves out that this was in the South Island, which is allowed.",
+   "rests_on": [
+    "H:s",
+    "habitat2",
+    "look1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native homes have shrunk as people took land for farming, vineyards, forestry and housing. But it has spread into the North Island’s pine plantations and the South Island’s farmland.",
+   "key_sha256": "f02a11db92b93c9f2150d6d652a5dadb8fc3e56979729163c536e83c382394f8",
+   "note": "'reduced through human […]' and 'pine plantations in […]' carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Marlborough, eastern falcons were moved into vineyards, where they hunt vineyard pests and have bred with success since 2006.",
+   "key_sha256": "89165cc4414ee9d261391f338dd461f9f4e1d5d87ab651275f158e40c057ebf4",
+   "note": "The source says the falcons have bred successfully since 2006 […]'. The line drops this aid, so it can be read as unaided success.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it hunts is live birds, native and introduced, which it catches in mid-air.",
+   "key_sha256": "fc0dc8189029e5cb32d095cbff5a7d5b1cd437c8b0269ec273041dbbbb9e8932",
+   "note": "'mostly made up […]' carries the line, and 'mostly' is kept as 'Most'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "prey-small",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grey warbler: 7 g",
+   "key_sha256": "50b68218bf35fac3004b96064d417a353b83307e4167df69a6a5c269a9b32431",
+   "note": "'the 7 g […]' gives the same figure and unit, said of the same bird.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "prey-big",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pheasant: 1,300 g",
+   "key_sha256": "4b8e954600e0206f001d6165d5acc5fd6ae7dcff54de689a2824bd28d6ce83c6",
+   "note": "The ground says \"the 1,300 g […]\". The figure and unit match, and it is said of the pheasant as prey.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The falcon evolved with no mammals to hunt. Now small ones, such as hares, rabbits, stoats, rats and mice, are a small share of its food. It also hunts hard-bodied insects and skinks.",
+   "key_sha256": "db495e31e1bdf5ca8ff248988e9fef592c8ebdfc9ad4f5bc85748355c8d4b225",
+   "note": "The ground says \"evolved without the […]\" and \"small mammals like […]\". It adds \"also hunt skinks […]\". Leaving out the kinds of insect is allowed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "f21df082327f757b6c578ba1e1dc65cccd602617a22e0133a8f316f24b74cf42",
+   "note": "The ground says \"Two to four […]\", which matches 2–4 eggs.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days the eggs are sat on: 30–35 days",
+   "key_sha256": "051f8421eee166c095ab1bd9f9238ec67430889c532b1de9889949bbc98fa344",
+   "note": "The ground gives \"After 30–35 […]\" but adds \"as low as […]\". Shown as a bare span, the figure can be read as the full range, which the sentence does not carry.",
+   "rests_on": [
+    "wp:Breeding/p7/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds no nest: it uses a place that is already there as its nest scrape. Eastern falcons mostly choose cliff ledges. Bush falcons in native forest use holes, snags and epiphytes on mature trees, and failing those a sheltered spot on the ground.",
+   "key_sha256": "11514340d3a37daaca91a25564d2a63b01015f7fd24c73bfbd5056571337bc9e",
+   "note": "The ground says \"does not build […]\" and \"Eastern falcons mostly […]\". It also says bush falcons nest […]\" and \"on a sheltered […]\". Saying \"native forest\" for \"native podocarp forests\" only leaves out detail.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fresh egg is usually pink, anywhere from pale to very dark; brown blotches come later. Laying time is September to December.",
+   "key_sha256": "fe03d16b101b7a27f79ec30269afff9876b94e0421f0d7fccd510a1dea873ebc",
+   "note": "The ground says \"usually pale to […]\" and \"laid from September […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p6/s2",
+    "wp:Breeding/p6/s3",
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks hatch with their eyes open, in white down, with pink legs. By 18 days they are as big as the adults; at around 5 weeks they fledge.",
+   "key_sha256": "a549ef9a3fb014c843e3270720e0a276f0b727a1cb9c53dda2ac729b4f04eea5",
+   "note": "The ground says \"hatch with open […]\", \"By 18 days old ... same size as […]\" and \"Fledging occurs at […]\". The line keeps \"around\".",
+   "rests_on": [
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p7/s14",
+    "wp:Breeding/p7/s16"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for prey from a perch, in flight, or on the ground, stalking. From the air, its more effective way of searching is a fast flight that hugs the shape of the land, to sneak up on agile birds.",
+   "key_sha256": "db587e36a60eedb214d3d607cf0d43eae7fe118902baad96be4f2ce624d295e1",
+   "note": "The ground says \"from a still […]\". It also says \"The more effective […]\", given among \"two aerial searching techniques\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s4",
+    "wp:Food_and_feeding/p3/s6",
+    "wp:Food_and_feeding/p3/s8"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book: it often takes its prey on the wing, “swooping down on its terrified quarry with the rapidity of an arrow”.",
+   "key_sha256": "55b4c2292673b17752e19763a63053742edb0261b3a62ca11048614ccd1d02e8",
+   "note": "The ground is Buller's A History of the Birds of New Zealand, 2nd ed., 1888, a book of 1888. It says \"It often takes its prey on the wing, swooping down on its terrified quarry with the rapidity of an arrow\", and the line keeps \"often\" and quotes these words exactly.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "stoop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a stoop, its dive on prey: 100–200 m",
+   "key_sha256": "50db2c7e84d09b93b6e44eb11639ce09646bb6742af97e09ced68b01053ae460",
+   "note": "The ground says \"stooping, where it […]\". The span, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p4/s8"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a bird escapes its first attack, the falcon chases it for as long as 15 minutes, 2 to 4 m behind, until it catches it or gives up.",
+   "key_sha256": "b885ae03b97705a21dfdba2a284cad3401b7a5f907094a8c516f275f5255d35f",
+   "note": "'a tail-chase […]' and 'stay 2 to […] behind the bird' carry the line; 'for as long as' keeps 'up to'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p4/s6",
+    "wp:Food_and_feeding/p4/s7"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a high “kek kek kek”, usually heard when it defends its territory; the male’s is higher than the female’s.",
+   "key_sha256": "f40a7566cc5d3089d2f1b7dbb6da75e299b983ddbfa1b84983ed9a2a08228c93",
+   "note": "'high-pitched kek […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled whole for the 1888 book’s words. The North Island is filled whole for a sentence of Wikipedia’s that names its centre and south, not for the book, whose own larger bird was seldom if ever met with there. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "4c4bbe2c1622f05af30b477024c78ac019a77977ca79fc5e780718a007cf8afa",
+   "note": "The legend and the map's rule show the South Island filled for 'all over the South Island' (1888 book) and the North Island filled for Wikipedia's 'central and south […]'. The book's 'This larger form is seldom if ever met with in the North […] the listed 'above the upper gorge of the Ashburton' match the line.",
+   "rests_on": [
+    "range8",
+    "range7",
+    "nest6",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in New Zealand and nowhere else.",
+   "key_sha256": "b2aff6f6f625356893ca290ec839476eb122005c3e3c974507d61950c6fccae8",
+   "note": "'The New Zealand […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eastern falcon lives in the east and centre of the South Island, the bush falcon in the North Island’s centre and south, the southern falcon on the Auckland Islands, on Stewart Island and in Fiordland.",
+   "key_sha256": "4ec8029ef2f11493f319bbace38cb8fd2ce5171985754048134baae9b3db6807",
+   "note": "'eastern falcon form […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book says its larger falcon “is met with in suitable localities all over the South Island”, but “seldom if ever” in the North Island, where the other form is “comparatively plentiful”.",
+   "key_sha256": "c1b68ba60f631ace7fcb06690ead36e571e9e4abd3d07c4eec0fb9da65f26586",
+   "note": "Buller's 1888 book: 'met with in suitable localities all over the South Island' and 'This larger form is seldom if ever met with in the North Island, where the other is comparatively plentiful'. The quotes and the year match.",
+   "rests_on": [
+    "range8",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand’s own threat list has the falcon at Threatened, and stable. Its forms are listed apart: the eastern falcon Nationally Vulnerable, the southern Nationally Endangered, the bush falcon Nationally Increasing.",
+   "key_sha256": "43f1109ce9772313512843443e8d69951bd6d4e102ae781807eda8a0683a0537",
+   "note": "'Under the New […]': eastern 'Nationally Vulnerable', southern 'Nationally Endangered', bush 'Nationally Increasing'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p2/s6",
+    "wp:Taxonomy/p2/s7",
+    "wp:Taxonomy/p2/s8",
+    "wp:Taxonomy/p2/s9"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falcons remaining: about 5,000–15,000 birds",
+   "key_sha256": "7c21574f3d3523cbf846969821790eef1a8743c75647a6d64644b7034a36f840",
+   "note": "'only around 5000 […]'. 'About' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "pop-south",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southern falcons, an estimate: under 1,000 birds",
+   "key_sha256": "e7680775b5af618a7f8703495dc643acef31f490911de74f2cc06cf5c67bb60e",
+   "note": "'The southern falcon is ... Nationally Endangered with […]'. The line keeps the estimate and the 'less than'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s8"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Electric shock is a lasting threat: two studies put almost half the deaths of birds down to it, at 11,000-volt transformers and structures.",
+   "key_sha256": "03e3a77ff83b486a7e542d6c6fb063edb379e41de5060ca7c5f23281cdea022c",
+   "note": "'Another ongoing threat ... is electrocution'. Both the Marlborough and Glenorchy studies 'attributed nearly half […]'. The deaths are those counted in the two studies, as the line frames them.",
+   "rests_on": [
+    "wp:Electrocution_threat/p1/s1",
+    "wp:Electrocution_threat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Wildlife Act 1953 protects the falcon fully, yet many are reported shot against the law. In the 1970s an estimated 100 or more were shot each year in the South Island: people did not know the law, and the bird looks like the swamp harrier.",
+   "key_sha256": "1dbef724d398782ace4f2d34bbcb71039518e5165682ce963b9ca9e9f2842600",
+   "note": "\"Fully protected under […]\" and \"estimated that at […]\" carry the line. \"An estimated 100 or more\" keeps the hedge.",
+   "rests_on": [
+    "wp:Illegal_shooting/p1/s1",
+    "wp:Illegal_shooting/p1/s2",
+    "wp:Illegal_shooting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falcons of every age play. One starts a game by turning its head upside down. Then they chase each other and make mock attacks; a falcon by itself attacks sticks, roots or clumps of grass.",
+   "key_sha256": "94d913c16eca526a6adcf285d56652c40df9ee349f966e9ce271e38e88a35dc4",
+   "note": "\"Falcons of all […]\" and \"chase, swoop and […]\" carry the line. Leaving out sexes is an omission, not a fault.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s8",
+    "wp:Ecology_and_behaviour/p3/s9"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To teach its young to hunt, a parent steals a live chick from another bird’s nest, calls its fledglings and drops the chick for them to catch.",
+   "key_sha256": "a8b8e9c4eb0d3b6b93dabbfd2fe0dc5b7aea5f937a88efd5bad49592025c456e",
+   "note": "\"Live chicks of […]\" and \"A parent will […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p8/s2",
+    "wp:Breeding/p8/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is on the back of New Zealand’s $20 note, and Forest & Bird’s yearly competition has twice chosen it as Bird of the Year: 2012 and 2025.",
+   "key_sha256": "71909e98c195d2067ce8d468784807da371cba5286e462208136cfd81023f012",
+   "note": "\"Features on the […]\" carry both the note and the two wins.",
+   "rests_on": [
+    "wp:Cultural_significance/p4/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Māori names are kārearea, kārewarewa and kāiaia.",
+   "key_sha256": "c099cad69e2f79d913d8b8321449edf20163d4a5a14ac1741131295ed9a994e2",
+   "note": "\"Māori: kārearea, kārewarewa […]\" gives the same three names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book heads its account “Harpa novæ zealandiæ”, the “Quail-Hawk”, and lists six native names: Karearea, Kaiaia, Kaeaea, Kakarapiti, Karewarewa and Tawaka.",
+   "key_sha256": "eec3f6a534ecb7f599e8134631affbbdf2bf03f3d69fcf560cdd9cbcdadf37a2",
+   "note": "Buller's 1888 History of the Birds of New Zealand prints the heading \"HARPA NOVÆ ZEALANDIÆ. (QUAIL-HAWK.)\" and \"Native names. Karearea, Kaiaia, Kaeaea, Kakarapiti, Karewarewa, and Tawaka\". That is a book of 1888 with six names.",
+   "rests_on": [
+    "H:s",
+    "name11"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, named it Falco novaeseelandiae in 1788, going by a “New-Zealand falcon” that John Latham had described and pictured in 1781.",
+   "key_sha256": "aeee67f5bc53718c3e5648dcc4515e588eeb2bf316ba4e70ac7f194d3138e32c",
+   "note": "\"Formally described in […]\" and \"based his description […] ... John Latham\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Māori watched the falcon to foretell the weather: its scream on a fine day meant rain the next day, its scream in the rain a fine day.",
+   "key_sha256": "d3d8f3907312cb50b24e2321a8c1619bc1d289d7783c31b02adac22007aeb10e",
+   "note": "\"Observed by Māori […]\" matches the line.",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In both forms the females are heavier.",
+   "key_sha256": "331757eb0861ee73dd602a2f2f646bc65f3387ab41ea8bb9048836de7e9c2671",
+   "note": "Eastern form: females weigh 450–600 g against males at 300–350 g. Bush form: females weigh 400–500 g against males at 250–300 g. Females are the heavier in both forms.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a beetle for “beetles” of any kind. The words are Wikipedia’s.",
+   "key_sha256": "d1b7453dc8efe07e48f52fd574e28bdc386f056e8ca3a16f614e4c4ec7343b48",
+   "note": "The words \"small mammals\" and \"beetles\" are the article's own. The rat picture is a stand-in for \"small mammals like […]\", and the scarab picture is a stand-in for \"beetles\", which the article does not narrow to any kind.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The warbler and the pheasant are birds it hunts successfully: it shows little preference for size.",
+   "key_sha256": "6dc19429c741b29713abb79424a61e872c58e2e19fe0778ba7b25fe973384baf",
+   "note": "The source says \"little preference shown […]\" and that birds from the […] grey warbler to 1,300 g pheasants were \"hunted successfully\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “above the upper gorge of the Ashburton or Haketere River”, and the map does not draw it: the gorge of a river, where one nesting-place was found; a river is not filled, and no area of the map’s set has that name.",
+   "key_sha256": "d20881fa8255a67dca5fb9659552c7a5116b35811ec83d50991a5ab260301f2e",
+   "note": "The book says \"above the upper gorge of the Ashburton or Haketere River he discovered a nesting-place\", which is one nesting-place by a river gorge. The map's set of area names is not among the grounds, so the claim that none has that name is taken on the note's word.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled from a book of 1888, the Auckland Islands and the North Island for sentences of Wikipedia’s: of New Zealand, named in the first line below, only these three parts are filled. Stewart Island and Fiordland, named in the second line, have no fill of their own.",
+   "key_sha256": "788edc4b70c77e247211b1b8eba6d60e0a3e6548d7dfb01aaf57729602198327",
+   "note": "The map lists Lives: South Island, North Island and Auckland Islands. The South Island fill matches the 1888 \"all over the South Island\", and the others match the Wikipedia sentences. Stewart Island and Fiordland are named in the second line but have no fill of their own.",
+   "rests_on": [
+    "range8",
+    "wp:Taxonomy/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range8",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “all over the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "155aa340424d4c68efeb7ef53a6e19a18d0e9b3eb7297cb64d94becf17c798cd",
+   "note": "The book says \"It is met with in suitable localities all over the South Island\", which names the area and says the bird is found there.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island (New Zealand)” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Island”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2d2d4d36f0f907175a56d905bccbd4177d6caf48cf91199a7a947f88c0462bbe",
+   "note": "The sentence places the 'bush falcon' form […]\". This is a part of the land, which fills it whole by the stated clause.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Auckland Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Auckland Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "09cbc7c4a030e163110f782061119deb6c8baef998e419c24a2592d7e127e393",
+   "note": "The sentence says \"The southern falcon […]\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5d5fcdd14b2e899fdbf1634cccfe085f6a9a98193c28c8b7d5dd016f2c2a923d",
+   "note": "The sentence says \"the country's most […]\". It states no Red List status or year.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bold falcon",
+   "key_sha256": "c118ff006cc4a8c868b62507ff20d6044534a78974e98a26a16a408b19421cbf",
+   "note": "The text below shows nest defence \"with loud noise […]\", and the book says \"the old birds were very bold in defence of their offspring\" and speaks of its \"intrepidity\". This carries \"bold\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2",
+    "nest6",
+    "nest14",
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "false",
+   "line": "A male’s length, 1888 book",
+   "key_sha256": "b8abf14e43ba64e7bdaad8c72d16e603489b80c2cefb8e66d60cd1ab3aca359d",
+   "note": "The ground gives only \"length 19 inches\" from the 1888 book, with no sex named. The row name's \"A male's\" claims more than what stands under it.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "84d00c78b9badf5a739359d6fd324dbffdf98e237ed8328f582deecedc846425",
+   "note": "Below the title stand wingspans, a length, weights, the size ratio of the sexes and plumage descriptions, which are all size and look.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "number1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male falcon, eastern form",
+   "key_sha256": "d117792fb3732ae5edc2dd1e8c1fb9e792a500a5b782cd16871bdf008cf78abf",
+   "note": "The ground reads \"Males of the […]\", so the row name \"A male falcon, eastern form\" fits the figure 300–350 g beneath it.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f0ef3132af8114abb7aab4dfc8dd88cde4b47aadd93be1ec4ac566539c9bf2e1",
+   "note": "Everything under the title concerns hunting behaviour (perch, flight, stalking, stooping, tail-chase) or the call (\"kek kek kek\"), so \"Behaviour and voice\" claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s4",
+    "wp:Food_and_feeding/p3/s6",
+    "wp:Food_and_feeding/p3/s8",
+    "food3",
+    "wp:Food_and_feeding/p4/s8",
+    "wp:Food_and_feeding/p4/s6",
+    "wp:Food_and_feeding/p4/s7",
+    "wp:Ecology_and_behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among New Zealand’s birds of prey, Wikipedia’s article says, none is more threatened.",
+   "key_sha256": "9d1bb29d7c576c0f545c2b22f967a6df7511325eeee064d6fe30a20e8814b27e",
+   "note": "Wikipedia says \"It is the […]\", which matches \"none is more threatened\". The grounds say only \"the country's\"; the line reads this as New Zealand, which is the clear sense for the New […].",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "def-far",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How far off the nest is defended: over 100 m",
+   "key_sha256": "e53d34559fa1c478246d55461fa29b3eed0dbf892e6bdb998c8752591a1dcc79",
+   "note": "The ground says the falcon defends its nest territory […]\". The figure, unit, hedge and name all match.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Marlborough, eastern falcons were moved into vineyards. Helped by extra food, vineyard pests to hunt and nest sites safe from predators, they have bred with success since 2006.",
+   "key_sha256": "2377815f88009c9571ccf4ef1c671be9346114ed7b31b69fe612c3ef211b97eb",
+   "note": "The ground says eastern falcons \"were translocated to […]\". It names the same three aids: supplementary feeding, vineyard pests and […]. Dropping \"in the South Island\" only leaves something out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Days the eggs are sat on (a bush falcon’s: 25 on record): 30–35 days",
+   "key_sha256": "7d9644b27e73cccd10a4a26729e7da6b311befd51163be816a41372924256789",
+   "note": "The ground gives \"After 30–35 […]\" and says \"as low as […]\". The main figure and the bush falcon aside both match.",
+   "rests_on": [
+    "wp:Breeding/p7/s1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Length, in an 1888 book",
+   "key_sha256": "8535d567be665e1acc77e2545cd8159b4e647c58ee67dbf6f200f33bc6437199",
+   "note": "The ground is Buller's A History of the Birds of New Zealand, second edition, 1888, which gives \"length 19 inches\". That is 48.26 cm, so 48.3 cm is right, and the label names the right kind of source and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1888 book reports what another man found: a nesting-place on bare soil with two downy young, where “the old birds were very bold in defence of their offspring”.",
+   "key_sha256": "85b4de9f91aa556480503236c2e793ce832f62e9b9433c27e9ec687579b2f360",
+   "note": "The grounds say \"he discovered a nesting-place on the bare soil\" that \"contained two young Hawks covered with grey down\", and the quoted words \"the old birds were very bold in defence of their offspring\" match exactly. The source is Buller's 1888 book, so \"An 1888 book\" is the right kind and year.",
+   "rests_on": [
+    "nest6",
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "The bold falcon",
+   "key_sha256": "4710128181bef834f481474ce1086ddb8ffd5ff853b84a99a2e68b3c03e06a86",
+   "note": "The title's \"bold\" is carried by \"the old birds were very bold in defence of their offspring\" and the man-and-pigeon tale (\"its intrepidity\"). It is also backed by the article's account of the nest being defended \"with loud noise […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2",
+    "nest6",
+    "nest14",
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco novaeseelandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Electric shock is a lasting threat: in two studies almost half the deaths of birds were put down to it, at 11,000-volt transformers and structures.",
+   "key_sha256": "ce88bf592ad2b9344ca563ef22f935df5c46a18dae6868456d47fff83e7f17e5",
+   "note": "The grounds say \"ongoing threat ... is electrocution\" and that both a Marlborough radio tracking study and a Glenorchy study \"attributed nearly half […]\". The line keeps the hedge \"almost half\", the voltage and the two studies; it only leaves out details.",
+   "rests_on": [
+    "wp:Electrocution_threat/p1/s1",
+    "wp:Electrocution_threat/p1/s2"
+   ]
+  }
+ ]
+}

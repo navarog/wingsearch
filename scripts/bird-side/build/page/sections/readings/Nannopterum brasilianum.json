@@ -1,0 +1,818 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This medium-sized cormorant is found all through the tropics and subtropics of the Americas, on coasts (some mangrove areas among them) and on inland waters.",
+   "key_sha256": "ffb10f12f7efdd70781160c9497ca74c8102111204803e6c75278a92808e17f2",
+   "note": "The grounds say 'medium-sized cormorant […]' and 'both on coasts […]'; the line keeps 'some'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 64 cm",
+   "key_sha256": "2d87cca7068d4fad481ca01115c8ff0f067b893ebd7cf01e183e2826d0ec83fd",
+   "note": "The grounds say 'This bird is […]'. The number, the unit and the name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 100 cm",
+   "key_sha256": "de96ca5ca5adce7dd10488d753cc604c988a1a89ba9decf2cf3adf39f09d3b88",
+   "note": "The grounds say 'with a 100 […]'. 'Wings, spread' is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You can often see it perched on wires, which sets it apart from other cormorants.",
+   "key_sha256": "6e1395bad285ca39ef51d472de95bc11c72b05c20ec2cb66042abaeff49a9a7a",
+   "note": "The grounds say 'Unlike other cormorants […]'; the line keeps 'often' and the contrast.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male’s weight: 1.1–1.5 kg",
+   "key_sha256": "39e801fbadba405652314018136235ebb5a6e5597ae27cb4f64727e4c6edf512",
+   "note": "The grounds say 'Adult males weigh […]'. The span, the unit and the sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "size2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beside the double-crested cormorant, which is larger and looks heavier, it is slender and small. Its tail is long, and its neck is often bent like an S.",
+   "key_sha256": "a3d0a2ce8939fd873c9818dca15dd17800915d78a2e156053dc3a3594f1b6043",
+   "note": "The grounds say 'small and slender […]' and 'long tail and […]'. 'Often' renders 'frequently'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "size2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult females weigh 50 to 100 g less than adult males. Southern birds tend to be larger than northern ones.",
+   "key_sha256": "b4daca616b8602f4a97c25cfe4fd500111bcda66675273f6a6f909e032bca703",
+   "note": "The grounds say 'adult females 50 […] ... less' and 'southern populations tend […]'; the line keeps the hedge 'tend'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is mostly black. Its throat patch is yellow-brown, and its upper wings are a little greyer than the body. Young birds are brownish.",
+   "key_sha256": "5e24d627598708ebaf782105e086d085118c08041e92d0dcc3591294d275e288",
+   "note": "The grounds say 'Adult plumage is […]' and 'Juveniles are brownish'. 'Mostly' and 'a little' keep the hedges.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes it as black, the feathers edged with metallic green, the bill and the bare skin of the face yellow. Its measures:",
+   "key_sha256": "3f999416a7ea2e560196fdb09b50fc0debc5829a8278414bfa4b12c561672966",
+   "note": "Sclater & Hudson's Argentine Ornithology, 1888–89, says 'Black; feathers edged with metallic green; bill and naked skin of the face yellow'. The kind of source and the year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small fish are its main food. It also takes shrimp, frogs, tadpoles and water insects, dragonfly nymphs for example.",
+   "key_sha256": "11cb8680e4acc157023366e383e01f5cb4ddade765931eff32566260d306a225",
+   "note": "The grounds say 'consists mainly of […]'. All the foods match and 'main' keeps 'mainly'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Little is known of its prey. Inland birds seem to eat plentiful small fish of ponds and sheltered inlets, such as the sailfin molly: fish under 10 cm long that weigh a gram or two.",
+   "key_sha256": "21ab507545ce76809ea90eea902c4c3010b8b27b416125b74cb386df22c17fce",
+   "note": "Grounds: 'Information about its […]'. The hedge 'seem' is kept, and naming only the sailfin molly as an example is a fair shortening.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts by diving, and drives itself along under water with its feet. A dive is short: 5 to 15 seconds.",
+   "key_sha256": "ba61c440efeb7165999796f945d576514f303f0fd43c562526861e78c2d4eff2",
+   "note": "Grounds: 'forages for food […]' and 'Its dives are […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 5 eggs",
+   "key_sha256": "a44cdee5baebcfc140d9e09825bbe173decd48f3d4ca273c90711451ba22822c",
+   "note": "Grounds: 'Up to five […]'. The number and the 'up to' hedge match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 25–30 days",
+   "key_sha256": "89faddb759516c0bf1e8ee14ec38efeeb916d4b91b986d23f4dd656e5117a929",
+   "note": "Grounds: 'Both sexes incubate […]'. The figure, the span and the 'about' hedge match, and the name is right.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are chalky and bluish-white, and soon get stained in the nest. Most pairs lay three, but on average fewer than two hatch.",
+   "key_sha256": "d031368e569df93c717bb555b9985135766b90edb6fd34d48e0f6a87bb2c63b0",
+   "note": "Grounds: 'chalky, bluish-white eggs', 'The eggs soon […]' and 'Most pairs lay […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sticks are built into a platform for the nest. A hollow in its middle is ringed with twigs and grass.",
+   "key_sha256": "941f020d5c39df8c06d8bc55cf2f2c2e9307373a4fa9ec048adf71d41e3a48b9",
+   "note": "Grounds: 'a platform of […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stands in a bush or a tree, a few metres above the ground or the water. The birds are monogamous and nest in colonies.",
+   "key_sha256": "e3a0a3c9fdfe3658058c37f7a40441ed99423a4ec3be4e9318e42e68124a01a5",
+   "note": "Grounds: 'built a few […]' and 'monogamous and breed […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs and feed the young until about the 11th week; by week 12 the young are independent. A pair raises one brood a year.",
+   "key_sha256": "22ab65e6686f6d00a7b56d7c48993fbbc009c4648e7841b54f71b05dd04b8536",
+   "note": "Grounds: 'Both sexes incubate… both parents feed […]' and 'One brood is […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it is always seen swimming, or else sitting. When approached on the water it sinks its heavy body lower and lower,",
+   "key_sha256": "b636903457928270bf82528c26c0462e5cf249cb7cbdfe4c02dab10a3631284d",
+   "note": "The ground is Sclater and Hudson, Argentine Ornithology, 1888–89, so 'a book of 1888–89' is right. The book says 'always seen swimming, sinking its heavy body lower and lower down in the water when approached… or else sitting'. The line stops mid-sentence but adds nothing.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the bank or on a dead branch, the same book says, it sits erect with raised beak, and never moves from this pose until forced to fly.",
+   "key_sha256": "b43ee5261c3cc6caa71f066be08d31c1944b7bae4b2946ad36a3d2b2fd69ca27",
+   "note": "The same book says 'sitting on the bank, or on a dead projecting branch, erect, and with raised beak, and never moving from its statuesque attitude until forced to fly'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It always rises reluctantly and with great labour, the book adds; its flight is straight and rapid, the wings beating without a pause.",
+   "key_sha256": "c1f21223f100241f1fff510904a994f0feb97cc0be795d8eadb3dc5513a9cce2",
+   "note": "The book has \"always rises reluctantly and with great labour, and has a straight rapid flight, the wings beating incessantly\". \"Without a pause\" is a plain rendering of \"incessantly\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day it is a silent bird, the 1888–89 book says. But many birds roosting together on a dead tree over the water keep up deep, harsh, powerful notes all night long.",
+   "key_sha256": "47140b6e1f1a36560ffc7b971e45483c01953e125777bef868db811bfe24ad7a",
+   "note": "The book has \"By day it is a silent bird, but when many individuals congregate to roost on the branches of a dead tree overhanging the water they keep up a concert of deep, harsh, powerful notes all night long\". The line keeps this, and the book and its 1888–89 date are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s “Central and South America”, though the book speaks of sea-coasts and inland waters. Central America is filled for a sentence of Wikipedia’s, not for the book. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "951bec4ad5fdeb8f8127ea422293afa3b4224445f5fa8e8becdfc3fe740fd851",
+   "note": "The legend fills South America from the book's words and Central America from Wikipedia's \"Mexico and Central America\". The map also lists Entrerios, Buenos Ayres, Chupat, La Plata and the Patagonian rivers as named in the book but not drawn, so all three claims hold.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "range4",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north its range starts in the United States: on the coasts of the Gulf and of California, and on the middle Rio Grande. From there it takes in Mexico and Central America and reaches the south of South America.",
+   "key_sha256": "273e92890794cb5b5f9229721a985cfa62a669299a130f4d88cd3a1ab3801478",
+   "note": "The sentence has \"from the middle […]\". Placing the middle Rio Grande with the United States is a natural reading of that phrase.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird also breeds on Cuba, on Trinidad and in the Bahamas.",
+   "key_sha256": "cd68fc4d027d56234020d175311d95280e3ffa96953b4ab254ad3c627f6c0870",
+   "note": "The sentence has \"It also breeds […]\", which the line repeats.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly stays all year where it lives. Now and then some birds wander north during the warmer months.",
+   "key_sha256": "a3b658ac2280476cf75ef93793221ec069b02a194acf758c728b35d497701d33",
+   "note": "The sentence has \"largely a permanent […]\". \"Mostly\", \"now and then\" and \"some birds\" keep each hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 passes on what observers found: the bird “not uncommon” in Paraguay, an “abundant resident” at “Concepcion in Entrerios”, and common and resident in “Chupat”.",
+   "key_sha256": "b9dcd4d481a96d8885494f45219229c0c826f5716c8ec928a02df2d9d2e4dc8d",
+   "note": "The book reports Azara's \"not uncommon in Paraguay\", Barrows's \"abundant resident\" at Concepcion in Entrerios, and Durnford's \"common and resident in Chupat\". The line passes these on correctly as observers' findings, and the year is right.",
+   "rests_on": [
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Peru the Uru people fish with the help of this cormorant.",
+   "key_sha256": "4a02b5688bf5c01648ffba0ce0da0e6b692d2a5e4b2e02186985ac639d51a5c5",
+   "note": "The sentence has \"In Peru, the […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anyone who did not know the night calls of a roost, a book of 1888–89 says, would imagine numerous pigs or peccaries grunting close by.",
+   "key_sha256": "fc24302f014d75c13081d3ad155f2008236ae2ae24fa7312e7c39471189b87c0",
+   "note": "The book has \"would cause any person not acquainted with their language to imagine that numerous pigs or peccaries were moving about with incessant gruntings in his neighbourhood\". The line renders this fairly, with the right book and year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to hunt in groups, too. Several birds beat their wings on the water, and so drive fish ahead of them into the shallows.",
+   "key_sha256": "9000c8e29e9a82b40078f5ee986d45971ba9581f4f05a14cf25fe572ed248135",
+   "note": "The sentence has \"also known to […]\", which the line restates.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the olivaceous cormorant. In southern South America it goes by an indigenous name, biguá.",
+   "key_sha256": "b965fe5c32e8f21fbbc4c05cd0f51cba246bf31b9e5995315a8c2daa6b110147",
+   "note": "The grounds read \"neotropic cormorant or […]\" and \"to southern South […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book heads its account “Brazilian Cormorant”, yet calls that name “certainly inappropriate and misleading”, since the bird is very abundant in “La Plata”, where its native name is “Viguá”.",
+   "key_sha256": "a4d6d370739b598b401be59d939cc9b18117b51ef322976e5760484979f1df0d",
+   "note": "The heading is \"(BRAZILIAN CORMORANT.)\" on p. 91, and p. 92 reads \"certainly inappropriate and misleading, since the bird is very abundant in La Plata, where the native name for it is Viguá\". The year 1888–89 and the kind of source match.",
+   "rests_on": [
+    "H:s",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Dutch naturalist, Willem Piso, documented the bird in 1658 after travels in Brazil. From that record Johann Friedrich Gmelin described and named the species in 1789, placing it among the petrels.",
+   "key_sha256": "54d14651fc3cf629e30f8b3abdabde049031654fde24ef24b9f7c560d030a154",
+   "note": "The grounds read \"documented in 1658 […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus used to be Phalacrocorax. After a study of 2014 it was moved, together with the double-crested and the flightless cormorant, to the genus Nannopterum.",
+   "key_sha256": "99a4315178809e4368db4ac12e092792c813f55c62c4984b4dda42784cb5523a",
+   "note": "The grounds read \"formerly placed in […]\", a study \"published in 2014\", and \"The three species […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "nam5b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nannopterum, from Ancient Greek words for “dwarf” and “wing”, was first made in 1899 for the flightless cormorant.",
+   "key_sha256": "f1ba14083177468480748b2b8c5e574bbe905f6cb38f5ab302c003bd6041ea71",
+   "note": "The grounds read \"Ancient Greek nannos […]\\\"\" and \"introduced in 1899 ... to accommodate the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Neotropic cormorant”, the revision of 26 January 2026: no sentence speaks of either. Wikidata, item Q117254632: the status, and nothing on either. Sclater & Hudson, 1888–89, vol. 2, pp. 91–92: how common the bird was in some places, and nothing on either.",
+   "key_sha256": "831039305159ea91c009ba0574d397ca1ba8b20bbfec1edc167d97a5a59021dc",
+   "note": "No sentence, list, caption or box row of the article names a threat or a population trend. The box gives only \"Least Concern (IUCN 3.1)\", and Wikidata gives only P141 on this. The book passages speak only of abundance in places such as \"very abundant\" and \"not uncommon\"."
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "1706be89e1b4bcafc0ceecdbec630c39c85e1ff3ddea7699d32d2b95f2f09fe6",
+   "note": "\"frogs\", \"insects\" and \"shrimp\" all stand in the Wikipedia sentence \"tadpoles, frogs, aquatic […]\". The beetle picture was held as a \"stand-in\" for \"insects\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Concepcion in Entrerios”, and the map does not draw it: one place where an observer found the bird, named with the district it lies in; the map marks no single place of that kind.",
+   "key_sha256": "be7272b807f0273a763e593b6ed12763c219a39fee685311a0cce3d5796a793f",
+   "note": "The book reads \"Mr. Barrows found it an 'abundant resident' at Concepcion in Entrerios\": one observer, at one place named together with its district.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “In the vicinity of Buenos Ayres several well-known authorities have met with it, and Durnford found it common and resident in Chupat”, and the map does not draw it: the country round one place, and a second place where one observer found the bird; the map marks no single place of that kind.",
+   "key_sha256": "e415a72ab404a1b6ffd74e0dfd782780fab8ab392dbcbe8c93f9fa18b4777f0e",
+   "note": "\"In the vicinity of Buenos Ayres\" is fairly read as the country round one place. The grounds do not show whether \"Chupat\" is a single place or a whole territory (Chubut), so calling it \"a second place\" may claim more than they carry.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “very abundant in La Plata, where the native name for it is Viguá; and it is also very common in the Patagonian rivers”, and the map does not draw it: “La Plata” is the book’s own name for a region, which the map does not mark under that name; the Patagonian rivers are rivers, and the map marks no river.",
+   "key_sha256": "cd8af4bdba391aa317e999dc81272dfce2150b9e8ed2946fcc978b19a17a3d46",
+   "note": "The book reads \"very abundant in La Plata\", a regional name of its own, and \"very common in the Patagonian rivers\", which are rivers. The note says no more than that.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1888–89, but for Mexico with Central America, California, Cuba, the Bahamas and Trinidad, which sentences of Wikipedia’s add. California is filled whole for its coast. The rest of the United States is not filled: the Gulf coast and the middle Rio Grande of the first line below are a coast and a river, which the map does not mark. Nor does it mark the book’s “Concepcion in Entrerios”, “Buenos Ayres”, “Chupat”, “La Plata” and Patagonian rivers.",
+   "key_sha256": "ca5039cd322a5c3490846525c1ba79ed03dbd3b12c2dd4aa11e0a4ad5b0e22bb",
+   "note": "The map lists under Lives only \"South America, Paraguay, Central America, California\"; nothing in the grounds shows Mexico as filled or as part of the \"Central America\" area, so \"Mexico with Central America\" may claim more than the map does. The rest matches the grounds: California for \"Californian coasts\", Cuba, the Bahamas and Trinidad for \"also breeds\", and the five book places listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "range3",
+    "range4",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "20229c57ed5b94b2a7a3ddbc4d3c91e76b8ac6854e57990023f961f2bd5cb118",
+   "note": "The book's \"Sea-coasts and inland waters of Central and South America\" names South America as where the bird is found. It means only its coasts and waters, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “not uncommon in Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2d1f7d06144f8bedce62c9ffe2280f4fde953aef1624585519a2695e7499479f",
+   "note": "\"this Cormorant is not uncommon in Paraguay\" says the bird is found there, which carries Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico and Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "064f0ce2984b0d46d7ac0edf3d3579d7e98f1801d4cf96048538ef6c634fd7d3",
+   "note": "\"found ... south through Mexico […]\" names Central America as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “Californian coasts”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "19581e4ddfc53925ec64b6b3af8374540c3fabb73176742b893663c7620157af",
+   "note": "\"found ... from the middle […]\" places the bird on the Californian coasts as the northern end of its range. The whole state is filled although the sentence names only its coasts.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Cuba”, “The Bahamas” and “Trinidad (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Bahamas, Cuba, and Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f7f59ceaaa2d215ef71cd5583d2e1e2375da2e9e82c8f183d19b6e0e7eba3f06",
+   "note": "\"It also breeds […]\" carries Breeds for all three areas.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1888–89 book",
+   "key_sha256": "00b07a0db07a17587e5f284145ee4f356a0741efc86f2ecc3218aa839da2954f",
+   "note": "The 1888–89 book gives \"length 30·0 inches\", which is 76.2 cm, as the bird's length.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cormorant of the American tropics",
+   "key_sha256": "9b101729ffe1224bf7617e5c5a32afd0f62777bcd96ef794d296b9fe2c38f855",
+   "note": "\"a medium-sized […]\". The title leaves out \"subtropics\" but claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ae704e215696b647b2b3e87a45a57d1b8faf4955f76a92a0b06d4d4aa7b8dbf3",
+   "note": "Everything under the title is weight, build, shape and plumage (\"small and slender\", \"long tail\", \"mainly black\", the book's description and measures), which fits \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "21c92d7c36b478b6da3f5a2356366c814e4f913bae5c49f9330c73bdad2c79e0",
+   "note": "Wikidata gives \"mass: 42 gram\" with the role \"birth weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "3dde39c334b42d45ac860dcf61408e9ed6375a10a01e886e4618c73cc13f50a1",
+   "note": "The page's 42 g under \"Weight at birth\" is Wikidata's figure: \"mass: 42 gram; … role: birth weight\", with its source named.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7fb73f08725f61b0e7f6dc2b8b5cc59718c11833777360abdf0a5651554c8a54",
+   "note": "Everything under the title is behaviour (swimming, sinking low, sitting erect, rising and flight) or voice (\"silent by day\", \"deep, harsh, powerful notes all night long\"), all from the 1888–89 book.",
+   "rests_on": [
+    "habits2",
+    "habits2",
+    "habits2",
+    "habits1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "027c0d9fcf997ef19aeee9f79bce66250d2d36d8a292d3a08bfc4d7834b807ca",
+   "note": "Everything under the title is range: Wikipedia's \"found throughout the […]\" and \"largely a permanent resident\", plus the book's places. The title claims nothing more.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "range3",
+    "range4",
+    "name2",
+    "range1",
+    "range3",
+    "range4",
+    "name2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In the vicinity of Buenos Ayres several well-known authorities have met with it, and Durnford found it common and resident in Chupat”, and the map does not draw it: the first is the country round one place, and the map marks no single place of that kind; “Chupat” is the book’s name for where one observer found the bird, and the map marks nothing under that name.",
+   "key_sha256": "3794071ac5a844c23744b98e67e3972a0ac3db766537f3f8a70130d66c3cef2f",
+   "note": "The book says \"In the vicinity of Buenos Ayres several well-known authorities have met with it\" and \"Durnford found it common and resident in Chupat\". The note rightly calls the first the country round one place and the second the place where one observer found the bird, and the map lists both as named in the book but not drawn.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1888–89, but for Central America (listed under Wikipedia’s words “Mexico and Central America”), California, Cuba, the Bahamas and Trinidad, which sentences of Wikipedia’s add. California is filled whole for its coast. The rest of the United States is not filled: the Gulf coast and the middle Rio Grande of the first line below are a coast and a river, which the map does not mark. Nor does it mark the book’s “Concepcion in Entrerios”, “Buenos Ayres”, “Chupat”, “La Plata” and Patagonian rivers.",
+   "key_sha256": "7a741515861107c63d4fd56518b41580190cbf1bf8204c756d64d1b60edbe733",
+   "note": "The map fills South America and Paraguay, which the book's \"Sea-coasts and inland waters of Central and South America\" and \"not uncommon in Paraguay\" carry. It fills Central America and California for Wikipedia's \"Mexico and Central America\" and \"Californian coasts\", and Cuba, the Bahamas and Trinidad as breeding for \"It also breeds […]\"; the Gulf coast, the Rio Grande and the book's local names are rightly listed as not drawn. The book also names Central America, but saying a Wikipedia sentence adds it is not wrong, and the note does not say that Mexico is filled.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "range3",
+    "range4",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Nannopterum brasilianum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "63995fa872ccccef8068469f8963693962c632c364d1c300cffc2eac350fb261",
+   "note": "The words \"frogs\", \"insects\" and \"shrimp\" all appear in \"will also eat […]\". The beetle picture is judged a stand-in, and \"stands for\" says only that, not that beetles are eaten.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  }
+ ]
+}

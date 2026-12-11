@@ -1,0 +1,50 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "PETROICA GOODENOVII, Jard. and Selb. Red-capped Robin."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'generally' is divided at the line end (gene-/rally).",
+   "words": "Although not plentiful in any part I have visited, it is very generally distributed over the whole of the southern portion of Australia."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The apostrophe of George's is curly in the print, as in the words.",
+   "words": "I have observed it myself in South Australia and in New South Wales, and Mr. Gilbert killed it in Western Australia, where, however, it is very local, for he only met with it in two spots, one in the York district and the other at Kojenup, about one hundred miles towards the interior from King George’s Sound."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small faint mark shaped like a comma stands in the middle of the space between 'its' and 'being', below the foot of the line, where the words have nothing. It is fainter and thinner than the commas of the line above, and it is not set close to 'its' as the print's commas are set to their words, so it is taken as a speck on the paper; not certain that it is not a printed comma.",
+   "words": "I have not yet heard of its being an inhabitant of the northern portion of the country."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "I generally observed it either singly or in pairs, and it appeared to give a decided preference to the beds of dry rivulets, and to thinly timbered plains, the dense brushes near the coast never being visited by it; it would seem therefore to be a species peculiar to the interior of the country."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The mark after 'song' is read as a comma: it is set close to the word as the print's commas are (its semicolons have a thin space before them). It looks a little heavy, with perhaps a faint spot above it, so it is not read with full certainty.",
+   "words": "It possesses a peculiarly sweet and plaintive song, very much like that of the European Robin, but more weak and not so continuous."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Its food consists of insects of various kinds."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The male has the upper surface, neck, upper part of the breast and wings brownish black; wing-coverts and secondaries edged with white, forming a broad stripe along the wings; middle of the outer web of the quills with a narrow white margin; forehead, crown, and lower part of the breast bright scarlet, passing into white on the vent; irides, bill and feet blackish brown; soles of the feet yellow."
+  },
+  "name21-1": {
+   "same": true,
+   "words": "Red-capped Robin of the Colonists."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "The first word is set in capitals and small capitals (THE), taken as type style. A small blot stands above the 'u' of 'genus' and looks like a grave accent; it is blurred and off the letter and is taken as a speck, not an accent; not certain. (A short stroke above 'have' in the second line is outside the words given.)",
+   "words": "The red crown and much smaller size of this beautiful Robin at once distinguishes it from every other species of the genus yet discovered."
+  }
+ }
+}

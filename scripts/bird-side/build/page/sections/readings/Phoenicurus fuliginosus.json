@@ -1,0 +1,544 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is named for its colour, which looks like lead.",
+   "key_sha256": "10bcbba52bdc9b28730c6f422374e87759fe6057014bc2186e3aac6cfa8be2cd",
+   "note": "The source says \"common name refers […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is slate blue and a female grey.",
+   "key_sha256": "c5092274bd0ca21b3d2c3d06b9a1b358dcce1ce7f12a93a9887f7e1154d225b8",
+   "note": "The source says \"Males are slate […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to live close to rivers and streams that run fast.",
+   "key_sha256": "919c4e8649af5df446ffd4d762bc21bea94c2586fc650f708249e27763a3d788",
+   "note": "The line keeps the hedge of \"tend to live […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 14 cm",
+   "key_sha256": "e1973c3ce34e5e5d2613c921e431771e94a3f94a9a617b3490656b76a84d52a2",
+   "note": "\"typically 14 centimetres […]\": \"usually\" matches \"typically\", and the figure is the total length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 22 g",
+   "key_sha256": "8db3f9b7e070f7a2a6bbbb66c4fea9aa97f28136d6549333c93e10041487a51f",
+   "note": "The source gives \"an average weight […] ... for males\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 18.8 g",
+   "key_sha256": "bcd0450dad3d50b17e50e64394db95124ba5bf20fb34e9b37913f7fb77680b55",
+   "note": "The source gives \"18.8 grams (0.66 […]\" as an average weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male has a tail of rusty red.",
+   "key_sha256": "5a02b272da8a878d420bddc5383a365aa114e56b6dd83b0a62575af87f096ad7",
+   "note": "The source says \"The male birds are ... with a tail […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is pale grey, and her rump is white.",
+   "key_sha256": "d7372d3eb136cb6704c4b5ff921c3eda6efa04bf7039c18723af6ac087f77df8",
+   "note": "The source says \"female birds are […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite places are streams and rivers with shaded boulders, and the plants near a riverbank.",
+   "key_sha256": "f66f7ae3268b747b4f21dc51714ae15ae90cb20ee48503238c8d0aec9f43b2a3",
+   "note": "\"Their preferred habitats […]\": the line drops \"nullahs\", which is an allowed omission, and adds nothing.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually found fairly high up.",
+   "key_sha256": "c70dba370f1778a1e6a56bb4a250b00db44646fcd9f9b506205facc6cfdbe6c3",
+   "note": "\"typically found at […]\": \"usually\" keeps \"typically\" and \"fairly high up\" keeps \"relatively high\".",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it tends to move down to lower heights.",
+   "key_sha256": "51bcd7c358f86b21b6dd16880a405a842021c9d40d32bd725b970cc81a3248d5",
+   "note": "\"they tend to […]\" is kept with its hedge as \"tends to move down to lower heights\".",
+   "rests_on": [
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Himalayas these birds are seen at heights between 2,000 and 4,100 m.",
+   "key_sha256": "e8b0698cc885e0ba92904b76f60ed4f778ca3faea869d123ed331165f563d2ca",
+   "note": "\"the ones living […] ... and 4,100 metres\" matches the figures and the place.",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches flies at rivers.",
+   "key_sha256": "75d6ae40e03e00b1fc445f429276c0a53653bafbb018351c1c13211d7a78effd",
+   "note": "\"In order to […]\" carries \"It catches flies at rivers\".",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The streams it seems to like best are those with more insects, such as mayflies.",
+   "key_sha256": "85511efddc0a00798edfe5979cdfc5d666f8d7758a394ac3af6f1ae4ece04636",
+   "note": "\"Streams with higher […]\" keeps the hedge as \"seems\". \"Best\" is a plain rendering of \"preferred\" among streams.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All eleven lands that one sentence lists are filled whole: it gives only their names. Taiwan is filled for a second sentence, which places one of the two subspecies there.",
+   "key_sha256": "539f7bfd30944e8a07eff4214ffd47f4501a51f06fcb1d585d0f97d31f52b122",
+   "note": "The sentence lists the eleven lands by name only, and all eleven are filled under Lives. Taiwan is filled from \"the latter ... is found in Taiwan\", which is one of the two subspecies.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in China, in Southeast Asia and in South Asia.",
+   "key_sha256": "7f78d1a216dadbd71c3195e8310fcc572fd3f2eaa1086f16dfc3a43bafe5e95f",
+   "note": "\"It is found […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The area it lives in is more than 5,100,000 km² in all.",
+   "key_sha256": "03101e30eb85d7ea3610ba81e9ed301f1db9036bbf15f3324f829b8d134accac",
+   "note": "\"The size of […]\" matches the figure, the unit and \"more than\".",
+   "rests_on": [
+    "wp:Habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its two subspecies is found in Taiwan.",
+   "key_sha256": "d23b62c2dc05138abf941c5441c7de3b91682f8136bb6f8f32930717a5d25416",
+   "note": "\"two recognized subspecies\" and \"the latter ... is found in Taiwan\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have held steady through the last ten years.",
+   "key_sha256": "8af2ae3768834f1bc465452901e95b765d6fb4d23e75572f9bd8315aa444f1c7",
+   "note": "\"the population has […]\" matches the line.",
+   "rests_on": [
+    "wp:Habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To catch flies it goes straight up, to at least 6.1 m over the water. Then it glides down again in a spiral, to the very spot it left.",
+   "key_sha256": "6eebd333beead344e444ee3e9a95817cbd87c4e87dc1dfeac24d2d6128ed15a3",
+   "note": "\"flies vertically until […]\" matches the line, with the source's own metric figure and \"at least\" kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It guards the place where it lives very closely, and it is extremely ready to face up to anything that trespasses on its ground.",
+   "key_sha256": "63700116bb0d4c59dc06cecba5ecbfbaa96e43ee96765daf6602b1cc19af0d24",
+   "note": "The line restates \"very protective of […]\" in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article knows it as the plumbeous water redstart.",
+   "key_sha256": "43f1988c1199e2edffacfbf1519ba1376866cc114d91e7c18a92058748264e47",
+   "note": "The article's first sentence names it \"The plumbeous water […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the family of the Old World flycatchers, the Muscicapidae.",
+   "key_sha256": "3b44f9914364312e0c732deaa0953602dcd5cf4bc700e5f30b9567fa58c98fc7",
+   "note": "The grounds say \"in the Old […]\" and \"the family Muscicapidae\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus used to be Rhyacornis. It was moved to Phoenicurus because of what a molecular study, published in 2010, found.",
+   "key_sha256": "3265a8d803e64941ff3f0aed9502c0c08133b0bab68cdcd1ba53eef48d1e078e",
+   "note": "The grounds say \"previously placed in […]\". Calling it a \"molecular study\" is a plainer word, not a change.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are recognised. Nicholas Aylward Vigors described the first in 1831, and William Robert Ogilvie-Grant the second in 1906.",
+   "key_sha256": "e17b19e6aa4f3178c9cac8fa99b82e17ec77830fd9e6c3fcf602a50adf046bac",
+   "note": "The grounds give \"two recognized subspecies\", \"the former … by Nicholas Aylward […]\" and \"the latter … by William Robert […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in China could perhaps be a race of their own, named tenuirostris: there the females and the males in their first year look browner on top.",
+   "key_sha256": "c3b26c312ad2fe0dce2457c72b93dab332d82f1c935afb1fab9dad8172b15f4e",
+   "note": "The grounds say \"In China, the […]\". The line keeps the hedge with \"could perhaps\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Plumbeous water redstart”, the revision of 4 May 2026: nothing in it gives one. Wikidata, item Q27075686, revision 2534023473: no wingspan among its statements.",
+   "key_sha256": "92505067d75a8c00fa068ae68e7e470cd7c55644052191d408e25b059fcad4e0",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan. The Wikidata statements hold no P2050 (wingspan)."
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Plumbeous water redstart”, the revision of 4 May 2026: nothing in it speaks of eggs or of a nest. Wikidata, item Q27075686, revision 2534023473: no clutch among its statements.",
+   "key_sha256": "52accab0535ffe2250ab2d2a7a2dc38a153edad067bcbadcd102377849d7032e",
+   "note": "No part of the article speaks of eggs or a nest. The Wikidata statements hold no P7725 (litter size)."
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are average weights; the male’s is the greater.",
+   "key_sha256": "20f1cc26ddad5776985252cc60690f57b00abebe0f52d18f7fb45fe6e0d380ee",
+   "note": "The sentence gives \"an average weight […] … for females\", so both are averages and the male's is the greater.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: the eleven lands that one sentence lists, each whole, and Taiwan, where another sentence places one subspecies. South Asia and Southeast Asia, named in the first line below, are filled only in the lands the legend lists; their other lands are not filled. The Himalayas, named under Habitat, have no fill of their own.",
+   "key_sha256": "5971d8e7ec397342c1bc72df8719db0f984c460d93daaae4e14d907aa68d3922",
+   "note": "The map's \"Lives\" lands are exactly the eleven of \"The bird is […] … and Vietnam\" plus Taiwan, from \"the latter … is found in Taiwan\". No other South or Southeast Asian land and no Himalayan area is filled.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Afghanistan”, “Bangladesh”, “Bhutan”, “People's Republic of China”, “India”, “Laos”, “Myanmar”, “Nepal”, “Pakistan”, “Thailand” and “Vietnam” are filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "40b63626a6cfc94d8922bd1ea8aeff3cab0f292bd6e1b476be9755e885c66f39",
+   "note": "The sentence says \"The bird is […]\" with no hedge, so all eleven lands carry \"Lives\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Taiwan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Taiwan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "30e547fceb30b0c98239e93fe7fe049007322129ca8834c4b90ca90250403732",
+   "note": "Taiwan is named only for \"the latter\" subspecies (\"described by William […]\"). That is a separate population, which strains the rule's \"no cut-off population\" clause, though the species does live there through it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "222db99879b8a9af5c2edfdf2ea3c850c2873f40c4138824280b4f642d9790d4",
+   "note": "The sentence states only \"Least Concern category […]\" and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named for the colour of lead",
+   "key_sha256": "fafc36538c03bf8e268ef09dfa1202522479d550883cf2f518553c05462dd028",
+   "note": "\"The bird's common […]\" carries the title. The colour and habitat lines beneath it are what the bird is known for, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "331ebe41d201ba907928cc8c9a89c20494e1b23ae148bb7b7d08e1187ae977dd",
+   "note": "The part holds the length (\"typically 14 centimetres\"), the weights (22 g and 18.8 g) and the plumage (\"rusty red\" tail, \"pale grey\", \"white rump\"), all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "All eleven lands that one sentence lists are filled whole: it gives only their names.",
+   "key_sha256": "76275e0ce339ffd9b412727e60d64b001491bfb83d9ec65e45840f3627ac9315",
+   "note": "The sentence 'The bird is […], … and Vietnam' names exactly eleven lands and nothing finer, and the legend fills those same eleven, with China as People's Republic of China.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s: the eleven lands it lists, each whole. South Asia and Southeast Asia, named in the first line below, are filled only in the lands the legend lists; their other lands are not filled. Taiwan, named in the second line below, is not filled: the sentence names it for one subspecies alone. The Himalayas, a range of mountains named higher up the page, have no fill of their own.",
+   "key_sha256": "627e4fd240a79f27693e4d6b0beb79bcdec572c090cd906acc2ef2d8a96343b2",
+   "note": "The map fills only the eleven listed lands. The page's lines say South Asia and Southeast Asia and Taiwan, and the source gives Taiwan only for subspecies affinis ('the latter … is found in Taiwan'). The Himalayas appear only in the line on elevations, as a range with no fill.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "All eleven lands that one sentence lists are filled whole: it gives only their names.",
+   "key_sha256": "02196b7cbb7fc9d3b90ca59288cbc244eff89b29d497d16e8fe942b6c3159fe6",
+   "note": "The sentence \"The bird is […]\" gives only the names of eleven lands. The map fills each of them under \"Lives\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s: the eleven lands it lists, each whole. South Asia and Southeast Asia, named in the first line below, are filled only in the lands the legend lists; their other lands are not filled. Taiwan, named in the second line below, is not filled: the sentence names it for one subspecies alone. The Himalayas, a range of mountains named higher up the page, have no fill of their own.",
+   "key_sha256": "7217f50106eccc41848ed13041e000bd5baafdb6ef1c2f72e75fb2c42dce59f1",
+   "note": "The map fills only the eleven lands of the listed sentence. Taiwan is named only for affinis (\"the latter ... is found in Taiwan\"), and the Himalayas appear only in the elevation sentence; the note describes all of this rightly.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicurus fuliginosus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Afghanistan”, “Pakistan”, “India”, “Nepal”, “Bhutan”, “Bangladesh”, “Myanmar”, “People's Republic of China”, “Thailand”, “Laos” and “Vietnam” are filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "11ed6bc3c23969f4397f6fa3351dc32b8d660fdfc619ca97e76d5be1bf7d9f57",
+   "note": "\"The bird is […]\" names each of the eleven lands as a place of the bird, with no hedge. \"China\" is rightly given as the area \"People's Republic of China\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,882 @@
+{
+ "bird": "Falco rusticolus",
+ "slug": "gyrfalcon",
+ "name": "Gyrfalcon",
+ "sources": {
+  "wikipedia": "Gyrfalcon",
+  "wikidata": "Q177688"
+ },
+ "why": [
+  "The article opens with its size: no falcon is larger. So the lead is the size, with male and female on one ruler, and the bird’s long service to falconers beside it, where the 1873 book has a line of its own; the page has no picture, because the packet names no figure of the book.",
+  "The 1873 book’s Gyrfalcon is the Norwegian bird alone, which its writer counts as a species apart from the Iceland and the Greenland Falcons. Every line that rests on the book therefore speaks of the Norwegian bird, and the map takes from the book only the lands it gives that bird; the other lands are the article’s. Habitat stands with Range as one part, so that the page keeps to its length."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The world’s largest falcon",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No falcon in the world is larger. As in other falcons, the female is much bigger than the male.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length of a male",
+        "stat": {
+         "id": "len-m",
+         "fig": "48–61",
+         "unit": "cm",
+         "as": "48 to 61 centimetres",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Length of a female",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "51–65",
+         "unit": "cm",
+         "as": "51 to 65 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A male’s wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span-m",
+         "fig": "110–130",
+         "unit": "cm",
+         "as": "110 to 130 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s wings, spread",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span-f",
+         "fig": "124–134",
+         "unit": "cm",
+         "as": "124 to 134 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "People have prized it as a hunting bird for hundreds of years.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hunt1b",
+      "say": "In its account of the Norwegian bird, its Gyrfalcon, an 1873 book says that “this noble bird” was commonly used in “the palmy days of falconry” to catch “the Crane, the Wild Goose, and the Bustard”.",
+      "on": [
+       "range6",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "805–1,350",
+         "unit": "g",
+         "as": "805 to 1,350 grams",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "1,180–2,100",
+         "unit": "g",
+         "as": "1,180 to 2,100 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "One female, eastern Siberia",
+        "other": true,
+        "stat": {
+         "id": "w-max",
+         "fig": "2,600",
+         "unit": "g",
+         "as": "2,600 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers differ from place to place. Some birds are white all over, others dark grey-brown.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Of three falcons that an 1873 book tells apart, the Norwegian, the Iceland and the Greenland, it calls the Norwegian “by far the darkest in colour, and somewhat the smallest in size”.",
+      "on": [
+       "size21",
+       "name21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s2",
+        "from": "waterfowl"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s2",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Small bird prey: redpolls",
+       "stat": {
+        "id": "prey-s",
+        "fig": "20",
+        "unit": "g",
+        "as": "around 20 g",
+        "on": [
+         "wp:Dietary_biology/p1/s6"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Large: geese, capercaillie",
+       "stat": {
+        "id": "prey-l",
+        "fig": "4",
+        "unit": "kg",
+        "as": "up to 4 kg",
+        "on": [
+         "wp:Dietary_biology/p1/s6"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Birds and mammals are nearly all it eats. On the tundra, willow grouse and rock ptarmigan are often its chief prey.",
+      "on": [
+       "wp:Dietary_biology/p1/s2",
+       "wp:Dietary_biology/p2/s4",
+       "wp:Dietary_biology/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–5",
+        "unit": "eggs",
+        "as": "1 to 5 eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "whose": "Usually 2 to 4."
+      },
+      {
+       "kicker": "Days on the eggs, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "35",
+        "unit": "days",
+        "as": "averages 35 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds no nest of its own. Nearly always it nests on a cliff, often on a bare ledge or in an old nest of other birds, above all common ravens and golden eagles.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An average egg measures 58.46 mm by 45 mm and weighs 62 g. The young leave the nest when 7 to 8 weeks old.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually hunts by chasing its prey in level flight, not by the fast dive from a height that the peregrine uses.",
+      "on": [
+       "wp:Dietary_biology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pred",
+      "say": "Golden eagles are its only natural predators, and they too seldom take on so formidable a falcon.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Years a grown bird may live",
+       "stat": {
+        "id": "age",
+        "fig": "20",
+        "unit": "years",
+        "as": "up to 20 years",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-NOR",
+       "FIN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "Norway, Lapland, and Finland",
+       "to": "Norway, Lapland, and Finland"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habits1",
+       "from": "It habitually breeds in the three countries first mentioned",
+       "to": "It habitually breeds in the three countries first mentioned"
+      }
+     },
+     {
+      "area": "su-NLD",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "winter in more temperate latitudes; thus it is at that season that it appears in Holland",
+       "to": "winter in more temperate latitudes; thus it is at that season that it appears in Holland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "Lapland",
+       "to": "Lapland"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "in all probability it is also found in the northern parts of Russia, if not in Siberia",
+       "to": "in all probability it is also found in the northern parts of Russia, if not in Siberia"
+      },
+      "why": "the book only thinks it likely (“in all probability”, “if not”); it does not say that the bird is there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest19",
+       "from": "the Gyrfalcon inhabits the Dovre fjeld",
+       "to": "the Gyrfalcon inhabits the Dovre fjeld"
+      },
+      "why": "the book calls it an “elevated region”: high ground, and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book, Norway’s main part and Finland are filled whole, and the Netherlands’ main part for “Holland”. No other place is filled for the book.",
+    "on": [
+     "range3",
+     "habits1",
+     "range4",
+     "nest19"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUA",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Siberia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from an 1873 book, whose Gyrfalcon is the Norwegian bird: Norway’s main part, Finland and, for winter, the Netherlands’ main part (“Holland”). Siberia is filled, as Russia in Asia, for a sentence of Wikipedia’s. Lapland and the Dovre fjeld are not drawn: the map has no area of those names. European Russia is not filled: the book has the bird in “the northern parts of Russia” only “in all probability”. Iceland and Greenland are not filled: the book names them for falcons it counts as other species. North America is not filled: the line below names no land of it.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd2",
+     "nd3",
+     "mapw1",
+     "rng1",
+     "nam4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds on Arctic coasts and tundra, and on the islands of the north of North America and Siberia. For the most part it stays there all year.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Some wander more widely once nesting is over, or in winter, and a stray bird can travel a long way.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In June 2011 it came out that it spends long spells of winter out on the sea ice, far from any land.",
+      "on": [
+       "wp:Dietary_biology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "It was counted as Near Threatened until 1994.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Pollution, pesticides for one, cut its numbers in the middle of the 20th century. As developed countries took better care of the environment, the birds made a comeback.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Early in the 2000s, peregrine falcons were seen moving north as Arctic summers grew milder, and competing with the gyrfalcon, which is larger but less aggressive.",
+      "on": [
+       "wp:Threat_from_climate_change/p1/s1",
+       "wp:Threat_from_climate_change/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Gyrfalcons have been recorded fiercely harassing animals that come close to their nests. Even brown bears have reportedly been dive-bombed.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A tax paid in gyrfalcons helped to bring down an empire.",
+      "on": [
+       "wp:Interaction_with_humans/p3/s2",
+       "wp:Interaction_with_humans/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "When more of the birds were wanted than could be had, the Liao emperor made the Jurchen pay a tax in gyrfalcons. This helped to cause a Jurchen revolt; in 1125 its leader wiped out the Liao’s empire.",
+      "on": [
+       "wp:Interaction_with_humans/p3/s2",
+       "wp:Interaction_with_humans/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it in 1758 under the scientific name it still has, Falco rusticolus.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1873 book heads its account “Falco gyrfalco” and “Norwegian or Gyrfalcon”. Its writer could not “but regard” the Norwegian, the Iceland and the Greenland Falcons “as distinct from each other”.",
+      "on": [
+       "H:s",
+       "name21"
+      ]
+     },
+     "more": {
+      "id": "nam5",
+      "say": "Today no living subspecies is accepted: several were named, but none of the differences is consistent.",
+      "on": [
+       "wp:Systematics_and_evolution/p3/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Threat_from_climate_change/p1/s3",
+   "why": "the same status as Wikidata’s, and no year"
+  },
+  {
+   "on": "wp:Breeding/p3/s1",
+   "why": "it says only that the IUCN does not count the bird as threatened, which agrees with Wikidata’s status; no other status, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is bigger than the peregrine falcon, with broader wings and a longer tail; the two compete, and now and then it hunts the peregrine.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; Conservation tells of the peregrine as its rival"
+  },
+  {
+   "say": "A full-grown male of the Norwegian bird, says the 1873 book, is “but little larger” than a female of “Falco peregrinus”, with wings “scarcely longer”.",
+   "on": [
+    "size21"
+   ],
+   "why": "left out for length; the same passage’s “darkest … smallest” stands under Size and look"
+  },
+  {
+   "say": "A young bird is browner and darker than a grown one. The 1873 book has the young Norwegian bird leave the nest “much darker than a young Icelander of the same age”, its back, wings and tail “a nearly uniform blackish brown”.",
+   "on": [
+    "wp:Description/p2/s7",
+    "nest2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "White gyrfalcons are the only falcons that are mostly white.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "left out for length; the first line on its look says some birds are white all over"
+  },
+  {
+   "say": "Greenland’s birds are the palest: most have white feathers with grey flecks on wings and back.",
+   "on": [
+    "wp:Systematics_and_evolution/p2/s2"
+   ],
+   "why": "it stood beside the book’s line on the dark Norwegian bird. Taken out with the fill of Greenland, which a reader would not pass for this sentence (the land named in passing): the page should name no land that its map cannot fill"
+  },
+  {
+   "say": "The peregrines moved north as far as parts of Greenland.",
+   "on": [
+    "wp:Threat_from_climate_change/p1/s1"
+   ],
+   "why": "the line of Conservation says only that they moved north, so that the page names no land that its map cannot fill"
+  },
+  {
+   "say": "The main colour forms, called morphs, go by the names black, brown, silver and white.",
+   "on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The writer of the 1873 book confirms a Mr. Wheelwright’s word that the Norwegian bird lives on the Dovre fjeld. He did not see it there in July 1856, but “a most trustworthy person” showed him a large rock where, he was told, it nests and rears its young every year.",
+   "on": [
+    "nest19"
+   ],
+   "why": "left out for length: it is what the writer was told, not what he saw; and it has the bird construct a nest, where the article says a pair builds none. The line under the map names the Dovre fjeld"
+  },
+  {
+   "say": "The 1873 book gives the Norwegian bird three countries where it “habitually breeds”: Norway, Lapland and Finland. In autumn, it says, many young and “doubtless” some old birds fly straight south to winter in milder latitudes, and so the bird “appears in Holland”.",
+   "on": [
+    "range3",
+    "habits1",
+    "range4"
+   ],
+   "why": "the map’s legend already shows the book’s own words for these lands; said again in a line it only made the part longer"
+  },
+  {
+   "say": "The 1873 book thinks the Norwegian bird “in all probability” lives in the north of Russia too, “if not in Siberia”, and probably breeds there.",
+   "on": [
+    "range3",
+    "habits1"
+   ],
+   "why": "a guess of the book’s; the line under the map tells it for Russia"
+  },
+  {
+   "say": "The 1873 book says the Norwegian bird was held in as great an estimation as any other of its family, “if not greater”.",
+   "on": [
+    "name22"
+   ],
+   "why": "the lead has the book’s line on what the bird was flown at; one line on falconry from the book is enough"
+  },
+  {
+   "say": "By the sea, gulls, auks and sea ducks may be its main prey; on wetlands, ducks and waders.",
+   "on": [
+    "wp:Dietary_biology/p1/s7"
+   ],
+   "why": "left out for length; “waterfowl” stands under a picture"
+  },
+  {
+   "say": "In some places mammals matter too, mainly Arctic ground squirrels and Arctic hares; of the hares it mostly takes young ones.",
+   "on": [
+    "wp:Dietary_biology/p2/s1",
+    "wp:Dietary_biology/p2/s2"
+   ],
+   "why": "left out for length; “small mammals” stands under a picture"
+  },
+  {
+   "say": "A male or a female can bring down a grown hare of 4.5 kg and carry it to the nest in pieces.",
+   "on": [
+    "wp:Dietary_biology/p2/s2"
+   ],
+   "why": "the sentence’s wording before the figure is garbled (a word seems to be missing), so its hedge is unsure"
+  },
+  {
+   "say": "Brown trout are on record as prey.",
+   "on": [
+    "wp:Dietary_biology/p2/s4"
+   ],
+   "why": "extremely rare by its own sentence; the page says only that birds and mammals are nearly all the bird eats"
+  },
+  {
+   "say": "Other mammals it may take are mice, voles, muskrats, stoats, minks, the pups of Arctic foxes and, rarely, bats; other birds are crows and their kin, small songbirds, doves, and raptors too.",
+   "on": [
+    "wp:Dietary_biology/p2/s3",
+    "wp:Dietary_biology/p1/s8"
+   ],
+   "why": "two lists; left out for length"
+  },
+  {
+   "say": "A chick weighs around 52 g when it hatches; the nestlings are usually brooded for some 10–15 days.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "When 3 to 4 months old the young no longer depend on their parents, though brothers and sisters may keep company through the next winter.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Most prey dies on the ground: either it is caught there, or a bird on the wing is driven down.",
+   "on": [
+    "wp:Dietary_biology/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Of all predators, only common ravens are known to get at its eggs and hatchlings with success.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A geographer who died in 1286 wrote of a sultan of Egypt who gave 1,000 dinars for every gyrfalcon, and 500 for one that was dead on arrival.",
+   "on": [
+    "wp:Interaction_with_humans/p2/s3"
+   ],
+   "why": "a third fun fact, left out for length"
+  },
+  {
+   "say": "In European falconry it was a bird for kings and nobles, being rare and hard to come by.",
+   "on": [
+    "wp:Interaction_with_humans/p2/s4"
+   ],
+   "why": "left out for length; the lead says how it was prized"
+  },
+  {
+   "say": "In Scandinavia people were taming gyrfalcons from the seventh century on, the evidence says; gifts to the caliphs of Baghdad in the late 800s suggest that Scandinavian merchants traded in them.",
+   "on": [
+    "wp:Interaction_with_humans/p2/s1",
+    "wp:Interaction_with_humans/p2/s2"
+   ],
+   "why": "left out for length; the sentences tell of falconers and traders, not of where the bird lives, so nothing of the map rests on them"
+  },
+  {
+   "say": "The Northwest Territories of Canada have it as their official bird; Iceland’s arms show a white falcon that is a gyrfalcon; a white one is the mascot of an air force academy.",
+   "on": [
+    "wp:Interaction_with_humans/p1/s2",
+    "wp:Interaction_with_humans/p1/s3",
+    "wp:Interaction_with_humans/p1/s4"
+   ],
+   "why": "emblems; left out for length, and none of the three sentences gives a place of the bird"
+  },
+  {
+   "say": "Rusticolus is Latin for one who lives in the countryside. The English name comes from the French gerfaucon. Falconers call the male a gyrkin, and “gyr” is a short name for the bird.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "wp:Taxonomy_and_etymology/p1/s4",
+    "wp:Taxonomy_and_etymology/p1/s6",
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length; Its names keeps the two guesses about where the name’s first part comes from"
+  },
+  {
+   "say": "Wikidata has a wingspan of 58 centimetres.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "less than half of what the article gives (110 to 134 cm); its source is a leaflet of Alaska’s Department of Fish and Game, and the unit is probably mistaken. Not shown"
+  },
+  {
+   "say": "Wikidata calls its daily round diurnal: it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "true of most falcons, and shown as Wikidata words it (“diurnality”) it would tell a child little"
+  },
+  {
+   "say": "Males average 1,130 g by one count and 1,170 g by another; females 1,585 g or 1,752 g.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "two averages for each sex; the spans stand on the ruler"
+  },
+  {
+   "say": "It is about as big as the largest buteos, though probably a little heavier.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "a child does not know what a buteo is"
+  },
+  {
+   "say": "One captive pair is on record with four young in a single clutch, each of another colour.",
+   "on": [
+    "wp:Systematics_and_evolution/p2/s5"
+   ],
+   "why": "a fourth fun fact; left out for length"
+  },
+  {
+   "say": "Iceland’s gyrfalcons were found to be genetically unlike those sampled elsewhere.",
+   "on": [
+    "wp:Systematics_and_evolution/p4/s1"
+   ],
+   "why": "left out for length, and so that the page names no land that the map cannot fill"
+  },
+  {
+   "say": "Research on falcon genes that came out in 2023 points to eastern sakers as its possible ancestors.",
+   "on": [
+    "wp:Systematics_and_evolution/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In the last ice age a somewhat larger form lived in what is now the west of the United States; its fossils were first described as a species of their own.",
+   "on": [
+    "wp:Swarth's_gyrfalcon/p1/s1",
+    "wp:Swarth's_gyrfalcon/p1/s2",
+    "wp:Swarth's_gyrfalcon/p1/s3"
+   ],
+   "why": "a fossil form; the page is about the living bird, and its three places are no places of the bird today"
+  },
+  {
+   "say": "In a trial with hybrids of gyrfalcon and saker, five vaccinated falcons lived through a deadly bird flu and five without the vaccine died.",
+   "on": [
+    "wp:Interaction_with_humans/p4/s2"
+   ],
+   "why": "a trial with hybrids, not with this species alone"
+  },
+  {
+   "say": "People cause more gyrfalcon deaths than anything else, by accident or on purpose.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length; the sentence names cars, poisoned carrion and hunting"
+  },
+  {
+   "say": "The first part of its name may go back to an old German word for “vulture”, for its size beside other falcons, or to a Latin word for “circle”, for its circling as it looks for prey.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s5"
+   ],
+   "why": "left out for length: two guesses about a word, each with a foreign word a child does not know"
+  },
+  {
+   "say": "Until June 2011 people believed that it kept to tundra and mountains.",
+   "on": [
+    "wp:Dietary_biology/p1/s1"
+   ],
+   "why": "left out for length; the line on the sea ice keeps the news of 2011"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book: John Gould’s account is headed “Falco gyrfalco, Linn. Norwegian or Gyrfalcon” and is of the Norwegian bird alone. Its writer regards the Norwegian, the Iceland and the Greenland Falcons as distinct species; the article has one species and accepts no living subspecies. So every line that rests on the book says “the Norwegian bird”, and cites the heading or a passage that carries that name.",
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book’s fills: “Norway, Lapland, and Finland” fills Norway as its main part (ruling 1 of 7 Dec 2026: a European land, no far part named) and Finland, both under “Breeds” for “It habitually breeds in the three countries first mentioned”. “Holland” fills the Netherlands’ main part under “Winters”: the book has the bird appear there at the season when its young go south to winter (ruling 3, the row of a visitor of a season; ruling 1 for the main part). The Netherlands is named by the book alone, but it is a land of Europe near the lands the article names, not a far land in the sense of ruling 2.",
+  "The map, not drawn for the book: Lapland (no area has that name); the north of Russia and Siberia, which the book gives only “in all probability” and “if not”; the Dovre fjeld, a stretch of high ground. The Iceland and the Greenland of the book’s falcons are names of birds it counts as other species: the book places its Gyrfalcon in neither, and nothing is filled for the book there.",
+  "The map, places from sentences: Siberia alone (drawn as Russia in Asia, by the row “Siberia” of ruling 3), from the opening’s range sentence, under “Breeds”. Three more places were tried in round 601 and taken out: Greenland and Iceland, each from a sentence on how pale its birds are, and Canada with Alaska, from the sentence on populations sampled for a genetic study. The reader held each land to be named in passing, in a sentence about colour or genes and not about where the bird lives. No other sentence names one of these lands as part of the range, so they stay unfilled.",
+  "The map, left unfilled: European Russia (the book only thinks it likely); North America (the range sentence gives its northern islands and names no land of them); Greenland, Iceland, Canada and Alaska (named in sentences on colour and genes only, see above). So the map shows far less than the bird’s range: Norway, Finland, the Netherlands in winter, and Russia in Asia. The line under the map says so for every land a line of the page or a kept passage names. Two lines were reworded so as not to name Greenland (the palest birds; where the peregrines moved to). Scandinavia, named where the article tells of taming the birds, is no place of the bird there and fills nothing.",
+  "The range sentence of the opening can be read two ways: Siberia by itself, or the islands of Siberia. A reader doubted a line that took the first; the line now keeps the sentence’s own order (islands of the north of North America and Siberia). The fill of Russia in Asia for “Siberia” was read true either way.",
+  "The nest: the article says a pair builds no nest of its own; the 1873 book’s writer was shown a rock where, he was told, the bird “annually constructs its nest”. The book’s line is not shown (it is among the candidates).",
+  "Food: the opening counts fish among what it hunts; one sentence says it feeds on birds and mammals only; another calls other prey extremely rare and names brown trout. The page says birds and mammals are nearly all it eats.",
+  "The grown hare of 4.5 kg: the article’s wording before the figure is garbled, so the figure is not shown.",
+  "Weights: the spans stand on the ruler; the article also gives two averages for each sex, which are not shown. The 2,600 g female is one bird, and its row says so.",
+  "The wingspan: the article has 110 to 130 cm for males and 124 to 134 cm for females; the game card has 131 cm; Wikidata has 58 centimetres, from a leaflet of Alaska’s Department of Fish and Game, which cannot be the same measure and is not shown.",
+  "The clutch: the article’s 1 to 5 eggs is the figure, with its “usually 2 to 4” as the small line under it. The days on the eggs are an average in the article, and the name over the figure says so.",
+  "S3: three sentences speak of a status. One says that the bird was counted as Near Threatened until 1994: it stands beside Wikidata’s status as the article’s. The other two give the same status as Wikidata’s, or say only that the bird is not counted as threatened, and are named in status_read.",
+  "Habitat is not a part of its own: its two facts (tundra and the coasts of the Arctic; the sea ice in winter) stand in Range, which is titled “Where it lives”.",
+  "A sultan’s price for a gyrfalcon, a third fun fact, is among the candidates: left out for length.",
+  "Food pictures: “waterfowl” under the duck (fits) and “small mammals” under the rat (a stand-in, named under the pictures) were both read before. The ptarmigan, its chief prey on the tundra, has no picture in the build and is said in a line.",
+  "Length: the legend and the line under a map that leaves much out, and two rulers, take many of the words on the face; some thirty further facts stand under candidates.",
+  "The opening’s first sentence is not cited: the checker finds that it does not stand in the pinned file as plain words (the article has a bracket of pronunciations inside it). That no falcon is larger rests on the first sentence of the Description, which says the same."
+ ]
+}

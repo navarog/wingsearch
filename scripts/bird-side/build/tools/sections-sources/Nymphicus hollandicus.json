@@ -1,0 +1,26 @@
+{
+ "bird": "Nymphicus hollandicus",
+ "files": {
+  "sections/wikipedia/Cockatiel.html": {
+   "url": "https://en.wikipedia.org/wiki/Cockatiel",
+   "fetched": "2026-12-07T20:03:08Z",
+   "bytes": 350788,
+   "sha256": "a19ed3585b801c022f50c4d1e715fb43db8673b239d53b6b24b8fa50a94661c1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q514809.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q514809.json",
+   "fetched": "2026-12-07T20:03:18Z",
+   "bytes": 167411,
+   "sha256": "04fe86e382879a9e7a6fdab1a4974562c325db8e65ac6d74f961bd640af90957",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q514809.html": {
+   "url": "https://www.wikidata.org/wiki/Q514809",
+   "fetched": "2026-12-07T20:03:13Z",
+   "bytes": 617919,
+   "sha256": "081bbacda86a5f4599a8b2fdcdeab65aa8d6903f497cdfecf19be9ba0cbc8b24",
+   "licence": "CC0 1.0"
+  }
+ }
+}
