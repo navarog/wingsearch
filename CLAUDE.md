@@ -10832,7 +10832,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Moltoni's Warbler's (card 168),
   the Boat-Billed Heron's (card 615),
   the Southern Rough-Winged Swallow's (card 681),
-  the Iberian Magpie's (card 514) and the Andean Cock-of-the-Rock's (card 603).
+  the Iberian Magpie's (card 514),
+  the Andean Cock-of-the-Rock's (card 603) and the Sulu Hornbill's (card 470).
   The Moltoni's Warbler's page names C. J. Temminck,
   the author of its book,
   in its Author field;
@@ -10851,6 +10852,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   That the signature is his is a reading: no fetched page says in so many words who painted this plate.
   The Andean Cock-of-the-Rock's page (card 603) lists five names of its book in its Author field, its authors, its printers and, misspelt, the one who put the plate on stone.
   The plate itself prints "J. Smit lith." and names nobody else as having drawn it, so the credit names J. Smit.
+  The Sulu Hornbill's page (card 470) names the author of its book,
+  Daniel Giraud Elliot,
+  in its Author field and nobody else,
+  and names John Gerrard Keulemans as the print's creator,
+  an illustrator,
+  in its structured data.
+  The plate itself prints "Keulemans lith" and names nobody else as having drawn it, so the credit names John Gerrard Keulemans.
   25 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive or,
