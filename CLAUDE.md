@@ -5771,6 +5771,9 @@ A language whose files hold a machine's texts has such texts and its cards the m
   So `.card-page .sheet` is one element on the page of a card that is printed throughout, and two on the page of a card with a text that is not printed.
   A browser test that means the page's sheet on such a card asks for `.card-page article.sheet`.
   `e2e/map-two-views.spec.ts` and `e2e/bird-side.spec.ts` do, because each opens a bird's page in every language of the site.
+  **A bare `.sheet` asked of the document is not the page's sheet either.**
+  In a language with a machine's text the footer has the button as well, and the footer stands before a card's page in the document.
+  The bird-side spec's look at the part's layout measures against the page's sheet, so it asks for the article too.
 - **The footer has a sentence,
   in a language that has a machine's text and in no other** (`app-translation-footer`, `hasMachineText` in `machine-texts.ts`):
   "Card names and texts come from the printed edition where one exists.
