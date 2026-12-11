@@ -553,9 +553,14 @@ test('on a phone of any width the rows stand where they stood, however short the
 
 test('the keyboard reaches every button: Tab moves to it, Space and Enter press it, and the way back leaves the focus in its row', async ({ page }) => {
   await openPanel(page)
-  await page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' }).focus()
+  const bonusCards = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })
+  await bonusCards.focus()
   // The list of bonus cards opens under the field; Escape puts it away, and Tab moves on.
+  // Each key waits for what the step before it changed: an Escape that comes before the list is open
+  // puts nothing away, and Tab then goes into the list.
+  await expect(bonusCards).toHaveAttribute('aria-expanded', 'true')
   await page.keyboard.press('Escape')
+  await expect(bonusCards).toHaveAttribute('aria-expanded', 'false')
 
   await page.keyboard.press('Tab')
   await expect(button(page, 'brown power')).toBeFocused()
