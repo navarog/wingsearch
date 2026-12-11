@@ -4,6 +4,8 @@
 // never by editing the JSON.
 // Five checks are of another kind and say so where they stand: the points of Horsfield's Bushlark,
 // and a habitat, a food cost or a facing of four other birds, were read on no printed card.
+// So do the checks of the appendix entry about caching food, which stands on Mountain Chickadee
+// and not on Mourning Dove: the publisher's appendix was not read for it.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
@@ -327,6 +329,82 @@ test('Gould\'s Finch faces right, as the data said until October 2025 and the Wi
   // The line of the bird's page about the beak of its Fan Art Pack card goes by these two.
   assert.equal(card['Fan art beak direction'], 'R')
 })
+
+// The appendix entry about caching food stands on Mountain Chickadee (card 171, base game) and not
+// on Mourning Dove (card 172, base game), the card after it in the list. Until December 2026 the
+// English data had it the other way round: Mourning Dove, whose power is "Lay 1 [egg] on this
+// bird.", carried the entry, and Mountain Chickadee, whose power is "Cache 1 [seed] from the supply
+// on this bird.", carried none. The entry stood in the Dove's row, directly under the Chickadee's
+// empty one, from the first commit that holds appendix entries (aebe3f8e, 6 September 2020).
+// The publisher's appendix was not read: no printed appendix and no file of the publisher's was
+// consulted for this. What the place of the entry rests on:
+// - the entry and the powers. The entry is about caching and speaks of several birds: "The birds
+//   with these powers are known for caching extra food and saving it for later." Mountain
+//   Chickadee caches a seed. The four other birds that have its power, word for word, carry the
+//   entry: Carolina Chickadee, Juniper Titmouse, Red-Breasted Nuthatch and White-Breasted
+//   Nuthatch. None of the three other birds that have Mourning Dove's power, word for word,
+//   carries an entry: California Quail, Northern Bobwhite and Scaled Quail;
+// - four translations. In the Danish, the French, the Lithuanian and the Polish data Mountain
+//   Chickadee carries the appendix entry that the language's Carolina Chickadee carries, which
+//   has the same power, and Mourning Dove carries none. They had it so while the English data
+//   had the entry on the Dove. The Portuguese data had its entry on the Dove, as the English
+//   had, and was moved with it.
+// The tests after the Portuguese one hold those four languages to that, so that this comment
+// cannot go on naming them once it is no longer so. Whoever reads the printed appendix and finds
+// the entry placed another way changes the cell (the sheet Birds of
+// scripts/transform/wingspan-note-list.xlsx; for Portuguese the sheet Birds of i18n/pt.xlsx),
+// makes the data again, and writes here where it was read.
+// Each bird is found by its name and not by its id, for the reason given at the Bushlark's test.
+const CACHES_A_SEED = 'Cache 1 [seed] from the supply on this bird.'
+const LAYS_AN_EGG = 'Lay 1 [egg] on this bird.'
+const CACHE_A_SEED = ['Carolina Chickadee', 'Juniper Titmouse', 'Mountain Chickadee', 'Red-Breasted Nuthatch', 'White-Breasted Nuthatch']
+const LAY_AN_EGG = ['California Quail', 'Mourning Dove', 'Northern Bobwhite', 'Scaled Quail']
+// How the entry begins, in English.
+const CACHING_ENTRY = 'The birds with these powers are known for caching extra food and saving it for later.'
+
+// A bird's row in a language file, by the English name the row carries; a file has no row for a
+// bird of which it has no text.
+const translated = language => {
+  const rows = Object.values(load(`i18n/${language}.json`).birds)
+  return name => rows.find(row => row['English name'] === name)
+}
+
+test('the appendix entry about caching food is on Mountain Chickadee, which caches a seed, and not on Mourning Dove, which lays an egg (the publisher\'s appendix was not read)', () => {
+  for (const name of CACHE_A_SEED) assert.equal(birdNamed(name)['Power text'], CACHES_A_SEED, `${name} has another power than the one this test knows it by`)
+  for (const name of LAY_AN_EGG) assert.equal(birdNamed(name)['Power text'], LAYS_AN_EGG, `${name} has another power than the one this test knows it by`)
+  assert.ok(!birdNamed('Mourning Dove').Note,
+    'Mourning Dove carries an appendix entry again, as it did in this data until December 2026, when it carried the entry about caching food')
+  assert.ok(birdNamed('Mountain Chickadee').Note,
+    'Mountain Chickadee has no appendix entry again, as in this data until December 2026')
+  for (const name of CACHE_A_SEED) {
+    const note = birdNamed(name).Note
+    assert.ok(note && note.startsWith(CACHING_ENTRY), `${name} caches a seed and does not carry the entry about caching food`)
+    assert.equal(note, birdNamed('Carolina Chickadee').Note, `${name} carries another text than Carolina Chickadee, which has the same power`)
+  }
+  for (const name of LAY_AN_EGG) assert.ok(!birdNamed(name).Note, `${name} lays an egg and carries an appendix entry`)
+})
+
+test('the Portuguese appendix entry about caching food is on Mountain Chickadee and not on Mourning Dove', () => {
+  const row = translated('pt')
+  const entry = row('Carolina Chickadee')?.Note
+  assert.ok(entry, 'the Portuguese data has no appendix entry on Carolina Chickadee, which this test takes the entry about caching food from')
+  assert.ok(!row('Mourning Dove')?.Note,
+    'the Portuguese Mourning Dove carries an appendix entry again, as it did until December 2026, when it carried the entry about caching food')
+  assert.equal(row('Mountain Chickadee')?.Note, entry,
+    'the Portuguese Mountain Chickadee does not carry the entry that Carolina Chickadee, which has the same power, carries')
+})
+
+for (const [language, name] of Object.entries({ da: 'Danish', fr: 'French', lt: 'Lithuanian', pl: 'Polish' })) {
+  test(`the ${name} data, which the place of the English entry about caching food rests on, has its entry on Mountain Chickadee and none on Mourning Dove`, () => {
+    const row = translated(language)
+    assert.ok(row('Mountain Chickadee')?.Note,
+      `the ${name} data has no appendix entry on Mountain Chickadee: the comment above names it as a ground, and no longer may`)
+    assert.equal(row('Mountain Chickadee').Note, row('Carolina Chickadee')?.Note,
+      `the ${name} Mountain Chickadee does not carry the entry that Carolina Chickadee, which has the same power, carries: the comment above says that it does`)
+    assert.ok(!row('Mourning Dove')?.Note,
+      `the ${name} data has an appendix entry on Mourning Dove: the comment above names it as a ground, and no longer may`)
+  })
+}
 
 test('no English card text has a raw line break (the app needs <br>)', () => {
   const bad = []
