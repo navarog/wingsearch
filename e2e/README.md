@@ -1088,7 +1088,8 @@ to being whole in the window with nothing cut off,
 to a press at its middle being its own,
 and to the search field standing where it stood,
 because a browser moves a row sideways when the keyboard comes to a control that the row cuts off.
-No tooltip is hidden for that test: one that lay on a count's middle would be found.
+No tooltip is hidden for that test: one that stayed on a count's middle would be found.
+The tooltip of the stop before is on its way out as Tab arrives, and inside the filters it can lie for a moment on the count under its own, so each look is taken again until the count rests.
 The others press:
 Space and Enter on the counts of the three kinds of card and on the rulings switch;
 a habitat's count and a food through their three states,
@@ -2314,6 +2315,7 @@ at 849,
 which number that is,
 it measures in the count's own font.
 A press on each of the six counts in the row has to change that count and leave the filters closed.
+A count's state is read from its classes without the ones the CDK puts on whatever has the focus: a count is a button, and the one that was pressed has the focus.
 At 640px and a pixel under that width the counts inside the filters have to take the same room,
 and every filter button under them the same place,
 under the whole list,

@@ -185,7 +185,9 @@ for (const { name, answered } of VISITS) {
     // on either side of that width every count Tab stops on is whole in the window, nothing cuts
     // it, a press at its middle is its own, and the search field stands where it stood: a browser
     // moves a row sideways when the keyboard comes to a control that the row cuts off.
-    // No tooltip is hidden for it: one that lay on a count's middle would be found.
+    // No tooltip is hidden for it: one that stayed on a count's middle would be found. The tooltip
+    // of the stop before is on its way out as Tab arrives, and inside the filters it can lie for
+    // a moment on the count under its own, so each look is taken again until the count rests.
     for (const width of NARROW_END) {
       const where = width < STATS_IN_THE_ROW ? FILTERS : ROW
       test(`at ${width}px of window Tab comes to six counts ${where === ROW ? 'in the search row' : 'inside the open filters'}, each whole in the window and taking a press at its middle`,
@@ -203,7 +205,7 @@ for (const { name, answered } of VISITS) {
           for (const { name: what, at } of sixCounts) {
             await page.keyboard.press('Tab')
             await expect(at, `${what} is the next stop of Tab`).toBeFocused()
-            const seen = await at.evaluate((el, within) => {
+            const look = () => at.evaluate((el, within) => {
               const layout = document.documentElement.clientWidth
               const box = el.getBoundingClientRect()
               // What of its width is in sight: inside the window and inside every box above it that cuts off what reaches out of it.
@@ -224,13 +226,13 @@ for (const { name, answered } of VISITS) {
                 pageWiderThanItsWindow: document.documentElement.scrollWidth - layout,
               }
             }, where)
-            expect(seen, `${what}, with the keyboard on it`).toEqual({
+            await expect.poll(look, `${what}, with the keyboard on it`).toEqual({
               standsThere: true, showsTheKeyboard: true, wholeInTheWindow: true, cutOff: 0, pressAtItsMiddleIsItsOwn: true, pageWiderThanItsWindow: 0,
             })
             expect(await fieldAt(), `where the search field stands with the keyboard on ${what}`).toBe(stood)
           }
           // The row as its own tests read it (search-row.ts), with the keyboard on its last count.
-          expect(faults(await row(page)), 'the search row and the counts').toEqual([])
+          await expect.poll(async () => faults(await row(page)), 'the search row and the counts').toEqual([])
           await page.keyboard.press('Tab')
           await expect(bonusField(page), 'the stop after the counts').toBeFocused()
         })
