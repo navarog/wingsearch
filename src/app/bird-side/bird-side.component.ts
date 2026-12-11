@@ -8,6 +8,8 @@ import { DEFAULT_LANGUAGE, directionOf } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
 import { BirdSightings } from '../bird-sightings/bird-sightings.service'
 import { FRAME_WORDS, MapFrame, View } from '../bird-sightings/map-frame'
+import { sectionAt, sectionOf } from '../count-families'
+import { CountService } from '../count.service'
 import { BASE_FROM, BASE_TO, readBase, readPart } from './bird-side-markup'
 import { BirdSide, BirdSideService } from './bird-side.service'
 import { BirdTextsRead, PartText, TEXT_MARKS, TranslatedText, fitsText, textsIn } from './bird-texts'
@@ -47,6 +49,8 @@ const A_FIGURE = /^[a-z0-9-]+$/
  *   - a link to another place of the part scrolls the page there, under the page's bar, and changes
  *     nothing in the address; a link that leaves the site opens a tab of its own;
  *   - Escape closes an open box and not the page with it;
+ *   - the count without cookies is told which kind of control of the part a visitor pressed (`pressed`,
+ *     `turned`). The part's markup is a file's, so no element of it can say so itself.
  *   - what the page hands it as `after` stands after the part, inside this element, for as long as
  *     the part is drawn. It is the site's and no part of the part's markup.
  *
@@ -70,6 +74,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private birdTexts = inject(BirdTexts)
   private environment = inject(EnvironmentInjector)
   private app = inject(ApplicationRef)
+  private count = inject(CountService)
   private beside = inject(ViewContainerRef)
 
   @Input() side: BirdSide | null
@@ -311,6 +316,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * from the map that had them into the map that is shown, and lands that arrive later go there too.
    */
   private turned(to: View) {
+    // Only a visitor turns the frame: by a chip, an arrow or a finger that goes sideways.
+    this.count.used('bird-map-switched', to)
     const [from, next] = [this.map, this.maps[to] ?? null]
     this.map = next
     const [out, into] = [from && this.marksOf(from), next && this.marksOf(next)]
@@ -559,6 +566,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   // keyboard, as the place of a followed link does: Tab goes on from there.
   @HostListener('click', ['$event'])
   onClick(event: MouseEvent): void {
+    this.pressed(event.target as Element)
     const link = (event.target as Element).closest?.('a')
     const id = link && this.jumps.get(link)
     if (!id || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
@@ -579,6 +587,29 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
       place.addEventListener('blur', () => place.removeAttribute('tabindex'), { once: true })
     }
     place.focus({ preventScroll: true })
+  }
+
+  /**
+   * What the count without cookies is told of a press in the part: which kind of control it was,
+   * and nothing of the control itself. A link to another place of the part, a small "i" (and
+   * "About this map", which opens a box as an "i" does), and a link that leaves the site: one of
+   * the row to the bird's pages elsewhere, or a source, a scan or a licence. A box's "Close" and
+   * the texts are nothing, and so is the line the page puts after the part (`after`): its link
+   * leads to a form, which is no source, and has no name in the count's list.
+   */
+  private pressed(on: Element) {
+    // What the page puts after the part is the site's and no control of the part: a press in it tells nothing.
+    if (this.followed?.rootNodes.some((node: Node) => node.contains(on)))
+      return
+    const link = on.closest?.('a[href]')
+    // The row at the part's end: the bird's pages on other sites.
+    const species = !!link?.closest('nav.sx-links')
+    if (link && this.jumps.has(link))
+      this.count.used('bird-part-jump', sectionAt(this.host, this.jumps.get(link)))
+    else if (link)
+      this.count.used(species ? 'link-species' : 'link-source')
+    else if (on.closest?.('button[popovertarget]:not([popovertargetaction="hide"])'))
+      this.count.used('bird-part-box', sectionOf(on))
   }
 
   // ---- a box behind a small "i" ----
