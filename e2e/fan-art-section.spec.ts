@@ -852,6 +852,8 @@ test('the page waits for the file of the players\' pictures, so that the part is
     held = await whole.jsonValue()
     release()
     await shown(page, WIGEON)
+    // The page writes a frame down in the frame's own callback, which can come after the page was seen to be shown.
+    await page.waitForFunction(() => (window as unknown as { frames: { shown: boolean }[] }).frames.some(frame => frame.shown))
     first = await page.evaluate(() => (window as unknown as { frames: { after: number, shown: boolean }[] }).frames.find(frame => frame.shown).after)
     // Shown before its three seconds were over: it was the file's answer that showed the page.
     if (first < WHOLE_WITHIN - 100) break

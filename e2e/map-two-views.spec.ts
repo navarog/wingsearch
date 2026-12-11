@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page, Route } from '@playwright/test'
-import { test, expect, expectPath } from './fixtures'
+import { test, expect, expectPath, drawsCard } from './fixtures'
 import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand, withoutItsPart } from './made-up-sightings'
 
 // The frame that the two maps of a bird's page share: the map of recorded sightings and the range map of
@@ -58,6 +58,8 @@ async function visitor(context: BrowserContext, baseURL: string, more: Record<st
 async function open(page: Page, id: number) {
   await page.goto(`card/${id}`)
   await expect(page.locator('.card-page .sheet')).toBeVisible()
+  // The sheet is there before it is drawn: the pass that draws the card marks the page as held back.
+  await drawsCard(page, id)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
 }
@@ -70,6 +72,7 @@ async function openFromList(page: Page, id: number) {
     dispatchEvent(new PopStateEvent('popstate', { state: null }))
   }, `card/${id}`)
   await expect(page.locator('.card-page .sheet')).toBeVisible()
+  await drawsCard(page, id)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 }
 
@@ -701,6 +704,9 @@ test('on a first visit, with the cookie question unanswered, every control of th
       await press(...await middle(arrow(page, 'Previous map')))
       expect(await state(page), `${width}px`).toEqual(SEEN_ON(bird))
     }
+    // The frame turns inside the press, so nothing it draws says that the page's next pass has run: two
+    // frames do, and what that pass could write is read after it.
+    await twoFrames(page)
     expect(await context.cookies(), `${width}px: no cookie is written`).toEqual([])
     expect(await stored(), `${width}px: nothing is kept`).toBe(before)
     await expectPath(page, `card/${bird.id}`)

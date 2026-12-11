@@ -41,6 +41,9 @@ const switchedOff = (page: Page, name: string) =>
 /** The list has been drawn for the view the address names. */
 async function settled(page: Page, expected: string | RegExp) {
   await expect.poll(() => address(page)).toMatch(typeof expected === 'string' ? new RegExp(`^${escape(expected)}$`) : expected)
+  // The address is written inside the press or the key, and the list that goes with it is drawn in the
+  // page's next pass, which comes before the second frame: what is read after this is the list of that address.
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
   await expect(tiles(page).first()).toBeVisible()
 }
 

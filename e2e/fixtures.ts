@@ -1,4 +1,5 @@
 import { test as base, expect, Page, Request } from '@playwright/test'
+import { lateContexts } from './late-page'
 import { ownServerAnswered, watchOwnServer } from './own-server'
 
 // Every site ships a Google Analytics tag with the real property id, and a local build would
@@ -49,6 +50,13 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
  * Google Fonts, the counter or any other server, and a page that asks one fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
+  // A run with E2E_LATE_MS set makes every page late, to find a test that reads the page once straight
+  // after a press (late-page.ts). The suite and the workflow do not set it: the browser is then handed
+  // over with 0, and its contexts are left as they are.
+  browser: [async ({ browser }, use) => {
+    lateContexts(browser)
+    await use(browser)
+  }, { scope: 'worker' }],
   guard: [async ({ context, page, baseURL }, use, testInfo) => {
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
@@ -118,6 +126,20 @@ export const expectPath = (page: Page, path: string) =>
   expect(page).toHaveURL(url => url.pathname === `/wingsearch/${path}`)
 
 /** The search box in the panel header. */
+/**
+ * Waits until the card's page that is open draws card `id`.
+ *
+ * A card's page is in the document before it is drawn. Until the pass that draws it, it is not yet
+ * marked as held back (`.card-page.arriving`), so a wait for no page to be held back is true at once
+ * there, and so is a wait for the address or for the page's language, which are written before that
+ * pass. The pass that draws the card, whose picture is named by the card's id, also marks the page:
+ * after this wait `.card-page.arriving` says whether the page shows what it holds. The same goes for
+ * a page that goes on to the card from another card.
+ */
+export const drawsCard = (page: Page, id: number | string) =>
+  expect(page.locator('.card-page .sheet .card-content .content-wrapper').first(), `the open page draws card ${id}`)
+    .toHaveAttribute('style', new RegExp(`/${id}\\.webp`))
+
 export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
 
 /** Card tiles in the result grid (birds, hummingbirds, bonus cards; not rulings). */
