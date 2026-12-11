@@ -19,10 +19,11 @@ import { QUESTION } from './count-lines'
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
 // picture. The cookie question stood on a picture until it became one line; its ground is one plain
 // colour now, and it is read like any other text. The footer's text is on a picture and is not
-// looked at. One thing on a picture is
-// known to be under 3 to 1 and is left as it is: the site's name over the background. The cross
-// that closes a bonus card was the other, white at half strength over the dimmed list; it stands on
-// a disc of its own now and is read here like any symbol (bonus-card-cross.spec.ts holds the disc).
+// looked at. The page itself stands on a plain ground, and what stands on that is read like any
+// other text: the site's name among it, which was under 3 to 1 while the page stood on a picture.
+// The cross that closes a bonus card was the other thing known to be under its line, white at half
+// strength over the dimmed list; it stands on a disc of its own now and is read here like any
+// symbol (bonus-card-cross.spec.ts holds the disc).
 
 const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
   + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
@@ -43,11 +44,14 @@ async function settled(page: Page) {
   await expect.poll(() => page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running').length)).toBe(0)
 }
 
-/** The list with the cookie question answered, so that the question is not what a test reads. */
-async function openList(page: Page, baseURL: string) {
+/**
+ * The list with the cookie question answered, so that the question is not what a test reads.
+ * `cards`: the list's first page, which is eighteen cards made up to whole rows.
+ */
+async function openList(page: Page, baseURL: string, cards = 18) {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(cards)
 }
 
 // The stats bar: bonus cards, hummingbirds, birds, then the three habitats.
@@ -86,7 +90,8 @@ test.describe('at 720px wide, where the panel is white and the counts are in its
   test.use({ viewport: { width: 720, height: 800 } })
 
   test('switched off, the counts and the two switches can be read', async ({ page, baseURL }) => {
-    await openList(page, baseURL)
+    // Four cards stand in a row at this width, so the first page is twenty.
+    await openList(page, baseURL, 20)
     await expect(page.locator('mat-expansion-panel-header app-stats')).toHaveCount(1)
     await expectSwitchedOffReadable(page)
   })
