@@ -1,7 +1,9 @@
 import { TestBed } from '@angular/core/testing'
 import BonusCards from '../assets/data/bonus.json'
 import HummingbirdCards from '../assets/data/hummingbirds.json'
-import { FAMILIES, Family, MET, SHOWN_IN, cardOf, familyNames, isFamily } from './count-families'
+import {
+  CARDS_MEMBERS, CARD_FILES, FAMILIES, FILE_KINDS, Family, MET, SHOWN_IN, SOME_CARDS_CONTROLS, cardOf, familyNames, isFamily,
+} from './count-families'
 import {
   CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, MOST_UNPRESSED, PageKind,
   STATE_NAMES, VIEW_NAMES,
@@ -2636,6 +2638,245 @@ describe('CountService', () => {
 
         expect(states(sent)).toEqual([])
         expect(names(sent)).toEqual(['/', 'view-card-bird', cardOf(A.withPlate).part ? 'view-bird-part' : 'view-no-bird-part'])
+      })
+    })
+
+    // The plates' two files are asked for by the page of a bird that has a plate, and a file of
+    // the part about the bird by the page of a bird that has the part. So that such a file did
+    // not arrive says that the card has the thing, which of a card over Birdle is something of a
+    // guessed bird or of the day's: it is told only where the card's own number is.
+    describe('a file of a card\'s page that does not arrive', () => {
+      /** The kinds a card's page asks for, written out: a kind that joins the code's list is looked at here. */
+      const OF_A_CARD = ['bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings'] as const
+      /** A language's file and Birdle's own code, which no card's page asks for. */
+      const OF_NO_CARD = ['language', 'birdle'] as const
+      const files = (sent: Sent[]) => names(sent).filter(name => name.startsWith('error-file-'))
+
+      it('is one of six kinds, and the two others are asked for by no card', () => {
+        expect(CARD_FILES).toEqual(OF_A_CARD)
+        expect(FILE_KINDS.filter(kind => !CARD_FILES.includes(kind))).toEqual(OF_NO_CARD)
+      })
+
+      it('is not told over Birdle, whichever kind it is and whatever card is open: a language\'s file and Birdle\'s code are', () => {
+        const { count, sent, said, pass } = browseAll()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('birdle-card')
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        pass(20000)
+        expect(said()).toEqual([visit, puzzle, told('birdle-card')])
+
+        for (const kind of OF_NO_CARD)
+          count.met('error-file', kind)
+        pass(5000)
+        expect(files(sent)).toEqual(['error-file-language', 'error-file-birdle'])
+      })
+
+      it('is not told for a card that was reached from Birdle or gone on to '
+        + 'from there, and is told once the list was on the screen', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('card-link')
+        count.drawn('card', A.withPlate)
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        count.drawn('card', A.birdWithPart)
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        // Nothing was kept of them: the list says none of what failed before it.
+        count.drawn('list')
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        // A card from the list is a card like any other, and a file of its page that fails is told.
+        count.drawn('card', A.withPlate)
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        pass(20000)
+        expect(files(sent)).toEqual(OF_A_CARD.map(kind => `error-file-${kind}`))
+      })
+
+      it('is not told for a card whose page was loaded from Birdle: a link of a card over it, in a tab of its own', () => {
+        const { count, sent, pass } = browseAll({ referrer: `https://${LIVE_HOST}/wingsearch/${DAILY_PATH}` })
+        // A file can fail before the router has spoken: the page it was loaded from is known from the start.
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        count.visit('card')
+        count.drawn('card', A.withPlate)
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        pass(20000)
+
+        expect(files(sent)).toEqual([])
+      })
+
+      it('is not told when it was asked for over Birdle and fails once the router is at the list, nor the other way round', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('list')
+        count.drawn('list')
+        expect(count.namesCards()).toBeTrue()
+        count.drawn('birdle')
+        // What asks for a file reads this when it asks (count-errors.ts).
+        const asked = count.namesCards()
+        expect(asked).toBeFalse()
+        count.drawn('list')
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind, asked)
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        // Asked for on the list, and failed with Birdle on the screen.
+        count.drawn('birdle')
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind, true)
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        // Anything but a plain yes for where it was asked is no yes.
+        count.drawn('list')
+        const met = count.met.bind(count) as (state: string, member: string, asked: unknown) => void
+        for (const no of [false, null, 0, '', 'true', 1, {}])
+          met('error-file', 'plates', no)
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        count.met('error-file', 'plates', true)
+        pass(5000)
+        expect(files(sent)).toEqual(['error-file-plates'])
+      })
+
+      it('says where a card\'s own number is sent: not at Birdle, not at a card '
+        + 'reached from it, and again from the list or the rules question page on', () => {
+        const { count } = browseAll()
+        expect(count.namesCards()).toBeTrue()
+        count.visit('list')
+        count.drawn('list')
+        count.drawn('card', A.withPlate)
+        expect(count.namesCards()).toBeTrue()
+        count.drawn('birdle')
+        expect(count.namesCards()).toBeFalse()
+        count.drawn('card', A.withPlate)
+        count.drawn('card', A.bonus)
+        expect(count.namesCards()).toBeFalse()
+        count.drawn('rulings')
+        expect(count.namesCards()).toBeTrue()
+        count.drawn('birdle')
+        // An address that names no card shows the list.
+        count.drawn('card', 99999)
+        expect(count.namesCards()).toBeTrue()
+
+        const tab = browseAll({ referrer: `https://${LIVE_HOST}/wingsearch/${DAILY_PATH}` })
+        expect(tab.count.namesCards()).toBeFalse()
+      })
+    })
+
+    // Since 11 Dec 2026 a press on a card's page can say more of the card than it did: which
+    // kind of source a link leads to (a plate's scan, a picture of fan art), which site a bird
+    // is linked on, which of the two forms the page has, and that the page has a plate's credits.
+    // Over Birdle each would say something of a guessed bird, so a press there says what it
+    // said before, the fixed name of a link, and nothing more.
+    describe('a press on the page of a card whose number is not sent', () => {
+      /** Every member a press on a card's page can hand over beside a link's name, by its family. */
+      const MEMBERS: [ControlName, string][] = [
+        ['link-source', 'ruling'], ['link-source', 'scan'], ['link-source', 'licence'], ['link-source', 'fan-art'],
+        ['link-source', 'bird-part'], ['link-species', 'ebird'], ['link-species', 'all-about-birds'], ['link-species', 'wikipedia'],
+        ['bird-page-form', 'propose'], ['bird-page-form', 'correct'],
+      ]
+      /** The controls that only some cards' pages have, written out. */
+      const CONTROLS = ['plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link'] as const
+      const press = (count: CountService) => {
+        const used = count.used.bind(count) as (control: string, member?: string) => void
+        for (const [control, member] of MEMBERS)
+          used(control, member)
+        for (const control of CONTROLS)
+          used(control)
+      }
+      const LINKS = ['link-source', 'link-species', 'bird-page-form']
+      const EVERYTHING = [...LINKS, ...MEMBERS.map(([control, member]) => `${control}-${member}`), ...CONTROLS]
+      const pressed = (sent: Sent[]) => names(sent).filter(name => EVERYTHING.includes(name))
+
+      it('is the code\'s two lists', () => {
+        expect(CARDS_MEMBERS).toEqual(LINKS as Family[])
+        expect(SOME_CARDS_CONTROLS).toEqual(CONTROLS)
+        expect(MEMBERS.map(([control, member]) => `${control}-${member}`).sort())
+          .toEqual(LINKS.flatMap(family => familyNames(family as Family)).sort())
+      })
+
+      it('says over Birdle the fixed name of a link, as it did, and not which: no kind of source, no site, no form, and no control '
+        + 'that only some cards have', () => {
+        const { count, sent, pass } = browse()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('birdle-card')
+        press(count)
+        pass(60000)
+
+        expect(names(sent)).toEqual(['/', '/birdle', 'birdle-card', ...LINKS])
+      })
+
+      it('says the same on a card that was reached from Birdle, and everything once the list was on the screen', () => {
+        const { count, sent, pass } = browse()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('card-link')
+        count.drawn('card', A.withPlate)
+        press(count)
+        pass(60000)
+        expect(pressed(sent)).toEqual(LINKS)
+
+        // What was not said is not held against the control: from the list on each is counted.
+        count.drawn('list')
+        count.drawn('card', A.withPlate)
+        press(count)
+        pass(120000)
+        expect(pressed(sent).sort()).toEqual([...EVERYTHING].sort())
+      })
+
+      it('says the same on a card whose page was loaded from Birdle', () => {
+        const { count, sent, pass } = browse({ referrer: `https://${LIVE_HOST}/wingsearch/${DAILY_PATH}` })
+        count.visit('card')
+        count.drawn('card', A.withPlate)
+        press(count)
+        pass(60000)
+
+        expect(pressed(sent)).toEqual(LINKS)
+      })
+
+      it('leaves Birdle\'s own names and the footer\'s as they are: which sheet, how a result went out, which link of the footer', () => {
+        const { count, sent, pass } = browse()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('birdle-sheet', 'how-to-play')
+        count.used('birdle-share', 'copied')
+        count.used('link-footer', 'what-is-counted')
+        count.used('bird-part-jump', 'range')
+        pass(60000)
+
+        expect(names(sent).slice(2)).toEqual([
+          'birdle-sheet', 'birdle-share', 'link-footer', 'bird-part-jump',
+          'birdle-sheet-how-to-play', 'birdle-share-copied', 'link-footer-what-is-counted', 'bird-part-jump-range',
+        ])
+      })
+
+      it('counts such a press as a press all the same: what the page meets after it is no longer held to four', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('plate-credits')
+        for (const state of ['error-app', 'address-unknown'] as const)
+          count.met(state)
+        for (const kind of ['language', 'birdle'] as const)
+          count.met('error-file', kind)
+        count.met('first-visit-line', 'shown')
+        pass(60000)
+
+        expect(names(sent).slice(2))
+          .toEqual(['error-app', 'address-unknown', 'error-file-language', 'error-file-birdle', 'first-visit-line-shown'])
       })
     })
 

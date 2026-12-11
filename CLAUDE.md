@@ -8439,6 +8439,29 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **A card's page is also counted by the card's number**, a family of each of the three kinds (`view-card-bird-182`), once for each card for a page load.
   **A card opened over Birdle sends none of it**: it is not opened by an address, the router does not move, and nothing of the card is told, whether it is a guess's bird or the day's.
   What is told is that a card was opened there, by one fixed name whichever card it is (`birdle-card`).
+  **A press on the page of such a card says what it said before 11 Dec 2026, and nothing more of the card.**
+  Since that day a press on a card's page can say more of the card than it did:
+  which kind of source a link leads to,
+  which site a bird is linked on,
+  which of the two forms the page has,
+  and,
+  by "Plate credits" under a plate,
+  that the page has a plate.
+  Over Birdle each would say something of a guessed bird or of the day's.
+  So where a card's own number is not sent (`namesCards()` in the service),
+  a link says its fixed name and no second name after it (`CARDS_MEMBERS` in `count-families.ts`):
+  `link-source` and `link-species`,
+  as before,
+  and `bird-page-form`,
+  which a bird's page has with the part about the bird and without it.
+  And five controls that only some cards' pages have say nothing there: `plate-credits`, `translation-note`, `translation-english`, `ruling-original` and `correction-link` (`SOME_CARDS_CONTROLS`).
+  The service is told a name and not where its control stands, so the footer's "Plate credits" says nothing either while Birdle is on the screen.
+  **What a press there said before that day is said as it was**,
+  and some of it is something of the card:
+  that its page has the part about the bird and which section of it was pressed (`bird-part-jump-range`),
+  that it has a ruling (`ruling-note`) or related rulings (`related-rulings-fold`),
+  that a source or a species link was pressed.
+  No name that was sent before was changed for this, and whether those should say less over Birdle is for the site's owner to rule.
   **A card that is reached from Birdle is counted by its kind and never by its number.**
   A ruling's link in a card over Birdle leaves Birdle for a card's address, and on 169 of the 707 birds a ruling of the bird's page links to the bird itself.
   The number of the card such a link leads to would say which bird was guessed, or on the reveal's card which bird the day's is, and the number of another card would narrow it down.
@@ -8528,6 +8551,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `-sightings` or `-none`.
   The range map is read from the part's own markup and the map of sightings from the answer the page waits for, so that name is sent once both are known (`mapsOf()` in `src/app/count-part.ts`).
   No bird has a map of sightings today, so `-both` and `-sightings` are sent by no page of the site as it is.
+  So today `-range` and `-none` say on nearly every bird what `view-bird-part` and `view-no-bird-part` say, and they say more once birds have maps of sightings.
+  **The name says which maps the page drew,
+  not which the bird has**:
+  where the file of a bird's part does not arrive,
+  a bird that has the part says `view-bird-maps-none`,
+  beside `view-bird-part` and `error-file-bird-part`.
   **They are sent only where the card's own number is sent.**
   A card that is open over Birdle,
   a card that the router came to from Birdle and a card whose page was loaded from Birdle say none of them:
@@ -8560,6 +8589,11 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the handler looks only at whether the error is a request that failed or the router's error for an address without a route (by its number, 4002),
   which are counted as a file and as an address,
   and the service's two listeners take no argument.
+  **The window's two events are not the app's alone.**
+  A browser sends them for every script that runs in the page: a script of a browser's extension, Google's tag after Accept, and a notice of the browser's own that it sends as an error.
+  The service does not look at where an error is from, because that would be reading the error.
+  So the number beside `error-app` is of visitors who had a page on which the window or Angular reported an error, and not of faults of the app's own code.
+  None was sent unasked on the pages the browser tests walk, in headless Chromium; no other browser and no extension was tried.
   **Not counted as an error of the app**:
   a request that failed and an address without a route,
   which have names of their own;
@@ -8592,6 +8626,19 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   It tells the count the kind and hands the error on unchanged.
   The eighth kind, `birdle`, is the puzzle's code, which the shell tells where its import fails.
   A request for anything else (a language's workbook, the card data, a picture) is no kind and tells nothing.
+  **A file that a card's page asks for is told only where the card's own number is sent.**
+  The plates' two files are asked for by the page of a bird that has a plate,
+  and a bird's file of the part by the page of a bird that has the part,
+  so that such a file did not arrive says that the card has the thing.
+  Of a card that is open over Birdle that is something of a guessed bird or of the day's.
+  So six of the eight kinds,
+  every kind but a language's file and Birdle's code (`CARD_FILES` in `count-families.ts`),
+  are told nothing of for a card that is open over Birdle,
+  for a card the router came to from Birdle and for a card whose page was loaded from Birdle.
+  The hearer reads where the router is when the file is asked for, and the service again when the file fails (`met()`), because a request can end when the router has gone on.
+  A file that was asked for over Birdle and fails once the list is on the screen is not told, and neither is one that was asked for on the list and fails with Birdle on the screen.
+  Nothing is kept of such a file: the next page that asks for it where a card's number is sent, and does not get it, is counted.
+  What it costs: the plates' credits that the footer's button asks for while Birdle is on the screen are not counted when they do not arrive.
   **Nothing is asked for again for the count, and nothing is kept to be sent later.**
   **A visitor without a connection sends nothing**:
   the request for the file fails and so does the request to the counter,
@@ -8618,6 +8665,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   in a window of its own (the media query `(display-mode: standalone)`, which the site's manifest asks for) or where iOS says so (`navigator.standalone`).
   The service asks once, when the page is first seen.
   **`app-installed`** is sent when the browser tells the page that the site was installed (`appinstalled`), which a browser that offers the install does and Safari does not.
+  It stands among what a page meets because no control of the site's is pressed for it: what stands behind it is the visitor's own act, in the browser's own prompt or menu.
   **A page load says at most four of these names before a control was used on it** (`MOST_UNPRESSED` in the service).
   The page of a bird in the installed app has four (a plate or none, a picture of fan art, its maps, the installed app),
   and so has an address the site has no page for that is opened in the installed app on a first visit whose list is empty.
@@ -8638,6 +8686,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   on a stand-in of each.
   `src/app/count.service.spec.ts` holds what the service sends for each and when,
   with the limit of four,
+  and what it leaves unsaid where a card's own number is not sent:
+  each kind of file that a card's page asks for,
+  when it was asked for there and when it fails there,
+  the second name of a link of a card's page and the five controls that only some cards' pages have,
   and `src/app/count-part.spec.ts` which site a link of the part leads to and which maps a page has.
   `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page to handing the count one name for a card that is opened over it,
   whichever card and from wherever,
@@ -8654,6 +8706,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   an address the site has no page for,
   the installed app,
   the limit of four on a page where five files fail,
+  a guessed bird's card and the day's bird's card over Birdle with every file of a card's page refused,
+  one of them only once the list is on the screen,
+  and with the links under the plate and "Plate credits" pressed,
+  which say nothing of the card that a press did not say before,
   and Birdle played to its end with both cards opened and the result shared in each way,
   where no card,
   no bird and no word of the result is in any request.

@@ -1,6 +1,8 @@
 import { DOCUMENT } from '@angular/common'
 import { Injectable, InjectionToken, inject } from '@angular/core'
-import { Family, Members, MetFamily, SHOWN_IN, cardNumber, cardOf, isFamily, memberName } from './count-families'
+import {
+  CARDS_MEMBERS, CARD_FILES, Family, Members, MetFamily, SHOWN_IN, SOME_CARDS_CONTROLS, cardNumber, cardOf, isFamily, memberName,
+} from './count-families'
 import { GUESS_LIMIT } from './daily/daily-limit'
 import { DAILY_NAME, isDailyUrl } from './daily/daily-route'
 import { isRulingsAddress, isRulingsUrl } from './store/router'
@@ -232,6 +234,12 @@ const MET_NAMES: ReadonlySet<string> = new Set<Met>(['address-unknown', 'error-a
 /** What `holds` takes of a card's page: that its "Fan art" part has a picture, and which maps the page has. */
 type Held = 'view-fan-art' | 'view-bird-maps'
 const HELD_NAMES: ReadonlySet<string> = new Set<Held>(['view-fan-art', 'view-bird-maps'])
+/** What says something of the card it stands on or is asked for: told only where the card's own number is (count-families.ts). */
+const OF_A_CARD = {
+  files: new Set<unknown>(CARD_FILES),
+  members: new Set<string>(CARDS_MEMBERS),
+  controls: new Set<string>(SOME_CARDS_CONTROLS satisfies readonly ControlName[]),
+}
 /**
  * How many names of what a page met a page load says before a control was used on it. The page
  * of a bird in the installed app has four (a plate or none, a picture of fan art, its maps, the
@@ -464,11 +472,28 @@ export class CountService {
     if (!CONTROLS.has(control))
       return
     this.pressed = true
+    // Over Birdle and on a card reached from it, a press says nothing of the card that it did not say before.
+    const ofTheCard = this.namesCards()
+    if (!ofTheCard && OF_A_CARD.controls.has(control))
+      return
     if (!this.once(control))
       return
-    const name = isFamily(control) ? memberName(control, member) : undefined
+    const name = isFamily(control) && (ofTheCard || !OF_A_CARD.members.has(control)) ? memberName(control, member) : undefined
     if (name)
       this.once(name, Turn.Which)
+  }
+
+  /**
+   * Whether a card's own number is sent where the router is: everywhere but at Birdle, at a card
+   * that was reached from Birdle and at a card whose page was loaded from Birdle. Where it is
+   * not, nothing else is sent that says something of the card either: not what its page holds
+   * (`holds`), not that a file of its page did not arrive (`met`), and of a press on its page
+   * no name that says more of the card than a press said before 11 Dec 2026 (`used`).
+   * What asks for a file of a card's page reads this when it asks (`countMissingFiles`), because
+   * the file can fail to arrive when the router has gone on.
+   */
+  namesCards(): boolean {
+    return !this.fromPuzzle
   }
 
   /**
@@ -531,10 +556,22 @@ export class CountService {
    *
    * What is true of one card's page (a plate, a picture of fan art, the maps) is not told here
    * but by `holds`, which knows the card: such a name is sent only where the card's own is.
+   *
+   * **A file that a card's page asks for is told only where the card's own number is**
+   * (`CARD_FILES`). The plates' files are asked for by the page of a bird that has a plate, and a
+   * file of the part about the bird by the page of a bird that has the part, so that one of them
+   * did not arrive says that the card has the thing: of a card that is open over Birdle, or that
+   * was reached or loaded from there, that would be something of a guessed bird or of the day's.
+   * So such a file is told only if a card's number was sent where the file was asked for
+   * (`asked`, which `countMissingFiles` reads at that moment) and is sent where it fails.
+   * A language's file and Birdle's own code are asked for by no card, and are told everywhere.
    */
-  met<State extends Met>(state: State, member?: State extends Family ? Members[State] : never) {
-    if (MET_NAMES.has(state))
-      this.state(isFamily(state) ? memberName(state, member) : state)
+  met<State extends Met>(state: State, member?: State extends Family ? Members[State] : never, asked = true) {
+    if (!MET_NAMES.has(state))
+      return
+    if (state === 'error-file' && OF_A_CARD.files.has(member) && !(asked === true && this.namesCards()))
+      return
+    this.state(isFamily(state) ? memberName(state, member) : state)
   }
 
   private state(name: string | undefined) {

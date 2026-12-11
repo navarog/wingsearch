@@ -525,6 +525,13 @@ and the installed app.
 After the visitors' tests:
 a file of each kind that does not arrive,
 each by its kind once and with nothing of its address;
+a guessed bird's card and the day's bird's card over Birdle with every file of a card's page refused,
+which say no kind of file,
+there or when a request that was made there fails once the list is on the screen,
+while the same bird's card from the list says each;
+the links under a guessed bird's plate and "Plate credits" pressed over Birdle,
+which say a link's fixed name and no second name,
+and each from the list;
 the limit of four names of what a page met before a control is used,
 on a page where five files fail;
 a first visit's line by its kind and its buttons by a word each,

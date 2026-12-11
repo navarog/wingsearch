@@ -123,6 +123,26 @@ export type PageMaps = typeof PAGE_MAPS[number]
  */
 export const FILE_KINDS = ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const
 export type FileKind = typeof FILE_KINDS[number]
+/**
+ * The kinds of file that the page of a card asks for, and for some of them only the page of a
+ * card that has the thing: the plates' two files are asked for by the page of a bird that has a
+ * plate, a file of the part about the bird by the page of a bird that has the part. So that such
+ * a file did not arrive says something of the card, and it is told only where the card's own
+ * number is (`CountService.met`). A language's file and Birdle's code are asked for by no card.
+ */
+export const CARD_FILES: readonly FileKind[] = ['bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings']
+/**
+ * What a press on the page of a card says of that card, of the names that were not sent before
+ * 11 Dec 2026: the families whose member is something the card has (the kind of a source, the
+ * site a bird is linked on, which of the two forms the page leads to), and the controls that only
+ * some cards' pages have (a plate's credits, the note on texts that are not printed, a translated
+ * ruling's English text). Where a card's own number is not sent, none of them is: a press there
+ * says what it said before, the fixed name of a link, and nothing more of the card.
+ */
+export const CARDS_MEMBERS: readonly Family[] = ['link-source', 'link-species', 'bird-page-form']
+export const SOME_CARDS_CONTROLS = [
+  'plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link',
+] as const
 
 /**
  * What a member of each family is, as the site's code has it. `CountService.used` takes a

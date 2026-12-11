@@ -51,11 +51,17 @@ export class CountedErrors extends ErrorHandler {
  * Once a kind for a page load. Of the request it reads which kind of file it is for, and nothing
  * of the answer. The error goes on to whoever asked for the file, as it did: each of them shows
  * the page without the file, and none of them asks again because of this.
+ *
+ * A file that a card's page asks for is told only where the card's own number is: not for a
+ * card that is open over Birdle or was reached from there, when the file is asked for or when
+ * it fails (`CountService.met`). That such a file was asked for says something of the card.
  */
 export const countMissingFiles: HttpInterceptorFn = (request, next) => {
   const count = inject(CountService)
   const kind = fileKind(request.url)
-  const failed = () => count.met('error-file', kind)
+  // Whether a card's own number is sent where the file is asked for: read now, because the request can end when the router has gone on.
+  const asked = count.namesCards()
+  const failed = () => count.met('error-file', kind, asked)
   return kind ? next(request).pipe(tap({ error: failed })) : next(request)
 }
 

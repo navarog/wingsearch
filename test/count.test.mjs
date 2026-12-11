@@ -780,9 +780,29 @@ test('what a page met is told by a few calls, each with a name written out and a
     'src/app/app.component.ts: \'address-unknown\'',
     'src/app/app.component.ts: \'error-file\', PUZZLE_CODE',
     'src/app/count-errors.ts: \'error-app\'',
-    'src/app/count-errors.ts: \'error-file\', kind',
+    'src/app/count-errors.ts: \'error-file\', kind, asked',
     'src/app/first-visit/first-visit.component.ts: \'first-visit-line\', line.kind',
   ])
+  // Beside the kind of a file that did not arrive the hearer says whether a card's own number was sent where the file
+  // was asked for, which it reads when it is asked and not when the request ends: a file of a card's page that was asked
+  // for over Birdle says something of a guessed bird, wherever the router is when it fails.
+  const hearer = read('src/app/count-errors.ts')
+  const heard = hearer.slice(hearer.indexOf('export const countMissingFiles'))
+  assert.match(heard, /\n {2}const asked = count\.namesCards\(\)\n {2}const failed = \(\) => count\.met\('error-file', kind, asked\)\n/,
+    'the hearer of failed requests reads where the router is before the request is made')
+  assert.equal([...hearer.matchAll(/namesCards\(\)/g)].length, 1)
+  // The service holds a file of a card's page, a second name of a link of a card's page and a control that only some
+  // cards have to that answer, and the three lists are the ones written here.
+  const families = read('src/app/count-families.ts')
+  assert.match(families, /\nexport const CARD_FILES: readonly FileKind\[\] = \['bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings'\]\n/)
+  assert.match(families, /\nexport const CARDS_MEMBERS: readonly Family\[\] = \['link-source', 'link-species', 'bird-page-form'\]\n/)
+  assert.match(families,
+    /\nexport const SOME_CARDS_CONTROLS = \[\n {2}'plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link',\n\] as const\n/)
+  const service = read('src/app/count.service.ts')
+  assert.match(service, /\n {2}namesCards\(\): boolean \{\n {4}return !this\.fromPuzzle\n {2}\}\n/)
+  assert.match(service, /if \(state === 'error-file' && OF_A_CARD\.files\.has\(member\) && !\(asked === true && this\.namesCards\(\)\)\)\n {6}return\n/)
+  assert.match(service, /if \(!ofTheCard && OF_A_CARD\.controls\.has\(control\)\)\n {6}return\n/)
+  assert.match(service, /isFamily\(control\) && \(ofTheCard \|\| !OF_A_CARD\.members\.has\(control\)\) \? memberName\(control, member\) : undefined/)
   assert.deepEqual(calls('holds'), [
     'src/app/bird-card/bird-card-detail/bird-card-detail.component.ts: id, \'view-bird-maps\', mapsOf(side, seen)',
     'src/app/fan-art/fan-art.component.ts: this.card.id, \'view-fan-art\'',

@@ -48,7 +48,12 @@ const WORD = 'zzyzxq'
 const listener = () => {
   const told: unknown[][] = []
   const write = (method: string) => (...handed: unknown[]) => told.push([method, ...handed])
-  return { told, count: { used: write('used'), met: write('met'), holds: write('holds'), listShows: write('listShows') } }
+  /** Whether a card's own number is sent where the router is, as the service says it when it is asked. */
+  const router = { namesCards: true }
+  const count = {
+    used: write('used'), met: write('met'), holds: write('holds'), listShows: write('listShows'), namesCards: () => router.namesCards,
+  }
+  return { told, router, count }
 }
 
 describe('an error, to the count without cookies', () => {
@@ -136,7 +141,7 @@ describe('a file of the site that does not arrive, to the count without cookies'
       server.expectOne(file).flush(`<html>${WORD}</html>`, { status: 404, statusText: `Not Found ${WORD}` })
     }
 
-    expect(heard.told).toEqual(FILES.map(([, kind]) => ['met', 'error-file', kind]))
+    expect(heard.told).toEqual(FILES.map(([, kind]) => ['met', 'error-file', kind, true]))
     // Every kind of the list but the puzzle's code, which is no file of the data and is the shell's to say.
     expect([...new Set(FILES.map(([, kind]) => kind))]).toEqual(FILE_KINDS.filter(kind => kind !== 'birdle'))
   })
@@ -151,7 +156,24 @@ describe('a file of the site that does not arrive, to the count without cookies'
     http.get(file).subscribe({ error: () => undefined })
     server.expectOne(file).error(new ProgressEvent('error'))
 
-    expect(heard.told).toEqual([['met', 'error-file', 'plates'], ['met', 'error-file', 'plates']])
+    expect(heard.told).toEqual([['met', 'error-file', 'plates', true], ['met', 'error-file', 'plates', true]])
+  })
+
+  // A file of a card's page that was asked for over Birdle says something of a guessed bird, so
+  // the service is told where the file was asked for, which it cannot know when the file fails.
+  it('is handed over with whether a card\'s own number was sent where the file was asked for, read then and not when it fails', () => {
+    const file = 'assets/data/plates.json'
+    // Asked for over Birdle, and failed once the router has gone on to the list.
+    heard.router.namesCards = false
+    http.get(file).subscribe({ error: () => undefined })
+    heard.router.namesCards = true
+    server.expectOne(file).flush('', { status: 404, statusText: 'Not Found' })
+    // Asked for on the list, and failed over Birdle.
+    http.get(file).subscribe({ error: () => undefined })
+    heard.router.namesCards = false
+    server.expectOne(file).error(new ProgressEvent('error'))
+
+    expect(heard.told).toEqual([['met', 'error-file', 'plates', false], ['met', 'error-file', 'plates', true]])
   })
 
   it('hands the error on to whoever asked for the file, unchanged, and asks for nothing again', () => {

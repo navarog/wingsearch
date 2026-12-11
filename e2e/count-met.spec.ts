@@ -9,7 +9,7 @@ import {
   CONTROL_NAMES, FAMILIES, MET_FAMILIES, STATE_NAMES, cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, member, membersOf, metBy,
 } from './count-names'
 import { Counted, LIVE, VIEWS, VISITS, counted, leave } from './count-stand-in'
-import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
+import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuessThat, wrongGuesses } from './daily'
 import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
 import { languageFile, manyLanguages, withLanguages } from './made-up-languages'
 import { madeUp, serveMadeUp } from './made-up-sightings'
@@ -621,6 +621,151 @@ test.describe('a file that does not arrive is told by its kind', () => {
 // none of them is put by to be sent. Once a control was used the page says what it meets as it
 // meets it: a file that failed before is not met again, and what the card's page holds is said
 // again by its parts when they are drawn.
+// A card that is open over Birdle is a guessed bird's or the day's, and no card's own number is
+// sent there. Nothing else may say something of the card either. The plates' files are asked for
+// by the page of a bird that has a plate and a file of the part by the page of a bird that has
+// the part, so that such a file did not arrive says that the card has one; and under a plate
+// stand a link to its scan and "Plate credits", which a card without a plate does not have.
+test.describe('a card that is open over Birdle says nothing of its bird', () => {
+  /** A bird that can be guessed and whose page has a plate with a licence's line, a picture of fan art, rulings and the part. */
+  const guessed = wrongGuessThat(bird => bird.id === AVOCET)
+  /** What the page of a card asks for after it has loaded, each kind of it. */
+  const CARDS_FILES = [
+    '**/assets/data/plates.json', '**/assets/data/plate-boxes.json', '**/assets/data/bird-side/*.json', '**/assets/data/bird-sightings/**',
+    '**/assets/data/community-art.json', '**/assets/data/species/*.json',
+  ]
+  const fileNames = (told: Counted) => sinceLoad(told).filter(name => name.startsWith('error-file-'))
+  const openCard = async (page: Page, name: string, from: 'row' | 'reveal') => {
+    if (from === 'row') await rows(page).getByRole('button', { name: `Open the card of ${name}`, exact: true }).click()
+    else await reveal(page).locator('.card').click()
+    await expect(cardPage(page).locator('h1')).toHaveText(name)
+    await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
+  }
+  const closeCard = async (page: Page) => {
+    await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+    await expect(cardPage(page)).toHaveCount(0)
+  }
+
+  test('a file of its page that does not arrive says nothing: not for a guessed bird\'s card, not for the day\'s, and not when '
+    + 'it fails once the list is on the screen; the same bird\'s card from the list then says each', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL, { views: VIEWS, more: ZONE })
+    const { page } = told
+    expect(cardOf(AVOCET), 'the guessed bird has a plate and the part').toMatchObject({ plate: true, part: true })
+    // Every file of a card's page is refused. The plates' credits are held the second time they
+    // are asked for, by the day's bird's card, and refused only once the list is on the screen.
+    const failed: string[] = []
+    let credits = 0
+    let letGo: () => void
+    const held = new Promise<void>(done => letGo = done)
+    for (const files of CARDS_FILES)
+      await told.context.route(files, async route => {
+        const file = new URL(route.request().url()).pathname.replace(/^.*\/assets\//, '')
+        if (file === 'data/plates.json' && ++credits === 2) await held
+        failed.push(file)
+        await route.abort('connectionrefused')
+      })
+    const answer = answerOf()
+    expect(cardOf(answer.id).plate, 'the day\'s bird has a plate').toBe(true)
+
+    await openDaily(page)
+    await guess(page, guessed)
+    await openCard(page, guessed, 'row')
+    // The control: the page asked for its files, and none came.
+    await expect.poll(() => failed, soon).toEqual(expect.arrayContaining(['data/plates.json', 'data/community-art.json', 'data/species/en.json']))
+    expect(failed.some(file => file.startsWith('data/bird-side/')), 'the bird\'s file of the part was asked for').toBe(true)
+    await closeCard(page)
+    await expect.poll(() => pressed(told), soon).toEqual(['birdle-card'])
+    await page.waitForTimeout(2500)
+    expect(met(told), 'after a guessed bird\'s card').toEqual([])
+
+    // The day's bird's card, once the game is over: its request for the plates' credits stays out.
+    await guess(page, answer['Common name'])
+    await expect(reveal(page).locator('.result')).toBeVisible()
+    await openCard(page, answer['Common name'], 'reveal')
+    await expect.poll(() => credits, soon).toBe(2)
+    await closeCard(page)
+    await page.waitForTimeout(2500)
+    expect(met(told), 'after the day\'s bird\'s card').toEqual([])
+
+    // The list, and then the request that was made over Birdle fails: it says nothing there either.
+    await page.locator('.daily a.back').click()
+    await expect(tiles(page).first()).toBeVisible()
+    await expect.poll(() => sinceLoad(told), soon).toContain('view-list')
+    const before = failed.length
+    letGo()
+    await expect.poll(() => failed.length, soon).toBeGreaterThan(before)
+    await page.waitForTimeout(2500)
+    expect(met(told), 'on the list, after a request that was made over Birdle has failed').toEqual([])
+    expect(told.cards(), 'no card by its number').toEqual([])
+
+    // The guessed bird's card from the list is a card like any other: its files are asked for again, and each kind that fails is told.
+    await searchBox(page).fill(guessed)
+    await expect(tiles(page)).toHaveCount(1)
+    await tiles(page).first().click()
+    await expect(cardPage(page).locator('h1')).toHaveText(guessed)
+    await expect.poll(() => sorted(fileNames(told)), soon)
+      .toEqual(sorted(['bird-part', 'sightings', 'plates', 'fan-art', 'species'].map(kind => member('error-file', kind))))
+    for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(/assets|json|https?:/)
+    await expectOnlyNames(told)
+    await leave(told)
+  })
+
+  test('a press on its page says what it said before a link had a second name: that a source, a species link or a form was pressed, '
+    + 'and not which, and nothing for "Plate credits"; from the list each says which', async ({ browser, baseURL, isMobile }) => {
+    const told = await counted(browser, baseURL, { views: VIEWS, more: ZONE })
+    const { page } = told
+    await staysHere(told.context)
+    /** The plate's scan and its licence, "Plate credits", the bird on another site, a ruling's source, the credit of fan art and the way to correct the part. */
+    const pressAll = async () => {
+      const credit = cardPage(page).locator('app-page-plate figcaption')
+      await expect(credit.locator('.source a')).toBeVisible()
+      await credit.locator('.source a').click()
+      await credit.locator('.licence a').first().click()
+      await credit.getByRole('button', { name: 'Plate credits', exact: true }).click()
+      await expect(page.locator('app-plate-credits-dialog')).toBeVisible()
+      await page.keyboard.press('Escape')
+      await expect(page.locator('app-plate-credits-dialog')).toHaveCount(0)
+      await cardPage(page).locator('app-species-links a').first().click()
+      if (isMobile) await cardPage(page).locator('details.related:not([open]) > summary').click()
+      await cardPage(page).locator('.rulings .ruling').first().locator('.marks > a[target="_blank"]').click()
+      await cardPage(page).locator('app-fan-art figcaption a[target="_blank"]').first().click()
+      await expect(page.locator('app-bird-side app-correct-page a')).toHaveCount(1)
+      await page.locator('app-bird-side app-correct-page a').click()
+    }
+    const fold = isMobile ? ['related-rulings-fold'] : []
+
+    await openDaily(page)
+    await guess(page, guessed)
+    await openCard(page, guessed, 'row')
+    await pressAll()
+    const overBirdle = ['birdle-card', 'link-source', 'link-species', ...fold, 'bird-page-form']
+    await expect.poll(() => pressed(told), soon).toEqual(overBirdle)
+    await page.waitForTimeout(2500)
+    expect(pressed(told), 'no "Plate credits" over Birdle').toEqual(overBirdle)
+    expect(which(told), 'no kind of source, no site and no form over Birdle').toEqual([])
+    expect(met(told)).toEqual([])
+    expect(told.cards()).toEqual([])
+
+    // The same bird's card from the list, and the same presses: each says which, and "Plate credits" its name.
+    await closeCard(page)
+    await page.locator('.daily a.back').click()
+    await searchBox(page).fill(guessed)
+    await expect(tiles(page)).toHaveCount(1)
+    await tiles(page).first().click()
+    await expect(cardPage(page).locator('h1')).toHaveText(guessed)
+    await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
+    await pressAll()
+    const kinds = [
+      ...['scan', 'licence'].map(kind => member('link-source', kind)), membersOf('link-species')[0],
+      ...['ruling', 'fan-art'].map(kind => member('link-source', kind)), member('bird-page-form', 'correct'),
+    ]
+    await expect.poll(() => which(told).filter(name => !name.startsWith('search-typed-')), soon).toEqual(kinds)
+    expect(pressed(told)).toContain('plate-credits')
+    await expectOnlyNames(told)
+    await leave(told)
+  })
+})
+
 test('a page that is loaded says no more than four names of what it met before anything is pressed, whatever fails on it, '
   + 'and puts no failed file by to say later', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL, { views: VIEWS })
