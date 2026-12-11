@@ -4573,7 +4573,9 @@ There is no compile-time locale build.
   with which `--from-record <code>` makes its file of species links from what is committed (see "Species mapping"),
   a line in `test/languages-today.json`,
   an import and a line in `src/app/store/i18n.spec.ts`,
-  and a row in "The languages today".
+  a row in "The languages today",
+  and its place in the row of `language-shown-<code>` of the count's table of families,
+  which says how many languages the list has and writes their codes out while they are twelve or fewer (see "The count without cookies").
   The flag is `src/assets/icons/i18n/<code>.webp`, which the picker draws (see "The language picker").
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
@@ -8481,6 +8483,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   one a visitor has chosen,
   or the browser's when the list is seen in a page view that held it back (below).
   The family's members are the codes of `i18n/languages.json`, which is the list the language picker shows.
+  A code is said as every member is, in small letters: a code with a region in capitals (`xx-YY`) is sent as `language-shown-xx-yy`.
   **A choice has no name of its own**:
   a row of the picker and the two buttons of a first visit's line about its language are not counted,
   and what is told of a choice is the language the site is then shown in.
@@ -8491,14 +8494,15 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   Until a visitor has said which language they want,
   the site goes by what their browser asks for (see "A first visit's language, and what is kept of a choice"):
   a language that has shipped with an edition or a reader behind it is shown by itself to a visitor whose browser asks for it.
-  Today English is the one language that has shipped, so a first visit starts in English whatever the browser asks for, and its language says nothing of the visitor.
-  **On the day another language ships that way, `language-shown-<code>` of a first visit says that the visitor's browser asks for that language before any other the site has whole.**
-  A browser says its languages by itself in every request (above), so the counter is handed nothing it was not handed before; what is new then is that a figure of the count says it.
-  **A page view that opens off the list is then told two languages.**
+  Which languages those are today is said in one place (see "The languages today").
+  Where the browser asks for none of them, a first visit starts in English, and its language says nothing of the visitor.
+  **Of a language that is shown by itself, `language-shown-<code>` of a first visit says that the visitor's browser asks for that language before any other the site has whole.**
+  A browser says its languages by itself in every request (above), so the counter is handed nothing it was not handed before; what such a language adds is that a figure of the count says it.
+  **A page view that opens off the list in such a browser is told two languages.**
   It holds the browser's language back and is English until the list is seen in it (see "A first visit's language, and what is kept of a choice").
   So such a page load is told `language-shown-en` at once, and `language-shown-<code>` after it, when the list is seen and the language's file has arrived, with no choice made.
   A visitor who opens a card's address and never sees the list is counted as English alone, whatever their browser asks for.
-  On the site as it is no language is held back, and nothing of this is sent.
+  Where the browser asks for no language that is shown by itself none is held back, and nothing of this is sent.
   Another language at the start is otherwise the visitor's own choice:
   of an earlier visit,
   kept in a cookie once the cookie question was answered,

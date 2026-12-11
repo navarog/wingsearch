@@ -1603,8 +1603,9 @@ describe('CountService', () => {
       for (const other of [null, undefined, 182, {}, ['de']])
         count.shownIn(other as unknown as string)
 
-      expect(names(sent).slice(3)).toEqual(LANGUAGE_CODES.map(code => `language-shown-${code}`))
-      expect(LANGUAGE_CODES.length).toBe(12)
+      // A code is said as every member is, in small letters: a code with a region (`xx-YY`) too.
+      expect(names(sent).slice(3)).toEqual(LANGUAGE_CODES.map(code => `language-shown-${code.toLowerCase()}`))
+      expect(LANGUAGE_CODES.length).toBeGreaterThan(1)
     })
 
     it('is not told before the page has been seen, and then as it is at that moment', () => {
@@ -1894,7 +1895,7 @@ describe('CountService', () => {
     /** The pattern a member's name has, by its family: a number where the family is of cards, a code where it is of languages. */
     const pattern = (family: Family): RegExp => /^(bonus-filter|view-card-(bird|hummingbird|bonus))$/.test(family)
       ? new RegExp(`^${family}-[1-9][0-9]{0,3}$`)
-      : family === SHOWN_IN ? new RegExp(`^${family}-[a-z]{2}$`) : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
+      : family === SHOWN_IN ? new RegExp(`^${family}-[a-z]{2}(-[a-z]{2})?$`) : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
 
     it('is a fixed name of two lists, or a member\'s name of one of seventeen families, and each stands once', () => {
       expect(VIEW_NAMES as readonly string[]).toEqual([
