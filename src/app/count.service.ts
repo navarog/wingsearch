@@ -319,13 +319,19 @@ export class CountService {
  * visit goes. `{name}` in it is the place of the puzzle's name, which is a name and no row of the
  * sheets. The sheets of the puzzle's own page say what is told of a game in a sentence of their
  * own (`countedAll` in daily-words.ts).
+ * `footer` is the one line the footer has wherever visits are counted, and `more` the words of the
+ * link after it, which leads to the part "What is counted" of README.md. No page draws `visits`,
+ * `views` and `puzzle` since the question became one line: that part of README.md says them, word
+ * for word, and test/count.test.mjs holds it to them.
  * A change to what is sent makes one of these untrue; change the two together.
  */
 export const COUNT_WORDS = {
-  heading: 'May Google Analytics count your visit too?',
+  heading: 'May Google Analytics count your visit?',
   visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
   views: 'It also counts the kind of page you open.',
   puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
+  footer: 'Visits are counted with GoatCounter, no cookies.',
+  more: 'What is counted',
 }
 
 /** The place of the puzzle's name in a sentence. */
