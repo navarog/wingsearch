@@ -3162,6 +3162,64 @@ The footer's sentence is there in a language with a machine's text and not in En
 One test lets the browser open the tab itself, in a browser profile of its own where the form's address is answered by the test: the tab is told nothing of the page it came from.
 Three tests hold that Analytics is told nothing of the note, one for each state of the cookie question.
 
+[language-sheet.spec.ts](language-sheet.spec.ts) is about the button "All texts in this language as a spreadsheet",
+which fetches the workbook of every text of the language the page is shown in and hands it to the browser to save.
+The build's last step makes a workbook for every language of the list but English (`translations/<code>.xlsx`), and nobody is sent one who has not pressed the button.
+The note on a card's texts and the footer's sentence are there only in a language that says of a text that it is not printed, which no language of the build does.
+So the tests answer the request for a language's file with the build's own file in which one bird's name is said to be a machine's, and show the build with a list of languages of their own.
+Which language that is, is read from the build: the first of the list that the build has a workbook for.
+The spec names no language.
+The picker's button stands among the filters, so a test opens them before it opens the picker.
+The button is held in its three places,
+at the start of the line of a card's note,
+on a line of its own under the footer's sentence and at the foot of the picker's panel:
+one button by its name,
+English and said to be English,
+no element of the page with the file's address,
+no request for a workbook before the press and one for each press,
+and the file the browser is handed to save,
+which has to be the build's workbook byte for byte under the name `wingsearch-<code>.xlsx`.
+On the note's line a press opens no box, and with the box open a press saves the file and closes the box, as a press anywhere else on the page does.
+In a bonus card's dialog the button is held inside the note's line,
+with the card above the line and the rulings under it:
+at the project's size,
+and in a window 850px wide,
+where the button's words take two lines and the dialog's column is full (the test says of a bonus card's name that a machine wrote it).
+With the keyboard,
+Tab goes from the note's mark through the buttons of its open box to the button,
+and from the picker's search field through the rows to it;
+Enter fetches the file and the focus stays.
+An English page has no such button and asks for no workbook.
+A language of the tests' list that the build has no workbook for,
+and a press without a connection,
+each show the line "The spreadsheet could not be fetched." under the button and save nothing;
+with the connection back the next press fetches the file.
+On a first visit,
+with the cookie question unanswered,
+the list,
+the open picker and a card's page ask for no workbook;
+each of the three buttons takes a press at its middle and just inside each end,
+at the two usual sizes and at 1000x800;
+each press fetches the file;
+and no cookie is written and nothing is kept in the page's store.
+One test lets the service worker register,
+with the build's own list and files,
+because a handler of the test would stand between the worker and the server:
+the worker fetches no workbook while it installs,
+a press is passed on to the server and answered with 200,
+the worker's stores hold no workbook after it,
+and without a connection the worker answers 504 and the line says that the file could not be fetched.
+Three tests hold what Analytics is told of a press, one for each state of the cookie question.
+The stand-in for Google's tag is the one of `analytics-stand-in.ts` with one thing more,
+which the tag of a property that counts file downloads does:
+it listens for clicks on links and reports one to an `.xlsx` file by the file's address.
+A press on each of the three buttons adds no request to an analytics host and no event.
+The last press of each visit is on a link to the same file that the test puts into the page:
+with a yes the stand-in reports it as `file_download`,
+which shows that it would have heard the buttons too,
+and without a yes nothing reaches an analytics host at all.
+The footer is brought into sight before the count begins, because a list that still has cards to take tells Analytics that it was scrolled, and that event is none of a press's.
+
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
 Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
 So every view has a text the language has,

@@ -18,8 +18,8 @@
     "i18n": "node scripts/i18n/import.mjs && node scripts/i18n/build.mjs",
     "http-server": "http-server -p 8080 -c-1 dist/wingsearch",
     "build-local": "ng build --configuration production --output-hashing=bundles && cp dist/wingsearch/index.html dist/wingsearch/404.html",
-    "build-pages": "ng build --configuration production --base-href /wingsearch/ --output-hashing=bundles && cp dist/wingsearch/index.html dist/wingsearch/404.html && node tools/card-pages/card-pages.mjs dist/wingsearch && node tools/card-pages/card-previews.mjs dist/wingsearch",
-    "build-preview": "ng build --configuration production,preview --output-hashing=bundles && cp .preview/wingsearch/index.html .preview/wingsearch/404.html && node tools/card-pages/card-pages.mjs .preview/wingsearch && node tools/card-pages/card-previews.mjs .preview/wingsearch",
+    "build-pages": "ng build --configuration production --base-href /wingsearch/ --output-hashing=bundles && cp dist/wingsearch/index.html dist/wingsearch/404.html && node tools/card-pages/card-pages.mjs dist/wingsearch && node tools/card-pages/card-previews.mjs dist/wingsearch && node scripts/i18n/sheets.mjs dist/wingsearch",
+    "build-preview": "ng build --configuration production,preview --output-hashing=bundles && cp .preview/wingsearch/index.html .preview/wingsearch/404.html && node tools/card-pages/card-pages.mjs .preview/wingsearch && node tools/card-pages/card-previews.mjs .preview/wingsearch && node scripts/i18n/sheets.mjs .preview/wingsearch",
     "preview": "npm run build-preview && http-server .preview -p 8080 -c-1",
     "serve-preview": "http-server .preview -p 8080 -c-1"
   },
