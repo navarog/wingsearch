@@ -9,7 +9,8 @@
       "version": "5.3.2",
       "from": "noto-sans-jp-*-wght-normal.woff2",
       "cut": true,
-      "range": "U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF"
+      "range": "U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF",
+      "typed": "U+3041-3096, U+30A1-30FA, U+30FC"
     }
   ],
   "names": {

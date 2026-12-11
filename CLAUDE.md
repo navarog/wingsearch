@@ -514,12 +514,18 @@ and every character of a language's own name in the text families or in the font
 the gate is tried on made-up languages in a folder of temporary files (a letter that the script's file lacks,
 a letter outside its family's range,
 a language whose script has no family,
+a letter that the record says is typed and the file lacks,
 a name with a character more),
 and has to name the character,
 the file its text is in and what to run;
+the Japanese family holds every kana,
+which a visitor types,
+whether a text of the site has it or not;
 `src/_fonts.scss` declares every family of `scripts/fonts/script-faces.json` as the record says and ties it to its languages;
 every list of families of a stylesheet that ends in a generic family names the script's property before it,
 which the check is held to on planted lists;
+a list of families of a stylesheet that ends in no generic family is one the test names,
+with why no text in another script is drawn by it;
 the picker's names and the line that offers a language are drawn from the font of the names and by no script's font;
 no group that the service worker fetches ahead holds a script's font;
 and the font files of the tree are under 5 MB together.
@@ -2293,6 +2299,9 @@ on the list and on a card's page;
 the open picker,
 and a line that offers Japanese on an English page,
 add the font of the languages' names and no script's font;
+the picker's button that names Japanese on a page that is still English,
+its language's file held back,
+is drawn by the font of the names and asks for no script's font;
 a page in Japanese asks for its script's file once,
 and a visitor who has read the site in Japanese has the font when they come back without a connection;
 in Japanese no character of a tile,
@@ -2300,6 +2309,9 @@ of a card's page with its folds open,
 or of the open filter panel with the cookie question under it is left to a font of the device,
 which the look is held to on a tile whose lists of families leave Japanese to the device,
 and no text reaches sideways out of its box;
+a word typed in kana that no Japanese text of the site has is drawn by the script's family alone,
+in the search field,
+where the page says the search back and in the rules question box;
 a Japanese name in a title face is drawn at weight 700 and a text in italics upright;
 and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
@@ -8163,15 +8175,34 @@ A language in such a script has a family of its own, taken from an npm package l
 Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.3.2, under the Open Font License.
 [src/assets/fonts/README.md](src/assets/fonts/README.md), "The fonts of other scripts", has the package, the commands and the fields of the record.
 
-- **The record is `scripts/fonts/script-faces.json`**, one entry a family: its name, the codes of its languages, its file, its package, whether it is cut, and its `unicode-range`.
+- **The record is `scripts/fonts/script-faces.json`**,
+  one entry a family:
+  its name,
+  the codes of its languages,
+  its file,
+  its package,
+  whether it is cut,
+  its `unicode-range`,
+  and for a family that is cut the letters that are typed.
   The two scripts that make the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
 - **A family of Japanese, Chinese or Korean is cut to its language's own texts.**
-  Such a family has tens of thousands of characters, and its package serves it in parts: Noto Sans JP in 124 files, of which the site's Japanese texts touch 42, 954,744 bytes.
+  Such a family has tens of thousands of characters, and its package serves it in parts: Noto Sans JP in 124 files, of which the characters of the site's file touch 45, 1,029,984 bytes.
   `scripts/fonts/script-subset.py` makes one file of them:
   every character above U+007F of the language's file,
   of its species links' file and of its name that lies in the family's range,
   each glyph taken from the part that has it.
-  On 10 December 2026 that was 408 characters in 95,524 bytes.
+  **Beside the texts' characters the file holds the letters a visitor types,
+  whole** (`typed` in the record):
+  for Japanese every hiragana,
+  every katakana and the mark of a long vowel,
+  whether a text of the site has them or not.
+  A text box of a page in Japanese is set in the family, by Material's list, and so is what the page says back of a search ("No card matches …", "Not used: …").
+  A Japanese word is typed in kana before it is turned into anything else.
+  With the texts' characters alone the file had 52 of the 86 hiragana and 76 of the 90 katakana,
+  and one typed word was drawn by two fonts:
+  the family's for the letters the texts have and the device's for the others.
+  **A typed kanji that no text of the site has is still the device's**, beside letters of the family: nobody can list the kanji a visitor will type.
+  On 11 December 2026 the file was 456 characters, 408 of the texts and 48 more that are typed, in 105,800 bytes.
   No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
   The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
   Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
@@ -8182,8 +8213,12 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   It needs the package, unpacked by hand, and makes no request; no test and no build runs it.
 - **The gate is in `test/fonts.test.mjs`**: every character of every language's texts has to have a glyph in a font the site serves for that language.
   A Japanese text with a character that the file lacks fails there, with the character, the file its text is in and the command to run.
+  So does a letter that the record says is typed.
   **The file is made again only then.**
-  A text that loses a character leaves it in the file until the file is next made, which the test says in a remark and does not fail on.
+  A text that loses a character leaves it in the file until the file is next made,
+  which the test says in a remark and does not fail on,
+  so "no more than the texts' characters and the typed letters" is held by `script-subset.py --check` alone,
+  where the package is.
   A language in a script that no family of the record is for fails on every letter, with where the recipe is.
 - **One file, two family names.**
   `Noto Sans JP` is the file at the weight its text asks for.
@@ -8215,6 +8250,20 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   which asks for a font of the device on purpose (`system-ui, sans-serif`, for the cross of a card's page and the sign of a page that waits),
   and the part about the bird,
   which is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
+  **A list that ends in no generic family is read as well**: after its last family a browser goes on to a font of the device all the same.
+  The test names each such list of a stylesheet with why no text in another script is drawn by it (`NO_GENERIC_LEFT`:
+  the icon font's class,
+  the three lists of a scientific name,
+  and the chip of a chosen bonus card,
+  whose label Material's list sets),
+  and fails on a new one.
+  It does not see such a list in a template or in code, or one that is written as the value of a variable or of a custom property.
+- **Angular writes the property's name in a component's stylesheet with a place for a namespace** (`--%NS%script-face`), and fills the place in when the page runs.
+  The namespace is empty unless the app provides `provideCssVarNamespacing()` of `@angular/platform-browser`, which it does not (read in the two packages, Angular 22).
+  **With it every component's list would name another property than the one `:lang()` sets in `src/_fonts.scss`**,
+  which is no component's stylesheet,
+  and a page in Japanese would be the device's font again in every component;
+  the drawing tests of `e2e/script-fonts.spec.ts` fail then.
 - **The property is read where a list is declared, not where a text stands.**
   A custom property is inherited, and so is a list of families, but the list is inherited as it was worked out where it was declared.
   So an element marked `lang="ja"` inside an English page is not set in the script's family unless a rule of its own names the property.
@@ -8236,7 +8285,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   Its licence text names every family a glyph came from with its copyright notice, as the font's own name table does.
 - **Loading.**
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
-  A page in Japanese asks for two files more than before: the script's, 95,524 bytes, and the font of the names, for the name on the picker's button.
+  A page in Japanese asks for two files more than before: the script's, 105,800 bytes, and the font of the names, for the name on the picker's button.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,

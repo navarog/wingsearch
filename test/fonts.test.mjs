@@ -596,6 +596,11 @@ const shown = c => `${String.fromCodePoint(c)} (U+${c.toString(16).toUpperCase()
 const above = text => [...text].map(ch => ch.codePointAt(0)).filter(c => c > 0x7f);
 // A character that draws nothing needs no glyph: a mark of direction, a joiner.
 const DRAWS_NOTHING = /[\p{Cf}\p{Cc}]/u;
+// The letters a cut family holds whole, whether a text has them or not (the record's "typed"). A
+// text box of a page in the language is set in the family, and so is what the page says back of
+// what was typed; a word typed in Japanese is kana before it is anything else. Without them one
+// typed word is drawn by two fonts: the family's for the letters the texts have, the device's for the others.
+const typedOf = face => face.typed ? pairsOf(face.typed).flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i)) : [];
 
 // A language's texts as scripts/fonts/script-subset.py reads them: every character above U+007F of
 // every text of its language file and of its species links (the names of the fields are English and
@@ -637,6 +642,12 @@ function scriptProblems({ languages, record, faces, texts }) {
       if (DRAWS_NOTHING.test(String.fromCodePoint(c)) || hasGlyph(text, c) || hasGlyph(own, c)) continue;
       problems.push(`${language.code}: ${shown(c)}, in ${file}, has no glyph in a font the site serves for this language. ${why(c)}`);
     }
+    for (const c of face ? typedOf(face) : []) {
+      if (hasGlyph(own, c)) continue;
+      problems.push(`${language.code}: ${shown(c)}, a letter that is typed ("typed" in ${SCRIPT_RECORD}), ` + (inPairs(pairs, c)
+        ? `has no glyph in ${face.file}: make the file again (scripts/fonts/script-subset.py ${language.code} <the package's files>).`
+        : `lies outside the range of ${face.family} (${face.range}): a letter that is typed is one of the family's.`));
+    }
     for (const c of above(language.name + (language.offer || ''))) {
       if (DRAWS_NOTHING.test(String.fromCodePoint(c)) || hasGlyph(text, c) || hasGlyph(names, c)) continue;
       problems.push(`${language.code}: ${shown(c)}, in its name or in the sentence that offers it, has no glyph in the text families or in ${record.names.file}. `
@@ -647,7 +658,8 @@ function scriptProblems({ languages, record, faces, texts }) {
 }
 
 // What a made file holds that nothing asks of it any more: a character of a cut family that no
-// text of its languages has, and a character of the font of the names that no name has. A text
+// text of its languages has and that is no letter the record says is typed, and a character of the
+// font of the names that no name has. A text
 // that loses a character leaves one behind, a few hundred bytes, until the file is next made. It
 // is said and is no fault: the file is made again when a text has a character it lacks.
 function leftOver({ languages, record, texts }) {
@@ -660,6 +672,7 @@ function leftOver({ languages, record, texts }) {
   for (const face of record.faces.filter(f => f.cut)) {
     const pairs = pairsOf(face.range);
     const wanted = new Set(languages.filter(l => face.languages.includes(l.code)).flatMap(l => [...texts(l).keys()]).filter(c => inPairs(pairs, c)));
+    for (const c of typedOf(face)) wanted.add(c);
     for (const c of [...codePoints(path.join(FONTS_DIR, face.file))].sort((a, b) => a - b)) {
       if (!wanted.has(c)) left.push(`${face.file} holds ${shown(c)}, which no text of ${face.languages.join(', ')} has any more`);
     }
@@ -718,8 +731,19 @@ test('the gate names the letter that a made-up language\'s font lacks, and what 
     assert.deepEqual(say(String.fromCodePoint(...holds.slice(1))), []);
     const fewer = leftOver({ languages: [language], record: madeUp, texts: textsIn(data) }).filter(line => line.startsWith(japanese.file));
     assert.deepEqual(fewer, [`${japanese.file} holds ${shown(holds[0])}, which no text of xx has any more`]);
+    // The same character fewer in the texts, where the record says that it is typed: nothing is left over.
+    const typedToo = { ...record, faces: [{ ...japanese, languages: ['xx'], typed: `U+${holds[0].toString(16).toUpperCase()}` }] };
+    assert.deepEqual(leftOver({ languages: [language], record: typedToo, texts: textsIn(data) }).filter(line => line.startsWith(japanese.file)), []);
     say(all);
     assert.deepEqual(leftOver({ languages: [language], record: madeUp, texts: textsIn(data) }).filter(line => line.startsWith(japanese.file)), []);
+    // A letter that the record says is typed and the file lacks: the letter by name, and the script to run.
+    const typedMore = { ...record, faces: [{ ...japanese, languages: ['xx'], typed: 'U+9B31' }] };
+    const untyped = scriptProblems({ languages: [language], record: typedMore, faces, texts: textsIn(data) });
+    assert.equal(untyped.length, 1, untyped.join('\n'));
+    assert.match(untyped[0], /^xx: 鬱 \(U\+9B31\), a letter that is typed \("typed" in scripts\/fonts\/script-faces\.json\), has no glyph in noto-sans-jp-ja-wght\.woff2: make the file again \(scripts\/fonts\/script-subset\.py xx /);
+    // One that lies outside the family's range.
+    const typedOutside = { ...record, faces: [{ ...japanese, languages: ['xx'], typed: 'U+0E01' }] };
+    assert.match(scriptProblems({ languages: [language], record: typedOutside, faces, texts: textsIn(data) })[0], /^xx: ก \(U\+0E01\), a letter that is typed .* lies outside the range of Noto Sans JP/);
     // A language in a script that no family of the record is for: every letter of it, with where the recipe is.
     fs.writeFileSync(path.join(data, 'i18n/th.json'), JSON.stringify({ other: { Close: { Translated: 'ปิด' } } }));
     const thai = scriptProblems({ languages: [{ code: 'th', name: 'ไทย' }], record: { ...record, faces: [] }, faces, texts: textsIn(data) }).filter(p => p.startsWith('th:'));
@@ -730,6 +754,23 @@ test('the gate names the letter that a made-up language\'s font lacks, and what 
     for (const file of ['i18n/xx.json', 'i18n/th.json', 'species/xx.json']) fs.rmSync(path.join(data, file), { force: true });
     for (const folder of ['i18n', 'species', '']) fs.rmdirSync(path.join(data, folder));
   }
+});
+
+// What a visitor types is drawn by the family too. The Japanese family holds every hiragana and
+// every katakana and the mark of a long vowel, whether a text of the site has them or not:
+// e2e/script-fonts.spec.ts types such a word and asks the browser which fonts drew it. A kanji
+// that no text has is still the device's: nobody can list the kanji a visitor will type.
+test('the Japanese family holds every kana, which a visitor types, whether a text has it or not', () => {
+  const record = scriptRecord();
+  const japanese = record.faces.find(f => f.languages.includes('ja'));
+  const typed = typedOf(japanese);
+  const kana = [...Array.from({ length: 0x3096 - 0x3041 + 1 }, (_, i) => 0x3041 + i), ...Array.from({ length: 0x30FA - 0x30A1 + 1 }, (_, i) => 0x30A1 + i), 0x30FC];
+  assert.deepEqual(typed.map(shown), kana.map(shown), 'the record\'s "typed": the hiragana, the katakana and the mark of a long vowel');
+  const holds = codePoints(path.join(FONTS_DIR, japanese.file));
+  assert.deepEqual(typed.filter(c => !holds.has(c)).map(shown), [], `${japanese.file} lacks a letter that is typed: make the file again (scripts/fonts/script-subset.py ja <the package's files>)`);
+  // Some of them are in no Japanese text of the site: without the record's "typed" the cut would lack them.
+  const inTexts = new Set(textsIn(path.join(root, 'src/assets/data'))({ code: 'ja', name: '' }).keys());
+  assert.ok(typed.some(c => !inTexts.has(c)), 'a kana that no text of the site has');
 });
 
 test('the gate names a character of a language\'s name that the font of the names lacks, and the font is said to hold one for no name', () => {
@@ -854,6 +895,72 @@ function stackProblems(text, file) {
   });
   return problems;
 }
+
+// A list that ends in no generic family is not read by the check above. After its last family a
+// browser goes on to a font of the device all the same, so a text in another script that is set in
+// such a list is the device's. Each such list of a stylesheet is named here, with why no text in
+// another script is drawn by it; a new one fails until it has the script's property and a generic
+// family, or a line here. (Not seen: such a list in a template or in code, and one that is written
+// as the value of a variable or of a custom property and used elsewhere.)
+const NO_GENERIC_LEFT = [
+  // The icons: the font turns an icon's name into its picture, and no text is set in it.
+  ['src/_fonts.scss', 'Material Icons'],
+  // A scientific name, which is Latin in every language.
+  ['src/app/bird-card/bird-card.component.scss', 'Yellowtail, Arial, Helvetica'],
+  ['src/app/hummingbird-card/hummingbird-card.component.scss', 'Yellowtail, Arial, Helvetica'],
+  ['src/app/daily/daily-reveal.component.scss', 'Yellowtail, Arial, Helvetica'],
+  // The chip of a chosen bonus card. Its label is set by Material's own list, which names the
+  // property (src/styles.scss): e2e/script-fonts.spec.ts reads a Japanese name on such a chip.
+  ['src/app/search/search.component.scss', 'Pangolin'],
+];
+function noGenericLists(text, file) {
+  const found = [];
+  let inFace = false;
+  uncomment(text).split('\n').forEach((line, at) => {
+    // The family a rule of @font-face declares is a name, not a list.
+    if (/@font-face\s*\{/.test(line)) inFace = true;
+    if (inFace) {
+      if (line.includes('}')) inFace = false;
+      return;
+    }
+    const m = /(?:^|[\s;{])font(-family)?\s*:\s*([^;{}]+?)\s*(?:!important\s*)?(?:[;}]|$)/.exec(line);
+    if (!m) return;
+    const items = m[2].split(',').map(item => item.trim());
+    // In a `font` shorthand the first family follows the sizes: its last word, or what its quotes hold.
+    if (!m[1]) items[0] = (/(["'])[^"']*\1$/.exec(items[0]) || /[^\s'"]+$/.exec(items[0]) || [items[0]])[0];
+    const families = items.map(item => item.replace(/^['"]|['"]$/g, ''));
+    const last = families.at(-1).toLowerCase();
+    // A keyword, or a value that is written elsewhere (a Sass variable, a custom property): read where it is written.
+    if (GENERIC_FAMILIES.has(last) || /^(inherit|initial|unset|revert)$/.test(last) || families.some(f => /[$]|var\(/.test(f))) return;
+    found.push({ where: `${file}:${at + 1}`, file, list: families.join(', ') });
+  });
+  return found;
+}
+
+test('a list of families that ends in no generic family is one the test names, with why', () => {
+  const sheets = files.filter(f => /\.s?css$/.test(f) && !STACKS_LEFT.some(left => left.test(rel(f))));
+  const found = sheets.flatMap(f => noGenericLists(fs.readFileSync(f, 'utf8'), rel(f)));
+  assert.deepEqual(found.map(l => `${l.file}: ${l.list}`).sort(), NO_GENERIC_LEFT.map(([file, list]) => `${file}: ${list}`).sort(),
+    'a list of families that ends in no generic family: give it the script\'s property and a generic family, or name it in NO_GENERIC_LEFT with why no text in another script is drawn by it');
+  // The reading, on planted lists.
+  const told = line => noGenericLists(`.rule {\n    ${line}\n}`, 'made-up.scss').map(l => l.list);
+  assert.deepEqual(told('font-family: Pangolin;'), ['Pangolin']);
+  assert.deepEqual(told('font-family: Yellowtail, Arial, Helvetica !important;'), ['Yellowtail, Arial, Helvetica']);
+  assert.deepEqual(told('font: 400 14px/20px Jost;'), ['Jost']);
+  assert.deepEqual(told('font: italic 400 14px/20px "Open Sans", Jost'), ['Open Sans, Jost']);
+  for (const line of [
+    'font-family: inherit;',
+    'font: inherit;',
+    'font-family: $head;',
+    'font: 400 30px/24px $plain;',
+    'font: 400 1rem/1.2 var(--text);',
+    'font-family: Jost, var(--script-face, sans-serif), sans-serif;',
+    'font-family: system-ui, sans-serif;',
+    'font-size: 14px;',
+    '// font-family: Pangolin;',
+  ]) assert.deepEqual(told(line), [], line);
+  assert.deepEqual(noGenericLists('@font-face {\n    font-family: Jost;\n    src: url(x);\n}\n.a {\n    font-family: Jost;\n}', 'made-up.scss').map(l => l.where), ['made-up.scss:6']);
+});
 
 test('every list of families that ends in a generic family names the script\'s property before it', () => {
   const sheets = files.filter(f => /\.(s?css|html|ts)$/.test(f) && !/\.spec\.ts$/.test(f) && !STACKS_LEFT.some(left => left.test(rel(f))));

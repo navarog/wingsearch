@@ -1,8 +1,9 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { test, expect, tiles, openFilters, languageButton, languagePanel, SiteGuard } from './fixtures'
+import { test, expect, tiles, openFilters, languageButton, languageName, languagePanel, SiteGuard } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
+import { fromOwnServer } from './own-server'
 
 // The fonts of other scripts (src/_fonts.scss, the second part). Jost, Open Sans and Pangolin hold
 // Latin, Cyrillic and Greek letters; a language in another script has a family of its own, which
@@ -18,7 +19,8 @@ import { manyLanguages, withLanguages } from './made-up-languages'
 //
 // DRAWING. On a page in Japanese no Japanese character is left to a font of the device, a name in a
 // title face is drawn at weight 700 and a text in italics upright, and no text reaches sideways out
-// of its box.
+// of its box. A word that a visitor types in kana is drawn by the family alone, whether a text of
+// the site has its letters or not.
 //
 // No test rests on the fonts of the machine it runs on. A device that has the family itself draws
 // with its own copy and asks for no file (`local()` stands first in the rule), and each test asks
@@ -26,7 +28,7 @@ import { manyLanguages, withLanguages } from './made-up-languages'
 // painted (DevTools' "Rendered Fonts").
 
 const RECORD = JSON.parse(readFileSync(join('scripts', 'fonts', 'script-faces.json'), 'utf8')) as {
-  faces: { family: string, languages: string[], file: string, range: string }[]
+  faces: { family: string, languages: string[], file: string, range: string, typed?: string }[]
   names: { family: string, file: string }
 }
 const JAPANESE = RECORD.faces.find(face => face.languages.includes('ja'))
@@ -34,6 +36,14 @@ const SCRIPT_FILES = RECORD.faces.map(face => face.file)
 const NAMES = RECORD.names
 const RANGE = JAPANESE.range.split(',').map(range => range.trim().replace(/^U\+/i, '').split('-').map(end => parseInt(end, 16)))
 const inScript = (character: string) => RANGE.some(([low, high = low]) => character.codePointAt(0) >= low && character.codePointAt(0) <= high)
+// The letters a visitor types Japanese in, which the family's file holds whole (the record's
+// "typed"), and those of them that no Japanese text of the site has: the texts of the language's
+// file and of its species links, as the source has them.
+const TYPED = JAPANESE.typed.split(',').map(range => range.trim().replace(/^U\+/i, '').split('-').map(end => parseInt(end, 16)))
+  .flatMap(([low, high = low]) => Array.from({ length: high - low + 1 }, (_, at) => String.fromCodePoint(low + at)))
+const IN_TEXTS = new Set(['i18n', 'species'].flatMap(folder =>
+  [...JSON.stringify(JSON.parse(readFileSync(join('src', 'assets', 'data', folder, 'ja.json'), 'utf8')))]))
+const IN_NO_TEXT = TYPED.filter(letter => !IN_TEXTS.has(letter))
 
 // What an English visit asked for before the site had a font of another script, at both sizes:
 // measured on the build before it. The first is the list, the second what a card's page adds.
@@ -139,6 +149,18 @@ async function drawn(page: Page, scope: string): Promise<Piece[]> {
   await cdp.detach()
   await page.evaluate(() => document.querySelectorAll('[data-script-fonts]').forEach(el => el.removeAttribute('data-script-fonts')))
   return result
+}
+
+/** The fonts the browser says drew one element: for a text box, what is typed into it. */
+async function fontsOf(page: Page, selector: string): Promise<Piece['fonts']> {
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('DOM.enable')
+  await cdp.send('CSS.enable')
+  const { root } = await cdp.send('DOM.getDocument', { depth: 0 })
+  const { nodeId } = await cdp.send('DOM.querySelector', { nodeId: root.nodeId, selector })
+  const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId })
+  await cdp.detach()
+  return fonts.map(font => ({ family: font.familyName, own: font.isCustomFont, glyphs: font.glyphCount }))
 }
 
 const told = (piece: Piece) => `${piece.what} "${piece.text.trim().replace(/\s+/g, ' ').slice(0, 40)}" (${piece.first}): `
@@ -285,6 +307,40 @@ test.describe('loading', () => {
     expect(rows[0].fonts).toEqual([{ family: NAMES.family, own: true, glyphs: 3 }])
   })
 
+  test('a button that names Japanese on a page that is still English is drawn by the font of the names, and no script\'s font is asked for', async ({ page, guard }) => {
+    // The page is asked for in Japanese and the language's file is held back. Until it arrives the
+    // page is English, and the picker's button already says the language that was asked for, marked
+    // with it: the one time the button's own list of families draws a name of another script on a
+    // page of another language.
+    let letGo: () => void
+    const held = new Promise<void>(resolve => letGo = resolve)
+    await page.route('**/assets/data/i18n/ja.json', async route => {
+      await held
+      const response = await fromOwnServer(route)
+      if (response) await route.fulfill({ response })
+    })
+    await page.goto('./?lang=ja')
+    await expect(tiles(page)).toHaveCount(18)
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+    await openFilters(page)
+    const name = 'app-language-picker .language-button .name'
+    await expect(languageName(page)).toHaveText('日本語')
+    await expect(languageName(page)).toHaveAttribute('lang', 'ja')
+    await expect.poll(() => fontFiles(guard), 'the font of the names').toContain(NAMES.file)
+    await page.evaluate(() => document.fonts.ready)
+    await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+    expect(await fontsOf(page, name), 'the name on the button, on the English page').toEqual([{ family: NAMES.family, own: true, glyphs: 3 }])
+    expect(fontFiles(guard).filter(file => SCRIPT_FILES.includes(file)), 'a script\'s font, on a page that is English').toEqual([])
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+
+    // The file arrives and the page is Japanese: the name on the button is still the font of the names'.
+    letGo()
+    await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
+    await expect(languageName(page)).not.toHaveAttribute('lang')
+    await settled(page)
+    expect(await fontsOf(page, name), 'the name on the button, on the Japanese page').toEqual([{ family: NAMES.family, own: true, glyphs: 3 }])
+  })
+
   test('a line that offers Japanese on an English page asks for the font of the names and for no script\'s font', async ({ page, guard }) => {
     // A list of the test's own, in which Japanese has shipped as a machine translation and is offered
     // in a sentence of its own, to a browser that asks for Japanese.
@@ -347,6 +403,58 @@ test.describe('drawing', () => {
       expect(await pastItsBox(page, view.scope)).toEqual([])
     })
   }
+
+  // What a visitor types. A text box of a page in Japanese is set in a list of families that names
+  // the script's property (Material's), and so is what the page says back of a search. A Japanese
+  // word is typed in kana before it is anything else, and the family's file holds every kana,
+  // whether a text of the site has it or not. With a cut of the texts' characters alone, one typed
+  // word was drawn by two fonts: the family's for the letters the texts have, the device's for the
+  // others. A typed kanji that no text has is still the device's.
+  test('a word typed in kana is drawn by the script\'s family alone: in the search field, where the page says it back, and in the rules question box', async ({ page }) => {
+    expect(IN_NO_TEXT.length, 'kana that no Japanese text of the site has').toBeGreaterThan(8)
+    // Hiragana and katakana that no text has, as one word.
+    const word = [...IN_NO_TEXT.slice(0, 5), ...IN_NO_TEXT.slice(-3)].join('')
+    await page.goto('robots.txt')
+    const device = await theDevice(page)
+    /** What is wrong with the fonts of a text box that holds the word and nothing else. */
+    const ofTheBox = (fonts: Piece['fonts']) => {
+      const said = fonts.map(font => `${font.glyphs} by ${font.family}${font.own ? '' : ', of the device'}`).join('; ')
+      const problems: string[] = []
+      if (fonts.some(font => font.family !== JAPANESE.family)) problems.push(`"${word}" is not drawn by ${JAPANESE.family} alone: ${said}`)
+      if (fonts.reduce((sum, font) => sum + font.glyphs, 0) !== [...word].length) problems.push(`"${word}" has ${[...word].length} letters: ${said}`)
+      if (!device.texts && fonts.some(font => !font.own)) problems.push(`"${word}" is drawn by a font of the device: ${said}`)
+      return problems
+    }
+
+    await page.goto('./?lang=ja')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
+    await expect(tiles(page)).toHaveCount(18)
+    const search = 'mat-expansion-panel-header mat-form-field input'
+    await page.locator(search).fill(word)
+    await expect(page.locator(search)).toHaveValue(word)
+    await settled(page)
+    expect(ofTheBox(await fontsOf(page, search)), 'the search field').toEqual([])
+
+    // The page says a search back where it finds nothing: after a filter it has understood, the
+    // words that no card has. It says them in the list of families of the chips' row.
+    await page.locator(search).fill(`wetland ${word}`)
+    const back = page.locator('.understood-note, .suggestion-note').filter({ hasText: word })
+    await expect(back).toHaveCount(1)
+    await settled(page)
+    const said = (await drawn(page, '.understood-note, .suggestion-note')).filter(piece => piece.text.includes(word))
+    expect(said.length, 'the note that says the word back').toBe(1)
+    expect(leftToTheDevice(said)).toEqual([])
+    expect(said[0].fonts.filter(font => font.family === JAPANESE.family).reduce((sum, font) => sum + font.glyphs, 0), told(said[0])).toBe([...word].length)
+
+    // The rules question page: its box is set in the same list.
+    await page.goto('rulings?lang=ja')
+    const question = '.ruling-finder-panel input[enterkeyhint="search"]'
+    await expect(page.locator(question)).toBeVisible()
+    await page.locator(question).fill(word)
+    await expect(page.locator(question)).toHaveValue(word)
+    await settled(page)
+    expect(ofTheBox(await fontsOf(page, question)), 'the rules question box').toEqual([])
+  })
 
   test('the look at the fonts names a Japanese text that a font of the device drew', async ({ page }) => {
     await VIEWS[0].open(page)

@@ -191,7 +191,7 @@ The site sets Jost no heavier than regular, so a letter that is wrong only in th
 a language that is written in no Latin,
 Cyrillic or Greek letters has a family of its own,
 which only a page in that language asks for,
-and Japanese is the first (Noto Sans JP, cut to the characters of the site's Japanese texts).
+and Japanese is the first (Noto Sans JP, cut to the characters of the site's Japanese texts and the kana a visitor types).
 Loading comes first.
 An English visit must ask for exactly the font files it asked for before there was such a font,
 on the list and on a card's page:
@@ -210,6 +210,12 @@ which the test brings about with a list of languages of its own ([made-up-langua
 must ask for no script's font either:
 its button is drawn by the font of the names,
 and so are the characters of its sentence that the names have.
+The picker's own button names another language on a page of another language at one time only: while the file of the language that was asked for is on its way.
+One test holds the Japanese file back,
+so that the page is English and the button says 日本語,
+and requires the name to be drawn by the font of the names with no script's font asked for;
+then it lets the file go and requires the same of the name on the Japanese page.
+(The test of the open picker does not see the button's list of families: on an English page the button says "English".)
 A page in Japanese must ask for the script's file once, on the list and then on a card's page, which sets Japanese at two weights and in italics through four rules that name the one file.
 And a visitor who has read the site in Japanese must have the font when they come back without a connection:
 the test lets the service worker register,
@@ -226,6 +232,16 @@ but for the words set in Material's own list of families,
 whose Latin letters no file of the site serves.
 The filter panel's own labels are English in Japanese today, which is why the cookie question is looked at with it.
 The look is tried on a tile whose lists of families are changed to leave Japanese to the device, and has to name the card's name.
+One test types.
+The search field and the rules question box of a page in Japanese are set in the script's family, and so is the note in which the page says back the words of a search that no card has.
+The test types a word of hiragana and katakana that no Japanese text of the site has (it reads the language's files of the source for that),
+and requires the browser to have drawn all of it with the script's family,
+in the search field,
+in that note and in the rules question box:
+the family's file holds every kana,
+whether a text has it or not.
+With a file of the texts' characters alone the test fails and names the font of the device beside the family.
+It types no kanji: a kanji that no text of the site has is the device's.
 No text of the three views may end sideways past what cuts it off.
 That is a coarse look: the fit of a text to its line of a card is held by the cards' own specs.
 One test draws a line of Japanese on a canvas and counts its ink:

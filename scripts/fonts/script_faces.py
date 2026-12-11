@@ -123,6 +123,23 @@ def characters_of(code):
     return {ord(character) for character in found if ord(character) > 0x7F}
 
 
+def typed_of(face):
+    """The characters a cut family holds whether a text has them or not: the letters a visitor types.
+
+    A text box of a page in the language is set in the family, and so is what the page says back
+    of what was typed. A word that is typed in Japanese is typed in kana first, so a cut without
+    a kana would draw one typed word with two fonts, its own and the device's.
+    """
+    if not face.get('typed'):
+        return set()
+    pairs = ranges(face['range'])
+    typed = {code_point for low, high in ranges(face['typed']) for code_point in range(low, high + 1)}
+    outside = sorted(code_point for code_point in typed if not within(code_point, pairs))
+    if outside:
+        fail(f'{RECORD.relative_to(ROOT)}: "typed" of {face["family"]} names U+{outside[0]:04X}, which lies outside the family\'s range')
+    return typed
+
+
 def names_and_offers():
     """Every language's own name and, where the list has one, the sentence that offers the language."""
     texts = []

@@ -9,11 +9,14 @@ every outline, every width and every variation it writes is the package's.
 
     a family that is cut   (Japanese, Chinese, Korean: tens of thousands of characters, which a
     ("cut": true)          package serves in some hundred files) holds the characters of its
-                           language's own texts and no others: every character above U+007F of
+                           language's own texts: every character above U+007F of
                            src/assets/data/i18n/<code>.json, of src/assets/data/species/<code>.json
                            and of the language's name in i18n/languages.json that lies in the
-                           family's range. Each glyph is taken from the file of the package that
-                           has it. A file of the package has the kerning of its own characters
+                           family's range. Beside them it holds the letters the record names as
+                           "typed", whole, whether a text has them or not: a text box of a page in
+                           the language is set in the family, and a Japanese word is typed in kana
+                           before it is anything else. It holds no other character. Each glyph is
+                           taken from the file of the package that has it. A file of the package has the kerning of its own characters
                            only, so the pairs between the characters of two files are in no file.
                            The cut keeps the kerning, and the half widths of punctuation marks
                            that stand side by side, which the file that gives the most characters
@@ -75,14 +78,18 @@ def narrow(font):
 
 
 def cut(face, paths):
-    """A family's file with the characters of its languages' texts, each glyph from the package's file that has it."""
+    """A family's file with the characters of its languages' texts and the letters that are typed, each glyph from the package's file that has it."""
     pairs = shared.ranges(face['range'])
     texts = set().union(*(shared.characters_of(code) for code in face['languages']))
-    wanted = {code_point for code_point in texts if shared.within(code_point, pairs)}
-    outside = sorted(texts - wanted)
+    of_texts = {code_point for code_point in texts if shared.within(code_point, pairs)}
+    outside = sorted(texts - of_texts)
     if outside:
         print(f'{len(outside)} characters of the texts lie outside the family\'s range and are left to the other fonts: '
               + ' '.join(f'U+{code_point:04X}' for code_point in outside))
+    typed = shared.typed_of(face)
+    wanted = of_texts | typed
+    if typed:
+        print(f'{len(of_texts)} characters of the texts, and {len(typed - of_texts)} more of the {len(typed)} that are typed ({face["typed"]})')
     font, files = shared.join(paths, wanted)
     before = {}
     for path, here in files.items():
@@ -97,8 +104,9 @@ def describe(face, version, count):
              f'package {face["package"]} {face["version"]}. ')
     weights = f'The weight axis is limited to {shared.WEIGHTS[0]} to {shared.WEIGHTS[1]}.'
     if face['cut']:
+        typed = f', and the letters that are typed ({face["typed"]})' if face.get('typed') else ''
         return (start + f'It holds {count} characters: those of the site\'s texts in {", ".join(face["languages"])} that lie in '
-                f'{face["range"]}. Their outlines, their widths and how both vary are the family\'s. {weights} The package serves '
+                f'{face["range"]}{typed}. Their outlines, their widths and how both vary are the family\'s. {weights} The package serves '
                 'the family in parts, each with the layout tables of its own characters only. Of those the cut has the kerning and '
                 'the half widths of punctuation (' + ', '.join(shared.KEPT) + ') of the part that gives the most characters, for those '
                 'characters, and no other: no forms for text set downwards.')

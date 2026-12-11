@@ -318,7 +318,7 @@ What each letter is made of, the licence's conditions and the two commands are i
 
 `script-subset.py` makes the font of a script that the site's text families do not hold, for the
 languages that `script-faces.json` names for it: today `noto-sans-jp-ja-wght.woff2`, Noto Sans JP
-with the characters of the site's Japanese texts and no others. `language-names.py` makes
+with the characters of the site's Japanese texts, every kana a visitor types, and no others. `language-names.py` makes
 `site-language-names.woff2`, the few characters of the languages' own names that are in such a
 script, for the language picker. `script_faces.py` is what the two share. Both read the files of
 an npm package from a folder you give them and fetch nothing, draw nothing (each compares every
