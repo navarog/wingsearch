@@ -1216,6 +1216,7 @@ the ones it has must say nothing in the block and German in the line,
 which stands inside a part that says English,
 and the addresses must be the ones of the English site.
 In every other language of the site, as the build has it, each text of the block must be the language's where its file has it and English, saying so, where it has not.
+That is a test a language, made from `i18n/languages.json` when the tests are listed, so that a language more is a test more and no test gets longer.
 The link that proposes a page must be the keyboard's stop before the first link of the fan art,
 and Tab must go on from it to that link,
 and Tab must go from the last control of the part to the line's link;

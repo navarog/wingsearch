@@ -359,14 +359,23 @@ test('in another language the words are English, and say so, until the language 
   await expect(line(page).getByRole('link')).toHaveAccessibleName(`Diese Seite berichtigen oder ergänzen (${OPENS})`)
 })
 
-test('in every other language of the site, as the build has it, the words are English and say so', async ({ page, context, baseURL }) => {
-  test.skip(!HUMMINGBIRD, none('hummingbird without the part'))
-  const languages: { code: string }[] = JSON.parse(readFileSync(join(__dirname, '..', 'i18n', 'languages.json'), 'utf8'))
-  const others = languages.map(language => language.code).filter(code => code !== 'en')
-  expect(others.length).toBeGreaterThan(5)
-  for (const code of others) {
+// Every other language of the site, as the build has it: a test a language, made from the site's list
+// of languages when this file is read, so that a language more is a test more and no test gets longer.
+// It was one test that loaded the page once for every language inside the one limit a test has, and in
+// the workflow it ran out of that limit in its last language.
+const OTHER_LANGUAGES: string[] = (JSON.parse(readFileSync(join(__dirname, '..', 'i18n', 'languages.json'), 'utf8')) as { code: string }[])
+  .map(language => language.code).filter(code => code !== 'en')
+
+test('the site has more than five languages beside English, each with a test of the block\'s words', () => {
+  expect(OTHER_LANGUAGES.length).toBeGreaterThan(5)
+})
+
+for (const code of OTHER_LANGUAGES) {
+  test(`in another language of the site, as the build has it, the words are English and say so (${code})`, async ({
+    page, context, baseURL,
+  }) => {
+    test.skip(!HUMMINGBIRD, none('hummingbird without the part'))
     const other: Record<string, { Translated: string | null }> = data(`i18n/${code}.json`).other
-    await context.clearCookies()
     await returning(context, baseURL, { language: code })
     await page.goto(`card/${HUMMINGBIRD.id}`)
     await expect(page.locator('html')).toHaveAttribute('lang', code)
@@ -381,8 +390,8 @@ test('in every other language of the site, as the build has it, the words are En
     await expect(block(page).getByRole('link'), code).toHaveAttribute('href', proposes(HUMMINGBIRD))
     const at = await places(page)
     expect(at.page[0], `${code}: the page is no wider than its window`).toBeLessThanOrEqual(at.page[1])
-  }
-})
+  })
+}
 
 // ---- the keyboard ----
 
