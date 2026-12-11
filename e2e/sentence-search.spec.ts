@@ -139,7 +139,9 @@ test('chips that need more room than the open filter panel leaves push the cards
   }).toBeGreaterThanOrEqual(0)
 })
 
-// The link to the rules question page shares the room under the panel with the row. For a visitor who
+// The first link under the form shares the room under the panel with the row. That is the link to
+// the rules question page while the site has that page (src/app/store/rules-page.ts), and the link
+// to the daily puzzle otherwise. For a visitor who
 // has answered the cookie question it is pulled up into the foot of that room, from 850px wide, while
 // the row shows nothing. While the row shows anything the link follows the form in the flow, 12px under
 // the row: pulled up behind a row that fills the room, it lay over the last chips (with the panel open
@@ -148,10 +150,10 @@ test('chips that need more room than the open filter panel leaves push the cards
 // unanswered, where the link follows the form whatever the row shows, and chips-and-links.spec.ts
 // holds the row beside both links of that place, the one to the daily puzzle too, at more widths.
 for (const size of [null, { width: 900, height: 700 }]) {
-  test.describe(`the row of chips and the rules link, for a visitor who has answered${size ? ', at 900px wide' : ''}`, () => {
+  test.describe(`the row of chips and the first link under it, for a visitor who has answered${size ? ', at 900px wide' : ''}`, () => {
     if (size) test.use({ viewport: size })
 
-    const link = (page: Page) => page.locator('app-ruling-finder-link a')
+    const link = (page: Page) => page.locator('.list-links > :first-child a')
     const round = (n: number) => Math.round(n * 10) / 10
 
     async function answered(page: Page) {
@@ -169,7 +171,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
       }
       expect(boxes.link.y, 'the link starts below the row').toBeGreaterThanOrEqual(boxes.row.y + boxes.row.height)
       expect(boxes.list.y, 'the list starts below the link').toBeGreaterThanOrEqual(boxes.link.y + boxes.link.height)
-      const pressed = await pressesMissed(page, 'app-understood .understood-chip, app-ruling-finder-link a')
+      const pressed = await pressesMissed(page, 'app-understood .understood-chip, .list-links > :first-child a')
       expect(pressed.tried, 'the middle and both ends of every chip and of the link').toBe(3 * (chips + 1))
       expect(pressed.missed, 'presses that would miss').toEqual([])
       return boxes

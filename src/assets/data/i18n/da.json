@@ -6205,6 +6205,12 @@
     "What is counted": {
       "Translated": "Hvad der t\u00e6lles"
     },
+    "All texts in this language as a spreadsheet": {
+      "Translated": null
+    },
+    "The spreadsheet could not be fetched.": {
+      "Translated": null
+    },
     "Draw this bird for Wingsearch?": {
       "Translated": null
     }

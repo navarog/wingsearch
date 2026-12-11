@@ -46,8 +46,10 @@
     @if (!all().length) {
       <p class="none" role="status" [appWords]="WORDS.none"></p>
     }
-    <!-- The page about helping with a language, which the mark beside the select used to open. -->
+    <!-- Every text of the language in use, as a file (nothing on an English page), and the page
+         about helping with a language, which the mark beside the select used to open. -->
     <p class="about">
+      <app-language-sheet class="in-panel"></app-language-sheet>
       <button type="button" appAnalyticsEvent="Show language support" (click)="about()">
         <mat-icon aria-hidden="true">help_outline</mat-icon><span [appWords]="WORDS.about"></span>
       </button>

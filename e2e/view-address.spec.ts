@@ -1,6 +1,7 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, birdTile, openFilters, languageName, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
 
@@ -955,6 +956,8 @@ test.describe('what Analytics is told', () => {
   // list keeps the view, and by the same code. So what holds for the view above holds for the
   // question, and these walk the same ways a tag learns of a page, on that page.
   test.describe('of a rules question', () => {
+    // Without the page no address holds a question: rules-page.spec.ts holds that an old link's is told to nobody.
+    test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts)')
     const LINKED = 'Can I look through the discard pile?'
     const HALF = 'Does a star nest'
     const TYPED = 'Does a star nest count for a bowl goal?'
