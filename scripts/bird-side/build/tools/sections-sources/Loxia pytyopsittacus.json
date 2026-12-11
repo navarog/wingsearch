@@ -1,0 +1,26 @@
+{
+ "bird": "Loxia pytyopsittacus",
+ "files": {
+  "sections/wikipedia/Parrot_crossbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Parrot_crossbill",
+   "fetched": "2026-12-07T15:12:30Z",
+   "bytes": 142003,
+   "sha256": "e8a4021025f3b20c753d5efe9f58a3c3baf199a119f602c8a8e3f4818eee5413",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q645055.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q645055.json",
+   "fetched": "2026-12-05T02:55:46Z",
+   "bytes": 162104,
+   "sha256": "0ad946c15b168026530e6f188a3fd06d3f8256cdec0da77107c674ac9659ba3a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q645055.html": {
+   "url": "https://www.wikidata.org/wiki/Q645055",
+   "fetched": "2026-12-07T15:12:40Z",
+   "bytes": 572046,
+   "sha256": "5d4c5359497d4403e03dd5b30653f61cc0dc79446c6c70b8ac9e5765d162aef7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

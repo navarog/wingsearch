@@ -1,0 +1,892 @@
+{
+ "bird": "Ardea cocoi",
+ "slug": "cocoi-heron",
+ "name": "Cocoi Heron",
+ "sources": {
+  "wikipedia": "Cocoi_heron",
+  "wikidata": "Q911449"
+ },
+ "why": [
+  "The lead is the bird’s size: the article calls it the largest heron of South America, and the 1888–89 book likens it to the heron of Europe. The page has no picture to open with, so a ruler sets the article’s span of lengths beside the one length the book gives.",
+  "The book and the article differ on how sociable the bird is (a lone nest among rushes against colonies in trees; fishing singly against large groups in Venezuela); both are shown, each as its source’s. The map is the book’s South America, with Panama and Trinidad and Tobago from the article; the book’s North America is left plain by a ruling of 7 Dec 2026."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "South America’s largest heron",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No heron of South America is bigger than the cocoi: a long-legged wading bird, mostly pale grey, with a crest of darker grey.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "95–130",
+         "unit": "cm",
+         "as": "95–130 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its length in an 1888–89 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The book gives 36 inches. Size varies by region, Wikipedia’s article says; the southern birds are probably the largest."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1888–89 book says the Cocoi closely resembles the “Common Heron of Europe” in size, form and colour; in flight, “language” and feeding habits it calls the two identical, though they live so far apart.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Wikipedia’s article finds it similar to the grey heron in looks: the cocoi is a little darker, and its neck and crest are longer.",
+      "on": [
+       "wp:Description/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "An adult’s weight",
+       "stat": {
+        "id": "weight",
+        "fig": "1.14–3.2",
+        "unit": "kg",
+        "as": "1.14 to 3.2 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wing",
+        "stat": {
+         "id": "wing",
+         "fig": "421–455",
+         "unit": "mm",
+         "as": "421–455 mm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Lower leg (tarsus)",
+        "stat": {
+         "id": "tarsus",
+         "fig": "179–192",
+         "unit": "mm",
+         "as": "179–192 mm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Bill (culmen, from its base)",
+        "stat": {
+         "id": "bill",
+         "fig": "128.5–148.7",
+         "unit": "mm",
+         "as": "128.5–148.7 mm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Lengths recorded for adult birds."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back and upper wings are grey. The white neck is bent like an S and streaked with black; forehead and crown are black, up to a pointed crest that hangs over the nape.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1888–89 book describes it as grey above and white beneath; the top of the head, the wings and the tail “plumbeous black”; the neck and the sides of the belly striped with black.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female are alike in size and colour. A young bird is duller: ash grey below with buff streaks, and without the adult’s long plumes and crest.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Similar_species/p1/s2",
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives by almost any water or wetland that lies away from thick forest, such as rivers, swamps, estuaries and the shores of lakes.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height above the sea",
+       "stat": {
+        "id": "elev",
+        "fig": "2,550",
+        "unit": "m",
+        "as": "up to 2550 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s8"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length of the fish it mostly eats",
+       "stat": {
+        "id": "fish",
+        "fig": "20",
+        "unit": "cm",
+        "as": "over 20 cm",
+        "on": [
+         "wp:Feeding/p1/s1"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p3/s1",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p3/s1",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A frog stands for “amphibians”, a rat for “rodents” and a snake for “reptiles”; all three words are Wikipedia’s. Fish, the main food, has no picture here."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a hunter of shallow water and eats mainly fish. Mammals and amphibians are taken too, and insects sometimes.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "People have watched it eat blue crabs too, and carrion (dead animals).",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–4",
+        "unit": "eggs",
+        "as": "1 to 4 eggs",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1888–89 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "three blue eggs",
+         "to": "three blue eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "On the eggs: a Buenos Aires colony (estimate)",
+        "stat": {
+         "id": "incub1",
+         "fig": "24–26",
+         "unit": "days",
+         "as": "24–26 days",
+         "on": [
+          "wp:Breeding/p3/s3"
+         ]
+        }
+       },
+       {
+        "label": "On the eggs: a Chilean colony (estimate)",
+        "other": true,
+        "stat": {
+         "id": "incub2",
+         "fig": "27",
+         "unit": "days",
+         "as": "27 days",
+         "on": [
+          "wp:Breeding/p3/s4"
+         ]
+        }
+       }
+      ],
+      "note": "How long the eggs are sat on, as estimated at two colonies. In the Chilean one the time ranged from 26 to 29 days."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Cocoi herons nest in colonies, usually in trees. The nest is large and deep, built of sticks, branches and grass.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1888–89 book tells it differently: on the pampas a solitary nest amongst the rushes, and in the southern part of South America no breeding in heronries. In Paraguay, it reports from Azara, the bird breeds on trees.",
+      "on": [
+       "nest1",
+       "habits1",
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are pale blue; they have lighter speckles and some marks of whitish colour.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It catches prey with a stab: the head strikes into the water and the bill is thrust downwards.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "While it feeds, its neck and head are quick and its body keeps still.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1888–89 book says these herons are always seen fishing singly, yet they pair for life: male and female are never found far apart, and keep to the same stream or marsh all the year round.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Wikipedia’s article says feeding is usually by day and alone, especially in Argentina, and that in Venezuela the bird has also been seen feeding in large groups.",
+      "on": [
+       "wp:Feeding/p2/s4",
+       "wp:Feeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In Chile it is thought to feed largely at night, and to roost by day in trees that look over the water.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls with a deep croak. On its large wings it flies slowly, but in a sturdy and graceful way.",
+      "on": [
+       "wp:Description/p3/s5",
+       "wp:Description/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "South America",
+       "to": "South America"
+      }
+     },
+     {
+      "area": "PRY",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habits2",
+       "from": "in Paraguay, where it is very scarce",
+       "to": "in Paraguay, where it is very scarce"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "North",
+       "to": "North"
+      },
+      "why": "North America, the first of the two continents the book names; the page does not fill it on the old book’s word alone"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "the southern part of South America",
+       "to": "the southern part of South America"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "On the pampas",
+       "to": "On the pampas"
+      },
+      "why": "the pampas are no land of the map’s set: no area has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Of the book’s “North and South America”, South America is filled whole. North America is not filled for the book’s word; “About this map” lists it under “North”, with the other places the book names that are not drawn. Paraguay is listed though the book calls the bird very scarce there.",
+    "on": [
+     "range1",
+     "habits2",
+     "habits1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Trinidad and Tobago"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South America is filled whole from a book of 1888–89, the Andes and all of Argentina included, where the lines below say less; the Falkland Islands, where the bird is a vagrant, are not set apart from it. Sentences of Wikipedia’s add Panama, the only part of Central America that is filled, and Trinidad and Tobago, which the bird visits regularly without breeding. The book’s North America is not filled: there the article has another species, the great blue heron, which it calls the cocoi’s North American counterpart. The book’s pampas have no area on the map.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "nd1",
+     "nd3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives through much of South America. The Andes are left out, and so are some parts of Argentina.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It turns up on the Falkland Islands as a vagrant (a stray).",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its range starts in Central America and ends at the mainland shores of the Strait of Magellan. South of Argentina’s Chubut it is found only rarely.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "North and Central America have a close relative of about the same size, the great blue heron, a species of its own. Where the cocoi’s range ends in the north, in Colombia and Panama for example, the two sometimes overlap.",
+      "on": [
+       "wp:Taxonomy_and_evolution/p2/s1",
+       "wp:Similar_species/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The IUCN’s reasons, as the article gives them: a very wide range, a large population, and a trend that looks stable.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In some areas farm chemicals, changes to the land and people disturbing nests and eggs affect the birds. None of this is a severe threat, or puts the species in danger of dying out.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The crested caracara may be a natural threat. At one Buenos Aires colony, young caracaras hatched before the herons in a nest close by, and were reared mostly on heron chicks.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s2",
+       "wp:Threats/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the south-east of Peru, cocoi herons may fall prey to green anacondas.",
+      "on": [
+       "wp:Threats/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1888–89 book says the streams of the pampas are so muddy that a human eye cannot see a fish two inches under the surface. Yet these herons fish there by night and by day.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It may sometimes make use of dead whitemouth croakers, fish that people fishing for sport have thrown away.",
+      "on": [
+       "wp:Feeding/p3/s4",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Nobody knows where the species name “cocoi” comes from. It may be related to “cuca”, a common name of the bird in Chile, which stands for its call note.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In South America it is better known as garza mora (“black heron”).",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus first described the bird in 1766, in the 12th edition of his Systema Naturae.",
+      "on": [
+       "wp:Taxonomy_and_evolution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1888–89 book heads its account with the names Ardea cocoi and Cocoi Heron.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1888–89 book guesses why the bird keeps apart in the south: it is very thinly spread in the temperate countries, and in hotter regions, where there are more, it thinks it highly probable that the bird is less unsocial.",
+   "on": [
+    "habits1"
+   ],
+   "why": "a guess of the old writer; Nesting gives what the book saw, and Behaviour sets the article’s large groups of Venezuela beside the book"
+  },
+  {
+   "say": "The writer of the 1888–89 book was convinced that the bird sees as well by day as other birds of the day.",
+   "on": [
+    "size2"
+   ],
+   "why": "a conviction of the old writer; the fun fact keeps what he saw of the muddy streams"
+  },
+  {
+   "say": "The 1888–89 book gives “wing 18·0, tail 7·0” after its length in inches.",
+   "on": [
+    "size1"
+   ],
+   "why": "the two measures have no unit of their own; nothing is converted, and the article’s wing length stands on the ruler"
+  },
+  {
+   "say": "An adult’s tail measures 161–173 mm.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the ruler keeps to wing, leg and bill; the page ran long"
+  },
+  {
+   "say": "Some breeding birds seen in Argentina had bright yellow bills, red-tinged at the base, and legs of a dusky pink; the eye is yellow as a rule, and the legs have been called dark green, black or brownish-grey.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long; the look has two lines and the book’s description"
+  },
+  {
+   "say": "A chick in down already has the dark head against a pale neck.",
+   "on": [
+    "wp:Description/p4/s5"
+   ],
+   "why": "the page ran long; the line on the young bird keeps to what a child can see from afar"
+  },
+  {
+   "say": "Beaches, grassland and gallery forest have been named as fit places to feed as well.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the one line on water"
+  },
+  {
+   "say": "On the Parana river one study found that it liked water with plants best, open water next and beaches least.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ],
+   "why": "one study at one river; cut when the page stood at 59 statements"
+  },
+  {
+   "say": "Pastures seem out of favour, probably because they hold many insects, a prey it likes less than fish or mammals.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "a guess at a reason; the page ran long"
+  },
+  {
+   "say": "The Chaco’s wetter parts are among the places it lives in.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a name a child of ten does not know, and nothing in hand explains it"
+  },
+  {
+   "say": "Vagrants have reached Tristan da Cunha, Ascension Island, Saint Helena and the Falkland Islands.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "weighed as a fun fact: without the names it says little, and with them the line under the map would have three more lands to explain. The Falkland Islands have a small line under Range"
+  },
+  {
+   "say": "It mostly stays where it is, but may move nearer the equator in winter for warmer weather.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "Range has three lines under a long line of the map"
+  },
+  {
+   "say": "Fish it has eaten include wolf fish, whitemouth croaker and streaked prochilod.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "names of fish that a child of ten does not know; the croaker comes up among the fun facts"
+  },
+  {
+   "say": "In Colombia chicks were seen to get mostly fish, and less often amphibians and crustaceans.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "says of the chicks what the food line says of the adults"
+  },
+  {
+   "say": "Land rodents, reptiles and sea creatures were found in what birds of freshwater colonies had eaten, so it seems able to seek food far from where it breeds.",
+   "on": [
+    "wp:Feeding/p3/s1"
+   ],
+   "why": "two of its words stand under food pictures; the page ran long"
+  },
+  {
+   "say": "It may also tip its head down over the water until only the bill is under.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "Behaviour has four tiles; the stab is the main way"
+  },
+  {
+   "say": "Where it feeds by day, the feeding seems to peak at noon and to drop at dusk.",
+   "on": [
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Most young are gone from the nest by six or seven weeks; some may stay as long as twelve or thirteen.",
+   "on": [
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "Nesting has four tiles; cut for length"
+  },
+  {
+   "say": "Nesting starts in July in Suriname, between August and November in Argentina and Brazil, and in October in Uruguay.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "a list of months and lands"
+  },
+  {
+   "say": "Nests near Buenos Aires were made of branches and dry thistles, roughly round, 65 cm across and very deep; in Chile nests were seen on weeping willows that stood in water among rushes.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "two places’ nests; the nest line says what holds in general"
+  },
+  {
+   "say": "Eggs measured 62 to 69 mm by 45 to 48 mm, and those of one clutch in Argentina weighed 70 to 80 g.",
+   "on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "the page ran long; the egg line gives the colour"
+  },
+  {
+   "say": "The longest life given is 24.4 years; a generation is put at 10.5 years.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "“generation length” needs explaining, and Conservation has four tiles"
+  },
+  {
+   "say": "With the grey heron and the great blue heron it makes up a superspecies; the three have similar skeletons.",
+   "on": [
+    "wp:Taxonomy_and_evolution/p2/s1"
+   ],
+   "why": "“superspecies” needs explaining; the third line of Range names the great blue heron as a species of its own"
+  },
+  {
+   "say": "The article gives a figure for how large the bird’s range is.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the sentence writes the unit as km where an area is meant; a page cannot mend it, so the figure is not shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia’s article as it stood on 18 November 2026, which gives the length of a wing and not the spread of both; Wikidata’s item Q911449; the 1888–89 book, pages 93 and 94."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 95–130 cm, the 1888–89 book 36·0 inches, which is 91.4 cm and lies just under the article’s span. Both stand on one ruler in the lead, the article’s first; the article itself says that sizes differ by region.",
+  "The book’s “wing 18·0, tail 7·0” follow a length in inches and carry no unit of their own: they are not shown as numbers and nothing is converted. The article’s wing length in millimetres is on the ruler.",
+  "Nesting: the book has a solitary nest among rushes on the pampas and no heronries in the south; the article has colonies, usually in trees. Both are shown, each as its source’s. The book itself reports breeding on trees from Paraguay and guesses that the bird is more sociable in hotter regions.",
+  "The clutch: the article gives 1 to 4 eggs, the book three; both are shown. Wikidata’s “litter size” of 2.8 has a fraction (a mean by its look) and is not shown.",
+  "Days on the eggs: the article has two estimates, 24–26 days at a Buenos Aires colony and 27 days (26 to 29) at one in Chile; both are on a ruler. Wikidata’s 27 days names a link-only work as its source and is not shown.",
+  "Day or night: the book has the herons fishing by night and by day; the article says feeding is usually by day, and in Chile largely by night. All three stand on the page, each as its source’s.",
+  "Alone or together: the book has them always fishing singly; the article agrees for the most part (usually solitary) and adds large groups in Venezuela. Shown side by side under Behaviour.",
+  "The “Common Heron of Europe” is the book’s name. No ground in hand says which species it means, so the page keeps the name in quotation marks and does not say it is the grey heron, although the article’s own comparison with the grey heron stands right under it.",
+  "“Azara” is named as the book names him; no ground in hand says who he was. “Plumbeous black” is quoted and not explained.",
+  "The map, North America: the book’s line of where the bird is found names North and South America. South America is filled for the book (the book names the continent). North America is not filled, by ruling C of 7 Dec 2026: the article counts the heron of North and Central America as another species, the great blue heron, calls it the cocoi’s counterpart there, and names no land north of Panama for this bird. Ruling 2 points the same way for Canada and the United States, far from every land the article names. The book’s word stays in the line under the legend, in the line under the map and in “About this map” (as “North”, the one word of the book’s line that is not drawn).",
+  "The map, Paraguay: the book calls the bird very scarce there. Filled as “Lives” by the ruled row on a land a book calls rare (rare is not a straggler). The book says of Paraguay that the bird breeds on trees; the fill is “Lives” and not “Breeds”, so that one land does not look like the only breeding ground on a map of a bird that the article has breeding in many lands. Paraguay lies inside the filled continent, so the fill changes the legend and not the picture.",
+  "The map, the continent: the area “South America” of the map’s set holds the Andes and all of Argentina, where the article says the bird is missing in parts and rare south of Chubut; the line under the map says so. It also holds the Galápagos Islands (Ecuador is in the set’s continent whole), which no source names for the bird and no sentence can take out. That is not said on the page: the reader of the line under the map is not shown what the set’s continent holds and could not hold such a line against anything.",
+  "The map, the Falkland Islands: they belong to the set’s South America, and the article calls the bird a vagrant there. A first form left them plain (“not here”); a second reader doubted that a vagrant is a bird that is missing, so the islands stay filled with the continent, as the ruled row on Europe and the Faroe Islands does. The line under the map can only say that they are not set apart from South America: its reader is not shown what the set’s continent holds, and doubted a line that said they are filled with it.",
+  "The map, Panama and Central America: the article has the range begin in Central America and lists Panama alone of its lands. By the rule of 6 Dec 2026 (where a sentence names parts, fill the parts) Panama is filled and Central America is not filled whole; the line under the map says so.",
+  "The map, Trinidad and Tobago: the article calls the bird a regular visitor there that does not breed. Filled as “Lives” (clause “named”): a regular visitor is no vagrant, and the map has no kind for a visitor without a season. The row of the rulings on a visitor of a season was not taken as the same kind of words; the line under the map says what the visit is.",
+  "The map, places left out: Tristan da Cunha, Ascension Island and Saint Helena (vagrant) are not named on the page and not filled. The book’s pampas and its southern part of South America have no area; both lie inside the filled continent.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same and names no year.",
+  "The card prints a wingspan of 180 cm. No source in hand gives one, so the sources carry a note that it was looked for.",
+  "The row names “Lower leg (tarsus)” and “Bill (culmen, from its base)” put a plain word before the article’s term; the plain words are this page’s.",
+  "The article’s extent of the range is written with km where an area is meant; it is not shown. Wikidata’s range map image has no source and is a file of someone else’s; not used.",
+  "Length: 58 statements and about 1,250 words on the face, above the guides’ usual count. Three rulers and the map’s fixed lines take a share; the two lines of the map are long because they have much to say (two continents in the book, two places from the article, an island group that is not set apart)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

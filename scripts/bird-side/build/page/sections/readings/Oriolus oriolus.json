@@ -1,0 +1,1053 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is a striking bird, black and yellow, yet even he is remarkably hard to see. Orioles are shy, and the leaves of the treetops, dappled yellow and green, hide him.",
+   "key_sha256": "66fc7195ea01b7aa55d5789df63cb65582d0db13b7766ed598912f465ffda2e6",
+   "note": "The grounds say \"Orioles are shy […]\" and call the male \"striking in the […]\". \"Treetops\" is a plain word for canopy.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is fluting, and nobody who has heard it once will mistake it. One phrase often differs subtly from the next.",
+   "key_sha256": "f367a9062ac07ae0b287735a51592b36795d4f133e60df0dfba1bc8e40553246",
+   "note": "The grounds say \"the song is […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 24 cm",
+   "key_sha256": "4814fcaedf028306bcf324d0e673392a674217e4b00d0dedbd31e58aec0f9d96",
+   "note": "The grounds say \"measuring approximately 24 […]\". \"About\" keeps the hedge, and the figure is the length.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 44–45 cm",
+   "key_sha256": "b7697db3e95d3d37dde6b6063fa84fd60a1c2bbfc034bdacd23077ed4b01898f",
+   "note": "The grounds say \"with a wingspan […]\". The number, unit and span match, and the figure is the wingspan.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female looks drabber than the male: she is a green bird.",
+   "key_sha256": "825a164c1840559f9caab80d39cfb88ba9f11201c7967a6f9cd79e3972e67eed",
+   "note": "The grounds say \"the female is […]\", in contrast with the striking male.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown male: most of his feathers golden-yellow, the wing feathers black with yellowish-white tips and edges, the bill dull red, the iris bright red, the legs lead-grey.",
+   "key_sha256": "fd68a340bd5150a58a377c8cd0a21687e932b14b2501aec200d47ddc7a23952e",
+   "note": "Saunders, 1899, says of the adult male: \"most of the plumage golden-yellow; ... quills and wing-coverts black, tipped and margined with yellowish-white; ... bill dull red; iris bright red; legs lead-grey\". The source kind and year match.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of places. Large gardens, orchards, copses, plantations, forest beside rivers and open forest of broad-leaved trees: these it prefers in Western Europe.",
+   "key_sha256": "f42ad63c003c839c339ad63ea40ae16c1a226e5b1e64faff5ff477056d4ca346",
+   "note": "The grounds say \"inhabits a range […]\" and \"In Western Europe […]\". The line lists the same places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally keeps away from places without trees, though it may look for food there.",
+   "key_sha256": "6adfb56612fb0ee88232cb7b0452b7006de84aec23ed7b6b2fe5690c2fbc89ae",
+   "note": "The grounds say \"They generally avoid […].\" Both hedges, \"generally\" and \"may\", are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it winters, it is found in woodland from semi-arid to humid, in tall forest, in forest beside rivers, and in savanna, also where savanna and woodland mix.",
+   "key_sha256": "f825da44fad4d850ac37a2f9b572cf0008dffeb4f94877f50e0ccac98f6a8327",
+   "note": "The grounds say \"In their wintering […]\". All are rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that the oriole is fond of shade but is not a shy bird, and that it often breeds in the gardens of large towns.",
+   "key_sha256": "8051a914ce0910c65c38ee1514462afa4f6d7ee7c9a66bc553dac6c481a6e857",
+   "note": "Saunders, 1899, says \"Although fond of shade, the Oriole is not a shy bird, and often breeds in the gardens of large towns.\" The line keeps \"often\", and the source kind and year match.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects and fruit are its food. The bill serves to pull insects out of crevices.",
+   "key_sha256": "8ecb96c170ca597d247bc14f2dede452d0c44a9691e3f368951e816483375046",
+   "note": "Matches 'They feed on […]'; 'pull' is a plain word for 'pick'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young are fed mainly on caterpillars, and that fruits are eaten too, cherries above all.",
+   "key_sha256": "c3b1a7bddd1dbddc2429212e9f2ee18c892289d01435f4db0d0b044fb9cd752b",
+   "note": "Matches 'the young birds being principally fed on caterpillars; but fruits, especially cherries, are also eaten'. 'Mainly' keeps 'principally', and the 1899 book is named rightly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its autumn journey it passes through the Eastern Mediterranean and feeds on fruit there. For that reason it is often counted a pest in that region.",
+   "key_sha256": "43dfb5ae46268021528eec508140e40c42825bb6c7f931c08486f87f857a5793",
+   "note": "Matches 'During the autumn […]', with the 'often' kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "89d7ae36077aa2539def2663fdcd6d8f50350b96b98b61479a217f2f6fffa24e",
+   "note": "Matches 'The clutch is […]', with the 'usually' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 16–17 days",
+   "key_sha256": "b701428f46d0bb10a5a5aed82fc8051c24731c39b6a1f6f2de7bfed32a1d35c9",
+   "note": "Matches 'The eggs hatch […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to fledging: 16–17 days",
+   "key_sha256": "70ee6603087dd990d833ab3ea110285c00625042005210606e8c25077cb8ff2a",
+   "note": "Matches 'The young fledge […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s15"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a deep cup hung under a level fork of thin branches, high in a tree and out towards the edge of its crown. Fibres of plants as long as 40 cm hold it fast.",
+   "key_sha256": "2a968c8cfba1335f43e2d79f6b436a4346670a5088d3b3528332ed138a6bacad",
+   "note": "Matches 'deep cup-shaped […]' and 'plant fibres up […]'. 'As long as' keeps the 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the tree is often an oak or a fir in a shady grove or thick wood, and the nest is woven with care from strips of bark, wool and thin grass stems.",
+   "key_sha256": "29d588b4d125a03982ddb74705a833937623e60853b1d8698fc950fc1e246d74",
+   "note": "Matches 'frequently an oak or fir—in a shady grove or thick wood' and 'strips of pliable bark, wool, slender grass stems &c., carefully woven together'. Dropping '&c.' only leaves things out, and the 1899 book is named rightly.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colours: cream, white or a very pale pink, with black marks that are sometimes crowded at the bigger end.",
+   "key_sha256": "569a3468a448989fcad8ed6634e6e4832fe4d2d1424c85e1dc84ff8fc7a9e346",
+   "note": "Matches 'white, cream or […]', with the 'sometimes' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, and the male sometimes brings some of the material. She also does most of the sitting; he takes short turns, so that she can feed.",
+   "key_sha256": "d270280ba986f95b91efeaefa3ffbef3ac7c48c92a06e679c8f01951545780c9",
+   "note": "Matches 'built by the […]' and 'mainly incubated by […]'. 'Most of the sitting' keeps 'mainly'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally migrates at night. On the spring journey it may also travel by day.",
+   "key_sha256": "486f63402c5699335457a28a681a356efc0cbdcd750f64288c1e7899ca64dc5c",
+   "note": "Matches \"generally migrate during […]\", and keeps both hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The females usually come to the breeding area several days after the males.",
+   "key_sha256": "1530a74bb0037645e09d8bd43d8b882c88f29c11bcd15486a9ebddb882599b2c",
+   "note": "This restates \"Males usually arrive […]\" from the females' side and keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The parents put up a vigorous defence of their nest; that is why predators only rarely take a clutch.",
+   "key_sha256": "f67d9cf306a617800dc769b0c43f2928d32837d85900346857fc1026337a6f5b",
+   "note": "Matches \"only rarely lost […]\", including the reason the source gives.",
+   "rests_on": [
+    "wp:Breeding/p1/s16"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is harsh. An 1899 book writes the alarm note as a harsh “khrr”, and says the French name “Loriot” tells of the flute-like call of the male.",
+   "key_sha256": "de7bf0a62458a580458fef08e96ab9c531dff7bfdbaecaed379a23e2c27ddfaa",
+   "note": "Wikipedia says \"Its call is […]'\". Saunders 1899 says \"the alarm-note being a harsh khrr\" and that \"'Loriot' indicates the flute-like call of the male\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, as a continent, for the book’s “the rest of Europe”: also Sweden, where the book calls the bird a mere wanderer to the south. Finland and Russia in Europe are filled whole, though the book names South Finland and has the bird in Russia to a little north of St. Petersburg. England is filled for its southern and eastern counties, and Northern Africa for the book’s “North Africa”, where the book has the bird both nesting and wintering. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "02c085928048b5e2eaf051c5a5eaaebc1bcaf14fdaa82b58e5732664202a3db9",
+   "note": "The line describes the legend's fills correctly: Europe whole for \"the rest of Europe\", Finland and Russia (in Europe) for \"South Finland\" and \"rather further north than St. Petersburg\", England, and Northern Africa for \"breeds sparingly, but winters regularly\". It openly says the fills cover more than the book's words, notes Sweden as \"a mere wanderer to the south\", and the not-drawn list does exist.",
+   "rests_on": [
+    "name1",
+    "range3",
+    "nest1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates: Europe has it in summer only. The lands where it breeds stretch from Scandinavia and the west of Europe as far east as China. Winter is spent in Africa, in the centre and the south of the continent.",
+   "key_sha256": "6e33b914e884a5fee36a7f985082223e3901640e0a00b0b97bf76be38a7350de",
+   "note": "\"summer migrant in Europe\", \"from western Europe […]\" and \"winter in central […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Great Britain had it as a breeding bird in the past. East Anglia, in 2009, saw the last breeding that was confirmed.",
+   "key_sha256": "1eadcc38973070d418817878e39752545c1edbe8c994a50575f0bd13382b5219",
+   "note": "Matches \"formerly bred in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it a yearly spring migrant to Cornwall and the Scilly Islands, where as many as forty were seen in one April. Nests had been found, or birds seen that were very probably breeding, in six counties of England, Kent above all.",
+   "key_sha256": "5ad0d4927720af4ec64219dd4adfb240e8df07d35295a5e616646da7904e3f5b",
+   "note": "\"annual spring-migrant to Cornwall and the Scilly Islands\" and \"as many as forty ... in a single April\" are carried. The six counties are Norfolk, Essex, Hertfordshire, Northamptonshire, Surrey and \"especially in Kent\", and \"left little doubt\" fits \"very probably\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large, and its populations are large and seem to be stable.",
+   "key_sha256": "544357292120fffa3a278ef38f5c95c7fe029f1314597641b28d4a6907534366",
+   "note": "Matches \"extremely large range […]\"; \"seem to be\" keeps the hedge \"apparently\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The greatest age recorded for this bird is ten years and one month. It was a male, given his ring in 1986 in Lincolnshire; in 1996 he was seen alive in Cambridgeshire.",
+   "key_sha256": "15612ba9f352e276d58dbfcef4ee63f4305a7ea76b224a25f09dc5428a071a2a",
+   "note": "Matches \"10 years and […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid one a day, each early in the morning.",
+   "key_sha256": "20f525e1f02324765dcbba627d9ab0bc3994c53da5567da67e32e835c97d2374",
+   "note": "The grounds say \"laid at daily […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is one word said twice: Oriolus oriolus. Linnaeus named the bird Coracias oriolus in 1758; in 1766 he set up the genus Oriolus, where it stands now.",
+   "key_sha256": "861fe750dacad7f889bb59e1f18820619073a505649d54bde596009f26e4839d",
+   "note": "The grounds give Linnaeus 1758, Coracias oriolus, and \"now placed in […]\"; \"one word said twice\" is a plain way of saying tautonym.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around 1250 Albertus Magnus wrote the name as oriolus, in Latin, and stated that the word imitates the bird’s song. He was mistaken.",
+   "key_sha256": "bdc139bcb703572cea84a5c48c754bb2b56962923d7c19015da608a5edc8305d",
+   "note": "The grounds say \"used the Latin […]\"; the line keeps the hedge \"about\" as \"Around\".",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “oriole” was made from the Latin scientific name of the genus, and that goes back to the classical Latin “aureolus”, golden. People first used it in the 1700s.",
+   "key_sha256": "ed0b02b71cbb15eccb9f2c74392217e3d0eb4820d4a97ad756caf34d270424dd",
+   "note": "The grounds say \"first used in […]\" and \"derived from the […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In medieval England the bird was called the woodwele, a name that came from its song.",
+   "key_sha256": "5fbc9ef8e2481ba51503f23ec59315d311a8ee169fddb102747eb4bca1e5a9b8",
+   "note": "The grounds say \"In medieval England […].\"",
+   "rests_on": [
+    "wp:Etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Golden Oriole” and gives the scientific name as Oriolus galbula.",
+   "key_sha256": "c840c53c82a042f2134e43e6cd6eaa8a87c111c9593f0969d31d38f92011dc4e",
+   "note": "The grounds show the heading \"THE GOLDEN ORIOLE. Oriolus gálbula\" in Saunders, An Illustrated Manual of British Birds, 1899, p. 145.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Indian golden oriole used to be counted as the same species. In 2005 two ornithologists treated the two as separate, and most ornithologists now do so.",
+   "key_sha256": "2672834bce39f13ab4b35ffa7ee24dd729347a921fd76271f378ed50064fd5de",
+   "note": "The grounds say the two were \"formerly considered conspecific\", were split in 2005 by Rasmussen and Anderton, and \"most ornithologists […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book already kept the Indian bird apart, as O. kundoo: in its grown male the black streak reaches back behind the eye.",
+   "key_sha256": "a98d86e5a3a87171261b5ca46a6d48e1c48235f6848fd5d38ab2c90d961ef739",
+   "note": "The 1899 book says \"in the Indian region it is represented by O. kundoo, in the adult male of which the black loral streak extends behind the eye\"; using a separate binomial is a fair ground for \"kept apart\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and cherries stand for “fruits”. The three words are an 1899 book’s.",
+   "key_sha256": "0ec35a4d67104ab5a912a45c36bfbb5bf27ad540eecafa97370ba3947769bb0a",
+   "note": "The book's sentence has \"insects\", \"caterpillars\" and \"fruits, especially cherries\", so the three words are its own; the beetle picture is a stand-in for insects and the cherries a stand-in for fruits.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “a mere wanderer to the south of Sweden, and is only known to have visited Heligoland once in the last fifty years”, and the map does not draw it: the book knows the bird in these two places only as a wanderer and from one visit, and a straggler’s place is not filled for a book; Sweden is filled on this map for other words, as the line under the legend says.",
+   "key_sha256": "743b9913224e8cf2a5d3e911b4b676bd34bd9de5559bd827eea261dffae9c689",
+   "note": "The quoted words match the book (\"a mere wanderer to the south of Sweden ... visited Heligoland once\"). But the grounds do not show the map, or that Sweden is filled for other words, so the line's claims about the map cannot be checked.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “except in the eastern half of the Mediterranean basin, where it is better known as a migrant”, and the map does not draw it: a direction and the basin of a sea, not the name of a land; the book has the bird there too, as a migrant.",
+   "key_sha256": "bc687168b195955161492d5d0c8d85a3d4d04b78546b81efa4a74531f55be6ed",
+   "note": "The book's words are 'except in the eastern half of the Mediterranean basin, where it is better known as a migrant'. That is a direction and a sea basin, and the bird is there as a migrant, so the note is right.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is found in Asia—north of the great mountain ranges—as far as Irkutsk; but in the Indian region it is represented by O. kundoo”, and the map does not draw it: the book names the continent only north of the great mountain ranges and as far as one town, and in the Indian region it has another oriole in this bird’s place; by a ruling of 7 Dec 2026 for these maps, a continent that a book names only up to such limits is not drawn.",
+   "key_sha256": "4b9c26572fb19340886f2ceee8748220a1e3baa4279da3913dbd90234ef1bceb",
+   "note": "The book says 'north of the great mountain ranges—as far as Irkutsk' and 'in the Indian region it is represented by O. kundoo', so the note's account of the limits and of the other oriole is right. The ruling of 7 Dec 2026 that it cites is not among my grounds; I took it as given.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its migrations extending to South Africa”, and the map does not draw it: a limit (“extending to”): the book says how far its migrations go.",
+   "key_sha256": "be5174934c9e1837cad0f6251832a1f44b94cb8bc9a40bdd2089203cacb28a7c",
+   "note": "'its migrations extending to South Africa' is a limit on how far the migrations go, as the note says.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; Norway, Sweden and two regions of Africa are marked for words of Wikipedia’s. Europe is filled whole, as a continent: no source of this page names Iceland or the Faroe Islands for the bird, and the book knew it in Sweden only as a wanderer. For Wikipedia’s winter lands the two regions that the map calls Middle Africa and Southern Africa are filled, and no other land of Africa; Northern Africa is filled for the book. Asia is not filled: the book has the bird there as far as Irkutsk, and China, the eastern end of the breeding range in the first line below, would stand apart. England is listed for the book’s visitors; the second line below says the bird bred in Great Britain in the past.",
+   "key_sha256": "7f41ce4f9aa52f38a4456952ba3123e51944a77632a1d10c4a91bf87e520db8d",
+   "note": "Each claim matches its grounds: 'a mere wanderer to the south of Sweden', 'central and southern Africa', 'east to China', 'as far as Irkutsk', 'visitor to the southern and eastern counties of England' and 'formerly bred in […] map line agrees with the fills it describes.",
+   "rests_on": [
+    "name1",
+    "range3",
+    "nest1",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “In the rest of Europe it is a common species during the summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a4b2ee2af5b3ebd7331e4b4efcb1db5c23b2836e2bf60f99671ec49b315affc3",
+   "note": "'In the rest of Europe' sets apart the lands just treated, among them Sweden, where the book calls the bird 'a mere wanderer to the south'. Yet the area as given holds Sweden and the United Kingdom and is filled whole under Lives, which the rule does not allow when the book's words set a land apart.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in South Finland, and in Russia rather further north than St. Petersburg”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "06311651cd75f0cffcdcb170552002eaf1abdb78e485914bbda539589852e1bd",
+   "note": "'it breeds in South Finland' names Finland as a breeding place. That this means only part of Finland is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in South Finland, and in Russia rather further north than St. Petersburg”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "99fa8748c3c9f80b80219194f8ed87d011f89f701f6cb6e3338dfc416ecf4977",
+   "note": "'it breeds ... in Russia rather further north than St. Petersburg' says the bird breeds in Russia. The words mean a part of European Russia, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “an irregular but not infrequent visitor to the southern and eastern counties of England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d390eb22b6c6bf8a830df72a8343d881f93597d4fec99ac4aaba5ca4e9fc8bc7",
+   "note": "'an irregular but not infrequent visitor to the southern and eastern counties of England' says the bird is found there and is not a straggler, which fits Lives. Only a part of England is meant, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “In North Africa the Golden Oriole breeds sparingly, but winters regularly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ee4666bdaf8e16a065d7199abf090a23ce9bb2e092a2cecf2157d46594e0f2d2",
+   "note": "'In North Africa the Golden Oriole breeds sparingly, but winters regularly' says the bird is found in North Africa, which fits Lives. The book may mean only a part of the subregion, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Scandinavia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d4c7952716c3def893712483d86dd0b88faa97fa718f9f7ce15c2286821bf028",
+   "note": "'The breeding range […]' puts Scandinavia inside the breeding range. Filling Norway and Sweden under Breeds is therefore carried by the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Middle Africa” and “Southern Africa” are filled and listed under “Winters”, for these words of Wikipedia’s: “central and southern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5f7b24cab3537a2723ad8ae4f5ef21dfb57f1debbc910533171d6cdb8bacc92d",
+   "note": "\"They winter in […]\" names central Africa (Middle Africa) and southern Africa as wintering places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8e2fd9fd4ea0c462e3da5ab1f9f122043265a051aca100a5b142938ada9e1b78",
+   "note": "The sentence gives only \"least concern by […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song, written out",
+   "key_sha256": "ddc4e866ed4ca9c3bd71e0dac9fd2aac1e84f1ffcbe5187f8a4fbec8eef5fc5d",
+   "note": "Under the title stands the written-out song, \"weela-wee-ooo […]\", taken from the sentence.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Striking, yet hard to see",
+   "key_sha256": "258d151c553b051f439c768efbc88efbc1a13e02c5cebe6d15436255ed79e399",
+   "note": "The grounds call only the male striking (\"the female is […]\"). The title can be read as saying the bird as a whole is striking.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "db7bee649f201ef3fcb186fef7dfabe9d7af3b1c45df3d95fa03b72ed87a11d3",
+   "note": "The sentence says \"approximately 24cm […]\", and the row is named for the length.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "48a7f3abab08d98664c2ce991c9c88fcf940931d6f2bdaedf95fa53e0135e083",
+   "note": "The sentence says \"a wingspan of […]\", which is the spread wings.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "408e316d8d7f7f3afb6aabfaa73b454c4fcb47ca9ce568884a47685e1021f4f2",
+   "note": "Under the title stand the length, the wingspan and plumage descriptions, which are size and look.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "6d77f19476b9de0f9762d51f74e1a20a78db6e1d1ff8fa4a8b5f06aa1c6e6732",
+   "note": "The ground is Howard Saunders, An Illustrated Manual of British Birds, 1899, a book of 1899, and it gives \"the 4–5 eggs\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "3879fcba92e9d50680d91981fcefbd05a076f04798ce80aaa09d841865eebe5d",
+   "note": "Under the title stand the IUCN status (least concern), the stable populations, and \"the greatest recorded age ... 10 years and […]\", which covers life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation/p1/s1",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book has the bird common in summer in the rest of Europe, after the lands it treats one by one. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: where a book has the bird through Europe in summer, the continent is filled whole",
+   "key_sha256": "b293236317422615689431d2c2113c90afcc0ccc544eeab44dda901d04ee8d53",
+   "note": "The book says \"In the rest of Europe it is a common species during the summer, except in the eastern half of the Mediterranean basin, where it is better known as a migrant\". The line drops that exception. That makes it read as common all through the rest of Europe, which is more than the book says.",
+   "rests_on": [
+    "name1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “a mere wanderer to the south of Sweden, and is only known to have visited Heligoland once in the last fifty years”, and the map does not draw it: the book knows the bird in these two places only as a wanderer and from one visit, and a straggler’s place is not filled for a book.",
+   "key_sha256": "43f2dba500a0746ff019ac6792a89e5c61d4b65b28b9c4dbe1d12cfa9edd7cc6",
+   "note": "The book says \"a mere wanderer to the south of Sweden\" and \"only known to have visited Heligoland once in the last fifty years\". That is what the note says of these two places.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “In the rest of Europe it is a common species during the summer”. The legend’s word rests on: The book has the bird common in summer in the rest of Europe, after the lands it treats one by one. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: where a book has the bird through Europe in summer, the continent is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cebfb93519e97cfa20d0f01554e9ecb73b432e6d5a938c4ce4cca36b405c7772",
+   "note": "The same sentence sets apart \"the eastern half of the Mediterranean basin, where it is better known as a migrant\", which covers lands the whole-continent fill takes in, such as Greece and Albania. The book does not have the bird through Europe, so the ruling's condition is not met. The book's other sentence also has Sweden, which the area holds, only as \"a mere wanderer\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A striking male, hard to see",
+   "key_sha256": "294de269c6e92206d97234f43695c42eb829ce46386e606efd7ac4ebf0905bd3",
+   "note": "The grounds say \"The male is striking\" and \"even the […]\". The title claims nothing beyond these words.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A flying oriole looks rather like a thrush: its flight is direct and strong, and over a longer distance it has some shallow dips.",
+   "key_sha256": "2548e07079c076fc8e18ca4de99279fee92c26dc0960d56072e0dda0c7f75433",
+   "note": "The line restates \"In flight they […]\" faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Of the book’s lands only Northern Africa is filled for the book’s words: whole, for its “North Africa”, where the book has the bird both nesting and wintering. The book’s lands in Europe lie in the Europe that is filled for Wikipedia’s word: England, where it knew the bird as a visitor; South Finland and Russia, where it has it breeding; and “the rest of Europe”, where it calls it common in summer. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "47a92481be5e998b1f91a402abf651caf4f935a215083459db04f7a27de73590",
+   "note": "The book says the bird \"breeds sparingly, but winters regularly\" in North Africa; \"both nesting and wintering\" drops the hedge \"sparingly\". The rest matches the legend, and England as a visitor and Finland and Russia breeding are fair, though \"the rest of Europe\" omits the book's exception for the eastern Mediterranean.",
+   "rests_on": [
+    "range4",
+    "nest1",
+    "range3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "An 1899 book has it breeding in South Finland, and in Russia to a little north of St. Petersburg, and calls it a mere wanderer to the south of Sweden. In the rest of Europe, it says, the bird is common in summer.",
+   "key_sha256": "1b800bc39e7aaf4dd26219d1f2aaca56c625c4d43f51fb584e620643e6f3d13d",
+   "note": "The book says \"in the rest of Europe it is a common species during the summer, except in the eastern half of the Mediterranean basin, where it is better known as a migrant\"; the line drops that exception and so reads wider. The Finland, Russia (\"rather further north than St. Petersburg\") and Sweden (\"mere wanderer to the south of Sweden\") parts match.",
+   "rests_on": [
+    "range3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe and the winter regions of Africa are filled for words of Wikipedia’s, Northern Africa from a book of 1899. Europe is filled whole, as a continent: no source of this page names Iceland or the Faroe Islands for the bird, and the book knew it in Sweden only as a wanderer. For the winter the two regions that the map calls Middle Africa and Southern Africa are filled, and no other land of Africa. No land is marked “Breeds”. Of the breeding lands in the first line below, Scandinavia and the west of Europe lie in the filled Europe; China, the eastern end, is not filled: it would stand apart from the other fills. Asia is not filled for the book either, which has the bird there as far as Irkutsk.",
+   "key_sha256": "602d8acb8826d81ac2f0a90489bc44f883328e7614feb4019b3b1e58422031c0",
+   "note": "The note matches the map words (\"Lives: Northern Africa, Europe. Winters: Middle Africa, Southern Africa\"), the breeding range \"from western Europe […]\", the book's \"mere wanderer to the south of Sweden\" and its \"in Asia ... as far as Irkutsk\". No ground shown names Iceland or the Faroes.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9909f8646920efe62758a6f8881c1df46d2f341ff86e14a29e5c3bd44633f4b1",
+   "note": "\"It is a […]\" names Europe, unhedged, as a place where the bird lives, which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a0f3aaa84f73a30da2555e3158eaa824c424dda9437c6d9c4cd4b7dd5b9f8f1c",
+   "note": "The title stands over length (\"approximately 24cm\"), wingspan, plumage and how the bird looks in flight, all of which are size or appearance.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "look1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Of the book’s lands only Northern Africa is filled for the book’s words: whole, for its “North Africa”, where the book has the bird breeding sparingly and wintering regularly. The book’s lands in Europe lie in the Europe that is filled for Wikipedia’s word: England, where it knew the bird as a visitor; South Finland and Russia, where it has it breeding; and “the rest of Europe”, where it calls it common in summer, except in the eastern half of the Mediterranean basin, where it knew it better as a migrant. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "8bb358876f66330aa5c1887996c9d01dc4d263d27c1bab614643da4105397f02",
+   "note": "North Africa, South Finland, Russia and the rest of Europe match the book. But the book has England not merely as a visitor: it is \"an annual spring-migrant to Cornwall and the Scilly Islands\" and \"nests have been found\" in several counties, so \"knew the bird as a visitor\" can read as more limited than the book.",
+   "rests_on": [
+    "range4",
+    "nest1",
+    "range3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1899 book has it breeding in South Finland, and in Russia to a little north of St. Petersburg, and calls it a mere wanderer to the south of Sweden. In the rest of Europe, it says, the bird is common in summer, except in the eastern half of the Mediterranean basin, where it is better known as a migrant.",
+   "key_sha256": "acc942a5e890fcfebfdebc1eecdbdf449e20280dc904fcf665b80bff13f73b28",
+   "note": "\"breeds in South Finland, and in Russia rather further north than St. Petersburg\", \"a mere wanderer to the south of Sweden\" and \"common species during the summer, except in the eastern half of the Mediterranean basin, where it is better known as a migrant\" carry the line; the 1899 book is named rightly.",
+   "rests_on": [
+    "range3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Europe and the winter regions of Africa are filled for words of Wikipedia’s, Northern Africa from a book of 1899. Europe is filled whole, as a continent: no source of this page names Iceland or the Faroe Islands for the bird, and the book knew it in Sweden only as a wanderer. For the winter the two regions that the map calls Middle Africa and Southern Africa are filled, and no other land of Africa. No land is marked “Breeds”. Of the breeding lands in the first line below, Scandinavia and the west of Europe lie in the filled Europe; China, the eastern end, is not filled: it would stand apart from the other fills. Asia is not filled for the book either, which has the bird there as far as Irkutsk.",
+   "key_sha256": "95694127137df496edd4408bd1354180b3b889b242f379a1f022a2c8b4faa443",
+   "note": "The legend fills Europe and \"central and southern Africa\" (Middle Africa, Southern Africa) for Wikipedia's words and Northern Africa for the 1899 book, and has no Breeds entry. The book has Sweden only as \"a mere wanderer\" and Asia \"as far as Irkutsk\" among the lands not drawn, and no ground names Iceland or the Faroe Islands.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Of the book’s lands only Northern Africa is filled for the book’s words: whole, for its “North Africa”, where the book has the bird breeding sparingly and wintering regularly. The places in Europe where the book has the bird (England with Cornwall and the Scilly Islands, South Finland, Russia, and “the rest of Europe”) have no fills of their own: they lie in the Europe that is filled for Wikipedia’s word. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "ffcfff60000802c46a60d90b056d4362ba12b8d01580f6b962ca0ceecd8a8d4f",
+   "note": "The legend fills only Northern Africa for the book's words (Lives), matching \"In North Africa the Golden Oriole breeds sparingly, but winters regularly\". The book's European places (Cornwall and the Scilly Islands, South Finland, Russia, \"the rest of Europe\") lie under the Europe filled for Wikipedia's \"Europe\", and the not-drawn list carries the book's other names (Sweden, Heligoland, the Mediterranean, Asia, South Africa).",
+   "rests_on": [
+    "range4",
+    "nest1",
+    "range3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Oriolus oriolus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “it is found in Asia—north of the great mountain ranges—as far as Irkutsk; but in the Indian region it is represented by O. kundoo”, and the map does not draw it: the book names the continent only north of the great mountain ranges and as far as one town, and in the Indian region it has another oriole in this bird’s place; these are limits, and a continent named only up to such limits is not filled.",
+   "key_sha256": "a91237eb8b98232838a8896eafa299519d06b8775773d0d07bc969d99c183b21",
+   "note": "The quoted words match the 1899 book's \"Eastward it is found in Asia—north of the great mountain ranges—as far as Irkutsk; but in the Indian region it is represented by O. kundoo\" (it drops only \"Eastward\"). The note reads them fairly: a limit by mountain ranges and one town, and another oriole in the Indian region, so leaving Asia unfilled is borne out.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

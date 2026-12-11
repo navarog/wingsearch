@@ -1,0 +1,987 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Thinornis novaeseelandiae",
+ "common": "Shore Plover",
+ "card": {
+  "id": 538,
+  "common": "Shore Plover",
+  "set": "promoNZ",
+  "points": 4.0,
+  "wingspan_cm": 38,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This shorebird is especially vulnerable to mammalian predators; as of 2025, only about 200 remain.",
+  "power": "Draw 2 new bonus cards. You may discard any number of [rodent] to draw twice that many additional new bonus cards. Keep 1 of the bonus cards you drew.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-2",
+   "leaf": 37,
+   "page": "11",
+   "lines": [
+    [
+     37,
+     2
+    ],
+    [
+     37,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "11",
+     "text_layer": "THINOENIS NOVjE ZEALANDIJI. (NEW.ZEALAND SHOEE-PLOVEE.)",
+     "text": "THINORNIS NOVÆ ZEALANDIÆ. (NEW-ZEALAND SHORE-PLOVER.)",
+     "differences": [
+      {
+       "text_layer": "THINOENIS NOVjE ZEALANDIJI.",
+       "scan": "THINORNIS NOVÆ ZEALANDIÆ."
+      },
+      {
+       "text_layer": "(NEW.ZEALAND SHOEE-PLOVEE.)",
+       "scan": "(NEW-ZEALAND SHORE-PLOVER.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Thinornis novæ zealandiæ, “New-Zealand Shore-Plover”: the card's bird",
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 37,
+   "page": "11",
+   "lines": [
+    [
+     37,
+     31
+    ],
+    [
+     37,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "11",
+     "text_layer": "Length 7'5 inches; wing, from flexure, 4'75; tail 2'73; bill, along the ridge 1, along the edge of low'er mandible -9; bare tibia '5; tarsus ‘9; middle toe and claw -75.",
+     "text": "Length 7·5 inches; wing, from flexure, 4·75; tail 2·75; bill, along the ridge 1, along the edge of lower mandible ·9; bare tibia ·5; tarsus ·9; middle toe and claw ·75.",
+     "differences": [
+      {
+       "text_layer": "7'5",
+       "scan": "7·5"
+      },
+      {
+       "text_layer": "4'75",
+       "scan": "4·75"
+      },
+      {
+       "text_layer": "2'73",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "low'er",
+       "scan": "lower"
+      },
+      {
+       "text_layer": "mandible -9",
+       "scan": "mandible ·9"
+      },
+      {
+       "text_layer": "tibia '5",
+       "scan": "tibia ·5"
+      },
+      {
+       "text_layer": "tarsus ‘9",
+       "scan": "tarsus ·9"
+      },
+      {
+       "text_layer": "claw -75",
+       "scan": "claw ·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 37,
+   "page": "11",
+   "lines": [
+    [
+     37,
+     33
+    ],
+    [
+     37,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "11",
+     "text_layer": "The sexes are alike, exeept that the female is slightly smaller than the male, has all the eolours of the plumao-e duller, and less orange in the bill and feet.",
+     "text": "The sexes are alike, except that the female is slightly smaller than the male, has all the colours of the plumage duller, and less orange in the bill and feet.",
+     "differences": [
+      {
+       "text_layer": "exeept",
+       "scan": "except"
+      },
+      {
+       "text_layer": "eolours",
+       "scan": "colours"
+      },
+      {
+       "text_layer": "plumao-e",
+       "scan": "plumage"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     3
+    ],
+    [
+     38,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "Forster’s original specimen was obtained at Queen Charlotte’s Sound, where, as he states, it was called Tuturuatu by the natives.",
+     "text": "Forster’s original specimen was obtained at Queen Charlotte’s Sound, where, as he states, it was called Tuturuatu by the natives.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     7
+    ],
+    [
+     38,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "Owing, however, to the increased activity of ornithological research in the colony, it has been discovered to be comparatively plentiful on various parts of our coast, both north and south.",
+     "text": "Owing, however, to the increased activity of ornithological research in the colony, it has been discovered to be comparatively plentiful on various parts of our coast, both north and south.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     8
+    ],
+    [
+     38,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "The mouth of the Piako river, in the TIauraki Gulf, the broad fiats of Manukau harbour, and the sandspits off Tauranga are some of the localities where flocks have been met with in the spring and autumn.",
+     "text": "The mouth of the Piako river, in the Hauraki Gulf, the broad flats of Manukau harbour, and the sandspits off Tauranga are some of the localities where flocks have been met with in the spring and autumn.",
+     "differences": [
+      {
+       "text_layer": "TIauraki",
+       "scan": "Hauraki"
+      },
+      {
+       "text_layer": "fiats",
+       "scan": "flats"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     11
+    ],
+    [
+     38,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "In the South Island, some of the favourite resorts are Queen Charlotte’s Sound and the various inlets on the eastern and south-eastern coasts.",
+     "text": "In the South Island, some of the favourite resorts are Queen Charlotte’s Sound and the various inlets on the eastern and south-eastern coasts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     12
+    ],
+    [
+     38,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "It is also recorded from the Chatham Islands, where it has been found breeding",
+     "text": "It is also recorded from the Chatham Islands, where it has been found breeding",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     17
+    ],
+    [
+     38,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "It hunts about for its food among the sand and dry ooze in a very diligent manner, and associates freely with the flocks of Godwit, both on their common feeding-ground and when the latter crowd upon the high banks, during the alternation of the tides, in the manner so familiar to those who have studied their habits.",
+     "text": "It hunts about for its food among the sand and dry ooze in a very diligent manner, and associates freely with the flocks of Godwit, both on their common feeding-ground and when the latter crowd upon the high banks, during the alternation of the tides, in the manner so familiar to those who have studied their habits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     22
+    ],
+    [
+     38,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "This bird has the same peculiar alarm-cry of ‘ click-click ’ which denotes the presence on the sands of the Banded Dottrel.",
+     "text": "This bird has the same peculiar alarm-cry of ‘click-click’ which denotes the presence on the sands of the Banded Dottrel.",
+     "differences": [
+      {
+       "text_layer": "‘ click-click ’",
+       "scan": "‘click-click’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     23
+    ],
+    [
+     38,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "This cry is also uttered on the wing, being repeated several times in rapid succession.",
+     "text": "This cry is also uttered on the wing, being repeated several times in rapid succession.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 37,
+   "page": "11",
+   "lines": [
+    [
+     37,
+     14
+    ],
+    [
+     37,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "11",
+     "text_layer": "Native names. — ILohutapu and Tuturuatu.",
+     "text": "Native names.—Kohutapu and Tuturuatu.",
+     "differences": [
+      {
+       "text_layer": "names. — ILohutapu",
+       "scan": "names.—Kohutapu"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 37,
+   "page": "11",
+   "lines": [
+    [
+     37,
+     23
+    ],
+    [
+     37,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "11",
+     "text_layer": "Adult.",
+     "text": "Adult.",
+     "differences": []
+    },
+    {
+     "leaf": 37,
+     "page": "11",
+     "text_layer": "Iridcs black, with red eyelid; bill orange for rather more than half its length, then black to the tip; tarsi and toes orange; claws black.",
+     "text": "Irides black, with red eyelid; bill orange for rather more than half its length, then black to the tip; tarsi and toes orange; claws black.",
+     "differences": [
+      {
+       "text_layer": "Iridcs",
+       "scan": "Irides"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     3
+    ],
+    [
+     38,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "Till of late years this handsome Wader appears to have been of very rare occurrence.",
+     "text": "Till of late years this handsome Wader appears to have been of very rare occurrence.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     20
+    ],
+    [
+     38,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "Individually its movements are very graceful and it is undoubtedly the most beautiful of our Plovers.",
+     "text": "Individually its movements are very graceful and it is undoubtedly the most beautiful of our Plovers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     29
+    ],
+    [
+     38,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "It is content with collecting a few leaves of grass, which are bent and twisted into a circular form just about large enough to contain the eggs, which are protected by this flimsy structure as it keeps them together.",
+     "text": "It is content with collecting a few leaves of grass, which are bent and twisted into a circular form just about large enough to contain the eggs, which are protected by this flimsy structure as it keeps them together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller gives him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     33
+    ],
+    [
+     38,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "One of those wave-beat islets, rising to some 150 feet above the sea, having an area of about five acres only, affords a nesting-place to the Shore-Plover.",
+     "text": "One of these wave-beat islets, rising to some 150 feet above the sea, having an area of about five acres only, affords a nesting-place to the Shore-Plover.",
+     "differences": [
+      {
+       "text_layer": "One of those",
+       "scan": "One of these"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller gives him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 38,
+   "page": "12",
+   "lines": [
+    [
+     38,
+     38
+    ],
+    [
+     38,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "12",
+     "text_layer": "The eggs, three in number, are ovoido-couical, ovoid, with the smaller end blunt or somewhat pyriform",
+     "text": "The eggs, three in number, are ovoido-conical, ovoid, with the smaller end blunt or somewhat pyriform",
+     "differences": [
+      {
+       "text_layer": "ovoido-couical",
+       "scan": "ovoido-conical"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n37/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller gives him",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "voice2",
+     "range1",
+     "habitat1",
+     "range2",
+     "nest1",
+     "food1",
+     "voice3",
+     "voice4",
+     "name4",
+     "size4",
+     "range3",
+     "habits1",
+     "nest4",
+     "nest5",
+     "nest6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 37,
+   "parts": [
+    "Inch Orn. ii. p. 745 (1790)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 37,
+   "parts": [
+    [
+     "Ill the ^ Voyage",
+     "rossii c2"
+    ],
+    {
+     "leaf": 38,
+     "p": [
+      "are figured, tlie",
+      "doubtless responsible."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 38,
+   "parts": [
+    [
+     "There can be",
+     "them together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 38,
+   "parts": [
+    [
+     "I have the eggs",
+     "and described."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 38,
+   "parts": [
+    [
+     "To the north-by-west",
+     "or llangitutahi."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 38,
+   "parts": [
+    [
+     "One of those",
+     "the Shore-Plover."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 38,
+   "parts": [
+    [
+     "Exposed to gales",
+     "friendly shelter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 38,
+   "parts": [
+    [
+     "The eggs, three",
+     "— Foils,"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "voice2",
+  "range1",
+  "habitat1",
+  "range2",
+  "nest1",
+  "food1",
+  "voice3",
+  "voice4",
+  "name4",
+  "size4",
+  "range3",
+  "habits1",
+  "nest4",
+  "nest5",
+  "nest6"
+ ]
+}

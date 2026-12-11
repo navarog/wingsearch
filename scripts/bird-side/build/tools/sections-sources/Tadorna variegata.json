@@ -1,0 +1,26 @@
+{
+ "bird": "Tadorna variegata",
+ "files": {
+  "sections/wikipedia/Paradise_shelduck.html": {
+   "url": "https://en.wikipedia.org/wiki/Paradise_shelduck",
+   "fetched": "2026-12-07T15:14:23Z",
+   "bytes": 276225,
+   "sha256": "556dc8517386c5c0d70e046a8891cf90127d3cb13d2f725e567c75ac75beda5d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q747813.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q747813.json",
+   "fetched": "2026-12-05T05:49:48Z",
+   "bytes": 140641,
+   "sha256": "aad03a033d7086dec28792c4803e18d42d48cf6051d00f8d53bd220f2aebace1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q747813.html": {
+   "url": "https://www.wikidata.org/wiki/Q747813",
+   "fetched": "2026-12-07T15:14:34Z",
+   "bytes": 512833,
+   "sha256": "27352e3b1560fa77e0cc2b35a516130fe6f900c9569c6501188212288f7f3076",
+   "licence": "CC0 1.0"
+  }
+ }
+}

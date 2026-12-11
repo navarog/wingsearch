@@ -1,0 +1,26 @@
+{
+ "bird": "Ardeotis nigriceps",
+ "files": {
+  "sections/wikipedia/Great_Indian_bustard.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_Indian_bustard",
+   "fetched": "2026-12-07T20:02:37Z",
+   "bytes": 311986,
+   "sha256": "a875632ec30ef3fef4e57085b1b30c2d2f65e572834aa761a6679480c434e3ef",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q864359.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q864359.json",
+   "fetched": "2026-12-05T00:43:49Z",
+   "bytes": 130563,
+   "sha256": "183bce1a05a196e1a45e9b9d9b66c76da94ef5aaf0200f1db5aa62bb68e7b747",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q864359.html": {
+   "url": "https://www.wikidata.org/wiki/Q864359",
+   "fetched": "2026-12-07T20:02:42Z",
+   "bytes": 463621,
+   "sha256": "74808d29aa41dfb6db54b8f16332cc4faed89d079cd884eb53ffdfaa1faa59ca",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,1006 @@
+{
+ "bird": "Mimus polyglottos",
+ "slug": "northern-mockingbird",
+ "name": "Northern Mockingbird",
+ "sources": {
+  "wikipedia": "Northern_mockingbird",
+  "wikidata": "Q829683"
+ },
+ "why": [
+  "The bird is named for its mimicry, in English and in Latin, and both sources tell of it: the article calls it the best-known mimic among the birds of its continent and counts its song types, and the 1840s book calls its imitative powers amazing. So the lead is the mimic, with the counts of song types on one ruler and the book’s own words in a quotation. The packet names no figure of the book, so the page has no picture.",
+  "Where the article gives numbers the page draws them: the bird against its tail and its wings, and a life in the wild against a life in captivity. The old book is used for what its writer saw himself (the nest, the eggs, the wings opened like a butterfly’s, the jerking flight, the price of a good singer) and for Texas on the map; four more places of the map rest on sentences of the article, and the line under the map says how much of the range the map leaves out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The great mimic",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No bird in North America is better known for copying the voices of other birds. It mimics other animals too, such as frogs, crickets, cats and dogs, and the sounds of man-made things: unoiled wheels, even car alarms.",
+      "on": [
+       "wp:Song_and_calls/p1/s1",
+       "wp:Song_and_calls/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Song types a mockingbird has",
+        "stat": {
+         "id": "songs",
+         "fig": "43–203",
+         "unit": "types",
+         "as": "43 to 203 song types",
+         "on": [
+          "wp:Song_and_calls/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "In Texas",
+        "other": true,
+        "stat": {
+         "id": "songs-tx",
+         "fig": "14–150",
+         "unit": "types",
+         "as": "14 to 150 types",
+         "on": [
+          "wp:Song_and_calls/p3/s5"
+         ]
+        }
+       }
+      ],
+      "note": "How many it has differs from region to region."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It goes on adding to its store of songs all through its life.",
+      "on": [
+       "wp:Song_and_calls/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1840s book, which calls this bird the Common Mocking-bird, tells of a claim that it could copy the human voice as well. The writer himself never met with a case.",
+      "on": [
+       "H:s",
+       "voice17"
+      ]
+     },
+     "more": {
+      "id": "lead4q",
+      "quote": "habitat7"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20.5–28",
+        "unit": "cm",
+        "as": "20.5 to 28 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "31–38",
+        "unit": "cm",
+        "as": "31–38 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "40–58",
+        "unit": "g",
+        "as": "40–58 g",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, tail and all"
+       },
+       {
+        "label": "Its tail",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "10–13.4",
+         "unit": "cm",
+         "as": "10 to 13.4 cm",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "Body and tail are almost the same length."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is grey above and white or whitish-grey below. Male and female look alike, though males tend to be a little larger.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "White patches on its wings and tail show when it flies.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers open ground where plants grow thinly. In dense forest it does not nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s6"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "In eastern regions it often lives in towns and suburbs, in parks and gardens. In western regions it favours chaparral and desert scrub, among other places.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s2",
+       "wp:Distribution_and_habitat/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "More mockingbirds now live in towns than outside them.",
+      "on": [
+       "wp:Adaptation_to_urban_habitats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "An 1840s book calls these birds “naturally fond of loose sands”, and of country thinly set with small trees, briar patches and low bushes. The nearer one comes to the sea-shores, it says, the more plentiful they are.",
+      "on": [
+       "habitat5",
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food4",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a word of an 1840s book. The other two words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats animals and plants alike. Among the small animals are beetles, ants, bees, wasps, grasshoppers, spiders, butterflies, caterpillars and earthworms; among the plant foods are berries, fruits and seeds.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "While it breeds it lives largely on animal prey. In fall and winter it switches sharply to fruit.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It also eats garden fruits: tomatoes, apples, grapes, figs, and berries such as blackberries, raspberries and mulberries.",
+      "on": [
+       "wp:Diet/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1840s book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Five eggs",
+         "to": "Five eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "11–14",
+        "unit": "days",
+        "as": "about 11 to 14 days",
+        "on": [
+         "wp:Breeding/p4/s4"
+        ],
+        "q": "about"
+       },
+       "whose": "The female sits on them."
+      },
+      {
+       "kicker": "Broods a year",
+       "stat": {
+        "id": "broods",
+        "fig": "2–4",
+        "unit": "broods",
+        "as": "about two to four broods",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both birds of a pair build the nest, but most of the work is the male’s. His mate sits in the same shrub or tree and looks out for predators.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1840s book: the birds pair and build their nests in the beginning of April, sometimes a fortnight earlier.",
+      "on": [
+       "nest5"
+      ]
+     },
+     "more": {
+      "id": "nest2q",
+      "quote": "habitat3"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are greenish white or pale blue, blotched with brown or red. One measures about 25 mm by 18 mm.",
+      "on": [
+       "wp:Breeding/p4/s2",
+       "wp:Breeding/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1840s book calls the eggs light green, blotched and spotted with umber, and generally one inch long.",
+      "on": [
+       "nest8",
+       "size6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It defends its nest and the ground around it fiercely, against birds and other animals. It is bold enough to attack much bigger birds, hawks included.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It harasses cats and dogs that it takes for a threat, and at times it goes for people.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "If a predator will not give up, special calls may bring mockingbirds from the territories next door to help with the defence.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Looking for food, it often spreads its wings in an odd two-step movement that shows off the white patches. Bird experts disagree about what this is for.",
+      "on": [
+       "wp:Diet/p2/s2",
+       "wp:Diet/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "An 1840s book: searching for food on the ground, the birds “frequently open their wings as butterflies do when basking in the sun”, move a step or two, and throw their wings out again.",
+      "on": [
+       "food6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1840s book: it flies by short jerks of body and wings, and at every jerk its tail gives a strong twitch.",
+      "on": [
+       "habits6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-TX",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "abundant in the Texas, where it breeds",
+       "to": "abundant in the Texas, where it breeds"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "Texas is filled whole: an 1840s book says the bird is abundant there and breeds there.",
+    "on": [
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CUB",
+      "JAM",
+      "HTI",
+      "DOM",
+      "PRI"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Greater Antilles"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the majority of Mexico"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "California"
+     }
+    },
+    {
+     "area": "US-HI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Hawaiian Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Texas is filled from a book of the 1840s, the other places for sentences of Wikipedia’s. Of the fifty states of the United States the map fills only three, Texas, California and Hawaii, though the first line below takes the breeding range through far more of the continental United States. Mexico is filled whole, though that line gives it most of Mexico. Not filled: Canada’s Maritime provinces and southern Oregon, the ends of the range in that line; the five states of the list below, whose sentence tells of a past spread; North America as a whole; and Britain, where a fun fact tells of three strays.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "spread",
+     "rng2",
+     "lead1",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range begins at the Maritime provinces, in the south of Canada. In the west it reaches southern Oregon. Southward it covers nearly the whole of the continental United States below the Pacific Northwest and the northern Plains states, the Greater Antilles, and most of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Generally it stays in its range the whole year, but birds of the northern part often go south for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "spread",
+      "wpq": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Maine",
+      "to": "New York"
+     },
+     "lead_in": "Many mockingbirds came into these states in the first half of the 1900s; the list is in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In California the bird once kept to the desert country; by the 1970s it lived in most counties. People brought it to Hawaii in the 1920s, and it is found on the Hawaiian Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the 1800s its numbers fell a good deal in some areas along the eastern coast of the United States. The main cause was a growing fashion for keeping mockingbirds in cages: many wild birds were caught and sold. Since then its numbers have come back, thanks to work done to protect it.",
+      "on": [
+       "wp:Predation_and_threats/p3/s1",
+       "wp:Predation_and_threats/p3/s2",
+       "wp:Predation_and_threats/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1840s book says that good singing birds of this kind often bring a high price.",
+      "on": [
+       "voice16"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its life span, as observed",
+        "stat": {
+         "id": "life",
+         "fig": "8",
+         "unit": "years",
+         "as": "up to 8 years",
+         "on": [
+          "wp:Description/p3/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "A captive bird",
+        "other": true,
+        "stat": {
+         "id": "life-cap",
+         "fig": "20",
+         "unit": "years",
+         "as": "up to 20 years",
+         "on": [
+          "wp:Description/p3/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Mockingbirds can tell one person from another. In a study published in 2009, one person stood near a nest and touched it while others stayed away. Later the birds knew the intruder again and behaved defensively, and took no notice of the rest.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Intelligence/p1/s1",
+       "wp:Intelligence/p1/s2",
+       "wp:Intelligence/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Several mockingbirds were pets of Thomas Jefferson. One of them was called “Dick”.",
+      "on": [
+       "wp:In_culture/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Five states of the USA have it as their state bird; Texas is one of them.",
+      "on": [
+       "wp:State_bird/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Three times a mockingbird has turned up in Britain, on the far side of the Atlantic. The latest was there from February to May 2021, moving north-east from Devon by way of West Sussex to Northumberland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish zoologist, first described it, in 1758. He took it for a kind of thrush and named it Turdus polyglottos.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Mimus, the name of its genus today, is Latin for “mimic”. Polyglottos goes back to Ancient Greek words for “many” and “tongue”: a name for its outstanding skill at mimicking sounds.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1840s book heads its account “Common Mocking-bird” and prints the scientific name as Orpheus polyglottus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s6",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has an adult weight of 48 g.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it lies inside the article’s 40–58 g, which stands on the face"
+  },
+  {
+   "say": "Wikidata names the tomato as a main food, from a database of what feeds on what.",
+   "on": [
+    "wd:P1034"
+   ],
+   "why": "one food among many; the line on garden fruits names tomatoes already"
+  },
+  {
+   "say": "Wikidata calls the bird active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is named only by an item number, and no line of the page tells of the time of day"
+  },
+  {
+   "say": "An 1840s book: dew-berries from the fields and many kinds of garden fruit, mixed with insects, feed young and parents alike.",
+   "on": [
+    "food4"
+   ],
+   "why": "the page ran long; the book’s word “insects” stands under a food picture"
+  },
+  {
+   "say": "An 1840s book: in winter nearly all of them come near the farm-houses and plantations and live about the gardens or outhouses.",
+   "on": [
+    "range2"
+   ],
+   "why": "left out for length; Habitat keeps the book’s loose sands and sea-shores"
+  },
+  {
+   "say": "An 1840s book has a second brood hatched in July and a third in the latter part of September.",
+   "on": [
+    "nest10"
+   ],
+   "why": "the article’s broods a year stand as a figure; a book’s line under it made the tile too long"
+  },
+  {
+   "say": "An 1840s book: children seldom destroy the nests of these birds, and the planters generally protect them.",
+   "on": [
+    "nest17"
+   ],
+   "why": "a note on the people of the book’s day; left out for length"
+  },
+  {
+   "say": "An 1840s book calls the bird easily reared by hand, if it is taken from the nest at eight or ten days old.",
+   "on": [
+    "nest18"
+   ],
+   "why": "a page for children does not tell how to take a wild bird; the cage trade is told under Conservation"
+  },
+  {
+   "say": "An 1840s book: once the five eggs are laid, the male has little more to do than sing his mate to rest.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the book’s five eggs stand under the clutch; left out for length"
+  },
+  {
+   "say": "An 1840s book gives the breadth of an egg as nine-twelfths and a quarter.",
+   "on": [
+    "size6"
+   ],
+   "why": "the passage does not say of what the quarter is; the page gives the book’s length of one inch and no more"
+  },
+  {
+   "say": "The female sings too, but is generally the quieter of the two.",
+   "on": [
+    "wp:Song_and_calls/p3/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The male begins to sing late in January or in February.",
+   "on": [
+    "wp:Song_and_calls/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Among the birds it copies are the Carolina wren, the northern cardinal, the blue jay and the American robin.",
+   "on": [
+    "wp:Song_and_calls/p1/s2"
+   ],
+   "why": "a long list of other birds’ names; the lead names kinds of sound instead"
+  },
+  {
+   "say": "Convincing as its copies sound to people, they often do not fool other birds.",
+   "on": [
+    "wp:Song_and_calls/p1/s4"
+   ],
+   "why": "left out for length; the example is a jay named for a state the map cannot fill"
+  },
+  {
+   "say": "Two studies in Florida put the number of song types at roughly 134 and 200.",
+   "on": [
+    "wp:Song_and_calls/p3/s5"
+   ],
+   "why": "two estimates and no span; the ruler keeps the article’s span and Texas"
+  },
+  {
+   "say": "Males without a mate sing more bouts, in more directions and from higher perches than mated males.",
+   "on": [
+    "wp:Sexual_selection/p1/s3",
+    "wp:Sexual_selection/p1/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Four calls are known besides the song.",
+   "on": [
+    "wp:Song_and_calls/p4/s1"
+   ],
+   "why": "their names say little to a child"
+  },
+  {
+   "say": "Its eye is usually yellow or a light green-yellow; now and then orange. A young bird is streaked on the back and spotted on the chest.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "It is drawn to mown lawns with shrubs near by, and looks for food where the grass is short.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In one comparison, town birds seemed to survive better than country birds; town birds can feed their nestlings into the night by lamp light.",
+   "on": [
+    "wp:Adaptation_to_urban_habitats/p1/s4",
+    "wp:Adaptation_to_urban_habitats/p1/s8"
+   ],
+   "why": "left out for length; Habitat keeps the one line on towns"
+  },
+  {
+   "say": "It drinks at puddles and from dew or rain on plants; sap from a freshly pruned tree is another drink that grown birds were watched taking.",
+   "on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ],
+   "why": "a fourth fun fact"
+  },
+  {
+   "say": "Now and then it takes flowers, small crustaceans or lizards.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The nest stands some three to ten feet up; its outside is of twigs, its lining of moss, dead leaves, grasses or man-made fibres.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the book’s own words on the make of the nest stand in a quotation; the height is in feet only"
+  },
+  {
+   "say": "On average a female lays four eggs at one attempt.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "lies inside the span of three to five that stands as the figure"
+  },
+  {
+   "say": "Both parents feed the chicks, which are independent at an age of roughly 10–15 days.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p4/s5"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "Cowbirds often lay their eggs in its nests.",
+   "on": [
+    "wp:Parental_care/p3/s1"
+   ],
+   "why": "needs the cowbird explained; left out for length"
+  },
+  {
+   "say": "Owls and hawks can catch grown birds; jays, crows, snakes, squirrels and cats eat eggs and nestlings.",
+   "on": [
+    "wp:Predation_and_threats/p1/s1",
+    "wp:Predation_and_threats/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Winter storms hold back its spread, and have played a part in falling numbers in several northern states.",
+   "on": [
+    "wp:Predation_and_threats/p2/s1",
+    "wp:Predation_and_threats/p2/s2"
+   ],
+   "why": "the states are named for a decline: the map could not fill them, and the line under it is long already"
+  },
+  {
+   "say": "In the 1800s it was seen now and then farther north, towards Nova Scotia, Ontario and Massachusetts.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the sentence itself calls the sightings sporadic"
+  },
+  {
+   "say": "Small numbers have been recorded north of where it breeds, as far as the south-east of Alaska.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "strays; the fun fact keeps the three that crossed to Britain"
+  },
+  {
+   "say": "People have also brought it to Tahiti, St. Helena, Barbados, the Cayman Islands and Socorro Island; on Bermuda it did not last.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the sentence says that birds were brought, not that they live there now; five more lands for the line under the map to name"
+  },
+  {
+   "say": "Its closest living relative is the tropical mockingbird; the two have now and then bred together where they meet in the south-east of Mexico.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Three subspecies are recognised.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "a bare number; the article names none of them in a sentence"
+  },
+  {
+   "say": "Harper Lee’s novel of 1960, To Kill a Mockingbird, has the bird in its title; an old lullaby promises a baby a mockingbird.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p3/s1"
+   ],
+   "why": "about books and songs more than about the bird; the fun facts keep a president’s pets and the state birds"
+  },
+  {
+   "say": "A paper of 2023 found that nesting birds drew back farther from people who had seemed a greater threat in the days before.",
+   "on": [
+    "wp:Intelligence/p1/s4",
+    "wp:Intelligence/p1/s7"
+   ],
+   "why": "the study of 2009 tells the same thing more simply"
+  },
+  {
+   "say": "In one incident in Tulsa, with a postal carrier, a warning letter went out to residents.",
+   "on": [
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "the sentence does not say what the bird did; the line on people says it at times goes for them"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture file was opened.",
+  "The year: the citation gives 1840–44 for the work, so the lines say “an 1840s book”. The older names (Common Mocking-bird; Orpheus polyglottus) are told once where the page first quotes the book, in the lead, and again under Its names.",
+  "The map, the book: Texas is the one land of the map’s set that the book’s passages name (abundant there, and breeding): filled as “Breeds”. The sea-shores, farm-houses and plantations of the other passages have no name of an area; nothing stands under not_drawn.",
+  "The map, the United States: the article’s opening has the bird breed throughout the country, and its sentence on the breeding range gives it nearly all of the continental part, less two regions for which the set has no area. By the rule such a land is filled whole (the main part, clause “part”). The generator refuses that place: a sentence’s fill may not paint over the whole of a fill of the book’s, and Texas lies inside. So of the fifty states only Texas (the book), California and Hawaii (one sentence each) are filled, and the line under the map says so. A request is written; the builder may put it as a question.",
+  "The map, places tried and taken out after the second readers: Oregon as “Breeds” (doubted: only its south is named, as the western limit); the five states of the spread of the early 1900s as “Lives” (doubted: a past spread, not said of today); Florida (read false) and Arizona (doubted), each named in passing, in a sentence on song studies or on dry seasons. The Maritime provinces were read true as an end that joins the other fills; with Maine gone they would stand apart, so by the rule they went too, and Canada has no fill.",
+  "The marked block in Range: the record of the first second reading keeps the line of the place with the five states’ names in the article’s own order, and the checker holds every recorded line against the words the page shows as Wikipedia’s. So those seven words stand on the page as Wikipedia’s own, in the page’s one block, over a line of ours that says when the birds came. The line under the map says that these states are not filled.",
+  "The map, Mexico and the islands: Mexico is filled whole by the clause “part” (the sentence gives the bird the majority of it; two Mexican states are named there as the far end, and are no places of their own). The Greater Antilles are filled as five lands of the set: Cuba, Jamaica, Haiti, the Dominican Republic and Puerto Rico; the Cayman Islands, which some count among them, are not filled. The Caribbean as a whole is not filled for the opening’s “some parts”. Hawaii is filled for the opening’s sentence, which names the islands outright; that people brought the bird there in the 1920s stands in a line.",
+  "The map, not filled and named in no line of the page: Alaska (small numbers north of the range), the lands of the sporadic sightings of the 1800s, the states and the province named for a decline after storms, the other islands people brought the bird to, the states whose state bird it is, a town in Oklahoma and two cities of the east named for single matters.",
+  "The kinds: “Breeds” for Texas (the book says so) and for the lands of the article’s breeding range; “Lives” for California and Hawaii, whose sentences speak of the bird living there, not of breeding.",
+  "The clutch: the article says three to five, and elsewhere an average of four; the book says five. The article’s span is the figure, the book’s words stand under it.",
+  "The eggs: the article describes them twice (greenish or light blue, with dots; greenish white or pale blue, blotched red or brown, and roughly 25 mm by 18 mm); the page tells the second, which has the size. The book has them light green, blotched and spotted with umber, and one inch long. Nothing here disagrees; each is told as its source’s.",
+  "Days on the eggs: one sentence says nearly two weeks, another gives 11–14 days with “about”; the second stands as the figure, with its hedge.",
+  "Broods: the article has about two to four a year; the book tells of a second and a third. The article’s stands; the book’s is among the candidates.",
+  "The nest: the book’s passage on its make begins “It is …” and does not name the nest; it is shown as a quotation right under the book’s line on nest-building, not told in our words.",
+  "Song types: the article’s span is 43 to 203; for Texas it gives 14 to 150, whose lower end lies below the span. Both stand on one ruler as the article has them, and the note under it says that the number differs by region. The game card’s own line (around 200 songs) is not a source of the page.",
+  "The weight and the wings: the article’s 40–58 g and 31–38 cm stand; Wikidata’s 48 g lies inside and is not shown; the card prints a wingspan of 36.",
+  "The status: Wikidata’s least concern, of the Red List’s edition 2021.3. One sentence of the article names the same status and no year (status_read). No other sentence was found by the generator, and none that I read states a status in other words.",
+  "The name polyglottos: the article gives the Greek word’s meaning as “harmonious” and its two parts as “many” and “tongue”; the page tells the two parts, as the article’s reason for the name.",
+  "State birds: the article lists five states of today and one of former times; the page says five and names Texas alone, the one state of the five that the map fills.",
+  "Not used from Wikidata: the range map image (a file, without a source), the “main food source” statements without a source, the tomato (one food from a database), the adult weight of 48 g and the “diel cycle” statement.",
+  "Food pictures: “insects” under the beetle (the book’s word; a stand-in, named under the pictures), “caterpillars” and “berries” (the article’s words). All three pairs were read before; none is new.",
+  "Length: 60 statements and about 1360 words on the face, above the guide’s aim; the Range takes about a quarter (the legend, the two lines of the map, the block). Thirty-six facts stand among the candidates."
+ ]
+}

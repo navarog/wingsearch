@@ -1,0 +1,14 @@
+{
+ "bird": "Antigone antigone",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a sitting frog seen from the front: two bulging eyes on top of the head, wide body, bent hind legs at the sides, webbed feet spread out below (could also be: a toad (less likely; the smooth outline and big eyes read as a frog))",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front, with bulging eyes, bent hind legs and webbed feet, which is exactly what the word names.",
+   "round": "batch-15a"
+  }
+ ]
+}

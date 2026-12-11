@@ -1,0 +1,73 @@
+{
+ "bird": "Botaurus lentiginosus",
+ "fills": [
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "In winter it visits the West Indian Islands and Guatemala",
+   "fact": "map1"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "In winter it visits the West Indian Islands and Guatemala",
+   "fact": "map1"
+  },
+  {
+   "area": "BMU",
+   "kind": "lives",
+   "words": "a regular and sometimes an abundant visitor to the Bermudas",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "the United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-FL",
+   "kind": "winters",
+   "words": "all of Florida",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "Mexico",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "South of the 58th parallel in the Fur-countries, it is found, as a breeding-species, down to Texas",
+   "why": "two limits of the breeding lands: a line of latitude in “the Fur-countries”, a name that no area of the map’s set has, and “down to Texas”, the southern end",
+   "fact": "nd1"
+  },
+  {
+   "words": "its range on the MacKenzie River extends to the Arctic Ocean",
+   "why": "a river and a limit: how far north the range reaches, where the book thinks the bird probably rare",
+   "fact": "nd2"
+  },
+  {
+   "words": "at Egedesminde in Greenland",
+   "why": "a straggler: the book tells of one exhausted bird caught there in 1869",
+   "fact": "nd3"
+  },
+  {
+   "words": "has been obtained on some thirty occasions in our islands",
+   "why": "stragglers: the book, a manual of British birds, calls the bird an inhabitant of America and counts some thirty occasions in the British Islands",
+   "fact": "nd4"
+  }
+ ]
+}

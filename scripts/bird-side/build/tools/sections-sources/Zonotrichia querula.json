@@ -1,0 +1,26 @@
+{
+ "bird": "Zonotrichia querula",
+ "files": {
+  "sections/wikipedia/Harris%27s_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Harris%27s_sparrow",
+   "fetched": "2026-12-08T00:11:37Z",
+   "bytes": 185804,
+   "sha256": "50011149bd3661ce42de365af9f9f4913366307510dddcc5057e52db83f763ed",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1034120.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1034120.json",
+   "fetched": "2026-12-05T05:50:29Z",
+   "bytes": 124936,
+   "sha256": "f5e7c6fbabcb6a62794c99a8102a3b15a5982e375c22acddc0e685e2b106d359",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1034120.html": {
+   "url": "https://www.wikidata.org/wiki/Q1034120",
+   "fetched": "2026-12-08T00:11:47Z",
+   "bytes": 460079,
+   "sha256": "6f02af44f035d1172a685478ff93f40a60827e29a7d32879f5cdd08177a41c14",
+   "licence": "CC0 1.0"
+  }
+ }
+}

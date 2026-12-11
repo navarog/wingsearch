@@ -1,0 +1,35 @@
+{
+ "bird": "Megaceryle alcyon",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf53",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 573, in the middle of the page. The picture is signed “L. A. Fuertes”.",
+   "agrees": true,
+   "remark": "The top of the page prints 573, and the figure stands in the middle band of the page, set right of centre with the text running down its left and the caption 'Fig. 388. — Belted Kingfisher.' beneath it. At the lower right of the figure, under the wing tip, I read the signature '-LAFuertes-': the capitals L, A and F are joined as a monogram and followed by 'uertes', between two short dashes, so the name is readable as spelled, though the full stops and spaces of 'L. A. Fuertes' are the line's own and are not on the figure. The author Coues and the year 1903 cannot be seen on these pictures; the page shows only the running head 'ALCEDINIDÆ — ALCEDININÆ: KINGFISHERS.' and the page number.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "coues1903-2-leaf53",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of a bird perched on a thin twig with fine needles, seen from the side and facing left. It has a long, straight, pointed bill, a ragged crest that stands up from its head, a white throat and collar, a dark band across the breast and small pale dots on its dark wings.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wash drawing of one bird perched on a thin conifer spray with fine needles, body in side view and head in profile facing left. I could see each thing the line names: the long straight pointed dark bill, the ragged spiky crest raised from the head, the white throat and collar, the dark band across the breast, and small white dots on the dark wing. It says nothing that is not there. It leaves out the white spot in front of the eye, the white underparts below the breast band, the dark tail crossed by rows of white spots, and the artist's signature under the tail at lower right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "coues1903-2-leaf53",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 573, in the middle of the page. The picture is signed L. A. Fuertes.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 573, beside the running head 'ALCEDINIDAE - ALCEDININAE: KINGFISHERS.', so the page number agrees. The figure sits in the middle band of the page, neither at the top nor the bottom, set a little to the right with the text running down its left side and the caption 'Fig. 388. - Belted Kingfisher.' beneath, so 'in the middle of the page' holds. In the lower right quarter, under the tail, I read the signature '-L A Fuertes-' between two dashes, the L, A and F drawn as a joined monogram followed by 'uertes', so the name is readable as spelled. The author Coues and the year 1903 cannot be seen on these pictures (the page shows neither), so that part was not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}

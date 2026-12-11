@@ -1,0 +1,26 @@
+{
+ "bird": "Chloroceryle amazona",
+ "files": {
+  "sections/wikipedia/Amazon_kingfisher.html": {
+   "url": "https://en.wikipedia.org/wiki/Amazon_kingfisher",
+   "fetched": "2026-12-07T14:43:12Z",
+   "bytes": 165525,
+   "sha256": "bd39415ecfe9f418ef8698ad1e8ca49b766274b2b3d03ce01d9f4cfba0843d95",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q456421.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q456421.json",
+   "fetched": "2026-12-05T05:29:22Z",
+   "bytes": 135389,
+   "sha256": "ad563e4f1de79f8780d388701dd062c91c727addaa92bbb329acf84ad208fddf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q456421.html": {
+   "url": "https://www.wikidata.org/wiki/Q456421",
+   "fetched": "2026-12-07T14:43:17Z",
+   "bytes": 482815,
+   "sha256": "49c675b1476fa5a79afdf6206248a63bede88f50ca194f7f40cffee5cf4bfd0d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

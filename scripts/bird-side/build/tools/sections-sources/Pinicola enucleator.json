@@ -1,0 +1,26 @@
+{
+ "bird": "Pinicola enucleator",
+ "files": {
+  "sections/wikipedia/Pine_grosbeak.html": {
+   "url": "https://en.wikipedia.org/wiki/Pine_grosbeak",
+   "fetched": "2026-12-07T12:52:47Z",
+   "bytes": 269781,
+   "sha256": "c1172cb650758a643e0d7ab6bcb2a497d17c2533dbe1cec10b27915e121475e9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q214571.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q214571.json",
+   "fetched": "2026-12-05T05:49:58Z",
+   "bytes": 174945,
+   "sha256": "574afbf373398aac49f6cfbd269ffa10bcf96f95a68613d6eed6227665c1644c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q214571.html": {
+   "url": "https://www.wikidata.org/wiki/Q214571",
+   "fetched": "2026-12-07T12:53:24Z",
+   "bytes": 619883,
+   "sha256": "56e294d224d67970ca4344a339f79a64e322d6e7a41417929353019aa19d7553",
+   "licence": "CC0 1.0"
+  }
+ }
+}

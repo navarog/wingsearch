@@ -1,0 +1,26 @@
+{
+ "bird": "Pica pica",
+ "files": {
+  "sections/wikipedia/Eurasian_magpie.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_magpie",
+   "fetched": "2026-12-07T15:11:48Z",
+   "bytes": 451806,
+   "sha256": "31745e9c7378e1f7b709248862fdcd39cca1afdac1967c26651a592cfe2c4f8e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25307.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25307.json",
+   "fetched": "2026-12-05T02:52:19Z",
+   "bytes": 230065,
+   "sha256": "62725ca85a1413d8be233df2d7221a8f12e9dc4db7c68d55dbf4eca23e3b98a0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25307.html": {
+   "url": "https://www.wikidata.org/wiki/Q25307",
+   "fetched": "2026-12-07T15:11:58Z",
+   "bytes": 824976,
+   "sha256": "a30eccdaa88944640578f1f36f6b7d30fa1384d688e20d970129662c0649a838",
+   "licence": "CC0 1.0"
+  }
+ }
+}

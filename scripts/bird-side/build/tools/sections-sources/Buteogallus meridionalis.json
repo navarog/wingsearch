@@ -1,0 +1,26 @@
+{
+ "bird": "Buteogallus meridionalis",
+ "files": {
+  "sections/wikipedia/Savanna_hawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Savanna_hawk",
+   "fetched": "2026-12-05T03:24:07Z",
+   "bytes": 150668,
+   "sha256": "74c0a2e2c47f5fc96e570590b34e93db0ab24b5f9c21dc40e1bf56a46392b5a8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q600791.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q600791.json",
+   "fetched": "2026-12-05T05:35:12Z",
+   "bytes": 136081,
+   "sha256": "973b42d673cde2a6486dacc49e3db9ec1e1dd39b83b43a6aedc4279c9196674c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q600791.html": {
+   "url": "https://www.wikidata.org/wiki/Q600791",
+   "fetched": "2026-12-07T14:45:15Z",
+   "bytes": 487003,
+   "sha256": "7b3fb2e5106fb66eea8937a2ab8104b7835ed3fcfb28334f84d8eb0b27118625",
+   "licence": "CC0 1.0"
+  }
+ }
+}

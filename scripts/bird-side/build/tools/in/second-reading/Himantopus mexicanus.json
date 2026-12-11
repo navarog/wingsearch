@@ -1,0 +1,52 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in small capitals with larger initials: Black-necked Stilt. Long-shanks. Lawyer. (n of necked and s of shanks are small capitals). The stress mark after 'mexica' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe. The mark is there in both; not counted as a difference.",
+   "words": "H. mexica'nus. (Lat. mexicanus, Mexican. Figs. 545, 546.) Black-necked Stilt. Long-shanks. Lawyer."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All figures and dashes agree; tibiæ has the ligature. The point in 3.25 is faint and seems to sit a shade above the line, and the point in 15.00 also looks slightly high beside the descending 5; both look like ordinary decimal points like the others on these lines, not certain.",
+   "words": "Length about 15.00; extent about 30.00; wing 8.50–9.50; tail 2.75–3.25; bill 2.50–2.75; tibiæ bare 3.00–3.50; tarsus 4.00–4.50; middle toe and claw 1.75–2.00."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "U. S. generally, like the Avocet, now rare eastward, though still rather common in Florida; abundant in the West, rather more southerly than the Avocet; in winter S. from Texas and Louisiana to West Indies and S. Am.; breeds indifferently in its regular U. S. range."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The apostrophe in water's-edge is a curly one in the print, as in the words; 3–4 has a dash.",
+   "words": "Nest a mere depression at the water’s-edge or on heaped vegetation just above the surface in shallow water; eggs 3–4,"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "pyriform, 1.60–1.85 × 1.15–"
+  },
+  "nest1-3": {
+   "same": true,
+   "words": "1.25; greenish-drab or pale brownish-olive to dark ochraceous, boldly marked all over with spots and splashes of blackish-brown; they resemble those of the Avocet, but average decidedly smaller."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Mantle, constituted by interscapulars, scapulars, and wings (above and below) glossy black, prolonged up back of neck and on top and sides of head, embracing eyes."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In life the long black wings fold entirely over the white upper parts and tail, so that the bird looks entirely black above."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "look2-2": {
+   "same": true,
+   "words": "Bill black; eyes and legs carmine, latter drying yellowish."
+  },
+  "look3-1": {
+   "same": true,
+   "words": "Chick, in down: Bill apparently blackish; legs pale. Under parts white; above prettily mottled with black, brown, and tawny or orange."
+  }
+ }
+}

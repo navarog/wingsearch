@@ -1,0 +1,26 @@
+{
+ "bird": "Argusianus argus",
+ "files": {
+  "sections/wikipedia/Great_argus.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_argus",
+   "fetched": "2026-12-07T16:29:04Z",
+   "bytes": 322463,
+   "sha256": "6faa9fa0aa4248d9a2a2a065d8e42553e5f38f38971fa4bb64ea54e82f5825cb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q652266.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q652266.json",
+   "fetched": "2026-12-05T05:46:32Z",
+   "bytes": 137420,
+   "sha256": "81e0ed72624a30396d17716da2324817d64c49b5b05c37a2f3e90b5a15976c74",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q652266.html": {
+   "url": "https://www.wikidata.org/wiki/Q652266",
+   "fetched": "2026-12-07T16:29:09Z",
+   "bytes": 502503,
+   "sha256": "f392d0391c47e7109cc8a35cccc48d09e4e26d18e894b2a6de68ca9a4a5ddd53",
+   "licence": "CC0 1.0"
+  }
+ }
+}

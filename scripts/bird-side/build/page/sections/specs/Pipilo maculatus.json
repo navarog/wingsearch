@@ -1,0 +1,771 @@
+{
+ "bird": "Pipilo maculatus",
+ "slug": "spotted-towhee",
+ "name": "Spotted Towhee",
+ "sources": {
+  "wikipedia": "Spotted_towhee",
+  "wikidata": "Q1586862"
+ },
+ "why": [
+  "The lead is the bird’s noisy search for food among dry leaves on the ground: the article tells it so, the book of 1840–44 found its form mostly on the ground too, and a child can hear it before seeing the bird. The nest on the ground stands right under it.",
+  "The page has no picture: the packet names no figure of the book. The book’s account is of one form, arcticus, its Arctic Ground-Finch, and every line that rests on it says so. The article writes the length and the weight as two ends with inches and ounces between them, so each end is a figure of its own; the days of building, sitting and growing up share one ruler. The map is filled from one sentence of the article, for the lands where the bird stays all year."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Noisy among the dry leaves",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird looks for its food down on the ground or among low plants. It is noisy about it: it has a habit of rummaging in the dry leaves.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1840–44 tells of one form of this bird, its “Arctic Ground-Finch”: found mostly on the ground or on bushes near it, and rarely going up into trees.",
+      "on": [
+       "H:s",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Even its nest is on the ground, or else low in a bush.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, from",
+        "stat": {
+         "id": "len-lo",
+         "fig": "17",
+         "unit": "cm",
+         "as": "17 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its length, up to",
+        "stat": {
+         "id": "len-hi",
+         "fig": "21",
+         "unit": "cm",
+         "as": "21 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "28",
+         "unit": "cm",
+         "as": "28 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Weight, from",
+       "stat": {
+        "id": "w-lo",
+        "fig": "33",
+        "unit": "g",
+        "as": "33 g",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight, up to",
+       "stat": {
+        "id": "w-hi",
+        "fig": "49",
+        "unit": "g",
+        "as": "49 g",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body is round and its tail long, dark and fan-shaped, with white corners at the tip. The eyes are bright red, the legs a dull pink.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Grown males are generally darker on the head, the upper body and the tail. Their sides are rufous and the belly white, with white spots on the back and white bars on the wings.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Females look much like males, with dark brown and grey where a male has black.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its homes are chaparral, brushy fields, open forests and dry forests of the uplands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Arid climates are not for it, so it does not live in the Sonoran Desert.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It tends to keep to chaparral that has not burned. Burned chaparral and forest lack cover on the ground and give it little chance to forage.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "A burn that is growing back, under 15 years old, has it again: the new undergrowth gives excellent cover.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "The book of 1840–44 has its form in shady and moist clumps of wood.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Spring and summer are its breeding season. Then it eats mainly insects, beetles of the ground, spiders, and other arthropods of the leaf litter.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The book of 1840–44 says its form feeds on grubs.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In autumn and winter it turns to berries, oats, seeds and acorns.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Where its woodland has bird feeders, it will come to them often.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Breeding_and_nesting/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Broods a season, at least",
+       "stat": {
+        "id": "broods",
+        "fig": "2",
+        "unit": "broods",
+        "as": "two broods",
+        "on": [
+         "wp:Breeding_and_nesting/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Building the nest",
+        "stat": {
+         "id": "build",
+         "fig": "5",
+         "unit": "days",
+         "as": "about five days",
+         "on": [
+          "wp:Breeding_and_nesting/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "12–14",
+         "unit": "days",
+         "as": "12 to 14 days",
+         "on": [
+          "wp:Breeding_and_nesting/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Young in the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "10–12",
+         "unit": "days",
+         "as": "10 to 12 days",
+         "on": [
+          "wp:Breeding_and_nesting/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The nest is the female’s work, and she alone sits on the eggs."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Most nests sit about 40 cm up, and seldom is one higher than 1.5 m.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nest is sturdy and bulky, built of twigs, leaves, grasses, stalks and strips of bark. Its lining is grass, pine needles, shredded bark and sometimes hair.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: greyish or creamy white, now and then with a green tinge. The spots are reddish brown and can make a wreath or a cap.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The writer of the book of 1840–44 had eggs of its form: pure white, with spots and markings of vermilion among larger spots of a neutral tint.",
+      "on": [
+       "size1",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its call may be harsher than the eastern towhee’s, and more varied.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The book of 1840–44 calls its form solitary and retired.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Each state is filled whole, and so is British Columbia, though the sentence names only its south. Of Arizona, the next sentence names the north.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-WA",
+      "US-OR",
+      "US-CA",
+      "US-ID",
+      "US-NV",
+      "US-UT",
+      "US-AZ"
+     ],
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "California",
+      "to": "Idaho"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "British Columbia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from one sentence of Wikipedia’s on where the bird stays all year: seven states, and British Columbia, of which it names the south. The United States and Canada are filled in these parts only; the breeding range across the north-west of North America is not drawn. Iowa and Minnesota, which the bird has only been known to reach, are not filled. The Columbia river and the Fur Countries are no areas of the map’s set.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across the north-west of North America. Seven states of the United States and the south of British Columbia have it all year round.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "South-western Minnesota and western Iowa are as far east as it has been known to spread.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates to the north and north-west of the United States and to south-western Canada to breed. North-western birds migrate east, to the plains in the middle of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The book of 1840–44 places its form on the Columbia river and northward to the Fur Countries, and calls it abundant and migratory.",
+      "on": [
+       "habitat6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Where the land is less built up, its main predators are snakes that live on the ground, because the nests lie on the ground.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The more snakes come upon a nest, the smaller the chance that its chicks fledge.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In built-up places, and in habitat close to them, house cats are its main predators.",
+      "on": [
+       "wp:Threats/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Cowbirds parasitize its nests.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The rim of its nest is level with the ground; the nest itself is 6.4 cm deep.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Up to 1995 the eastern towhee and this bird were counted as one species, with one name: the rufous-sided towhee.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It hybridizes with two other towhees, the eastern and the collared, where its range overlaps theirs.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An older name, now outdated, is the Oregon towhee. It was used most of all for one subspecies, oregonus.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is divided into 21 recognised subspecies.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1840–44 heads its account of one form “Arctic Ground-Finch”, with the scientific name Pipilo arcticus.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It says the Chinook Indians call the bird “Chlawa-th’l”.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the south-west its breeding grounds depend largely on coastal sage scrub, which hides it from predators.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the page ran long; Habitat keeps the desert and the burned land"
+  },
+  {
+   "say": "Elsewhere, winter may send some of the birds down to lower ground.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long; Range keeps the two moves the article tells more fully"
+  },
+  {
+   "say": "After a forest fire its numbers go down until the plants have grown back.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the page ran long; Habitat already tells how it leaves burned land and comes back"
+  },
+  {
+   "say": "Most of the birds that go east to the central plains go to the Great Plains.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long, and the article’s word for the part of those plains is hard to put plainly"
+  },
+  {
+   "say": "It also lives in wetland forests and riverside forests where these border upland forest.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "hard words for a child of ten; Habitat has four tiles"
+  },
+  {
+   "say": "It breeds in scrubland, in parks and in gardens of the suburbs.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; Range takes from the sentence where the bird goes to breed"
+  },
+  {
+   "say": "It is roughly as big as a gray catbird.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "says little to a child who does not know the catbird; the figures say more"
+  },
+  {
+   "say": "The eastern towhee has the same size and build, but not the white spots.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the spots stand under Size and look, the eastern towhee among the fun facts"
+  },
+  {
+   "say": "The book of 1840–44 says of its form that the female is smaller, and blackish-grey where the male is black.",
+   "on": [
+    "looks3"
+   ],
+   "why": "much the same as the article’s line on females; the page ran long"
+  },
+  {
+   "say": "The book of 1840–44 calls its form mostly black, with orange-red sides and white on the middle of the breast and the belly.",
+   "on": [
+    "looks2"
+   ],
+   "why": "the article’s line on the male says as much; Size and look has four tiles"
+  },
+  {
+   "say": "The book of 1840–44 gives its form a red iris, a brownish-black bill and reddish-brown feet.",
+   "on": [
+    "looks1"
+   ],
+   "why": "a list of colours; the red eye is told from the article"
+  },
+  {
+   "say": "An egg is a little oblong: 2 to 2.6 cm long and 1.7 to 1.9 cm wide.",
+   "on": [
+    "wp:Breeding_and_nesting/p2/s3"
+   ],
+   "why": "Nesting has four tiles; the sentence writes each end with inches after it, so the span cannot stand as one figure"
+  },
+  {
+   "say": "The book of 1840–44 measured eggs of its form: an inch and an eighth long, seven-eighths broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "Nesting has four tiles; the measure is above the article’s span, which the doubts tell"
+  },
+  {
+   "say": "A nest is usually 11 cm across.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s5"
+   ],
+   "why": "Nesting has four tiles, and the depth of the nest stands among the fun facts"
+  },
+  {
+   "say": "The place of a nest is usually an exposed one, but the nest is hidden while it is built.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s2"
+   ],
+   "why": "the sentence does not say plainly who hides the nest, or how"
+  },
+  {
+   "say": "The birds of Socorro Island are smaller, with grey upper parts, and some treat them as a species of their own, the Socorro towhee.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "needs “subspecies” and “species” explained, and names an island the map’s set does not have"
+  },
+  {
+   "say": "The book of 1840–44 passes on a report that its form was seen only on the plains of the Saskatchewan, where it arrives at the end of May.",
+   "on": [
+    "habitat1",
+    "habitat2"
+   ],
+   "why": "one traveller’s report inside the book; Range keeps the book’s own summary of where the form lives"
+  },
+  {
+   "say": "The book of 1840–44 says Mr. Swainson first described its form.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "Its names has two tiles with two lines each; the Chinook name is the rarer thing"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book: Audubon’s account is headed Arctic Ground-Finch, Pipilo arcticus, which he took for a species; the packet says it is the form arcticus of the card’s bird. Every line that rests on the book says “its form” or “one form”, and none is told of the whole species.",
+  "The book’s year: the citation gives 1840–44 for the volume, so the page says “a book of 1840–44”.",
+  "Length and weight: the article gives each as two ends, with the inches or ounces in brackets after each end. A figure must stand in its sentence in one unbroken stretch, so the page shows each end as a figure of its own (17 cm and 21 cm on the ruler, 33 g and 49 g as figures). No hedge is lost.",
+  "The wingspan: the article’s 28 cm stands alone; the card prints 28 as well.",
+  "Habitat: the article has the bird in chaparral, brushy fields and dry or open forests, and keeps it out of arid climates; the book of 1840–44 has its form in shady and moist clumps of wood. Both stand under Habitat, each as its source’s.",
+  "Food: the article names insects, spiders, beetles and more arthropods for the breeding season, and berries, oats, seeds and acorns after it; the book of 1840–44 says only that its form feeds on grubs. Both are shown. One sentence of the article on protein-rich food can be read two ways (only such food then, or such food only then) and is not used.",
+  "The eggs: the article has greyish or creamy-white shells with reddish brown spots; the book of 1840–44 describes eggs its writer had, of the form arcticus, as pure white with vermilion markings and larger spots of a neutral tint. Both are shown. The book’s measure (an inch and an eighth by seven-eighths, about 2.9 by 2.2 cm) is above the article’s span of 2 to 2.6 cm by 1.7 to 1.9 cm; neither measure is on the face.",
+  "The height of the nest: one sentence of the article has nests low in bushes or on the ground itself, most of them around 40 cm up; another has the rim of the nest level with the ground. The page tells both, the second among the fun facts, and cannot say from its sources how the two fit.",
+  "The clutch: the article’s three to five eggs stands as the figure. Wikidata’s “litter size” of 3.5 is no whole number and is not shown. Wikidata’s 13 days on the eggs names a work this site links and never copies, and is not shown; it lies inside the article’s 12 to 14 days.",
+  "“Broods a season, at least”: the generator knows no hedge “at least”, so the name over the figure carries it.",
+  "The map, the book: the book’s words fill nothing. “Columbia river” is a river (the banks of the Columbia, in another passage, are the same river), “northward to the Fur Countries” a direction and a limit with a name no area has, and “the plains of the Saskatchewan” the plains of a river, where the book’s witness only supposes that the bird breeds. The province of Saskatchewan is an area of the set and has the river’s name; it is not filled, for the book names the river.",
+  "The map, the sentences: one sentence of the article names seven states and the south of British Columbia as lands where the bird is all year. The states are filled by the clause “named”, British Columbia whole by the clause “part”. That is eight areas in two places, more than the guide’s six: the sentence names them one after the other.",
+  "The map, Arizona and California: the sentence that fills them names each whole. The next sentence has the bird residing in northern Arizona and in all of California but its south-east corner, and out of the Sonoran Desert. Both are filled whole; the line under the legend says that of Arizona the north is named.",
+  "The map, not filled: the United States and Canada as wholes, though the article has the bird breed across the north-west of the continent and migrate to the north and north-west of the one and the south-west of the other (the sentence that fills the map names parts the set has, so the two lands are filled in those parts only); Iowa and Minnesota, named with a hedge and as the eastern end, which would stand apart; New Mexico, named in a sentence about forest fires; Nebraska, the two Dakotas and Mexico, named in a sentence about hybrids with two other towhees, which the page tells without the lands; Socorro Island, a cut-off population on an island the set does not have.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "Threats: the article’s part of that name tells of predators (snakes, house cats); the page tells them under Conservation with the cowbirds, and says nothing of numbers rising or falling, of which the article is silent.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ]
+}

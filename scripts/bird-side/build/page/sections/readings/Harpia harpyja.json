@@ -1,0 +1,857 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Harpia harpyja",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No eagle alive today has bigger talons than this one.",
+   "key_sha256": "7d56acc19fc16f188f43262520fdd8afbfa7d601402fea74d039b7a0d93ba65b",
+   "note": "The ground says \"the largest talons […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "talon-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s talon, on average: 12.3 cm",
+   "key_sha256": "ffc084eccdfb5bb91d78a2f9fa723b74ec6ce2f8f1367d4251c185265f28dfba",
+   "note": "The ground says \"Mean talon size is … 12.3 cm (4.8 […]\". The number, the unit and \"on average\" all match.",
+   "rests_on": [
+    "wp:Size/p1/s9"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "talon-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s talon, on average: 8.6 cm",
+   "key_sha256": "ed23a54b07d476f3a76332c5a0a01233e5857c514a3b62b962e5466f1d5d2e68",
+   "note": "The ground says \"Mean talon size […]\". The number, the unit and \"on average\" all match.",
+   "rests_on": [
+    "wp:Size/p1/s9"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been recorded carrying prey of up to about half its own weight, and so can pluck a living sloth, or other large prey, off a branch.",
+   "key_sha256": "12734e0d50048b7b8cedcda03e2cfe68c044c29918a07ad1cf8672037297042f",
+   "note": "The ground's \"up to roughly […]\" is kept as \"up to about half\". \"This allows them […]\" carries the \"and so\" and the rest of the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wherever it lives, no bird of prey is bigger, and it is one of the largest eagles alive in the world.",
+   "key_sha256": "0c9fd86137932f1f939fec6691048c89765732f6d273b51b79064447bd6c4804",
+   "note": "The ground says \"the largest bird […]\". The line keeps the \"among\" hedge as \"one of the largest\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it may be: 86.5–107 cm",
+   "key_sha256": "071f47d2fd564df76e46c81e6478ad2ab69d59022c4326e224abe2e7ea917d47",
+   "note": "The ground says \"may measure from […] … in total length\". The span, the unit and \"may\" are kept, and the figure is the length.",
+   "rests_on": [
+    "wp:Size/p1/s7"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings may span: 176–224 cm",
+   "key_sha256": "b148f87ce06b553fea8d24b5b059ac7a867db9f2b44ab3fb05547893b9da08d2",
+   "note": "The ground says the eagles \"may measure … and have a […]\". The figure is the wingspan, and the sentence's \"may\" is kept.",
+   "rests_on": [
+    "wp:Size/p1/s7"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: usually 6–9 kg",
+   "key_sha256": "f1fdfef683a6e6f7820d20730f7e441dc626242bdd961e39f535a0275af37970",
+   "note": "The ground says \"Female harpy eagles […]\". The line's \"usually\" keeps that hedge.",
+   "rests_on": [
+    "wp:Size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a male may weigh: 4–6 kg",
+   "key_sha256": "2e9332f843e069c20f0c46f20a77dab0880e71c5e5378d18a2f507dcea72182b",
+   "note": "The ground says the male \"may range in […]\". The span, the unit and \"may\" are kept, and the figure is the male's.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is slate-black above and mostly white below, with a wide black band over the top of the breast. Its pale grey head wears a double crest.",
+   "key_sha256": "0511b49aa3312300121ac4d900f5b893b8308ce8fca19d7003c327dfd5e5c5c5",
+   "note": "The grounds give \"slate-black feathers\" above, \"underside is mostly white\", \"A broad black […]\" and \"head is pale […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually lives in tropical lowland rainforest, in the topmost layer of the treetops.",
+   "key_sha256": "8c70b4b8c719b4bf199fb5a708985724252234b2f07f4b09e8823e69a144763f",
+   "note": "The grounds say \"usually inhabits tropical […]\". The emergent layer is the topmost layer, and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not generally found in disturbed places and avoids humans when it can. But it regularly hunts over half-open forest mixed with pasture.",
+   "key_sha256": "e305584bd0b86094fa74995dbc249cd26d7a093386170de0d6e5f26cbde739c4",
+   "note": "The grounds say \"do not generally […]\". The hedges are kept, and \"hunts over\" fairly renders \"visit ... in hunting forays\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "gap-pg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest to nest, in parts of Guyana and Panama: 3 km",
+   "key_sha256": "6617f3841b3ebe32b443ffb06cd74895de3e0d3dde81f11ba351f88b51b56f40",
+   "note": "The grounds say \"In some parts […] ... away from one another\". The places, the figure and the hedge \"some parts\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "gap-per",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest to nest in Peru, on average: 7.4 km",
+   "key_sha256": "178afd3a6b5cd37f959dcd13f4e10d086bb989136fcee9f4eb317ef5f7d46dc2",
+   "note": "The grounds say \"In Peru, the […]\". The figure, the unit and \"average\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tree-living mammals are its main prey, and most of what it eats has been shown to be sloths.",
+   "key_sha256": "f4de3da3029b2e36bf4b05f3dd7cd454a6f3b4da2c4bc46cb7558b2cd83fe665",
+   "note": "The grounds say \"main prey are […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can hunt sloths of any size, even full-grown two-toed sloths weighing as much as 9 kg.",
+   "key_sha256": "bd52b457027ea8d366920f37b05c96267b83198d89e9f3676f89942c4e08993c",
+   "note": "The grounds say \"capable of hunting […]\". The line's \"as much as 9 kg\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "sh-sloth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sloths, share of prey in one study: 79%",
+   "key_sha256": "d681c84e84e9183be291a7b8e49d5d5053ba65d9cd163312bc001e48fc52b0bd",
+   "note": "The grounds say \"The researchers found […]\". \"In one study\" is carried by \"The researchers found\".",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "sh-monkey",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Monkeys, share of prey at Guyana nests: about 37%",
+   "key_sha256": "fb48ee6b7990fc09fd36589e04afa240ae15618246254485f4e90a1f603b31fb",
+   "note": "The grounds say \"At several nests […]\". The hedge \"about\" and the nests in Guyana are kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Monkeys are another main prey. It regularly takes howler, spider, capuchin, saki and woolly monkeys, among others.",
+   "key_sha256": "19a3ecbe9ac1061916489dd751a8f83afcaade08f4891cc970adc3a76e4a6560",
+   "note": "The grounds say \"Another major prey […]\" and list capuchin, woolly, saki, howler and spider monkeys among those \"regularly taken\". The line names a subset of these and adds \"among others\".",
+   "rests_on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Smaller monkeys like marmosets and tamarins it seems to pass by.",
+   "key_sha256": "6528ad5d57d49b6e41fb99c59e00b524a47a68a070c8cb7a5d96b63e2e720387",
+   "note": "The grounds say \"tamarins and marmosets […]\". The line's \"it seems to pass by\" keeps the hedge \"seemingly\".",
+   "rests_on": [
+    "wp:Feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In all, 116 kinds of prey have been listed. It also takes armadillos, opossums and squirrels, and reptiles such as iguanas and snakes have been reported.",
+   "key_sha256": "d1a7f796f4e8c817314b83227d7ffc5ea6390769024af80e20085a0a7e5c5930",
+   "note": "The grounds say \"list a total […]\". They name armadillos, squirrels and opossums as taken, and reptiles \"such as […]\" as reported.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p4/s3",
+    "wp:Feeding/p4/s6",
+    "wp:Feeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "02ba4454c4c9666068ec8c59db7b3809493076449e6901639439e4f8753ce44f",
+   "note": "\"The female harpy […]\" carries 2 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days an egg is sat on: about 56 days",
+   "key_sha256": "318d9b7fbbdc74363ead1f72e6ce0d2dd71030bf4673e82c1e8a3b89e001c84e",
+   "note": "\"incubated around 56 days\" matches \"about 56 days\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is large and made of sticks, 16 to 43 m up. It usually sits in a tree’s main fork and may be used for several years.",
+   "key_sha256": "07d246a8ce9ee05c3863629773e8065c8840ebb407c7ac5a45e1ae1a228da074",
+   "note": "The grounds give \"large stick nest\", \"usually in the […]\". The line drops the note on tree stature, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At 6 months the chick fledges. For 6 to 10 months more, its parents still bring it food.",
+   "key_sha256": "b0884aaed493c83a96c115eaa4588d0302cc502b168945ad11c43f3768483bf2",
+   "note": "\"fledges at the […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the first chick has hatched, the other egg gets no more attention and normally never hatches.",
+   "key_sha256": "2495e4bed315aa15259694339ebfce55ead166c9ef9fe87522fbb10cbe32e52f",
+   "note": "\"the second egg […]\" matches, and \"normally\" is kept. The line leaves out \"unless the first […]\", but that is covered by the kept hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair usually brings up just one chick, once in 2 to 3 years.",
+   "key_sha256": "7b3ff00a084d2f0759cd42f156410cdd8c3b924a88d13acce7540333e2e6cb6a",
+   "note": "\"usually only raises […]\" matches, with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often it hunts from perches: it sits briefly, watching for prey, then flies a short way to the next tree.",
+   "key_sha256": "445f7817ab04334a9a1a5654a54e7fe6a62959d7ebac2af7d3d5ea6f10b2106f",
+   "note": "\"Most commonly ... perch hunting ... scan for prey […]\" matches the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it spots something, it dives fast and grabs it.",
+   "key_sha256": "5943b27069028b3560ba98397388c2a6959783b96e1899603433b03108ba91d7",
+   "note": "\"Upon spotting prey […]\" matches the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Away from the nest it is mostly silent. At the nest, the grown birds give a piercing, weak, sad-sounding scream.",
+   "key_sha256": "97c85f88a88e89347aa71517131c1b9e8130841a9940283ef3071079843bcf68",
+   "note": "\"largely silent away […]\" matches \"mostly silent\", and \"adults give a […]\" matches the rest of the line.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guyana, Panama and Costa Rica are filled whole, though sentences speak of only some parts or areas of them.",
+   "key_sha256": "44ea68694da44cd02e8b9e8d36f469ff2588a237bea61e209de7ad76a0c1fc29",
+   "note": "The legend fills Panama and Costa Rica (Lives) and Guyana (Breeds) whole. The sentences say only \"some parts of […]\" and \"some areas of […]\", so the line describes the page correctly.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ranges from southern Mexico through Central America and into South America, down to Argentina. Everywhere it is rather rare and hard to find.",
+   "key_sha256": "33e55c8178f5067a0e7b2be4aebbb5c27def4b1332e1b0c9647c801e54d9ff4a",
+   "note": "\"Relatively rare and […]\" and \"from southern Mexico ... south through Central […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico it today probably lives only in Chiapas. Argentina has it only in the forests of one province, Misiones.",
+   "key_sha256": "efd41baa7d4d0a0b381b9e0d5a6b4456645e03551c269bc85c905f7661149cb3",
+   "note": "The line keeps the hedge of \"today probably occurs […]\", and \"in Argentina, it […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is commonest in Brazil, and found in every part of that country.",
+   "key_sha256": "8597e8e21dbab9f83bf760dbdc3acdad9187aa561f85b32a11b3fbeb6993a405",
+   "note": "\"most common in […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Central America it has nearly died out, apart from some areas of Costa Rica and Panama.",
+   "key_sha256": "0084e8e91bfd38b4f9fc43fa3a1e41774bbcac9505d23e1d465ff7a37a29aadf",
+   "note": "\"With the exception […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted as critically endangered in Central America and Mexico, and as vulnerable or near threatened in most of its South American range. The Peregrine Fund now accepts “near threatened”.",
+   "key_sha256": "6ebb67876ea25fd05dd23c7c2fe1aef9852dcf7472fe53042f2c9b934a789485",
+   "note": "The grounds say \"considered critically endangered […]\" and \"near threatened or […]\". They also say the Peregrine Fund \"now has accepted […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p2/s4",
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chief threat is the loss of the places it lives in, as cattle ranching, logging, farming and prospecting spread.",
+   "key_sha256": "837655fe443030f4f3dbc9c29a0a88ca1beea9fbe6ecb92d4aa0cf89f84a18b2",
+   "note": "\"threatened primarily by […]\" carries the line; the order of the four causes does not matter.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also hunted: because it is so big, it counts as a real danger to farm animals or a supposed danger to people.",
+   "key_sha256": "526ea86e555896e0ce3b808762098d5915d9dfc739e2c99a2ac1bb6b3d6a2b47",
+   "note": "\"hunted as an […]\" carries the line.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It still lives over a large area, but its range and its numbers have shrunk a great deal.",
+   "key_sha256": "1c0cb0f6f4120cca866d5b1e0fd0952a7b25de0c41fb1ca215b50a4ffe2bacdd",
+   "note": "\"still occurs over […]\" carries the line.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A project of the Peregrine Fund in Panama bred harpy eagles in captivity and set 49 of them free.",
+   "key_sha256": "c1632f6fd07b63e0c0ab4ab3366087aecdad16875f724f84cd2b8f129ec10097",
+   "note": "\"In Panama, the […]\" carries the line. Leaving out Belize is an omission, not a fault.",
+   "rests_on": [
+    "wp:National_initiatives/p2/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The makers of the Harry Potter films took the harpy eagle as their model for Fawkes, the phoenix.",
+   "key_sha256": "24ddee9b283e0eaa71940a76873f59b906bc7ada7559959c7b412f871e3a3a14",
+   "note": "The grounds say the eagle \"was the […]\". Saying the film makers took it as their model is a plain rewording of that.",
+   "rests_on": [
+    "wp:In_human_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Panama has made it its national bird and shows it on the country’s coat of arms.",
+   "key_sha256": "51274de4eadc56d1c1abc909dd7ddb36db13f54e9a71d24295409cad26b8334a",
+   "note": "The grounds say it \"is the national […]\".",
+   "rests_on": [
+    "wp:In_human_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often nests in the crown of a kapok, one of South America’s tallest trees. Many cultures there think it bad luck to fell a kapok, which may help keep the eagle’s home safe.",
+   "key_sha256": "1638673207736a6296aab3c7a643f5037303db72be083af72f65fa77d9bf95e7",
+   "note": "The line keeps both hedges. The grounds say \"often builds its […]\" and that felling it is \"considered bad luck\" in \"many South […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus was first to describe it, in 1758, as Vultur harpyja.",
+   "key_sha256": "3b52955bab8aaae639fa2ed97b949e1533bde1789c26b5977a531ddd9722496f",
+   "note": "The grounds say it was \"first described […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both “harpy” and harpyja go back to an Ancient Greek word, harpyia: the harpies of Greek myth.",
+   "key_sha256": "53c1a9c638e6c5ad81dead1d6bb2bedcf0879f7d4d206e2c780209d306fd15ef",
+   "note": "The grounds say harpyja and \"harpy\" \"both come from […]\" and \"refer to the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Those were wind spirits said to carry off the dead, with a woman’s head on the lower body and claws of a bird of prey.",
+   "key_sha256": "0e461ddaee57cfbe2660e4e34e45b87fae26c272a18d2cd3a4173e15a8e52bed",
+   "note": "The grounds say they were \"wind spirits […]\". The line's \"said to\" keeps the hedge, and its wording, though loose, carries the same description.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is American harpy eagle. That tells it apart from the Papuan eagle, a bird sometimes called the Papuan harpy eagle.",
+   "key_sha256": "7523ecb0648fbd3621a2141006bbd252c326b8332d0bfca0d64c4d4a69554fef",
+   "note": "The grounds say it is \"also […] ... Papuan harpy eagle\". Leaving out the New Guinea name is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. Of Mexico only Chiapas is filled. Argentina is not filled: the bird lives there only in the province of Misiones, which has no fill of its own. Central America and South America are filled only in the lands the legend lists. Guyana and Peru are marked “Breeds” for sentences about nests.",
+   "key_sha256": "29ba8309f965df65b593d515a7f2b18242f5356f884ae626a11beb14b86da400",
+   "note": "Most of the note matches the map as given: Lives Brazil, Panama, Costa Rica and Chiapas; Breeds Guyana and Peru, from the nest sentences. But the grounds do not give the map's set of areas, so they cannot show that Misiones \"has no fill of its own\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p2/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a84df9596e36773af18ea6020e5f23ab2c0ef57046f20ff3805206b93d3c9115",
+   "note": "The sentence says \"most common in […]\". It names Brazil as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "73c9a35be37e23f77d7016083e519ba7464284ad633d133bdebfcce493e53c18",
+   "note": "The sentence says \"They can still […]\". That states without a hedge that the bird is present in Panama.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "78fe66d9c323ffc403512ece2c118fdb1fce955e1a12a5a01731de46a4b67dc2",
+   "note": "\"They can still […]\" says the bird is present there, which carries the fill under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chiapas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chiapas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3f507f89a43d192b9a1bf90e7ab99738d26fc9ae21489c486f8f7c722c49b190",
+   "note": "\"the harpy eagle […]...)\" names Chiapas as a place where the bird is found, with no hedge on it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guyana” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Guyana”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8839523afe99dac8794e073e484ae0511637180a021fb1075f079eb52a06a600",
+   "note": "\"In some parts […]\" means it nests in Guyana. It names only parts of the land, which under the rule fills the whole of it as Breeds.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c6a840050ce74e79b5cdec0046077dd95b78266d00e1d3c14ce3fde2db8db631",
+   "note": "\"In Peru, the […] ... each breeding pairs\" says the bird nests in Peru, which carries Breeds.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "40d494a74a7aa83a542cff1053f888c5e2b854b45e2d2961528583850cc9bf6e",
+   "note": "\"considered vulnerable by IUCN\" agrees with Wikidata's status and gives no newer year. The CITES listing is not a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e75f5f2051741d549b1d4872f67b775d1466b3826c2203c304c180810aca80c0",
+   "note": "\"critically endangered in […]\" are statuses within Brazilian states, not the bird's Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d696b43ff19a53247953ea129a5665b4d87f58768ad2608f139ced6265add049",
+   "note": "\"nearly extirpated from […]\" describes the bird's range and states no Red List status.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "adc7d726a8814d991521e99b966f6a259f945372d107187883dcb0700d24dfcf",
+   "note": "\"all-but-extirpated […]\" concerns a local population and states no Red List status.",
+   "rests_on": [
+    "wp:National_initiatives/p4/s1"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The biggest talons among living eagles",
+   "key_sha256": "b768afb8a0885b47ff1f095d7c2c75a3197b77916f31830943706bce49f42630",
+   "note": "\"They possess the […]\" carries the title. The items under it (the talon sizes, carrying up to roughly half its body weight, \"among the largest […]\") are what the bird is known for.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Size/p1/s9",
+    "wp:Size/p1/s9",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cbfb1fa9bac5c88d337ab6bcfd06f310131174b3055f4bd49734324768d96363",
+   "note": "Everything under the title is length, wingspan, weights (\"86.5 to 107 cm\", \"176 to 224 cm\", \"6 to 9 kg\", \"4 to 6 kg\") and plumage, all of which is size and look.",
+   "rests_on": [
+    "wp:Size/p1/s7",
+    "wp:Size/p1/s7",
+    "wp:Size/p1/s1",
+    "wp:Size/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\" and the page shows \"platform\" under the label, so \"On the game card, the nest is:\" claims nothing more than its grounds.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Harpia harpyja",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of Mexico only Chiapas is filled. Argentina is not filled, nor is its province of Misiones, the only part of it where the bird lives. Central America and South America are filled only in the lands the legend lists. Guyana and Peru are marked “Breeds” for sentences about nests.",
+   "key_sha256": "39a1867d46bf250e90a09fb63f93778abdf9845ccf1819cb329b6f3fcd40bc74",
+   "note": "The map lists Lives: Brazil, Panama, Costa Rica, Chiapas and Breeds: Guyana, Peru, which matches the note. The Breeds fills rest on nest sentences: \"active nests\" in Guyana and \"distance between nests\" and \"breeding pairs\" in Peru. \"In Argentina, it […]\" carries the line that Misiones is its only part of Argentina, and neither is filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p2/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  }
+ ]
+}

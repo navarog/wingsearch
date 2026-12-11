@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "MALURUS MELANOCEPHALUS, Vig. and Horsf. Black-headed Wren."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Small type. The last figure is read as 'xiv.'; its 'v' is a little heavy and blurred, so that letter is not read with full certainty.",
+   "words": "Scarlet-backed Warbler, Lewin, Birds of New Holl., pl. xiv."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "I have never seen the Black-headed Wren from any other locality than New South Wales, and I am consequently led to believe that the south-eastern portion of Australia is its peculiar and limited habitat."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It is a local species, not being generally diffused over the face of the country, like several other members of the group, but confined to grassy ravines and gullies, particularly those that lead down from the mountain ranges."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "I obtained several pairs of adult birds in very fine plumage in the valleys under the Liverpool range, all of which I discovered among the high grasses which there abound; but as the period of my visit was that of their breeding-season, I never observed more than a pair together, each pair being always stationed at some distance from the other, and in such parts of the gullies as were studded with small clumps of scrubby trees."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The Black-headed Wren has many actions in common with the M. cyaneus, and like that species carries its tail erect: it also frequently perches on a stem of the most prominent grasses, where it displays its richly-coloured back, and pours forth its simple song."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "I did not succeed in finding the nest, although I knew they were breeding around me: it was probably placed among the grasses, but was so artfully concealed that it completely baffled my efforts at finding it."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'tail-feathers' is divided at the line end after 'tail-'; the same compound stands with its hyphen inside the next line of the print, so the hyphen of the words agrees.",
+   "words": "In their winter dress the sexes very nearly resemble each other; but the males may always be distinguished by the black colouring of the bill and tail-feathers."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The flight of this species is feeble and not protracted; but, on the contrary, its powers of running and creeping are very considerable."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The breeding-season probably commences in September and continues until January; its food is insects of various kinds."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'velvety' is read with one 't'; the type is small at this place but the letters are clear enough.",
+   "words": "The male has the head, all the under surface, wing-coverts, upper tail-coverts and tail deep velvety black; back of the neck, scapularies and remainder of the upper surface rich orange-scarlet; bill black; eyes blackish brown; feet fleshy brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The words end before the semicolon that follows 'reddish brown' in the print.",
+   "words": "Female brown above, paler beneath; bill brown; base of the under mandible reddish brown"
+  }
+ }
+}

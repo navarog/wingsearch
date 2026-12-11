@@ -1,0 +1,830 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco eleonorae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This falcon breeds late, in late summer, and for a reason: it is a specialist at hunting migrating birds, and that is when they pass through the islands of the Mediterranean.",
+   "key_sha256": "7f2150affab6ee06c5e3567080ef85d9324c978c209ed87ec3fe4220ac6b27b6",
+   "note": "The grounds say \"a delayed breeding […]\". The line keeps the time, the reason and the place.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only a few species breed in early autumn, and this falcon is one. It feeds its chicks on other migrating birds, which are plentiful at that time.",
+   "key_sha256": "1b7ef23a17a95613a67ec3cabd110caea5eba27b3de796d0752f361f7867ace2",
+   "note": "\"one of the […]\" carries the line. Dropping \"unique\" is only an omission.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much of the time the birds cruise along the cliffs of the coast, beating their wings steadily, on the watch for migrants that arrive tired.",
+   "key_sha256": "a007ebf659f2b01b07093627998f98b7340d0c3a52799650874811c23303aba9",
+   "note": "\"Birds spend much […]\" is restated with its hedge (\"much time\") kept.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 36–42 cm",
+   "key_sha256": "53c5cd8b5936110afafd06b265e85f39bd5d00092890ad087f726cfd647d91a1",
+   "note": "The sentence gives \"36–42 cm […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 87–104 cm",
+   "key_sha256": "16b455cee2954e8e3f7a2c545b8b885e9602c5ddd03444312a29b51fc74d642e",
+   "note": "The sentence gives \"an 87–104 […]\". \"Wings spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With long pointed wings, a long tail and a slim body, it has the shape of a big Eurasian hobby, or of a small and slender peregrine falcon.",
+   "key_sha256": "59b8ac3bcb1a9dc164d41a59b56c8460c35d3a1793aecc0659288ec5aa6cda3b",
+   "note": "\"shaped like a […]\" is matched in full.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird also looks like a big young hobby, but its pale underparts stand out against darker wingtips.",
+   "key_sha256": "c03dfaa713e3142ad85102d63692c718a1787fbb612bfee3d0c0d92c4a766a96",
+   "note": "\"Young birds are […]\" carries the line. Leaving out the wing coverts is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes in two colour forms, called morphs. In the dark morph a grown bird is sooty brown all over.",
+   "key_sha256": "31c5bfb7b021443f47e7eadfb459b0fc6e44594959b7e399d6324979c3c07dee",
+   "note": "\"There are two […]\" carries the line. Omitting the black underwing coverts is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The light morph has buff underparts; apart from that it looks more like a young Eurasian hobby.",
+   "key_sha256": "2460e7b68db9973f73e3c87ea2ff1eb154626156bdf3e07d8213eec4a5e69a2e",
+   "note": "The grounds say the light morph \"has buff underparts […]\". The line's \"apart from that\" makes the buff underparts the only difference from a juvenile hobby, which the grounds do not carry.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its breeding places are islands of the Mediterranean. It nests on cliffs along the coast.",
+   "key_sha256": "f5e00854d0bbdccb7cb62b70eaf611d27527d7bded00c6666e749ef12bedc2bb",
+   "note": "The grounds say it \"breeds on islands […] ... but also in ... the Canary Islands\", and the Canaries are not Mediterranean. The line \"Its breeding places are islands of the Mediterranean\" can be read as all of its breeding places. The nesting clause matches \"It nests on […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Feeding_and_breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mozambique and Madagascar, too, it is a bird of the coast.",
+   "key_sha256": "c4ec4183c9c19ea98507eba8041fca7ec02aa61ce08c0d37a0222491bd8fe12a",
+   "note": "The grounds say \"It also lives […]\", and the line keeps both lands and the coast.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big insects such as dragonflies are eaten on the wing: the falcon passes them from its claws up to its beak as it flies.",
+   "key_sha256": "d5e35c31f961513888c9ae32c5e3dae2b572cf781925966a43181e8b313160c7",
+   "note": "The grounds say \"large insects, such […]\"; the line says only that in plainer words.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches small birds in the air, by speed and by acrobatic flying.",
+   "key_sha256": "8f76a38c604a1cb52128fd44c85ef10368a3bc832bd0e4aab583c1c48fb37e98",
+   "note": "The grounds say \"captures small birds […]\"; \"acrobatic flying\" is a plainer word for the same thing.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it has been seen feeding on bats.",
+   "key_sha256": "58c38fa8183ae1635783b4adec8272bfd2caae0c61b8542a00e0b44e87f93ecc",
+   "note": "\"Now and then it has been seen\" keeps the hedge and the sense of \"Occasionally, it was […]\".",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 4 eggs",
+   "key_sha256": "e3403daff1a631c8a720ce8a058317972a3f6e2b049ce3cc3c53c90ddf2d4d61",
+   "note": "The figure has the same number and hedge as \"laying up to […]\", and these eggs are the clutch.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is on a cliff on the coast.",
+   "key_sha256": "d8afa52ead77821228bde947b0f8d1cdfc1d7eeb403134cc9f42353fd001fe2a",
+   "note": "The grounds say \"It nests on […]\", which the line restates.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few kinds of falcon nest in colonies; this one does.",
+   "key_sha256": "3fa07c61d45691ce9e5db2a53af19b2482c23a384abdc8069c97810f895b2f32",
+   "note": "The grounds say \"one of the […]\"; the line adds no \"only\".",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lays four eggs at the most.",
+   "key_sha256": "d23cb42b64e7fb957cf23c7c4f7794e954a43d06fe2a00eeb474f8c9e91648d6",
+   "note": "\"four eggs at the most\" means the same as \"laying up to […]\".",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is kek-kek-kek, typical of a falcon.",
+   "key_sha256": "8945becf49b98281c5cbdb299c288e0099447cc972be3c4b061e6409abe5a374",
+   "note": "The grounds say \"The call is […]\", which the line restates.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "trip",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One journey, one way: up to 9,000 km",
+   "key_sha256": "ba245130a8cd8c505d82d0431087cbf6d307e2d7a6093578d5d7bd1c172a8506",
+   "note": "The grounds say \"has reached up […]\"; the line keeps the number, the unit, the \"up to\" and the one-way trip.",
+   "rests_on": [
+    "wp:Migration_route/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its route was found only recently, by tracking birds by satellite. It runs inland across Africa: over the Sahara Desert and the rainforests at the equator.",
+   "key_sha256": "2835524aa44fadfba9208ad3dd6b06b845a804aaf108a5cbcb1b0c81002bdd69",
+   "note": "The grounds say 'recently discovered', 'satellite telemetry', 'inland through the […]' and 'through the Sahara […]'. The line says nothing beyond these.",
+   "rests_on": [
+    "wp:Migration_route/p1/s2",
+    "wp:Migration_route/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before that, the route was thought to follow the coast: birds of the western Mediterranean were supposed to fly to Suez, then southward along the Red Sea and over the Horn of Africa.",
+   "key_sha256": "e6b8ae5ba219e7cc6b6b4766753500ef1b33d9bbd9755c6532185998b73297c1",
+   "note": "The grounds say 'Traditionally it has […]', and give the same route via Suez, the Red Sea and the Horn of Africa. The line keeps that hedge ('was thought', 'supposed to').",
+   "rests_on": [
+    "wp:Migration_route/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Greece and Mozambique are filled whole, though the sentences say less: the birds breed on islands off Greece, and in Mozambique they live on the coast. The Balearic Islands are filled for Ibiza alone.",
+   "key_sha256": "a58f13191d1026bc70cd27cafe1a92cbf7351db10c47b1a18c2e65663ba05a7b",
+   "note": "The legend fills Greece, Mozambique and the Balearic Islands, and the sentences say 'islands ... off Greece', 'coast of ... Mozambique' and 'Ibiza'. The line correctly says the map fills more than the words carry.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on Mediterranean islands, above all on those off Greece: two-thirds of all Eleonora’s falcons breed there.",
+   "key_sha256": "0041002a7a2ce0414a42f0266ba181ab5e3ba2cbeeacfbd9036503e30d81f1f4",
+   "note": "The grounds say 'breeds on islands […])', which the line restates faithfully.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also breeds in Cyprus, on Ibiza and in the Canary Islands, and on islands off Algeria, Morocco, Croatia, Italy and Spain.",
+   "key_sha256": "b6b2d8097dcb1b97a4a4912189d7946b4d155d3064ffbe1bd5f1a6714a7983a4",
+   "note": "The grounds say 'also in Cyprus […]'. Read in context, 'off' means islands off those countries, as the line says.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates a long way: it spends the winter in Madagascar.",
+   "key_sha256": "d539b3654944d676179158ad7f93b265ac8a5942c90d313e5e99ba3d9e2b55e9",
+   "note": "The grounds say 'long-distance migrant […]', which matches the line.",
+   "rests_on": [
+    "wp:Migration_route/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North of its range it is a rare stray.",
+   "key_sha256": "890fe1ab9716bdae40e90ddb54c15228f58405e872995b943c1e9cb33ecf90bf",
+   "note": "The grounds say 'rare as a […]', which matches the line.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "tilos",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of the world’s birds that breed on Tilos: 10%",
+   "key_sha256": "31846d15b97d9a553caae5e97dbc010e8987db0b4c9003d67c8b02fab4208d30",
+   "note": "The grounds say Tilos 'is the breeding […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Tilos, an island in the Dodecanese, 650 pairs breed. So says research by a nature programme of the European Union and the Hellenic Ornithological Society.",
+   "key_sha256": "8bdec2b5dc3967e96d9985d13828c82171714208b446b388057faa9659fabbd4",
+   "note": "The grounds say 'Six hundred fifty pairs ... breed on this […]'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has recently been seen keeping small birds as living prisoners. It catches them, pulls out their flight feathers, and feeds them to its young, sometimes days later.",
+   "key_sha256": "911f58bb569aaedccec24d541e94687873f85f8ff019ac6a016585aca9ff40bf",
+   "note": "The grounds say 'recently observed catching […]'. The line keeps 'recently' and 'sometimes'.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the kinds of birds, it is the only one that does this.",
+   "key_sha256": "a7aa006ef2fcb3a3695cdfc4824f96c6a8b1d8a992aa2508d387c8fb78adbbd0",
+   "note": "The grounds say 'This is unique […]' of catching and imprisoning […]. 'The only one of all the kinds of birds' says the same.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p1/s2",
+    "wp:Feeding_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Mogador Island in Morocco, researchers found these falcons shutting live prey into cracks in the rock, to eat later.",
+   "key_sha256": "ac4a80eabaeede9b2ec62a083b74a98346c532feb88174337225abce76ce98e2",
+   "note": "The line matches 'researchers found that […]' on Mogador Island, Morocco.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1392 Eleanor of Arborea gave the nests of hawks and falcons protection from illegal hunters. No ruler in history had done so before her.",
+   "key_sha256": "b0ab594ff69955195455701c0f36b2a24b3a943253058a2d8c60a4122e1a59a2",
+   "note": "The grounds say 'in 1392 ... became the first […]'. 'No ruler before her' restates 'first ruler in history'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eleanor of Arborea, the national heroine of Sardinia, lives on in the bird’s English name and in eleonorae, its species name.",
+   "key_sha256": "666a71aa4961eea92387d023705eba071865e2582207b264bc63254b12b511de",
+   "note": "The grounds say 'The English name […] ... national heroine of Sardinia'. 'Lives on in' plainly restates 'commemorate'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falco, the first word of its scientific name, is the name of its genus. It comes from falx, a Late Latin word for a sickle, and refers to the bird’s claws.",
+   "key_sha256": "2e08e5bd6d0b27dff357f51c34b4e9de0e4f99737b3f2231df3bf5de0745a198",
+   "note": "The grounds say 'The genus name […]', and the binomial 'Falco eleonorae' puts Falco first.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hobbies are a rather close-knit group of falcons that resemble each other, and this bird belongs to them.",
+   "key_sha256": "ee022dba2278458ea2f8fffc675c33339fe74d8ef77d21c9e702d8c6a958ee82",
+   "note": "The grounds say 'It belongs to […]'. The line leaves out the subgenus remark, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times the sooty falcon is called its nearest relative. Both surely come from the same lineage, but it seems they are not close sister species.",
+   "key_sha256": "f2f29b2e4c10868802a1d81048a814b13c809e530eb91c450902114d72e8db06",
+   "note": "The line keeps every hedge of the grounds: 'sometimes considered its […]' and 'do not seem […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird today, or whether its numbers rise or fall. Read for it: Wikipedia, “Eleonora's falcon”, the revision of 16 November 2026: no sentence speaks of either; one tells of a ruler who shielded the nests of hawks and falcons from hunters in 1392. Wikidata, item Q212243, as it stood on 7 December 2026: the status alone.",
+   "key_sha256": "0df590f65c6a51c4bb57966d4435761b0e00484c11fea9870da71499a78e6ced",
+   "note": "No sentence, list, caption or box row of the article speaks of a present threat or a population trend; it gives only counts (two-thirds, 650 pairs on Tilos) and 'Least Concern' in the box. Wikidata has only P141 least concern on these matters, and s4 tells of the 1392 protection, as the line says."
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s. The female is the heavier.",
+   "key_sha256": "d09b8ae57276516da882284c8280045c9a97c514c5e7a96eb933ea84ab9d96e9",
+   "note": "Both weights are Wikidata's adult weights: male 280.5 gram and female 388 gram. 388 is more than 280.5, so the female is the heavier.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”.",
+   "key_sha256": "43cbe537e1e26994061f29777024d8f4440e7a90211f48818d1646fb6d836040",
+   "note": "The picture is a beetle (scarab) and is judged a 'stand-in' for 'large insects'. The note claims only that it stands for the word, not that the bird eats beetles; the article's example is dragonflies.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s. Algeria, Morocco, Croatia, Italy and mainland Spain, named in the second line below, are left plain: the sentence speaks only of islands off them. Madagascar is drawn as a winter land.",
+   "key_sha256": "f4bbb2fd8c0a4ceb5f1e1ee3c55a2d073f7134f39c550dfb10ee64f15128263e",
+   "note": "The map in its rule's words fills Mozambique, Greece, Cyprus, Canary Islands, Balearic Islands and Madagascar (winters) and leaves Algeria, Morocco, Croatia, Italy and mainland Spain unfilled. The sentence says only 'off Spain, Italy […]', so the note matches its grounds.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Migration_route/p1/s1",
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Migration_route/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Greece” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Greece”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a599f868c6ef2ac65c74b5bfa93ff607e42b3925a4a56b0c7313f9d982a1474c",
+   "note": "The sentence says the bird breeds 'on islands […]'. It does not say outright that these islands belong to Greece, and the same 'off' wording leaves Spain, Italy and the others plain.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cyprus” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Cyprus”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e4c75114fc632a44133814e1fffed079574486f18eb7a174426bc86f0ff31a6c",
+   "note": "'but also in Cyprus' names Cyprus plainly as a breeding place.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canary Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "39ab7d042b3e497bc6de1749c7f995d2b9cda4d2c8c86e57985991bf7aa5fff4",
+   "note": "'but also in ... the Canary Islands' names the Canary Islands as a breeding place.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Balearic Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ibiza”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7b97a1c9a39dbfcbfe34b0df6401ad9619b471031215fdeae47101bee3be4972",
+   "note": "'but also in ... Ibiza' names Ibiza as a breeding place. Ibiza is one island of the Balearic Islands, a part that fills the area whole under the rule.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madagascar” is filled and listed under “Winters”, for these words of Wikipedia’s: “Madagascar”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "95735dee8f4046d5a07819b99d262ac8ab0d05b2fa19a4110c66d2b6cd63762c",
+   "note": "'a long-distance […]' names Madagascar as the bird's winter land.",
+   "rests_on": [
+    "wp:Migration_route/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mozambique” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mozambique”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9a0f73c38dc74e6a5d7aaac38e2f1e833ace40be180c50af749e60bc317974d0",
+   "note": "'It also lives […] ... Mozambique': the coast is only a part of Mozambique, which under the rule fills the land whole for 'Lives'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The late nester",
+   "key_sha256": "985ca3f4ab9b0030d0124b3c52129d8683253542285d1453f2bc4b78e2991102",
+   "note": "'has a delayed […]' and 'one of the […]' carry 'The late nester'.",
+   "rests_on": [
+    "wp:Feeding_and_breeding/p2/s1",
+    "wp:Feeding_and_breeding/p2/s5",
+    "wp:Feeding_and_breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male weighs",
+   "key_sha256": "9f2ea34dc2ba22c407cd8cfd5afb386493a0770b26ed8348b3aedb7a6e02b1d0",
+   "note": "Wikidata gives 'mass: 280.5 gram', marked male organism and adult weight, which matches 'A grown male weighs'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female weighs",
+   "key_sha256": "464b84e8aa0bf6b392176898afca0dcbd7a105aad7172da6683c1df7aa41002a",
+   "note": "Wikidata gives 'mass: 388 gram', marked female organism and adult weight, which matches 'A grown female weighs'.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e75320b3336a2eb1de9a76dd93eb7f9f389f71393964046013ae98628a6846ba",
+   "note": "The title stands over the length (36–42 cm), wingspan (87–104 cm), Wikidata's adult weights, and lines on shape, young birds and the two colour morphs. All of these are size or look, so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The words introduce what the game card prints, and the card prints 'nest: ground'. The label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and relatives",
+   "key_sha256": "b3d7824416b1db7680598b267ca35ed15d4a7833a0850c70a403ee329d2720e5",
+   "note": "Under the title stand the naming after Eleanor of Arborea, the origin of the genus name Falco, membership of the hobby group, and the sooty falcon as a possible closest relative. All of these are names or relatives, as the title says.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The light morph looks more like a young Eurasian hobby, though its underparts are buff.",
+   "key_sha256": "6d6b12ffa9a675a80e911b76ae9db2d29ea1e723904f59d20ff907929095f5cd",
+   "note": "The ground says \"The light morph […]\". The line drops the underwing contrast, which is an allowed omission.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds on islands, and nests on cliffs along the coast.",
+   "key_sha256": "b7a3c9c2ac1bcd0319e41fc4b2d07269a6fcd2951729045b7f4416fbfe989915",
+   "note": "The grounds say \"breeds on islands […]\" (and in Cyprus, the […] and Ibiza, all islands) and \"It nests on […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Feeding_and_breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled only for sentences of Wikipedia’s. Greece is filled because the sentence says that two-thirds of all these falcons breed there. Algeria, Morocco, Croatia, Italy and mainland Spain, named in the second line below, are left plain: the sentence speaks only of islands off them. Madagascar is drawn as a winter land.",
+   "key_sha256": "caa4d9ecf443da82141a0944f3e6cf733ca8f976500faf4c27e7792de1f6e7d2",
+   "note": "The sentence puts the breeding \"on islands … off Greece (where […])\", the same \"off\" wording it uses for Spain, Italy, Croatia […]. So the stated reason for filling Greece and leaving the others plain rests on reading \"where\" as Greece itself. The Madagascar winter fill (\"wintering in Madagascar\") is borne out, and the grounds cannot confirm which line is \"the second line below\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Migration_route/p1/s1",
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Migration_route/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Greece” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Greece”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "64fa782eccc22a210c7155c121f9be735ddd37b2fd6c08d9d9b8b0599c21aeae",
+   "note": "The sentence names Greece as the place \"where two-thirds […]\", without a hedge, so the land can carry the Breeds fill.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "66b442a33e8ec859b139688fd42c616c4dd6cbc0ef1f61c80d33e9f2c6b29147",
+   "note": "Everything under the title is either a size (36–42 cm long, 87–104 cm wingspan, Wikidata adult weights of 280.5 g male and 388 g female) or a description of shape, plumage and morphs. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "At times the sooty falcon is called its nearest relative. The two surely come from the same line of descent, but it seems they are not such close relatives.",
+   "key_sha256": "0c2ccb8f963ec6b65db66cc15a84606d3e61783e28843e2e9c9da2476912b8ed",
+   "note": "The line keeps every hedge: \"sometimes considered\" becomes \"at times called\", \"certainly belong to […]\" becomes \"surely come from the same line of descent\", and \"do not seem […]\" becomes \"it seems they are not such close relatives\". It adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco eleonorae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Its names and relatives",
+   "key_sha256": "07c0dcb935d57dff4bceb582c3b4649d01f95ba1a1abc33ef2fb71adb76401d8",
+   "note": "Under the title stand the bird's names (the English name and eleonorae after Eleanor of Arborea, and the genus name Falco from falx) and its relatives (the hobby group and the sooty falcon). \"Its names and relatives\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

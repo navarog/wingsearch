@@ -1,0 +1,772 @@
+{
+ "bird": "Calypte anna",
+ "slug": "annas-hummingbird",
+ "name": "Anna's Hummingbird",
+ "sources": {
+  "wikipedia": "Anna%27s_hummingbird",
+  "wikidata": "Q564265"
+ },
+ "why": [
+  "The article gives most of its room to the bird’s move north and says that no hummingbird has a more northern range for the whole year; so the lead is the winter, with Seattle under it. The packet names no figure of the book, so the page has no picture and opens with its lead and a ruler of the bird against its wings.",
+  "Audubon’s account (The Birds of America, 1840–44) is one short leaf: a nest that Thomas Nuttall saw and gave him, its eggs and their measures, and two lines on where the bird is found. The nest and the eggs stand under Nesting in the book’s own words and units, the two lines in the map’s legend and under it. The dive, the song and the shake are told with their figures inside lines, because the build has no unit for a second."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Farthest north, all year round",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other hummingbird lives all year round as far north as this one.",
+      "on": [
+       "wp:Northern_range_expansion/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "In Seattle it does not migrate: it lives through winters with long frosts, snow and high winds.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "9.9–10.9",
+         "unit": "cm",
+         "as": "9.9 to 10.9 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "12",
+         "unit": "cm",
+         "as": "12 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The grown male’s crown and throat shine crimson to reddish pink; no other hummingbird of North America has a red crown. Without direct sun they can seem dull brown or grey.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Tiny parts of the feathers throw light back like half-open Venetian blinds, so the colours change with the angle of the light.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2.8–5.7",
+        "unit": "g",
+        "as": "2.8 to 5.7 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has, for a grown bird:",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067:2"
+        }
+       }
+      },
+      {
+       "kicker": "Weight at hatching",
+       "stat": {
+        "id": "hatch",
+        "wd": "P2067:1"
+       },
+       "whose": "Wikidata’s figure; the item calls it the birth weight."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "of": "hatch",
+        "label": "At hatching",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back is a shimmering bronze-green, its chest and belly pale grey, its flanks green.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The bill is long, straight and thin.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Females and young males wear a dull green crown and a grey throat, with some red shimmer or none. Their dark tail is rounded, and its outer feathers are tipped with white.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open woods, in places with shrubs and in mountain meadows.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It has taken to towns as well, and is a common sight in backyards and parks.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "As the low ground grew hotter with the changing climate of the 21st century, the bird spread up into the cooler summers of California’s mountains, the Sierra Nevada among them, as high as 2,825 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It drinks nectar from flowers with a long tongue that it can stretch out.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It also takes insects, the sap of trees, and sugar water from feeders.",
+      "on": [
+       "wp:Foraging/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It catches insects on the wing, or picks them out of spider webs where they are stuck. Sometimes it even eats the spider.",
+      "on": [
+       "wp:Foraging/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "Males that get plenty of protein in their food have more colourful crowns, and more shimmer in their head feathers, than males that get little.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "The nest, across",
+       "stat": {
+        "id": "nest-w",
+        "fig": "3.8–5.1",
+        "unit": "cm",
+        "as": "3.8-to-5.1-centimetre",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: in a tree or a shrub, among vines, or on a wire or something else that people made.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is round, of animal hair, downy feathers and plant fibres bound with spider silk. Chips of lichen hide the outside; now and then, flakes of paint or cigarette paper do.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "The mother raises the young without help from the male. Nests are known from the middle of December to as late as June; when, depends on place and climate.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1840s book calls the bird the Anna Humming-bird. Its writer tells of a nest that his friend Thomas Nuttall saw on a low oak bush, the female sitting on it. Its two eggs were “pure white, of a nearly elliptical form, five-twelfths of an inch long”.",
+      "on": [
+       "H:s",
+       "nest1",
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Nuttall gave him the nest: “very small, even for the size of the bird”, an inch and a half deep and an inch and a quarter across the mouth, outside.",
+      "on": [
+       "nest2",
+       "size1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "Most hummingbirds of the northern temperate lands do not sing in courtship; this male does. His thin, squeaky song, broken by chirps and buzzes, goes on for over 10 seconds.",
+      "on": [
+       "wp:Song_and_courtship/p1/s1",
+       "wp:Song_and_courtship/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dive1",
+      "say": "In the breeding season a male can be seen diving above his territory, for show. When a female flies in, he climbs about 40 m, then dives over her.",
+      "on": [
+       "wp:Song_and_courtship/p1/s3",
+       "wp:Song_and_courtship/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "dive1b",
+      "say": "Nearing the bottom he reaches 27 metres a second on average: 385 times his body’s length each second. At the bottom his tail feathers make a sound that some describe as an explosive squeak.",
+      "on": [
+       "wp:Song_and_courtship/p1/s5",
+       "wp:Song_and_courtship/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "torpor1",
+      "say": "Birds short of body fat or of feathers can still live through freezing spells: they slow the rate at which their bodies use energy and go into a state called torpor.",
+      "on": [
+       "wp:Torpor/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "found within the limits of the United States",
+       "to": "found within the limits of the United States"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "Rocky Mountains towards California",
+       "to": "Rocky Mountains towards California"
+      },
+      "why": "a range of mountains and a direction (“towards”); the book does not say that the bird is in California"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled without Alaska and Hawaii. The book’s “Rocky Mountains towards California” names mountains and a direction, and is not drawn.",
+    "on": [
+     "range1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-BC",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Northern_range_expansion/p3/s1",
+      "from": "British Columbia"
+     }
+    },
+    {
+     "area": "MX-BCN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Northern_range_expansion/p3/s1",
+      "from": "Baja California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States is filled from a book of 1840–44, which says only that the bird is found within its limits; British Columbia and Baja California from a sentence of Wikipedia’s. The lines below name much less: of the United States only California, Oregon, Washington, Arizona, the far south of Nevada, south-eastern Utah and western Texas; of Canada only its south, where British Columbia alone is filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives on North America’s western coast, from southern Canada down to the north of Baja California. Inland it reaches western Texas, south-eastern Utah, the far south of Nevada, and southern and central Arizona.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Within that range it tends to stay all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Once it lived only in the scrub country called chaparral, in Baja California and California. Its range then grew north, to British Columbia, Washington and Oregon, and east, to Arizona, during the 1960s and the 1970s.",
+      "on": [
+       "wp:Northern_range_expansion/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "No one has counted, but a good share of the Pacific Northwest’s birds likely still fly south for the winter (as of 2017).",
+      "on": [
+       "wp:Northern_range_expansion/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Least concern on the Red List too, as of 2021.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pop1",
+      "say": "An estimate of 2021 puts 8 million of these birds in Canada and the western United States; their numbers have been rising since 1970.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "pop1b",
+      "say": "For the whole world the estimate is 9.6 million grown birds.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Since the 1970s, garden plants near people’s homes, on the Pacific coast and in deserts inland, have given it more nectar and more places to nest. So it could breed farther north along the coast without migrating.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Its staying all year in the Pacific Northwest depends, among other things, on nectar feeders that people keep going in winter.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In flight it can shake its body 55 times a second to throw off rain, or, in dry weather, pollen and dirt from its feathers.",
+      "on": [
+       "wp:Pollination/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A single twist takes four hundredths of one second, and the head feels a force 34 times as strong as gravity.",
+      "on": [
+       "wp:Pollination/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "There is evidence that the flying bird charges itself with static electricity, so that pollen clings to its beak and feathers. That helps it carry pollen to hundreds of flowers in a day.",
+      "on": [
+       "wp:Pollination/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Two cities have made it their official bird: Vancouver in British Columbia and Sedona in Arizona.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The Anna of its name was the Duchess of Rivoli, Anna Masséna, whose husband the Duke studied birds.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "René Lesson, a French naturalist, described and pictured it in 1829 from a bird collected in California. He named it Ornismya anna.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its genus name Calypte, given in 1856, probably comes from an Ancient Greek word for a head-dress, or a veil that a woman wears.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1840s book gives its scientific name as Trochilus Anna.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The male’s call is scratchy and metallic, typically given from a perch in a tree or shrub.",
+   "on": [
+    "wp:Song_and_courtship/p1/s7"
+   ],
+   "why": "the song and the dive fill the part; left out for length"
+  },
+  {
+   "say": "Females, too, have a shining red throat patch, though it is usually smaller and less bright than the male’s.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the line on females and young males has the red of the throat from another sentence, which allows that there may be none; left out for length"
+  },
+  {
+   "say": "While it gathers nectar, it helps plants to be pollinated.",
+   "on": [
+    "wp:Pollination/p1/s1"
+   ],
+   "why": "the fun fact on static electricity tells of the pollen"
+  },
+  {
+   "say": "In cold weather it gains weight little by little through the day, turning sugar into fat.",
+   "on": [
+    "wp:Northern_range_expansion/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "While hovering it keeps up a high rate of wingbeats, with its large breast muscles.",
+   "on": [
+    "wp:Locomotion/p1/s1"
+   ],
+   "why": "no figure is given for the wingbeats, and the rest of the part is about muscle fibres: not a child’s line"
+  },
+  {
+   "say": "In a study in the cold of mountains it used torpor more often, and for longer, than lower down.",
+   "on": [
+    "wp:Torpor/p2/s1"
+   ],
+   "why": "a detail after the line on torpor"
+  },
+  {
+   "say": "Stray birds have been seen far outside the range: in Florida, New York, Newfoundland, Louisiana, Saskatchewan, Idaho and the south of Alaska.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "strays, which a map does not fill; Range has its four tiles, and four of these lands lie inside the book’s fill of the United States"
+  },
+  {
+   "say": "Until late in the 20th century, birds are said to have come south from as far as Alaska and the coast of British Columbia to breed in southern California and Baja California.",
+   "on": [
+    "wp:lead/p2/s2"
+   ],
+   "why": "it sits oddly beside the sentence that has the first range in California and Baja California alone and the spread north during the 1960s and the 1970s; the page tells the spread once, from that sentence"
+  },
+  {
+   "say": "Alaska has records from 1971 on; the Pacific Northwest has had resident birds since the 1960s.",
+   "on": [
+    "wp:Northern_range_expansion/p1/s2"
+   ],
+   "why": "a record is no range, and Alaska is not filled; left out for length"
+  },
+  {
+   "say": "The quick spread is put down to widely planted trees from other lands, such as eucalyptus, to bird feeders in towns, and to the bird’s own bent for roaming far after breeding.",
+   "on": [
+    "wp:Northern_range_expansion/p3/s2"
+   ],
+   "why": "Conservation tells of the garden plants and the feeders from two sentences of the opening"
+  },
+  {
+   "say": "In the Pacific Northwest its numbers grow fastest where the breeding season is about as cold as in its old home.",
+   "on": [
+    "wp:Northern_range_expansion/p4/s1"
+   ],
+   "why": "a fine point for a longer page"
+  },
+  {
+   "say": "Scientists reckon that some birds spend the winter, and presumably breed, far north where food and shelter last all winter.",
+   "on": [
+    "wp:Northern_range_expansion/p1/s3"
+   ],
+   "why": "the lead says it of Seattle, without the guess"
+  },
+  {
+   "say": "Crosses between this bird and other hummingbirds have been taken for new species: Floresi’s hummingbird, named in 1861, and the violet-throated hummingbird, named in 1888, were both such crosses.",
+   "on": [
+    "wp:Hybridization/p1/s1",
+    "wp:Hybridization/p1/s2",
+    "wp:Hybridization/p1/s3",
+    "wp:Hybridization/p2/s1",
+    "wp:Hybridization/p2/s2",
+    "wp:Hybridization/p2/s3"
+   ],
+   "why": "a good story for a reader who knows what a species is; it took thirty words, and Its names keeps to the bird’s own names"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a term a child does not need here"
+  },
+  {
+   "say": "At the very bottom of the dive he travels 23 metres a second.",
+   "on": [
+    "wp:Song_and_courtship/p1/s6"
+   ],
+   "why": "the sentence before gives 27 metres a second, on average, as he nears the bottom; one speed is told, the one the body lengths belong to"
+  },
+  {
+   "say": "The shimmer comes from stacks of tiny grains of pigment in the feathers, lying in layers.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "the small line of the lead tells the half-open blinds, which a child can picture"
+  },
+  {
+   "say": "The book’s nest was fastened to a small branch and to leaves that seemed to have been bent down for the purpose.",
+   "on": [
+    "nest2"
+   ],
+   "why": "left out for length; the nest’s measures say more"
+  },
+  {
+   "say": "The book’s writer had the nest and the female drawn from what Nuttall gave him.",
+   "on": [
+    "nest3"
+   ],
+   "why": "it speaks of the book’s plate, and this page shows no picture"
+  },
+  {
+   "say": "The book gives the eggs’ breadth too: three and a quarter twelfths of an inch. Inside, its nest was ten-twelfths of an inch across and eight and a half twelfths deep.",
+   "on": [
+    "size2",
+    "size1"
+   ],
+   "why": "one measure of the egg and the two outer measures of the nest are told; more twelfths would not help a child"
+  },
+  {
+   "say": "An 1840s book places the bird “Rocky Mountains towards California” and calls it the fourth species then found within the limits of the United States.",
+   "on": [
+    "habitat1",
+    "range1"
+   ],
+   "why": "the map’s legend and the line under it show both in the book’s own words; said again it only made Range longer"
+  },
+  {
+   "say": "Wikidata calls it diurnal: active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "no surprise in a hummingbird, and the item’s word is not a child’s"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. (The book says its plate shows the nest and the female from Nuttall’s specimens; no cut of it is in hand.)",
+  "The book is Audubon’s Birds of America in its octavo edition, cited as 1840–44 (the account stands in volume 4, p. 188). The page calls it an 1840s book; the line under the map gives 1840–44. It heads the account “Anna Humming-bird”, Trochilus Anna: the page says the old name once, in Nesting, where it first quotes the book, and gives the old scientific name under Its names.",
+  "Whose words: the account is Audubon’s, and what it tells of the nest is what his friend Thomas Nuttall saw and gave him. The line says so (“its writer tells of a nest that his friend Thomas Nuttall saw”).",
+  "The map, the United States: the book says the species is “the fourth now found within the limits of the United States”. By the rule of names that fills the United States, and the map fills the area “United States (main part)”, as the build’s other maps do for a book’s “United States”. The book does not say where in the land; today’s bird is one of the far west. The line under the map says that the book says only this and that the page’s lines name much less. I put this to the builder as a question in the hand-back.",
+  "The map, California and the Rocky Mountains: the book’s line of range is “Rocky Mountains towards California”, and its account has Nuttall travelling from those mountains toward California. A range of mountains and a direction: not drawn (one entry of not_drawn, for the line of range; the traveller’s way repeats it). California lies inside the fill of the United States.",
+  "The map, the sentences: British Columbia and Baja California are filled as “Lives” for the sentence on the old range and the spread (Northern range expansion, paragraph 3, sentence 1). Baja California is named there outright as part of the first range (clause “named”); British Columbia stands at the end of a row after the word northward (clause “end”; it joins the fill of the United States). “Baja California” is drawn as the state of that name, the smallest area that holds the name, and not as the whole peninsula with Baja California Sur: another sentence has the range end in the north of Baja California. The states of the west that the sentences name (California, Oregon, Washington, Arizona; parts of Nevada, Utah and Texas) lie inside the book’s fill and cannot be marked again with the same kind; the line under the map names them, with the parts.",
+  "The map, Canada: one sentence names the south of Canada as the northern end of the coast range, another counts birds in Canada and the western United States together. A sentence names British Columbia, a part the set has: so Canada is filled in British Columbia only (the ruling on parts), and the line under the map says so.",
+  "The map, lands left out: Alaska, Saskatchewan and Newfoundland are named only for stray birds or for records (and Alaska once as a far end of a migration that the article puts in the past): not filled, and no line of the page names them. Idaho, New York, Florida and Louisiana are named the same way and lie inside the book’s fill of the United States; the page’s lines do not name them. Mexico is named only for where a hybrid was said to have been collected.",
+  "The range in time: the opening has birds that, until late in the 20th century, came down from Alaska at the farthest to breed in southern California and Baja California; the body has the first range in the chaparral of those two lands and a spread north and east during the 1960s and the 1970s, and elsewhere birds that stay in the Pacific Northwest from the 1960s on. The page tells the body’s sentence for the spread and the opening’s sentence on garden plants since the 1970s; the old migration is under candidates.",
+  "The lead and the migrants: the lead says no hummingbird lives all year as far north, and that in Seattle it does not migrate. The article also thinks it likely that a sizable share of the Pacific Northwest’s birds still go south for the winter (as of 2017); that stands as a line of Range.",
+  "The clutch: the article gives no number of eggs. Wikidata’s 2 (it has a reference, a study of clutch sizes) stands as the figure; the book’s nest held two eggs, told in the line on the eggs.",
+  "Weights: Wikipedia’s 2.8 to 5.7 g is the figure; Wikidata’s 4.3 g (marked adult weight) stands under it, and its 0.56 g (marked birth weight) as the weight at hatching, on one ruler with the grown bird.",
+  "The wingspan: Wikipedia has 12 cm; the game card has 13 cm. Only the card’s nest is shown on a page.",
+  "The nest: the article has it 3.8 to 5.1 cm across; the book’s one nest was an inch and a quarter across the mouth on the outside, which is less. Both stand, each as its source’s; the book’s measures are in a line, in its own units, because its passages hold no figure the build can turn into metric.",
+  "The dive: the article gives about 40 m for the climb (written in feet first), 27 metres a second on average as the male nears the bottom, which it equals to 385 body lengths a second, and 23 metres a second at the bottom. The page tells the 40 m, the 27 and the 385 in lines; the build has no unit for metres a second or for seconds (a request is written).",
+  "Torpor: the sentence says it of birds with too little body fat or plumage; the line keeps that limit. “Torpor” is kept as the word and told by what the sentence says (the body’s rate is lowered).",
+  "Plain words: “chaparral” is called scrub country; “gorget” is said as throat; “iridescent” as shine or shimmer; the article’s plants for ornament where people live as garden plants near people’s homes; “barbules” as tiny parts of the feathers.",
+  "S3: one sentence names the Red List, with the same status as Wikidata’s and the year 2021, which is the year of the edition Wikidata cites (2021.3). The guide asks for the article’s line beside the status where a sentence gives a year, so it stands under the status tile as Wikipedia’s; nothing differs.",
+  "Food pictures: none. The build has no picture for nectar, the main food; a lone beetle for “insects” would have put the wrong food first, so the foods are said in lines.",
+  "Length: 54 statements and about 1,240 words on the face, above the 900 to 1,000 the guide names for a page with a map and rulers. The map’s legend, its two lines and the fixed lines of the status take some 190 of them; twenty-one further facts stand under candidates. A reader may rule that more should go."
+ ]
+}

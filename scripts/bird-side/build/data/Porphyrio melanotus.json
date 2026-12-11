@@ -1,0 +1,485 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Porphyrio melanotus",
+ "common": "Pūkeko",
+ "card": {
+  "id": 327,
+  "common": "Pūkeko",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 78,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "These birds, also known as swamphens, may form social groups that share nests and chick-raising duties.",
+  "power": "Lay 1 [egg] on an adjacent bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 333,
+   "page": "321",
+   "lines": [
+    [
+     333,
+     1
+    ],
+    [
+     333,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "321",
+     "text_layer": "Sp. 563. PORPHYRIO MELANOTUS, Zemm. BLAcK-BACKED PoRPHYRIO.",
+     "text": "Sp. 563. PORPHYRIO MELANOTUS, Temm. Black-backed Porphyrio.",
+     "differences": [
+      {
+       "text_layer": "Zemm.",
+       "scan": "Temm."
+      },
+      {
+       "text_layer": "BLAcK-BACKED PoRPHYRIO.",
+       "scan": "Black-backed Porphyrio."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Porphyrio melanotus, “Black-backed Porphyrio”: the card's bird under an older English name, as Gould knew it in Australia and Tasmania",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 333,
+   "page": "321",
+   "lines": [
+    [
+     333,
+     7
+    ],
+    [
+     333,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "321",
+     "text_layer": "This bird is universally distributed over Tasmania and the sreater part of the continent of Australia wherever situations suitable to its habits occur, such as marshes, lagoons clothed with sedge and rushes, and the sides of rivers.",
+     "text": "This bird is universally distributed over Tasmania and the greater part of the continent of Australia wherever situations suitable to its habits occur, such as marshes, lagoons clothed with sedge and rushes, and the sides of rivers.",
+     "differences": [
+      {
+       "text_layer": "sreater",
+       "scan": "greater"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 333,
+   "page": "321",
+   "lines": [
+    [
+     333,
+     10
+    ],
+    [
+     333,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "321",
+     "text_layer": "On comparing specimens from Tasmania, South Australia, and Port Essington, I find them to differ in size; those from the first- and last-mentioned localities being smaller than examples procured in South Australia and New South Wales: Gilbert’s notes also indicate a difference in the habits of the Port Essington bird, but I am inclined to believe this to be merely the result of a difference in the nature of the locality and the kind of vegetation.",
+     "text": "On comparing specimens from Tasmania, South Australia, and Port Essington, I find them to differ in size; those from the first- and last-mentioned localities being smaller than examples procured in South Australia and New South Wales: Gilbert’s notes also indicate a difference in the habits of the Port Essington bird, but I am inclined to believe this to be merely the result of a difference in the nature of the locality and the kind of vegetation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 333,
+   "page": "321",
+   "lines": [
+    [
+     333,
+     19
+    ],
+    [
+     333,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "321",
+     "text_layer": "In Tasmania the Porphyrio melanotus is very abundant on the banks of the Derwent above Bridgewater; I also found it on the lagoons between Kangaroo Point and Clarence Plains, on the Tamar for ten miles below Launceston, and in every part of the island wherever favourable localities occur. arly in the morning, and on the approach of evening, it sallies forth over the land in search of food, which consists of snails, insects, grain, and various vegetable substances; it runs with great facility, and readily avails itself of this power on the approach of an intruder, making for the thickest covert, and threading it with amazing quickness, much after the manner of the Moorhen (Gadlinula chloropus) of Europe; its flight is also very similar to that of the Moorhen, and like that bird it resorts to this mode of progression only when hard-pressed.",
+     "text": "In Tasmania the Porphyrio melanotus is very abundant on the banks of the Derwent above Bridgewater; I also found it on the lagoons between Kangaroo Point and Clarence Plains, on the Tamar for ten miles below Launceston, and in every part of the island wherever favourable localities occur. Early in the morning, and on the approach of evening, it sallies forth over the land in search of food, which consists of snails, insects, grain, and various vegetable substances; it runs with great facility, and readily avails itself of this power on the approach of an intruder, making for the thickest covert, and threading it with amazing quickness, much after the manner of the Moorhen (Gallinula chloropus) of Europe; its flight is also very similar to that of the Moorhen, and like that bird it resorts to this mode of progression only when hard-pressed.",
+     "differences": [
+      {
+       "text_layer": "arly in",
+       "scan": "Early in"
+      },
+      {
+       "text_layer": "Gadlinula",
+       "scan": "Gallinula"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 334,
+   "page": "322",
+   "lines": [
+    [
+     334,
+     5
+    ],
+    [
+     334,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "322",
+     "text_layer": "My friend Dr. Bennett, of Sydney, informs me that one he had seen domesticated in a poultry-yard was in the habit of roosting upon the roofs of sheds, and was very fond of perching on some parrot-cages; he mentions also that the bird invariably seizes maize, or any vegetable it intends eating, in the palm of the foot, holding it in that manner until it be devoured; after watching it for some time he never saw it take food in any other manner, and the owner assured him that it never did.",
+     "text": "My friend Dr. Bennett, of Sydney, informs me that one he had seen domesticated in a poultry-yard was in the habit of roosting upon the roofs of sheds, and was very fond of perching on some parrot-cages; he mentions also that the bird invariably seizes maize, or any vegetable it intends eating, in the palm of the foot, holding it in that manner until it be devoured; after watching it for some time he never saw it take food in any other manner, and the owner assured him that it never did.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 334,
+   "page": "322",
+   "lines": [
+    [
+     334,
+     19
+    ],
+    [
+     334,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "322",
+     "text_layer": "Cheeks, back of the head, centre of the abdomen, and thighs sooty-black; back of the neck, breast, and flanks rich deep indigo-blue; back, wings, and tail deep shining black, the primaries with a wash of indigo-blue on their outer webs; under tail-coverts pure white; irides bright orange-red; frontal plate, bill, legs, and feet red.",
+     "text": "Cheeks, back of the head, centre of the abdomen, and thighs sooty-black; back of the neck, breast, and flanks rich deep indigo-blue; back, wings, and tail deep shining black, the primaries with a wash of indigo-blue on their outer webs; under tail-coverts pure white; irides bright orange-red; frontal plate, bill, legs, and feet red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 334,
+   "page": "322",
+   "lines": [
+    [
+     334,
+     3
+    ],
+    [
+     334,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "322",
+     "text_layer": "It soon becomes domesticated, and may be allowed to roam at large in the garden or inclosure without fear of its wandering away.",
+     "text": "It soon becomes domesticated, and may be allowed to roam at large in the garden or inclosure without fear of its wandering away.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 334,
+   "page": "322",
+   "lines": [
+    [
+     334,
+     15
+    ],
+    [
+     334,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "322",
+     "text_layer": "The sexes do not differ in colouring, but the female is somewhat smaller than the male, and the young have the naked space on the crown less developed and not so bright as in the adult.",
+     "text": "The sexes do not differ in colouring, but the female is somewhat smaller than the male, and the young have the naked space on the crown less developed and not so bright as in the adult.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 333,
+   "page": "321",
+   "lines": [
+    [
+     333,
+     5
+    ],
+    [
+     333,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "321",
+     "text_layer": "Ar-ra-weid-bit, Aborigines of Port Essington.",
+     "text": "Ar-ra-weid-bit, Aborigines of Port Essington.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "voice1",
+     "food1",
+     "food2",
+     "size1",
+     "habits1",
+     "size2",
+     "name3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 333,
+   "parts": [
+    "Man. d’Orn. 2nd Edit., tom. 11. p. 701."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 333,
+   "parts": [
+    [
+     "Porphyrio melanotus, Gould,",
+     "vi. pl. 69."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 333,
+   "parts": [
+    "In New South Wales it inhabits precisely the VOL."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 333,
+   "parts": [
+    "I. Y",
+    {
+     "leaf": 334,
+     "p": [
+      "same kind of",
+      "sufficient shelter."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "voice1",
+  "food1",
+  "food2",
+  "size1",
+  "habits1",
+  "size2",
+  "name3"
+ ]
+}

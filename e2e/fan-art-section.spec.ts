@@ -124,6 +124,12 @@ const KINDS = {
     is: 'bird with Robbie\'s drawing and a card in the Fan Art Pack whose page does not go on with the part about the bird',
     fits: (row: Row) => !!ROBBIE[row.id] && inPack(row) && !GOES_ON[String(row['Scientific name'])],
   },
+  // A page that ends with the fan art: nothing stands under the part, neither the bird's plate nor the part about
+  // the bird itself. Such a page is looked up for the same reason.
+  endsThere: {
+    is: 'bird without a picture whose page ends with the fan art, with no plate and no part about the bird under it',
+    fits: (row: Row) => bare(row) && row.CardType === 'Bird' && !PLATES[row.id] && !GOES_ON[String(row['Scientific name'])],
+  },
 }
 type Kind = keyof typeof KINDS
 /** The first bird of each kind, by card id; none where the build has no bird of the kind. */
@@ -873,9 +879,16 @@ test('the page waits for the file of the players\' pictures, so that the part is
 // so: a heading with nothing under it but the link looked like a part that had failed to load. When
 // the file comes, a bird it has nothing of keeps its page as it is, to the pixel, and a bird it has
 // a picture of gets the picture in the sentence's place, with nothing above the part moving.
-for (const [brings, pictures] of [['nothing of the bird', {}], ['a picture of the bird', { [WIGEON.id]: record(WIGEON) }]] as [string, Record<number, Made>][]) {
+// The bird's page ends with the fan art (`KINDS.endsThere` finds it), so everything outside the part stands above
+// it. What stands under the fan art goes down with a picture that comes late, as it has to: the plate of a page
+// that has one, and the part about the bird itself, which the page of this test's first bird, the Chiloé Wigeon,
+// has since.
+for (const brings of ['nothing of the bird', 'a picture of the bird']) {
   test(`when the file of the players' pictures does not answer, the page is shown without it; it comes with ${brings}, and nothing above the part moves`,
     async ({ page, context, baseURL }) => {
+      const card = PICK.endsThere
+      test.skip(!card, noneOf('endsThere'))
+      const pictures: Record<number, Made> = brings === 'nothing of the bird' ? {} : { [card.id]: record(card) }
       await returning(context, baseURL)
       let release: () => void
       const released = new Promise<void>(done => release = done)
@@ -884,10 +897,10 @@ for (const [brings, pictures] of [['nothing of the bird', {}], ['a picture of th
         await route.fulfill({ json: { pictures } })
       })
       await page.route(PICTURE, route => route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) }))
-      await page.goto(`card/${WIGEON.id}`)
+      await page.goto(`card/${card.id}`)
       // The page's own limit is three seconds; then it shows what it has.
       await expect(page.locator('.card-page.arriving')).toHaveCount(0, { timeout: 15_000 })
-      await shown(page, WIGEON)
+      await shown(page, card)
       // The site has no picture of the bird to show, and the part says so, with the way to send one.
       expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
       await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')

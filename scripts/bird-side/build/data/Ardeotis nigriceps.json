@@ -1,0 +1,441 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ardeotis nigriceps",
+ "common": "Great Indian Bustard",
+ "card": {
+  "id": 395,
+  "common": "Great Indian Bustard",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 230,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Ths critically endangered bird can weigh as much as 18kg, making it the heaviest flying bird.",
+  "power": "Score 1 of your bonus cards now by caching 1 [seed] from the supply on this bird for each point. Also score it normally at game end.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     1
+    ],
+    [
+     293,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "OTIS NIGRICEPS.",
+     "text": "OTIS NIGRICEPS.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Otis nigriceps: the card’s bird under its older genus name",
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     6
+    ],
+    [
+     293,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "Tus magnificent bird is one of the largest and finest of its genus, of which it is a typical example, possessing the general habits and manners of its race.",
+     "text": "This magnificent bird is one of the largest and finest of its genus, of which it is a typical example, possessing the general habits and manners of its race.",
+     "differences": [
+      {
+       "text_layer": "Tus magnificent",
+       "scan": "This magnificent"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     10
+    ],
+    [
+     293,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "According to the accounts furnished by this diligent and accomplished observer, the species lives in flocks consisting of numerous individuals, inhabiting the wide and open country.",
+     "text": "According to the accounts furnished by this diligent and accomplished observer, the species lives in flocks consisting of numerous individuals, inhabiting the wide and open country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     12
+    ],
+    [
+     293,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "It appears to incubate on the naked earth, the egg being oval, of an olive brown with obscure spots of darker brown olive.",
+     "text": "It appears to incubate on the naked earth, the egg being oval, of an olive brown with obscure spots of darker brown olive.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     5
+    ],
+    [
+     293,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "Longitudo corporis ab apice rostri ad apicem caude, ped. 4",
+     "text": "Longitudo corporis ab apice rostri ad apicem caudæ, ped. 4",
+     "differences": [
+      {
+       "text_layer": "caude",
+       "scan": "caudæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     7
+    ],
+    [
+     293,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "Though the specimen from which the figure in this Plate is taken was brought from the high lands of the Himalaya, it is by no means confined to that locality, as Lieut. Col. Sykes noticed it abundantly in the country of the Mahrattas, where it is accounted one of the greatest delicacies of the table.",
+     "text": "Though the specimen from which the figure in this Plate is taken was brought from the high lands of the Himalaya, it is by no means confined to that locality, as Lieut. Col. Sykes noticed it abundantly in the country of the Mahrattas, where it is accounted one of the greatest delicacies of the table.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     13
+    ],
+    [
+     293,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "The female resembles the male in plumage, but is nearly one third less.",
+     "text": "The female resembles the male in plumage, but is nearly one third less.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     15
+    ],
+    [
+     293,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "The top of the head and crest are jet black; the neck white; the upper surface and tail are of a rich brown colour barred with small zigzag lines of black; the outer wing-coverts are black with a few white spots; the under surface white, except a large black band across the chest, passing from shoulder to shoulder; the bill and tarsi are yellowish.",
+     "text": "The top of the head and crest are jet black; the neck white; the upper surface and tail are of a rich brown colour barred with small zigzag lines of black; the outer wing-coverts are black with a few white spots; the under surface white, except a large black band across the chest, passing from shoulder to shoulder; the bill and tarsi are yellowish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 293,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     293,
+     11
+    ],
+    [
+     293,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "unnumbered page",
+     "text_layer": "The male possesses the gular pouch common to the Ofis tarda,",
+     "text": "The male possesses the gular pouch common to the Otis tarda.",
+     "differences": [
+      {
+       "text_layer": "Ofis tarda,",
+       "scan": "Otis tarda."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "habits2",
+     "nest1",
+     "size1",
+     "range1",
+     "look1",
+     "look2",
+     "look3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "habits1",
+  "habits2",
+  "nest1",
+  "size1",
+  "range1",
+  "look1",
+  "look2",
+  "look3"
+ ]
+}

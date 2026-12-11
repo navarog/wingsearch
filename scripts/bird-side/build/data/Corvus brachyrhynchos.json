@@ -1,0 +1,1348 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus brachyrhynchos",
+ "common": "American Crow",
+ "card": {
+  "id": 6,
+  "common": "American Crow",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 99,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These intelligent birds steal eggs and food from other birds, and cache food for later.",
+  "power": "Discard 1 [egg] from any of your other birds to gain 1 [wild] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-4",
+   "leaf": 153,
+   "page": "87",
+   "lines": [
+    [
+     153,
+     1
+    ],
+    [
+     153,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 153,
+     "page": "87",
+     "text_layer": "THE AMERICAN CROW. +CorvUS AMERICANUS.",
+     "text": "THE AMERICAN CROW. CORVUS AMERICANUS.",
+     "differences": [
+      {
+       "text_layer": "+CorvUS AMERICANUS.",
+       "scan": "CORVUS AMERICANUS."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The American Crow”, “Corvus Americanus”: the card’s bird, the American Crow, under its older scientific name",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 153,
+   "page": "87",
+   "lines": [
+    [
+     153,
+     4
+    ],
+    [
+     153,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 153,
+     "page": "87",
+     "text_layer": "The Crow is an extremely shy bird, having found familiarity with man no way to his advantage.",
+     "text": "The Crow is an extremely shy bird, having found familiarity with man no way to his advantage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n122/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 155,
+   "page": "89",
+   "lines": [
+    [
+     155,
+     9
+    ],
+    [
+     155,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "89",
+     "text_layer": "Omnivorous like the Raven, our Crow feeds on fruits, seeds, and vegetables of almost every kind; it is equally fond of snakes, frogs, lizards, and other small reptiles; it looks upon various species of worms, grubs and insects as dainties; and if hard pressed by hunger, it will alight upon and devour even putrid carrion.",
+     "text": "Omnivorous like the Raven, our Crow feeds on fruits, seeds, and vegetables of almost every kind; it is equally fond of snakes, frogs, lizards, and other small reptiles; it looks upon various species of worms, grubs and insects as dainties; and if hard pressed by hunger, it will alight upon and devour even putrid carrion.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 155,
+   "page": "89",
+   "lines": [
+    [
+     155,
+     24
+    ],
+    [
+     155,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "89",
+     "text_layer": "They breed in almost every portion of the Union, from the Southern Cape of the Floridas to the extremities of Maine, and probably as far westward as the Pacific Ocean.",
+     "text": "They breed in almost every portion of the Union, from the Southern Cape of the Floridas to the extremities of Maine, and probably as far westward as the Pacific Ocean.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 155,
+   "page": "89",
+   "lines": [
+    [
+     155,
+     35
+    ],
+    [
+     155,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "89",
+     "text_layer": "It is formed externally of dry sticks, interwoven with grasses, and is within thickly plastered with mud or clay, and lined with fibrous roots and feathers.",
+     "text": "It is formed externally of dry sticks, interwoven with grasses, and is within thickly plastered with mud or clay, and lined with fibrous roots and feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 155,
+   "page": "89",
+   "lines": [
+    [
+     155,
+     37
+    ],
+    [
+     155,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "89",
+     "text_layer": "The eggs are from four to six, of a pale greenish colour, spotted and clouded with purplish-grey and brownish-green.",
+     "text": "The eggs are from four to six, of a pale greenish colour, spotted and clouded with purplish-grey and brownish-green.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 155,
+   "page": "89",
+   "lines": [
+    [
+     155,
+     38
+    ],
+    [
+     155,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "89",
+     "text_layer": "In the Southern States they raise two broods in the season, but to the eastward seldom more than one.",
+     "text": "In the Southern States they raise two broods in the season, but to the eastward seldom more than one.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food11",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 157,
+   "page": "91",
+   "lines": [
+    [
+     157,
+     7
+    ],
+    [
+     157,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "91",
+     "text_layer": "The most remarkable feat of the Crow, is the nicety with which it, like the Jay, pierces an egg with its bill, in order to carry it off, and eat it with security.",
+     "text": "The most remarkable feat of the Crow, is the nicety with which it, like the Jay, pierces an egg with its bill, in order to carry it off, and eat it with security.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n126/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 157,
+   "page": "91",
+   "lines": [
+    [
+     157,
+     26
+    ],
+    [
+     157,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "91",
+     "text_layer": "Its note or cry may be imitated by the syllables cdz, caw, caw, being different from the cry of the European Carrion Crow, and resembling the distant bark of a small dog.",
+     "text": "Its note or cry may be imitated by the syllables cāw, cāw, cāw, being different from the cry of the European Carrion Crow, and resembling the distant bark of a small dog.",
+     "differences": [
+      {
+       "text_layer": "cdz, caw, caw",
+       "scan": "cāw, cāw, cāw"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n126/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 157,
+   "page": "91",
+   "lines": [
+    [
+     157,
+     37
+    ],
+    [
+     157,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "91",
+     "text_layer": "The eggs measure one inch five-eighths in length, an inch and one-eighth in breadth.",
+     "text": "The eggs measure one inch five-eighths in length, an inch and one-eighth in breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n126/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 158,
+   "page": "92",
+   "lines": [
+    [
+     158,
+     17
+    ],
+    [
+     158,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "92",
+     "text_layer": "Generally distributed from the Gulf of Mexico to Columbia river; throughout the interior, and along the coast, northward to lat. 55°.",
+     "text": "Generally distributed from the Gulf of Mexico to Columbia river; throughout the interior, and along the coast, northward to lat. 55°.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n127/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n127/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 158,
+   "page": "92",
+   "lines": [
+    [
+     158,
+     18
+    ],
+    [
+     158,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "92",
+     "text_layer": "Congregates in immense numbers in the Southern and Western States during winter.",
+     "text": "Congregates in immense numbers in the Southern and Western States during winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n127/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n127/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 158,
+   "page": "92",
+   "lines": [
+    [
+     158,
+     20
+    ],
+    [
+     158,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "92",
+     "text_layer": "A specimen preserved in spirits measures in length to end of tail 184 inches, to end of wings 17, to end of claws 164, extent of wings 35; wing from flexure 124",
+     "text": "A specimen preserved in spirits measures in length to end of tail 18¼ inches, to end of wings 17, to end of claws 16¼, extent of wings 35; wing from flexure 12¼",
+     "differences": [
+      {
+       "text_layer": "tail 184",
+       "scan": "tail 18¼"
+      },
+      {
+       "text_layer": "claws 164",
+       "scan": "claws 16¼"
+      },
+      {
+       "text_layer": "flexure 124",
+       "scan": "flexure 12¼"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n127/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n127/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "food5",
+     "range6",
+     "habitat3",
+     "nest8",
+     "nest9",
+     "food11",
+     "voice6",
+     "size1",
+     "habitat7",
+     "range10",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 153,
+   "parts": [
+    [
+     "He is also cunning—at",
+     "any creature."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 153,
+   "parts": [
+    [
+     "I think I see",
+     "object around."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 153,
+   "parts": [
+    [
+     "Another man he",
+     "a stick."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 153,
+   "parts": [
+    [
+     "The bird immediately",
+     "enemy advances."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 153,
+   "parts": [
+    [
+     "All the Crows",
+     "to flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 153,
+   "parts": [
+    [
+     "You will perhaps",
+     "their nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 153,
+   "parts": [
+    [
+     "Must I add to",
+     "laying poisoned"
+    ],
+    {
+     "leaf": 154,
+     "p": "grain along the fields to tempt these poor birds?",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 154,
+   "parts": [
+    [
+     "Like yourself, 1",
+     "his flocks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 154,
+   "parts": [
+    [
+     "Were the soil",
+     "curious habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 154,
+   "parts": [
+    [
+     "Did not every",
+     "the Crow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 154,
+   "parts": [
+    [
+     "The American Crow",
+     "United States."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 154,
+   "parts": [
+    [
+     "It becomes gregarious",
+     "even thousands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 154,
+   "parts": [
+    [
+     "Towards autumn, the",
+     "vast numbers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 154,
+   "parts": [
+    [
+     "The voice of",
+     "Corvus Americanus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 154,
+   "parts": [
+    [
+     "I hope you will",
+     "in nature."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 154,
+   "parts": [
+    [
+     "I consider our",
+     "pairs, excepting"
+    ],
+    {
+     "leaf": 155,
+     "p": [
+      "immediately after it",
+      "some weeks."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 155,
+   "parts": [
+    [
+     "Wherever our Crow",
+     "wice versa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 155,
+   "parts": [
+    [
+     "On the contrary,",
+     "are common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 155,
+   "parts": [
+    [
+     "It is as fond",
+     "wounded bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 155,
+   "parts": [
+    [
+     "It plunders the",
+     "the poultry-yard."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 155,
+   "parts": [
+    [
+     "The American Crow",
+     "breeding place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 155,
+   "parts": [
+    [
+     "You may find",
+     "as possible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 155,
+   "parts": [
+    [
+     "Its scarcity on",
+     "eastern boundaries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 155,
+   "parts": [
+    [
+     "The nest, however,",
+     "the European."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 155,
+   "parts": [
+    "Although the nests of this species often Von."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 155,
+   "parts": [
+    "LV: 12",
+    {
+     "leaf": 156,
+     "p": [
+      "may be found",
+      "same tree."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 156,
+   "parts": [
+    [
+     "When the nest",
+     "permit them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 156,
+   "parts": [
+    [
+     "As soon as the",
+     "till spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 156,
+   "parts": [
+    [
+     "Many Crows’ nests",
+     "in communities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 156,
+   "parts": [
+    [
+     "The young of",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 156,
+   "parts": [
+    [
+     "The flight of",
+     "great elevation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 156,
+   "parts": [
+    [
+     "They are now",
+     "among them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 156,
+   "parts": [
+    [
+     "In the latter",
+     "burnt grounds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 156,
+   "parts": [
+    [
+     "Even while the",
+     "the flames."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 156,
+   "parts": [
+    [
+     "At the same season",
+     "or cat-tails."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 156,
+   "parts": [
+    [
+     "They may be seen",
+     "any shores."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 156,
+   "parts": [
+    [
+     "No sooner has",
+     "have enjoyed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 156,
+   "parts": [
+    [
+     "After this they",
+     "to follow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 156,
+   "parts": [
+    [
+     "Then parties in",
+     "them down."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 157,
+   "parts": [
+    [
+     "In this manner",
+     "Turkey’s nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 157,
+   "parts": [
+    [
+     "You will perceive,",
+     "for mimicry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 157,
+   "parts": [
+    [
+     "It not unfrequently",
+     "and Cow-bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 157,
+   "parts": [
+    [
+     "At Pittsburgh in",
+     "same colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 157,
+   "parts": [
+    [
+     "Although the common",
+     "summer only."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 157,
+   "parts": [
+    "I found it abundant in the Texas, where it breeds."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 157,
+   "parts": [
+    [
+     "I have placed",
+     "a beautiful"
+    ],
+    {
+     "leaf": 158,
+     "p": [
+      "branch of the",
+      "Common Humming-bird."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 158,
+   "parts": [
+    "Biog., vol. ii. p. 317; vol. v. p. 477."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 158,
+   "parts": [
+    "tail 184 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 158,
+   "parts": [
+    [
+     "The tongue is",
+     "in depth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 158,
+   "parts": [
+    [
+     "The width of",
+     "transverse fibres."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 158,
+   "parts": [
+    [
+     "The stomach, d",
+     "longitudinal ruge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 158,
+   "parts": [
+    [
+     "The intestine, fg",
+     "the rectum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 158,
+   "parts": [
+    "Its length is 29 inches, its width 44",
+    {
+     "leaf": 159,
+     "p": [
+      "twelfths in the",
+      "in breadth."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 159,
+   "parts": [
+    [
+     "In another male,",
+     "in width."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 159,
+   "parts": [
+    [
+     "In a third, a",
+     "33 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 159,
+   "parts": [
+    [
+     "In the stomachs",
+     "of quartz."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 159,
+   "parts": [
+    "That of another contained a mass of pounded sumach berries."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 159,
+   "parts": [
+    [
+     "The trachea, m",
+     "2? twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 159,
+   "parts": [
+    [
+     "The inferior larynx,",
+     "————— ( Ug"
+    ],
+    {
+     "leaf": 160,
+     "p": "a 94 THE FISH-CROW. pressed, with 2 large dimidiate rings.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 160,
+   "parts": [
+    [
+     "The muscles are",
+     "inferior laryngeal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 160,
+   "parts": [
+    [
+     "Forest, vol. i.",
+     "THACER, Juss."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 160,
+   "parts": [
+    [
+     "The black walnut",
+     "great size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 160,
+   "parts": [
+    [
+     "Wherever it is",
+     "made of it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food17",
+   "leaf": 160,
+   "parts": [
+    [
+     "The nuts are",
+     "many persons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "food5",
+  "range6",
+  "habitat3",
+  "nest8",
+  "nest9",
+  "food11",
+  "voice6",
+  "size1",
+  "habitat7",
+  "range10",
+  "size2"
+ ]
+}

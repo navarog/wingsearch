@@ -1,0 +1,1167 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male iora puts on a show. He fluffs up his feathers and spirals through the air, looking like a ball of yellow, white, green and black.",
+   "key_sha256": "3ecba4f7efd528322e95bb2bc166a2c6febf6f7fc1041ce83a2661aff6251af8",
+   "note": "The source says males in the […]\"; the line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is his courtship display, seen mainly after the monsoons. He shoots upward with every feather fluffed out, then spirals back down to the perch he left. Once landed, he fans out his tail and lets his wings droop.",
+   "key_sha256": "656560ac44d9588a6b77f942bab000a7599d7bb54b03817c194e8652f61a52df",
+   "note": "The source says \"mainly after the monsoons\", \"darting up into […]\" and \"spreads his tail […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon, today’s Sri Lanka, calls this bird the Common Bush-Bulbul: the same bird under an older name. Of the male darting from one tree to another it says:",
+   "key_sha256": "bba33b617eacea0e7388eab12bcb0454947ed7b10fa16a15b8d600ca09588b55",
+   "note": "The book is Legge's \"A History of the Birds of Ceylon\" (1880), with the heading \"IORA TIPHIA. (THE COMMON BUSH-BULBUL)\"; the passage speaks of the male as \"he darts from one tree to another\". The gloss \"today's Sri Lanka\" is not in the grounds but only gives the plain modern name of Ceylon.",
+   "rests_on": [
+    "H:s",
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book measured the bird in inches. Its length, in the book’s own words:",
+   "key_sha256": "f49e721d9d0a3b318ad0c5f56a165016dff10ca7a94ffe28d757e1614efc8e52",
+   "note": "The book (Legge, 1880, p. 490) gives \"Length 5·2 to 5·6 inches\"; the line correctly says the figures are in inches and are the length.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s wings and tail are black all year. In the breeding season his cap and back are black too, and his two white wing bars stand out most.",
+   "key_sha256": "8dbd27c622df3be969140701a8f343071ed028ec63a00d1058e691e6c9f1fe28",
+   "note": "The source says the wing bars are \"particularly prominent […]\". The line's \"stand out most\" can be read as a superlative, as if the bars were his most striking feature, which the source does not say.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls the yellow of the underside “rich yellow, most brilliant on the throat and chest”.",
+   "key_sha256": "2560df4812225150a8a27e96281538a782d6c7f86792b7c023cf90df79e97fc6",
+   "note": "The book says \"throat, sides of neck, and under surface ... rich yellow, most brilliant on the throat and chest\" (Legge, 1880, p. 490); the line quotes this correctly.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s tail is olive and her wings are greenish. Underneath, both she and the male are yellow.",
+   "key_sha256": "be116f3647e6742c7f2f54879577de607ea1fee5b5cb828145e38dbc20a1881d",
+   "note": "The sources say \"Females have greenish […]\" and \"The undersides of […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forest and in scrub. Its bright colours and loud whistling make it easy to notice.",
+   "key_sha256": "955115dd91d59467f70f9681b1891f9e83e032a7c97d2f6d2fcf95937887272e",
+   "note": "The source says \"found in scrub […]\"; the line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book found it fond of open groves of trees, the edge of jungle and the plants along roadsides.",
+   "key_sha256": "9d298b760276ceba5c3af3a72bf38bdfb33fa7c93a07a8afbc226410ba472bbd",
+   "note": "The book says \"fond of open groves of trees, the edge of jungle, and vegetation at the sides of roads\" (Legge, 1880, p. 492). The line leaves out the sea-shore part, which is allowed.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says it is partial to large trees. In Ceylon those usually stood about the houses of Europeans, so it was one of the most familiar birds there.",
+   "key_sha256": "49dd66b0a0333a7e2c2c036bae2f2f8117cc191f1bf53b4ca124c267f80d2b3a",
+   "note": "The book says \"Owing to its partiality for large trees, which are usually found about the houses of Europeans in Ceylon, this little Bulbul is one of our most familiar birds\"; the line keeps the reason, the hedge \"usually\" and \"one of\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ioras look for food in small groups, up in the trees, picking insects from among the branches. Sometimes they join feeding flocks of mixed species.",
+   "key_sha256": "101de0ea3f92576a812e9f208b75f89e386dbe8d4a4e8f4f0a331adf87de19f8",
+   "note": "Grounds: 'forage in trees […]' and 'sometimes join mixed […]'. The line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it restless: it hops about the leaves after its food and often clings, like a tit, to a thin twig.",
+   "key_sha256": "1ffbb9181abfe0e0c28a5ac9cea800ecca4b91758d7c5e64540b38cb890f86fe",
+   "note": "Legge 1880: 'restless disposition, hopping actively about the leaves in search of its food, and often clinging, like a Tit, to a slender twig'. The book and year match.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer had now and then seen one dart out, snatch a passing moth or butterfly from the air, land again and swallow it whole.",
+   "key_sha256": "5b5b0cbe5ec0dabebe8375f40b68f91e9cbe06307bd8161756ccb2abaecde2b2",
+   "note": "Legge: 'I have occasionally seen it dart out and seize a passing moth or butterfly on the wing, and alighting again swallow it whole'. 'Now and then' keeps the hedge 'occasionally'.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Large mantises and other winged insects were often found in its small stomach, he adds.",
+   "key_sha256": "bb5b762f377e7604c2ba1dabe739e17c7a1a69ff5795b960155c7557ba4ac177",
+   "note": "Legge: 'the large Mantidæ and other winged insects which are often found in its small stomach'. 'Mantises' for Mantidæ is a plainer word.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "3aaed32fe8f08e93df22f648100f02de63f40544f1ef19902f65e6e25faec70c",
+   "note": "'Two to four […]' matches 2–4 eggs, and the figure is the clutch.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: about 14 days",
+   "key_sha256": "31a4f571de6b18c23e79a474da9aba29b1c14a93994299fbc197bdc58881e2cf",
+   "note": "'eggs hatch after […]' matches, and the hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small, tight cup of grass, held together by cobwebs. It sits where a tree forks.",
+   "key_sha256": "1709be53f115c7c90768c4ce1a8f343d2ed4a82d90423449c80204f4d297bb60",
+   "note": "'small and compact […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1880 book found nests about 15 or 20 feet above the ground, on top of a small level branch. They were usually of cotton woven in with fine grass or thin tendrils, the bottom stuck to the bark with cobwebs.",
+   "key_sha256": "7ba6c35857a8db9c3004137eda08f44197e657f8f1bacc56a294b7fe5115d5c8",
+   "note": "Legge states the height as a habit ('It builds at about 15 or 20 feet from the ground'), not as nests he found there, so 'found nests' says more than these words. The rest ('upperside of a small horizontal bough', 'usually made of cotton woven in with fine grass or very slender tendrils', 'bottom being attached to the bark by cobwebs') matches.",
+   "rests_on": [
+    "size5",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are greenish white. Male and female both sit on them.",
+   "key_sha256": "60b2c5e019c15b416d53f3485a1f7a2efca550d06dfcb49ecb3d58906fabdc15",
+   "note": "'greenish white eggs' and 'Both male and […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book describes two eggs as dirty white or whitish grey with large, faded brownish spots, and adds from a Mr. Hume that the eggs are at times pink or salmon-coloured.",
+   "key_sha256": "511841af0f945610a523278ba96e5194afa695123a33ba6a2d38d9b220b3fe42",
+   "note": "Legge: 'only one with eggs: the number was two … dirty white or whitish-grey ground-colour, openly blotched with large longitudinal faded brownish spots', and from Hume: 'at times pink or salmon-colour'.",
+   "rests_on": [
+    "nest6",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a mix of whistles, chattering and churrs.",
+   "key_sha256": "a8589c8e26b61ca77f5ba9a27e4903ff8c38def0692063868c2598e0024f13e9",
+   "note": "The line matches \"The call is […]\"; only the order of the three is changed.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says a pair will sometimes spend a full hour in one tree, searching the boughs and leaves for insects. Every now and then the male gives a flute-like whistle, which the book writes “chēē-tōōō”.",
+   "key_sha256": "85f54b2ae9af1b79d8bb2366447b3eb17a58b23f7ef0c8e3ef5cdea1f382d308",
+   "note": "The line keeps the hedge of \"will remain sometimes for fully an hour searching among the boughs and foliage for insects\" and of \"the male every now and then uttering its flute-like whistle, chēē-tōōō\". The 1880 book is cited correctly.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls its flight laboured at best: only from one tree to the next, with quick wingbeats and a dipping body that together make a whirring sound. Its guess at the cause: perhaps the long, fluffy flank feathers.",
+   "key_sha256": "d89018ffa098f4e0cd6ace22c52d452090c70f4302455819058e5e921bc1295f",
+   "note": "\"its flight is at best laboured, being performed merely from one tree to the other with a quick beating of its wings and a dipping motion of the body, which combine to produce a whirring sound\" matches the line. The hedge in \"owing, perhaps, to the fluffy nature of its long flank-feathers\" is kept as a guess.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Ceylon” is drawn as Sri Lanka and “Burmah” as Myanmar: this site’s own match of old names. India’s main part and Malaysia are filled whole for the two peninsulas the book names.",
+   "key_sha256": "724dd08a209d9b5c23fb99e9819ced8ccb8fc36f46b7ebed835b5c69284823f4",
+   "note": "The legend does put \"Ceylon\" on Sri Lanka, \"Burmah\" on Myanmar, \"in many portions of the Indian peninsula\" on India (main part) and \"the Malay peninsula\" on Malaysia. The note says openly that these are the site's own matches and whole-country fills; it claims no more than the legend shows.",
+   "rests_on": [
+    "range10",
+    "range6",
+    "range8",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives across Southeast Asia and the tropical Indian subcontinent.",
+   "key_sha256": "fc67cc9169637977d176ff508dac0778f747747e94e55d64b1cfd2933ae86fd6",
+   "note": "\"found across the […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other populations, named as subspecies, live in Myanmar, Cambodia, Sumatra’s island chain, Borneo, Java, Bali and Palawan, in northern Thailand and Laos, and in southern China.",
+   "key_sha256": "80507543cd3cd88ce5d420fa55150f29d2cd1a4dedf3e463abdf38d92baa5d77",
+   "note": "Every place in the line is in the grounds: \"philipi of southern […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book follows it from Ceylon (today’s Sri Lanka) over many parts of the Indian peninsula to Burmah (today’s Myanmar), and southward through the Malay Peninsula to Singapore, Sumatra, Borneo and Java.",
+   "key_sha256": "a6c03c2ddc4c8e1521627a19eb146049234af10b92209b383ca7590f3f067179",
+   "note": "The places are all in the book's words: \"a common bird in Ceylon\", \"in many portions of the Indian peninsula\", \"In Burmah it is also common\", \"Southward it extends through the Malay peninsula … Singapore … Sumatra, Borneo, and Java\".",
+   "rests_on": [
+    "range10",
+    "range6",
+    "range8",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it a common bird in Ceylon, and just as common in many parts of the Indian peninsula.",
+   "key_sha256": "31d89887a7b89f236b73b25335b4b23b8ff1e2f66aad5eeae672208d7ac8ec80",
+   "note": "The book says \"a common bird in Ceylon\" and \"in many portions of the Indian peninsula … as common as it is in Ceylon\".",
+   "rests_on": [
+    "range10",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Snakes, lizards, crows and the crow-pheasant are among the animals that prey on its nests. The banded bay cuckoo may also parasitise a nest, leaving its eggs for others to hatch.",
+   "key_sha256": "65d38c8d04126a2e0bf39b55f0e84f50fce7f46044805e91c2d284318573c2ef",
+   "note": "\"Nests predators include […]\" carries the first sentence, and \"Nests may also […]\" keeps its \"may\". The words about leaving eggs for others to hatch only gloss the term brood parasitism.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in the south of India said that this bird repeats the words “Shoubhiya, Shoubhiya” before rain. An 1880 book has that from a writer named Jerdon.",
+   "key_sha256": "8cb605fa01c909b4782a6e4edd31210a3c7f99c60dbd0e31a233ee649dd82308",
+   "note": "The book says \"Jerdon remarks that the natives in the south of India state that this species repeats the words 'Shoubhiya, Shoubhiya' before rain\"; the line credits this to Jerdon via the 1880 book.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ioras may sometimes mimic other birds’ calls, those of drongos for example.",
+   "key_sha256": "e7bcb37cc60276088af8aee763fa03175c212adc8dc34c6deaaa28f88fdb4165",
+   "note": "The line keeps both hedges, 'may' and 'sometimes', of \"They may sometimes […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird that George Edwards pictured in 1747 was a specimen sent from Bengal to London, to Joseph Dandridge, a designer of silk patterns who was a naturalist too.",
+   "key_sha256": "a9c98dc1bfb6422b3d48be42ea38c2320943b90316ad75020fe648fbf6524371",
+   "note": "Everything is in the grounds: the 1747 illustration, and \"a specimen that […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1747 George Edwards, an English naturalist, pictured and described the bird in a book of his. His English name for it: “Green Indian Fly-Catcher”.",
+   "key_sha256": "ed8297cb312dddb9df19629f532dab74d0be6d5067c65a66217ac0b51c25b702",
+   "note": "The grounds say Edwards, an \"English naturalist\", gave an illustration and description in the second […] book in 1747. They give the name \"The Green […]\"; the line only drops the article 'The'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1758 Carl Linnaeus, a Swedish naturalist, gave it the scientific name Motacilla tiphia and pointed to Edwards’s work.",
+   "key_sha256": "1b8553784ace77289fd9a699fd64e9da51e37ac1a2bd5a5a301152421fa2c315",
+   "note": "The grounds say: \"in 1758 the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Aegithina, set up in 1816 by Louis Pierre Vieillot, an ornithologist from France. The name is Ancient Greek, after a mythical bird of which Aristotle wrote.",
+   "key_sha256": "5929ac57d91a1d2845a20e574927cc44532986828493c7b63d1dca105b98ac46",
+   "note": "The grounds give the genus as \"introduced in 1816 […]\" and say it is \"from Ancient […]\". The line leaves out \"and other classical authors\", which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "subs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies recognised: 11 subspecies",
+   "key_sha256": "c321f9fdb7908464a6299ce47fe14aaefd2720e7f8345f7758f7435555e73422",
+   "note": "The ground says \"Eleven subspecies are recognised\", which matches 11.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book gives its scientific name as Iora tiphia. In its lines the bird is also “this Bulbul”, “the Bush-Bulbul” and “the Bush-creeper”.",
+   "key_sha256": "8e076222e3ca0bb62ba5f738266751d6066d819d5ff277b47e48ea0d74a43588",
+   "note": "Legge's 1880 book heads its account \"IORA TIPHIA\". It uses \"This Bulbul\", \"The Bush-Bulbul\" and \"the Bush-creeper\" in the quoted passages.",
+   "rests_on": [
+    "H:s",
+    "range6",
+    "range10",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Common iora”, the revision of 23 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q26537, as it stood on 11 September 2026: it has no statement of a mass. Legge, A History of the Birds of Ceylon, 1880, vol. 1, pp. 490–493: the passages held give lengths only.",
+   "key_sha256": "abcb03d5efcb373b37de4fe4b538dba08bca8fd698033c4640071ced36251892",
+   "note": "No sentence, list, caption or box of the article gives a weight. Wikidata has no P2067 statement. The book passages give body lengths and measures of eggs and nest, but no weight."
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Common iora”, the revision of 23 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q26537, as it stood on 11 September 2026: it has no statement of a wingspan. Legge, A History of the Birds of Ceylon, 1880, vol. 1, pp. 490–493: the only measure of a wing is “wing 2·4 to 2·6”; no spread of the wings is given.",
+   "key_sha256": "4aa64a8a5a27f9cc2a0f5d353412075038613ef97d4858a81dba1fc615fe21a6",
+   "note": "No wingspan appears anywhere in the article or in Wikidata. The book's only wing measure is \"wing 2·4 to 2·6\" in passage size1, as the line says."
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of an 1880 book’s.",
+   "key_sha256": "b8092b8b643a25aac53be6702a28b090f4430dd3f7fe0369d786800cfc75ab6a",
+   "note": "Legge 1880 (p. 492) has \"searching among the boughs and foliage for insects\". The picture is described as a beetle and is held as a stand-in for the word.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the regions beyond the Bay of Bengal”, and the map does not draw it: a direction from a bay, not the name of a land; no area of the map’s set has that name.",
+   "key_sha256": "282d004d5a9519b2c7edb570555841b4b5d6e3f6bc2ebbc21a200befe0d9b8b9",
+   "note": "\"the regions beyond the Bay of Bengal\" gives a direction from a sea, not the name of any land, so leaving it undrawn is right.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the central provinces, Chota Nagpur”, and the map does not draw it: names of the book’s day for parts of India; no area of the map’s set bears them, and they lie inside India, which is filled.",
+   "key_sha256": "cef540c32d51c4990af7bb58292c1d378c20273b9d3ff08a0f6d2f17ee2d8259",
+   "note": "\"inhabiting the central provinces, Chota Nagpur\" names old parts of India, and India (main part) is filled on the map.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extending northwards to Oudh, Dehra Doon, Kumaon, Nepal, and along the Himalayas to Assam”, and the map does not draw it: a limit of the range (“extending northwards to”, “to Assam”) along a range of mountains: the book says how far north the bird goes. Nepal is not filled for it; the other places lie inside India, which is filled.",
+   "key_sha256": "c8aa3d88ad4027617175acac87580229179c7d28a1d3f3655b1c3ed84f1e34df",
+   "note": "\"extending northwards to Oudh, Dehra Doon, Kumaon, Nepal, and along the Himalayas to Assam\" is worded as a limit of the range along a mountain range, so Nepal is rightly not filled.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Borneo”, and the map does not draw it: an island, and the map’s set has no single area of that name.",
+   "key_sha256": "836bd7852c82067ed1efe23af063019cd0f8dec7877af25986fa22166cb4919e",
+   "note": "\"an inhabitant of Sumatra, Borneo, and Java\": Borneo is an island, and the map's set has no single area for it.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 and, where the legend says “Wikipedia”, from a sentence of the article. India’s main part is coloured whole, though the book says “many portions”; Thailand and Laos whole, though the sentence names their north. Of Indonesia only Bali and the provinces on Sumatra and Java are coloured. Left plain: Borneo, but for Malaysia’s part of it (the map has no single area for that island); southern China and Palawan, small parts of large lands; and lands of the first line’s two regions that no source names one by one.",
+   "key_sha256": "53126983967b382a1322c36b7ad1cc6dce49c7e45a8c36e7207da3a6574ca9af",
+   "note": "The map list matches the note: India whole for \"many portions\"; Thailand and Laos whole for \"northern Thailand/Laos\"; only Sumatran and Javan provinces and Bali for Indonesia. Brunei, Kalimantan, southern China and Palawan are left plain.",
+   "rests_on": [
+    "range10",
+    "range6",
+    "range8",
+    "voice5",
+    "voice5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "range10",
+    "range6",
+    "range8",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a common bird in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f2500b51f88af0431090883909509ba03b00ab9dc33555494a374fda4ce61e9a",
+   "note": "\"a common bird in Ceylon\": Ceylon is the older name of Sri Lanka, and the book says the bird lives there.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in many portions of the Indian peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "28c0f32f191ccfabcd5a66769a1bfe80bf4e1281448e4fa9ead78aa451c0420e",
+   "note": "\"in many portions of the Indian peninsula ... as common\" names India by a geographic name and says the bird is found there. The book means only parts of India, which the rule allows.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Burmah it is also common, and inhabits therein the Irrawaddy Delta in tolerable abundance”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6c6b294ca86121131c2c3e4fb4bde39f4a0f998a97d94efd7d51f2c0d80a39f3",
+   "note": "\"In Burmah it is also common\": Burmah is the older name of Myanmar, and the book says the bird is found there.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Malaysia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it extends through the Malay peninsula, specimens being recorded from Wellesley, Pinang, Malacca”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2ae106b4b9a8522731191cebe2667fa6b67a00db681e7837628aefca0b9d28f5",
+   "note": "\"extends through the Malay peninsula ... Wellesley, Pinang, Malacca\" does not name Malaysia or an older name of it. The Malay peninsula is another land: it also covers southern Thailand and Singapore and leaves out Malaysia's Borneo part.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Singapore”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c3c5d602edf08fdb52eb763920f33b512b5aed9e3ee4c4a718ba204b43477234",
+   "note": "\"specimens being recorded from ... Singapore\" names the area and places the bird in it.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Thailand” and “Laos” are filled and listed under “Lives”, for these words of Wikipedia’s: “northern Thailand/Laos”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9ee81cf42b9bad1f72da2f64ae18030aafb7a4be323e763f3ced44eeb54add81",
+   "note": "The sentence names only “northern Thailand/Laos”, a part of each land, as where the subspecies philipi lives. The rule's allowance for a part covering the whole is stated for books, not for Wikipedia sentences, and it is unclear whether the slash means all of Laos or only northern Laos.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cambodia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cambodia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2a7a8bd86858c800b5584c51aa13f2a07b3e74c677fc151492afb53abe3759f",
+   "note": "“cambodiana of Cambodia” names Cambodia as the land of a population of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Aceh”, “Sumatera Utara”, “Sumatera Barat”, “Riau”, “Jambi”, “Sumatera Selatan”, “Bengkulu” and “Lampung” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sumatra”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "828194630eb06954dc9c588312c5a0ab70e0c0c5751aeae279f618c025ea823c",
+   "note": "“horizoptera of southern […]” names Sumatra as a place of the bird. The filled areas are the provinces of Sumatra.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Banten”, “Jakarta Raya”, “Jawa Barat”, “Jawa Tengah”, “Yogyakarta”, “Jawa Timur” and “Bali” are filled and listed under “Lives”, for these words of Wikipedia’s: “Java and Bali”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e7299b6b36719bd93c3fe0189255a42158329c323c5697fe546d121f8c928301",
+   "note": "“scapularis of Java […]” names both as places of the bird. The filled areas are the Javan provinces and Bali.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ball of feathers",
+   "key_sha256": "4b3ee98f8d8676c1ed63f110d3be06165d8b124ec36ff28b8c79f793bbc55e83",
+   "note": "The 1880 book says the male “looks more like a ball of feathers than any thing else”, and Wikipedia says he appears “like a green […]”. The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "H:s",
+    "habits5",
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "493e09f0d00a100b487624f73ecf4c74c7041de4a86302099e461c2a2ee15ef7",
+   "note": "The part below gives the book's length (“Length 5·2 to 5·6 inches”) and Wikipedia's and the book's plumage descriptions, which is size and look.",
+   "rests_on": [
+    "size1",
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "habits1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book:",
+   "key_sha256": "a10794973829cd18aaed9e1d2397058e9e6ffc1816b89d936dc76f29e5345536",
+   "note": "The quotation is from Legge, A History of the Birds of Ceylon, vol. 1, 1880, p. 493, a book of 1880.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints “nest: bowl”.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "21e6bcb9e71c1395577b5f31d9b9c2ce2426e53e44c6623182c5d8d92d3dd164",
+   "note": "The block below is Wikipedia's own words “the song is […]”.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5e36cddf1145f9810a322f475c28f30f54e108faca7e0b32fb4ae6ad15b9d8e0",
+   "note": "The part below covers calls and song (“churrs, chattering and whistles”, “chēē-tōōō”) and behaviour (searching boughs for insects, a laboured flight), which fits “Behaviour and voice”.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "food3",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and dangers",
+   "key_sha256": "8aa40d79c919d033810d16cbb6e3d11972c072f31c0769ed745a374ce825a74c",
+   "note": "The title stands over an IUCN status ('least concern', Red List 2021.3), the 1880 book's note that the bird is common, and the nest predators and brood parasite ('Nests predators include […]'). 'Conservation and dangers' fairly names these and claims nothing beyond them.",
+   "rests_on": [
+    "wd:P141",
+    "range10",
+    "range6",
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "look2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male’s wings and tail are black all year. In the breeding season his cap and back are black too, and his two white wing bars show up particularly well.",
+   "key_sha256": "2bb48db7d68ea93f4f43e4a96d391ca5ae416f80a230895224d00952239830b2",
+   "note": "The grounds say \"black wing and […]\", that breeding males have \"a black […]\", and that the male's two white wing bars are \"particularly prominent […]\". The line keeps all of this.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "An 1880 book says it builds about 15 or 20 feet above the ground, on top of a small level branch. The nest is usually of cotton woven in with fine grass or thin tendrils, its bottom stuck to the bark with cobwebs.",
+   "key_sha256": "b01290cb39c2940104e93b163f4614adcf2c3988a9c3b0d4c5d77718010b5d41",
+   "note": "The book says the nest is placed on \"the upperside of a small horizontal bough\" but \"sometimes ... between one or two upright twigs\". The line states the level branch flatly and drops that alternative. The height (\"about 15 or 20 feet\"), \"usually\" cotton with grass or tendrils, and the cobweb-stuck bottom all match.",
+   "rests_on": [
+    "size5",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "“Ceylon” is drawn as Sri Lanka and “Burmah” as Myanmar: this site’s own match of old names. India’s main part and Malaysia are filled whole for the two peninsulas the book names.",
+   "key_sha256": "4625707c73b6cf44c85d42c2c5821cc8ea939630ef3c256b951ab3672d544df3",
+   "note": "Ceylon to Sri Lanka, Burmah to Myanmar and the Indian peninsula to India (main part) match the legend. But Malaysia's quoted words also include \"Pinang, Malacca\" and \"Borneo\", so its whole fill (Malaysian Borneo included) does not rest only on \"the Malay peninsula\" as the line says.",
+   "rests_on": [
+    "range10",
+    "range6",
+    "range8",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 and, where the legend says “Wikipedia”, from a sentence of the article. India’s main part is coloured whole, though the book says “many portions”; Thailand and Laos whole, though the sentence names their north. Of Indonesia only Bali and the provinces on Sumatra and Java are coloured. Left plain: Borneo, but for Malaysia’s part of it (the map has no single area for that island); southern China and Palawan, small parts of large lands; and lands of the first line’s two regions that no source names one by one.",
+   "key_sha256": "8658af1332b1ee06d3f46adf528358ff27907e8267475da2c7862da10b782cf2",
+   "note": "This matches the grounds: \"many portions of the Indian peninsula\", \"northern Thailand/Laos\", the map's list of Indonesian provinces and Bali, Borneo under \"Named in the book, not drawn\", and \"southern China\" and \"Palawan\" absent from the map.",
+   "rests_on": [
+    "range10",
+    "range6",
+    "range8",
+    "voice5",
+    "voice5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "range10",
+    "range6",
+    "range8",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it extends through the Malay peninsula, specimens being recorded from Wellesley, Pinang, Malacca, and Singapore, and thence onward through the archipelago it is an inhabitant of Sumatra, Borneo”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6ec70a4de590815d1e59b80db9335e51bfeb589b55297089d09547b6f9d06902",
+   "note": "The book says the bird \"extends through the Malay peninsula\", with specimens from \"Wellesley, Pinang, Malacca\", and is \"an inhabitant of ... Borneo\". Together these cover peninsular and Bornean Malaysia, though \"Malay peninsula\" is only an indirect older name for the area.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Thailand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1d8feab6fe2f3551890ac79ab79775be48c61b62489d1b7ba9ca8e4a862f266d",
+   "note": "The sentence gives the subspecies \"philipi of southern […]\", so the bird lives in a part of Thailand. The page's clause fills the land whole for a named part.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Laos” is filled and listed under “Lives”, for these words of Wikipedia’s: “Laos”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c04ebf6c7d71c8bbd20ca957c302343d5fbd323ebcfc51c6738de5b74d2d3f6c",
+   "note": "In \"northern Thailand/Laos\" the bird is said to live in (northern) Laos. The part-fills-whole clause applies.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4b18ae2269a8adb190cb9a12f0ccbb9d69ee6ae9d0ce95e536d3494500c7b64c",
+   "note": "What stands under the title is the book's measurements (\"Length 5·2 to 5·6 inches\") and plumage descriptions of male and female. That is size and look.",
+   "rests_on": [
+    "size1",
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "habits1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "An 1880 book says it builds about 15 or 20 feet above the ground, on top of a small level branch, generally near a fork, or sometimes between one or two upright twigs. The nest is usually of cotton woven in with fine grass or thin tendrils, its bottom stuck to the bark with cobwebs.",
+   "key_sha256": "aa396af69087b1a4bdde0ddc5b987c0b14f326745d2230d22b5815f47bea2c98",
+   "note": "The 1880 book gives the placing 'between one or two upright twigs' only 'according to Mr. Hume', and the line drops that attribution. The rest matches: 'about 15 or 20 feet', 'upperside of a small horizontal bough, generally near a fork', 'usually made of cotton woven in with fine grass or very slender tendrils', 'bottom being attached to the bark by cobwebs'.",
+   "rests_on": [
+    "size5",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "“Ceylon” is drawn as Sri Lanka and “Burmah” as Myanmar: this site’s own match of old names. India’s main part is filled whole for “the Indian peninsula”, and Malaysia whole for the words that name the Malay peninsula and Borneo.",
+   "key_sha256": "69391e05e800af1e34cad0f74931a95e52c9c70b29bd45dc21daac62ace37734",
+   "note": "The legend draws 'Ceylon' as Sri Lanka, 'Burmah' as Myanmar, 'in many portions of the Indian peninsula' as India (main part), and 'the Malay peninsula … Borneo' as Malaysia, which is what the line says. The line also says plainly that India and Malaysia are filled whole, though the book speaks only of 'many portions' and of parts of those lands.",
+   "rests_on": [
+    "range10",
+    "range6",
+    "range8",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1880 book says it builds about 15 or 20 feet above the ground. The nest is usually of cotton woven in with fine grass or thin tendrils, its bottom stuck to the bark with cobwebs.",
+   "key_sha256": "d12d0c16c1061c01084442dd3a2ac50a8ff5bbaeda36decc1a7b3887c3e8ff44",
+   "note": "The 1880 book (Legge, Birds of Ceylon) says 'builds at about 15 or 20 feet from the ground' and the nest 'is usually made of cotton woven in with fine grass or very slender tendrils of plants, the bottom being attached to the bark by cobwebs'. The line keeps 'about' and 'usually', and the year and kind of source match.",
+   "rests_on": [
+    "size5",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "One clutch",
+   "key_sha256": "c059e8eccd236937209866946c4c5904b01f504689aef3e6717fbe253d3485ec",
+   "note": "The sentence says \"Two to four […]\". Eggs laid together in one nest are one clutch, so the row name \"One clutch\" over \"2–4 eggs\" claims no more than that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "In Southeast Asia, populations named as subspecies live in Myanmar, Cambodia, Sumatra’s island chain, Borneo, Java, Bali and Palawan, in northern Thailand and Laos, and in southern China.",
+   "key_sha256": "4c0a4e58ea130a4083b3912c6c50a557a4af354e028e24dbb30e99af1dab5772",
+   "note": "The sentence names subspecies populations of southern China, northern Thailand/Laos, Myanmar, southern Myanmar and […], Cambodia, Palawan and northern Borneo, Borneo, and Java and Bali. The line's \"northern Thailand and Laos\" keeps the source's ambiguity.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "607",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1880 and, where the legend says “Wikipedia”, from a sentence of the article. India’s main part is coloured whole, though the book says “many portions”; Thailand and Laos whole, though the sentence names their north. Of Indonesia only Bali and the provinces on Sumatra and Java are coloured. Left plain: Borneo, but for Malaysia’s part of it (the map has no single area for that island); southern China and Palawan, small parts of large lands; and lands of the first line’s two regions that no source names one by one.",
+   "key_sha256": "135fdcb51f7d13e07e879a214272857a9c24c0febb935c1156e8470846249a3f",
+   "note": "The map list bears out the rest: India's main part, Bali and the Sumatra and Java provinces are coloured, and Borneo, China and Palawan are left plain. But the sentence's \"northern Thailand/Laos\" need not mean northern Laos, so \"names their north\" may say more than it. The book also names Nepal and Assam, and these are not drawn, which \"no source names one by one\" passes over.",
+   "rests_on": [
+    "range10",
+    "range6",
+    "range8",
+    "voice5",
+    "voice5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "range10",
+    "range6",
+    "range8",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "607",
+   "verdict": "true",
+   "line": "The ball of feathers",
+   "key_sha256": "4d7dfb97c5e706096bc1859353ac96f725dc0dc6236963b873ca58825c404bea",
+   "note": "The 1880 book says the male \"looks more like a ball of feathers than any thing else\", and the article says he appears \"like a green […]\" in display. The title claims no more than these.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "H:s",
+    "habits5",
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 and, where the legend says “Wikipedia”, from a sentence of the article. India’s main part is coloured whole, though the book says “many portions”; Thailand and Laos whole, though the sentence writes “northern Thailand/Laos”. Of Indonesia only Bali and the provinces on Sumatra and Java are coloured. Left plain: Borneo, but for Malaysia’s part of it (the map has no single area for that island); Nepal, which the book names only where it tells how far north the range goes; southern China and Palawan, small parts of large lands; and every other land of the first line’s two regions.",
+   "key_sha256": "2ce5507abf4263e6dea6b46026384e4e4281248894a378e85aa0d43e9692ca97",
+   "note": "The note matches the map line: Lives lists Sri Lanka, India (main part), Myanmar, Malaysia, Singapore, Thailand, Laos, Cambodia, only Sumatran and Javan provinces plus Bali for Indonesia, and no Nepal, China, Philippines or Indonesian Borneo. It also openly gives the hedges of its grounds (\"many portions of the Indian peninsula\", \"northern Thailand/Laos\", Nepal only in \"extending northwards to … Nepal\").",
+   "rests_on": [
+    "range7",
+    "voice5",
+    "range10",
+    "range6",
+    "range8",
+    "voice5",
+    "voice5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "range10",
+    "range6",
+    "range8",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "The same book says it is partial to large trees. In Ceylon (today’s Sri Lanka) those usually stood about the houses of Europeans, so it was one of the most familiar birds there.",
+   "key_sha256": "7bc08b2c48f0dcd2b4bf271604b3c2e99eed8ddedc60fce28e070d877849e343",
+   "note": "The source says 'Owing to its partiality for large trees, which are usually found about the houses of Europeans in Ceylon, this little Bulbul is one of our most familiar birds.' The line keeps the reason, the hedge 'usually' and 'one of the most familiar'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "An 1880 book calls it a common bird in Ceylon (today’s Sri Lanka), and just as common in many parts of the Indian peninsula.",
+   "key_sha256": "f3e592b0fc61f22300d843c4023f76fc18f770a6e708b7a9dbb2a8b700488af4",
+   "note": "Legge 1880 says it is 'a common bird in Ceylon' and, 'in many portions of the Indian peninsula … as common as it is in Ceylon.' The line keeps 'many' and names the right kind of source and year.",
+   "rests_on": [
+    "range10",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Aegithina tiphia",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "Conservation and dangers",
+   "key_sha256": "da06b2104912b779fd3dbcbe75216e527a16433ed507ef883c3e270e7f528419",
+   "note": "The title stands over a Red List status (Least Concern), a note on how common it was, and nest predators and brood parasitism ('Nests predators include…', 'may also be […]'). Those fit 'conservation' and 'dangers' without claiming more.",
+   "rests_on": [
+    "wd:P141",
+    "range10",
+    "range6",
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  }
+ ]
+}

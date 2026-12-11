@@ -1,0 +1,587 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Paradisaea raggiana",
+ "common": "Count Raggi's Bird-of-Paradise",
+ "card": {
+  "id": 281,
+  "common": "Count Raggi's Bird-of-Paradise",
+  "set": "oceania",
+  "points": 7.0,
+  "wingspan_cm": 55,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "A bird-of-paradise is featured on the flag of Papua New Guinea.",
+  "power": "Choose 1 other player. You both gain 1 [fruit] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     0
+    ],
+    [
+     139,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "PARADISEA RAGGIANA, Selater. Marquis de Raggi’s Bird of Paradise.",
+     "text": "PARADISEA RAGGIANA, Sclater. Marquis de Raggi’s Bird of Paradise.",
+     "differences": [
+      {
+       "text_layer": "Selater.",
+       "scan": "Sclater."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Marquis de Raggi’s Bird of Paradise”, Paradisea raggiana, Sclater: the card’s bird",
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     4
+    ],
+    [
+     139,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "Taxing it all in all, I consider this the grandest Paradise-bird that has been discovered since Wallace sent home the startling and singular Semiopterac.",
+     "text": "Taking it all in all, I consider this the grandest Paradise-bird that has been discovered since Wallace sent home the startling and singular Semioptera.",
+     "differences": [
+      {
+       "text_layer": "Taxing it",
+       "scan": "Taking it"
+      },
+      {
+       "text_layer": "Semiopterac.",
+       "scan": "Semioptera."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     5
+    ],
+    [
+     139,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "That so large and splendid a species should have remained totally unknown up to the period of Signor d’Albertis’s visit to the southern parts of New Guinea serves to show the probability that other treasures remain for future explorers in this great unknown land.",
+     "text": "That so large and splendid a species should have remained totally unknown up to the period of Signor d’Albertis’s visit to the southern parts of New Guinea serves to show the probability that other treasures remain for future explorers in this great unknown land.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     12
+    ],
+    [
+     139,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "That the Paradisea raggiana holds a place in the south of New Guinea, as the P. papuana does in the north, is very evident.",
+     "text": "That the Paradisea raggiana holds a place in the south of New Guinea, as the P. papuana does in the north, is very evident.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     13
+    ],
+    [
+     139,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "It is also quite certain that it is a bird equally common in all the parts yet visited by Signor d’Albertis, Captain Moresby, and other travellers; naturalists therefore need not fear that our collections will long remain without examples.",
+     "text": "It is also quite certain that it is a bird equally common in all the parts yet visited by Signor d’Albertis, Captain Moresby, and other travellers; naturalists therefore need not fear that our collections will long remain without examples.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     37
+    ],
+    [
+     139,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "Would that this enterprising traveller could set our minds at rest by letting us know something of the nidification, colouring of the eggs, &c.",
+     "text": "Would that this enterprising traveller could set our minds at rest by letting us know something of the nidification, colouring of the eggs, &c.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     42
+    ],
+    [
+     139,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "Bill pale blue; feet lead-colour with a pinky tint; forehead and throat beautiful green, almost metallic; crown, sides, and neck fine orange-yellow; this fine yellow also extends across the throat, separating the green from the rich maroon of the chest (which is very intense); all the upper and under surface reddish brown, with a distinct mark of yellow on the shoulders; long flank-feathers splendid blood-red, becoming brown towards the ends, the extremities of which are dirty white; the two long filamentous feathers narrow, and terminating in a spatula like that of P. papwana in form.",
+     "text": "Bill pale blue; feet lead-colour with a pinky tint; forehead and throat beautiful green, almost metallic; crown, sides, and neck fine orange-yellow; this fine yellow also extends across the throat, separating the green from the rich maroon of the chest (which is very intense); all the upper and under surface reddish brown, with a distinct mark of yellow on the shoulders; long flank-feathers splendid blood-red, becoming brown towards the ends, the extremities of which are dirty white; the two long filamentous feathers narrow, and terminating in a spatula like that of P. papuana in form.",
+     "differences": [
+      {
+       "text_layer": "P. papwana",
+       "scan": "P. papuana"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     41
+    ],
+    [
+     139,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "Total length from bill to tail 14 inches",
+     "text": "Total length from bill to tail 14 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up"
+   ],
+   "label": "Total length from bill to tail, male",
+   "value": "14",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "gould1888-1",
+   "leaf": 139,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     139,
+     41
+    ],
+    [
+     139,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "unnumbered page",
+     "text_layer": "Total length from bill to tail 14 inches, wing 7",
+     "text": "Total length from bill to tail 14 inches, wing 7",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsnewguineaa1goul/page/n138/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "range2",
+     "range3",
+     "nest1",
+     "size3",
+     "len",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 139,
+   "parts": [
+    [
+     "Genova, vii. p.",
+     "1875, p. 532."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 139,
+   "parts": [
+    [
+     "In a note from",
+     "yet received."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 139,
+   "parts": [
+    [
+     "He says:—‘‘I was",
+     "full dress."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 139,
+   "parts": [
+    [
+     "In its voice,",
+     "the genus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 139,
+   "parts": [
+    [
+     "It feeds on fruit;",
+     "I prepared."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 139,
+   "parts": [
+    [
+     "It inhabits the",
+     "of water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 139,
+   "parts": [
+    [
+     "The female is",
+     "of incubation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 139,
+   "parts": [
+    [
+     "The irides are",
+     "reddish tinge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 139,
+   "parts": [
+    [
+     "Like its sister",
+     "join it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 139,
+   "parts": [
+    [
+     "When one is wounded",
+     "lowest boughs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 139,
+   "parts": [
+    [
+     "The following description",
+     "tarsi 22."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 139,
+   "parts": [
+    "tail 14 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "range2",
+  "range3",
+  "nest1",
+  "size3",
+  "len",
+  "wing"
+ ]
+}

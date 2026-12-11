@@ -1,0 +1,1183 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Charadrius vociferus",
+ "common": "Killdeer",
+ "card": {
+  "id": 157,
+  "common": "Killdeer",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 46,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Killdeers will fake a broken wing to lure predators from their nests.",
+  "power": "Discard 1 [egg] to draw 2 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-5",
+   "leaf": 359,
+   "page": "207",
+   "lines": [
+    [
+     359,
+     2
+    ],
+    [
+     359,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "207",
+     "text_layer": "+CHARADRIUS vocIFERUs, Linn.",
+     "text": "CHARADRIUS VOCIFERUS, Linn.",
+     "differences": [
+      {
+       "text_layer": "+CHARADRIUS vocIFERUs, Linn.",
+       "scan": "CHARADRIUS VOCIFERUS, Linn."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Kildeer-Plover”, “Charadrius vociferus, Linn.”: the card’s bird, the Killdeer, under the scientific name it has today",
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n286/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 500 %, the place between “KILDEER” and “PLOVER” holds a short pale stroke that neither reading could take for certain as a printed hyphen or as a blemish; the heading is now its second line alone, the scientific name, which both readings read the same; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "KILDEER-PLOVER.",
+        "picture_has": "KILDEER PLOVER. (between the R and the P only a short, thin, pale grey stroke, not a clear printed hyphen)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. Where the words have a hyphen the picture shows a short thin pale grey stroke at mid-height, close after the R of KILDEER. It is much weaker and thinner than the letters, and unlike the bold black hyphen this same heading type shows in YELLOW-BILLED CUCKOO; it may be a weakly printed hyphen, a stray mark or a pencil mark. Given as a difference so as not to guess in favour of the words. Besides: a pale slanted cross (+) stands just before CHARADRIUS; it looks pencilled by hand, not type, the words leave it out, and it is not counted. All else agrees: capitals of the first line, full stop after PLOVER, comma after VOCIFERUS, Linn. with its full stop.",
+      "words": "THE KILDEER-PLOVER. CHARADRIUS VOCIFERUS, Linn.",
+      "then": "corrected: enlarged to 500 %, the place between “KILDEER” and “PLOVER” holds a short pale stroke that neither reading could take for certain as a printed hyphen or as a blemish; the heading is now its second line alone, the scientific name, which both readings read the same; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads 'CHARADRIUS VOCIFERUS, Linn.' with a large initial C and the rest of the two name words in small capitals, 'Linn.' in italic with its full stop; comma after VOCIFERUS is clear. A faint cross-shaped mark (looks like a pencilled or printed '+') stands before the C, ahead of the first word given, so it is not compared. All letters and marks are clearly legible.",
+       "words": "CHARADRIUS VOCIFERUS, Linn."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 359,
+   "page": "207",
+   "lines": [
+    [
+     359,
+     18
+    ],
+    [
+     359,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "207",
+     "text_layer": "The Kildeer’s large eyes seem to be given it to enable it to feed by night as well as by day.",
+     "text": "The Kildeer’s large eyes seem to be given it to enable it to feed by night as well as by day.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n286/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 359,
+   "page": "207",
+   "lines": [
+    [
+     359,
+     19
+    ],
+    [
+     359,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "207",
+     "text_layer": "At any time after the breeding season, this species moves in loose flocks, seldom exceeding ten or fifteen individuals, which disperse over the space of an acre or two of ground.",
+     "text": "At any time after the breeding season, this species moves in loose flocks, seldom exceeding ten or fifteen individuals, which disperse over the space of an acre or two of ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n286/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 360,
+   "page": "208",
+   "lines": [
+    [
+     360,
+     6
+    ],
+    [
+     360,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "208",
+     "text_layer": "In Louisiana, where it breeds and resides at all seasons, it has obtained the name of “Piallard,’”’ so strongly rooted are old prejudices.",
+     "text": "In Louisiana, where it breeds and resides at all seasons, it has obtained the name of “Piallard,” so strongly rooted are old prejudices.",
+     "differences": [
+      {
+       "text_layer": "“Piallard,’”’ so",
+       "scan": "“Piallard,” so"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 360,
+   "page": "208",
+   "lines": [
+    [
+     360,
+     9
+    ],
+    [
+     360,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "208",
+     "text_layer": "The Kildeer, or more properly “Kildee,’? so named on account of its note, which may be imitated by the syllables Aildee, kildee, dee, dee, dee, appear in much greater numbers in the interior than along the coast.",
+     "text": "The Kildeer, or more properly “Kildee,” so named on account of its note, which may be imitated by the syllables kildee, kildee, dee, dee, dee, appear in much greater numbers in the interior than along the coast.",
+     "differences": [
+      {
+       "text_layer": "“Kildee,’? so",
+       "scan": "“Kildee,” so"
+      },
+      {
+       "text_layer": "syllables Aildee, kildee",
+       "scan": "syllables kildee, kildee"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 360,
+   "page": "208",
+   "lines": [
+    [
+     360,
+     11
+    ],
+    [
+     360,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "208",
+     "text_layer": "Few are seen in the State of Maine; none, I believe, in Nova Scotia, any more than in Newfoundland or Labrador.",
+     "text": "Few are seen in the State of Maine; none, I believe, in Nova Scotia, any more than in Newfoundland or Labrador.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 360,
+   "page": "208",
+   "lines": [
+    [
+     360,
+     16
+    ],
+    [
+     360,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "208",
+     "text_layer": "Few winter to the east of Boston, while during the cold season they abound in the Southern States, although thousands spend the most rigorous months in the Western Country.",
+     "text": "Few winter to the east of Boston, while during the cold season they abound in the Southern States, although thousands spend the most rigorous months in the Western Country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 360,
+   "page": "208",
+   "lines": [
+    [
+     360,
+     37
+    ],
+    [
+     360,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "208",
+     "text_layer": "The flight of the Kildeer is strong and rapid, and is at times protracted to a great distance.",
+     "text": "The flight of the Kildeer is strong and rapid, and is at times protracted to a great distance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n287/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 361,
+   "page": "209",
+   "lines": [
+    [
+     361,
+     14
+    ],
+    [
+     361,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "209",
+     "text_layer": "This species breeds in Louisiana about the beginning of April; in the Middle States a full month later, as well as in the Western Country and farther north.",
+     "text": "This species breeds in Louisiana about the beginning of April; in the Middle States a full month later, as well as in the Western Country and farther north.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 361,
+   "page": "209",
+   "lines": [
+    [
+     361,
+     18
+    ],
+    [
+     361,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "209",
+     "text_layer": "The nests are various, some being merely a hollow scooped in the bare ground, while at other times the Kildee searches for a place on the edge of a pond, forms a hollow, and constructs a nest of grass, at the foot of a thick bunch of plants.",
+     "text": "The nests are various, some being merely a hollow scooped in the bare ground, while at other times the Kildee searches for a place on the edge of a pond, forms a hollow, and constructs a nest of grass, at the foot of a thick bunch of plants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 361,
+   "page": "209",
+   "lines": [
+    [
+     361,
+     25
+    ],
+    [
+     361,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "209",
+     "text_layer": "The eggs are almost always four, pyriform, well pointed at the small end, an inch and fiveeighths in length, an inch and one-eighth in diameter at the broadest part, and of a deep cream-colour, pretty generally marked all over with small irregular blotches of purplish-brown and black.",
+     "text": "The eggs are almost always four, pyriform, well pointed at the small end, an inch and five-eighths in length, an inch and one-eighth in diameter at the broadest part, and of a deep cream-colour, pretty generally marked all over with small irregular blotches of purplish-brown and black.",
+     "differences": [
+      {
+       "text_layer": "and fiveeighths in",
+       "scan": "and five-eighths in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 361,
+   "page": "209",
+   "lines": [
+    [
+     361,
+     30
+    ],
+    [
+     361,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "209",
+     "text_layer": "At this period, or during incubation, the parents, who sit alternately on the eggs, never leaving them to the heat of the sun, are extremely clamorous at sight of an enemy. ‘The female droops her wings, emits her plaintive notes, and endeavours by every means she can devise to draw you from the nest or young.",
+     "text": "At this period, or during incubation, the parents, who sit alternately on the eggs, never leaving them to the heat of the sun, are extremely clamorous at sight of an enemy. The female droops her wings, emits her plaintive notes, and endeavours by every means she can devise to draw you from the nest or young.",
+     "differences": [
+      {
+       "text_layer": "‘The female droops",
+       "scan": "The female droops"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n288/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 362,
+   "page": "210",
+   "lines": [
+    [
+     362,
+     19
+    ],
+    [
+     362,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "210",
+     "text_layer": "The food of this species consists of earth-worms, grasshoppers, crickets, and coleopterous insects, as well as small crustacea, whether of salt or freshwater, and snails.",
+     "text": "The food of this species consists of earth-worms, grasshoppers, crickets, and coleopterous insects, as well as small crustacea, whether of salt or fresh-water, and snails.",
+     "differences": [
+      {
+       "text_layer": "or freshwater, and",
+       "scan": "or fresh-water, and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n289/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n289/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food11",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 362,
+   "page": "210",
+   "lines": [
+    [
+     362,
+     25
+    ],
+    [
+     362,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "210",
+     "text_layer": "They run briskly after the ploughman, to pick up the worms that have been turned out of their burrows.",
+     "text": "They run briskly after the ploughman, to pick up the worms that have been turned out of their burrows.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n289/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n289/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 364,
+   "page": "212",
+   "lines": [
+    [
+     364,
+     7
+    ],
+    [
+     364,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "212",
+     "text_layer": "Length to end of tail 10 inches, to end of wings 9, to end of claws 93; extent of wings 20; wing from flexure 64; tail 4;",
+     "text": "Length to end of tail 10 inches, to end of wings 9, to end of claws 9½; extent of wings 20; wing from flexure 6½; tail 4;",
+     "differences": [
+      {
+       "text_layer": "of claws 93;",
+       "scan": "of claws 9½;"
+      },
+      {
+       "text_layer": "from flexure 64;",
+       "scan": "from flexure 6½;"
+      }
+     ]
+    },
+    {
+     "leaf": 364,
+     "page": "212",
+     "text_layer": "Weight 53 oz.",
+     "text": "Weight 5¾ oz.",
+     "differences": [
+      {
+       "text_layer": "Weight 53 oz.",
+       "scan": "Weight 5¾ oz."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n291/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food2",
+     "nest1",
+     "name1",
+     "voice3",
+     "range2",
+     "range4",
+     "habits1",
+     "range5",
+     "nest4",
+     "size2",
+     "nest6",
+     "food8",
+     "food11",
+     "size5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 359,
+   "parts": [
+    [
+     "Reader, suppose yourself",
+     "the Mississippi."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 359,
+   "parts": [
+    [
+     "While your wearied",
+     "around you."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 359,
+   "parts": [
+    [
+     "His clear notes",
+     "are there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 359,
+   "parts": [
+    [
+     "Nay, be not surprised",
+     "you adieu."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 359,
+   "parts": [
+    [
+     "Cows, horses, or",
+     "to follow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 359,
+   "parts": [
+    [
+     "The Kildeer is",
+     "and restless.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 360,
+   "parts": [
+    [
+     "In this respect",
+     "or young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 360,
+   "parts": [
+    [
+     "During winter, when",
+     "silent bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 360,
+   "parts": [
+    [
+     "Inland, however, these",
+     "distance north."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 360,
+   "parts": [
+    [
+     "Unless during winter,",
+     "the interior."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 360,
+   "parts": [
+    [
+     "In the Floridas,",
+     "noisy birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 360,
+   "parts": [
+    [
+     "Around the pools,",
+     "with distrust."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 360,
+   "parts": [
+    [
+     "Even in the corn-fields",
+     "the Kildeer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 360,
+   "parts": [
+    [
+     "It will stretch",
+     "as youmay."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 361,
+   "parts": [
+    [
+     "Their ordinary posture",
+     "and colouring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 361,
+   "parts": [
+    [
+     "When pursued over",
+     "after all."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 361,
+   "parts": [
+    [
+     "Down it lays",
+     "silky back."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 361,
+   "parts": [
+    [
+     "Now dripping and",
+     "of insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 361,
+   "parts": [
+    [
+     "Not one, however,",
+     "beginning of May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 361,
+   "parts": [
+    [
+     "Now and then",
+     "three inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 361,
+   "parts": [
+    [
+     "Witson saw nests",
+     "the Carolinas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 361,
+   "parts": [
+    [
+     "If you cannot",
+     "recommend mercy!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 362,
+   "parts": [
+    [
+     "While I was residing",
+     "his fish-hooks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 362,
+   "parts": [
+    [
+     "One morning I",
+     "young Kildees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 362,
+   "parts": [
+    [
+     "Now and then",
+     "other food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 362,
+   "parts": [
+    [
+     "During autumn, they",
+     "mullein stalk."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 362,
+   "parts": [
+    [
+     "Now standing on",
+     "its inhabitants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 362,
+   "parts": [
+    [
+     "During winter, you",
+     "is resumed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 362,
+   "parts": [
+    "Biog., vol. iii. p. 191; vol. v. p. 577."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 363,
+   "parts": [
+    [
+     "Breeds from Texas",
+     "to Massachusetts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 363,
+   "parts": [
+    [
+     "Feet long, slender;",
+     "slightly dilated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 363,
+   "parts": [
+    [
+     "Feet light greyish-blue,",
+     "flesh colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 364,
+   "parts": [
+    "tail 10 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 364,
+   "parts": [
+    [
+     "The cesophagus is",
+     "5} twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 364,
+   "parts": [
+    [
+     "The stomach is",
+     "longitudinal ruge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 364,
+   "parts": [
+    "The intestine is 14} inches long, its width 2 twelfths."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 364,
+   "parts": [
+    [
+     "Cceca 1 inch",
+     "14 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 364,
+   "parts": [
+    [
+     "The trachea is",
+     "in number."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 364,
+   "parts": [
+    [
+     "There is a single",
+     "bronchial ring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food2",
+  "nest1",
+  "name1",
+  "voice3",
+  "range2",
+  "range4",
+  "habits1",
+  "range5",
+  "nest4",
+  "size2",
+  "nest6",
+  "food8",
+  "food11",
+  "size5"
+ ]
+}

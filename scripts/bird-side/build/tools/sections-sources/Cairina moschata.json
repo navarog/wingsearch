@@ -1,0 +1,26 @@
+{
+ "bird": "Cairina moschata",
+ "files": {
+  "sections/wikipedia/Muscovy_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Muscovy_duck",
+   "fetched": "2026-12-07T14:44:43Z",
+   "bytes": 386946,
+   "sha256": "8d6a384fcda33fa81bc782619485b7a348023ffd9de2a5ee85e6c00aa80928c6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q242851.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q242851.json",
+   "fetched": "2026-12-05T05:33:34Z",
+   "bytes": 179994,
+   "sha256": "a159898d75513414699a22149fee47e3cb7def62d0b4158725dfa3621fa45d51",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q242851.html": {
+   "url": "https://www.wikidata.org/wiki/Q242851",
+   "fetched": "2026-12-07T14:44:49Z",
+   "bytes": 650642,
+   "sha256": "4f0f365929869aa95c865a9cc12b02734511352514eb188043dd29f85663b35c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

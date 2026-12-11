@@ -1,0 +1,26 @@
+{
+ "bird": "Lophornis delattrei",
+ "files": {
+  "sections/wikipedia/Rufous-crested_coquette.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous-crested_coquette",
+   "fetched": "2026-12-07T20:28:33Z",
+   "bytes": 147374,
+   "sha256": "98d929bc0c8a4de7d8f6012ec0999fefcda00d6332bf970883bff7d61a63c7b3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q199087.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q199087.json",
+   "fetched": "2026-12-05T05:40:05Z",
+   "bytes": 111517,
+   "sha256": "7b761a96e8c54589e923682c7676c5e643a7d86ab50a9da08933824d4a121731",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q199087.html": {
+   "url": "https://www.wikidata.org/wiki/Q199087",
+   "fetched": "2026-12-07T20:28:44Z",
+   "bytes": 403293,
+   "sha256": "c7e7b1a43a59f0bb0ddff83d704baf7dbc27f97f596c66443b7040eb508d3530",
+   "licence": "CC0 1.0"
+  }
+ }
+}

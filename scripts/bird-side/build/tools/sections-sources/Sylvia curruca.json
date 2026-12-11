@@ -1,0 +1,40 @@
+{
+ "bird": "Sylvia curruca",
+ "files": {
+  "sections/wikipedia/Lesser_whitethroat.html": {
+   "url": "https://en.wikipedia.org/wiki/Lesser_whitethroat",
+   "fetched": "2026-12-07T20:32:38Z",
+   "bytes": 174766,
+   "sha256": "de2dda2a14a93ba00988c1954b16a7e31ad54a21fb56655e867f72173af51145",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q110257504.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q110257504.json",
+   "fetched": "2026-12-05T03:12:13Z",
+   "bytes": 168401,
+   "sha256": "f7df67af6de12a5e6f3a814aea554f4337e344e9bdf8f600321c1869261d0120",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q110257504.html": {
+   "url": "https://www.wikidata.org/wiki/Q110257504",
+   "fetched": "2026-12-07T20:32:48Z",
+   "bytes": 573605,
+   "sha256": "150d34d21807d4d4bf11ce7938541df454c017721b1bb7a9ddf9d6aa57bb765a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q206089.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q206089.json",
+   "fetched": "2026-12-05T02:54:23Z",
+   "bytes": 134516,
+   "sha256": "ca863a73d7fac6850c9e3f9b65f8f22a10a27dfce6f9d0a2503ec0ade185b047",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q206089.html": {
+   "url": "https://www.wikidata.org/wiki/Q206089",
+   "fetched": "2026-12-07T20:32:43Z",
+   "bytes": 505631,
+   "sha256": "67f7867b00260b3d8dd6985d32682e66a95f1db92bdf3250529dfeafc54f7e85",
+   "licence": "CC0 1.0"
+  }
+ }
+}

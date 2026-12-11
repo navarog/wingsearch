@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Regulus calendula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male wears a patch of scarlet red on the top of his head. Usually the feathers around it hide it.",
+   "key_sha256": "ef6c96d9275e45911e962cb7426d28c95f0df7384089534abac6f34088ee3658",
+   "note": "Matches 'the male has […]'; the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red crest goes up when the bird is agitated, and when it displays.",
+   "key_sha256": "f3b06d31a5b3c220850b454d50cf3f43474c6c48ab893440607ff6013e2c554a",
+   "note": "Matches 'The red crest […].'",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rarely the patch is orange or yellow, and rarely there is none.",
+   "key_sha256": "f9f7b6487fe904271cb5ff539d8f212fb4a0e1c6384b6f90aa3d61f6ce611690",
+   "note": "Matches 'The crown patch […].'",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the patch a beautiful ornament, and says a female never has it as a normal character.",
+   "key_sha256": "bebb3294093d3d92c8253ba983766843898956ad1bf64d374169cfeea7919219",
+   "note": "Coues 1903 calls it 'This beautiful ornament' and says 'It is never present in the ♀, as a normal character'. The source kind and year match the grounds.",
+   "rests_on": [
+    "look2",
+    "look3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 9–11 cm",
+   "key_sha256": "3b49131ae7e9389809d3dfb0332c8c8f1f41c5cb8c0dc0bcbea98fef32fb298a",
+   "note": "Matches 'being 9 to […] ... long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 16–18 cm",
+   "key_sha256": "5fe10eff94af4a73f8043811bb876a7595e6d00e056a335bab12b5646107abae",
+   "note": "Matches 'having a wingspan […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 5–10 g",
+   "key_sha256": "d81813148bf3fc595c3085a063fe106353472171fd8f46a8d782074dde72909d",
+   "note": "Matches 'weighing 5 to […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are olive-green. It has two white bars on the wing and a broken white ring round the eye.",
+   "key_sha256": "2659b6f97a0069356ab8c06e2c1095e0775d032857f88ec0352c0bcf8b295a52",
+   "note": "Matches 'olive-green plumage […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book notes the black bill and black feet of the grown male, and under parts whose tone is very variable.",
+   "key_sha256": "03fa999e0975946000efee5589493739f8f13180d0b7dd8c9c32536b7134dca9",
+   "note": "Coues 1903, under '♂, adult', has 'Bill and feet black' and under parts '(very variable in tone)'.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same but for the crown. Young birds resemble grown females, for a young male has no crown patch.",
+   "key_sha256": "9ecb8da566a9eee4c52154fdbdc7541f5b7560b9af4fe78a8dbd9b8f75a8f6ad",
+   "note": "Matches 'Females are identical […])' and 'Immature birds are […].'",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says otherwise: as a rule young males show the patch in their first autumn.",
+   "key_sha256": "7a807a0ad8b7ebe67cfe657c651c859074aac1f49d5cc49803b79bf3a384181b",
+   "note": "Coues 1903 says 'as a rule it is present in young ♂ ♂ the first autumn', which goes against the article's 'young males lack […]', so 'says otherwise' holds. The line keeps the hedge 'as a rule'.",
+   "rests_on": [
+    "look3",
+    "look2",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small insects and spiders are its main food. It also takes some berries and sap from trees, and it eats fruits and seeds.",
+   "key_sha256": "d568856c4dd48925157804848f6b0d20c403e7070f8edf30f1bce4d05ecb7f71",
+   "note": "The grounds say 'mainly eating small […]' and 'also eats fruits […]'. The line keeps 'main' and 'some'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food busily, in trees or in shrubs. Sometimes it flies out and snaps up an insect in the air, and it may hover above a branch as it feeds.",
+   "key_sha256": "7d56c38479d41f2ff57a171a207663f7707430b98564d176700a594519d6fbd1",
+   "note": "The grounds say 'forage actively in […]'. The hedges 'may' and 'sometimes' are kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 12 eggs",
+   "key_sha256": "134d1730e3d526e7160cd0d5511d3495cf18d37da3ca642f05296d9cf7df36e6",
+   "note": "The grounds say 'It lays up […]'. The number, the 'up to' and the name 'clutch' all match.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is shaped like a cup and is often hidden. It may hang, or it may rest on a branch of a tree.",
+   "key_sha256": "629ea2cfe3a2890277f899072d83e9b36ad0ff45832a89d3b0935ce8fb100177",
+   "note": "The grounds say 'cup-shaped nest […]'. 'May hang' renders 'pensile', and 'often' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes a large mass of matted hair, feathers, moss and straws, at or near the end of a bough, usually of a conifer.",
+   "key_sha256": "036eeaa1212c5ff600b825618e3f0748eccd51bcb91b5e79f5606614da260ba3",
+   "note": "Coues 1903 gives 'Nest a large mass of matted hair, feathers, moss, straws, etc., placed at or near the end of a bough, usually of a coniferous tree'. 'Usually' is kept, and leaving out 'etc.' is not a fault.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feathers and downy stuff from plants go into the hanging cup, which is hung from a conifer’s branch, well hidden.",
+   "key_sha256": "b9308c6a32d9ec625ca6d6449b662849d3f047a5892e3f035c39f7706b1c3c6d",
+   "note": "The grounds say 'well-concealed hanging […]'. The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the eggs are creamy white, with a few brown speckles, mostly round the larger end.",
+   "key_sha256": "ba81ab31fa6ea17131e6d652c45bcaf1e9e4a735ef91f62109089c71af811f79",
+   "note": "Coues 1903 says 'creamy white, sparsely speckled with brown, chiefly about the larger end'. 'A few' renders 'sparsely' and 'mostly' renders 'chiefly'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is always on the move, and easy to know by the way it flicks its wings.",
+   "key_sha256": "c3831b27ca5a6ff04b48da61332e8ad9f3ae7cf1b44596f83843d628f66569bb",
+   "note": "The grounds say 'constantly active, and […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually travels by short hops, along branches or through the leaves. In flight its wings beat fast, in bursts.",
+   "key_sha256": "bb63ebf247c9a2c7b2cb63293ea3e501028bc3e15d2b8393048fb4ccd2bd9fd9",
+   "note": "The grounds say 'usually moves along […]'. 'Usually' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its songs and calls are remarkably loud for so small a bird, and complex.",
+   "key_sha256": "1e59a1e90668c0942d30445ace945acba9a7c21e19b81f6fd86d29eb7355c2df",
+   "note": "The ground says \"remarkably loud and […]\". \"For so small a bird\" is a plain rewording of that.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it an exquisite little creature, famous for its vocal power.",
+   "key_sha256": "3c1e1ba8ea531f0d0e45f3cc0af843f431efb713f1ccdaa81a6f1d2950384365",
+   "note": "Coues, Key to North American Birds, 1903, says \"An exquisite little creature, famous for vocal power\". The kind of source and the year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song has three main parts: a row of high notes, some low trills (two to five of them), and a phrase of three notes that is repeated.",
+   "key_sha256": "bee6494454fcdc70521aad4192445797bffaa1d63daea60db79d22e98b10e99a",
+   "note": "The ground gives three main parts […]\". The line keeps all three.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird’s songs vary. Often a song holds no more than one or two of its three parts.",
+   "key_sha256": "1f6f6e3ab5512aadeb475366b693808abd97aa39c12615145802deb49cf2617b",
+   "note": "The ground says there is \"variation […] that they \"often contain […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "voice3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The third part belongs to the males: only they sing it, and females are heard with a shortened form.",
+   "key_sha256": "464041c0d1138eb5281edcdccb5fdd94c3402e81125998355b43b1f6c7120f11",
+   "note": "The ground says \"The third part […].\" The line matches.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "voice3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also has alarm calls and simple calls for keeping contact, and its chicks call when they beg.",
+   "key_sha256": "5c8bf02029c0a88fd4cad4a084b591f1d973136a8676ec8fff89ddbdad7e5108",
+   "note": "The ground lists \"alarm calls, simple […]\". The line matches.",
+   "rests_on": [
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "North America is filled whole for the book’s “N. Am. at large”, and the South of the United States as a winter land for its “Southern States”. The book’s far north, its mountains of the west and its limits (southern California, Arizona, Guatemala) fill nothing; “About this map” says why. Arizona is marked all the same, for a sentence of Wikipedia’s.",
+   "key_sha256": "34c94d401bbb29bd63b8eaa6cecaec79095ecff1adb17ddc09ca6ead18ddd45b",
+   "note": "The fills match the legend: North America as Lives, South (United States of America) as Winters, Arizona as Breeds from Wikipedia, and the book's far north, western mountains and limits \"not drawn\". But the claim that \"About this map\" explains why is not carried by any ground shown.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found all through North America. It is mostly a migrant, and its range runs from Alaska and the north-west of Canada south to Mexico.",
+   "key_sha256": "8050d2a58dbee805046093be1f8bcbb3cf59087a0592b6673fce4b9905ab4291",
+   "note": "The grounds say \"found throughout North America\" and \"mostly migratory\", with a range \"from northwest Canada […]\". The hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it wintering in the Southern States and beyond, to Guatemala.",
+   "key_sha256": "4e60bfa44e950017cbe31f7a7e38314cb75e09bb2104912a3af03c77b0f5c2f4",
+   "note": "Coues, 1903, says \"wintering in the Southern States and beyond to Guatemala\". The line matches.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in conifer forests: across Canada and Alaska, in the north of New England and in the west of the United States.",
+   "key_sha256": "4f5b586571730361e08fc99696d1f3fb9a78d56ca0f07b05989395c31f431bef",
+   "note": "The ground says \"breeding habitat is […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it breeding far north, and in the mountains of the west as far as southern California and Arizona.",
+   "key_sha256": "c9ffb8fe00bff777dacf5d09fc5963c682cd58f4f25e937e32f61a1eb3472439",
+   "note": "The 1903 Coues Key says \"breeding far N. and in mountains of the west to S. California and Arizona\", and the line keeps the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The forests it breeds in are of spruce and fir, in northern regions and mountain regions of Canada and the United States.",
+   "key_sha256": "3af914b12a76b7f8b2fa8bccfa4634aca5e93d126bb2f450f5141de75aed2196",
+   "note": "The ground says \"spruce-fir forests […]\", which the line restates faithfully.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it abundant in wooded regions.",
+   "key_sha256": "f57ee20a26c938fd27bee5302ce40910a4ac69867fecad744f2c5fcdfb54be67",
+   "note": "The 1903 book says \"abundant in wooded regions\"; \"found it\" adds nothing material.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recent counts by the Breeding Bird Surveys point to a growing population.",
+   "key_sha256": "b1ac33d71701d9d76c4218c5853700ae537a459845f0c174ae1eded5daa66034",
+   "note": "The ground says \"Recent counts from […]\"; \"point to\" keeps the force of \"indicate\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main reason given: less disturbed country was found farther north, and there breeding succeeds more often.",
+   "key_sha256": "6898b2ae6ef76e291b0b87a9359c9f5198750d521607498373714e466ee05019",
+   "note": "The grounds say \"mainly due to […]\" and \"This allows more […]\"; the line keeps \"main\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies of Guadalupe Island, which lies off Baja California, was seen for the last time in 1953. It is considered extinct.",
+   "key_sha256": "bdb2c5111aaca5207dcb74c2d41bc77cb342eaedcad1264d64fbd1548c5ae59c",
+   "note": "The ground says \"C. c. obscurus […]\"; the line keeps both the date and the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it acts as if its wing were broken, to draw a predator away from the nest.",
+   "key_sha256": "7f250468a8e6231a4bd3d3c2d7f10399daee1b8c773c772ac0dd470e91bd15c6",
+   "note": "The ground says \"Often, they perform […]\"; the line keeps \"often\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It defends its nest without fear and mobs the intruder: a cat, a squirrel or a human, perhaps.",
+   "key_sha256": "31324f81ff2972e3a1f68f4c394d0e016e7d782078d6888c8a9c0ad3016c493b",
+   "note": "The ground says \"defend fearlessly, mobbing […]\"; \"perhaps\" keeps the hedge of \"may be\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its size, it has the biggest clutch of any passerine bird in North America.",
+   "key_sha256": "78511778b48e2ee6ab442a8b4db50276c62f3cd466c9f5ed3c7f5be85ab55e32",
+   "note": "The ground says \"has the largest […]\"; the line keeps \"for its size\", and leaving out \"up to 12 eggs\" is no fault.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be taken for Hutton’s vireo, a bird that flicks its wings too, though less often than the kinglet does.",
+   "key_sha256": "a0c911e589de3558e970365ff204e2eb811c21a20fc3563836f025ca4e6b15eb",
+   "note": "The ground says \"can be mistaken […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1766 under the name Motacilla calendula.",
+   "key_sha256": "563062ae671a0f0c03ec9d3da5dc1135e6ee1a6cf04f9fcc9881027454488477",
+   "note": "The grounds say \"formally described in […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He built on a description and picture of 1758 by George Edwards, an English naturalist, who called the bird the Ruby-crowned wren.",
+   "key_sha256": "281b19ddbac10e3536eacb4f30beded5583187e66fb4d3b80b96e0416cd4d509",
+   "note": "The grounds say \"based his description […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Edwards had dried specimens of it, sent from Pennsylvania by William Bartram, an American naturalist.",
+   "key_sha256": "c27b5e26a7d0a74c827c5726fc382c2869fcb4796c17a40d1f2538ebac75e62f",
+   "note": "The grounds say \"Edwards had received […]\". Saying \"had\" for \"had received\" adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no close relative of the other kinglets, and in 2021 it was moved into a genus of its own.",
+   "key_sha256": "ec3ca0b90d97d2a61435c9883ac7ff3fe117fbc5d55cd0c4fa5987d251ff1f8f",
+   "note": "The grounds say \"not closely related […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book derives “calendula” from words for a kind of lark. In botany, it adds, a word of the same form but another origin names the marigolds.",
+   "key_sha256": "25b399c851cfd8bc7854da19fd0d4d0cc2e328345a09977ae8726691b820391a",
+   "note": "Coues 1903 gives \"dimin. of Ital. calandra … a kind of Lark\". It also says \"In botany, calendula, a word of identical form but different derivation, is the name of the genus of marigolds\". The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "00a0c6fa8b9221db10a1070c2e5a8adcd88b01dc33648f5a100b672d6743cbca",
+   "note": "The picture under \"insects\" is read as \"a scarab beetle\" and is held against the word as a \"stand-in\". So a beetle does stand for insects.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeding far N.”, and the map does not draw it: a direction (“far N.”), not a land of the map’s set.",
+   "key_sha256": "b0cd0013c4cfd6f2ba0c308885730c788c849204a10d8993853f9475d818979b",
+   "note": "The book says \"breeding far N.\". That is a direction, not a land of the map's set, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in mountains of the west to S. California and Arizona”, and the map does not draw it: mountains, and a limit (“to”): the book says how far south it breeds in the mountains of the west, not that it fills those two states.",
+   "key_sha256": "f3e6f77d4f0b746b85b7690d594f2810e29f53261014d6ecdbb84722ad0a1089",
+   "note": "The book says \"breeding … in mountains of the west to S. California and Arizona\". That is mountains and a southern limit, and the map lists it as not drawn from the book.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “and beyond to Guatemala”, and the map does not draw it: a direction and a limit (“beyond to”): the book says how far the winter range reaches, not that the bird winters all through that land.",
+   "key_sha256": "b09b89b593f8925ad1d6635718b27871e9636e4ace181c82f33aef95a0b48957",
+   "note": "The book says \"wintering in the Southern States and beyond to Guatemala\". That gives the reach of the winter range, not wintering all through Guatemala, and the map does not draw it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America, and the South of the United States as a winter land, are filled from a book of 1903. Canada, Alaska and Arizona are marked as breeding lands for sentences of Wikipedia’s. Of the United States only those two states are marked so: its west and the north of New England, which a line below names as breeding lands too, are not drawn as such.",
+   "key_sha256": "ad81ca76af3d763d5cbd0e6f04bcbb6c28802d00d2f6ae32fdf40d8bfcc0ec66",
+   "note": "The map gives \"Lives: North America. Breeds: Canada, Alaska, Arizona. Winters: South (United States of America)\", from the book's \"N. Am. at large\" and \"wintering in the Southern States\" and from the Wikipedia sentences. The western United States and northern New England, named in the breeding-habitat sentence, are indeed not filled.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am. at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "512d017c7c0c2897c5d902d18d7aa088bb32073b201971cf3557efc7e7282c62",
+   "note": "The book says \"N. Am. at large\", which names North America as where the bird is found, so \"Lives\" fits. Coues likely means only part of the continent, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “wintering in the Southern States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "76cd8c34bca0db99c08608cf02b275e401ef39577dd59d64245acbabec107d92",
+   "note": "\"wintering in the Southern States\" names the US South as a place where the bird spends the winter, so \"Winters\" fits.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ce0aa5d2a7fcd6a1b3de9ce38f7a5bb1a162e25ac8ad66df7448691e4ea9b73b",
+   "note": "\"Their breeding habitat […]\" says the bird breeds in Canada, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5458d1999a19cf9d23e47b918f28d0dc66013eab25d79bbe8ca96b473f94346a",
+   "note": "\"Their breeding habitat […] ... Alaska\" says the bird breeds in Alaska, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Arizona” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "64006b2ad1216dc882e48a7adfbed77eaa2f0c6377a5e2c8b111e0bb36117405",
+   "note": "The sentence is about taxonomy: it names Arizona only in describing the subspecies \"C. c. arizonensis […]\". It is unclear whether this passing mention, made of a described form, carries a breeding fill for the species.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hidden crown",
+   "key_sha256": "858252669aa6fdb7bad4ff7391700c97177a5b5ed1f41e90b5c12fc75882b570",
+   "note": "The grounds give a scarlet crown patch that is \"usually concealed\" and \"partially concealed\", and the lines under the title speak of that patch. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Behaviour/p1/s3",
+    "wp:Description/p1/s6",
+    "look2",
+    "look3",
+    "range1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "6f667f6323a936c587366ea1dc2810053f020599abb5a03ea455107fe2a004d0",
+   "note": "The row's figure, \"9 to 11 cm ... long\", is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "8bc87f261912109dd83872537fee4e5bd06af0e05dd4d908595272b55c20ff94",
+   "note": "The row's figure is the \"wingspan of 16 […]\", which is what \"wings, spread\" names.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cd3c0ec1bd59c645aaa55e0787b83d6867f30575f2755987641480b68712d1fb",
+   "note": "Everything under the title is the bird's size figures and its plumage and appearance, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s3",
+    "look1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "look3",
+    "look2",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "7f833f08d87042e1437f983ac52a6535dc360ece17a29a7666c3a5fa29ade96d",
+   "note": "The quoted words \"eggs numerous\" come from Coues, Key to North American Birds, 1903, so the source is rightly named as a 1903 book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The card prints \"nest: bowl\" and the page shows \"bowl\" under \"On the game card, the nest is:\", so the title claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "20c18b0e0a7ec3983e7d41cf82990cd3ebbd677c177fe20a96fa70b798e69821",
+   "note": "Everything under the title is behaviour (\"constantly active\", \"wing-flicking\", \"short hops\", \"bursts of rapid […]\") or voice (songs, calls, the 1903 \"vocal power\"), so \"Behaviour and voice\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s9",
+    "wp:Vocalization/p1/s1",
+    "habitat1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "86d477719c8e84578d32454d5c4f788fbcb91a69bf5594350a39bf585e3355f9",
+   "note": "Everything under the title concerns range, breeding and wintering grounds and habitat (\"found throughout North America\", \"breeding habitat is […]…\", \"wintering in the Southern States\"), so \"Where it lives\" claims nothing beyond them. The Arizona breeding mark rests on a subspecies sentence, but that is the map's matter, not the title's.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p4/s1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "wp:lead/p2/s2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America is filled whole for the book’s “N. Am. at large”, and the South of the United States as a winter land for its “Southern States”. The book’s far north, its mountains of the west and its limits (southern California and Arizona, Guatemala) fill nothing.",
+   "key_sha256": "1759f3a34b833838b17ee14e155335762ce6aeef11353404a7ed3d3612518f40",
+   "note": "The map rule gives \"Lives: North America\" for \"N. Am. at large\" and \"Winters: South (United States of America)\" for \"wintering in the Southern States\". It lists \"breeding far N; in mountains of the west to S. California and Arizona; and beyond to Guatemala\" as named but not drawn. Canada and Alaska are filled for Wikipedia's words, not the book's far north.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America, and the South of the United States as a winter land, are filled from a book of 1903. Canada and Alaska are marked as breeding lands for a sentence of Wikipedia’s. Of the United States Alaska alone is marked so: its west and the north of New England, which a line below names as breeding lands too, are not drawn as such.",
+   "key_sha256": "4453204f115e9bde95893613f8a52160516c2b4a5d39d811c77a129dcfef8bec",
+   "note": "The legend fills North America and the South (USA) from Coues's 1903 book, and Canada and Alaska as Breeds from \"Their breeding habitat […]\". The map's Breeds lists only Canada and Alaska, so the north of New England and […] are rightly said not to be drawn.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus calendula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "29ab3e91c1b8ff0926e54487ed4efc1c96c9151fd81859aa1f3cd84efb67f670",
+   "note": "The title stands over range, breeding, wintering and habitat lines (\"found throughout North America\", \"breeding habitat is […]...\", \"wintering in the Southern States\", \"abundant in wooded regions\"). All of these are where the bird lives, so the title claims nothing beyond them.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "wp:lead/p2/s2",
+    "habitat1"
+   ]
+  }
+ ]
+}

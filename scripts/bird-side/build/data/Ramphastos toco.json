@@ -1,0 +1,595 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ramphastos toco",
+ "common": "Toco Toucan",
+ "card": {
+  "id": 692,
+  "common": "Toco Toucan",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 120,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "Toucans can increase blood flow to their bills to regulate their body temperature.",
+  "power": "Activate any or all brown powers in this row, in any order.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     0
+    ],
+    [
+     55,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "RAMPHASTOS TOCQ, Auct. Toco Toucan.",
+     "text": "RAMPHASTOS TOCO, Auct. Toco Toucan.",
+     "differences": [
+      {
+       "text_layer": "TOCQ,",
+       "scan": "TOCO,"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Toco Toucan”, Ramphastos Toco: the card’s bird",
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     13
+    ],
+    [
+     55,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "Total length, 27 inches; bell, 7+; wengs, 10; taal, 7; tarsz, 2.",
+     "text": "Total length, 27 inches; bill, 7½; wings, 10; tail, 7; tarsi, 2.",
+     "differences": [
+      {
+       "text_layer": "bell, 7+",
+       "scan": "bill, 7½"
+      },
+      {
+       "text_layer": "wengs,",
+       "scan": "wings,"
+      },
+      {
+       "text_layer": "taal,",
+       "scan": "tail,"
+      },
+      {
+       "text_layer": "tarsz,",
+       "scan": "tarsi,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     13
+    ],
+    [
+     55,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "Total length, 27 inches",
+     "text": "Total length, 27 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "27",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "68.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     17
+    ],
+    [
+     55,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "Turis magnificent species’is one of the largest of the genus, and is remarkable for possessing a bill perhaps more disproportionate in size than is found in any other, by which circumstance and the rich colouring of the mandibles it may be at once distinguished.",
+     "text": "This magnificent species is one of the largest of the genus, and is remarkable for possessing a bill perhaps more disproportionate in size than is found in any other, by which circumstance and the rich colouring of the mandibles it may be at once distinguished.",
+     "differences": [
+      {
+       "text_layer": "Turis magnificent species’is",
+       "scan": "This magnificent species is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     21
+    ],
+    [
+     55,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "A few years ago this was a species rarely found in cabinets of natural history; latterly, however, it has been brought over more abundantly, and may now be met with in every museum of any extent.",
+     "text": "A few years ago this was a species rarely found in cabinets of natural history; latterly, however, it has been brought over more abundantly, and may now be met with in every museum of any extent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     22
+    ],
+    [
+     55,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "Though the Ramphastos Toco has the widest range of any species, being distributed throughout the whole of the wooded districts from the River Plate to Guiana, it is but thinly dispersed, and, according to the information afforded me by my friend Dr. Such, is extremely shy, and not procured without considerable difficulty, keeping to the’ tops of the highest trees, and exercising the utmost wariness and caution.",
+     "text": "Though the Ramphastos Toco has the widest range of any species, being distributed throughout the whole of the wooded districts from the River Plate to Guiana, it is but thinly dispersed, and, according to the information afforded me by my friend Dr. Such, is extremely shy, and not procured without considerable difficulty, keeping to the tops of the highest trees, and exercising the utmost wariness and caution.",
+     "differences": [
+      {
+       "text_layer": "to the’ tops",
+       "scan": "to the tops"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     27
+    ],
+    [
+     55,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "As with the rest of the genus, fruits compose the principal part of its food, and among these, it is said to be extremely partial to the banana.",
+     "text": "As with the rest of the genus, fruits compose the principal part of its food, and among these, it is said to be extremely partial to the banana.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     7
+    ],
+    [
+     55,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "Beak rich orange, with a basal band of black, and a broad oval spot of the same colour on each side of the tip of the upper mandible; irides red; eyelids blue; naked space around the eyes red; top of the head and the whole of the plumage deep black, with the exception of the ear-coverts, throat, chest, and upper tail-coverts, which are white, and the under tail-coverts, which are scarlet; tarsi dull blue.",
+     "text": "Beak rich orange, with a basal band of black, and a broad oval spot of the same colour on each side of the tip of the upper mandible; irides red; eyelids blue; naked space around the eyes red; top of the head and the whole of the plumage deep black, with the exception of the ear-coverts, throat, chest, and upper tail-coverts, which are white, and the under tail-coverts, which are scarlet; tarsi dull blue.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     11
+    ],
+    [
+     55,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "In some examples, the white of the chest is bordered by a narrow line of scarlet.",
+     "text": "In some examples, the white of the chest is bordered by a narrow line of scarlet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     19
+    ],
+    [
+     55,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "I would here also observe, that it seems to differ slightly from the rest of the Toucans, in having an unusually short and square tail, covered at its base by large white feathers.",
+     "text": "I would here also observe, that it seems to differ slightly from the rest of the Toucans, in having an unusually short and square tail, covered at its base by large white feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look4",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     29
+    ],
+    [
+     55,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "The sexes offer little or no difference in colour, but the female may be always distinguished by her smaller size, and the comparatively inferior dimensions of the beak.",
+     "text": "The sexes offer little or no difference in colour, but the female may be always distinguished by her smaller size, and the comparatively inferior dimensions of the beak.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look5",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 55,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     55,
+     30
+    ],
+    [
+     55,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 55,
+     "page": "unnumbered page",
+     "text_layer": "The general colours of the young are also similar, but the beak is of course less developed, and is a considerable time before it attains its rich colouring and perfect size.",
+     "text": "The general colours of the young are also similar, but the beak is of course less developed, and is a considerable time before it attains its rich colouring and perfect size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n54/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n54/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range1",
+     "range2",
+     "habitat1",
+     "food1",
+     "look1",
+     "look2",
+     "look3",
+     "look4",
+     "look5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "number1",
+  "range1",
+  "range2",
+  "habitat1",
+  "food1",
+  "look1",
+  "look2",
+  "look3",
+  "look4",
+  "look5"
+ ]
+}

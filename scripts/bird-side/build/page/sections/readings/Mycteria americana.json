@@ -1,0 +1,1196 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mycteria americana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This stork hunts without using its eyes. In the dry season it generally walks slowly forward with its bill under the water, groping for food.",
+   "key_sha256": "4d3b06d2929293ab169ad680a95f1bfe3c811ad3d27ccc92ee520fac2120b7e4",
+   "note": "The grounds say 'Neither of these […]' and speak of 'its nonvisual […] dry-season walking with 'bill submerged in […]' and the word 'generally' are kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s2",
+    "wp:Diet_and_feeding/p2/s5",
+    "wp:Diet_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That is why it needs shallow water, crowded with fish, to feed well.",
+   "key_sha256": "5753398b5fff24cedfe76f69eac6ba054bed65020a3851b7b962632a0d97cc97",
+   "note": "This matches 'Because of its […].'",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "deep-dry",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dry season, on average: about 17 cm",
+   "key_sha256": "ee3ccf537ba73618f704003a452bf1630e943dfdd632f51953f91bae8c073488",
+   "note": "This matches 'during the dry […]'; both the average and the 'about' are kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "deep-wet",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wet season, usually: about 10 cm",
+   "key_sha256": "09b52c1dcc0955f7b85e294e391dcec46d6f3ac7c0032e2070d28b2a22d84bb3",
+   "note": "This matches 'during the wet […]'; both 'usually' and 'about' are kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Another way, used in the wet season, is foot stirring: it moves very slowly, bill held in the water, and pumps a foot up and down ahead of every step.",
+   "key_sha256": "546a421b4ecdfdbd60d4d6c8ce32893ff80e56346c123887659f8fa22d5a4349",
+   "note": "The ground says only 'During this period' and does not show which period is meant, so 'used in the wet season' is not carried by the words given. The rest of the description of foot stirring matches.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall an adult stands: 83–115 cm",
+   "key_sha256": "6377f88073e3f46fa89223b619e7ad83274e1294724105e0540f977d4b9d53b1",
+   "note": "This matches 'The adult wood stork ... stands 83–115 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 140–180 cm",
+   "key_sha256": "2aae91390db96aacc82e92e0e99d8e6c1ace046c4f99d318774047b813fe6c2d",
+   "note": "This matches 'with a wingspan […]', which is the wingspan and not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: usually 2.5–3.3 kg",
+   "key_sha256": "a0fadd9dd6fbecb287aff46f37f128a807fdfb3f5f0c1c5e898b63ec39b991d6",
+   "note": "This matches 'The male typically […]'; 'usually' renders 'typically'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 2–2.8 kg",
+   "key_sha256": "afaf8a698b42ea55e4e4a1be82399c8029b1d5997e0d06ad010f4eaa84f998cc",
+   "note": "This matches 'the female weighs […]', with no hedge in the source.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult has a bare head and neck: scaly, dark grey skin. The long black bill curves downward. The feathers are mostly white; the tail and some feathers of the wings are black and shine greenish and purplish.",
+   "key_sha256": "7b6abe7a13569f1a535886bf8b3e47fe9a59027653c15262c9afbfc3c479bd42",
+   "note": "The grounds give 'head and neck […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its weight as 10 or 12 pounds, and the female as smaller than the male.",
+   "key_sha256": "be994e2a069e7e3f88f56c3492ed5334f1ca5d6d5a237a85ba97dc7e98c6bec2",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, p. 870 gives \"Weight 10 or 12 pounds. ♀ smaller than ♂.\" The line names a 1903 book and both facts correctly.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can adapt to many kinds of wetland in the tropics and subtropics whose water level rises and falls.",
+   "key_sha256": "04d4e6bedc68a684b3f1be30c791dd180dc143d0cfa6650798e9e3ef357b9636",
+   "note": "\"able to adapt […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding starts when the water level drops and the fish crowd closer together. Then there is food enough for the nestlings.",
+   "key_sha256": "20950d6c8763da4cd3f10fcc510527425456e6485d492e95b252307d7a1f6371",
+   "note": "\"Breeding is initiated […]\" and \"allows for an […]\". The line keeps both conditions and does not claim the source's hedged causal link.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nesting trees stand over water or have water all round. In fresh water it nests mainly in Taxodium forests (in the U.S.); in estuaries, generally in mangroves.",
+   "key_sha256": "5d38cc68904c003c3802cd06ff7304ead6bbb13098db8007c71c7220a0b21803",
+   "note": "\"nests in trees […]\" and \"primarily nests in […]\". The hedges \"mainly\" and \"generally\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s2",
+    "wp:Distribution_and_habitat/p6/s3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish are most of its food in the dry season; insects add to them.",
+   "key_sha256": "e8927cd7beed150a518ae663d8da40f7d206a2b47ff84f73a2e80f02b168bbbc",
+   "note": "\"During the dry […].\"",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wet season fish are about half of what it eats and crabs about 30%; the rest is insects and frogs.",
+   "key_sha256": "58834f12b7ad2a45b520053ab8b9308006a1f4433d05bb780b76f11ae52b1db9",
+   "note": "\"fish make up […]\". The line matches it, with \"about\" kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "need",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Daily food, estimated: 520 g",
+   "key_sha256": "865ba1696ec3ddaa628cc2c4848a0c975d42e5291b7c00a4e32db29dfe68f173",
+   "note": "\"An adult wood […]... per day\". The number, unit and the hedge \"estimated\" match. The name leaves out \"adult\", but on a species page with a separate chick figure this is not a misattribution.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "fam",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A family’s need, one breeding season: about 200 kg",
+   "key_sha256": "7fab281dab89c83cf1711759a53b596e1de05cff943e993997f43fb02498b89d",
+   "note": "\"For a whole […].\"",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "chick",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One chick eats, before fledging: about 16.5 kg",
+   "key_sha256": "cd97400d78cbb539a8effa1180d2519e2c0ea31eb0e8732c880973335c8c9d6c",
+   "note": "\"a chick eats […].\"",
+   "rests_on": [
+    "wp:Diet_and_feeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "d926ac8a4c2e699ea1f1dbcaa8a7eefe30df32c6aa9b8b9e8cfa8347db1e3fdd",
+   "note": "\"lays one clutch […]\".",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 27–32 days",
+   "key_sha256": "6992545fd7da8048ae7b9ed69eba9e41f98436091b2c27ddac2120cf35c9a020",
+   "note": "The sentence says the eggs are \"incubated for 27 […]\". The line has the same span and unit, named as the time the eggs are sat on.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatching to fledging: 60–65 days",
+   "key_sha256": "2697cbfc8a5f583f6e8e2df38a16460c83a7d37cedd29788c4e34be6bac7b0c0",
+   "note": "The sentence says \"They fledge 60 […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p6/s6"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in colonies: one tree may hold up to 25 nests. The male builds the nest of sticks and green twigs; it measures about 1 metre across.",
+   "key_sha256": "a48dc964b536e278e7b7f0eebd36eab156e1edcb6c51f44b74a4da6a74b90d2e",
+   "note": "The grounds give \"nests colonially, with […]\" and \"about 1 metre … in diameter\". The hedges \"up to\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the nest a platform of sticks in trees.",
+   "key_sha256": "9acc867bc64bc25f36143d191602b61c1226b7ed9fc07fbf714cd2f7d2e067ea",
+   "note": "Coues 1903 says \"Nest a platform of sticks in trees.\" The kind of source and the year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are cream-coloured, roughly 68 by 46 mm. Both parents sit on them.",
+   "key_sha256": "f8a4924a71673483395ebcec166fb17da700a55e5ca07c4945ad9200ca11ad97",
+   "note": "The grounds give \"cream-coloured eggs […]\" and \"incubated … by both sexes\". The line's \"roughly\" keeps the hedge, and \"both parents\" is a plainer \"both sexes\".",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On warm, clear days it flaps steadily upward, to 610 metres at least, and then glides. While gliding it need not flap at all, since the thermals can bear its weight.",
+   "key_sha256": "67fbfe1f353ab658891f350894e096e5b2272e29437bba1df1c4f21104a7d3b3",
+   "note": "The grounds say \"When weather is […] … through continuously flapping\". They also say \"does not have […]\". The line restates these faithfully.",
+   "rests_on": [
+    "wp:Flight/p1/s3",
+    "wp:Flight/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: at times it “mounts high in air and performs the most beautiful evolutions, with motionless wings, like a Turkey-buzzard”.",
+   "key_sha256": "5d1b1dc79d618d2ed5fae270bce4f0c966fae9c75d3db9d362abaa44f1c106c3",
+   "note": "The quotation matches Coues 1903 word for word: \"at times mounts high in air and performs the most beautiful evolutions, with motionless wings, like a Turkey-buzzard\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "glide",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One glide can cover: 16–24 km",
+   "key_sha256": "7bb1a39b3a45b3531be5867716a138cfd8f008d167cc5ab9801ba3bf32cf2c67",
+   "note": "The sentence says it \"can then […]\". The line has the same span, unit and \"can\".",
+   "rests_on": [
+    "wp:Flight/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can travel to feed: over 80 km",
+   "key_sha256": "e2b321b46b3d0cd7b659011f15928040e684590827fd964ea43908381d139c75",
+   "note": "The sentence says it \"can travel over […] … to reach foraging sites\". The line keeps \"over\" and the purpose.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Caribbean is drawn for “West Indies”; Alabama, Mississippi, Louisiana and Texas for “the Gulf States”. “About this map” lists what is not drawn.",
+   "key_sha256": "b59c1bfe4b4f297243f0fb71dd6b0f534c35ca4a1e72f451387ec25d938c12f7",
+   "note": "The legend shows \"West Indies\" drawn as Caribbean, and \"the Gulf States\" with Florida drawn as Alabama, Mississippi, Louisiana and Texas. The map text lists \"Named in the book, not drawn: …\", which matches the line.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other stork breeds in North America. Today this one lives in South America (as far south as northern Argentina), Central America, Mexico, Cuba and the south-east of the United States.",
+   "key_sha256": "11c9e2b9ffb8525f7c097a80bf10593a0635cc0606a8b6962cc081a2bc6e1089",
+   "note": "The grounds say 'the only stork […]'. They give the current range as the Southeastern United […], 'south to northern Argentina'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States small populations breed in Florida, Georgia and both Carolinas. After breeding, birds may be met farther west, as far as Mississippi and Alabama.",
+   "key_sha256": "99c2a3e805fdb9ba8eed9a441416fa83fac799c5759ce6ad9c74dbef36454168",
+   "note": "The grounds say 'small breeding populations […]' and that birds after breeding 'can be found […]'. 'May be met' keeps the 'can'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Caribbean it is known to breed at just two places, both in Cuba. It is gone from Hispaniola and only a vagrant on other islands there.",
+   "key_sha256": "5fbc13e36d64ea83a28525f72734b4556a6b330aa000ef07aaae94cb8fa99174",
+   "note": "The grounds say 'Cuba contains the […] ... in the Caribbean', and the line keeps 'known'. They also say the birds 'were […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "in the United States it counts as threatened. From 1984 to 2014 its status there was endangered, after habitat loss and drought had cut its numbers.",
+   "key_sha256": "18e034bd0496ee01a14d7a425ea56fde65275872a3cfb91a0fbbd78bf7887183",
+   "note": "The grounds say 'considered to be threatened' in the United States and 'endangered, which it […]'. They give the cause as 'a decline in […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida’s Everglades were once its stronghold in the United States. Levees and drains there changed the timing of high and low water; nesting shifted with it, and numbers fell.",
+   "key_sha256": "4eeb45fd14e2a86ffdb0fd229a4ba4c7d6dca22e3aa59552727eca53710b9ea4",
+   "note": "The grounds call the Everglades 'its historical […]'. They say 'levee and drainage […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Threats/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Visitors can make nests fail: in one study, nests that boats went by at about 20 metres or closer fledged 0.1 chicks on average, where that area’s usual rate was about 0.9 chicks a nest.",
+   "key_sha256": "ff7dd9d4e6f0822b8129c03c2692bd43d54ea1a2fcc46f42ffa7c26c06f0f155",
+   "note": "The grounds say nests with boats passing 'within about 20 metres' had 'an average […]' was 'about 0.9 chicks […]'.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In hot weather an adult cools itself with its own droppings: it squirts them, watery, onto a leg bent backward, one leg and then the other, where they run down and evaporate.",
+   "key_sha256": "81bb971ebf1f51f900635b7bfea8741e5be2f106ca1463d5c95ed82bf73429bf",
+   "note": "The grounds say that when 'weather is hot' the adult aims at 'a leg […]' and 'which leg is […]'. The excrement is 'fluid and watery', 'runs down the leg' and this 'results in evaporation' as 'a method of thermoregulation'.",
+   "rests_on": [
+    "wp:Excretion_and_thermoregulation/p1/s4",
+    "wp:Excretion_and_thermoregulation/p1/s5",
+    "wp:Excretion_and_thermoregulation/p1/s6",
+    "wp:Excretion_and_thermoregulation/p1/s7",
+    "wp:Excretion_and_thermoregulation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then, storks without a nest of their own gang up and try to take one over. Within about 15 minutes its eggs and young are thrown out.",
+   "key_sha256": "c101ed48e573e12511512c77ad64d49bd5aa1c9a8f4521f3e3bd137cfc1cde43",
+   "note": "The grounds say storks without a […]'. They say take-overs are […]' and 'the young and […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks grow fast: at 3 to 4 weeks they are about half as tall as an adult.",
+   "key_sha256": "636aded8c8461d0021dea82bfa4ee4ee95686ba3783e27c26a70e1ad04d45bc9",
+   "note": "The grounds say 'Chicks grow fast […]'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1758 Linnaeus named it twice in one book, from two differing accounts: Mycteria americana and Tantalus loculator. Later the two proved to be one species; americana, which comes first, is the name kept.",
+   "key_sha256": "ad9bd8ce1a2ae9ba89d572ab82e584be0fb44116a030a87701c1a29b372adf7d",
+   "note": "The grounds say Linnaeus 'named two separate […]', and give the year 1758. They say the two were later found 'synonymous' and that 'M. americana takes […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s2",
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "wp:Taxonomy_and_etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it as T. loculator, with the English names American Wood Stork, Wood Ibis and “Colorado Turkey”.",
+   "key_sha256": "14752a6085ebfa1cc6388428b6ac19a69a89ac4c3a171aa1e679ffdbb694f918",
+   "note": "The book prints \"T. locula'tor … American Wood Stork. Wood Ibis. 'Colorado Turkey.'\" and is cited as Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be called the “wood ibis”, likely because its bill curves downward. It is no ibis.",
+   "key_sha256": "6ca007816e5ca6be29dbae65d25fc49e199bbbd62b6837357653793df8598e8d",
+   "note": "The source says \"Likely because of […]\". The hedge \"likely\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Local names for it include “preacher”, “gourdhead”, “ironhead”, “stonehead” and “flinthead”.",
+   "key_sha256": "42b189617896dbf35f301c89298106f0e75f54d3926987b15d16b1b69fa1ef79",
+   "note": "The same five regional names are given: \"flinthead\", \"stonehead\", \"ironhead\", \"gourdhead\", \"preacher\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep the water is where it feeds.",
+   "key_sha256": "890473f9e662d54c83276d90c3258c4ec77c1c1ad255a545963c4ced0dfbde53",
+   "note": "Both page lines are about the depth of \"the water in […]\", and they keep \"averages about 17\" and \"usually is about 10\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. Atlantic and Gulf States”, and the map does not draw it: no area of the map’s set has the name of the South Atlantic States; the Gulf States are drawn for the book’s words on where the bird is resident.",
+   "key_sha256": "909f522451af3435ec50afe304714eb83fe61e80f77a09fa1278446aeca29c2d",
+   "note": "The book's phrase \"S. Atlantic and Gulf States\" names no single area of the map's set. The map fills Alabama, Mississippi, Louisiana and Texas as All year for \"Resident in Florida and the Gulf States\", as the note says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “across in corresponding latitudes to the Colorado River”, and the map does not draw it: a direction and a limit (“across … to”), and the limit is a river.",
+   "key_sha256": "338a3114172230e93c6bd9681a314b0bd68d607bddfe71574b43777f8d5613d2",
+   "note": "\"across in corresponding latitudes to the Colorado River\" is a direction ending at a river, so it is not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. regularly coastwise to the Carolinas, and up the Mississippi to the Ohio”, and the map does not draw it: limits (“N. … to”, “up … to”): the book says how far north the bird goes regularly, along the coast and up a river.",
+   "key_sha256": "8650ccfbe77d3c05254f49b1956b0deb8da5ab8c4442c429ad14fdcbf2b4ca51",
+   "note": "\"N. regularly coastwise to the Carolinas, and up the Mississippi to the Ohio\" gives northward limits along the coast and up a river, as the note says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually to Pennsylvania, New York, Wisconsin, and New England”, and the map does not draw it: the book has the bird there only casually: a straggler.",
+   "key_sha256": "27511f4163bff47f635ced04aa7a9c32aba2840d306acfeeea6f798bc5639308",
+   "note": "The book has the bird in these places only \"casually\", which fits the note's \"straggler\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled from a 1903 book; Wikipedia’s sentences add two breeding places. The book’s fills show more than the lines below: South America whole, not only south to northern Argentina; the Caribbean whole, Hispaniola too, where the bird is gone; Alabama, Mississippi, Louisiana and Texas as all-year lands. Of the United States eight states are filled; the rest is not filled.",
+   "key_sha256": "af8e9cdfdd9c39f255d1b370f80e0c8a8a40ae2ae61bb8ca9f4209eb0e5cb232",
+   "note": "Most of the note matches the map: South America and the Caribbean are filled whole, and eight US states are filled (FL, AL, MS, LA, TX, GA, NC, SC). But the Wikipedia sentences add four breeding areas (Georgia, North Carolina, South Carolina, Cuba), so \"two breeding places\" is unclear; it may mean the two page lines or Cuba's \"two known breeding locations\".",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Resident in Florida and the Gulf States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "30c131d3736b011631dc08fc33e6380744f47464af3384696df21c2b56e84aaa",
+   "note": "The book says \"Resident in Florida\": it names the area and says the bird stays there, which fits All year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Alabama” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Resident in Florida and the Gulf States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed57bcc83b446fb3be3b07e7bf591fd538735b6744a4e7b7871c9ca5eb87e90b",
+   "note": "The book says \"Resident in Florida and the Gulf States\". \"Gulf States\" is a group name and does not name Alabama itself, so it is unclear the words carry this area by name. \"Resident\" does fit \"All year\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Mississippi” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Resident in Florida and the Gulf States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "072fdcbef30e37348950a5c7b1388153e213a11e43bac08002fd1a4eca082d91",
+   "note": "The book says \"Resident in Florida and the Gulf States\". The group name \"Gulf States\" does not name Mississippi by its name or an older name of it, so it is unclear the words carry this area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Resident in Florida and the Gulf States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "16f8ccd2164fd22fd1a423f1e88b228ce8e8ccd70dbbf75185eb7cc03600086b",
+   "note": "The book says \"Resident in Florida and the Gulf States\". \"Gulf States\" does not name Louisiana itself, so it is unclear the words carry this area by name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Resident in Florida and the Gulf States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c13c792f4006663479b2d8fdc852f24defe01d28138a0170799b3e047b0deaa5",
+   "note": "The book says \"Resident in Florida and the Gulf States\". \"Gulf States\" does not name Texas itself, so it is unclear the words carry this area by name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "260ae7153e66c98c669d70a4dfe4afe24625fe42743c1187fb176645d2d5b9b9",
+   "note": "The book's range line \"West Indies, Mexico, Central and South America\" says the bird is found there. \"West Indies\" is the older name for the Caribbean islands, which this area holds. The book may mean only part of it, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “Mexico, Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b59a9158977a2a5fc6ac1a15a1463c2caad930ea67dce9153a62f3dfe18805c9",
+   "note": "The book's words \"Mexico, Central and South America\" name both Mexico and Central America as the bird's range, and together they cover the whole area as given.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “Mexico, Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "17059f564a164d989027e6f0a998ff9063ae816a896df2cee476ae9eda97b92e",
+   "note": "The book's words \"Mexico, Central and South America\" name South America as the bird's range. That the book may mean only part of it (for example not the Falklands) is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Georgia”, “North Carolina” and “South Carolina” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Georgia, and North and South Carolina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8b02798587386fb345ead0988e01afefa5c0e69cc0928ae6017e85559967406c",
+   "note": "The sentence says \"small breeding populations […]\". That is breeding in each named state, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a1458fccc33eddd7d42a051a9d54eebf10f88c6807199c8e89bbb5be479f0028",
+   "note": "The sentence says \"Cuba contains the […]\", so the bird breeds in Cuba.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c7d5d267c5e3ff485c53d4070eedf6150c747d01638bbf46a3f59ccbedaf7a22",
+   "note": "The sentence says the bird is \"considered […]\". It states no other status and no year.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "96f089d24095bcbb9439bc4610443857839af11ba16ff2fa8418b62b75d48efa",
+   "note": "\"previously classified as endangered\" in the United States is a country's listing, not a Red List status, so the sentence states no other Red List status.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7af5ce4700741afa3933f0caa86146e0153b4b4924031a4b76e15e34ccbdac89",
+   "note": "\"downlisted to threatened\" refers to the United States listing in the sentence before, not to the IUCN Red List; no other Red List status or year is stated.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3cb95d5e24dd1d8e494c05b46cd811f244e17cdf4c508004dbec22d0d4fdc49d",
+   "note": "\"considered least concern […]\" matches Wikidata's status, and the sentence gives no year, so none is newer.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d072298eff18feb2cdad2e1685ce9dd0ca0a55b4566d5f85a4d0999313827add",
+   "note": "\"extirpated from Hispaniola […]\" describes where the bird occurs, not any Red List status or year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fishing without looking",
+   "key_sha256": "adcefad91f35e0f2c6dc06a1c252e2d25a4f55810637302138f98027229079f4",
+   "note": "\"Neither of these […]\", \"groping for food\" and \"requires ... a high density […]\" carry a title about catching fish without looking.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s2",
+    "wp:Diet_and_feeding/p2/s5",
+    "wp:Diet_and_feeding/p3/s1",
+    "wp:Diet_and_feeding/p3/s1",
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Standing height",
+   "key_sha256": "c20b8d1cb0cea84512fce970a835477bf079d4baa942987d2993a9e62556df41",
+   "note": "\"stands 83–115 […]\" is a standing height.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "1377784d642c3e7eb18d307b4a03e646f75a25539c5434ac80e304bdcad86f81",
+   "note": "\"with a wingspan […]\" matches a row naming the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c863148d2eee36e94283928840a1c41a19e0709605328e68ab4400fb94709973",
+   "note": "The part gives height, wingspan, weights and plumage (\"head and neck ... bare\", \"plumage is mostly white\"), which is size and look and nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:lead/p1/s5",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What one adult needs.",
+   "key_sha256": "2ce129a1ccf70ee07f9494285f485c3504d92ba2f48060b283cab848df9c07a3",
+   "note": "\"An adult wood […] ... per day\"; the hedge is kept in the figure's name \"Daily food, estimated\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "93dc63cceef113026a6bf702ade557e77f3d31457e5c536532c7229383f1ee71",
+   "note": "The quotation is from \"Elliott Coues, Key to North American Birds, vol. 2, 1903\", which is a book of 1903.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The card prints \"nest: platform\", and the page shows \"platform\" under \"On the game card, the nest is:\", which claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Flight",
+   "key_sha256": "b8c98c6b70a57e70b11db0dd44522f92e1338df661f52413ca9d8ff122539f2d",
+   "note": "The gliding, flapping, thermals, 16–24 km glide and the 1903 book's \"flight performed with alternate flapping and sailing\" are all flight. But \"can travel over […]... to reach foraging sites\" does not say the travel is by flight, so the title claims a little more for that row than its sentence says.",
+   "rests_on": [
+    "wp:Flight/p1/s3",
+    "wp:Flight/p1/s5",
+    "nest1",
+    "wp:Flight/p1/s4",
+    "wp:Diet_and_feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Another way, used in the wet season, is foot stirring: it moves very slowly, bill held in the water, and pumps a foot up and down ahead of every step.",
+   "key_sha256": "68ad586de8a63628fb21d91f9369c041c91794864e8b4cab40c74e302974fe76",
+   "note": "The grounds say foot stirring is used \"during this period\" (the wet season), with the stork walking \"very slowly with […]\". The line leaves out the \"about 35%\" share, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s3",
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The Caribbean is drawn for “West Indies”. Of the book’s Gulf States only Florida, which it names, is drawn from the book. “About this map” lists what is not drawn.",
+   "key_sha256": "a39fe86a70b5de035d499cea9e54c64b5bf3f7c5d0abc195ea0a854d6cd0be90",
+   "note": "The book says \"Resident in Florida and the Gulf States\", which sets Florida beside the Gulf States rather than among them. So \"Of the book's Gulf States only Florida\" may say more than the book. The Caribbean for \"West Indies\" and the not-drawn list are as the grounds show.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “S. Atlantic and Gulf States”, and the map does not draw it: two groups of States, and no area of the map’s set has the name of either.",
+   "key_sha256": "ad01a3184497916937ce5d975490657170feefc6e6be7ab4986c836472504d89",
+   "note": "The book names \"S. Atlantic and Gulf States\", and the map lists it under \"Named in the book, not drawn\". It is two groups of States, not an area name of the set.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the Gulf States”, and the map does not draw it: a group of States, and no area of the map’s set has that name; Florida, named beside it, is drawn.",
+   "key_sha256": "1f02c39f17fa98761b51bcc9651c1a89fb731a1f08382209b043119ea199ff1f",
+   "note": "The book has \"Resident in Florida and the Gulf States\", and the map lists \"the Gulf States\" as not drawn. Florida is filled under All year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a 1903 book, except where the legend says Wikipedia: its sentences add Georgia, the Carolinas and Cuba as breeding lands, and Alabama and Mississippi. The book’s fills show more than the lines below: South America whole, not only south to northern Argentina; the Caribbean whole, Hispaniola too, where the bird is gone. Of the United States six states are filled; the rest is not filled.",
+   "key_sha256": "96277d98aecb455b3eb54946d362ffcb7eb900a763b3e5ef13deb5dd7abeb9e1",
+   "note": "The legend credits Georgia, the Carolinas and Cuba (breeds) and Alabama and Mississippi (lives) to Wikipedia. The rest comes from the 1903 book, which fills South America and the Caribbean whole, against \"south to northern Argentina\" and \"extirpated from Hispaniola\". The six filled states are Florida, Georgia, North Carolina, South Carolina, Alabama and Mississippi.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Resident in Florida”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a53b0ee0045c69cb07a6704689d226e3a22780cc61f46d455202de833c1acb8",
+   "note": "The book says \"Resident in Florida\", which names the area and says the bird stays there, so All year fits.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Alabama” and “Mississippi” are filled and listed under “Lives”, for these words of Wikipedia’s: “Alabama and Mississippi”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "a2da86f16a0ab76a53fea9079b77d73b3848d9c9bf3f92b38eb259083da14064",
+   "note": "The sentence says birds after breeding \"can be found […]\", so they are found in both states at the end […] range. That carries Lives under the page's clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Fishing without looking",
+   "key_sha256": "e0574344dce219a5b27e9620f80132754522cc17b8d86cc84c3f3719a603dfde",
+   "note": "The grounds say \"Neither of these […]\" and speak of \"nonvisual foraging methods\" needing \"a high density […]\", which the title fairly sums up.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s2",
+    "wp:Diet_and_feeding/p2/s5",
+    "wp:Diet_and_feeding/p3/s1",
+    "wp:Diet_and_feeding/p3/s1",
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p2/s3",
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Flight",
+   "key_sha256": "c6663fbd3fc7f0fe6510a3cbff4c4aca034e87673acea6c726e0030d348af421",
+   "note": "Everything under the title speaks of flight: flapping up to at least 610 m, gliding on thermals for 16–24 km, and the book's \"flight performed with alternate flapping and sailing\" and \"motionless wings\".",
+   "rests_on": [
+    "wp:Flight/p1/s3",
+    "wp:Flight/p1/s5",
+    "nest1",
+    "wp:Flight/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The Caribbean is drawn for “West Indies”. Florida is drawn; “the Gulf States”, named beside it, are not. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "63b2edd81111e067bb94d0dbeadcacabb06ff4f56668ef8062aff6f510b75c30",
+   "note": "The legend does draw the Caribbean for “West Indies” and Florida for “Resident in Florida”, and “the Gulf States” is listed as “Named in the book, not drawn”. But the map fills Alabama and Mississippi, which are Gulf States, from Wikipedia's words, so “the Gulf States … are not [drawn]” can be read to say more than the grounds carry. The grounds do not show a section titled “About this map”, only the list “Named in the book, not drawn”.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The Caribbean is filled whole for “West Indies”. Of the United States the book’s words fill Florida alone; what else it names there is listed as named in the book, not drawn.",
+   "key_sha256": "ea219ed27521d5b6d05c7a64fdb826b1c13cfdaa7f15a8b40dca5648c82520c8",
+   "note": "The legend fills the Caribbean under Lives for the book's \"West Indies\", and among US areas only Florida rests on the book's words (\"Resident in Florida\"); Georgia, the Carolinas, Alabama and Mississippi rest on Wikipedia's words. The book's other US names (\"the Gulf States\", \"to the Colorado River\", \"to the Carolinas\", \"casually to Pennsylvania…\") all stand under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mycteria americana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled from a 1903 book, except where the legend says Wikipedia: its sentences add Georgia, the Carolinas and Cuba as breeding lands, and Alabama and Mississippi. The book’s fills show more than the lines below: South America whole, not only south to northern Argentina; the Caribbean whole, Hispaniola too, where the bird is gone. Six states of the United States are filled, as the legend lists them; the rest of the United States is not filled.",
+   "key_sha256": "2bea42bbf6a54d8477b77356260f46366c4a973954378a6552da2ac3cdd07cf0",
+   "note": "The map statement fills Caribbean, Central and South America, Alabama, Mississippi (Lives), Georgia, both Carolinas and Cuba (Breeds) and Florida (All year), which is six US states, with 'the Gulf States' named but not drawn. That matches the note, and the Wikipedia sentences confirm the bird is found only south to northern Argentina and is gone from Hispaniola, so the whole-region fills do show more than the lines.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  }
+ ]
+}

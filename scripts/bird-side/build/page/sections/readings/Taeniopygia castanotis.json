@@ -1,0 +1,702 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bird of Australia has been studied so widely. The reason: it is easy to keep and to breed in captivity.",
+   "key_sha256": "85ce0f8f1c22687d310f61bf9fa2b4df4a414740c7a567850f63a081e267e71e",
+   "note": "The grounds say \"Due to the […]\". The line carries both the claim and the reason.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 2010, among the world’s captive model passerines, it was the one studied most, by a wide margin.",
+   "key_sha256": "943e2e55e21ce34f6a3e53982f3a9b72c4388fac47b0952de14441f8c1bee4b3",
+   "note": "The line matches \"by 2010, it […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male picks up his song from what is around him. So scientists often take this finch as their model for how the brain learns and remembers.",
+   "key_sha256": "767c7d872b71c8a48acf8eac2af241d28de2906b125bd6a2cda9480b2506ab8c",
+   "note": "The grounds say \"males learn their […]\". The line keeps \"often\" and only leaves out sensorimotor integration.",
+   "rests_on": [
+    "wp:Song_and_other_vocalisations/p4/s1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "age-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Years lived, wild: up to 5 years",
+   "key_sha256": "95723801c6c1b8d21449ea11fe2f52c37998b2fd7a8a36d92f373d60a3413eb0",
+   "note": "The source has \"may reach up […]\". The line's \"up to 5 years\" keeps the span and the hedge.",
+   "rests_on": [
+    "wp:Life_cycle/p1/s2"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "age-cage",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a cage, normally: 5–9 years",
+   "key_sha256": "d127f9e44137a5414ecc6e3d5e55118d8bb03a13285f5747d2aa36685c609904",
+   "note": "This is the source's \"normally live for […]\" when caged, with the same span and the same hedge.",
+   "rests_on": [
+    "wp:Life_cycle/p1/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "age-cage-long",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A long caged life: up to 12 years",
+   "key_sha256": "0631980d4c5c59690f46a3031adb0079c13b0092d19fab1dac4376d73697a1e7",
+   "note": "The source says \"may live as […]\" but also reports \"an exceptional case […]\". \"Up to 12 years\" can be read as a maximum, which the 14.5 years goes against.",
+   "rests_on": [
+    "wp:Life_cycle/p1/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are much alike in size. A mature male usually has cheeks of bright orange and a red beak; the female’s beak is orange.",
+   "key_sha256": "01e3dfb3908c9be75554e7aab8e2769128c1d685210ab94a4fe8701489496c55",
+   "note": "The line matches \"very similar in size\", \"males usually have […] \"after reaching maturity\".",
+   "rests_on": [
+    "wp:Breeding/p9/s1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book describes the male: cheeks and ear-coverts “reddish chestnut”, throat and chest grey with fine black lines across, chestnut flanks with small oval white spots, and a reddish orange bill.",
+   "key_sha256": "2f935e957ab5838d0f896f40c66ebc1319c57811d89244fe2500838d0e212522",
+   "note": "Gould's 1848 book gives \"cheeks and ear-coverts reddish chestnut\" and \"throat and chest grey, the feathers transversely marked with fine lines of black\". It also gives \"flanks chestnut, each feather marked near the tip with two small oval spots of white\" and \"bill reddish orange\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book calls it one of the smallest of its genus yet discovered in Australia, and one of the most beautiful.",
+   "key_sha256": "7043bc86fffc5ce4a70fe2e933027eeff90a59245164d8ae1298e41ba8e0c146",
+   "note": "Gould 1848 says \"one of the smallest of the genus yet discovered in Australia; it is also one of the most beautiful\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally a bird of the more arid areas. There it settles near water, and where rain gathers after falling.",
+   "key_sha256": "642010f16d173f5603a054feefe5d05b52fe660be239056ae21c33a06e4ecb6f",
+   "note": "The line matches \"generally found in […]\" and \"close to water […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its country there is grassland dotted with shrubs and trees, or woodland that is grassy or open.",
+   "key_sha256": "3e92590d79fb0fee1e2269cd146855b482695549a0d910089a5d4a8b9c05b93e",
+   "note": "The ground says 'grasslands with scattered […]' 'within these areas'. The line matches this and adds nothing.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says that on the plains it decidedly prefers spots where trees stand thinly and grass is plentiful.",
+   "key_sha256": "c9ac09fca65d6a0d66f93fede491764bcf61b627a2f558277b15ca6d436077e1",
+   "note": "The ground is Gould, The Birds of Australia, 1848: 'evinces a decided preference to those spots where the trees are thinly dispersed and grasses abundant' on the plains. The source kind and year are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grass seeds are its main food. Mostly it eats half-ripe and ripe ones, though it takes dry seeds too.",
+   "key_sha256": "fadf13be3d7a1169c6ada1bca2b32ace2199ae27790c6c0fa71e730be82aaa27",
+   "note": "The ground says 'primarily eats grass […])'. The hedges 'primarily' and 'mostly' are kept as 'main' and 'Mostly'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally hunts the ground for seeds and takes them singly. It may also jump up, seize a grass head with bill or feet, and bring it down.",
+   "key_sha256": "1c9adb37a5713ab6ce61e6a10a54a97d7464ec5ed82135bbc7d569efd9b72c2d",
+   "note": "The grounds say 'generally forages for […]' and 'may also take […]'. The hedges 'generally' and 'may' are kept.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It adds insects, ants and termites in the main, caught on short flights from a perch.",
+   "key_sha256": "743b241d732907346be028ca66341c7e3787c31a06ce9209fc09dd240692f7ea",
+   "note": "The ground says 'supplements its diet […]'. The line keeps 'mainly' as 'in the main' and leaves out Chenopodium, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–8 eggs",
+   "key_sha256": "d7c11d1b4dcca882e8a02e774a271c94f4f7d9ce038a0e7acaa3e8e6405a76bb",
+   "note": "The ground says 'ranges from two […]'. The figure 2–8 eggs and its name match.",
+   "rests_on": [
+    "wp:Breeding/p7/s1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 14–16 days",
+   "key_sha256": "3f9ff69576a7d59129c2d58fca053b5310abb71f5db3d51c94572210df492344",
+   "note": "The ground says 'incubated for 14 […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p7/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: about 17–18 days",
+   "key_sha256": "f66c93ca94a9fbca8998926c303bd99f4b89e1c64dbd0888012400872ae288a1",
+   "note": "The ground says 'fledge about 17 […]'. The figure, its span and the hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Breeding/p8/s1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally breeds in a loose colony of no more than 50 nests, though it may nest alone. The nest usually sits in a thorny bush or tree.",
+   "key_sha256": "13dd716f150b607999a809b9c134ff7342d68e6ce6a142df75430a72dcdfbb9d",
+   "note": "The grounds say 'generally breeds in […]', 'may nest solitarily' and 'usually places its […]'. 'No more than 50 nests' says the same as 'up to 50 nests', and the hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding nest is entered by a small opening and a tunnel, which hides what lies inside. A raised lip keeps the eggs from rolling out.",
+   "key_sha256": "e5ccf95cfac140f4d54e5f4d37be76be7bbcf70f01623f7fd2a5701a45e2c796",
+   "note": "The ground says 'small entrance followed […]' and 'separated by a […]'. The line says nothing more.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds roosting nests too. Roosting in one costs a bird about 18% less energy than staying outside.",
+   "key_sha256": "daa5111d68848775184adbefcd8f958a1de82841472d65bf1ec074ef2ef6a0fd",
+   "note": "The grounds say it \"builds both a […]\" and that a bird in a roosting […]\". The 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, or a pale greyish blue, and measure about 16 millimetres by 10. Five is the commonest number.",
+   "key_sha256": "dcee7b6f51437259eaef25529a13e503534137848d8dd0e44858e8f80da8917c",
+   "note": "The grounds say \"white or pale […]\" and \"about 16 by […]\".",
+   "rests_on": [
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a loud, boisterous singer. A male’s song starts with a few small beeps and leads into a rhythmic song; no two males sing alike.",
+   "key_sha256": "649bbb2abdd11582146ac5d92a2b9ee3dc99bcd2ae7d11d4b1196e76bda28c96",
+   "note": "The grounds say \"loud and boisterous singers\", \"a few small […] ... in males\" and \"Each male's song […]\".",
+   "rests_on": [
+    "wp:Song_and_other_vocalisations/p1/s1",
+    "wp:Song_and_other_vocalisations/p1/s3",
+    "wp:Song_and_other_vocalisations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only males sing. Sons generally learn their father’s song, changing little.",
+   "key_sha256": "1f5bf08738b917d6096a569931915e1e5032b5cadf5d9ea4e1270403e3ca0f3f",
+   "note": "The grounds say \"females lack a […]\" and \"Sons generally learn […]\". The 'generally' is kept.",
+   "rests_on": [
+    "wp:Song_and_other_vocalisations/p3/s1",
+    "wp:Song_and_other_vocalisations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It commonly feeds in flocks. Outside the breeding season a flock may number as many as 500 birds or so.",
+   "key_sha256": "79f27c9ddf57e1dc513e5b1a59bc7a993e7928c62962ff23944f7d913ced018a",
+   "note": "The grounds say \"commonly forages in flocks\" and that in the non […]\". The line keeps 'may' and the 'about'.",
+   "rests_on": [
+    "wp:Diet/p3/s1",
+    "wp:Diet/p3/s2"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of Australia is filled whole, though the book speaks only of its interior. Its plains, river and single places are not drawn.",
+   "key_sha256": "0f4b196c89530b327a2bf25c80569a1930e7df3c45ed6129025037208a07048a",
+   "note": "The legend fills \"Australia (main part)\" for \"almost peculiar to the interior of Australia\", and the plains, the river Mokai and the single places are listed as \"Named in the book, not drawn\". The line says only this.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the Australian continent is its home: about 75% of the mainland. It avoids just the south, cool and humid, and parts of the far tropical north.",
+   "key_sha256": "8560f2ec75ccd8e8765120b17cb947908d1fa76fb2679ba9cf84c7cc0c6127d4",
+   "note": "The grounds say \"ranges over most […]\" and \"found in about […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally missing from the coasts, apart from the arid edge in the west.",
+   "key_sha256": "999de76c98458544e7327a215564d28ac8d7d3ea0fbd43fe7bfc141932c4b163",
+   "note": "The ground says \"generally not found […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have introduced it to Portugal and to Puerto Rico.",
+   "key_sha256": "96ea404abca1265de8b9cb5a52373dd02cc09b503cdcf367be7368f3cc30879e",
+   "note": "The ground says \"introduced to Puerto […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mass die-offs happen in long spells of high heat. In January 1932, after 16 days at 47 to 52 °C in one part of Australia, at least tens of thousands of these finches died.",
+   "key_sha256": "442fb48ee6ff8295f0c3a67ca1b148c84454ddd7803189af6b3622514357b914",
+   "note": "The grounds speak of \"mass die-offs […]\" and give January 1932, 47–52 °C for 16 days […] South Australia, and \"upwards of tens […]\" dead. 'One part of Australia' and 'at least tens of thousands' stay within these words.",
+   "rests_on": [
+    "wp:Temperature_regulation/p1/s8",
+    "wp:Temperature_regulation/p1/s9"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks with the tip of its bill kept under water. Most birds lift the bill tip to swallow.",
+   "key_sha256": "5687f37521e36086d5d73dee29922a01668248cbf8a8c96c9edab48ad5e19997",
+   "note": "Grounds: \"swallows the water […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Drinking_and_bathing/p3/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can even drink upside down, from a cattle trough.",
+   "key_sha256": "d1ed60ce17df910f53bc38b679fe3f46dbb4ed33636bed1454c529793d30d4fe",
+   "note": "Grounds: water can be \"taken from... cattle troughs; the […].\"",
+   "rests_on": [
+    "wp:Drinking_and_bathing/p3/s7"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls to its eggs: in hot weather, above 26 °C, and when they are close to hatching. The call changes how the chicks grow and behave.",
+   "key_sha256": "4a8c4fcdabf9d21f6720eda3f043e0aa36ba8560dde64533c1a332a886434e28",
+   "note": "Grounds: the call is given \"when the weather […]\", and it \"alters the growth […]\". \"Close to hatching\" fairly renders the end of incubation.",
+   "rests_on": [
+    "wp:Song_and_other_vocalisations/p5/s1",
+    "wp:Song_and_other_vocalisations/p5/s2",
+    "wp:Song_and_other_vocalisations/p5/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In one experiment the finches had no water at all for 513 days. More than half of them survived.",
+   "key_sha256": "c06c7ff4c70bf2dace82411d7e030330346a32566cc4c876d2a73873c1bf3dd2",
+   "note": "Grounds say only that birds survived \"in […]\". They do not plainly say the birds went without any water for all 513 days, as the line does.",
+   "rests_on": [
+    "wp:Drinking_and_bathing/p1/s7"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould described it in 1837, as Amadina castanotis.",
+   "key_sha256": "c80bdfa6318110993b93591594e1205066309c07601f796bda1957bdebe558df",
+   "note": "Grounds: \"described in 1837 […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_phylogeny/p1/s1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book by John Gould heads its account Amadina castanotis, and calls the bird the Chestnut-eared Finch.",
+   "key_sha256": "5b6b8a214a4ffceeede0eb75853d9f8ba7596d9c7cf259b0773d74b672cf165f",
+   "note": "The heading \"AMADINA CASTANOTIS, Gould. Chestnut-eared Finch.\" comes from Gould's The Birds of Australia, vol. 3, 1848, which is a book of that year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For more than 150 years this finch and the Sunda zebra finch counted as one species. BirdLife International and the IUCN Red List split them in 2016.",
+   "key_sha256": "ee7c0c7974ef8388869c7eb763b0bf76ebb32d5068b905ffcf025fd833579a44",
+   "note": "Grounds: \"For over a […]\" and \"split by the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_phylogeny/p1/s2",
+    "wp:Taxonomy_and_phylogeny/p1/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Australian zebra finch”, the revision of 16 October 2026: no sentence, list, table, caption or box gives one. John Gould, The Birds of Australia, vol. 3, 1848: none in the heading and the six passages held. Wikidata, item Q55111699, as it stood on 8 September 2026: none.",
+   "key_sha256": "936d9c10d7bc83d6020734e3e0c9c79fd8ba3543294efbf6028eeb506fd7a776",
+   "note": "No sentence, list, caption or box of the article gives a wingspan. Wikidata holds only the P141 status. The book holds the heading and six passages, none with a wingspan."
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the large plains to the north of the Liverpool range, and is particularly abundant about Brezi and the banks of the river Mokai”, and the map does not draw it: plains told by a range of mountains, one place, and the banks of a river: not lands.",
+   "key_sha256": "e2b9b7d0a8d3942d535dd7c4ad02e658b5ab9ad099826660863d3e5557447097",
+   "note": "Brezi is one place, the plains are told by \"the Liverpool range\", and the other words name \"the banks of the river Mokai\". None of these is a land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Mr. Coxen’s Garden at Yarrundi on the Upper Hunter”, and the map does not draw it: one garden at one place, where the writer killed five birds: not a land.",
+   "key_sha256": "177f17856592bd9bbce06d2579eae4971ecd429468e359b7164e948b02e88397",
+   "note": "The book says \"my having killed five specimens in Mr. Coxen's Garden at Yarrundi on the Upper Hunter\": one garden at one place, not a land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “found, though very sparingly, at Swan River, and a specimen is contained in the collection formed by Mr. Bynoe at Port Essington”, and the map does not draw it: by their names a river and a port, not lands.",
+   "key_sha256": "b22f2243c0e1952597609bfd456b9e1ee3a717144defc08e740e2d3bd4478d3b",
+   "note": "The book's words name \"Swan River\" and \"Port Essington\". These are a river and a port, not lands of the map's set, so leaving them undrawn is correct.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of Australia is filled from a book of 1848: the bird “appears to be almost peculiar to the interior of Australia”. Its plains north of “the Liverpool range”, Brezi, “the river Mokai”, Yarrundi, Swan River and Port Essington are not drawn: none is a land. Puerto Rico and Portugal are not filled: people brought the bird there.",
+   "key_sha256": "b8ac13795b50a3acd346f9f62c5040b7ced3929c012ec90620bcfb7c351320e8",
+   "note": "The 1848 Gould book says the bird \"appears to be almost peculiar to the interior of Australia\", and the other places it names are plains, a river, a garden and a port, none of them a land. The article says \"The bird has […]\", which supports leaving those two unfilled.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "food1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “appears to be almost peculiar to the interior of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cf06446258dba315a72fbd4f1e9b4f0f2899e096fa56b44d05e4518659950f08",
+   "note": "The book names Australia and says the bird \"appears to be almost peculiar to the interior of Australia\", which carries \"Lives\". The book means only the interior, a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f73e09f9eb7c379223f9a01941df7deb502848ce091b97441ef8ed9b4b8b5eb9",
+   "note": "The sentence \"They were split […]\" speaks only of the split. It states no Red List status, and 2016 is not a newer year for a status than 2021.",
+   "rests_on": [
+    "wp:Taxonomy_and_phylogeny/p1/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s most studied bird",
+   "key_sha256": "7bcd4a1e1303702b11803fd7d22c25ca0eb7d068f093a9bc80ac134259eefac4",
+   "note": "The article says \"it has become […]\", and the parts under the title concern its study and its life span. The title claims nothing more than \"most widely studied\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Song_and_other_vocalisations/p4/s1",
+    "wp:Life_cycle/p1/s2",
+    "wp:Life_cycle/p1/s3",
+    "wp:Life_cycle/p1/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6935180e817f5eb4229fd6b25ce590adb893e4aa1792b2b414e2b0ad030db6a2",
+   "note": "What stands under the title is size (\"very similar in size\", \"one of the smallest of the genus\") and plumage and bill colour. \"Size and look\" fits that and claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p9/s1",
+    "size1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "56e903e1752ac696ea2278430e226d22d6e118e1d4e34318691ffb604146a1a9",
+   "note": "The block under the label is Wikipedia's sentence \"Their calls can […]!\", so the label is accurate.",
+   "rests_on": [
+    "wp:Song_and_other_vocalisations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "age-cage-top",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "An exceptional caged bird: 14.5 years",
+   "key_sha256": "f40347eac1feb762b54e6c3d1c6bdbee81f4b1392d7f6792eb75b63ff4196def",
+   "note": "The sentence gives \"an exceptional case […]\". The number, the unit and the name \"exceptional caged bird\" all match; the line drops only \"reported\", which credits the source rather than hedging the figure.",
+   "rests_on": [
+    "wp:Life_cycle/p1/s3"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One experiment took all water away from the finches and ran for 513 days. More than half of the birds survived.",
+   "key_sha256": "6d1bb13b69bec85a76dd26f73514cb0b71a0c614c8af472dfd3cd6f9433daab5",
+   "note": "\"more than half […]\". Taking all water away, 513 days and more than half surviving all match.",
+   "rests_on": [
+    "wp:Drinking_and_bathing/p1/s7"
+   ]
+  },
+  {
+   "bird": "Taeniopygia castanotis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Australia’s most studied bird",
+   "key_sha256": "13b50d4d4f1b61a8ed48eba1b31012fb5101dd0e18c8ffbbe86a5c97bf067230",
+   "note": "\"it has become […]\" carries the title \"Australia's most studied bird\". The title claims nothing about the song-learning or lifespan lines that stand under it.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Song_and_other_vocalisations/p4/s1",
+    "wp:Life_cycle/p1/s2",
+    "wp:Life_cycle/p1/s3",
+    "wp:Life_cycle/p1/s3"
+   ]
+  }
+ ]
+}

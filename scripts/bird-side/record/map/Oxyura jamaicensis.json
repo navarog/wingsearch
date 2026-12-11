@@ -1,0 +1,50 @@
+{
+ "bird": "Oxyura jamaicensis",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "abundant in North America at large",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "wintering in the U. S.",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "breeds",
+   "words": "in West Indies and Guatemala",
+   "fact": "map3",
+   "why": "“breeding over much of its range”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "GTM",
+   "kind": "breeds",
+   "words": "in West Indies and Guatemala",
+   "fact": "map3",
+   "why": "“breeding over much of its range”",
+   "why_fact": "map3w"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "and beyond to the West Indies and South America",
+   "why": "the far ends of the winter range (“beyond to”), not places of their own; the West Indies are named again further on, as a breeding land",
+   "fact": "nd1"
+  },
+  {
+   "words": "as in parts of western U. S.",
+   "why": "parts that the book does not name, told by a direction; its words before, “wintering in the U. S.”, name the land whole, and the map marks it for those",
+   "fact": "nd2"
+  },
+  {
+   "words": "from N. border of the U. S. northward",
+   "why": "a limit and a direction (“from … northward”); the book names no land north of that border",
+   "fact": "nd3"
+  }
+ ]
+}

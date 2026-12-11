@@ -1,0 +1,1670 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Leucophaeus atricilla",
+ "common": "Laughing Gull",
+ "card": {
+  "id": 586,
+  "common": "Laughing Gull",
+  "set": "promoUS",
+  "points": 4.0,
+  "wingspan_cm": 104,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The laughing gull’s flexible diet includes human garbage and handouts from beachgoers.",
+  "power": "When another player resets the birdfeeder, gain 1 [die] from the birdfeeder at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-7",
+   "leaf": 230,
+   "page": "136",
+   "lines": [
+    [
+     230,
+     2
+    ],
+    [
+     230,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "136",
+     "text_layer": "BLACK-HEADED, OR LAUGHING GULL.",
+     "text": "BLACK-HEADED, OR LAUGHING GULL.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Black-headed, or Laughing Gull”: the card's bird, under the two English names Audubon gives it",
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n187/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 235,
+   "page": "137",
+   "lines": [
+    [
+     235,
+     30
+    ],
+    [
+     235,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "137",
+     "text_layer": "The Black-headed Gull may be said to be a constant resident along the southern coast of the United States, from South Carolina to the Sabine river; and I have found it abundant over all that extent both in winter and in summer, but more especially on the shores and keys of the Floridas, where I found it breeding, as well as on some islands in the Bay of Galveston in Texas.",
+     "text": "The Black-headed Gull may be said to be a constant resident along the southern coast of the United States, from South Carolina to the Sabine river; and I have found it abundant over all that extent both in winter and in summer, but more especially on the shores and keys of the Floridas, where I found it breeding, as well as on some islands in the Bay of Galveston in Texas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n190/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n190/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 235,
+   "page": "137",
+   "lines": [
+    [
+     235,
+     35
+    ],
+    [
+     235,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "137",
+     "text_layer": "A very great number of these birds however remove, at the approach of spring, towards the Middle and Eastern Districts, along the shores of which they breed in considerable numbers, particularly on those of New Jersey and Long Island, as well as on several islands in the Sound.",
+     "text": "A very great number of these birds however remove, at the approach of spring, towards the Middle and Eastern Districts, along the shores of which they breed in considerable numbers, particularly on those of New Jersey and Long Island, as well as on several islands in the Sound.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n190/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n190/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 235,
+   "page": "137",
+   "lines": [
+    [
+     235,
+     39
+    ],
+    [
+     235,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "137",
+     "text_layer": "They constantly evince a dislike to rocky shores, and therefore are seldom seen beyond Massachusetts, in which State indeed they are exceedingly rare.",
+     "text": "They constantly evince a dislike to rocky shores, and therefore are seldom seen beyond Massachusetts, in which State indeed they are exceedingly rare.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n190/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n190/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 236,
+   "page": "138",
+   "lines": [
+    [
+     236,
+     1
+    ],
+    [
+     236,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "138",
+     "text_layer": "I never met with any of them on the Mississippi above New Orleans, although they are plentiful in that neighbourhood during winter, and until the breeding season commences; and I think that this species never travels beyond the influence of the tide-waters of any stream.",
+     "text": "I never met with any of them on the Mississippi above New Orleans, although they are plentiful in that neighbourhood during winter, and until the breeding season commences; and I think that this species never travels beyond the influence of the tide-waters of any stream.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n191/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 236,
+   "page": "138",
+   "lines": [
+    [
+     236,
+     14
+    ],
+    [
+     236,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "138",
+     "text_layer": "At this time they are so clamorous as to stun your ear with their laughing-like cries, though at other seasons they are generally silent, unless when suddenly alarmed, or when chased by the Jager.",
+     "text": "At this time they are so clamorous as to stun your ear with their laughing-like cries, though at other seasons they are generally silent, unless when suddenly alarmed, or when chased by the Jager.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n191/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 236,
+   "page": "138",
+   "lines": [
+    [
+     236,
+     19
+    ],
+    [
+     236,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "138",
+     "text_layer": "You see them first stretching their heads forwards; then, with open bill, vibrating tongue, and eyes all glowing, they emit their loud laughing notes, which, in a general sense, resemble those of many other species, though they are not precisely similar to-those- of any.",
+     "text": "You see them first stretching their heads forwards; then, with open bill, vibrating tongue, and eyes all glowing, they emit their loud laughing notes, which, in a general sense, resemble those of many other species, though they are not precisely similar to those of any.",
+     "differences": [
+      {
+       "text_layer": "to-those- of",
+       "scan": "to those of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n191/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest13",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 237,
+   "page": "139",
+   "lines": [
+    [
+     237,
+     36
+    ],
+    [
+     237,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "139",
+     "text_layer": "This species breeds, according to the latitude, from the 1st of March to the middle of June; and I have thought that on the Tortuga Keys, it produced two broods each season.",
+     "text": "This species breeds, according to the latitude, from the 1st of March to the middle of June; and I have thought that on the Tortuga Keys, it produced two broods each season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 237,
+   "page": "139",
+   "lines": [
+    [
+     237,
+     38
+    ],
+    [
+     238,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "139",
+     "text_layer": "In New Jersey, and farther to the eastward, the nest resembles that of the Ring-billed Gull, or Common American Gull, Larus zonorhynchus, being formed of dried sea-weeds and land plants, two and sometimes three inches high, with a regular rounded",
+     "text": "In New Jersey, and farther to the eastward, the nest resembles that of the Ring-billed Gull, or Common American Gull, Larus zonorhynchus, being formed of dried sea-weeds and land plants, two and sometimes three inches high, with a regular rounded",
+     "differences": []
+    },
+    {
+     "leaf": 238,
+     "page": "139",
+     "text_layer": "cavity, from four and a half to five inches in diameter, and an inch and a half in depth.",
+     "text": "cavity, from four and a half to five inches in diameter, and an inch and a half in depth.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n192/mode/1up",
+    "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest15",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 238,
+   "page": "140",
+   "lines": [
+    [
+     238,
+     8
+    ],
+    [
+     238,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "140",
+     "text_layer": "On the Tortugas, where these Gulls also breed in abundance, I found their eggs deposited in slight hollows scooped in the sand.",
+     "text": "On the Tortugas, where these Gulls also breed in abundance, I found their eggs deposited in slight hollows scooped in the sand.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest17",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 238,
+   "page": "140",
+   "lines": [
+    [
+     238,
+     14
+    ],
+    [
+     238,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "140",
+     "text_layer": "I never found more than three eggs in a nest.",
+     "text": "I never found more than three eggs in a nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 238,
+   "page": "140",
+   "lines": [
+    [
+     238,
+     14
+    ],
+    [
+     238,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "140",
+     "text_layer": "Their average length is two inches and half an eighth, their greatest breadth a trifle more than an inch and a half.",
+     "text": "Their average length is two inches and half an eighth, their greatest breadth a trifle more than an inch and a half.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 238,
+   "page": "140",
+   "lines": [
+    [
+     238,
+     16
+    ],
+    [
+     238,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "140",
+     "text_layer": "They vary somewhat in their general tint, but are usually of a light earthy olive, blotched and spotted with dull reddish-brown and some black, the markings rather more abundant towards the larger end.",
+     "text": "They vary somewhat in their general tint, but are usually of a light earthy olive, blotched and spotted with dull reddish-brown and some black, the markings rather more abundant towards the larger end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 238,
+   "page": "140",
+   "lines": [
+    [
+     238,
+     21
+    ],
+    [
+     238,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "140",
+     "text_layer": "They are able to fly at the end of six weeks, and soon after this are abandoned by their parents, when the old and young birds keep apart in flocks until the following spring, when, I think, the latter nearly attain the plumage of their parents, though they are still smaller, and have the terminal band on the tail.",
+     "text": "They are able to fly at the end of six weeks, and soon after this are abandoned by their parents, when the old and young birds keep apart in flocks until the following spring, when, I think, the latter nearly attain the plumage of their parents, though they are still smaller, and have the terminal band on the tail.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 239,
+   "page": "141",
+   "lines": [
+    [
+     239,
+     21
+    ],
+    [
+     239,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 239,
+     "page": "141",
+     "text_layer": "So very dexterous were some of the Gulls at this sport, that I have seen them actually eatch a little fish as it leaped from the yet partially open bill of the Pelican.",
+     "text": "So very dexterous were some of the Gulls at this sport, that I have seen them actually catch a little fish as it leaped from the yet partially open bill of the Pelican.",
+     "differences": [
+      {
+       "text_layer": "eatch",
+       "scan": "catch"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n194/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest19",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 239,
+   "page": "141",
+   "lines": [
+    [
+     239,
+     26
+    ],
+    [
+     239,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 239,
+     "page": "141",
+     "text_layer": "Tortugas, May 1832.—Whilst here, I often saw the Black-headed Gull of Wixtson, sucking the eggs of Sterna fuliginosa, and Sterna stolida.",
+     "text": "Tortugas, May 1832.—Whilst here, I often saw the Black-headed Gull of Wilson, sucking the eggs of Sterna fuliginosa, and Sterna stolida.",
+     "differences": [
+      {
+       "text_layer": "Wixtson",
+       "scan": "Wilson"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n194/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 239,
+   "page": "141",
+   "lines": [
+    [
+     239,
+     33
+    ],
+    [
+     239,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 239,
+     "page": "141",
+     "text_layer": "It differs however from the larger species of Gulls, by never, as far as I have observed, picking up bivalve shells, for the purpose of letting them fall to break them, and afterwards feed on their contents.",
+     "text": "It differs however from the larger species of Gulls, by never, as far as I have observed, picking up bivalve shells, for the purpose of letting them fall to break them, and afterwards feed on their contents.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n194/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 240,
+   "page": "142",
+   "lines": [
+    [
+     240,
+     36
+    ],
+    [
+     241,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 240,
+     "page": "142",
+     "text_layer": "Adult Male in spring.",
+     "text": "Adult Male in spring.",
+     "differences": []
+    },
+    {
+     "leaf": 241,
+     "page": "142",
+     "text_layer": "Bill and feet, as well as the margin of eyelids, and the inside of the mouth, of a rich deep carmine; claws brownish-black.",
+     "text": "Bill and feet, as well as the margin of eyelids, and the inside of the mouth, of a rich deep carmine; claws brownish-black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n195/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n195/mode/1up",
+    "https://archive.org/details/birdsofamericafr07audu/page/n196/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 236,
+   "page": "138",
+   "lines": [
+    [
+     236,
+     11
+    ],
+    [
+     236,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "138",
+     "text_layer": "At all periods of the year, the Black-headed Gulls keep in flocks formed of many families; and in the breeding season, or even as soon as their courtships have commenced, they assemble by hundreds of pairs, or even by thousands.",
+     "text": "At all periods of the year, the Black-headed Gulls keep in flocks formed of many families; and in the breeding season, or even as soon as their courtships have commenced, they assemble by hundreds of pairs, or even by thousands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n191/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food9",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 239,
+   "page": "141",
+   "lines": [
+    [
+     239,
+     12
+    ],
+    [
+     239,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 239,
+     "page": "141",
+     "text_layer": "As with broadly extended pouch and lower mandible, the Pelican went down headlong, so gracefully followed the gay rosy-breasted Gull, which, on the brown bird’s emerging, alighted nimbly on its very head, and with a gentle stoop instantly snatched from the mouth of its purveyor the glittering fry that moment entrapped!",
+     "text": "As with broadly extended pouch and lower mandible, the Pelican went down headlong, so gracefully followed the gay rosy-breasted Gull, which, on the brown bird’s emerging, alighted nimbly on its very head, and with a gentle stoop instantly snatched from the mouth of its purveyor the glittering fry that moment entrapped!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n194/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size25",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 241,
+   "page": "143",
+   "lines": [
+    [
+     241,
+     41
+    ],
+    [
+     241,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "143",
+     "text_layer": "The female is precisely similar.to the male, but considerably smaller.",
+     "text": "The female is precisely similar to the male, but considerably smaller.",
+     "differences": [
+      {
+       "text_layer": "similar.to",
+       "scan": "similar to"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n196/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n196/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 240,
+   "page": "142",
+   "lines": [
+    [
+     240,
+     33
+    ],
+    [
+     240,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 240,
+     "page": "142",
+     "text_layer": "Most abundant from Texas to Massachusetts, breeding along the coast.",
+     "text": "Most abundant from Texas to Massachusetts, breeding along the coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n195/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest4",
+     "habitat1",
+     "habitat2",
+     "nest5",
+     "voice1",
+     "voice2",
+     "nest13",
+     "size4",
+     "nest15",
+     "nest17",
+     "size5",
+     "range3",
+     "habits3",
+     "food2",
+     "nest19",
+     "food5",
+     "size10",
+     "habits5",
+     "food9",
+     "size25",
+     "range8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 230,
+   "parts": [
+    [
+     "AtexanpER WILson, who,",
+     "has given."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 230,
+   "parts": [
+    [
+     "Others, who only",
+     "of bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 230,
+   "parts": [
+    [
+     "Others, not at",
+     "winter-plumage bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 230,
+   "parts": [
+    [
+     "At the approach",
+     "roseate tint."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 230,
+   "parts": [
+    [
+     "If the birds",
+     "throat than"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 235,
+   "parts": [
+    [
+     "But should they",
+     "its powers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 235,
+   "parts": [
+    [
+     "In all of these,",
+     "the year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 236,
+   "parts": [
+    [
+     "Wiuuson, in speaking",
+     "by thousands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 236,
+   "parts": [
+    [
+     "Previously to my",
+     "that country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 236,
+   "parts": [
+    [
+     "Similar observations were",
+     "of Fundy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 236,
+   "parts": [
+    [
+     "Nay, even in",
+     "it were."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 236,
+   "parts": [
+    [
+     "Yet the females",
+     "of April."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 237,
+   "parts": [
+    [
+     "Whilst at Great",
+     "narrow island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 237,
+   "parts": [
+    [
+     "About sunrise every",
+     "Chesapeake Bay."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 237,
+   "parts": [
+    [
+     "They formed themselves",
+     "few yards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 237,
+   "parts": [
+    [
+     "About an hour",
+     "of sight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 237,
+   "parts": [
+    [
+     "On arriving at",
+     "their nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 237,
+   "parts": [
+    [
+     "On a few occasions,",
+     "mostly males."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 237,
+   "parts": [
+    [
+     "Now, reader, though",
+     "extended front?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 237,
+   "parts": [
+    [
+     "Was it, in the",
+     "his companions?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 238,
+   "parts": [
+    [
+     "This cavity is",
+     "circular form."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 238,
+   "parts": [
+    [
+     "I once found",
+     "three eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 238,
+   "parts": [
+    [
+     "Whilst at Galveston,",
+     "and locality."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 238,
+   "parts": [
+    "As an article of food, they are excellent."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 238,
+   "parts": [
+    [
+     "These Gulls are",
+     "quite small."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 238,
+   "parts": [
+    [
+     "The Black-headed Gull",
+     "the Razor-bills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 238,
+   "parts": [
+    [
+     "While thus in",
+     "very accessible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 239,
+   "parts": [
+    [
+     "As they were",
+     "their motions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 239,
+   "parts": [
+    [
+     "Our sailors assured",
+     "newly hatched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 239,
+   "parts": [
+    [
+     "Great Egg Harbour,",
+     "it anew."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 239,
+   "parts": [
+    [
+     "Whilst floating or",
+     "alternate appearance"
+    ],
+    {
+     "leaf": 240,
+     "p": [
+      "brings to the",
+      "Laughing Gull."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 240,
+   "parts": [
+    "April 1, 1837.—South-west pass of the Mississippi."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 240,
+   "parts": [
+    [
+     "L. Atricilla abundant",
+     "New Orleans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 240,
+   "parts": [
+    [
+     "Barataria Bay, April",
+     "the Floridas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 240,
+   "parts": [
+    [
+     "These Gulls follow",
+     "carnivorous animals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 240,
+   "parts": [
+    [
+     "Galveston Bay, April",
+     "of food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 240,
+   "parts": [
+    [
+     "May 4.—I observed",
+     "to feed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 240,
+   "parts": [
+    [
+     "These, as well",
+     "floating food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 240,
+   "parts": [
+    [
+     "At this time",
+     "than usual."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 240,
+   "parts": [
+    [
+     "They come not",
+     "repeated cries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest20",
+   "leaf": 240,
+   "parts": [
+    [
+     "Most abundant from",
+     "the coast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 241,
+   "parts": [
+    [
+     "Feet rather long,",
+     "small scutella."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 241,
+   "parts": [
+    [
+     "Toes slender, of",
+     "inner margin."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 241,
+   "parts": [
+    [
+     "Wings very long",
+     "rounded feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 241,
+   "parts": [
+    [
+     "The head and",
+     "lower eyelids."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 241,
+   "parts": [
+    [
+     "The first’ primary",
+     "the back."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 241,
+   "parts": [
+    [
+     "Length to end",
+     "claw 1,%."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 241,
+   "parts": [
+    "tail 17 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 242,
+   "parts": [
+    [
+     "In winter the",
+     "the eye."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest21",
+   "leaf": 242,
+   "parts": [
+    [
+     "The rosy tint",
+     "breeding season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 242,
+   "parts": [
+    [
+     "Bill, feet, inside",
+     "eyelids, olivaceous-brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 242,
+   "parts": [
+    [
+     "In an adult male",
+     "the back."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 242,
+   "parts": [
+    [
+     "The cesophagus is",
+     "longitudinally plaited."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 242,
+   "parts": [
+    [
+     "Stomach rather small,",
+     "all birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 242,
+   "parts": [
+    "In the stomach remains of fishes."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size18",
+   "leaf": 242,
+   "parts": [
+    [
+     "Intestines 1 foot",
+     "diameter 4 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size19",
+   "leaf": 242,
+   "parts": [
+    [
+     "Rectum 14 inches;",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size20",
+   "leaf": 242,
+   "parts": [
+    [
+     "Trachea 54 inches",
+     "24 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size21",
+   "leaf": 242,
+   "parts": [
+    [
+     "The lateral muscles",
+     "25 halfrings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest4",
+  "habitat1",
+  "habitat2",
+  "nest5",
+  "voice1",
+  "voice2",
+  "nest13",
+  "size4",
+  "nest15",
+  "nest17",
+  "size5",
+  "range3",
+  "habits3",
+  "food2",
+  "nest19",
+  "food5",
+  "size10",
+  "habits5",
+  "food9",
+  "size25",
+  "range8"
+ ]
+}

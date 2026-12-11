@@ -1,0 +1,32 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "ITHAGINIS CRUENTUS. Sanguine Francolin."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is set as a capital T followed by small capitals (THE), the opening of the article; taken as type style. Curly apostrophe in Wagler’s.",
+   "words": "The Ithaginis cruentus is a gallinaceous bird peculiar to the great Himalayan range, and may be regarded as one of the finest species of the group inhabiting that region; it differs from them all in structure and also in the distribution of its colouring; the propriety therefore of Wagler’s constituting it the type of a distinct genus is very apparent."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Read line by line. 'wing-coverts' is divided at a line end after its own hyphen; 'blood-red' four times with hyphen, 'three-fourths', 'ear-coverts', 'tail-coverts' as in the words.",
+   "words": "The male has the forehead, lores, and the feathers surrounding the orbits black; crown of the head buff; crest dull grey, with a stripe of buff down the centre of each feather; back of the neck and upper surface dark grey, with a narrow stripe of buffy white, bounded on either side with a stripe of black, down the centre of each feather, the stripes becoming larger and more conspicuous as they proceed backwards, and with a tinge of green on those occupying the lower part of the back and the centre of the greater wing-coverts; tail grey, fading into greyish white at the tip, the shafts white, and the basal three-fourths of the feathers broadly margined with blood-red; throat blood-red; ear-coverts black, striated with buffy white; lower part of the throat brownish black, with a stripe of greenish buff down each feather; sides of the neck buff; breast, sides of the abdomen and flanks very pale green with light shafts, and the feathers of the breast with a blotch of deep blood-red near the centre of either margin, giving the part the appearance of being stained with blood; centre of abdomen, thighs and vent dark brownish grey, striped with greenish white bounded by black; under tail-coverts deep blood-red, with a narrow line of pale yellow ending in a spatulate form at the tip, down the centre of each feather; orbits red; legs and feet deep red; base of the bill and nostrils red; tip of the bill black."
+  },
+  "name9-1": {
+   "same": true,
+   "note": "'Major General' without a hyphen in the print, as in the words; colon after 'Gardneri'.",
+   "words": "So great is the dissimilarity of the sexes, that the late Major General Hardwicke, to whom we are indebted for our first knowledge of the species, described them as distinct, under the specific appellations of cruentus and Gardneri: the information he was enabled to furnish respecting it was very meagre, and I regret to say that up to the present time little more has been acquired."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "The female has the face, ear-coverts and throat rust-red; remainder of the plumage reddish brown, minutely freckled with black; tail dark brown freckled with black and buff; under surface similar, but redder than the upper."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The figures represent the two sexes of the natural size."
+  }
+ }
+}

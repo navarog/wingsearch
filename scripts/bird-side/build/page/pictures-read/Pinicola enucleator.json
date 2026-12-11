@@ -1,0 +1,25 @@
+{
+ "bird": "Pinicola enucleator",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf371",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a stout bird perched on a bare, slanting branch, seen from the side with its head bent down to the right. It has a short, thick bill, scale-like marks on its back and a long tail; behind it stand small fir trees among rocks, with a peak far off.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of a stout, finch-like bird on a leafless branch that slants from lower left to upper right, seen from the side and a little from behind, its head bowed down to the right; the bill is short, thick and hooked at the tip, the back and crown carry scalloped, scale-like marks, and the tail runs long down to the left. Behind it are small conifers among rocky bluffs with pointed peaks in the distance (two can be made out, so 'a peak' understates but is not wrong). Left out, and worth telling a visitor who cannot see it: the pale edges of the wing feathers that make bars on the folded wing, the feet gripping the branch and its side twig, what looks like a stream falling between the rocks at the foot, and a few stray scratch-like strokes above the head.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "saunders1899-leaf371",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 199, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The number printed at the top right of the page is 199, beside the running head FRINGILLINAE, and the figure stands in the upper part of the page, above the heading THE PINE-GROSBEAK, so the page number and the place both hold. I searched all four quarters and read no name, initials or monogram: the only letter-like strokes are bark hatching at the lower end of the branch and zigzag grass strokes at the lower right, and neither reads as lettering. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

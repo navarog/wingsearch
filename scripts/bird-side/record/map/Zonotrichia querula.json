@@ -1,0 +1,27 @@
+{
+ "bird": "Zonotrichia querula",
+ "fills": [
+  {
+   "area": "CA-NT",
+   "kind": "breeds",
+   "words": "Northwest Territories and Nunavut",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NU",
+   "kind": "breeds",
+   "words": "Northwest Territories and Nunavut",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Circus pygargus",
+ "files": {
+  "sections/wikipedia/Montagu%27s_harrier.html": {
+   "url": "https://en.wikipedia.org/wiki/Montagu%27s_harrier",
+   "fetched": "2026-12-07T12:41:01Z",
+   "bytes": 233519,
+   "sha256": "7096f1f54e48fb44b533dd4bc9fa3bb58e4523bdb446e6f7b9f5565cd279a82f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26574.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26574.json",
+   "fetched": "2026-12-05T02:55:15Z",
+   "bytes": 197981,
+   "sha256": "96c86e2607f17d931215308c56d917ef10399605eed39c86001eb9241817fccf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26574.html": {
+   "url": "https://www.wikidata.org/wiki/Q26574",
+   "fetched": "2026-12-07T12:41:37Z",
+   "bytes": 704473,
+   "sha256": "7ecf7777d4e6c2a84316df62b287d3cd3f211409659153fc862950c6156b1e4d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

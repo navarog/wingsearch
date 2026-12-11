@@ -1,0 +1,14 @@
+{
+ "bird": "Tragopan satyra",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "larvæ",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a fat insect larva (grub) curled into a C, seen from the side: bumpy ringed body, a few short legs on the inner side, round head with pincer jaws (could also be: a caterpillar, or at a quick look a curled shrimp (less likely))",
+   "verdict": "fits",
+   "note": "Same word in the old spelling; the curled grub is a plain example of an insect larva.",
+   "round": "batch-10b"
+  }
+ ]
+}

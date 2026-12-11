@@ -1,0 +1,623 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Petroica traversi",
+ "common": "Black Robin",
+ "card": {
+  "id": 523,
+  "common": "Black Robin",
+  "set": "promoNZ",
+  "points": 4.0,
+  "wingspan_cm": 20,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "A single breeding pair of this species remained in 1980, but as of 2025 its population is about 300.",
+  "power": "Draw 2 new bonus cards. Starting with you, each player gives 1 bonus card to the player to their left. Discard 1 bonus card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     2
+    ],
+    [
+     136,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "MIRO TRAVERS I. (CHATHAM-ISLAND ROBIN.)",
+     "text": "MIRO TRAVERSI. (CHATHAM-ISLAND ROBIN.)",
+     "differences": [
+      {
+       "text_layer": "TRAVERS I.",
+       "scan": "TRAVERSI."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Miro traversi”, “Chatham-Island Robin”: the card’s bird, the Black Robin of the Chatham Islands, under its older name",
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     8
+    ],
+    [
+     136,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "Adult male. The whole of the plumage black, the base of the feathers dark plumbeous; wing-feathers and their coyerts tinged with brown, the former greyish on their inner surface; tail-feathers black, very slightly tinged with brown.",
+     "text": "Adult male. The whole of the plumage black, the base of the feathers dark plumbeous; wing-feathers and their coverts tinged with brown, the former greyish on their inner surface; tail-feathers black, very slightly tinged with brown.",
+     "differences": [
+      {
+       "text_layer": "coyerts",
+       "scan": "coverts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     11
+    ],
+    [
+     136,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "Total length 6 inches; wing, from flexure, 3 - 4; tail 2'G; bill, along the ridge - 5, along the edge of lower mandible -7; tarsus IT; middle toe and claw 1; hind toe and claw ‘8.",
+     "text": "Total length 6 inches; wing, from flexure, 3·4; tail 2·6; bill, along the ridge ·5, along the edge of lower mandible ·7; tarsus 1·1; middle toe and claw 1; hind toe and claw ·8.",
+     "differences": [
+      {
+       "text_layer": "flexure, 3 - 4",
+       "scan": "flexure, 3·4"
+      },
+      {
+       "text_layer": "tail 2'G",
+       "scan": "tail 2·6"
+      },
+      {
+       "text_layer": "ridge - 5",
+       "scan": "ridge ·5"
+      },
+      {
+       "text_layer": "mandible -7",
+       "scan": "mandible ·7"
+      },
+      {
+       "text_layer": "tarsus IT",
+       "scan": "tarsus 1·1"
+      },
+      {
+       "text_layer": "claw ‘8",
+       "scan": "claw ·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     11
+    ],
+    [
+     136,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "Total length 6 inches",
+     "text": "Total length 6 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     13
+    ],
+    [
+     136,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "Female. Slightly smaller than the male, and without the brown tinge on the wings and tail.",
+     "text": "Female. Slightly smaller than the male, and without the brown tinge on the wings and tail.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     14
+    ],
+    [
+     136,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "This species was discovered by Mr. Henry Travers during an exploratory visit to the Chatham Islands in 1871.",
+     "text": "This species was discovered by Mr. Henry Travers during an exploratory visit to the Chatham Islands in 1871.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     17
+    ],
+    [
+     136,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "In dedicating the species to the enterprising naturalist who had discovered it, I thus unavoidably anticipated 1 rofessor Hutton, who had proposed the same name for it, but did not publish his description till after mine had appeared.",
+     "text": "In dedicating the species to the enterprising naturalist who had discovered it, I thus unavoidably anticipated Professor Hutton, who had proposed the same name for it, but did not publish his description till after mine had appeared.",
+     "differences": [
+      {
+       "text_layer": "1 rofessor",
+       "scan": "Professor"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     24
+    ],
+    [
+     136,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "This form appears to be the small degenerate representative of the New-Zealand Robin, which, strangely enough, does not occur in the Chatham Islands; but it is even more remarkable still that, so far as our information goes, the present bird is not found either on the main island or on its satellite, Pitt Island, being confined exclusively to Mangare",
+     "text": "This form appears to be the small degenerate representative of the New-Zealand Robin, which, strangely enough, does not occur in the Chatham Islands; but it is even more remarkable still that, so far as our information goes, the present bird is not found either on the main island or on its satellite, Pitt Island, being confined exclusively to Mangare",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     29
+    ],
+    [
+     136,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "The antipathy, mentioned by Mr. Travers, on the part of Anthornis melanocephala towards this species is quite unaccountable, because the ordinary habits of the two birds do not conflict in any way, whilst between Anthornis melanura and the Robin in New Zealand the most perfect amity exists.",
+     "text": "The antipathy, mentioned by Mr. Travers, on the part of Anthornis melanocephala towards this species is quite unaccountable, because the ordinary habits of the two birds do not conflict in any way, whilst between Anthornis melanura and the Robin in New Zealand the most perfect amity exists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     32
+    ],
+    [
+     136,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "Possibly the pugnacious habit has been developed by the insular nature ot its environment, and the more severe conditions of life in the struggle for existence.",
+     "text": "Possibly the pugnacious habit has been developed by the insular nature of its environment, and the more severe conditions of life in the struggle for existence.",
+     "differences": [
+      {
+       "text_layer": "nature ot its",
+       "scan": "nature of its"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 136,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     136,
+     34
+    ],
+    [
+     136,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "unnumbered page",
+     "text_layer": "It may be here stated that the Chatham Islands, to which frequent reference will he made in the course of this work, are situated about 450 miles eastward of New Zealand, in lat. 42° S. The group consists of Wharekauri, about seventy miles in extent, shaped like an isosceles triangle, and presenting a low diversified surface of bush, lake, and open land, with much fertile soil; Pitt Island, about ten miles in circumference, separated from the main island by a deep channel, and now occupied by a sheep-farmer; Mangare, the home of Miro traversi, as mentioned above; South-east Island and other small rocky satellites, which are uninhabited.",
+     "text": "It may be here stated that the Chatham Islands, to which frequent reference will be made in the course of this work, are situated about 450 miles eastward of New Zealand, in lat. 42° S. The group consists of Wharekauri, about seventy miles in extent, shaped like an isosceles triangle, and presenting a low diversified surface of bush, lake, and open land, with much fertile soil; Pitt Island, about ten miles in circumference, separated from the main island by a deep channel, and now occupied by a sheep-farmer; Mangare, the home of Miro traversi, as mentioned above; South-east Island and other small rocky satellites, which are uninhabited.",
+     "differences": [
+      {
+       "text_layer": "will he made",
+       "scan": "will be made"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "size2",
+     "number1",
+     "look2",
+     "range2",
+     "name1",
+     "habitat1",
+     "habits2",
+     "habits3",
+     "habitat2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 136,
+   "parts": [
+    [
+     "Miro traversi, Buller,",
+     "June 1872."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 136,
+   "parts": [
+    [
+     "Irides dark brown;",
+     "dull yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 136,
+   "parts": [
+    [
+     "Mr. Travers supplies",
+     "not uncommon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 136,
+   "parts": [
+    [
+     "It is very fearless,",
+     "P. longipes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 136,
+   "parts": [
+    [
+     "Its ordinary note",
+     "it sing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "size2",
+  "number1",
+  "look2",
+  "range2",
+  "name1",
+  "habitat1",
+  "habits2",
+  "habits3",
+  "habitat2"
+ ]
+}

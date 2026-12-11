@@ -1,0 +1,77 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as in the words; the Latin name is set in small capitals with the accents on E and A, and Linnæus with the ligature.",
+   "words": "THE LONG-TAILED TITMOUSE. Acrédula caudáta (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In the adult bird found in Scandinavia, Northern Germany, Austria and Russia—extending across Siberia to Japan—the head is white; the purity and extent of that colour attaining the maximum in the far north."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Our form of the Long-tailed Tit is resident and tolerably abundant throughout England and Wales, wherever the localities are suited to its habits; and, although somewhat more partial in its distribution in Scotland, it is by no means uncommon there; ranging as far west as Skye, and wandering to the Shetlands."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In Ireland it is resident and common."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest is oval, with a small hole in the upper part of the side, and is composed of silvery lichens, green moss, wool and spiders’ webs, felted together, and lined with a profusion of feathers."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Single curly quotation marks in the print, set with spaces inside; the full stop stands inside the last mark as in the words.",
+   "words": "Its form has procured for its architect the name of ‘Bottle-Tit’; while, owing to the lining, the bird is frequently called the ‘Feather-poke.’"
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest is often placed in the middle of a thick whitethorn, holly, or furze-bush; sometimes in ivy, or high up in the lichen-covered branches of a tree; occasionally in tangled masses of brambles and creepers."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Both decimals are printed with a raised point and no leading figure (·53, ·42).",
+   "words": "The eggs, usually laid about the middle of April, are white, generally more or less speckled and streaked with light red, but sometimes merely suffused with that tint: measurements ·53 by ·42 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "In number they are usually from 7 to 10; but 16 young birds have been found in the same nest, without any evidence of their being the produce of more than one female."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "When sitting, the long tail of the bird is turned over its back, and often projects above its head through the entrance-hole."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "Two broods are often reared in the season, and subsequently the family may be seen flitting in single file from one hedge-row to another with a remarkably dipping motion."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The usual note is a shrill zee, zee, zee."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of insects and their larvæ."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult male (British): front and crown white, bordered on each side by a black line, running from the base of the bill over the eye to the nape and upper back, which are also black; scapulars and lower back dull rose; wings dark brown, margined with white on the secondaries; tail-feathers black, the three outer pairs broadly tipped and margined with white; cheeks and throat dull white; upper breast white with a few black streaks; belly and flanks dull rose; bill, legs and feet black."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 5·5 and 2·45.",
+   "words": "Length 5·5 in.; wing 2·45 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 5·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 2·45 in."
+  }
+ }
+}

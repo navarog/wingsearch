@@ -1,0 +1,26 @@
+{
+ "bird": "Nothura maculosa",
+ "files": {
+  "sections/wikipedia/Spotted_nothura.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotted_nothura",
+   "fetched": "2026-12-07T14:45:20Z",
+   "bytes": 167881,
+   "sha256": "0b9768c1ffaccbc3959e9aaf1878784b04b321015994a17c4d0ac7825ab832c0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q847190.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q847190.json",
+   "fetched": "2026-12-05T05:36:03Z",
+   "bytes": 122272,
+   "sha256": "1a3e906c4eb45f2dceecd72ab35986dd8d94a4380095a455655fd60aa8da227a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q847190.html": {
+   "url": "https://www.wikidata.org/wiki/Q847190",
+   "fetched": "2026-12-07T14:45:25Z",
+   "bytes": 440285,
+   "sha256": "c7bd1e0cca3955edf07f9b7f35ff9afaab1f991230d5b362571cf0c1b2030637",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The printed letters and points agree ('HARRIS' FINCH.' in capitals with a curly apostrophe after the S, as in the words; 'FRINGILLA HARRISII,' in capitals and small capitals with double I at the end; 'Aud.' in italics). A very faint pale cross '+' stands well to the left of 'FRINGILLA' and is not in the words; it is much paler than the type and hand-drawn in look (a reader's pencil mark), not print.",
+   "words": "HARRIS’ FINCH. FRINGILLA HARRISII, Aud."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "'EDWARD HARRIS' is set in capitals and small capitals (type style). The print begins a new paragraph at 'The first specimen seen,'. The comma after 'seen', '&c.,' and 'May 4th, 1843,' agree. A small speck stands under the last letter of 'specimen'; a blemish.",
+   "words": "The discovery of this beautiful bird is due to my excellent and constant friend Edward Harris, Esq., who accompanied me on my late journey to the Upper Missouri river, &c., and after whom I have named it, as a memento of the grateful feelings I will always entertain towards one ever kind and generous to me. The first specimen seen, was procured May 4th, 1843, a short distance below the Black Snake Hills."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print has 'further' with u. A small speck stands under the 'r' of 'further'; a blemish, not a mark.",
+   "words": "All our exertions to discover the nest of this species were fruitless, and I concluded by thinking that it proceeds further northward to breed."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The fractions are set as small upright (stacked) fractions: 1 over 2; 5 over 8; 1 with 5 over 8; 6 with 1 over 8; 10 with 7 over 16; 3 with 7 over 16; 7 over 8. The figures are very small but read as given, and the commas and semicolons agree. The line goes on after 'tarsus 7/8;' with further measures not in the words.",
+   "words": "Bill along the ridge ½ inch, along the gap ⅝; from bill to pinion 1⅝; to end of wing 5 inches, to end of claws 6⅛, to end of tail 7; alar extent 10 7⁄16; wing from flexure 3 7⁄16; tarsus ⅞;"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Found on the Upper Missouri. Not abundant."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'Adult Male.' stands on a line of its own; 'colour' is printed with 'ou'.",
+   "words": "Adult Male. Bill dusky; head and throat black, descending by streaks of the same colour on the breast."
+  }
+ }
+}

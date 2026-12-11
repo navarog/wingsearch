@@ -1,0 +1,924 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sylvia curruca",
+ "common": "Lesser Whitethroat",
+ "card": {
+  "id": 160,
+  "common": "Lesser Whitethroat",
+  "set": "european",
+  "points": 0.0,
+  "wingspan_cm": 18,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "The genus name Sylvia means “woodland sprite.”",
+  "power": "Choose a habitat with no [egg]. Lay 1 [egg] on each bird in that habitat.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 163,
+   "page": "43",
+   "lines": [
+    [
+     163,
+     2
+    ],
+    [
+     163,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "43",
+     "text_layer": "THE LESSER WHITETHROAT. Sylvia curruca (Linnaeus).",
+     "text": "THE LESSER WHITETHROAT. Sylvia currúca (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Sylvia curruca (Linnaeus)",
+       "scan": "Sylvia currúca (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Lesser Whitethroat”, Sylvia curruca (Linnæus): the card's bird",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 163,
+   "page": "43",
+   "lines": [
+    [
+     163,
+     4
+    ],
+    [
+     163,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "43",
+     "text_layer": "The Lesser Whitethroat, as its name implies, is a smaller bird than its congener; and although it arrives in England about the same time, or a trifle later, its distribution in our islands is decidedly less extensive.",
+     "text": "The Lesser Whitethroat, as its name implies, is a smaller bird than its congener; and although it arrives in England about the same time, or a trifle later, its distribution in our islands is decidedly less extensive.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 163,
+   "page": "43",
+   "lines": [
+    [
+     163,
+     7
+    ],
+    [
+     163,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "43",
+     "text_layer": "Tolerably abundant in the southern, eastern and midland counties, it becomes rarer in the west, and though it nests in Somerset and Devon, it only visits Cornwall on migration. It breeds regularly in Brecon, and its nest has been taken near Cardigan Bay.",
+     "text": "Tolerably abundant in the southern, eastern and midland counties, it becomes rarer in the west, and though it nests in Somerset and Devon, it only visits Cornwall on migration. It breeds regularly in Brecon, and its nest has been taken near Cardigan Bay.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 163,
+   "page": "43",
+   "lines": [
+    [
+     163,
+     11
+    ],
+    [
+     163,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "43",
+     "text_layer": "To Cheshire and Lancashire it is a well-known though not very numerous summer-visitor, and it is generally distributed in Yorkshire; but it is local in the Lake district; very rare in Durham",
+     "text": "To Cheshire and Lancashire it is a well-known though not very numerous summer-visitor, and it is generally distributed in Yorkshire; but it is local in the Lake district; very rare in Durham",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 163,
+   "page": "43",
+   "lines": [
+    [
+     163,
+     16
+    ],
+    [
+     163,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 163,
+     "page": "43",
+     "text_layer": "In Scotland Mr. R. Service informs me that it is seldom met with in Kirkcudbrightshire, although better known in the eastern part of Dumfriesshire and down by the Borders, and he has only twice found its nest; it is said to breed sparingly and locally as far as Stirlingshire; but to the northern counties and in the outlying islands it is at most a rare visitor.",
+     "text": "In Scotland Mr. R. Service informs me that it is seldom met with in Kirkcudbrightshire, although better known in the eastern part of Dumfriesshire and down by the Borders, and he has only twice found its nest; it is said to breed sparingly and locally as far as Stirlingshire; but to the northern counties and in the outlying islands it is at most a rare visitor.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n162/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     3
+    ],
+    [
+     164,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "In Scandinavia the Lesser Whitethroat breeds up to about 65°",
+     "text": "In Scandinavia the Lesser Whitethroat breeds up to about 65°",
+     "differences": []
+    },
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "while southward it is found in summer over the greater part of temperate Europe.",
+     "text": "while southward it is found in summer over the greater part of temperate Europe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     5
+    ],
+    [
+     164,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "It is, however, rare in the south-west, though I recently saw an individual in the Western Pyrenees, but a few pass the winter to the east of Malaga, and in some years the species is fairly common on migration about Valencia and Murcia.",
+     "text": "It is, however, rare in the south-west, though I recently saw an individual in the Western Pyrenees, but a few pass the winter to the east of Málaga, and in some years the species is fairly common on migration about Valencia and Murcia.",
+     "differences": [
+      {
+       "text_layer": "Malaga",
+       "scan": "Málaga"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     8
+    ],
+    [
+     164,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "In Italy it is very local; but eastward it becomes more abundant, and in Transylvania its numbers far exceed those of its relative.",
+     "text": "In Italy it is very local; but eastward it becomes more abundant, and in Transylvania its numbers far exceed those of its relative.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     14
+    ],
+    [
+     164,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "Our typical bird winters in Northern and Central Africa, Arabia, Palestine and Persia.",
+     "text": "Our typical bird winters in Northern and Central Africa, Arabia, Palestine and Persia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     16
+    ],
+    [
+     164,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "The nest is a shallow structure of dried grasses, lined with hair, and is frequently placed in brambles or small bushes; a predilection being shown for hazel and thorn-hedges, whence the bird's Lancashire name of ' Hazel-Linnet.'",
+     "text": "The nest is a shallow structure of dried grasses, lined with hair, and is frequently placed in brambles or small bushes; a predilection being shown for hazel and thorn-hedges, whence the bird’s Lancashire name of ‘Hazel-Linnet.’",
+     "differences": [
+      {
+       "text_layer": "' Hazel-Linnet.'",
+       "scan": "‘Hazel-Linnet.’"
+      },
+      {
+       "text_layer": "bird's",
+       "scan": "bird’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     19
+    ],
+    [
+     164,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "The 5-6 eggs, laid in May, are creamy-white, blotched with brown, and with under-spots of grey: measurements \"65 by \"5 in. The female sits very closely.",
+     "text": "The 5–6 eggs, laid in May, are creamy-white, blotched with brown, and with under-spots of grey: measurements ·65 by ·5 in. The female sits very closely.",
+     "differences": [
+      {
+       "text_layer": "5-6 eggs",
+       "scan": "5–6 eggs"
+      },
+      {
+       "text_layer": "\"65 by \"5 in",
+       "scan": "·65 by ·5 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     21
+    ],
+    [
+     164,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "The song of the male is continued very late into the summer, and has been syllabled as sip, sip, sip, frequently uttered in sultry weather; the alarm-note is check, check.",
+     "text": "The song of the male is continued very late into the summer, and has been syllabled as sip, sip, sip, frequently uttered in sultry weather; the alarm-note is check, check.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     24
+    ],
+    [
+     164,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "The food consists of insects and their larvK, and fruit in the season.",
+     "text": "The food consists of insects and their larvæ, and fruit in the season.",
+     "differences": [
+      {
+       "text_layer": "larvK",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     25
+    ],
+    [
+     164,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "The autumn departure generally takes place in the latter part of September, but exceptional captures up to November are on record.",
+     "text": "The autumn departure generally takes place in the latter part of September, but exceptional captures up to November are on record.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     28
+    ],
+    [
+     164,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "Adult male: crown smoke-grey; lores and ear-coverts dark brown; nape, back and tail-coverts brownish-grey; wing-feathers ash-brown, with paler tips and margins, but without the rufous edgings to the secondaries, which are so conspicuous in the larger species; outer tail-feathers greyish brown with white outer webs; the rest of the feathers dark brown; under parts white, with a faint rosy tinge, fading into buff on the flanks; bill blackish; legs, which are short and stout, slate-colour; iris white.",
+     "text": "Adult male: crown smoke-grey; lores and ear-coverts dark brown; nape, back and tail-coverts brownish-grey; wing-feathers ash-brown, with paler tips and margins, but without the rufous edgings to the secondaries, which are so conspicuous in the larger species; outer tail-feathers greyish brown with white outer webs; the rest of the feathers dark brown; under parts white, with a faint rosy tinge, fading into buff on the flanks; bill blackish; legs, which are short and stout, slate-colour; iris white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     28
+    ],
+    [
+     164,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "Adult male:",
+     "text": "Adult male:",
+     "differences": []
+    },
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "Length 5-25 in.; wing to the tip of the 3rd and longest primary 2-6 in.",
+     "text": "Length 5·25 in.; wing to the tip of the 3rd and longest primary 2·6 in.",
+     "differences": [
+      {
+       "text_layer": "5-25",
+       "scan": "5·25"
+      },
+      {
+       "text_layer": "2-6",
+       "scan": "2·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     28
+    ],
+    [
+     164,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "Adult male:",
+     "text": "Adult male:",
+     "differences": []
+    },
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "Length 5-25 in.",
+     "text": "Length 5·25 in.",
+     "differences": [
+      {
+       "text_layer": "5-25",
+       "scan": "5·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "5·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 164,
+   "page": "44",
+   "lines": [
+    [
+     164,
+     28
+    ],
+    [
+     164,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "Adult male:",
+     "text": "Adult male:",
+     "differences": []
+    },
+    {
+     "leaf": 164,
+     "page": "44",
+     "text_layer": "wing to the tip of the 3rd and longest primary 2-6 in.",
+     "text": "wing to the tip of the 3rd and longest primary 2·6 in.",
+     "differences": [
+      {
+       "text_layer": "2-6",
+       "scan": "2·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n163/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "2·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest1",
+     "habitat1",
+     "nest3",
+     "range3",
+     "range4",
+     "range5",
+     "range6",
+     "nest4",
+     "nest5",
+     "voice1",
+     "food1",
+     "habits1",
+     "size2",
+     "size1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 163,
+   "parts": [
+    [
+     "It breeds regularly",
+     "Cardigan Bay."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 163,
+   "parts": [
+    [
+     "One is stated",
+     "in autumn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 164,
+   "parts": [
+    [
+     "Sundevall states that",
+     "spring moult."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest1",
+  "habitat1",
+  "nest3",
+  "range3",
+  "range4",
+  "range5",
+  "range6",
+  "nest4",
+  "nest5",
+  "voice1",
+  "food1",
+  "habits1",
+  "size2",
+  "size1",
+  "number1",
+  "number2"
+ ]
+}

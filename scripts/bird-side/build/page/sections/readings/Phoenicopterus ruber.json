@@ -1,0 +1,881 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "This flamingo tends to stand on just one leg. Few things about it are as distinctive.",
+   "key_sha256": "d9f8b0bb6b8c91f2ebfdcd76b3f004ac8fc2f99ea9a91d8503afb719711dad22",
+   "note": "The grounds say \"One of the […].\" \"Few things about it are as distinctive\" does not claim it is the most distinctive.",
+   "rests_on": [
+    "wp:Thermoregulation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Why is not finally settled, but strong evidence says the pose helps it control its body heat.",
+   "key_sha256": "035c611ca447992232e0ce2f7ae020466daa1802247c05ee060e883c20b5a1f1",
+   "note": "The line keeps the grounds' \"remains ultimately unanswered\" and \"strong evidence supports […].\"",
+   "rests_on": [
+    "wp:Thermoregulation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Like most birds, it loses the most heat through legs and feet. A leg held up against the underside of the body leaves less surface for heat to escape by.",
+   "key_sha256": "26895dc2e73f1d12de42df1a66232ef0eeccb28f2092a152f3fde3428c317135",
+   "note": "The grounds say \"Like most birds […]\" and \"holding one leg […] line matches both.",
+   "rests_on": [
+    "wp:Thermoregulation/p4/s3",
+    "wp:Thermoregulation/p4/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Around mid-day, when it is hotter, flamingos have been seen on both legs.",
+   "key_sha256": "eb4a84a6ff84aae6bcf36e6090ee61f68b673c934cdb3642011da3fd54d3f1b2",
+   "note": "The grounds say \"it has been […].\" The line keeps that this was observed.",
+   "rests_on": [
+    "wp:Thermoregulation/p4/s5"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "How tall it stands: 120–145 cm",
+   "key_sha256": "b23482c54cc5b1a5a0adf115f73c656fa0afa9c8b239601141c44f92e62e0ea9",
+   "note": "The grounds say \"They measure from […] ... tall.\" The span, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "A male, on average: 2.8 kg",
+   "key_sha256": "62987ea314c25e7a3d8e5ccc4f21c1ba81c1f86f09015c4fd03b5098c2878abf",
+   "note": "The grounds say \"The males weigh […].\"",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "A female, on average: 2.2 kg",
+   "key_sha256": "add1fbee16e6b486bdb04d6e6aee620850feb2a18dde259207bc876f0f60eebe",
+   "note": "The grounds say \"females average 2.2 kg.\"",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "look1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Most of its feathers are pink. The coverts of the wing are red, its flight feathers black. The pink-and-white bill has a large black tip; the legs are all pink.",
+   "key_sha256": "90ea1f23b9e399b2bcd3bc51eeb5db40df5d3dd7ae67f7f127ba23ad0d1a76e7",
+   "note": "The line follows \"Most of its […]\", \"wing coverts are red... flight feathers are black\", \"pink and white […]\" and \"legs are entirely pink.\"",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book: stature nearly 5 feet, weight 6 or 8 pounds; the female like the male in colour, but smaller.",
+   "key_sha256": "55dc5cb013f3cd309afe1b493a163d9e3023c629144d1bd729444fdef0498149",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, which gives \"Stature nearly 5 feet; weight 6 or 8 lbs.\" and \"♀ like ♂ in color, but smaller.\"",
+   "rests_on": [
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "food1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It also eats algae, diatoms, small fish, some worms, molluscs, insects with their larvae, widgeon grass and decaying leaves.",
+   "key_sha256": "76b0c89ca2928f96c29688da035abec260caff3f1a79f86d03231286603f1700",
+   "note": "Every item named, including \"some worms\" with its hedge kept, stands in the diet sentence. The word \"also\" only implies other foods named elsewhere on the page, which the sentence does give (crustaceans, seeds).",
+   "rests_on": [
+    "wp:Adaptations/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "food2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It wades on long legs and stirs the bottom with its big webbed feet, so that its food comes up.",
+   "key_sha256": "f59fb7134053787268bd6ca595bebe87a623b687298a20e986b65630b7b7f184",
+   "note": "The ground says it has 'long legs and […]'. The line keeps all of this.",
+   "rests_on": [
+    "wp:Adaptations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "food3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Lamellae in its downward-hooked bill filter food of different sizes out of the water.",
+   "key_sha256": "8b47e94d29e122bb6a7c3b0d16577fcc791c6f9aa9360e59266da1f6a9708014",
+   "note": "The grounds say the beak 'is hooked downward', has lamellae, and these are 'adapted […]'.",
+   "rests_on": [
+    "wp:Adaptations/p1/s3",
+    "wp:Adaptations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "While it feeds, its head may stay under water a long time, and it has to hold its breath.",
+   "key_sha256": "010700cfaa3c3e07880ec60d754f37176bfccf3f15c0811b8ac6e7c94db297a9",
+   "note": "The ground says it 'may have its […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Adaptations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "7b9ef7f561db578faa0f40005c2b11cc85bf5a34cf91d6ed9d6182797becd6dc",
+   "note": "The ground says 'it lays a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Days the egg is sat on: 28–32 days",
+   "key_sha256": "ed12c7e465ad0252e643108172e8460573a50b602c0f9eb51b48ae4d4a4a261b",
+   "note": "The ground says 'incubation until hatching […]'. The figure, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "turn",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Most turns at the nest last: 21–60 hours",
+   "key_sha256": "fc829d1f22c0e3aef7ad60518c0ecd435f7a834c8a9410018b5aa22d28e2f7bb",
+   "note": "The ground says 'Most attentive periods […]'. The line keeps 'most' and the same span.",
+   "rests_on": [
+    "wp:Mating_and_bonding_behaviors/p4/s8"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book: the nest is mud, scraped up into a cone without its point, about 18 or 20 inches or less across at the base and from a few inches to over a foot high.",
+   "key_sha256": "55ff2b1bc0479dab6e4a27c144a58dfd20eb126dc6734490d87061fae2913e00",
+   "note": "The ground gives Coues, Key to North American Birds, 1903, so the year is right. It says 'frustum of a cone, about 18 or 20 inches or less across at the base … from a few inches to more than a foot high', which the line follows.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Mended with fresh mud, old nests may grow to over two feet high.",
+   "key_sha256": "9d6220cc90671262cb329a6bf6794f2a6b77544b352dd7e6a2fda8ba3bf3d6bc",
+   "note": "The ground says 'The nests are repaired by the addition of fresh mud, till they may become over two feet high'. The line keeps 'may', and 'old' only restates that the nests are repaired.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Laid between May and August, the one chalky-white egg rests on a mound of mud. Both parents take turns on it, in equal shares.",
+   "key_sha256": "bb140ee8f960708bf6edc6e8008502a6a2ca8bc08dcb0950e6f01b61852d54db",
+   "note": "The grounds say 'a single chalky […]' and 'attended constantly and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Mating_and_bonding_behaviors/p4/s6"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "grow1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Chicks leave the nest at 7 to 11 days old and gather in crèches. This species’ life expectancy is 40 years, among the longest of any bird.",
+   "key_sha256": "beb0cc6b2c4efa74f13b289acad54fa9e9748f6e8f564f263f1436aab894207f",
+   "note": "The grounds say chicks 'have left […]' and 'Their life expectancy […]'.",
+   "rests_on": [
+    "wp:Mating_and_bonding_behaviors/p5/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its call is a honking, like a goose’s.",
+   "key_sha256": "80b3e7477337b453097c700672cedd4fb472f98a90d98606f7c956b343eb57a7",
+   "note": "The ground says \"The call is […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book: a hoarse, guttural cry of one syllable, given the instant the bird is alarmed.",
+   "key_sha256": "287185ac49bf53cfe67e488056ba071a8a4fb1846cf606c74d874e9e61c2be38",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903: \"a hoarse guttural outcry of one syllable, uttered instantly on alarm\". The line names the right kind of source and year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "court1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Courtship, much studied in captive birds: males usually begin it, but females are in control. A pair walks in step, heads held high; in livelier courtship the two hurry along with heads lowered, as if feeding.",
+   "key_sha256": "594182ad239ab909c4f22945e05819aa499b3588dbe7e43cde93d1296b5b00e1",
+   "note": "Each part matches a ground: \"extensively studied in captivity\", \"males usually initiate […]\", low-intensity walking \"in unison with […]\", and high-intensity walking \"at a quick […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Mating_and_bonding_behaviors/p1/s1",
+    "wp:Mating_and_bonding_behaviors/p2/s1",
+    "wp:Mating_and_bonding_behaviors/p2/s4",
+    "wp:Mating_and_bonding_behaviors/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "night1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In the dark hours flamingos tend to tuck the head under a wing, which saves body heat.",
+   "key_sha256": "6ca6b42ef8b99bcce719232ab5e25c6199e4d679fe8e5c6c068da8e622727a79",
+   "note": "The ground says \"During the dark […]\"; the hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Thermoregulation/p3/s11"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The Bahamas and Florida are each filled whole. The book’s Gulf Coast, its “and southward” and its report from South Carolina are not drawn.",
+   "key_sha256": "d00b78678c6bd09be63011c81035f4c3848b0995e44efc329727314cc4ea1a4a",
+   "note": "The map's rule lists Lives: The Bahamas, Florida, and \"Named in the book, not drawn: Gulf Coast; and southward; said to have been N. to S. Carolina\", as the line says. Coues's words may mean only part of Florida, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "No other flamingo lives naturally in North America. This one breeds on islands of the West Indies, among them Cuba, Jamaica, Hispaniola and Trinidad and Tobago; on the northern shore of Mexico’s Yucatán Peninsula; and in South America on the coasts of Venezuela and Colombia, in northern Brazil and on the Galápagos.",
+   "key_sha256": "91641b0d8d68056104467e7ae980e748a48ec3fa8b7192941b482bdc89669f9d",
+   "note": "The ground says \"the only flamingo […]\". The breeding places named (Cuba, Jamaica, Hispaniola, Trinidad and Tobago, the northern coast […], coastal Colombia and Venezuela, northern Brazil, the Galápagos) all stand in the breeding sentence. \"Among them\" covers the places left out.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It likes salty lagoons, mudflats and lakes that are shallow and brackish, on the coast or inland.",
+   "key_sha256": "5f53c2b90a9d9fc20391340e5694e160b10784cb7db9fee32ef74d0d215185fc",
+   "note": "The ground's \"preferred habitats ... saline lagoons, mudflats […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It once bred in the south of Florida too. Today it is an uncommon visitor to Florida, with a few small groups that may stay all year.",
+   "key_sha256": "6ff7002873257b1f42fcc837328c5c9c8ece5ecd26f3368765df3d65b2944405",
+   "note": "The grounds say \"formerly southern Florida\" and \"now only an […]\". The line's \"may stay all year\" keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "flock-1902",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The last large flock reported, 1902: over 500–1,000 birds",
+   "key_sha256": "d3d464fce44e3ed8f563105ac9f3a72e27ab2e07e41e89b68904efbe0f29e472",
+   "note": "The figure \"over 500 to 1,000\" matches. But \"(1902)\" is the year of Howe's report as cited, and the sentence does not say the flock was seen in 1902, so the name may claim more than the ground.",
+   "rests_on": [
+    "wp:In_Florida/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "flock-2014",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Florida’s largest since, in 2014: over 147 birds",
+   "key_sha256": "2c1d569aaa537fd8af1e78cd905225cc95d1b9a7d038336e2cdf460e1dc0c335",
+   "note": "The ground says \"The largest flock […], ... over 147 flamingos\". The number, the year and \"over\" all match.",
+   "rests_on": [
+    "wp:In_Florida/p4/s6"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "con1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In the 1800s naturalists saw flocks of up to a thousand in Florida. Many of their reports tell of heavy hunting; around 1900 the numbers collapsed.",
+   "key_sha256": "89b15ec8e566704e3c197b003df244de24df165fd82702aafeb41fd144c33432",
+   "note": "The grounds say \"Large flocks of […]\". They also say \"Many of these […]\" and speak of \"a population collapse […]\".",
+   "rests_on": [
+    "wp:In_Florida/p2/s1",
+    "wp:In_Florida/p2/s2",
+    "wp:In_Florida/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "con2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Later, most flamingos seen in Florida were taken for escaped captives. A study of 2018 found that they are probably wild, and that some live there all year.",
+   "key_sha256": "006c25e7435337cf05c9985b025d913680154774071251341bb223d0729c2918",
+   "note": "The grounds say \"the majority of […]\". The 2018 study found they \"likely represent wild […]\", hedges the line keeps as \"probably\" and \"some\".",
+   "rests_on": [
+    "wp:In_Florida/p4/s2",
+    "wp:In_Florida/p5/s1",
+    "wp:In_Florida/p5/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Stretched out, a flamingo’s windpipe would be longer than its whole body. It has 330 rings of cartilage.",
+   "key_sha256": "908f97d96f09b99ae1a9a08f7b84ac4a430c1a3c386b78ebb91c693cd1afda4c",
+   "note": "The grounds say the trachea \"if outstretched, is […]\".",
+   "rests_on": [
+    "wp:Respiratory_system/p3/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It mostly drinks salt water. A salt gland in its bill gets rid of the extra salt through the nostrils.",
+   "key_sha256": "a0e9938f79dcbe82302e85caedaea968f9f42c1c0e0c204dc488fef08e8c0f54",
+   "note": "The grounds say the bird \"mostly drink[s] salt water\" and has \"a salt gland […]\". The gland \"helps excrete […]\".",
+   "rests_on": [
+    "wp:Osmoregulation/p2/s1",
+    "wp:Osmoregulation/p2/s3",
+    "wp:Osmoregulation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A hurricane of 2023, Idalia, carried flamingos in large numbers over the east of the United States. Probably they were flying from the Yucatán Peninsula to Cuba when it caught them.",
+   "key_sha256": "919a04a6014f65a9884c519a3d62504f5ab8d6256bd892803fa1d72f4fc5b7dc",
+   "note": "The grounds say \"In 2023, Hurricane […]\". The birds \"likely originated from […] the line keeps that hedge as \"Probably\".",
+   "rests_on": [
+    "wp:In_Florida/p6/s1",
+    "wp:In_Florida/p6/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Linnaeus described it in 1758 as Phoenicopterus ruber, the name it still bears: Latin for “flamingo” and “red”.",
+   "key_sha256": "65b8d43628253701cd51424c4942fe7da1d39aa710ca9177b2eee7907d2a8c6d",
+   "note": "The grounds say it was \"formally described […] ... Carl Linnaeus ... under the current […]\". They also say \"Phoenicopterus is the […]\" and that ruber \"is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It is also called the Caribbean flamingo, though it lives on the Galápagos Islands too. An earlier name, for its pink feathers, was rosy flamingo.",
+   "key_sha256": "2ab09e96aaba868c9a0719d9878fe15c7a7f403816a4304144fe199b3a496b5e",
+   "note": "The grounds say \"also known as […]\". They also say \"Most of its […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book calls it the American Red Flamingo.",
+   "key_sha256": "9775dac48d826828294678a452d06d516dad23d33b711bcefe45886596708531",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 888, which prints \"American Red Flamingo\". It is a book, and the year is 1903.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The greater flamingo of the Old World used to be counted as a subspecies of this bird.",
+   "key_sha256": "5f8ded92ef1f88d681fa063fc2193ed4f1f069ee7935cec8c9841f636e218b21",
+   "note": "The grounds say \"The greater flamingo ... that is widespread […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The icon called “shrimp” stands for “small crustaceans”. “Small crustaceans” and “seeds” are Wikipedia’s words.",
+   "key_sha256": "0de8450b408285967230ffc6110173de086451bbf14c1569e2862fe89da68c9c",
+   "note": "The diet sentence names \"small crustaceans\" and \"seeds\". The shrimp picture stands under \"small crustaceans\" and the reader judged that it fits.",
+   "rests_on": [
+    "wp:Adaptations/p1/s6",
+    "wp:Adaptations/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “Gulf Coast”, and the map does not draw it: a coast, not a land; no area of the map’s set has that name.",
+   "key_sha256": "8c292b94c82b14a1907503382fc17ceedded3d9279b11b6d4609e395e1f7458b",
+   "note": "The book's words \"Florida and Gulf Coast\" name a coast, not a land. The page does not draw it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “and southward”, and the map does not draw it: a direction; the book names no land for it.",
+   "key_sha256": "ca0cb6e002929a6552ee229447121b80a41ed73c57850d8467114f6eee37ecdb",
+   "note": "\"and southward\" is only a direction and names no land.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “said to have been N. to S. Carolina”, and the map does not draw it: a limit (“N. to”), which the book gives only as a report (“said to have been”).",
+   "key_sha256": "fba7c66afd6ec67370d16dc12dc56c85e47e38a7aea7f1a451dd25e491dfe1bd",
+   "note": "\"said to have been N. to S. Carolina\" is a northern limit given as a report, so leaving it undrawn fits the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The Bahamas and Florida are filled from a 1903 book; in Florida the bird is now an uncommon visitor. Marked Wikipedia: islands where the article has it breeding. Colombia, Venezuela, Brazil and Mexico are not filled: the sentence names only a coast or the north of each; nor is the rest of the United States, where a storm carried flamingos in 2023.",
+   "key_sha256": "f5f89ccbbb7ec3ea9c3362d6fcd3553316e401b702ce299a0dd72354de5e6ad1",
+   "note": "Coues (1903) names \"Bahamas, Florida\". The article gives Florida as \"now only an […]\" and names coastal Colombia and Venezuela, northern Brazil and the northern coast […] as breeding areas. The filled breeding areas are all islands, and the 2023 Idalia records are of vagrants in the eastern United States.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:In_Florida/p6/s1",
+    "wp:In_Florida/p6/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “The Bahamas” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Bahamas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b2dce7b303020e8e23a8222d4a6964fa45dd53c968760f5269e96abd1d531bce",
+   "note": "The book lists \"Bahamas\" as range, meaning the bird is found there, which matches \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Florida”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "30896d56bea4a46881e5d1924792aba42dac2f97754a3748f6f5d0b739f6ca20",
+   "note": "The book lists \"Florida\" as range, meaning the bird is found there, which matches \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Cuba”, “Jamaica” and “Trinidad and Tobago” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Trinidad and Tobago, Cuba, Jamaica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c86317e251565c1adf53ec78dc9f8d926d8066a37cdf9a5e390befc976cbdca6",
+   "note": "\"breeds ... in the West […]\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Dominican Republic” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the Dominican Republic”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "74173558e674fc4fbfd554da0509981b1942a6b801cc6e498326a88c348305d7",
+   "note": "\"breeds ... Hispaniola (the Dominican […])\" names the Dominican Republic as a breeding land.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Haiti” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Haiti”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4f3d173056e0cf1e28ff06947f372a6ff814c7d456940372ce71ab04a8fb86d7",
+   "note": "\"breeds ... Hispaniola (the Dominican […])\" names Haiti as a breeding land.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Galapagos Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Galápagos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2b8f45f4b1ff99e40516c898f4d21561a15a8f486134744a4ed24a9aa6374732",
+   "note": "\"breeds in South […]\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b0934c064354afad2e3af24ed93a6136a8d3872e43713b6bee995f8615ab1e7b",
+   "note": "The sentence speaks only of the bird in Florida ('largely extirpated by 1900', 'uncommon visitor'). It names no Red List status or year.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8fac0ea648cf59bfd5453944b9cf6be56dc16b5f646b182e1fac501a5f555cf8",
+   "note": "'called for their […]' is about a US federal listing, not a Red List status, so it states no other Red List status or newer year.",
+   "rests_on": [
+    "wp:In_Florida/p5/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "On one leg",
+   "key_sha256": "b1c3c3a7f5c371ea5eadf159c0d3b65d22d1f83ecfba624897d2512b92159630",
+   "note": "Everything under the title concerns the 'unipedal stance, or […]' and its purpose.",
+   "rests_on": [
+    "wp:Thermoregulation/p4/s1",
+    "wp:Thermoregulation/p4/s2",
+    "wp:Thermoregulation/p4/s3",
+    "wp:Thermoregulation/p4/s4",
+    "wp:Thermoregulation/p4/s5"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "b16638218f6fb03e1044b5e7e8ad7ad69668fb7a01c57f5ecae159774fea2640",
+   "note": "The figure is Wikidata's 'wingspan: 1.53 metre', and 'Wings spread' is a plain name for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "748a854478d9f6c1806cd0229435d235ae7e1fda377a9c58e36ccde9bb2318ff",
+   "note": "The 1.53 m figure is given as Wikidata's item Q208004 'wingspan: 1.53 metre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "266c9599b479d564b63a7984bf979f2e5f742102e80933aac12e13a397697f11",
+   "note": "The quotation 'extent 5 feet or more' is from Coues, Key to North American Birds, vol. 2, 1903, p. 888. That is a book of 1903.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4a09bd202c846cb12d7a646ff7efcb29010e4415e03b557c177f21cf6105f6f4",
+   "note": "What stands under the title is height, wingspan, weight, plumage, bill and legs, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wd:P2050",
+    "size2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7",
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0e987c5ed020f7b1f53fb1c89353fd747d0ae6d046b02851b7718919ba002ccb",
+   "note": "What stands under the title is the call ('goose-like honking', Coues' 'hoarse guttural outcry'), courtship, and tucking the head during the dark period. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Description/p2/s8",
+    "voice1",
+    "wp:Mating_and_bonding_behaviors/p1/s1",
+    "wp:Mating_and_bonding_behaviors/p2/s1",
+    "wp:Mating_and_bonding_behaviors/p2/s4",
+    "wp:Mating_and_bonding_behaviors/p2/s5",
+    "wp:Thermoregulation/p3/s11"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0cbc2fc0ad4b951b7db49dbc1573b650af7d43600e1403f603bbaf714de056e5",
+   "note": "What stands under the title is habitat ('saline lagoons, mudflats...'), breeding range, the book's 'Bahamas, Florida and Gulf Coast', and the map. The Florida status is qualified beneath it ('formerly', 'uncommon visitor'), so the general title claims nothing beyond these.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "flock-1902",
+   "kind": "fig",
+   "round": "802",
+   "verdict": "doubt",
+   "line": "In Howe’s report of 1902, the last of a big flock: over 500–1,000 birds",
+   "key_sha256": "b2c43b1ff00b56b3a65ace9b6346ca2e183c336f2fab1e001ac0346c980d2c57",
+   "note": "The figure 'over 500 to […]' and 'Howe (1902)' match the sentence. But 'the last of a big flock' can be read as the last birds left of a flock, while the source says this was 'the last report […]'.",
+   "rests_on": [
+    "wp:In_Florida/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus ruber",
+   "fact": "flock-1902",
+   "kind": "fig",
+   "round": "803",
+   "verdict": "true",
+   "line": "Howe’s report of 1902, the last to tell of a big flock: over 500–1,000 birds",
+   "key_sha256": "4c91173c3e8837141c1f7017eee92f10c8f237323e647272731528c411acc77f",
+   "note": "The grounds say \"The last report […]\". The figure, its hedge \"over\", its span, the year and the \"last\" claim all match; leaving out \"east of Cape Sable\" is an allowed omission.",
+   "rests_on": [
+    "wp:In_Florida/p2/s4"
+   ]
+  }
+ ]
+}

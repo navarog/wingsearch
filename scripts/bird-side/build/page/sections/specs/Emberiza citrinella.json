@@ -1,0 +1,873 @@
+{
+ "bird": "Emberiza citrinella",
+ "slug": "yellowhammer",
+ "name": "Yellowhammer",
+ "sources": {
+  "wikipedia": "Yellowhammer",
+  "wikidata": "Q26205"
+ },
+ "why": [
+  "The article opens with the yellow male and with the rhythm of his song, which people write out as a line of words; poets and composers took the bird up for the same two things. So the lead is the song, with those words in a marked block, and a ruler of the bird against its spread wings, since the packet names no figure of the book.",
+  "The 1837 book is an account of this very bird under an older English name. Its passages stand beside the article where its writer watched the bird: the song, the eggs, the winter flocks. The map is the book’s Europe, with the land beyond it added from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Bread and no cheese",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male wears bright yellow on his head and yellow underneath. His song has a rhythm that people often put into words.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s6",
+       "wp:Voice/p1/s1",
+       "wp:Voice/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Voice/p1/s2",
+      "from": "A little bit of bread",
+      "to": "no cheese"
+     },
+     "lead_in": "The song, as it is often put"
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "16–16.5",
+         "unit": "cm",
+         "as": "16–16.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "23–29.5",
+         "unit": "cm",
+         "as": "23–29.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead-book",
+      "say": "An 1837 book finds the song neither melodious nor varied, yet with a natural simplicity that cannot fail to please.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "20–36.5",
+        "unit": "g",
+        "as": "20–36.5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Besides the yellow, a male has a brown back with streaks and a chestnut rump.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1837 book calls his yellow “rich gamboge yellow”, and his rump brownish orange.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female is duller, with more streaking on her flanks, breast and crown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is open, dry country, preferably with varied plant growth and some trees to sing from.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is not found in towns, forests or wetlands.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It probably began at forest edges and in big clearings. Old-style farming helped it, by making wide open land dotted with tree clumps and hedges.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p2/s2",
+        "from": "caterpillars"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It mostly looks for its food on the ground, and what it eats is mainly seeds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In autumn and winter grain is a significant share of its food; it would rather have wheat and oats than barley.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "When it breeds it eats invertebrates too, animals without a backbone. Its growing chicks get nothing else for their first few days.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "usually three to five whitish eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1837 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "four or five in number",
+         "to": "four or five in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest, on the ground or close to it. Typically she hides it well: low in a bush, in a tussock or up against a bank.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are whitish, typically covered with a net of fine dark lines. The chicks fledge 11–13 days after hatching.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1837 book describes the eggs as pale bluish white, marked with spots and lines of chocolate red.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and song",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male learns his song from his father. Over time, regions have grown dialects that differ a little in how the song ends.",
+      "on": [
+       "wp:Voice/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Females tend to pair with males of their own dialect, and prefer those that know the most variants.",
+      "on": [
+       "wp:Voice/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Outside the breeding season it feeds in flocks, often with finches and other buntings; occasionally a flock holds hundreds of birds.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "An 1837 book says that in severe weather the winter flocks resort to farm-yards.",
+      "on": [
+       "habits22"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "we believe, indigenous in every part of Europe",
+       "to": "we believe, indigenous in every part of Europe"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Russia east to Irkutsk"
+     }
+    },
+    {
+     "area": "TUR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "northwest Turkey"
+     }
+    },
+    {
+     "area": "KAZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "northern Kazakhstan"
+     }
+    },
+    {
+     "area": [
+      "IRQ",
+      "IRN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Iraq, Iran"
+     }
+    },
+    {
+     "area": [
+      "NZ-region-north-island",
+      "NZ-region-south-island"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "the main islands"
+     }
+    },
+    {
+     "area": "IMN",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Status_and_conservation/p2/s3",
+      "from": "the Isle of Man"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole: the book believes the bird native to every part of it, and names no other land. The Isle of Man is left plain for words of Wikipedia’s, not the book’s.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "Europe is filled from an 1837 book: also the Faroe Islands, Iceland, Malta and the Balearic Islands, where the lines below tell only of stray birds, and the parts of Europe where they have the bird missing. Sentences of Wikipedia’s add Russia in Asia (east to Irkutsk), Turkey (its north-west), Kazakhstan (its north), Iraq, Iran and New Zealand’s two main islands, each filled whole. The Isle of Man is left plain: the bird died out there.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "No bunting of Europe is commoner or more widespread. It breeds east to Irkutsk in Russia, and its range reaches north-west Turkey and northern Kazakhstan.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is missing from high mountains, the Arctic, and the greater part of Iberia and of Greece.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most European birds winter inside their breeding range, leaving only its far north. Asian birds migrate more, wintering in lands such as Iraq and Iran.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Stray birds have reached Iceland, the Faroes, Malta and the Balearic Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In 1862 people took birds of the race of Britain and Ireland to New Zealand. Before long they had spread across its main islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Ireland and in the UK it is a red-list species, one in severe decline.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In recent decades its numbers have fallen in western Europe. Changes in farming are thought to be behind it.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p2/s5",
+       "wp:lead/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The IUCN estimates that Europe holds 54 to 93 million yellowhammers.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In New Zealand, where people brought it in, it breeds much more densely than in the UK.",
+      "on": [
+       "wp:Status_and_conservation/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A pupil and a biographer of Beethoven both suggested that this bird’s call gave him the idea for the four notes that open his 5th symphony. More likely it was the opening of his 4th Piano Concerto.",
+      "on": [
+       "wp:In_culture/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In an old legend, a drop of the devil’s blood was supposed to sit on this bird’s tongue.",
+      "on": [
+       "wp:In_culture/p6/s1",
+       "wp:In_culture/p6/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The intricate pattern on its eggs was said to hide a message, possibly an evil one; such beliefs sometimes got the bird persecuted.",
+      "on": [
+       "wp:In_culture/p6/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its English name, people think, goes back to Ammer, German for a bunting. The oldest record, of 1553, spells it yelambre.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The odd look of its eggs earned it other names: scribble lark, writing lark and scribble jack.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:In_culture/p6/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1837 book heads its account “Yellow Bunting”, and adds “Le Bruant jaune”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s8",
+   "why": "the same status as Wikidata’s (least concern), given as the IUCN’s; the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "names the IUCN only as the body whose count of birds it gives; it states no status and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "says the fall in numbers is too slow for the IUCN’s threshold of a threatened category: no other status, no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s3",
+   "why": "the same status as Wikidata’s (least concern), given as the IUCN’s; the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p2/s3",
+   "why": "tells that the bird died out on one island in 2016: not a Red List status of the species; the map leaves that island plain and the line under the map says why"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Carl Linnaeus described it in 1758, in the 10th edition of his Systema Naturae, under the scientific name it still has.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Wikidata has a wingspan of 26 cm.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside Wikipedia’s span of 23–29.5 cm, which stands on the ruler; the card prints 26 cm too"
+  },
+  {
+   "say": "Wikidata has 13 days on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "it lies inside Wikipedia’s 12–14 days, which stands as the figure"
+  },
+  {
+   "say": "Wikidata has a weight of 2.94 g, marked as a birth weight, and a litter size of 3.9.",
+   "on": [
+    "wd:P2067",
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is not shown; the weight at hatching has nothing in the article to stand beside but the egg’s 2.9 g"
+  },
+  {
+   "say": "The nest measures 11.5–13 cm across, and its cup is 4–4.5 cm deep.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "stood on a ruler in the first draft; taken out for length (a ruler costs its fixed line too)"
+  },
+  {
+   "say": "An 1837 book has the nest most neatly made of dried grasses and moss, lined with finer grasses and hair, generally on the shelving side of a bank or in a tuft of grass.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article says nearly the same of the nest’s place and make; the book’s eggs and clutch are shown"
+  },
+  {
+   "say": "An egg measures 21 mm by 16 mm on average and weighs 2.9 g; 6% of that is shell.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The female alone sits on the eggs; both parents feed the chicks, and a pair raises two or three broods a year.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Breeding normally begins in early May, but in the range’s south often by April. An 1837 book calls the bird rather a late breeder, which seldom starts until the herbage is grown enough to shelter it completely from view.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "nest21"
+   ],
+   "why": "left out for length; it would be a third tile of Behaviour or a fourth of Nesting"
+  },
+  {
+   "say": "Males set up territories along hedges or the edges of woods and often go on singing far into July or August; to display, a male lifts his wings and runs at the female.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1837 book finds the male most attractive in the early months of spring, has him sing from the most slender twig, and has his mate prefer the more secluded bush or the denser parts of the hedge-row.",
+   "on": [
+    "habits21",
+    "voice1"
+   ],
+   "why": "left out for length; the book’s judgement of the song stands in the lead"
+  },
+  {
+   "say": "An 1837 book pictures this well-known bird on the topmost branch of a roadside hedge, and says it would excite great interest in travellers were it less common.",
+   "on": [
+    "nest1"
+   ],
+   "why": "left out for length; the passage names no land and gives no fact the article lacks"
+  },
+  {
+   "say": "An 1837 book says the female’s tints are less brilliant, and that where the male has rich chestnut streaks her markings are brown.",
+   "on": [
+    "size21"
+   ],
+   "why": "the article’s line on the female says nearly the same"
+  },
+  {
+   "say": "Outside breeding time male and female alike look less strongly marked, as their new feathers have dark fringes that hide the yellow; a male gains more yellow with every moult.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It leaves oily seeds (brassica seeds, for one) for starchier ones; nettle, docks, knotgrass, fat hen, chickweed and yarrow are typical food plants; grasses matter too, cereals above all.",
+   "on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "left out for length; the build has no picture for these plants"
+  },
+  {
+   "say": "The invertebrates it takes include snails, spiders, earthworms, caterpillars, beetles, flies, grasshoppers and springtails; from their third day the chicks are given cereal grain as well.",
+   "on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "one of them, caterpillars, stands under a food picture; the rest is left out for length"
+  },
+  {
+   "say": "Sparrowhawks, goshawks, lesser spotted eagles and hobbies hunt it; mice and other rodents, crows, jays and magpies raid its nests. In one German survey of 2012, predators caused more than 60% of the nests that failed.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2",
+    "wp:Predators_and_parasites/p1/s3",
+    "wp:Predators_and_parasites/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Males carrying many parasites tend to have duller colours and had fewer young, so the male’s striking colours may have arisen as a sign that he is fit to breed.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s3",
+    "wp:Predators_and_parasites/p2/s4"
+   ],
+   "why": "a third fun fact; left out for length"
+  },
+  {
+   "say": "A typical life lasts three years, though ringing records from Germany and Great Britain show birds living past 13; in the UK about 54% of adults live through a year.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "a record is by itself no fun fact; left out for length"
+  },
+  {
+   "say": "A northern bird may travel up to 500 km for the winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its nearest relative is the pine bunting. The two sing almost alike, answer each other’s song and interbreed where they meet; the yellowhammer has the upper hand there, and the zone of hybrids is moving east.",
+   "on": [
+    "wp:lead/p1/s7",
+    "wp:Taxonomy/p2/s3",
+    "wp:Voice/p3/s1"
+   ],
+   "why": "a story of two species; left out for length"
+  },
+  {
+   "say": "John Clare and Robert Burns wrote poems on it, Messiaen put its song into four of his works, and Enid Blyton’s books helped spread the words for the song.",
+   "on": [
+    "wp:lead/p3/s1",
+    "wp:In_culture/p3/s1",
+    "wp:In_culture/p5/s1"
+   ],
+   "why": "the Beethoven story is the livelier of these, and it stands as a fun fact"
+  },
+  {
+   "say": "Citrinella means a small yellow bird in Italian; Emberiza goes back to Embritz, Old German for a bunting. A Scottish name, yorlin, stands in the title of a poem by Burns.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:In_culture/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The IUCN’s count for Europe suggests 73 to 186 million birds for Eurasia as a whole. The falls in western Europe are named for Austria, Belgium, Italy, the Netherlands and the British Isles; in eastern Europe numbers seem steady, and for Russia the trend is not known.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s4"
+   ],
+   "why": "left out for length; the line of Conservation says western Europe"
+  },
+  {
+   "say": "Early in the 1900s New Zealand saw it as a serious pest of farming.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "People also took the bird to South Africa, to Australia and to the Falkland Islands.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "stood in the first draft of Range; the map does not fill these lands (see doubts), and a line that names them would need the line under the map to say so of each: left out for length, and told to the builder"
+  },
+  {
+   "say": "An 1837 book thought the bird strictly confined to Europe: its writer had never seen an example in a collection from anywhere else.",
+   "on": [
+    "range1"
+   ],
+   "why": "the legend shows the book’s words for Europe and the line under it says the book names no other land; said a third time it only made the part longer"
+  },
+  {
+   "say": "Some European birds move south of where they breed, in Italy, Spain and other lands by the Mediterranean; the bird sometimes visits New Zealand’s subantarctic islands and has reached Lord Howe Island.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "left out for length; neither changes the map (Spain and Italy lie in the book’s Europe, the far islands are named for visits)"
+  },
+  {
+   "say": "Stray birds have also turned up in Morocco, Egypt, Kuwait, the United Arab Emirates and the Himalayas.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the line on strays names only the four lands that lie inside the map’s fill of Europe; the others are vagrant lands and are not filled either way"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead, the song’s words in a marked block and a ruler.",
+  "The map, the book: Gould (1837) believes the bird native to every part of Europe and thinks it confined to that quarter of the world. By the ruling’s row for a book’s “Throughout Europe” the set’s area Europe is filled whole, as “Lives”, with the book’s hedge (“we believe”) kept in the legend’s words. That fill takes in the Faroe Islands, Iceland, Malta and the Balearic Islands, where the article has the bird only as a vagrant, and the greater part of Iberia and of Greece and other parts that the article calls empty; the line under the map says so. A “not here” was not tried for the vagrant lands.",
+  "The map, the sentences: six places. Russia in Asia as “Breeds” by the clause “part” (the sentence has the bird breed in Russia as far east as Irkutsk; Russia in Europe keeps the book’s fill); Turkey and Kazakhstan as “Lives” by “part” (the sentence names the north-west of the one and the north of the other); Iraq and Iran as “Winters” by “named”; the North Island and the South Island of New Zealand as “Lives” for the sentence’s main islands (the land’s far islands are named apart, for visits); the Isle of Man as “not here” (the bird died out there in 2016).",
+  "Russia in Asia is filled whole, to the Pacific, though the sentence stops at Irkutsk: the guide fills a named land whole. The set also has Russia’s federal districts as areas (Urals, Siberian, Far Eastern); filling the first two alone would fit the sentence more closely, but the sentence names neither, so that choice would be a list of my own.",
+  "Not filled, though sentences name them: South Africa, Australia and the Falkland Islands. Their sentences say that the bird was brought there and no more; of Australia the article otherwise tells only of birds reaching Lord Howe Island. A population brought by people stands cut off from the range, and for New Zealand alone the article says that it spread and thrives. The generator counts “introduced” among the words that ask for this choice. An earlier page (the greenfinch) filled such lands; the builder may rule otherwise. No line of the page names the three lands, so the line under the map does not either.",
+  "Not filled either: the Caucasus (a range of mountains) and southern Central Asia (a part of a region, given without its lands), both named in sentences the page cites but in no line of the page; Ukraine, Spain and Italy lie inside the book’s Europe and get no fill of their own from the sentences that name them; Asia as a whole is not filled for the opening’s word Eurasia, since a fill of Europe and Asia together would paint over the whole of the book’s fill and the body of the article gives the bird far less of Asia.",
+  "The book against the article: the book thought the bird confined to Europe; the article has it breed east to Irkutsk and winter as far as Iran. The page shows the book’s words in the legend and the article’s range in the lines; the line under the legend says that the book names no land but Europe.",
+  "The clutch: Wikipedia has usually three to five eggs, the book four or five, Wikidata a litter size of 3.9 (a fraction: not shown). Wikipedia’s span is the figure and the book’s words stand under it.",
+  "Egg colour: the article has whitish eggs with a net of fine dark lines, the book pale bluish white with spots and lines of chocolate red. Both are shown, each as its source’s.",
+  "The male’s rump: the opening calls it chestnut, the description (of the nominate subspecies) rufous, the book brownish orange. The line uses the opening’s word and the book’s stands under it.",
+  "The song’s words are shown once, as Wikipedia’s, in a marked block: they are a set phrase that cannot be said otherwise. The lead’s title uses four of them.",
+  "S3: one sentence gives a listing by two countries (the bird is on the red list of Ireland and of the UK); it stands beside the status. Five more sentences speak of a status, of the IUCN or of dying out, and are named in status_read. The article’s figure for the size of the breeding range is written with a garbled unit (a length where an area is meant) and is not used.",
+  "The count of birds: the article gives the IUCN’s estimate in millions; the generator has no figure in millions, so Europe’s count is said in a line. The total for Eurasia stood in that line as “in all”, was doubted by a reader in round 601 (it could be read as a world total) and now stands under candidates.",
+  "Food pictures: “seeds” under the grain, “grain” under the wheat and “caterpillars” under the caterpillar were all read before as fitting; no new pair.",
+  "Beethoven: the article gives the story as a suggestion of two men and itself thinks another work the likelier one; the fun fact keeps both.",
+  "Length: 53 statements and 980 words on the face, above the 900 aimed at; the legend of a map with seven places and the two lines under it are some 200 of them. Twenty-nine further facts were weighed and stand under candidates."
+ ]
+}

@@ -1,0 +1,559 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Opisthocomus hoazin",
+ "common": "Hoatzin",
+ "card": {
+  "id": 635,
+  "common": "Hoatzin",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 70,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "The hoatzin is not closely related to other birds; its anatomy for digesting leaves is unique",
+  "power": "When another player plays a bird that does not have a brown power, draw 1 [card] at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 38,
+   "page": "19",
+   "lines": [
+    [
+     38,
+     1
+    ],
+    [
+     38,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "19",
+     "text_layer": "Another very wonderful bird is the Hoatzin (Opzesthocomus hoagzin) of South America.",
+     "text": "Another very wonderful bird is the Hoatzin (Opisthocomus hoazin) of South America.",
+     "differences": [
+      {
+       "text_layer": "(Opzesthocomus hoagzin)",
+       "scan": "(Opisthocomus hoazin)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“the Hoatzin (Opisthocomus hoazin) of South America”: the card’s bird under the names it has today, in the sentence that opens the book’s passage on it",
+   "scan": "https://archive.org/details/cu31924022567279/page/n38/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 38,
+   "page": "19",
+   "lines": [
+    [
+     38,
+     2
+    ],
+    [
+     38,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "19",
+     "text_layer": "It seems to be a survival on the earth of some ancient form, for it possesses features quite different from those of the birds of the present day, and it is also probably the surviving representative of a type once widely distributed over the earth, as Professor Milne-Edwards informs me that the bones of his genus Filholornis, from the phosphate deposits of Chaux in the south of France, can only be compared with those of Opisthocomus, and hence it would seem that Hoatzins of some kind or another formerly lived in Europe.",
+     "text": "It seems to be a survival on the earth of some ancient form, for it possesses features quite different from those of the birds of the present day, and it is also probably the surviving representative of a type once widely distributed over the earth, as Professor Milne-Edwards informs me that the bones of his genus Filholornis, from the phosphate deposits of Chaux in the south of France, can only be compared with those of Opisthocomus, and hence it would seem that Hoatzins of some kind or another formerly lived in Europe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 38,
+   "page": "19",
+   "lines": [
+    [
+     38,
+     12
+    ],
+    [
+     38,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "19",
+     "text_layer": "In appearance the Hoatzin is like a Game-bird, and it was for many years considered to belong to the family of Curassows (Cracide), which inhabit the South American continent.",
+     "text": "In appearance the Hoatzin is like a Game-bird, and it was for many years considered to belong to the family of Curassows (Cracidæ), which inhabit the South American continent.",
+     "differences": [
+      {
+       "text_layer": "(Cracide),",
+       "scan": "(Cracidæ),"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 38,
+   "page": "19",
+   "lines": [
+    [
+     38,
+     33
+    ],
+    [
+     39,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "19",
+     "text_layer": "The single species of the genus Ofzsthocomus is an inhabitant of the rivers of Amazonia and the northern portion of South America from Guiana to Ecuador and",
+     "text": "The single species of the genus Opisthocomus is an inhabitant of the rivers of Amazonia and the northern portion of South America from Guiana to Ecuador and",
+     "differences": [
+      {
+       "text_layer": "genus Ofzsthocomus is",
+       "scan": "genus Opisthocomus is"
+      }
+     ]
+    },
+    {
+     "leaf": 39,
+     "page": "20",
+     "text_layer": "Peru.",
+     "text": "Peru.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n38/mode/1up",
+    "https://archive.org/details/cu31924022567279/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 39,
+   "page": "20",
+   "lines": [
+    [
+     39,
+     1
+    ],
+    [
+     39,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 39,
+     "page": "20",
+     "text_layer": "Here it lives entirely by the side of the water, being apparently nowhere a rare bird in these South American countries, though, owing to the disagreeable smell which emanates from it, it is known in some places as the “Stink Bird” and is nowhere captured as an article of food.",
+     "text": "Here it lives entirely by the side of the water, being apparently nowhere a rare bird in these South American countries, though, owing to the disagreeable smell which emanates from it, it is known in some places as the “Stink Bird” and is nowhere captured as an article of food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n39/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 42,
+   "page": "23",
+   "lines": [
+    [
+     42,
+     1
+    ],
+    [
+     42,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 42,
+     "page": "23",
+     "text_layer": "These little people use the claws on their wings as if they were hands, and when disturbed they crawl out of the nest on “all fours,” as Mr. Quelch tells us, and not only try to escape by clinging on to every little twig which offers itself, pulling themselves out of danger by the use of bill, feet, and wings, but, if upset in the water, they will swim and dive with great rapidity into the thick bushy growth on the sides of the rivers, into which they cannot be pursued.",
+     "text": "These little people use the claws on their wings as if they were hands, and when disturbed they crawl out of the nest on “all fours,” as Mr. Quelch tells us, and not only try to escape by clinging on to every little twig which offers itself, pulling themselves out of danger by the use of bill, feet, and wings, but, if upset in the water, they will swim and dive with great rapidity into the thick bushy growth on the sides of the rivers, into which they cannot be pursued.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 39,
+   "page": "20",
+   "lines": [
+    [
+     39,
+     5
+    ],
+    [
+     39,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 39,
+     "page": "20",
+     "text_layer": "It builds a nest of sticks on the thin branches overhanging the water, and the eggs are not white as in the case of the Curassows, but are of a creamy-buff colour with dark",
+     "text": "It builds a nest of sticks on the thin branches overhanging the water, and the eggs are not white as in the case of the Curassows, but are of a creamy-buff colour with dark",
+     "differences": []
+    },
+    {
+     "leaf": 39,
+     "page": "20",
+     "text_layer": "spots, and closely resemble those of the Rad/zde or Family of Rails.",
+     "text": "spots, and closely resemble those of the Rallidæ or Family of Rails.",
+     "differences": [
+      {
+       "text_layer": "the Rad/zde or",
+       "scan": "the Rallidæ or"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n39/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 39,
+   "page": "20",
+   "lines": [
+    [
+     39,
+     11
+    ],
+    [
+     39,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 39,
+     "page": "20",
+     "text_layer": "The bird has also other Ralline properties, for it is also able to swim well, while the young, if forced to take to the water, both dive and swim as to the manner born.",
+     "text": "The bird has also other Ralline properties, for it is also able to swim well, while the young, if forced to take to the water, both dive and swim as to the manner born.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n39/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 39,
+   "page": "20",
+   "lines": [
+    [
+     39,
+     15
+    ],
+    [
+     39,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 39,
+     "page": "20",
+     "text_layer": "The Hoatzin is often spoken of as a “reptilian” bird, as it exhibits certain characters which are certainly reptilian.",
+     "text": "The Hoatzin is often spoken of as a “reptilian” bird, as it exhibits certain characters which are certainly reptilian.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n39/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 38,
+   "page": "19",
+   "lines": [
+    [
+     38,
+     29
+    ],
+    [
+     38,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "19",
+     "text_layer": "The reason for this peculiar arrangement is now recognized as a provision for the enormous crop with which the Hoatzin is provided.",
+     "text": "The reason for this peculiar arrangement is now recognized as a provision for the enormous crop with which the Hoatzin is provided.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n38/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n38/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "The Hoatzin (Opisthocomus hoazin).",
+     "text": "The Hoatzin (Opisthocomus hoazin).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n40/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n40/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest2",
+     "range2",
+     "range3",
+     "voice1",
+     "food1",
+     "size1",
+     "habits1",
+     "look1",
+     "look2",
+     "cap1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 38,
+   "parts": [
+    "hoagzin) of South America."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 39,
+   "parts": [
+    [
+     "It builds a nest",
+     "of Hoatzin."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest2",
+  "range2",
+  "range3",
+  "voice1",
+  "food1",
+  "size1",
+  "habits1",
+  "look1",
+  "look2",
+  "cap1"
+ ]
+}

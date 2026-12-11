@@ -1,0 +1,26 @@
+{
+ "bird": "Megaceryle alcyon",
+ "files": {
+  "sections/wikipedia/Belted_kingfisher.html": {
+   "url": "https://en.wikipedia.org/wiki/Belted_kingfisher",
+   "fetched": "2026-12-07T12:47:30Z",
+   "bytes": 244836,
+   "sha256": "8722250418ab2ccea723db44c64cac2dc2446e82efb76b2b25d44eba1d1cf84b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q736052.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q736052.json",
+   "fetched": "2026-12-05T02:36:59Z",
+   "bytes": 155583,
+   "sha256": "08eb1a3a3d848059838fa410aa7b5689b3b1b500aba76fad9eb8f7142489a3ba",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q736052.html": {
+   "url": "https://www.wikidata.org/wiki/Q736052",
+   "fetched": "2026-12-07T12:47:56Z",
+   "bytes": 570041,
+   "sha256": "a8c1f840fa373799f000f22cb81f67830e76ae0293a674667665cd635fb3bca6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

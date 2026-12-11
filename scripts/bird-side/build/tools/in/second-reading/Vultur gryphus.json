@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "313. SARCORHAMPHUS GRYPHUS (Linn.). (GREAT CONDOR.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 38·0, 29·0 and 14·0, as in the words. A very faint speck may stand after 'chest' in the third line and another just before the colon after 'wattle'; both are much fainter than the type and look like specks in the paper, not printed points, but this is not certain.",
+   "words": "Description.—General plumage glossy black; greater wing-coverts margined with ashy; neck-ruff white; head, neck, and centre of chest bare; head, with a large caruncle, black; throat wattled; chest with a pendent wattle: whole length 38·0 inches, wing 29·0, tail 14·0."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 38·0, as in the words.",
+   "words": "length 38·0 inches"
+  },
+  "range1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "South America, and adjacent",
+     "picture_has": "South America; and adjacent (comma with a small dot above it, set close to the a)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The mark after 'America' is a comma with a small, lighter dot directly above it, so that it looks like a semicolon set without the usual space before it. It may be a comma with a speck over it; it cannot be read for certain, so it is reported and not passed. Everything else agrees.",
+   "words": "Andes of South America, and adjacent ranges in La Plata.",
+   "then": "kept: enlarged to 600 %, the mark after “America” is a comma, its head on the line and its tail under it; no point stands above it at the height of the small letters; the first reading stands"
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The print divides 'bird-' / 'scavengers' at a line end, so the picture alone cannot show whether the hyphen belongs to the word; the words have 'bird-scavengers'. 'sea-coast' has its hyphen within the line.",
+   "words": "In the territory of Chupat, Durnford met with it at Ninfas Point in November, and tells us that when the colonists are hunting in the neighbourhood of the sea-coast the Condor is the first of the bird-scavengers to make its appearance after game has been killed."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "In 'the Condor' at the start of the second line the h is a damaged sort with a speck between t and h; it reads as 'the'.",
+   "words": "During his subsequent excursion to the Sengel river in the interior, the Condor was commonly observed throughout the journey wherever the rocks were high and steep."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Several pairs were noticed nesting on Nov. 16th, but the nests could not be reached."
+  },
+  "habitat2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "one individual, flying",
+     "picture_has": "one indi- / idual, flying",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The word is divided 'indi-' at the end of the first line; the second line begins at the very left edge of the cut-out with 'idual,' and the v is not in the picture (the cut-out is cut too close on the left, or the letter is wanting). All the other words are there and agree, 'sea-shore' with its hyphen within the line.",
+   "words": "My own experience of the Condor is restricted to seeing one individual, flying above the sea-shore, south of the Rio Negro.",
+   "then": "kept: the cut-out given to the second reading missed the first letter of the line at its left edge (the text layer places the line’s beginning too far right); cut wider and enlarged to 300 %, the line begins “vidual, flying above”; the first reading stands"
+  }
+ }
+}

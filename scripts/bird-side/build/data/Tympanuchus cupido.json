@@ -1,0 +1,496 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tympanuchus cupido",
+ "common": "Greater Prairie-Chicken",
+ "card": {
+  "id": 139,
+  "common": "Greater Prairie-Chicken",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 71,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "One subspecies of this bird went extinct in 1932, and a Texas form is endangered.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 219,
+   "page": "739",
+   "lines": [
+    [
+     219,
+     40
+    ],
+    [
+     219,
+     41
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "739",
+     "text_layer": "T. ainerieu'iius. (Lat. American. Figs. 490, 497.) Common Pinnated Groise. Prairie Hi;n or Chicken.",
+     "text": "T. america'nus. (Lat. American. Figs. 496, 497.) Common Pinnated Grouse. Prairie Hen or Chicken.",
+     "differences": [
+      {
+       "text_layer": "ainerieu'iius",
+       "scan": "america'nus"
+      },
+      {
+       "text_layer": "Figs. 490, 497.",
+       "scan": "Figs. 496, 497."
+      },
+      {
+       "text_layer": "Groise",
+       "scan": "Grouse"
+      },
+      {
+       "text_layer": "Hi;n",
+       "scan": "Hen"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "T. americanus, “Common Pinnated Grouse”, “Prairie Hen or Chicken”: the card's bird, the prairie hen of the interior; the Key counts the Heath Hen of the east apart, as T. cupido",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n218/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 219,
+   "page": "739",
+   "lines": [
+    [
+     219,
+     49
+    ],
+    [
+     219,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "739",
+     "text_layer": "Tliis well-known bird formerly nuiged across miicli of tlie U. S., in »\\mi country, to the Atlantic coast in some latitudes.",
+     "text": "This well-known bird formerly ranged across much of the U. S., in open country, to the Atlantic coast in some latitudes.",
+     "differences": [
+      {
+       "text_layer": "Tliis",
+       "scan": "This"
+      },
+      {
+       "text_layer": "nuiged across miicli of tlie",
+       "scan": "ranged across much of the"
+      },
+      {
+       "text_layer": "in »\\mi country",
+       "scan": "in open country"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n218/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 219,
+   "page": "739",
+   "lines": [
+    [
+     219,
+     50
+    ],
+    [
+     220,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "739",
+     "text_layer": "It is",
+     "text": "It is",
+     "differences": []
+    },
+    {
+     "leaf": 220,
+     "page": "740",
+     "text_layer": "now and long has been a bird of the Mississippi Valley at large, S. to some portions of Texas and Louisiana, and in the other direction extending in the Great Lake region into Ontario.",
+     "text": "now and long has been a bird of the Mississippi Valley at large, S. to some portions of Texas and Louisiana, and in the other direction extending in the Great Lake region into Ontario.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n218/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n218/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 220,
+   "page": "740",
+   "lines": [
+    [
+     220,
+     4
+    ],
+    [
+     220,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "740",
+     "text_layer": "Its usual range includes, wholly or in part, Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas, and the Indian Territory.",
+     "text": "Its usual range includes, wholly or in part, Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas, and the Indian Territory.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 220,
+   "page": "740",
+   "lines": [
+    [
+     220,
+     20
+    ],
+    [
+     220,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "740",
+     "text_layer": "It is a resident bird for the most part, wherever found, but some N. and S. migration with season has been locally observed, in Minnesota, Iowa, and Missouri, thus mostly west of the Mississippi.",
+     "text": "It is a resident bird for the most part, wherever found, but some N. and S. migration with season has been locally observed, in Minnesota, Iowa, and Missouri, thus mostly west of the Mississippi.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 220,
+   "page": "740",
+   "lines": [
+    [
+     220,
+     25
+    ],
+    [
+     220,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "740",
+     "text_layer": "The food of this bird consists largely of cultivated grain, as well as of a great variety of seeds and berries, and also insects.",
+     "text": "The food of this bird consists largely of cultivated grain, as well as of a great variety of seeds and berries, and also insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 220,
+   "page": "740",
+   "lines": [
+    [
+     220,
+     31
+    ],
+    [
+     220,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "740",
+     "text_layer": "The wintering packs break up usually in March; there is then a period of courtship with strange antics and much booming noise before the birds quietly pair oflf; the eggs may be found from the latter part of that month through the summer, but mostly April- June.",
+     "text": "The wintering packs break up usually in March; there is then a period of courtship with strange antics and much booming noise before the birds quietly pair off; the eggs may be found from the latter part of that month through the summer, but mostly April–June.",
+     "differences": [
+      {
+       "text_layer": "pair oflf",
+       "scan": "pair off"
+      },
+      {
+       "text_layer": "April- June.",
+       "scan": "April–June."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 220,
+   "page": "740",
+   "lines": [
+    [
+     220,
+     44
+    ],
+    [
+     220,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "740",
+     "text_layer": "They are indefinitely numerous, averaging over a dozen, and more than 20 have been found in one nest; they average 1.75 X 1-30, with extremes in length of 1.60 to 1.85, thus averaging shorter, rounder, and smaller than those of the Sharp-tail; pale greenish -gray, with sometimes a glaucous bloom, usually unmarked, sometimes very minutely dotted with brown.",
+     "text": "They are indefinitely numerous, averaging over a dozen, and more than 20 have been found in one nest; they average 1.75 × 1.30, with extremes in length of 1.60 to 1.85, thus averaging shorter, rounder, and smaller than those of the Sharp-tail; pale greenish-gray, with sometimes a glaucous bloom, usually unmarked, sometimes very minutely dotted with brown.",
+     "differences": [
+      {
+       "text_layer": "1.75 X 1-30",
+       "scan": "1.75 × 1.30"
+      },
+      {
+       "text_layer": "greenish -gray",
+       "scan": "greenish-gray"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "range2",
+     "range3",
+     "food2",
+     "nest1",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 219,
+   "parts": [
+    [
+     "Adult ^ 9 • Above,",
+     "feet plain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 219,
+   "parts": [
+    [
+     "(M); extent about",
+     "short ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 220,
+   "parts": [
+    [
+     "It is creeping",
+     "of railroad."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 220,
+   "parts": [
+    [
+     "About 1874 it",
+     "into Manitoba."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 220,
+   "parts": [
+    [
+     "Its general recession",
+     "nat. size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 220,
+   "parts": [
+    "Syst. 1852, p. xxix, \"based Fig. 497. — Prairie Hen."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "range2",
+  "range3",
+  "food2",
+  "nest1",
+  "size3"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "bird": "Ichthyaetus audouinii",
+ "files": {
+  "sections/wikipedia/Audouin%27s_gull.html": {
+   "url": "https://en.wikipedia.org/wiki/Audouin%27s_gull",
+   "fetched": "2026-12-07T20:29:15Z",
+   "bytes": 145141,
+   "sha256": "9692c13ca5db609c1b6d9ffa526a7e37ee94d28198cdf33a0aad5692e14e2ccb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q519583.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q519583.json",
+   "fetched": "2026-12-05T02:49:33Z",
+   "bytes": 133160,
+   "sha256": "5df6cd01ca7257d7b9bf6837100da153715e73734d203f813176cc8b78ee137a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q519583.html": {
+   "url": "https://www.wikidata.org/wiki/Q519583",
+   "fetched": "2026-12-07T20:29:25Z",
+   "bytes": 470604,
+   "sha256": "34c5c92df239374b0bdd29dcb9d6db53099387db5590af749040b0fa15d46e27",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25676648.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25676648.json",
+   "fetched": "2026-12-06T13:15:23Z",
+   "bytes": 33614,
+   "sha256": "f48d59ad244a33d413fd0d7d24c05f26623bb6731b5cb4d6ab5c3a44c8b4a4de",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25676648.html": {
+   "url": "https://www.wikidata.org/wiki/Q25676648",
+   "fetched": "2026-12-07T20:29:31Z",
+   "bytes": 175205,
+   "sha256": "05cb80dc9cd988e099ab4e90d69b0dc1d29bcc504f68fcc93d42403cef8d2a46",
+   "licence": "CC0 1.0"
+  }
+ }
+}

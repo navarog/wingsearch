@@ -1,0 +1,35 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The print has 'L'Etourneau' with a plain capital E (no accent) and the curved printer's apostrophe, as in the words.",
+   "words": "SARDINIAN STARLING. Sturnus unicolor, Marm. L’Etourneau unicolore."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THE), a paragraph-opening type style; not counted.",
+   "words": "The Sturnus unicolor does not possess that wide range of habitat which characterizes the preceding species, the Sturnus vulgaris."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It is dispersed over the warmer parts of Spain, Sardinia, and the rocky shores of the Mediterranean generally."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "In these situations it may be observed in small numbers throughout the year, building in the recesses of the rocks, in the absence of which, old towers and ruins offer it an asylum equally suited as a place of repose, and a situation where it may raise its progeny: in fact, its general habits and manners bring it in close connexion with the Sturnus vulgaris; and if it is not seen congregated in almost countless flocks, it must be attributed to the limited number of the species, rather than to any difference in manners."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "We have not, with any degree of satisfaction, been able to trace the extent of the range which this species takes in Northern Africa: it would appear, however, to be somewhat limited, as we have never received or seen it in any collection from that continent, with the exception of Egypt and Abyssinia."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The outward sexual differences are but trifling: the male may be always distinguished by the elongated feathers of the throat, which in fine adults are carried to an extreme, and which are displayed in the most beautiful manner when the throat is distended by their simple whistling strain."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The adult male has the whole of the plumage of the body, wings and tail of a shining black, which is enlivened by reflections of purple and violet; beak blackish brown at the base, the point yellow; feet light brown."
+  }
+ }
+}

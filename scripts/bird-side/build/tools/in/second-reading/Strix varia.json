@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "nebulo'sa",
+     "picture_has": "nebulo′sa",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after 'nebulo' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, figures, points and brackets otherwise agree. The English names are set in capitals and small capitals as type style (BARRED OWL. HOOT OWL. RAIN OWL. AMERICAN WOOD OWL.), read as 'Barred Owl. Hoot Owl. Rain Owl. American Wood Owl.'; the small-capital E of AMERICAN has a weak lower arm and looks a little like F, read as E. The line runs on with 'Toes' after the words given.",
+   "words": "S. nebulo'sa. (Lat. nebulosa, clouded. Figs. 431, 432.) Barred Owl. Hoot Owl. Rain Owl. American Wood Owl.",
+   "then": "kept: the mark after “nebulo” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "look0-1": {
+   "same": true,
+   "words": "Toes fully feathered, nearly or quite to claws, which are blackish; bill yellow; iris black."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimals with full stops on the line and short dashes between the figures, in print and in the words; colon after 'genus'.",
+   "words": "Of medium size in the genus: length 18.00–20.00; extent about 44.00; wing 12.50–13.50, rounded; tail 9.00–10.00, rounded."
+  },
+  "len-1": {
+   "same": true,
+   "words": "length 18.00–20.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "'extent' ends the first line and 'about 44.00' begins the second.",
+   "words": "length 18.00–20.00; extent about 44.00"
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Markings of back and breast in cross-bars, of belly in lengthwise stripes."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'ranging' is divided at the line end (rang- / ing). Close after 'ing' at the start of the fourth line a faint short stroke shows at the height of a hyphen; it is paler than the ink of the type and is read as a speck on the paper, not a point of the text, but it is named here as not certain. alleni and S. occidentalis are in italics (type style); U. S. is printed with a space between the letters, three times, as in the words.",
+   "words": "A notably large and somewhat impressive Owl of eastern North America, common in woodland of the U. S., especially southerly (except the range of its subspecies alleni), west to Colorado; not ranging much north of the U. S., though occurring in some parts of the Dominion of Canada; replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Double curly quotation marks about hooting in print and in the words.",
+   "words": "It is the commonest “hooting” Owl, the strange outbursts of midnight discord which one may hear about the farm-house or camp-fire proceeding oftener from this species than from the Great Horned Owl."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It is strong enough to prey upon poultry, quail, rabbits and squirrels, as well as humbler game, mostly mice, also frogs and other reptiles, insects, sometimes crustaceans and fish; occasionally it turns cannibal, and devours small Owls."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The words end with 'congenial' at the end of the line, with no point after it, as given.",
+   "words": "It is thoroughly nocturnal, and very seldom seen abroad by day, even in the thickest woods, whose umbrage is so congenial"
+  },
+  "habitat2-2": {
+   "same": true,
+   "words": "to this solitary and stubborn recluse."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Apostrophes in Hawk’s and Crow’s are curly in print and in the words; multiplication sign in 2.00 × 1.75.",
+   "words": "Nest usually in a hollow tree, sometimes a deserted Hawk’s or Crow’s nest; eggs 2, 3, or 4, white, subspherical, about 2.00 × 1.75, laid from February to April."
+  }
+ }
+}

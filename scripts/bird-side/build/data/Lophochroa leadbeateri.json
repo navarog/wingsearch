@@ -1,0 +1,440 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lophochroa leadbeateri",
+ "common": "Major Mitchell's Cockatoo",
+ "card": {
+  "id": 309,
+  "common": "Major Mitchell's Cockatoo",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": 81,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These cockatoos can form large nomadic flocks, but often forage in small groups.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, all players gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-5",
+   "leaf": 17,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     17,
+     0
+    ],
+    [
+     17,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 17,
+     "page": "unnumbered page",
+     "text_layer": "CACATUA LEADBEATERI, Wagi. Leadbeater’s Cockatoo.",
+     "text": "CACATUA LEADBEATERI, Wagl. Leadbeater’s Cockatoo.",
+     "differences": [
+      {
+       "text_layer": "Wagi.",
+       "scan": "Wagl."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Cacatua Leadbeateri, “Leadbeater’s Cockatoo”: the card's bird under an older scientific name and an older English name",
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 17,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     17,
+     7
+    ],
+    [
+     17,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 17,
+     "page": "unnumbered page",
+     "text_layer": "Pink Cockatoo, Colonists of Swan River.",
+     "text": "Pink Cockatoo, Colonists of Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 17,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     17,
+     8
+    ],
+    [
+     17,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 17,
+     "page": "unnumbered page",
+     "text_layer": "Tuts beautiful species of Cockatoo enjoys a wide range over the southern portions of the Australian continent; it never approaches very near the sea, but evinces a decided preference for the belts of lofty gums and scrubs clothing the sides of the rivers of the interior of the country; it annually visits the Toodyay district of Western Australia; and, as I ascertained, it annually breeds at Gawler in South Australia.",
+     "text": "This beautiful species of Cockatoo enjoys a wide range over the southern portions of the Australian continent; it never approaches very near the sea, but evinces a decided preference for the belts of lofty gums and scrubs clothing the sides of the rivers of the interior of the country; it annually visits the Toodyay district of Western Australia; and, as I ascertained, it annually breeds at Gawler in South Australia.",
+     "differences": [
+      {
+       "text_layer": "Tuts",
+       "scan": "This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 17,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     17,
+     11
+    ],
+    [
+     17,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 17,
+     "page": "unnumbered page",
+     "text_layer": "On reading the works of Sturt and Mitchell, I find that both those travellers met with it in the course of their explorations, particularly on the banks of the rivers Darling and Murray; in fact, most of the interior districts between New South Wales and Adelaide are inhabited by it: future research alone will determine the extent of its range to the northward; as yet no specimen has been received either from the north or north-west coasts.",
+     "text": "On reading the works of Sturt and Mitchell, I find that both those travellers met with it in the course of their explorations, particularly on the banks of the rivers Darling and Murray; in fact, most of the interior districts between New South Wales and Adelaide are inhabited by it: future research alone will determine the extent of its range to the northward; as yet no specimen has been received either from the north or north-west coasts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 17,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     17,
+     25
+    ],
+    [
+     17,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 17,
+     "page": "unnumbered page",
+     "text_layer": "Its note is more plaintive than that of C. galerita, and does not partake of the harsh grating sound peculiar to that species.",
+     "text": "Its note is more plaintive than that of C. galerita, and does not partake of the harsh grating sound peculiar to that species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 17,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     17,
+     27
+    ],
+    [
+     17,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 17,
+     "page": "unnumbered page",
+     "text_layer": "General plumage white; forehead, front and sides of the neck, centre of the under surface of the wing, middle of the abdomen, and the basal portion of the inner webs of the tail-feathers tinged with rose-colour, becoming of a rich salmon-colour under the wing; feathers of the occipital crest crimson at the base, with a yellow spot in the centre and white at the tip; bill light horn-colour; feet dark brown.",
+     "text": "General plumage white; forehead, front and sides of the neck, centre of the under surface of the wing, middle of the abdomen, and the basal portion of the inner webs of the tail-feathers tinged with rose-colour, becoming of a rich salmon-colour under the wing; feathers of the occipital crest crimson at the base, with a yellow spot in the centre and white at the tip; bill light horn-colour; feet dark brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 17,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     17,
+     17
+    ],
+    [
+     17,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 17,
+     "page": "unnumbered page",
+     "text_layer": "It must be admitted that this species is at once the most beautiful and elegant of the genus yet discovered, and it will consequently ever be most highly prized for the cage and the aviary; two examples, now in the possession of the Earl of Derby, appear to bear confinement equally as well as any of their congeners; in their disposition they are not so sprightly and animated, but at the same time they are much less noisy, a circumstance which tends to enhance rather than decrease our partiality for them.",
+     "text": "It must be admitted that this species is at once the most beautiful and elegant of the genus yet discovered, and it will consequently ever be most highly prized for the cage and the aviary; two examples, now in the possession of the Earl of Derby, appear to bear confinement equally as well as any of their congeners; in their disposition they are not so sprightly and animated, but at the same time they are much less noisy, a circumstance which tends to enhance rather than decrease our partiality for them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 17,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     17,
+     31
+    ],
+    [
+     17,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 17,
+     "page": "unnumbered page",
+     "text_layer": "The sexes are nearly equal in size; but the female has the yellow spots in the centre of the crest more _ conspicuous and better defined than her mate, whose crest, although larger, is not so diversified in colour as that of his mate; on the other hand, the salmon tint of the under surface is much more intense in the male than in the female.",
+     "text": "The sexes are nearly equal in size; but the female has the yellow spots in the centre of the crest more conspicuous and better defined than her mate, whose crest, although larger, is not so diversified in colour as that of his mate; on the other hand, the salmon tint of the under surface is much more intense in the male than in the female.",
+     "differences": [
+      {
+       "text_layer": "more _ conspicuous",
+       "scan": "more conspicuous"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n16/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "habitat3",
+     "habitat4",
+     "voice1",
+     "size1",
+     "habits1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 17,
+   "parts": [
+    [
+     "Mag. 1831, p.",
+     "Part IV.—Mitch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 17,
+   "parts": [
+    "Australian Expeditions, vol. ii. p. 47."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 17,
+   "parts": [
+    [
+     "Few birds tend",
+     "voluptuous region.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 17,
+   "parts": [
+    [
+     "Jak-kul-yak-kul, Aborigines of",
+     "Western Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "habitat3",
+  "habitat4",
+  "voice1",
+  "size1",
+  "habits1",
+  "size2"
+ ]
+}

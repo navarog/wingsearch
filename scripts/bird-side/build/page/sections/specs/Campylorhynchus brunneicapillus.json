@@ -1,0 +1,900 @@
+{
+ "bird": "Campylorhynchus brunneicapillus",
+ "slug": "cactus-wren",
+ "name": "Cactus Wren",
+ "sources": {
+  "wikipedia": "Cactus_wren",
+  "wikidata": "Q969006"
+ },
+ "why": [
+  "The article says where the bird’s name comes from: the desert cacti it nests, roosts and shelters in. So the lead is the cactus, with a ruler of how high above the ground the nests sit (the average and the highest on record); the page has no picture, because the packet names no figure of the book.",
+  "The article is long and carries most of the page; the 1903 book’s entry is six short passages, used where it speaks plainly (its name for the bird, cactus and chaparral, the purse-shaped nest, the clutch, the colour of the eggs, the white stripe, the Latin of the name) and for the map, which is filled from its list of states and from its words on Mexico."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "At home in the cactus",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This wren gets its name from the desert cacti it is so often found among, saguaro and cholla for example. In them it builds its nests, roosts, and seeks safety from predators.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nest above the ground, on average",
+        "stat": {
+         "id": "h-avg",
+         "fig": "1",
+         "unit": "m",
+         "as": "average about 1 m",
+         "on": [
+          "wp:Breeding_and_nesting/p2/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Highest nests on record",
+        "other": true,
+        "stat": {
+         "id": "h-max",
+         "fig": "9.1",
+         "unit": "m",
+         "as": "as high as 9.1 m",
+         "on": [
+          "wp:Breeding_and_nesting/p2/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Of all the wrens of the United States it is the biggest; Arizona has made it its state bird.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls it the Brown-headed Cactus Wren, and says it is common in cactus and chaparral.",
+      "on": [
+       "H:s",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "18–19",
+        "unit": "cm",
+        "as": "between 18 and 19 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book, with no unit named:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1",
+         "from": "Length near 8.00",
+         "to": "Length near 8.00"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "33.4–46.9",
+        "unit": "g",
+        "as": "between 33.4 and 46.9 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "The bird’s weight"
+       },
+       {
+        "label": "Its weight, on average",
+        "stat": {
+         "id": "w-avg",
+         "fig": "38.9",
+         "unit": "g",
+         "as": "an average of 38.9 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is brown, speckled with white. Its white eyebrow is distinctive: it starts at the bill and reaches back to the nape.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book describes a long white stripe “from nostril to nape”.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of dry lands and half-deserts; the Sonoran Desert and the Chihuahuan Desert are part of its range. For nesting it generally needs spiny cacti.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It sets up a territory for good and defends it hard. A territory typically covers 1.3 to 1.9 hectares.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s9",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and cherries for “fruits”; the three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Above all it eats insects. It also takes nectar, fruits and seeds, and even small reptiles.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "It feeds mostly on the ground and is a curious searcher: it flips leaves and other things over to find food. It will look in larger plants too.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It starts feeding late in the morning. When the day heats up it moves into the shade to feed: partly to save water and keep cool, and also because insects are slower in the cool and easier to catch.",
+      "on": [
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6",
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "Cactus fruits are an important way for it to get water. It also drinks nectar from saguaro flowers and eats the insects caught inside, and so it pollinates them.",
+      "on": [
+       "wp:Feeding/p1/s9",
+       "wp:Feeding/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "usually lay three or four eggs",
+        "on": [
+         "wp:Breeding_and_nesting/p4/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs about 6",
+         "to": "eggs about 6"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "16",
+        "unit": "days",
+        "as": "about 16 days",
+        "on": [
+         "wp:Breeding_and_nesting/p4/s7"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "One egg weighs, on average",
+       "stat": {
+        "id": "egg-w",
+        "fig": "3.57",
+        "unit": "g",
+        "as": "average 3.57 g",
+        "on": [
+         "wp:Breeding_and_nesting/p4/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "When that is possible, a nest has the shape of a rugby ball or an American football, and the size of one. It is like a pouch, and a tube about 15 cm long leads inside.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s4",
+       "wp:Breeding_and_nesting/p2/s10"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has it “building a large purse-shaped nest in bushes”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It builds in cactus, commonly prickly pear, saguaro or cholla, or else in yucca or a thorny desert tree. Where jumping cholla grows, that is by far its favourite.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s1",
+       "wp:Breeding_and_nesting/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are smooth, pale pink to white, and speckled all over with brown. Clutches of up to seven are on record.",
+      "on": [
+       "wp:Breeding_and_nesting/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book calls them “white, but so uniformly and minutely dotted with reddish-brown as to produce a nearly flat salmon-color”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s1",
+      "from": "a harsh and raspy series",
+      "to": "notes"
+     },
+     "lead_in": "Its main call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call gets louder and higher as it goes on. Some ornithologists liken the song to a car whose engine refuses to start.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:lead/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Its calls can reach as far as 300 metres.",
+      "on": [
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is not a strong flier, and much of its time is spent on the ground. Any flight is a little erratic: fast flapping, then gliding, by turns.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A pair stays together for good. The two have a greeting of their own: each spreads its wings and tail and gives a harsh call.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1",
+       "wp:Breeding_and_nesting/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-TX",
+       "US-NM",
+       "US-AZ"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "Texas",
+       "to": "Arizona"
+      }
+     },
+     {
+      "area": [
+       "US-UT",
+       "US-NV"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "southern Utah",
+       "to": "Nevada"
+      }
+     },
+     {
+      "area": "US-CA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "portions of California",
+       "to": "portions of California"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "nest1",
+       "from": "S. into Mexico",
+       "to": "S. into Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "Southwestern U. S.",
+       "to": "Southwestern U. S."
+      },
+      "why": "a part of a land told by a direction, for which the map’s set has no area; the book goes on to name the states of that part one by one, and those are filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each state is filled whole, though the book says “southern Utah and Nevada” and “portions of California”. Mexico is filled whole for “S. into Mexico”. “Southwestern U. S.” is not drawn by itself: the book goes on to list the states, and those are filled.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903. Of the United States it fills only the six states the book lists, each whole, and it fills Mexico whole, where the lines below give the bird less: the north and centre of Mexico, with seven parts of it named; the southern tip of Nevada; the far south-west of Utah; mainly the southern coast of California. Peru, named under “Its names”, is not filled: the bird does not live there.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "rng1",
+     "rng2",
+     "rng3",
+     "nam3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in two countries only: in the deserts of northern and central Mexico and of the south-western United States. It does not migrate.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the United States it is found in Texas, New Mexico, Arizona, Utah, Nevada and California. Nevada is as far north as it goes, at that state’s southern tip; Utah has it only in its far south-west, California mainly along its southern coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s4",
+       "wp:Distribution_and_habitat/p2/s5",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Within Mexico it lives in Hidalgo, Nuevo León, Coahuila, Chihuahua, Sonora and Sinaloa, and all over Baja California except its mountains and its interior.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s10",
+       "wp:Distribution_and_habitat/p2/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fall in its numbers, 1966 to 2015",
+       "stat": {
+        "id": "decline",
+        "fig": "55",
+        "unit": "%",
+        "as": "55%",
+        "on": [
+         "wp:Status/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is plentiful over most of its range. Estimates put it at about seven million birds, a little over half of them in Mexico and the rest in the United States.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "All over its range, the breaking up of its habitat into pieces is a major problem. Fire hits it hard too: after one, the birds hold on only in patches that did not burn.",
+      "on": [
+       "wp:Status/p3/s1",
+       "wp:Status/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Even so, it has shown that it can adapt, above all to what people change. It can get by in damaged country as long as it still finds somewhere fit to nest, such as spiny cactus.",
+      "on": [
+       "wp:Status/p3/s9",
+       "wp:Status/p3/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some of these wrens have learned to pick insects out of the radiator grilles of vehicles.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It can live with no water to drink at all: nearly all of its water comes from what it eats.",
+      "on": [
+       "wp:Feeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Birds have been seen drinking the sap of a cactus where Gila woodpeckers had wounded it.",
+      "on": [
+       "wp:Feeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The curve-billed thrasher likes to nest in the same cactus, the jumping cholla, and the two birds often clash. Each works hard to wreck the other’s nests, though typically it is only roosting nests that get destroyed.",
+      "on": [
+       "wp:Survival/p4/s1",
+       "wp:Survival/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Yet nests of the two were once noted only 20 centimetres apart, which is highly unusual, and all season long neither wrecked the other’s nest.",
+      "on": [
+       "wp:Survival/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name tells of its look. Campylorhynchus, from Greek, means roughly “curved beak”; brunneicapillus means “brown hair”, for the brown of its head and back.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1",
+       "wp:Taxonomy_and_systematics/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book spells out the Latin: brunneus, brown, and capillus, hair.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Frédéric de Lafresnaye, a French ornithologist who never set foot in America, described the bird first, in 1835. He thought Peru might be where his specimen came from, though that lies far beyond the wren’s range; it had probably been picked up in Sonora, at the harbour of Guaymas.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s2",
+       "wp:Taxonomy_and_systematics/p2/s4",
+       "wp:Taxonomy_and_systematics/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Arizona made it the state bird on 16 March 1931. The law names the race couesi, and calls the bird “Coues’ Cactus Wren” as well as plain “Cactus Wren”.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1",
+       "wp:Relationship_to_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The race is named for Elliot Coues, who from 1864 worked as a surgeon in Arizona, at Fort Whipple. The 1903 book quoted on this page is by Elliott Coues.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s3",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s7",
+   "why": "the same status as Wikidata’s, and no year"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status and no year; beside it only the trend of the numbers, which is no status"
+  },
+  {
+   "on": "wp:Status/p2/s4",
+   "why": "a request of 1990 to put one Californian subspecies on the federal list of the United States, which was not granted: not the Red List, and not the species"
+  },
+  {
+   "on": "wp:Status/p2/s5",
+   "why": "a listing by California of one subspecies: not the Red List, and not the species"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book gives the wing as 3.50, the bill as 0.80 and the tarsus as 1.00, with the tail rather longer than the wing.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit; the length alone stands under “How long”, as the book’s words"
+  },
+  {
+   "say": "A 1903 book: the bill dark lead-colour, paler below; the iris orange.",
+   "on": [
+    "look3"
+   ],
+   "why": "left out for length; the article’s colour for a grown bird’s eye is another, which is told in the doubts"
+  },
+  {
+   "say": "A 1903 book: nearly pure white below in front, shading to cinnamon-brown behind, with large round black spots crowded on throat and breast.",
+   "on": [
+    "look2"
+   ],
+   "why": "left out for length; Size and look has its tiles"
+  },
+  {
+   "say": "A 1903 book: the whole crown and nape a rich dark wood-brown.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "left out for length; the name “brown hair” is told from the heading’s Latin"
+  },
+  {
+   "say": "A 1903 book gives the egg as 1.00 × 0.68; the article has it at roughly 23 mm by 17 mm.",
+   "on": [
+    "nest1",
+    "wp:Breeding_and_nesting/p4/s5"
+   ],
+   "why": "the book’s passage names no unit; the egg’s weight stands in Nesting as a figure instead"
+  },
+  {
+   "say": "Tail and flight feathers carry bars; a white band under the tail shows when it flies.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Male and female look alike; a young bird is paler, with eyes from red-brown to muddy grey.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Other birds are warned off a territory with fluffed tail and feathers and with scolding; one that persists may be chased.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "By one study a growing chick needs, on average, the energy of some 15 grasshoppers of middling size a day.",
+   "on": [
+    "wp:Feeding/p1/s12"
+   ],
+   "why": "a fourth fun fact; Food has its four tiles"
+  },
+  {
+   "say": "Usually a nest is less than 3.0 m above the ground.",
+   "on": [
+    "wp:Breeding_and_nesting/p2/s3"
+   ],
+   "why": "the ruler keeps the average and the highest; a third row made the page longer"
+  },
+  {
+   "say": "Outside, a nest is grass, twigs, weeds and feathers; inside, down and feathers. In towns paper, string and lint go into it too.",
+   "on": [
+    "wp:Breeding_and_nesting/p2/s6",
+    "wp:Breeding_and_nesting/p2/s7"
+   ],
+   "why": "left out for length; Nesting has its four tiles"
+  },
+  {
+   "say": "The male starts a second nest while the female lays in the first; a pair may try as many as six broods in one year, though one or two is more typical.",
+   "on": [
+    "wp:Breeding_and_nesting/p3/s4",
+    "wp:Breeding_and_nesting/p3/s7",
+    "wp:Breeding_and_nesting/p3/s8"
+   ],
+   "why": "left out for length; Nesting has its four tiles"
+  },
+  {
+   "say": "Grown birds roost in nests of their own, which are usually not used for breeding.",
+   "on": [
+    "wp:Breeding_and_nesting/p3/s3"
+   ],
+   "why": "left out for length; the fun fact on the thrasher speaks of roosting nests"
+  },
+  {
+   "say": "The female alone sits on the eggs; mother and father both bring food, and the chicks depend on them for their first three weeks.",
+   "on": [
+    "wp:Breeding_and_nesting/p4/s7",
+    "wp:Breeding_and_nesting/p5/s3",
+    "wp:Breeding_and_nesting/p5/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Five years or more is possible in the wild; the average is two years for a male and 1.3 for a female.",
+   "on": [
+    "wp:Survival/p2/s1"
+   ],
+   "why": "a ruler of years was weighed for Conservation, which has its four tiles"
+  },
+  {
+   "say": "A predator is usually mobbed and scolded; snakes, hawks, cats and roadrunners are among its hunters.",
+   "on": [
+    "wp:Survival/p1/s3",
+    "wp:Survival/p1/s4"
+   ],
+   "why": "Behaviour has its four tiles"
+  },
+  {
+   "say": "In Arizona it lives as high as 1,400 m above the sea; in New Mexico and on Mexico’s central plateau, as high as 2,000 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s11"
+   ],
+   "why": "a ruler of heights was weighed for Range; the part has its map and three lines"
+  },
+  {
+   "say": "It is apparently poor at spreading: most young, once driven out, generally settle right beside their parents’ territory.",
+   "on": [
+    "wp:Status/p3/s5",
+    "wp:Status/p3/s6"
+   ],
+   "why": "Conservation has its four tiles"
+  },
+  {
+   "say": "From 1894 to 1947 the American Ornithologists’ Union kept the bird in a genus called Helodytes; the 1903 book’s heading shortens its genus to “H.”.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s12",
+    "H:s"
+   ],
+   "why": "the heading gives only the letter, so the page would have to guess that the two are one name; and it is hard reading for a child"
+  },
+  {
+   "say": "One Californian subspecies stands on California’s own list of species of special concern.",
+   "on": [
+    "wp:Status/p2/s5"
+   ],
+   "why": "a state’s listing of a subspecies; named in status_read, and left out for length"
+  },
+  {
+   "say": "The fall was uneven: steepest in Texas, then in Arizona and California. In some places, such as the Chihuahuan desert, New Mexico and Nevada, numbers have gone up.",
+   "on": [
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ],
+   "why": "left out for length; the figure and the line beside it tell of the fall and of the birds that remain"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Cactus wren”, the revision of 16 October 2026: no sentence gives one, nor does its box, a list, a table or a caption. Wikidata, item Q969006, revision 2569475700: no wingspan. Coues, 1903, vol. 1, p. 291: a measure of the wing only (“wing 3.50”), no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture file was opened.",
+  "The book’s older name: Coues’s Key of 1903 heads the entry with the genus shortened to “H.” and the English name “Brown-headed Cactus Wren”. The lead says the English name once, where the page first uses the book. The genus is not spelled out on the page: the heading gives only its first letter.",
+  "The book’s measures name no unit in the passages held (length near 8.00, wing 3.50, bill 0.80; the egg 1.00 × 0.68). They are no figures of the build, so none stands on a ruler; the length stands under “How long” in the book’s own words, with a label that says no unit is named. Read as inches, 8.00 is a little over 20 cm, against the article’s 18 to 19 cm.",
+  "The clutch: the article has usually three or four eggs and a record of seven; the 1903 book has “eggs about 6”. Both are shown, the article’s as the figure and the book’s under it.",
+  "The eye: the 1903 book says “iris orange”; the article’s colour for a grown bird’s eye is reddish (from red-brown to red). Neither is on the face (left out for length); kept here and under candidates.",
+  "The song and the car: the article has the comparison twice, once as the view of some ornithologists and once as a quotation from a named university’s ornithologists. The page rests on the first and quotes nobody.",
+  "The map, the book’s fills: the six states the book lists (Texas, New Mexico, Arizona; Utah and Nevada; California) and Mexico, each as “Lives”. A state is filled whole where the book says “southern” or “portions of”. Mexico is filled whole for “S. into Mexico”: the words say that the range goes on into that land, as the same book’s same words fill it on the Acorn Woodpecker’s map. A second reader may take them for a direction.",
+  "The map, “Southwestern U. S.”: a region of North America named as a whole, which by the row for “Western U. S.” of the rulings of 7 Dec 2026 would fill the United States. The book goes on to name the states of that region one by one, and the narrower fill holds: the states are filled, the United States is not filled whole, and the words stand under “Named in the book, not drawn”. Said in the hand-back as a place where a ruling met the rule of names.",
+  "The map and the article: the article names the same six states of the United States, so no place rests on a sentence. For Mexico it names seven states and, in its opening, the north and the centre; the book’s fill of the whole land stands, and the line under the map says that the lines give the bird less. No sentence’s fill is made inside Mexico: the generator lets a sentence add a fill, not name a filled land again.",
+  "The map, Baja California: the article says the bird is found throughout it, and elsewhere that it is missing from the mountains and the interior. The line of the Range says both. Both states of the peninsula lie inside the book’s fill of Mexico.",
+  "Peru is named under “Its names” as the land the first describer wrongly guessed; the line under the map says it is not filled.",
+  "S3: four sentences of the article speak of a status or a listing. Two give the same Red List status as Wikidata’s, without a year; two speak of one Californian subspecies (a federal listing asked for in 1990 and not granted; California’s own list). None states another Red List status of the species or a newer year, so the status tile has no second line, and all four are named in status_read.",
+  "The numbers: the article has a fall of 55% over the years 1966 to 2015, and also calls the bird abundant over most of its range, with some seven million birds. Both stand in Conservation, each as the article has it.",
+  "The territory’s size is said in a line and not as a figure: the article writes the two ends with acres in brackets between them, so the figure’s own words would not hold exactly its numbers.",
+  "The last small line under “Its names” sets two facts side by side and does not say they are one man: the article names Elliot Coues (one t) as the man the Arizona race is named for, and the 1903 book’s author is Elliott Coues, as its citation has him.",
+  "Food pictures: “insects” under the beetle (a stand-in), “seeds” under the grain and “fruits” under the cherries (a stand-in) are pairs a reader of pictures has held before. Nectar and small reptiles are said in the line.",
+  "The egg’s weight stood at first on the ruler of “Size and look”, beside the bird’s; a second reader doubted the part’s title over an egg’s figure, so it stands in Nesting as a figure of its own."
+ ]
+}

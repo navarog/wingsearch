@@ -1,0 +1,1301 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in the south of the United States call this cuckoo the rain crow, or the storm crow.",
+   "key_sha256": "6f8b21bcbc5bee1b4fac96e188d005bf791a51da46265febc37c3414d866848b",
+   "note": "The grounds say \"Common folk names […]\", which the line carries.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The names probably come from when it calls: on hot, humid days, often shortly before rain showers or thunderstorms.",
+   "key_sha256": "cb1f8ba8c87a3b96dd7fc1ca295da458cda99367d98bd7716c35cba2a3f26392",
+   "note": "\"Likely\" is kept as \"probably\", and \"often\" is kept. But \"presaging rain showers […]\" gives no span of time, so \"shortly before\" adds a time the grounds do not name.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds can pick up a drop in air pressure, and the very low sounds of weather on its way, long before people do.",
+   "key_sha256": "e75de8e37fbfb8fc2887a80ad5230309cbc67a19a755132c658dfe94a8c95ba7",
+   "note": "The grounds say \"birds can detect […]\", which the line carries in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the Dutch farmers of Pennsylvania know it better as the Rain Crow, and the French settlers of Louisiana call it Coucou.",
+   "key_sha256": "b705bd8334778241ea9e608452e4533f52e39408e133a09dbc729216e252f9db",
+   "note": "The source is Audubon's book, vol. 4, 1840–44, which says \"The Dutch farmers of Pennsylvania know it better by the name of Rain Crow, and in Louisiana the French settlers call it Coucou\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The same book writes its notes as the word “cow, cow”, repeated eight or ten times, faster and faster.",
+   "key_sha256": "a475fe55fabf76512d42d8d9c36494d1c9f608eb94592a249d327f08a282b3ee",
+   "note": "The book says \"These notes may be represented by the word cow, cow\". The line drops the hedge \"may\" and states it as how the book writes the notes.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "size2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book measures its spread wings at 16 inches.",
+   "key_sha256": "c2fc67f2ad4ec92a97459315878cbea601ca7d40d7dae29d7d8909628b24a045",
+   "note": "The book gives \"extent of wings 16\" in a sentence that measures in inches (\"Length 12½ inches\"). It is the same 1840–44 volume.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is brown on the head and the upper side, and white below. Its long tail is brown on top and black and white underneath.",
+   "key_sha256": "0cf574688b4fe13c39f6e5bda395fa533adf239643201471163e00ac59112316",
+   "note": "The grounds say \"long tail, brown […]\", which the line carries.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The curved bill is black, with yellow above all on its lower half. A yellow ring runs round the eye.",
+   "key_sha256": "7e1f36f3fa28419b34bdf2661278467307df67e6a5feb7a9e33ca9b80dc443f5",
+   "note": "The grounds say \"a black curved […]\" and \"There is a […]\", which the line carries.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight its wings show cinnamon. Males and females have the same plumage and cannot be told apart by it.",
+   "key_sha256": "d72476a81365ebb9eacfac610dd4ef49ae5e205b62651a61add46954cefb1f18",
+   "note": "The grounds say \"shows cinnamon on […]\" and \"males and females […]\", which the line carries.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food, tent caterpillars and cicadas above all. Some lizards, berries and the eggs of other birds are eaten too.",
+   "key_sha256": "e81eadf6e8732baf5cb53881be36aeb85dacf2f6135cfea7ea368a2851d7d40a",
+   "note": "The grounds say \"mainly eat insects […]\". The line keeps \"mainly\" and \"some\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food among trees and thick shrubs, and may also catch insects in the air.",
+   "key_sha256": "3e0fbe175bda6b40bb2da8b8f4c06a03599882b54cffa6bad917e4be26de79fe",
+   "note": "The line matches \"forage in dense […]\" and keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 adds butterflies, and says that among berries of many kinds it is fondest of the mulberry.",
+   "key_sha256": "228a569965b3bcea0dcf4dda5824441f8d1c7711cc2918f1bae1ed50003298aa",
+   "note": "The book (1840–44) says \"insects, such as caterpillars and butterflies, as well as on berries of many kinds, evincing a special predilection for the mulberry\". The kind of source and the years are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "914ad5aea0f6214a462856a7a674bd6ed8b85e1d16e2d1fafad21de1b38af98b",
+   "note": "\"The 3–4 eggs\" gives the same number and span.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on, at most: 14 days",
+   "key_sha256": "83d16821052b62e7bbf8d5e65f3d1e65854e0dbacf40944224d6b64875b8c6f5",
+   "note": "\"incubated for 14 […]\" means 14 days at most.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "climb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick’s age when it climbs about nimbly: 7–9 days",
+   "key_sha256": "c557a09157fb9e8fc08dd9e4a57207c7d3f945f5a117ddd884ded8663192bdf8",
+   "note": "\"able to climb […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From laid egg to fledged chick, possibly only: 17 days",
+   "key_sha256": "d3d2127a03caa96dbe6dc9b43623ae9e86cddd5d1d82abb8a023f462e196597f",
+   "note": "\"may be as […]; \"possibly only\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a frail platform of short twigs, set on a level branch of a shrub or tree. It is usually up to 1–4 metres above the ground.",
+   "key_sha256": "8ac877105371d525236935cbd9e0ff838dbc0ea20e31dbaf3312acc4cb1d5dbd",
+   "note": "The grounds give \"flimsy platform of […]\" and a nest \"in a […])\". The hedge \"usually up to\" and the metric figures are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 describes the eggs as bright green, in the shape of a rather long oval.",
+   "key_sha256": "e3b5cb71c231112dc88095eb7a8fa6f5fe1d4a5bfe57cf9a01ada8647e13145e",
+   "note": "The book says \"of a rather elongated oval form, and bright green colour\". The line leaves out the egg count, which is allowed, and the book's years are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says a pair rears only one brood in a season, unless its eggs are taken away or destroyed.",
+   "key_sha256": "2566834f0bafbf3d10fea76862ccf3dc68bbfc84b3a66ff288b8c30591c30b86",
+   "note": "\"They rear only one brood in a season, unless the eggs are removed or destroyed\" is said in the same book.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Midway through the breeding season these cuckoos make big moves. They are among the only birds that do.",
+   "key_sha256": "c5aa749e1fd3357ae42425014276441224f6a693629c7ad6d57e0c528b257b64",
+   "note": "The line matches \"some of the […]\"; \"among the only\" keeps \"some of the only\".",
+   "rests_on": [
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "movers",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share that move from one site to another within a breeding season: about 75%",
+   "key_sha256": "7c09c353d8fdd78b108501bf6f0e2f6d09e4a1fb2f09053ac8bd885aae1ac403",
+   "note": "\"Around 75% of […]\": the line keeps the hedge as \"about 75%\" and names the share correctly.",
+   "rests_on": [
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "movedist",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average distance of such a move: 965 km",
+   "key_sha256": "801bc10f6350ce45c4a119061f507139307e98f13a9060be8ab5ca9d42dc06fd",
+   "note": "\"an average of […]\": the figure, the unit and the word \"average\" all match.",
+   "rests_on": [
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They probably move to make the most of what each site has to offer as that changes, and to raise two broods of eggs, one after the other.",
+   "key_sha256": "77053983ad8f7c41e3ded241d26e37615cc05c3f6bd8dfc115c8069893740c0d",
+   "note": "\"likely in order […]\": the hedge \"likely\" is kept as \"probably\".",
+   "rests_on": [
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 describes its flight as rapid, silent and level, from one tree to another or across a field or a river.",
+   "key_sha256": "d6ca8c083c4cf96d6441d7758ca473ec92bf775d3affc2dba7e22bc8a1620966",
+   "note": "Audubon, Birds of America vol. 4, 1840–44: \"rapid, silent, and horizontal, as it moves from one tree to another, or across a field or river\". The kind of source and the years are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "For the book’s “Southern States” the United States is filled whole, without Alaska and Hawaii; “Breeds” is drawn because the book says where it breeds. Florida is a winter land for the book’s “the Floridas”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "72b48601bf640594142c894e274ae2b4607c6192a00d58679d5ee66e4808ef90",
+   "note": "The book says only that it \"prefers the Southern States for its residence\", not that it breeds there. Its breeding words (\"from Texas to Nova Scotia...\") are listed as not drawn. Filling the whole main United States as Breeds for \"Southern States\" also covers northern states those words do not cover. Florida as a winter land for \"the Floridas\" is fine.",
+   "rests_on": [
+    "range2",
+    "habitat8",
+    "range7",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in deciduous woods, from the south of Canada to the Caribbean and Mexico.",
+   "key_sha256": "412b1095ebef4cac20f63f816d1d79f9430bd34ea6e2ad7fd28a49080d1ed876",
+   "note": "\"Their breeding habitat […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a long-distance migrant: its yearly journey takes it to Central America and south as far as the north of Argentina. It spends the winter in South America.",
+   "key_sha256": "96f11f357867fe54a50ba20a9f6e086016d2629f859cf148df3926c2e1aa8e22",
+   "note": "\"long-distance neotropical migrants ... wintering in South America\" and \"They migrate to […].\" \"Yearly\" only restates the migration.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that breed in the east of North America travel by way of the Caribbean. Western birds follow Mexico’s and Central America’s western slope.",
+   "key_sha256": "2fafe02c79bee0e453fb71a8826a51ce666280554bee6d17b53e9eb7670b9d33",
+   "note": "\"Birds that breed […].\"",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west of Europe it counts as a rare vagrant.",
+   "key_sha256": "f90844222034d657ac22cbbc630c31ee072676ac34e3b8384deb009898470f16",
+   "note": "\"This bird is […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "in 2014 the Fish and Wildlife Service of the United States listed the western cuckoos as threatened, under that country’s Endangered Species Act; in September 2020 it judged the listing warranted.",
+   "key_sha256": "31708d06d9e8e3d86be15165fc3bd4a5b937cc62db41982a543fab62ff776785",
+   "note": "\"listed the western […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s6",
+    "wp:Conservation_status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west of North America its numbers are falling steeply: only a tiny part is left there of what lived a century ago. In the east they have fallen too, though less sharply.",
+   "key_sha256": "689b02bb2f2d5aa8340988ac9e1fbf2fabb5e4bbef2de05d9488ac0968a39d02",
+   "note": "Matches \"in steep decline\", \"declined to a […]\" and \"Eastern populations have […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It vanished from Oregon, Washington and British Columbia in the twentieth century’s first half.",
+   "key_sha256": "dfa4f015d3a877082589f7954f9a5353ba1287ea66cb96977a7b2e04c078f570",
+   "note": "Matches \"disappeared from British […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People still argue over whether the western birds are a race of their own, apart from the birds of the east. The question matters for the conservation of the bird in the west.",
+   "key_sha256": "d30d7a72605f390d095e568fdb0da12ce3ab12be75fa70728d62c1536ae675e4",
+   "note": "\"ongoing debate regarding […]\" and \"significant to the […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a Yellow-billed Cuckoo lays an egg in another bird’s nest, most often that of its close relative, the Black-billed Cuckoo. Unlike Eurasia’s Common Cuckoo, it does not depend on other birds to raise its young.",
+   "key_sha256": "c184043c77b2281b6e65af4a25fa4f18d187a2984d9daf8bc1b1837e9918a6d1",
+   "note": "\"occasionally lay eggs […])\" and \"not obligate brood parasites ... as is the […]\" are fairly put in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One idea is that every cuckoo breeding in the north-west of Mexico is a bird that already bred earlier that year in the east of the United States.",
+   "key_sha256": "0695193701aa79854811d7b48bf3c31ab3762a2b4f2798878b1a5c7ac20835aa",
+   "note": "\"has been hypothesized […]\"; the line keeps the hedge as \"One idea\".",
+   "rests_on": [
+    "wp:Migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around the age of 7 to 9 days the feathers of a chick burst from their sheaths. The young bird can then fly.",
+   "key_sha256": "68faf58729856be43f360f07406c0bfdedab9269a2981fb362eaf0b90ecc6ce1",
+   "note": "The 7–9 days are given for climbing, and the feathers burst \"at about this […] line's \"Around\" keeps that hedge, and \"the young […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coccyzus, the first half of its scientific name, is made from an Ancient Greek word, kokkuzo: to call as a common cuckoo does. The second half, americanus, means “of America”.",
+   "key_sha256": "aa5ab45a26e5dbfe5434b9e260a110970ab80c4b8c0aca05190e1da3ba9e2c65",
+   "note": "\"The genus name […]'.\"",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. He named it Cuculus americanus: for him every cuckoo belonged in the one genus Cuculus.",
+   "key_sha256": "4c9d528f749a47628549e07ee2774a3508068fa61380c700a934ae2fcb43c11e",
+   "note": "\"formally described by […]\" and \"placed it with […] ... Cuculus americanus\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it shares the genus Coccyzus with 12 other species. Louis Pierre Vieillot, a French ornithologist, introduced that genus in 1816.",
+   "key_sha256": "37248d096cb64b8293fe7bf5928e53a013ad49cea10197ace8987bbce0219722",
+   "note": "\"now placed with […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says this cuckoo is named Cow-bird in nearly every part of the United States, because its notes sound like the word “cow”.",
+   "key_sha256": "f072abf534471c64a9d790b259a86f74dec6c5f3c6b82907f7a9409d7a50a36c",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44, is a book of those years: \"from the resemblance of its notes to that word, this Cuckoo is named Cow-bird in nearly every part of the Union\", and the word is \"cow\".",
+   "rests_on": [
+    "voice4",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Yellow-billed cuckoo”, the revision of 4 December 2026: its section Description gives a weight in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 4, pp. 293–298: none. Wikidata, item Q852265, as it stood on 14 November 2026: no mass.",
+   "key_sha256": "cbb9ae888fd7b72e3c68dcff200aa9c6c6a998080fe8ae11b5eb53206ce382d9",
+   "note": "The article has the weight only in the list under Description (“Weight: 1.9-2.3 oz (55–65 g)”), after the line “Measurements:”, not in a sentence. None of the book's passages gives a weight, and the Wikidata statements include no mass (P2067)."
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the wingspan that Wikipedia gives. It stands only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Yellow-billed cuckoo”, the revision of 4 December 2026: its section Description gives a wingspan in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 4, p. 298: “extent of wings 16”, which the page tells in a line under Size and look. Wikidata, item Q852265, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "0a2a96fbaf4f51016a14bd7908a4caade9094db245150f928c02813d5a7eb1c8",
+   "note": "The wingspan stands only in the Description list (“Wingspan: 15.0-16.9 in (38–43 cm)”), not in a sentence. The book's p. 298 says “extent of wings 16”, Wikidata has no P2050, and the line under Size and look cannot be checked from these grounds."
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both words are from a book of 1840–44.",
+   "key_sha256": "b18ba64d86408752a3a25287a24a9dad58fe0c75f8530ae388f860d5c5d2268b",
+   "note": "Both “caterpillars” and “berries” rest on Audubon's sentence on p. 295, in a book dated 1840–44.",
+   "rests_on": [
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Massachusetts, along the line of Upper Canada, pretty high on the Mississippi and Arkansas”, and the map does not draw it: Massachusetts lies inside the United States, which is filled, and has no mark of its own; the line of Upper Canada is a border, and the Mississippi and the Arkansas are rivers here: they say how far the writer met the bird.",
+   "key_sha256": "068313833987d973b116579b33718d4eb217d4c1d34d209fec032ef75d2266c7",
+   "note": "“In Massachusetts, along the line of Upper Canada, pretty high on the Mississippi and Arkansas, and in every state between these boundary lines”: the book itself calls these boundary lines, and Massachusetts lies within the filled United States.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Texas to Nova Scotia, and throughout the interior to the eastern bar of the Rocky Mountains”, and the map does not draw it: limits of the breeding range: its two ends (“from … to …”) and a range of mountains; “the interior” is no area’s name.",
+   "key_sha256": "0ec5c89c78470c0f835d9442c34289ca1f8fedffb85104ad5a22a363abb28c3c",
+   "note": "“Breeds from Texas to Nova Scotia, and throughout the interior to the eastern bar of the Rocky Mountains” gives only the two ends of the range, an unnamed interior and a mountain range.",
+   "rests_on": [
+    "habitat8"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “when very mild winters occur in Louisiana, some individuals remain there”, and the map does not draw it: only some birds, and only in very mild winters; Louisiana lies inside the filled United States.",
+   "key_sha256": "d83158856fb9911ff9064b823c1dbd6ec9037e06b704f2d15c2719c1905b3f84",
+   "note": "“When very mild winters occur in Louisiana, some individuals remain there”: the line keeps both hedges, “some” and “very mild winters”.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States and Florida are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. Each land is filled whole, though the sources say less: for the United States the book’s words are “the Southern States”; the first line below gives only the south of Canada; and the winter range in South America ends in the north of Argentina. Florida is “Winters” for the book alone: Wikipedia’s article names South America for the winter. Central America is “Lives”: its sentence has the birds migrate there and names no season. Oregon, Washington and British Columbia are left plain, since the bird disappeared from them; western Europe, where it is a rare vagrant, is not drawn.",
+   "key_sha256": "344c725ba5b7efee9961c2736a992099e403936adc415d4638ffbb5bbc920ca5",
+   "note": "Each claim matches its ground: “southern Canada”, “as far south […]”, “wintering in South America”, “Many spend the winter in the Floridas”, “They migrate to […]” with no season named, “disappeared from British […]” and “rare vagrant in […]”. The note openly admits that each land is filled whole though the sources say less.",
+   "rests_on": [
+    "range2",
+    "range7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the Southern States”. The legend’s word rests on: “Breeds from Texas to Nova Scotia, and throughout the interior to the eastern bar of the Rocky Mountains”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c2ce28eaff0766aaba76fafae8bdc27ca5cdce7bbe330619ea82011865af8643",
+   "note": "Of “the Southern States” the book says only that the bird “prefers [them] for its residence”, not that it breeds there. The breeding sentence “Breeds from Texas to Nova Scotia…” gives only limits, so it carries the United States under “Breeds” only by inference.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Many spend the winter in the Floridas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a36b4645500c78080897b1eb1ae2d8fafd842223ca1e0e3162182b9b30fb76dc",
+   "note": "“Many spend the winter in the Floridas” names Florida by its older name and says the bird winters there. That older name also took in a strip west of the present state, which the map's area does not include, so this is no fault.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bcb146bcc5e2cf555741fe909323a8d0e11596feb642cf11d9fff2e37ecb2a3c",
+   "note": "“Their breeding habitat […]…” names a part of Canada as breeding ground. The page's stated clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "387ee111032b9eb44fa7ebe8854dd17a8b34f04a9f893f444028e4b5507ea44f",
+   "note": "The ground says breeding habitat runs \"from southern Canada […]\" marks a limit of the range, and it is unclear whether it means breeding inside Mexico itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "83110f359a357478cbb5f860d5dff5964431ce6154b7a62a98ac035844ac0d61",
+   "note": "The ground says plainly \"breeding in North […]\", with no hedge.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ccb4dfc31c01386969b1e89d5949a59526dde4adee4e582e7f8f30e8d45193e0",
+   "note": "\"They migrate to […]\" says the bird is found there, which carries \"Lives\". By the 6 Dec 2026 ruling the one name fills all its countries.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "da5e0a987e7ac26c98f21379a348000aa8bfd2599490ad79ac292be077c3284d",
+   "note": "The ground says plainly \"wintering in South America\".",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “British Columbia”, “Washington” and “Oregon” are left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “British Columbia, Washington, and Oregon”.",
+   "key_sha256": "2a531f4d89fdc215024d79a9fd9e65d72c1a95f0885edafad693bfaea35e50dc",
+   "note": "\"The bird disappeared […]\" says it is now missing from those three areas.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "53ad3373009c3e5a59d5b30321f22f82cd2bda59b19006809a5e4b17325d2b58",
+   "note": "The sentence speaks of a western decline \"to a tiny fraction\". It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6b7e640380512a1c07a0f449d02e01709f7058f0b8253814c8d3bcc32d085998",
+   "note": "The sentence speaks of a US FWS listing and its review, which is not a Red List status. It names no Red List status or year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rain crow",
+   "key_sha256": "863765625d1c71714496fefa194703ca3e68221a8f44019279aeb22645c20214",
+   "note": "Everything under the title is about the folk names \"rain crow\" and […]\" and the calls they come from, so the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "nest1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "b2c8d8cb7a9785de118e03f7b2951fd6efccae08639c08c3ebf3cf6385e8257d",
+   "note": "Audubon's \"Length 12½ inches\" is 31.75 cm, which rounds to 31.8 cm. \"How long\" is a fit name for a length.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a book of 1840–44.",
+   "key_sha256": "ccbdd94048428dc2016b8cf3ced8b70c3918978423f30177fa2cb58097b262c0",
+   "note": "The figure comes from Audubon's The Birds of America, vol. 4, \"1840–44\", which is a book, as the line says.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "940760c8505719010b83c8289a43eefffcd9f78340ca3e053a5beb945e31c81b",
+   "note": "Everything under the title is size or look: the length of 12½ inches and wing extent of 16, the brown and white plumage, the tail, the bill, the eye ring, the cinnamon wings, and that the sexes cannot be told apart.",
+   "rests_on": [
+    "number1",
+    "size7",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says:",
+   "key_sha256": "421887380e30e4220003336c1e3cffaaaf879ee8a074c8a6a9eeb956669232df",
+   "note": "The quotation \"The eggs are four or five\" is cited to Audubon's The Birds of America, vol. 4, 1840–44, so \"a book of 1840–44\" names the right kind of source and span.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs, at most",
+   "key_sha256": "2a6f62a9ce3054e4df47783f7237a08163f1746ef04e5debb49e7129f5b980b9",
+   "note": "\"incubated for 14 […]\" carries \"at most\" 14 days for sitting on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "903001cdb3ee5d378b4f0196b08de0f37d53a06b97640db0c2e6ff3a4befad89",
+   "note": "Everything under the title concerns the bird's range: where it breeds, winters and migrates, where it has disappeared, and where it strays as a rare vagrant. As a section title, \"Where it lives\" claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "range2",
+    "habitat8",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p1/s1",
+    "range7",
+    "wp:Migration/p1/s1",
+    "range4",
+    "habitat8",
+    "range2",
+    "range2",
+    "habitat8",
+    "range7",
+    "range4",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The names probably come from when it calls: on hot, humid days, when its call often foretells rain showers or thunderstorms.",
+   "key_sha256": "ef4ec0b921b87590009dd27d465fc2e20fe638b3baee93a7dcb1d8d2c543cbda",
+   "note": "The source has \"likely refer to […]\". The line keeps both hedges, as \"probably\" and \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book says its notes may be written as the word “cow, cow”, repeated eight or ten times, faster and faster.",
+   "key_sha256": "697f3e9da90ee8227e2d5576ae33925a24bf014a13cf55eacc1106d43ac2c241",
+   "note": "The line matches \"These notes may be represented by the word cow, cow, repeated eight or ten times with increasing rapidity\". \"The same book\" is Audubon's 1840–44 work, which the line before it names.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s words are “the Southern States”: for them the United States is filled whole, without Alaska and Hawaii, which is more land than the words cover. Florida is a winter land for the book’s “the Floridas”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "165cbf71993cc92ead9bce04fc9c82c90cb3eb49699bb5ce4f2109ba5e821a85",
+   "note": "The line itself admits that filling the United States for \"the Southern States\" covers more land than the words. It matches \"Many spend the winter in the Floridas\", and the map's \"Named in the book, not drawn\" list bears out the last sentence.",
+   "rests_on": [
+    "range2",
+    "range7",
+    "range4",
+    "habitat8"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The United States and Florida are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. Each land is filled whole, though the sources say less: the book’s words for the United States are “the Southern States”, and the sentences give only the south of Canada and the north-west of Mexico. The United States is “Lives”: the book tells where it breeds only by limits, which the map does not draw; the first line below has it breed from the south of Canada to Mexico. Florida is “Winters” for the book alone: Wikipedia’s article names South America for the winter, and that continent is filled whole though the journey ends in the north of Argentina. Central America is “Lives”: its sentence has the birds migrate there and names no season. Oregon, Washington and British Columbia are left plain, since the bird disappeared from them; western Europe, where it is a rare vagrant, is not drawn.",
+   "key_sha256": "0797aae4090fb1c0f65d0d17229ff5a2c10290253510081e4084b31a69c4fa74",
+   "note": "Most of the note matches its grounds: the book of 1840–44, the Central America sentence naming no season, \"disappeared from\" British […], and the \"rare vagrant\" in […]. But it says the sentences give \"only … the north-west of Mexico\", while \"from southern Canada […]\" names Mexico without a part, and \"each land is filled whole, though the sources say less\" does not hold for the Caribbean or South America.",
+   "rests_on": [
+    "range2",
+    "range7",
+    "habitat8",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Southern States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4d24ea439d68e0bbf4798504875399af9811be2f12c7968af0ca18e562aed04e",
+   "note": "\"It prefers the Southern States for its residence\" says the bird lives there, and \"States\" is a short name for the United States. The book means only the southern part, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northwestern Mexican”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fbd034b6219d7dfa60f8085f158a88be4fc150097b127fa3cdb639b792bb33af",
+   "note": "\"The northwestern Mexican […]\" says the bird breeds in a part of Mexico; the hedge \"hypothesized\" touches only where those birds come from. By the page's rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The rain crow",
+   "key_sha256": "64baed7920a8c75c8cdaa6694693e14e4b97fbf3940047dc5b911c38d0a64e11",
+   "note": "The section's lines give \"rain crow\" as a folk name, with its likely reason, and the book's \"Rain Crow\"; the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "nest1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3340b5d6270af7f74cd1322322a1a1fa1c7d4e36e6bc04f6ac5a673e12d134ac",
+   "note": "The section covers the range: \"the Southern States\", breeding from southern Canada […], wintering in South America, and the places it disappeared from. The plain title claims nothing beyond these.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p1/s1",
+    "range7",
+    "wp:Migration/p1/s1",
+    "range4",
+    "habitat8",
+    "range2",
+    "range2",
+    "range7",
+    "range4",
+    "habitat8",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The United States and Florida are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. Three lands are filled whole for words that name a part: the United States for the book’s “the Southern States”, Canada for its south, and Mexico for a breeding population in its north-west. The United States is “Lives”: the book tells where it breeds only by limits, which the map does not draw; the first line below has it breed from the south of Canada to the Caribbean and Mexico. Florida is “Winters” for the book alone: Wikipedia’s article names South America for the winter. South America is filled whole, though the second line below ends the journey in the north of Argentina. Central America is “Lives”: its sentence has the birds migrate there and names no season. Oregon, Washington and British Columbia are left plain, since the bird disappeared from them; western Europe, where it is a rare vagrant, is not drawn.",
+   "key_sha256": "a5f766e3812d0ffc6496caf36e0a63ff463eceff6f934c7d616a9b6764a2f605",
+   "note": "Every claim matches the grounds and the map. The book's 'prefers the Southern States for its residence' supports the United States as Lives, 'Many spend the winter in the Floridas' supports Florida as Winters, and 'Breeds from Texas to Nova Scotia…' gives breeding only by limits. Wikipedia's 'southern Canada', 'northwestern Mexican breeding population', 'migrate to Central America' (no season), 'wintering in South America', 'as far south […]' and 'rare vagrant in […]' match what the note says of each land and of the map's 'Not here' list.",
+   "rests_on": [
+    "range2",
+    "range7",
+    "habitat8",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "A book of 1840–44 gives the bird’s length as 12½ inches.",
+   "key_sha256": "2740d435ce64ac9d4462c5ee7271c25fb6d207f4a5942268d43c0c7b124174e0",
+   "note": "The ground reads \"Length 12½ inches\" from Audubon, The Birds of America, vol. 4, 1840–44, so the kind of source, the year span and the figure all match.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "The book’s words are “the Southern States”: for them the United States is filled whole, without Alaska and Hawaii, which is more land than the words cover. Florida is a winter land for the book’s “the Floridas”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "264239c1f5e355ee7eea84101de67f61c63bb898db67c60295089d529f9d659e",
+   "note": "The line admits that the whole main United States is more land than \"the Southern States\" cover. Florida is filled under Winters for \"Many spend the winter in the Floridas\", and the map's list of places named in the book but not drawn matches the line.",
+   "rests_on": [
+    "range2",
+    "range7",
+    "range4",
+    "habitat8"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "The United States and Florida are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. Three lands are filled whole for words that name a part: the United States for the book’s “the Southern States”, Canada for its south, and Mexico for a breeding population in its north-west. The United States is “Lives”: the book tells where it breeds only by limits, which the map does not draw; the first line below has it breed from the south of Canada to the Caribbean and Mexico. Florida is “Winters” for the book alone: Wikipedia’s article names South America for the winter. South America is filled whole, though the second line below ends the journey in the north of Argentina. Central America is “Lives”: its sentence has the birds migrate there and names no season. Oregon and Washington are left plain, since the bird disappeared from them. It disappeared from British Columbia too, which lies inside the whole fill of Canada and is not set apart there. Western Europe, where it is a rare vagrant, is not drawn.",
+   "key_sha256": "72738e126042367871dac49fe1dfa921c4f7d851765cc9d99bc8a50909a2df08",
+   "note": "Each claim matches the grounds: the part-names \"Southern States\", \"southern Canada\" and \"northwestern Mexican\"; \"wintering in South America\"; \"as far south […]\"; Central America named with no season; \"disappeared from British […]\". It also matches the map's legend.",
+   "rests_on": [
+    "range2",
+    "range7",
+    "habitat8",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "607",
+   "verdict": "true",
+   "line": "On the map the areas “Washington” and “Oregon” are left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Washington, and Oregon”.",
+   "key_sha256": "71fdfdcf372e87c5e26a2ebd71511c56dd655498df1403c45ef644d0802f6d83",
+   "note": "\"The bird disappeared […]\" says the bird is missing from Washington and Oregon.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "607",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6138e21ec2b38abe7748e7c044b8cc5abf49d89ef8059e3c1f3b342578313c39",
+   "note": "Everything under the title is length, wing spread, plumage, bill and eye-ring, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "number1",
+    "size7",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "607",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "ec5a05a8493bbfa23398c2c24d8b69a795bdcbec893878cf33322a296f80b9d7",
+   "note": "Everything under the title is about range, breeding, wintering, migration routes and vagrancy, which \"Where it lives\" fairly covers without claiming more.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p1/s1",
+    "range7",
+    "wp:Migration/p1/s1",
+    "range4",
+    "habitat8",
+    "range2",
+    "range2",
+    "range7",
+    "range4",
+    "habitat8",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "609",
+   "verdict": "true",
+   "line": "The book’s words are “the Southern States”: for them the United States is filled whole, without Alaska and Hawaii, which is more land than the words cover. Florida is a winter land for the book’s “the Floridas”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "29ba10e64342363fd79a706ce643eb33823d6d7a86aa2d97e2df00085880b3ad",
+   "note": "The line admits that the whole United States fill is more land than Audubon's \"the Southern States\". Florida as \"Winters\" rests on \"Many spend the winter in the Floridas\", and the map does list the book's places that are not drawn (Massachusetts, Upper Canada, Texas to Nova Scotia, Louisiana).",
+   "rests_on": [
+    "range2",
+    "range7",
+    "range4",
+    "habitat8"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "609",
+   "verdict": "true",
+   "line": "The United States and Florida are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. Three lands are filled whole for words that name a part: the United States for the book’s “the Southern States”, Canada for its south, and Mexico for a breeding population in its north-west. The United States is “Lives”: the book tells where it breeds only by limits, which the map does not draw; the first line below has it breed from the south of Canada to the Caribbean and Mexico. Florida is “Winters” for the book alone: Wikipedia’s article names South America for the winter. South America is filled whole, though the second line below ends the journey in the north of Argentina. Central America is “Lives”: its sentence has the birds migrate there and names no season. Oregon and Washington are left plain, since the bird disappeared from them. It disappeared from British Columbia too, which lies inside the whole fill of Canada and is not set apart there. Western Europe, where it is a rare vagrant, is not drawn.",
+   "key_sha256": "292ce1cd312ab8c082a7c5e28d222464dd014f370a2b0424b20de0300a041a59",
+   "note": "Each claim matches its grounds. Breeding is given only by limits (\"Breeds from Texas to Nova Scotia…\"), the article winters the bird in \"South America\", the journey runs \"as far south […]\", and \"migrate to Central America\" names no season; the note honestly flags the part-for-whole fills and that British Columbia is not set apart.",
+   "rests_on": [
+    "range2",
+    "range7",
+    "habitat8",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "609",
+   "verdict": "true",
+   "line": "On the map the areas “Washington” and “Oregon” are left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “British Columbia, Washington, and Oregon”.",
+   "key_sha256": "f40a5fddbd9552bad7ff653d27fd21adcf1a27aa5393d42d051309080862d913",
+   "note": "\"The bird disappeared […]\" says the bird is missing from Washington and Oregon. The page simply leaves out when it disappeared.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "609",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "2a05e998f88a97cf9ddfe77291261b01c1fa53d968c38cbcc2789ba13fccf420",
+   "note": "\"Where it lives\" is a plain heading over the range statements: where it breeds, winters and migrates, where it disappeared, and where it is a vagrant. It claims nothing beyond them.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p1/s1",
+    "range7",
+    "wp:Migration/p1/s1",
+    "range4",
+    "habitat8",
+    "range2",
+    "range2",
+    "range7",
+    "range4",
+    "habitat8",
+    "wp:Conservation_status/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Its nest is a frail platform of short twigs, set on a level branch of a shrub or tree. The article puts it usually up to 1–4 metres above the ground.",
+   "key_sha256": "f0b7eb1790759ccdc4954a3b429e543bf2d30f13cc22da0d9a46beac89cc7718",
+   "note": "Matches the grounds: 'flimsy platform of […]', the nest 'in a […]', and 'usually up to […]', with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coccyzus americanus",
+   "fact": "movers",
+   "kind": "fig",
+   "round": "630",
+   "verdict": "true",
+   "line": "Cuckoos that move from one site to another within a breeding season: about 75%",
+   "key_sha256": "35b42ab570359b180093716ba1413bcce91cd724113574219a748101be0b053d",
+   "note": "'Around 75% of […]' carries 'about 75%' and the figure's name; the hedge is kept as 'about'.",
+   "rests_on": [
+    "wp:Migration/p2/s2"
+   ]
+  }
+ ]
+}

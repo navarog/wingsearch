@@ -1,0 +1,749 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Antigone antigone",
+ "common": "Sarus Crane",
+ "card": {
+  "id": 427,
+  "common": "Sarus Crane",
+  "set": "asia",
+  "points": 7.0,
+  "wingspan_cm": 250,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "wild": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These wetland birds have adapted to human settings like irrigation ditches and rice fields.",
+  "power": "Each player may discard 1 [egg] to draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     1
+    ],
+    [
+     178,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "130. ANTIGONE SHARPI Blanford. SHARPE'S CRANE.",
+     "text": "130. ANTIGONE SHARPI Blanford. SHARPE’S CRANE.",
+     "differences": [
+      {
+       "text_layer": "SHARPE'S",
+       "scan": "SHARPE’S"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Antigone sharpi Blanford, “Sharpe's Crane”: the manual's name for the Sarus Crane of Luzon, a form of the card's species that the manual counts as a species of its own",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "SHARPE'S CRANE.",
+        "picture_has": "SHARPE’S CRANE.",
+        "class": "quotes"
+       }
+      ],
+      "note": "The print has a typographic (curly) apostrophe in SHARPE’S; the words have a straight one. All letters, figures, capitals and full stops agree.",
+      "words": "130. ANTIGONE SHARPI Blanford. SHARPE'S CRANE.",
+      "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Two lines: '130. ANTIGONE SHARPI Blanford.' and 'SHARPE’S CRANE.' The apostrophe is the curly printer's form, as in the words. The full stop after CRANE is small and a little faint but is there.",
+       "words": "130. ANTIGONE SHARPI Blanford. SHARPE’S CRANE."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "p",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "PREFACE.",
+     "text": "PREFACE.",
+     "differences": []
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“Preface”, the running head of the page: the manual on how it was made, not an account of one species",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     19
+    ],
+    [
+     178,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "Length, 1,870; extent, 2,200; wing, 565; tail, 220; culmen from base, 178; bill from front margin of nostril, 103; tarsus, 275; middle toe with claw, 117; hind toe with claw, 21.",
+     "text": "Length, 1,270; extent, 2,200; wing, 565; tail, 220; culmen from base, 178; bill from front margin of nostril, 103; tarsus, 275; middle toe with claw, 117; hind toe with claw, 24.",
+     "differences": [
+      {
+       "text_layer": "1,870",
+       "scan": "1,270"
+      },
+      {
+       "text_layer": "claw, 21.",
+       "scan": "claw, 24."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     24
+    ],
+    [
+     178,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "Sharpe's crane is abundant in the vicinity of Cabanatuan, Nueva Ecija Province, Luzon.",
+     "text": "Sharpe’s crane is abundant in the vicinity of Cabanatuan, Nueva Ecija Province, Luzon.",
+     "differences": [
+      {
+       "text_layer": "Sharpe's",
+       "scan": "Sharpe’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     25
+    ],
+    [
+     178,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "\"Wlien I observed them in September, 1908, they were feeding in pairs and frequenting a grassy plain.",
+     "text": "When I observed them in September, 1908, they were feeding in pairs and frequenting a grassy plain.",
+     "differences": [
+      {
+       "text_layer": "\"Wlien",
+       "scan": "When"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     26
+    ],
+    [
+     178,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "Two badly decayed eggs were taken from a nest which consisted of a little grass arranged on the ground in circular form.",
+     "text": "Two badly decayed eggs were taken from a nest which consisted of a little grass arranged on the ground in circular form.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     28
+    ],
+    [
+     178,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "The eggs are white marked with a few lavender spots and dented with numerous, small, elongated pits.",
+     "text": "The eggs are white marked with a few lavender spots and dented with numerous, small, elongated pits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     32
+    ],
+    [
+     178,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "These eggs measure 91.5 by 63 and 97.5 by U.Q.",
+     "text": "These eggs measure 91.5 by 63 and 97.5 by 64.6.",
+     "differences": [
+      {
+       "text_layer": "U.Q.",
+       "scan": "64.6."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     34
+    ],
+    [
+     178,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "This species has been reported from the Candaba Swamp in central Luzon and Worcester found it abundant in northern Luzon.",
+     "text": "This species has been reported from the Candaba Swamp in central Luzon and Worcester found it abundant in northern Luzon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     9
+    ],
+    [
+     178,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "Tipol, Luzon.",
+     "text": "Tipol, Luzon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     10
+    ],
+    [
+     178,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "Luzon (McCh'egor, Worcester). Burma, Cochin China, and Malay Peninsula.",
+     "text": "Luzon (McGregor, Worcester). Burma, Cochin China, and Malay Peninsula.",
+     "differences": [
+      {
+       "text_layer": "McCh'egor",
+       "scan": "McGregor"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     11
+    ],
+    [
+     178,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "Adult. — Nearly uniform pearl-gray, lighter on neck; head and neck nearly naked to 100 mm. or more below anterior border of ear-coverts: a few gray feathers on chin and ear-coverts; a few scattered black hairlike feathers on upper throat and its sides.",
+     "text": "Adult.—Nearly uniform pearl-gray, lighter on neck; head and neck nearly naked to 100 mm. or more below anterior border of ear-coverts; a few gray feathers on chin and ear-coverts; a few scattered black hair-like feathers on upper throat and its sides.",
+     "differences": [
+      {
+       "text_layer": "Adult. — Nearly",
+       "scan": "Adult.—Nearly"
+      },
+      {
+       "text_layer": "ear-coverts: a few",
+       "scan": "ear-coverts; a few"
+      },
+      {
+       "text_layer": "hairlike",
+       "scan": "hair-like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 178,
+   "page": "156",
+   "lines": [
+    [
+     178,
+     15
+    ],
+    [
+     178,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "156",
+     "text_layer": "An adult female taken in Nueva Ecija Province, Luzon, in September, yields the following data: Legs rose-pink, brown along the tarsi; nails blackish; most of bill and forehead pale dirty green; tip of bill gray; iris yellow; papillose parts of head and neck red, darker behind the earcoverts. Weight, 5 kilos.",
+     "text": "An adult female taken in Nueva Ecija Province, Luzon, in September, yields the following data: Legs rose-pink, brown along the tarsi; nails blackish; most of bill and forehead pale dirty green; tip of bill gray; iris yellow; papillose parts of head and neck red, darker behind the ear-coverts. Weight, 5 kilos.",
+     "differences": [
+      {
+       "text_layer": "earcoverts",
+       "scan": "ear-coverts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "unit",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     7
+    ]
+   ],
+   "heading": "p",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefull;y reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "text": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "differences": [
+      {
+       "text_layer": "carefull;y",
+       "scan": "carefully"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "food1",
+     "nest2",
+     "nest3",
+     "nest5",
+     "habitat1",
+     "name1",
+     "range2",
+     "size4",
+     "size5",
+     "unit"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 178,
+   "parts": [
+    "Birds' Eggs (1902), 2, 94; McGregor, Bull."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 178,
+   "parts": [
+    [
+     "Another specimen from",
+     "claw, 107."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 178,
+   "parts": [
+    [
+     "When held toward",
+     "dark green."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 178,
+   "parts": [
+    [
+     "I am informed",
+     "their eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 178,
+   "parts": [
+    [
+     "About August they",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "food1",
+  "nest2",
+  "nest3",
+  "nest5",
+  "habitat1",
+  "name1",
+  "range2",
+  "size4",
+  "size5",
+  "unit"
+ ]
+}

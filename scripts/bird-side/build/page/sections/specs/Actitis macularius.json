@@ -1,0 +1,724 @@
+{
+ "bird": "Actitis macularius",
+ "slug": "spotted-sandpiper",
+ "name": "Spotted Sandpiper",
+ "sources": {
+  "wikipedia": "Spotted_sandpiper",
+  "wikidata": "Q389691"
+ },
+ "why": [
+  "The lead is the bobbing tail. The article says the bird can be told by its teetering, and the book of 1903 calls it the best known of its tribe under folk names made from that see-saw; the book’s own picture in words of the tail stands beside it.",
+  "The article has the bird’s length, weight and wingspan only in a list, so Size and look draws the one figure a sentence gives (how much heavier females are) and gives the book’s two lengths in the book’s own figures. Behaviour and Nesting tell what is rarest about the bird: the females take several mates and the males sit on the eggs. The map is the book’s, with two winter lands from a sentence of Wikipedia’s; where it breeds is told in a line, not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bobbing tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small shorebird is known by the way it moves: as it walks its tail bobs up and down, and while it looks for food it keeps nodding and teetering.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p2/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1903 says that as often as the bird stops running, “the tail bobs up with a jerk and is drawn down again with the regularity of clock work”.",
+      "on": [
+       "habits4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It is, the book goes on, “as if the tail were spring-hinged, always liable to fly up”.",
+      "on": [
+       "habits4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The same book calls it the best known bird of its tribe, under familiar names that point to its see-saw movement. It lists Teeter-tail, Tip-up and Tilt-up.",
+      "on": [
+       "habits2",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How much heavier a female tends to be",
+        "stat": {
+         "id": "heavier",
+         "fig": "20–25",
+         "unit": "%",
+         "as": "about 20-25%",
+         "on": [
+          "wp:Description/p2/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is brown above and white below, with black spots. Its legs are short and yellowish, and its orange bill ends in a dark tip.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The spots change over a bird’s life. They show most around the breeding season; a bird that is not breeding has no spots below.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "meas1",
+      "say": "A book of 1903 gives the length of the male (♂) as “7.25–7.60” and of the female (♀) as “7.60–7.90”. It names no unit.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds near fresh water. The breeding grounds it picks tend to lie close to some water, where plants give a little cover.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1903 calls it “extremely common everywhere near water”.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for food by sight, in water or on the ground, and picks it up. It may also catch insects on the wing.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats small fish, carrion, worms, spiders, crustaceans, and snails and other molluscs.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "normally 4, exceptionally 2, 3, or 5",
+        "to": "normally 4, exceptionally 2, 3, or 5"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "20–23",
+        "unit": "days",
+        "as": "about 20–23 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A book of 1903 calls the nest “a slight affair of dried grasses, on the ground”, often in a field or an orchard but generally near water.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, by the same book, are pointed, and creamy, buffy or clay-coloured, with blackish blotches.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "It gives their size as “about 1.30 × 1.00 or rather less” and names no unit.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The males care for the young both before they hatch and afterwards. They sit on the eggs.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "A female that finds no further mate usually helps with the sitting and with rearing the chicks.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The females usually reach the breeding grounds first and set up their territories; the males come later.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Finding a mate is a much harder contest for a female spotted sandpiper than for a male.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In one summer a female may mate with more than one male. She lays a clutch of eggs for each and leaves the sitting to him. The name for this is polyandry.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A book of 1903 found the male’s courting amusing to watch: he puffs up his plumage “till he looks twice as big as usual” and faces about this way and that.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It is no bird for company: one seldom sees a flock of them. It flies low over the water on stiff wings.",
+      "on": [
+       "wp:Distribution/p1/s4",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "North America at large",
+       "to": "North America at large"
+      }
+     },
+     {
+      "area": "US-region-south",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "winters in the Southern States",
+       "to": "winters in the Southern States"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "breeding throughout the country",
+       "to": "breeding throughout the country"
+      },
+      "why": "“the country” is no name of a land: the words can be read of North America or of a part of it, so no land is marked as breeding land for them"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "and beyond to Brazil",
+       "to": "and beyond to Brazil"
+      },
+      "why": "the far end of the winter range (“beyond to”), not a place of its own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "casual in Europe",
+       "to": "casual in Europe"
+      },
+      "why": "named with “casual”, a straggler’s word; a land where the book has the bird only as a straggler is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole for the book’s “North America at large”. The South of the United States is marked as winter land for the book’s “Southern States”. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "the Caribbean"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America and the South of the United States are filled from a book of 1903; South America and the Caribbean for a sentence of Wikipedia’s. No land is marked “Breeds”: the book’s “breeding throughout the country” names no land, and the first line below has the bird breed in most of the United States and of Canada. Not filled: Europe, where the book calls the bird “casual” and the lines below have a stray only very rarely; and Brazil by itself, the far end of the book’s winter range.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "nd3",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding country is most of the United States and of Canada. Migrating, it goes to South America, the Caribbean and the south of the United States.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "wp:Distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A stray bird reaches western Europe only very rarely.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1903 has it winter “in the Southern States and beyond to Brazil”, and calls it “casual in Europe”.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Their numbers have fallen somewhat, and the fall is not expected to slow down or stop.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Wildfires, which are on the rise, destroy the places where they live; that makes it harder to breed and to raise young. Slowly rising temperatures are a problem for the newly hatched.",
+      "on": [
+       "wp:Conservation_status/p1/s3",
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Its main predators include birds of prey, gulls and mice. Most of them go after the chicks and the eggs.",
+      "on": [
+       "wp:Predators/p1/s1",
+       "wp:Predators/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Spots may be a sign of health. Females with more spots were generally healthier than females with fewer; for males nobody has worked it out yet.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of 1903 says that this bird’s eggs and the “Kildeer’s” were “the ones oftenest found in amateur cabinets, doing duty for those of most small waders”.",
+      "on": [
+       "habits2",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Since one female may have two mates or more, spotted sandpipers tend to have more young than other kinds of sandpiper.",
+      "on": [
+       "wp:Breeding/p2/s9",
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Macularius is Latin and means “spotted”. Actitis is made from aktites, an Ancient Greek word for “coast-dweller”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus has just two birds: this one and the common sandpiper, which is its sister species. A stray of one may settle among breeders of the other and breed with them.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1903 gives it more names: Sand-lark and Peet-weet.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It has a white stripe that the article calls a supercilium.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the article’s word is a hard one and no source in hand says what it is"
+  },
+  {
+   "say": "The article calls the species philopatric.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "a hard word that no source in hand explains"
+  },
+  {
+   "say": "Out of the breeding season it looks much like the common sandpiper; its wing pattern in flight is more washed out, and its legs and feet are normally light yellow.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a detail for telling two birds apart; Size and look is full"
+  },
+  {
+   "say": "Nobody is sure whether the males come to the very breeding places some females have picked.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "an open question with little in it for a child; the line says only that the males come later"
+  },
+  {
+   "say": "The father of a first clutch may also father chicks in a later male’s clutch, probably because the female’s body can store sperm.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "not for a child of ten without more words than the page has room for"
+  },
+  {
+   "say": "Before the sitting begins males have far more testosterone in the blood than females; it falls steeply as the sitting goes on, and mated females have more of it than unmated ones.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "hormone figures, hard for a child; one of the two sentences is itself a quotation in the article"
+  },
+  {
+   "say": "The place its first description rests on is Pennsylvania.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the article’s term for it is one that no source in hand explains"
+  },
+  {
+   "say": "The genus Actitis dates from 1811 and a German zoologist, Johann Illiger.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the sentence can be read as saying this of the species or of the genus"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "needs the word subspecies explained, and the page ran long"
+  },
+  {
+   "say": "A book of 1903: in courting the male swells with self-sufficiency and salutes all points of the compass with his hinder parts.",
+   "on": [
+    "habits3"
+   ],
+   "why": "the line in Behaviour keeps the part of the passage that a child can picture at once"
+  },
+  {
+   "say": "A book of 1903: when the bird stops, its fore parts are lowered a little, the head is drawn in and the legs are slightly bent.",
+   "on": [
+    "habits4"
+   ],
+   "why": "the lead keeps to the tail, which the passage ends on"
+  },
+  {
+   "say": "A book of 1903 gives an “extent” of 13.00–13.50 for the male and 13.50–14.00 for the female, a wing of 3.80–4.00 and 3.90–4.10, and the male’s bill, tarsus and middle toe with claw as each 0.95–1.00, all without a unit.",
+   "on": [
+    "size2"
+   ],
+   "why": "bare figures, and no source in hand says what “extent” measures; the line keeps the length, and the passage stands whole behind its “i”"
+  },
+  {
+   "say": "A place where breeding went well may be used again and again, until it grows over or floods, or until predators take too much.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Habitat keeps to where the bird breeds"
+  },
+  {
+   "say": "No bird of its kind is more widespread in North America, which the article puts down to its high breeding rate and to how well it adapts.",
+   "on": [
+    "wp:Distribution/p1/s5"
+   ],
+   "why": "the page ran long; Range keeps the two lines that the map’s line speaks of"
+  },
+  {
+   "say": "With age the spots get smaller and their shapes less regular.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; the fun fact keeps to what the spots may tell of health"
+  },
+  {
+   "say": "Carl Linnaeus, a Swedish naturalist, described the bird in 1766 and named it Tringa macularia.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean and the folk names"
+  },
+  {
+   "say": "The common sandpiper is a bird of Eurasia.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long; the line on the sister species says that a stray may settle among the other’s breeders"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Spotted sandpiper”, the revision of 19 November 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. One sentence says by how much females tend to be heavier than males, which the page shows. Coues, 1903, vol. 2, pp. 835–836: none. Wikidata, item Q389691, as it stood on 15 October 2026: no mass.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Spotted sandpiper”, the revision of 19 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 835: “extent 13.00–13.50” for the male (♂) and “extent 13.50–14.00” for the female (♀), figures without a unit; no source in hand says what “extent” measures, so the page does not show them as a wingspan. Wikidata, item Q389691, as it stood on 15 October 2026: one wingspan, whose only source is a work that this site links and never copies; it is not shown.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "Size: the article gives length, weight and wingspan only in a list under Description, which a page does not cite; no sentence has them. The book’s measures are bare figures without a unit; the two lengths stand in a line, in quotation marks, with the book’s signs for male and female. The book’s “extent” is not on the face: no source in hand says what the word measures. The card prints a wingspan of 38.",
+  "The sexes: the article says the two sexes measure much the same and differ in weight; in the book’s figures the female’s length, extent and wing each run a little higher than the male’s. The page shows the article’s weight figure and the book’s two lengths, and does not weigh them against each other.",
+  "The clutch: only the book gives a number (normally 4); the article speaks of clutches and gives none. The book’s words stand as the figure.",
+  "Courtship: the book of 1903 describes the male performing in the mating season; the article has the females competing for mates and the males sitting on the eggs. Both are told in Behaviour, each as its source’s.",
+  "The walk: the article’s sentence on the tail that bobs is said of the two species of the genus together, of which this bird is one; the sentence on nodding and teetering is said of this bird.",
+  "The winter: the book says where the bird winters. The article’s sentence says only that the birds migrate to three regions and names no season; the first line below the map keeps to “migrating”. On the map South America and the Caribbean are listed under “Winters” for that sentence, which follows the article’s sentence on the breeding lands.",
+  "The map, the continent: the book’s “North America at large” names the continent itself, so the continent is filled (rule of names: a continent is filled only where the book names it; the ruling of 7 Dec 2026 says so of these very words). The legend’s word is “Lives”. A first form of the map listed it under “Breeds”, for the book’s “breeding throughout the country”; a second reader doubted that “the country” means the whole continent and not the United States, so the word was taken back, and those words now stand under “About this map” as not drawn. In the map’s set North America runs from Greenland to Panama and holds the Caribbean.",
+  "The map, “the Southern States”: filled as the set’s group of states named South (United States of America), under “Winters”, by the rule of names: the book’s words are an older name of that land, and it is the smallest area that holds the name. The ruled row “Western U. S.” draws the whole United States for a region of it named as a whole, and the row on a visitor of a season would then make the whole main part a winter land. The writer was not sure that the words are of that row’s kind: the set has this very land under its name (its group named West holds Alaska and Hawaii, which may be why the row went to the whole land), and the same passage has the bird breeding throughout the country, so a winter fill of the whole land would paint over what the book says of the north; of two rulings on one fill the narrower holds. So the guide’s rule was followed. The other way would be the main part of the United States under “Winters”, as the Ruddy Duck’s page draws “wintering in the U. S.”.",
+  "The map, no breeding land: no land is marked “Breeds”. The article’s sentence names most of the United States and of Canada for breeding. A fill of the main part of the United States for it is one the generator refuses (it would paint over the whole of the book’s winter fill of the South), and Canada marked alone would seem to say that the bird does not breed in the United States; so neither is marked, the map shows less than the lines (ruling B), and the line under the map says so. The South carries only the winter word, though the bird, by both sources, breeds in the United States as well; one land carries one word of the legend.",
+  "The map, Brazil: the book names it after “beyond to”, as the far end of the winter range; by the rule of names an end is no place of its own, and it would stand apart from the book’s other fills, so nothing is filled for the book’s word. The ruling on a far land that only an old book names does not bite: the article itself names South America for the bird. South America is filled whole for the article’s sentence (clause “named”); Brazil lies in it.",
+  "The map, Europe: not filled. The book’s word is “casual”, a straggler’s word, not “rare”; the ruled row on a land the book calls rare does not apply. The article’s western Europe comes with a hedge (very rare vagrants) and is not filled either. No land of Europe is drawn, so the ruling on a European land’s main part was not reached.",
+  "The map, the article’s lands: South America and the Caribbean are added under “Winters” (clause “named”); the second reader took the sentence’s migrating for the winter. The southern United States of the same sentence is the land the book’s fill already shows as winter land and is not named again. The set’s Caribbean lies inside the set’s North America and keeps its own word. The set’s South America holds the Falkland Islands, which no source names.",
+  "The book’s “Kildeer” is another bird under the book’s spelling; no source in hand explains the name, so the page gives it as the book does, in quotation marks.",
+  "The book’s scientific name for the bird ends in -ia, an older form; the page does not show or explain it. Its heading’s folk names are told as the book’s.",
+  "Not used from Wikidata: the wingspan (its source is a work this site only links), the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 51 statements and about 1,030 words on the face, a little above the guide’s aim; the map with its legend and its two lines takes about 200 of them, the fixed lines of the status and of the ruler about 65. The checker asks for a bar where a page shows a figure, so the one figure that a sentence gives with a hedge and a unit (how much heavier females are) stands on a ruler of one row. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

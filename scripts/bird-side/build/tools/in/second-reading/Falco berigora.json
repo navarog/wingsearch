@@ -1,0 +1,61 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'IERACIDEA BERIGORA.' with its full stop, then 'Brown Hawk.' on the next line.",
+   "words": "IERACIDEA BERIGORA. Brown Hawk."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Berigora, Aborigines of New South Wales."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "First word printed 'THIS' with a large T and small capitals 'HIS' (type style of a paragraph opening, not counted). Apostrophe in 'Diemen’s' is the curly form in the print as in the words.",
+   "words": "This species is universally distributed over Van Diemen’s Land and New South Wales."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "'occidentalis' in italics, small o, as in the words.",
+   "words": "It is represented in western and north-western Australia by a nearly allied species, to which I have given the name of occidentalis."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'par-takes' divided at a line end; 'Kestrils' is printed with i.",
+   "words": "In its disposition it is neither so bold nor so daring as the typical Falcons, and while it partakes much of the habits and actions of the true Kestrils, particularly in the mode in which it hovers in the air, it also often soars and skulks about after the manner of the Harriers."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Although it sometimes captures and preys upon birds and small quadrupeds, its principal food consists of carrion, reptiles and insects; the crops of several that I dissected were literally crammed with the latter kind of food."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'destruc-tion' divided at a line end. A small dot stands at mid height just after 'many' ('many· hundreds'); it looks like a speck on the paper, not a mark of punctuation, but it cannot be read for certain.",
+   "words": "It is generally to be met with in pairs, but at those seasons when hordes of caterpillars infest the newly-sprung herbage it congregates in flocks of many hundreds; a fact I myself witnessed during the spring of 1840, when the downs near Yarrundi, on the Upper Hunter, were infested with this noxious insect, which spread destruction throughout the entire district."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'Eucalypti' in italics with a capital E.",
+   "words": "After the morning meal it perches on the dead branches of the neighbouring Eucalypti until hunger again impels it to exert itself for a further supply. To give an idea of the numbers of this bird to be met with at one time, I may state that I have frequently seen from ten to forty on a single tree, so sluggish and indisposed to fly that any number of specimens might have been secured."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Ieracidea Berigora' and 'Eucalypti' in italics; capital B in 'Berigora' as in the words.",
+   "words": "I discovered the Ieracidea Berigora breeding in the months of October and November both in Van Diemen’s Land and New South Wales, the nests in both countries being placed on the highest branches of the lofty Eucalypti."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'&c. ;' , 'is,—the', the two colons after 'reddish brown' and 'generally' all as in the words. A small raised dot after 'outwardly' looks like a speck on the paper, not punctuation.",
+   "words": "The nest is similar in size to that of a Crow, it is composed outwardly of sticks, and lined with strips of stringy bark, leaves, &c.; the eggs, which are two, and sometimes three in number, vary so much in colour, that they are seldom found alike, even in the same nest; they are also longer or of a more oval shape than those of the generality of Falcons; the prevailing colour is,—the ground buffy white, covered nearly all over with reddish brown: in some specimens an entire wash of this colour extends over nearly half the egg, while in others it is blotched or freckled in small patches over the surface generally: their medium length is two inches and two lines, and breadth one inch and six lines."
+  },
+  "name21-1": {
+   "same": true,
+   "words": "Orange-speckled Hawk of the Colonists."
+  },
+  "name22-1": {
+   "same": true,
+   "words": "Brown Hawk, Colonists of Van Diemen’s Land."
+  }
+ }
+}

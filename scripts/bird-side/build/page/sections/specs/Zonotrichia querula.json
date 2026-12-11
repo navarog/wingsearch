@@ -1,0 +1,931 @@
+{
+ "bird": "Zonotrichia querula",
+ "slug": "qupanuaq",
+ "name": "Qupanuaq",
+ "sources": {
+  "wikipedia": "Harris%27s_sparrow",
+  "wikidata": "Q1034120"
+ },
+ "why": [
+  "The article’s opening says what sets this bird apart: it breeds in Canada alone, and no other bird does. So the lead is that, with the story that belongs to it and that the two sources tell together: the writer of the 1840s book looked for the nest in vain and thought the bird went further north to breed, and the article has the first nest found in 1931, 91 years after the first description. The packet names no figure of the book, so the page has no picture; the 91 years stand as the lead’s figure.",
+  "The book’s account is short (five passages), so the article carries the page: rulers where it gives numbers (the bird against its wings and its bill; an egg and a chick against a grown bird; two shares of its feeding). The book is used where its writer speaks for himself: the search for the nest, the adult male he describes, the few words on where he found the bird, and the naming after his friend. The card’s name stands as the page’s name; the names of the article and of the book are told once, in the lead."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bird that nests only in Canada",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird breeds in Canada and nowhere else. It is the only bird of which that is true.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "leadn",
+      "say": "Wikipedia’s article calls it Harris’s sparrow. An 1840s book calls it “Harris’ Finch”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The writer of that book and his party looked for its nest. “All our exertions to discover the nest of this species were fruitless”, he wrote, and he ended by thinking that the bird goes further north to breed.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "From its first description to the first nest found",
+       "stat": {
+        "id": "gap",
+        "fig": "91",
+        "unit": "years",
+        "as": "91 years",
+        "on": [
+         "wp:Reproduction/p1/s14"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Nobody found a nest until 1931, when the ornithologist George M. Sutton discovered one at Churchill, in Manitoba.",
+      "on": [
+       "wp:Reproduction/p1/s14"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Because it nests in so isolated a region, it is, arguably, the sparrow of North America that has been studied least.",
+      "on": [
+       "wp:Reproduction/p1/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "17–20",
+        "unit": "cm",
+        "as": "from 17 to 20 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "27",
+        "unit": "cm",
+        "as": "27 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "26–49",
+        "unit": "g",
+        "as": "from 26 to 49 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "1.1–1.4",
+         "unit": "cm",
+         "as": "1.1 to 1.4 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "Of the sparrows in its family, the Passerellidae, it is the largest. Other birds of that family, which do not look much like it, may be slightly larger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In breeding plumage its bill is a showy pink. Throat, face, crown and upper breast are black, against the grey sides of its neck and head. Outside the breeding season a grown bird looks buffier, with less black or none.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "lookb",
+      "say": "An 1840s book describes an adult male so: “Bill dusky; head and throat black, descending by streaks of the same colour on the breast.”",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it picks stunted forests of conifers and the scrub beside them, above all places in the great boreal forests where spruce stands meet mossy bogs.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Often it nests close to where trees stop growing in the north, between forest and tundra.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "On migration it passes mainly through tallgrass prairies. Its winter homes are hedgerows, open woodlands with their clearings and edges, dense riverside thickets and the surroundings of brush piles.",
+      "on": [
+       "wp:Habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In wintertime it is a regular guest at feeders, in gardens of suburbs and of the countryside.",
+      "on": [
+       "wp:Habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding_ecology/p1/s4",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding_ecology/p1/s5",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding_ecology/p1/s8",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Seeds, in the stomachs of breeding birds",
+        "stat": {
+         "id": "seedshare",
+         "fig": "66",
+         "unit": "%",
+         "as": "66%",
+         "on": [
+          "wp:Feeding_ecology/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Foraging seen in nesting time: gleaning from the ground",
+        "other": true,
+        "stat": {
+         "id": "ground",
+         "fig": "85",
+         "unit": "%",
+         "as": "85%",
+         "on": [
+          "wp:Feeding_ecology/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The seeds that breeding birds eat come largely from sedges, grasses and bulrushes. Fruits matter too while it breeds: mountain bearberry, black crowberry and several kinds of Vaccinium, for the most part.",
+      "on": [
+       "wp:Feeding_ecology/p1/s4",
+       "wp:Feeding_ecology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Between June and September the larvae of invertebrates are important food. Among the animal prey it mainly prefers are spiders, moths, butterflies, bees, ants, flies and beetles.",
+      "on": [
+       "wp:Feeding_ecology/p1/s7",
+       "wp:Feeding_ecology/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In its winter range it eats seeds for the most part, especially of ragweed and of Polygonum plants. It also takes grain left on farm fields: corn above all, wheat and oats too.",
+      "on": [
+       "wp:Feeding_ecology/p1/s9",
+       "wp:Feeding_ecology/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Reproduction/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13.5",
+        "unit": "days",
+        "as": "approximately 13.5 days",
+        "on": [
+         "wp:Reproduction/p1/s8"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "8–10",
+        "unit": "days",
+        "as": "about 8 to 10 days",
+        "on": [
+         "wp:Reproduction/p1/s10"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg",
+        "stat": {
+         "id": "eggw",
+         "fig": "3.3",
+         "unit": "g",
+         "as": "approximately 3.3 g",
+         "on": [
+          "wp:Reproduction/p1/s7"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A chick at hatching",
+        "stat": {
+         "id": "chickw",
+         "fig": "3.1",
+         "unit": "g",
+         "as": "about 3.1 g",
+         "on": [
+          "wp:Reproduction/p1/s9"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "of": "weight",
+        "label": "The bird’s own weight",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestl",
+      "say": "It hides its nest on the ground: in a mossy hollow among thick tufts of grass, or beneath a small conifer or a thick bush.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nestlb",
+      "say": "Both parents build it: a cup of moss, lichens, grass and twigs, with a lining of fine grasses.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggsl",
+      "say": "The eggs vary from greenish to greyish, with more or fewer small reddish-brown spots. On average one measures 22.2 mm by 16.5 mm.",
+      "on": [
+       "wp:Reproduction/p1/s6",
+       "wp:Reproduction/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "eggslb",
+      "say": "Nest building usually falls in the early or middle part of June. Laying usually follows by late June or in July: it hangs on when the snow of the place has melted away entirely.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "behg",
+      "say": "As a rule it looks for food on the ground, where it scratches about with vigour among leaves and soil.",
+      "on": [
+       "wp:Feeding_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In winter flocks the birds keep a pecking order, one bird above the next, which decides who gets to food and to roosting places.",
+      "on": [
+       "wp:Sociality/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Highest in rank are the oldest males, and theirs, usually, are also the largest bibs.",
+      "on": [
+       "wp:Sociality/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Now and then males have what the article calls jump fights: the birds face off, then leap at each other, and peck, claw and beat one another with their wings.",
+      "on": [
+       "wp:Sociality/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It usually sings from a high perch: one whistle or several, clear, high and wavering, then a second series pitched higher or lower.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-NT",
+      "CA-NU"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Northwest Territories",
+      "to": "Nunavut"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "United States"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole as the winter land, though the sentence names only its Great Plains states, between the south of South Dakota and the middle of Texas.",
+    "on": [
+     "wp:lead/p1/s3",
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Of Canada the map fills two parts alone. Manitoba and Saskatchewan are left plain: the breeding range reaches only slightly into their north; the first nest was found in Manitoba, at Churchill. The prairie provinces of the autumn wanderings are not marked, nor is North America as a whole. The Upper Missouri river and the Black Snake Hills of the 1840s book are not drawn.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3b",
+     "rngb",
+     "lead3",
+     "lead3b",
+     "con1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the north of central Canada, mainly in Nunavut and the Northwest Territories. The range reaches slightly into the north of Saskatchewan and Manitoba.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "For the winter it migrates to the United States: to the states of the Great Plains, between the south of South Dakota and the middle of Texas.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It sets off in spring around late February, and by May the birds reach their breeding grounds. The earliest reach the winter grounds in late October, but most come in November and early December.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Apparently the autumn journey is the looser one: birds regularly roam Canada’s prairie provinces until hard weather drives them south.",
+      "on": [
+       "wp:Migration/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngb",
+      "say": "An 1840s book says: “Found on the Upper Missouri. Not abundant.” The Upper Missouri is a river. By the book’s own account, the first one seen was obtained on May 4th, 1843, a little below the Black Snake Hills.",
+      "on": [
+       "range2",
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimate puts all its breeding birds together at 2 million.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Even so it was put on a list called the Audubon Watchlist: the Christmas Bird Counts held each year all over North America seem to show a decline in the birds seen.",
+      "on": [
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Why it has lately declined is something of a mystery. In winter it is fairly adaptable in where it lives and what it eats, and the places where it lives are isolated enough to lie beyond the reach of heavy human development.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Its breeding range is the boreal forests’ northern edge; possibly a change of habitat there is affecting the sparrow.",
+      "on": [
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In 1983 a banding station caught again a bird that had lived eleven years and eight months at the least: the oldest one known.",
+      "on": [
+       "wp:Longevity_and_mortality/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When birds in their first winter have feathers dyed black, so that the bib is made larger than it grew, they climb in rank above other young males and above females.",
+      "on": [
+       "wp:Sociality/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Startled by another animal, it flies up into a tree, usually calling in alarm; the article writes the call “weenk”. Threatened by another bird, it ducks down to the ground instead.",
+      "on": [
+       "wp:Longevity_and_mortality/p1/s6",
+       "wp:Longevity_and_mortality/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Males often gather at dusk and sing together.",
+      "on": [
+       "wp:Sociality/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name Harris’s sparrow honours Edward Harris, an American who studied birds as an amateur. He lived from 1799 to 1863.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1840s book says the bird’s discovery was due to Edward Harris, a friend who had travelled with the writer to the Upper Missouri river. The writer named the bird after him, “as a memento of the grateful feelings” he would always have for a friend so kind and generous.",
+      "on": [
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "That book’s scientific name for it is Fringilla Harrisii. The article’s is Zonotrichia querula.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "a watch list kept by a society, not the Red List; it names no Red List status and no year, and the small line under the population tells it as that list’s"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1840s book gives one bird’s measures in inches: 7 from the bill to the end of the tail, and 10 7⁄16 across the spread wings (“alar extent”).",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage also holds three fraction signs (one eighth, five eighths, seven eighths) that no font of a page carries; the box behind an “i” shows a passage whole, so the generator refuses every statement that rests on it; a request is written"
+  },
+  {
+   "say": "Its back is brown under heavy black streaks, and it has two white wing bars.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "cut for length when the page stood at 61 statements; Size and look keeps the breeding and the winter plumage"
+  },
+  {
+   "say": "Young birds show less black than any adult. Normally the throat and chin are white, with a black stripe beside the throat; across the breast runs a band of black, broad and smudgy.",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "left out for length; the page keeps to grown birds"
+  },
+  {
+   "say": "Its tail measures 7.6 to 8.8 cm.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a fourth row would crowd the ruler; the bill is the livelier measure beside the length and the wings. The wing chord and the tarsus stand in the same sentence"
+  },
+  {
+   "say": "It moults between July and September.",
+   "on": [
+    "wp:Description/p2/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In winter it can be mistaken for the Lapland longspur, which has a much shorter tail and keeps strictly to open ground.",
+   "on": [
+    "wp:Description/p2/s10"
+   ],
+   "why": "a matter for someone who tells birds apart in the field; the sentence’s words for feathers would need explaining"
+  },
+  {
+   "say": "Its breeding grounds typically hold spruce (white and black), American larch, dwarf willow and birch, shrubby tundra and wet meadows of sedge.",
+   "on": [
+    "wp:Habitat/p1/s3"
+   ],
+   "why": "a list of plants; the first Habitat line already has the spruce and the bogs"
+  },
+  {
+   "say": "Its winter range generally stays within tallgrass prairie and thin forests of oak and hickory; low hedges, brush piles and thick growth along streams draw birds that winter or migrate.",
+   "on": [
+    "wp:Habitat/p1/s6"
+   ],
+   "why": "says again, in other words, what the second Habitat line says"
+  },
+  {
+   "say": "It may also like to feed along country roads where marsh elder and giant ragweed grow.",
+   "on": [
+    "wp:Habitat/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Banff National Park’s records hint that in autumn, when bad weather blows them off course, the birds may follow mountain valleys.",
+   "on": [
+    "wp:Migration/p1/s3"
+   ],
+   "why": "a guess from the records of one park; the park is no land of the map"
+  },
+  {
+   "say": "While breeding, a bird typically forages by itself or with its mate.",
+   "on": [
+    "wp:Feeding_ecology/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "As extras it eats pine needles, blossoms and flower buds.",
+   "on": [
+    "wp:Feeding_ecology/p1/s6"
+   ],
+   "why": "weighed as a fun fact; the three that stand are livelier"
+  },
+  {
+   "say": "Less than a tenth of its winter food is anything but seeds and grain: invertebrates, of which leafhoppers make up as much as a quarter.",
+   "on": [
+    "wp:Feeding_ecology/p1/s11"
+   ],
+   "why": "the sentence writes the share with a sign for “less than”, which is no hedge the generator knows, so it could not stand on the ruler; as a line it was cut for length"
+  },
+  {
+   "say": "Testosterone by itself does not change the rank of a bird in winter.",
+   "on": [
+    "wp:Sociality/p1/s5"
+   ],
+   "why": "a word that would need explaining to a child of ten"
+  },
+  {
+   "say": "In winter it usually goes about in flocks of as many as several dozen; single birds regularly stray beyond the usual range and join flocks of other sparrows.",
+   "on": [
+    "wp:Sociality/p1/s7"
+   ],
+   "why": "cut for length; the Range has its map and three tiles"
+  },
+  {
+   "say": "The territory that a breeding pair sets up is about 2 ha in size.",
+   "on": [
+    "wp:Reproduction/p1/s1"
+   ],
+   "why": "one more figure in a part that already shows five"
+  },
+  {
+   "say": "Some 3 weeks after they fledge, the young no longer depend on their parents.",
+   "on": [
+    "wp:Reproduction/p1/s11"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "If the first clutch is destroyed a second may be laid, which usually keeps the parents brooding three days longer.",
+   "on": [
+    "wp:Reproduction/p1/s12"
+   ],
+   "why": "the sentence leaves unclear what the three days are counted from"
+  },
+  {
+   "say": "The young fledge between July 4 and July 13.",
+   "on": [
+    "wp:Reproduction/p1/s10"
+   ],
+   "why": "the sentence gives the two days without a year or a place; the figure of the days stands"
+  },
+  {
+   "say": "Land mammals take eggs and nestlings: Arctic ground squirrels above all, stoats too; American red squirrels are possible ones.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s2"
+   ],
+   "why": "the predators were cut for length; Conservation keeps the numbers, the decline and the life span"
+  },
+  {
+   "say": "On the breeding grounds the northern shrike is the chief predator of grown birds; merlins, parasitic jaegers and Canada jays may now and then take one too.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s4"
+   ],
+   "why": "as the line before"
+  },
+  {
+   "say": "Nesting adults call in alarm when a Canada jay comes near the nest, a sign that these jays might rob nests now and then.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s3"
+   ],
+   "why": "as the line before"
+  },
+  {
+   "say": "In its winter range hawks of two genera and house cats are possible predators.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s5"
+   ],
+   "why": "as the line before"
+  },
+  {
+   "say": "When threatened it also calls in alarm to warn others.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s8"
+   ],
+   "why": "the fun fact on its two ways of escape already has the alarm call"
+  },
+  {
+   "say": "The boreal forest has been logged heavily and harmed by more wildfire and poorer soil, both likely tied to the world’s changing climate.",
+   "on": [
+    "wp:Conservation_status/p1/s6"
+   ],
+   "why": "said of the forest in general, not of this bird; the page keeps the possible change of habitat in the small line before it"
+  },
+  {
+   "say": "It is also known to give a strong, metallic “chink” and a musical twitter that varies.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "Behaviour has its four tiles; the song is told in the page’s own words, so no block of Wikipedia’s words was needed"
+  },
+  {
+   "say": "Wikidata lists it as active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement names its source only by another item’s number; left out for length"
+  },
+  {
+   "say": "The game card prints a wingspan of 27 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card a page shows the nest alone; the article has the same 27 cm, which stands as the figure"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead; no picture file was opened.",
+  "The names: the card’s name, Qupanuaq, is the page’s name. The article calls the bird Harris’s sparrow and the book heads its account “Harris’ Finch”; the small line under the first line of the lead says so once, and the two scientific names (the book’s Fringilla Harrisii, the article’s Zonotrichia querula) stand under Its names. No source in hand says what the card’s name means or in which language it is, so the page says nothing of that.",
+  "The book’s year: the citation gives 1840–44 for the work (volume 7), and the passage itself dates the first specimen to May 1843, so the lines say “an 1840s book” and name no single year.",
+  "The book’s measures (size2) are not shown. The passage holds three fraction signs (one eighth, five eighths, seven eighths) that no font file of the build carries, and the box behind an “i” shows a passage whole: the generator refuses every statement that rests on it. A request is written. The measures would have agreed with the article’s: 7 inches to the end of the tail is about 17.8 cm (the article: 17 to 20 cm), the spread of the wings about 26.5 cm (the article and the card: 27 cm), the bill half an inch along its ridge (the article: 1.1 to 1.4 cm).",
+  "The bill’s colour: the article has breeding birds with showy pink bills; the book’s adult male has a dusky bill. Both stand in one tile of Size and look, each as its source’s. The page does not try to explain the difference.",
+  "First description and discovery: the article sets the first nest (1931) 91 years after the first description, which reckons to 1840. The book’s writer got his first specimen in May 1843, credits the discovery to his friend Harris and names the bird after him; he seems not to have known of an earlier description. The page tells each as its source’s (the 91 years as a figure, the book’s story under Its names) and reckons no year itself.",
+  "The map rests on sentences alone. The book’s words for the range name the Upper Missouri: in another passage the writer speaks of his journey to the Upper Missouri river, so the name is the river’s and not the state’s, and a river is not filled. The Black Snake Hills, below which the first specimen was got, are no area of the set. Both stand in a line of the Range and in the line under the map.",
+  "Canada is filled in its parts: the opening names Nunavut and the Northwest Territories as where the breeding range mainly lies (one place, clause “named”). Manitoba and Saskatchewan are named for a slight reach into their north; by the answer of 7 Dec 2026 a small part may be left unfilled, and they are, so that the breeding fill does not run down to the border of the United States. The first nest was found at Churchill in Manitoba (one town); the line under the map says so. Filled whole by the clause “part”, the two provinces would be “Breeds”.",
+  "The United States: the sentence on the winter names that land’s Great Plains states, a part for which the set has no area, and gives South Dakota’s south and the middle of Texas as the two ends of the stretch. The main part of the land (the smallest area that holds those states; not Alaska or Hawaii) is filled whole as “Winters”, clause “part”, as the answer of 7 Dec 2026 says for a part the set does not have. The two states are ends of a range, not places of their own; filled by themselves they would stand apart from each other, with the unnamed states between them plain. The line under the legend names the part and both ends.",
+  "The prairie provinces of Canada (autumn wandering) are named as a group and for birds on the way, not as a breeding or a winter land: not marked. Banff National Park is a park and went to the candidates. North America is named in two lines in passing (the least studied sparrow; where the yearly counts are held) and is not filled as a continent.",
+  "The status is Wikidata’s: near threatened, from the Red List’s edition 2021.3. The article’s sentence on the status names the same one and no year (status_read). The sentence on the watch list of the Audubon society names no Red List status; it is told in a small line as that list’s and is named in status_read as well.",
+  "The days until the young fledge: the sentence gives 8 to 10 days, with “about”, and does not say from which day they are counted; the name over the figure says no more than the sentence. The two dates in July that it adds are left out.",
+  "The ruler under Food sets two shares of different things side by side (seeds among what breeding birds had eaten; gleaning from the ground among the foraging seen in nesting time). Each row is named for what it is.",
+  "The ruler under Nesting sets an egg and a new chick against the bird’s own weight. The sentence with the 26 to 49 g does not say that these are grown birds, so the row is named “The bird’s own weight”. The egg’s row says “An egg” and not “on average”: in the sentence the average is said of the egg’s size, and the weight is given with “approximately”.",
+  "“Riparian” is told as “riverside”, “larval invertebrates” as the larvae of invertebrates, “linear dominance hierarchies” as a pecking order with one bird above the next.",
+  "Whose words stand in quotation marks: the book’s own words are quoted inside four lines (the search for the nest, the adult male, the two short sentences on where it was found, the naming). Of the article’s words only the alarm call “weenk” is quoted, and its line says that the article writes it so; the jump fights and the Audubon Watchlist, which the article sets in quotation marks, stand without them, since the sources say that words in quotation marks are a book’s unless the page marks them as Wikipedia’s.",
+  "Food pictures: grain under “seeds”, a cherry under “fruits” (a stand-in, named under the pictures) and an ant under “ants”; all three pairs were read before, so no picture waits for a reader.",
+  "Wikidata’s range map image is a file with no source and is not shown; its statement that the bird is active by day names its source only by an item’s number and went to the candidates.",
+  "Length: 60 statements; the words on the face are above the guide’s aim (the legend, the two lines of the map, three rulers and the fixed lines are counted too). Twenty-eight further facts were weighed and stand under candidates."
+ ]
+}

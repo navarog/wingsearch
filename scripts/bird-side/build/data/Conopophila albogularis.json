@@ -1,0 +1,476 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Conopophila albogularis",
+ "common": "Rufous-Banded Honeyeater",
+ "card": {
+  "id": 338,
+  "common": "Rufous-Banded Honeyeater",
+  "set": "oceania",
+  "points": 0.0,
+  "wingspan_cm": 22,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "nectar": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Honeyeaters have a brush-tipped tongue that they use to gather nectar from flowers.",
+  "power": "Discard 1 [invertebrate]. If you do, gain 1 [nectar] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     0
+    ],
+    [
+     217,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "ENTOMOPHILA ALBOGULARIS, Gowia. White-throated Honey-eater.",
+     "text": "ENTOMOPHILA ALBOGULARIS, Gould. White-throated Honey-eater.",
+     "differences": [
+      {
+       "text_layer": "Gowia.",
+       "scan": "Gould."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Entomophila albogularis”, “White-throated Honey-eater”: the card’s bird under its older genus; Gould named the species, and its chest is “reddish buff”",
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     4
+    ],
+    [
+     217,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "‘I first met with it,” says Mr. Gilbert, “on Mayday Island in Van Diemen’s Gulf, where it appeared to be tolerably abundant; I afterwards found it to be equally numerous in a large inland mangrove swamp near Point Smith.",
+     "text": "“I first met with it,” says Mr. Gilbert, “on Mayday Island in Van Diemen’s Gulf, where it appeared to be tolerably abundant; I afterwards found it to be equally numerous in a large inland mangrove swamp near Point Smith.",
+     "differences": [
+      {
+       "text_layer": "‘I first",
+       "scan": "“I first"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up"
+   ],
+   "by": "John Gilbert, as Gould gives him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     6
+    ],
+    [
+     217,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "It is an extremely active little bird, constantly flitting from branch to branch and taking irregular flights, during which it utters its pretty Goldfinch-like song; it also pours forth its agreeable melody for a length of time without intermission while sitting on the topmost branches of the trees. [never observed it in any other than swampy situations, or among the mangroves bordering the deep bays and creeks of the harbours; small breaks in the mangroves formed by little coves or bays having a narrow entrance, and thus secluded from the effects of every wind, are the situations it chooses for the purpose of rearing its young.",
+     "text": "It is an extremely active little bird, constantly flitting from branch to branch and taking irregular flights, during which it utters its pretty Goldfinch-like song; it also pours forth its agreeable melody for a length of time without intermission while sitting on the topmost branches of the trees. I never observed it in any other than swampy situations, or among the mangroves bordering the deep bays and creeks of the harbours; small breaks in the mangroves formed by little coves or bays having a narrow entrance, and thus secluded from the effects of every wind, are the situations it chooses for the purpose of rearing its young.",
+     "differences": [
+      {
+       "text_layer": "[never observed",
+       "scan": "I never observed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up"
+   ],
+   "by": "John Gilbert, as Gould gives him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     12
+    ],
+    [
+     217,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "Its small pensile nest is suspended from the extremity of a weak projecting branch in such a manner that it hangs over and at about two feet from the water, the bird always selecting a branch bearing a sufficient number of leaves to protect the entrance, which is invariably at the top; in form the nest is deep and cup-like, and is composed of narrow strips of the soft paper-like bark of the Melaleuce, matted together with small vegetable fibres, with which also the nest is firmly bound to the branch; the inside is slightly lined with soft grass.",
+     "text": "Its small pensile nest is suspended from the extremity of a weak projecting branch in such a manner that it hangs over and at about two feet from the water, the bird always selecting a branch bearing a sufficient number of leaves to protect the entrance, which is invariably at the top; in form the nest is deep and cup-like, and is composed of narrow strips of the soft paper-like bark of the Melaleucæ, matted together with small vegetable fibres, with which also the nest is firmly bound to the branch; the inside is slightly lined with soft grass.",
+     "differences": [
+      {
+       "text_layer": "Melaleuce,",
+       "scan": "Melaleucæ,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up"
+   ],
+   "by": "John Gilbert, as Gould gives him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     17
+    ],
+    [
+     217,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "The eggs appear to vary from two to three in number, as I found a nest in the latter part of November and another in the early part of December which contained three in each, while a third procured towards the end of January had only two; they are rather lengthened in form, and not very unlike those of Malurus cyaneus in the colour and disposition of their markings; their ground colour being white, thinly freckled all over with bright chestnut-red, particularly at the larger end; they are nine lines long and six lines broad.",
+     "text": "The eggs appear to vary from two to three in number, as I found a nest in the latter part of November and another in the early part of December which contained three in each, while a third procured towards the end of January had only two; they are rather lengthened in form, and not very unlike those of Malurus cyaneus in the colour and disposition of their markings; their ground colour being white, thinly freckled all over with bright chestnut-red, particularly at the larger end; they are nine lines long and six lines broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up"
+   ],
+   "by": "John Gilbert, as Gould gives him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     22
+    ],
+    [
+     217,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "During the breeding-season it exhibits considerable pugnacity of disposition, and instead of its usual pretty note, utters a chattering and vociferous squeaking; at other times it is rather familiar and may be easily approached. “« The stomach was very small, but tolerably muscular, and its food consisted of insects generally.”",
+     "text": "During the breeding-season it exhibits considerable pugnacity of disposition, and instead of its usual pretty note, utters a chattering and vociferous squeaking; at other times it is rather familiar and may be easily approached. “The stomach was very small, but tolerably muscular, and its food consisted of insects generally.”",
+     "differences": [
+      {
+       "text_layer": "“« The stomach",
+       "scan": "“The stomach"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up"
+   ],
+   "by": "John Gilbert, as Gould gives him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     27
+    ],
+    [
+     217,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "Head dark grey; all the upper surface brown; wings and tail darker brown; primaries, secondaries and — basal half of the tail-feathers margined with wax-yellow; throat pure white; chest and flanks reddish buff; centre of the abdomen and under tail-coverts white; irides bright reddish brown; bill blackish grey; feet bluish grey.",
+     "text": "Head dark grey; all the upper surface brown; wings and tail darker brown; primaries, secondaries and basal half of the tail-feathers margined with wax-yellow; throat pure white; chest and flanks reddish buff; centre of the abdomen and under tail-coverts white; irides bright reddish brown; bill blackish grey; feet bluish grey.",
+     "differences": [
+      {
+       "text_layer": "secondaries and — basal",
+       "scan": "secondaries and basal"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     31
+    ],
+    [
+     217,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "The figures are those of the two sexes, and the nest of the natural size.",
+     "text": "The figures are those of the two sexes, and the nest of the natural size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     4
+    ],
+    [
+     217,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "Tuis new species is a native of the northern portion of Australia.",
+     "text": "This new species is a native of the northern portion of Australia.",
+     "differences": [
+      {
+       "text_layer": "Tuis new",
+       "scan": "This new"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n216/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "voice1",
+     "size1",
+     "nest1",
+     "food1",
+     "size2",
+     "nest2",
+     "range1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 217,
+   "parts": [
+    "Me-lud-be-re, Aborigines of Port Essington."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "voice1",
+  "size1",
+  "nest1",
+  "food1",
+  "size2",
+  "nest2",
+  "range1"
+ ]
+}

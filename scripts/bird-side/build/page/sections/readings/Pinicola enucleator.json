@@ -1,0 +1,972 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much fruit there is changes from year to year. The pine grosbeak, like many birds that live in the subarctic, is “irruptive”: in an irruption year, birds can go long distances to look for food, and reach places farther south, lower down the slopes, or both, than is usual in years when the fruit crop is large.",
+   "key_sha256": "b92064afd561cc1b320e4d395bf2a076b2ca73e5b5f436e9b0e3169afd59a846",
+   "note": "Matches 'fruit-crop abundance […]', 'subarctic-resident', 'can move long […]' and 'farther south and […]'. The hedge 'can' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a large finch, found in conifer woods, and among the true finches, its family, it ranks with the largest species.",
+   "key_sha256": "4c2bde7e864431fa30e62c054e97a8c0e3baf3ea630ed94bc36417d5ff508fea",
+   "note": "Rests on 'a large member […]', 'found in coniferous woods' and 'one of the […]'. 'Ranks with the largest' keeps the 'one of'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book of British birds calls it “at the utmost a very rare visitor” to the British Islands.",
+   "key_sha256": "b3752963d29a3f39d99853e522bdf58a2e4e7a046297f3faad54cedcb83582cc",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899, and it quotes 'at the utmost a very rare visitor to the British Islands' exactly.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 20–25.5 cm",
+   "key_sha256": "e8551e37a957447a65fc68c711302123e2bc8ccb86fa9b529cc789eb24e508f4",
+   "note": "'measures from 20 […] ... in length'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 52–78 g",
+   "key_sha256": "c1a256ed0c1e3c5de28d0d66791dc03021d48cb7b41fa102376359cce8a5fa96",
+   "note": "'weighs from 52 […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 33 cm",
+   "key_sha256": "fdc3dd74643b2be82893319766f6744a94e42aca82402e5b9229e22162d2ae69",
+   "note": "'The pine grosbeak's […])'. The figure is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has a large bill. Its wings are black with white bars, and its tail is black, long and forked.",
+   "key_sha256": "71e2e87cc803de82f52084d34c451b4e4f55fd02b3348daec68eccb347e9bb95",
+   "note": "'Adults have a […]'. Nothing is added.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds show less contrast in their plumage overall. They look shaggy while moulting the coloured feathers of the head.",
+   "key_sha256": "3cc16374757ce221e59091be7d406fac43b18b50cdd5f96140fa57202e241fe4",
+   "note": "'Young birds have […]'. The line follows it closely.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is rose-red on head, back and rump. An 1899 book has his under parts rose-red as well, turning to grey on the flanks.",
+   "key_sha256": "b0005d32f00d8b0eea6448ef71f02381d1d7d60ba2d315bbc67472c81651f17a",
+   "note": "'Adult males have […]', and the 1899 book has 'under parts rose-red, turning to grey on the flanks and vent'. Leaving out 'vent' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "plum1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown female has an olive-yellow head and rump; her back and under parts are grey. The 1899 book says that where the male is rose she is “more or less golden-yellow”, except on her slate-grey back.",
+   "key_sha256": "049d3e57d6ae0572fdc0eda193f9b778ee3fe322a53717f59c15f72dfdd695ea",
+   "note": "'Adult females are […]', and the 1899 book has 'rose tint is replaced by a more or less golden-yellow, except on the back, which is slate-grey'.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "plum2"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in conifer forests: the boreal forests of North America and of the north of Eurasia.",
+   "key_sha256": "1e00c8942dbf09d7c96452d4517a00cebe6eb87e567a4e40f3c36bef7d574347",
+   "note": "Grounds: \"The breeding habitat […]\" and \"breed in the […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book puts its home mainly in the conifer country near the Arctic Circle. Sometimes, it says, the bird goes on into the birch woods as far as 70° north, as at Pulmak in Lapland.",
+   "key_sha256": "00acefce5d44c11fe07a5418e0d6726255e3f998def403b7b588229f4d512cb8",
+   "note": "The 1899 Saunders manual says \"principally in the conifer region near the Arctic circle; but sometimes, as at Pulmak in Lapland, it extends to the birch woods as far as 70° N. lat.\". The line keeps both hedges, \"mainly\" and \"sometimes\".",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its food is partly insects, but mainly buds, birch catkins, seeds and berries of various kinds.",
+   "key_sha256": "4935533b3822c5f1fa71e4b0fc4c61cc148a44c9cf225cb076ed0c8106fc1797",
+   "note": "The 1899 book says \"partly of insects, but mainly of buds, birch-catkins, seeds and various berries\". The line follows it closely and keeps its hedges.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a fruit-eater, most of all in winter. Small fruits are its favourites, for instance those of rowans, which the New World calls mountain-ashes.",
+   "key_sha256": "83b2e7740fe8e38966992b823ad081c6ed250b14b9b327b364d5e88a41321e99",
+   "note": "The source says \"a frugivore, especially […])\". \"Most of all in winter\" and \"favourites\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is set on a level branch of a conifer, or in a fork.",
+   "key_sha256": "941721cd1a10961efc8375b109fe4dac07b6baa7158008ff850e2660a351bd65",
+   "note": "The source says \"on a horizontal […]\". \"Level\" is a plain word for \"horizontal\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book likens the nest to a bullfinch’s: birch twigs woven together on the outside, a lining of fine stiff grass. It is usually placed near the trunk, the book says, on level branches of a fir or a birch.",
+   "key_sha256": "729f47d6966f040ac348b5bdeff75ae59f0b1534740860e3badb6f9a1fa3b776",
+   "note": "The 1899 book says \"similar to that of the Bullfinch… interlaced birch-twigs… lining of fine stiff grass… usually placed on the horizontal branches of a fir or a birch-tree, near the bole\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs as deep greenish-blue, with spots of brownish-purple.",
+   "key_sha256": "88010a1b67495b71bf4c6013c8195d840e7e6f6a7417ac1e10cf67641a933f07",
+   "note": "The 1899 book says \"deep greenish-blue, spotted with brownish-purple\". The line leaves out the clutch size and the measurements, which is allowed.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice varies from one region to another. Among its sounds is a whistle written “pui pui pui”, or else “chii-vli”.",
+   "key_sha256": "746e901103eb88e4ec36e725eb1a58e9d4e186586fb2c9badfd1e7e449863c3b",
+   "note": "The source says \"geographically variable, and […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is a warble, short and musical; an 1899 book has it described as loud and flute-like.",
+   "key_sha256": "3f334f012fe876c80aca79ae4c79c8ba9cf49054c21e77d6c6a2e32849e5768b",
+   "note": "The Wikipedia ground says \"a short musical warble\". The 1899 book says \"has been described as loud and flute-like\", which the line correctly reports as a description the book gives.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "flight1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls its flight “undulating”: wavy, rising and falling.",
+   "key_sha256": "e7a1c73140656bfdfe38cc474a7e7753e773b9f8aa838f43aaaff92d5bf9f724",
+   "note": "The 1899 book says \"the flight is undulating\". \"Wavy, rising and falling\" only explains the word in plainer terms.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Away from the nesting season, flocks of them often feed together.",
+   "key_sha256": "34558912c62f0101620bb79f5656d1a7af4aa37aa683360442d720017605e49c",
+   "note": "The line keeps \"often\" and the time, \"Outside of the […]\", of \"they often feed […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: “Russia”, named beside Siberia, is drawn as Russia in Europe. It is filled whole, which is more land than the book’s “Northern Russia”",
+   "key_sha256": "475d5deecdfc31585b3eb5c20b43f5d6ca3cd48bbc98bb1e09d1dc41460d6c3f",
+   "note": "The book does say \"plentiful in Northern Russia, across Siberia\". The line states the page's ruling and openly says the fill is more land than the book's \"Northern Russia\".",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls the bird rare there and names the season of its visits. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land where a book calls the bird rare is filled, for rare is not a straggler, and a visitor of one season is listed under that season",
+   "key_sha256": "f8f73eae334118ea87219f6db227b7f3a2b53012b290f9b109ab874aa14fc140",
+   "note": "The book's \"only a rare winter-visitor\" to Denmark calls the bird rare and names the season. The rest of the line states the page's ruling and claims nothing of the book beyond that.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Russia in Europe is filled whole though the book says “Northern Russia”, and Russia in Asia whole though the book takes the bird no farther south there than Lake Baikal. Denmark’s main part is listed under “Winters” though the book calls the bird only a rare winter-visitor there. The book also has the bird in the Arctic and sub-Arctic forests of America: Canada and Alaska are filled for a sentence of Wikipedia’s, which names them. “About this map” lists other places of the book’s that are not drawn.",
+   "key_sha256": "1ae3dd62863a0ee91a897040284921ffa6d4caf87c77b2ba8f494a52699b6446",
+   "note": "This matches the book's \"Northern Russia\", \"as far south as Lake Baikal\", \"only a rare winter-visitor\" and \"throughout the Arctic and sub-Arctic forests\". It also matches the legend, which fills Alaska and Canada for Wikipedia's words and lists the other places of the book's as not drawn.",
+   "rests_on": [
+    "habitat1",
+    "habitat3",
+    "habitat4",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in conifer woods: in Alaska, in Canada and in the mountains of the western United States, and also in the subarctic part of Fennoscandia and on across the Palearctic, as far as Siberia. Over most of its range it stays the whole year; in the far north, or when food is hard to find, birds may migrate farther south.",
+   "key_sha256": "74a4afd771abe610d8e4cc89d3c6be04c5088b59654b7577134e1539eaf7883d",
+   "note": "The line follows \"coniferous woods across […]… subarctic Fennoscandia… to Siberia\". It keeps the hedges of \"permanent resident through […]\" and \"they may migrate […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the New World its usual winter range lies in the United States: the north of the Great Lakes region and the north of New England. In irruption years more birds travel to the southern parts of the boreal forests. Some move on farther south, and can then turn up well south of that usual range.",
+   "key_sha256": "88646ea91e6aaa4bf328054add1d340f2ca3ba52c535020997c4a271167a3f29",
+   "note": "The line follows \"typical winter distribution […]\" and \"they can occur […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the temperate parts of Europe it counts as a very rare vagrant. Germany as a whole, for example, has recorded at most 4 birds in a year since 1980, and often none.",
+   "key_sha256": "c37a5d43e033ac713e9ea7d6fdad3c38cc738538c60d3a349b37adc5c8bcdb88",
+   "note": "The line keeps \"very rare vagrant […]\" and \"not more than […]… since 1980\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the bird plentiful in Northern Russia and across Siberia to Kamchatka, as far south as Lake Baikal. In America, it says, the bird is found throughout the Arctic and sub-Arctic forests, and migrates south in winter to California, Colorado and the northern parts of the Eastern States.",
+   "key_sha256": "923e72b3231f2119536242f3a50c89b1bb83bc5bfc56656e509a0b73af2bb1f8",
+   "note": "The 1899 book says \"plentiful in Northern Russia, across Siberia to Kamchatka, and as far south as Lake Baikal\". It also says \"occurs throughout the Arctic and sub-Arctic forests, migrating southward in winter to California, Colorado and the northern portions of the Eastern States\".",
+   "rests_on": [
+    "habitat3",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To Denmark, the same book says, it is only a rare winter visitor; in north-eastern Germany, Silesia and Poland it appears irregularly, even in conifer woods that would suit it. In the Kuril islands it had been obtained as a straggler.",
+   "key_sha256": "39e8217f1507ec94050ba37746d8e2db8c305cca67100f65f7cc50c5181da50b",
+   "note": "The book says \"only a rare winter-visitor\" of Denmark and \"occurrences, even in the suitable conifer woods… are irregular\" of the other lands. It also says \"as a straggler it has also been obtained in the Kuril islands\".",
+   "rests_on": [
+    "habitat1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book called the bird plentiful in Northern Russia and on across Siberia.",
+   "key_sha256": "df5c94026ff99f0d50f6be7def14807e62a8d9c23e7ddec27ed9299cb9962471",
+   "note": "The 1899 book says \"the bird is plentiful in Northern Russia, across Siberia to Kamchatka\".",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season male and female both grow pouches, called gular pouches. They store seeds in them and then feed the seeds to their young.",
+   "key_sha256": "5d68e9d7c0d7907da46a8d9f5a81f9abb76d2613ea55c35349eec894249ec80a",
+   "note": "The line matches \"When breeding both […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book thanks John Wolley for the first knowledge of this bird’s nesting and eggs: he discovered its breeding places in Lapland.",
+   "key_sha256": "d67b7fc8b07cc76d78214c95d90cf03469b470b1bf40b59e632fc12c559fb9db",
+   "note": "The 1899 Saunders passage says \"For the first knowledge of the nesting and eggs... we are indebted... to... John Wolley, who discovered the breeding-haunts of this bird in Lapland.\" The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pinicola, the name of its genus, is made of two Latin words: pinus, for a pine tree, and colere, for dwelling. Its second name, enucleator, goes back to enucleare, a Latin word for taking the kernel out.",
+   "key_sha256": "796c59f8f5cf4a698ce66d77cc41255b899601826746e4c8d74c250e9228e238",
+   "note": "The line matches \"combines the Latin […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described it in 1758. He named it Loxia enucleator.",
+   "key_sha256": "ea4e0113697335974aed0b18ac574862691dac8a4a0fff1301f316a4fe3323aa",
+   "note": "The line matches \"formally described in […]\". Leaving out the tenth edition is not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Pine-Grosbeak” and names the bird Pyrrhula enucleator. Pyrrhula is the genus of the bullfinches, and the article counts them as the pine grosbeak’s sister group.",
+   "key_sha256": "19f9daeec0524766cb063df8a69c32b0e6ede11b02fa7025b333b6d3d806a4e2",
+   "note": "The 1899 heading reads \"THE PINE-GROSBEAK. Pyrrhula enucleátor\". The article says \"a sister taxon […]\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today the genus Pinicola holds no other species. Louis Pierre Vieillot, an ornithologist from France, set the genus up in 1808.",
+   "key_sha256": "e8aa6ce18f31bcad8622bb7ed72cbb801fca9f0970f3a5ac7181033a74682590",
+   "note": "The line matches \"It is now […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Pine grosbeak”, the revision of 23 November 2026: no sentence speaks of either. Wikidata, item Q214571, as it stood on 14 November 2026: the status, and nothing on either. Saunders, 1899, pp. 199–200: only that the bird was plentiful in Northern Russia and Siberia.",
+   "key_sha256": "6664376a85804f90e75df00e43770c68c3fdf2d43fdc8732074c18401725b51e",
+   "note": "No sentence, list, caption or box row of the article speaks of a threat or a rise or fall in numbers; the box gives only the status Least Concern. Wikidata has only P141 and a map. Saunders' habitat3 says the bird is \"plentiful in Northern Russia, across Siberia\", which the line sums up fairly."
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are an 1899 book’s.",
+   "key_sha256": "a77d1106fbae9dbfbf47275ec2c21ee545d2636009549315d2b17c212030f15d",
+   "note": "The words insects, seeds and berries all stand in the 1899 food passage (\"various berries\"). The beetle picture is judged a stand-in, and the line says only that it \"stands for\" insects.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at the utmost a very rare visitor to the British Islands”, and the map does not draw it: the book allows the bird there as a very rare visitor at the most: a stray guest, and a land of strays is not filled.",
+   "key_sha256": "45543f52db6c70ade722572a76819464449c834fef9d0efe8a7bd6e86d45e892",
+   "note": "The book says \"at the utmost a very rare visitor to the British Islands\", so leaving the land unfilled as a land of strays is right.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its occurrences, even in the suitable conifer woods of North-eastern Germany, Silesia, and Poland, are irregular”, and the map does not draw it: the book says the bird turns up in those lands only irregularly; it tells of no home and of no season there.",
+   "key_sha256": "a71c8f8c923ed67e93c3c2aadef76839f74fb4945b7a2c94421e20ccc6cc1dad",
+   "note": "The book says \"its occurrences, even in the suitable conifer woods of North-eastern Germany, Silesia, and Poland, are irregular\". It names no home and no season for those lands; Denmark's winter visits are a separate clause.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “as at Pulmak in Lapland”, and the map does not draw it: Pulmak is one place, and Lapland, the far north of more than one land, is not filled under that name.",
+   "key_sha256": "527171f3b2eaf3202a976689db15b1e47c74173bb10258a44324edc833650c42",
+   "note": "The book says only \"as at Pulmak in Lapland, it extends to the birch woods as far as 70° N. lat.\". Leaving it undrawn is sound, but nothing in the grounds says Lapland is \"the far north of more than one land\", so that reason is added.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as a straggler it has also been obtained in the Kuril islands, to the north of Japan”, and the map does not draw it: the book calls the bird a straggler there, and names Japan only to say where the islands lie.",
+   "key_sha256": "8e55b8a3be31f4254909a243221c37565077908104cd2e6f1a9f47776cf09ae3",
+   "note": "The book says \"as a straggler it has also been obtained in the Kuril islands, to the north of Japan\". The bird is a straggler there, and Japan is named only to place the islands.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “migrating southward in winter to California, Colorado and the northern portions of the Eastern States”, and the map does not draw it: a limit (“southward … to”): the words say how far south the bird comes in winter.",
+   "key_sha256": "a9e00e27f1cd6ddec3dc021d5e90f6f73e1e620fcc355083df78bcdc4be904c7",
+   "note": "The words \"migrating southward in winter to California, Colorado and the northern portions of the Eastern States\" give how far south the bird goes in winter, which is a limit under the page's rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Russia in Europe and Russia in Asia are filled from a book of 1899, each whole; the same book gives Denmark (main part) its “Winters”, though it calls the bird only a rare winter-visitor there, and a line below, from the article, has the bird as a very rare vagrant in the temperate parts of Europe. Alaska, Canada, the United States (main part) and, for “subarctic Fennoscandia”, Norway (main part), Sweden and Finland are marked for a sentence of Wikipedia’s. Each is filled whole, though of the United States the sentence names only the mountains in the west, and of Fennoscandia only the subarctic part. Not filled: Germany, Silesia and Poland, where the lines below tell of a very rare vagrant and of irregular visits, the Kuril islands and the British Islands. The winter lands of the lines below get no mark of their own: the Great Lakes region, New England, California, Colorado and the Eastern States lie in the United States, which is marked “Lives”.",
+   "key_sha256": "92a1fa13d24d47941b2f05905c536a337706926b59df1cf60d73ccf3f4b332a5",
+   "note": "Each part matches the grounds. The fills match the map line (Lives for the Russias, Alaska, the United States, Canada, Norway, Sweden and Finland; Winters for Denmark). Denmark is \"only a rare winter-visitor\", the article has \"a very rare […]\", the Wikipedia sentence names \"western mountains of […]\" and \"subarctic Fennoscandia\", and the winter places lie in the United States, which is marked Lives.",
+   "rests_on": [
+    "habitat3",
+    "habitat3",
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "name1",
+    "habitat3",
+    "wp:lead/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat3",
+    "habitat4",
+    "habitat1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the bird is plentiful in Northern Russia”. The legend’s word rests on: This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: “Russia”, named beside Siberia, is drawn as Russia in Europe. It is filled whole, which is more land than the book’s “Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a0431d97c35daef70fdb9a22ff48812cfa0a4aa9d9fc3b166a2b12061ceedd98",
+   "note": "The book says \"the bird is plentiful in Northern Russia\", and the ruling of 7 Dec 2026 draws \"Russia\" named beside Siberia as Russia in Europe. The book means only the north, which is no fault under the rule.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “across Siberia to Kamchatka”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b36e3df7077e273d723f5d15008c560aa000d5c26ca0a97e92a316617e83533c",
+   "note": "The book says the bird is \"plentiful ... across Siberia to Kamchatka\", which places it in Asian Russia. The book means only a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “To Denmark the Pine-Grosbeak is only a rare winter-visitor”. The legend’s word rests on: The book calls the bird rare there and names the season of its visits. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land where a book calls the bird rare is filled, for rare is not a straggler, and a visitor of one season is listed under that season. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a30f2923172545a41307ec49f34bbf2a33ae50186cb7878206709c55a6bf26ef",
+   "note": "The book says \"To Denmark the Pine-Grosbeak is only a rare winter-visitor\". Under the ruling of 7 Dec 2026, rare is not a straggler, and a winter visitor goes under Winters.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e7d503a5b2b2f2df4c50461f05afcd6f5f1cee799fbcf05a85e5c5aa82253c9c",
+   "note": "The sentence says \"It is found […]\", with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “western mountains of the United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1ab8d1915e58b3a0fc45414af5e25374866c72bb163cc18357980b91132ad09f",
+   "note": "The sentence says it \"is found […]\". That is only a part of the land, which the line itself discloses and the page's rule fills whole.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "54aac739f21428b45cd8e0ec084e08012dabf545b8adb617f6dace320b9ba565",
+   "note": "The sentence says it \"is found […] ... Canada\", with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Norway (main part)”, “Sweden” and “Finland” are filled and listed under “Lives”, for these words of Wikipedia’s: “subarctic Fennoscandia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7851eedb8f26ddc8933566116054bad4a6c5732708e2cab4a7ff726462faa2f4",
+   "note": "The sentence says only \"subarctic Fennoscandia\". That is a region spanning several lands, not a named part of Norway, Sweden or Finland. The grounds do not show that each of the three areas holds part of it, so filling all three whole under the part-of-a-land clause is not clearly carried.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A big finch that can travel far for food",
+   "key_sha256": "c19b9a4abc06e06aa7a621501861eefb782d7e01f1bc86f83b699accd2b66850",
+   "note": "\"A large member […]\" and \"individuals can move […]\" in irruption years carry the title. Its \"can\" keeps the hedge.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8b4412519f46ac81f4a9cc9483a50f836e688f23fee43fee90f20b3b4e44b87c",
+   "note": "\"It measures from […] ... in length\" is the length figure the row names.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "36a82e38968d64db8e5314ce0e3a7d9675da65d4f3f5c6263e39444251f25197",
+   "note": "\"The pine grosbeak's […])\" is the spread wings, correctly named.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing alone (an 1899 book)",
+   "key_sha256": "75d4d32d4e0c7db1c2b416cf6705af6a666167799721d9a23b2d9f54a6ea46db",
+   "note": "Saunders 1899 gives \"wing 4·25 in.\", which is 10.8 cm, for one wing. The row names the right kind of source and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b94e415a96e96b69075c4db99cc7bdcb0ebda3b1a291bc581bc0592557fe348b",
+   "note": "Everything under the title is size figures or plumage and shape description (\"Adults have a […]...\", the male and female colours), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "number1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s6",
+    "plum1",
+    "wp:Description/p1/s7",
+    "plum2"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "6ff53e90ba898c1a2e79c1fe40bbd531f5f3b355d2a71b0d6d9b24d25ccf28cf",
+   "note": "Saunders 1899: \"The 4 eggs are deep greenish-blue...\". It gives the number of eggs as laid in the nest, which is what \"Eggs in a clutch\" names.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "7de56c9a6511b3d8d14170dc9e451b07e492d0d3f042f7e580955286c28d9a87",
+   "note": "The figure rests on Howard Saunders, An Illustrated Manual of British Birds, 1899, a book of that year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "656a28b219d3f7c198bf617ddc2ae5bf074a71cdf7400a641ce7b2a45412285c",
+   "note": "What stands under the title is voice (\"pui pui pui\", the song) and behaviour (\"the flight is undulating\", \"they often feed […]\").",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "voice1",
+    "voice1",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “as at Pulmak in Lapland”, and the map does not draw it: the book names one place there, Pulmak, and Lapland is not filled under that name.",
+   "key_sha256": "aa8d23dcbbfb1a00478b6c4bff513bfb6596d19f27ef1389a4d587fa1ed9ba6e",
+   "note": "The book's words \"sometimes, as at Pulmak in Lapland, it extends to the birch woods as far as 70° N. lat.\" name one place, Pulmak, within Lapland, as the note says. That Lapland is not filled stands only in the note's own account of the page, and nothing in the grounds goes against it.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the areas “Norway (main part)”, “Sweden” and “Finland” are filled and listed under “Lives”, for these words of Wikipedia’s: “subarctic Fennoscandia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c35a8f15461dc6613aee68706f948ef8f27d20a023c98db95931e3b7cf428597",
+   "note": "The sentence says only \"subarctic Fennoscandia\", a region that is not one of the map's areas. It is cut down by \"subarctic\", so it does not clearly carry filling the whole of Norway (main part), Sweden and Finland under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Russia in Europe is filled whole though the book says “Northern Russia”, and Russia in Asia whole though the book takes the bird no farther south there than Lake Baikal. Denmark’s main part is listed under “Winters” though the book calls the bird only a rare winter-visitor there. The book also has the bird in the Arctic and sub-Arctic forests of America: Canada and Alaska are filled for a sentence of Wikipedia’s, which names them. “About this map” lists other places of the book’s that are not drawn.",
+   "key_sha256": "6f353e19cc60426a9603f24608484c5159eacc3f6fa641e332a94c294cbcc76c",
+   "note": "The legend fills Russia (in Europe) for \"plentiful in Northern Russia\", Russia (in Asia) for \"across Siberia to Kamchatka… as far south as Lake Baikal\", and Denmark under Winters for \"only a rare winter-visitor\". Canada and Alaska are marked for Wikipedia's words, and the map lists the book's other places as \"Named in the book, not drawn\", which the line calls \"About this map\".",
+   "rests_on": [
+    "habitat1",
+    "habitat3",
+    "habitat4",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Russia in Europe and Russia in Asia are filled from a book of 1899, each whole; the same book gives Denmark (main part) its “Winters”, though it calls the bird only a rare winter-visitor there, and a line below, from the article, has the bird as a very rare vagrant in the temperate parts of Europe. Alaska, Canada, the United States (main part) and, for “Fennoscandia”, Norway (main part), Sweden and Finland are marked for a sentence of Wikipedia’s. Each is filled whole, though of the United States the sentence names only the mountains in the west, and of Fennoscandia only the subarctic part. Not filled: Germany, Silesia and Poland, where the lines below tell of a very rare vagrant and of irregular visits, the Kuril islands and the British Islands. The winter lands of the lines below get no mark of their own: the Great Lakes region, New England, California, Colorado and the Eastern States lie in the United States, which is marked “Lives”.",
+   "key_sha256": "f2fc3b4e7e66b04643966fe67e3ff6cdda897960e63f0b9729edbaac4d04f52a",
+   "note": "Every claim matches the grounds: the 1899 fills for Russia and Denmark (\"only a rare winter-visitor\"), the article's \"very rare vagrant […]\" with Germany as its example, and Wikipedia's \"western mountains of […]\" and \"subarctic Fennoscandia\". The book's irregular visits to Germany, Silesia and Poland, the Kuril straggler and the British Islands are unfilled, and the winter places lie in the United States, which is marked Lives.",
+   "rests_on": [
+    "habitat3",
+    "habitat3",
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "name1",
+    "habitat3",
+    "wp:lead/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat3",
+    "habitat4",
+    "habitat1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)”, “Sweden” and “Finland” are filled and listed under “Lives”, for these words of Wikipedia’s: “Fennoscandia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "13a039850eef6e92e072a3e39d942f44e0714e480c7601d45e5f44f5014f29c6",
+   "note": "\"It is found […]… subarctic Fennoscandia\" says the bird lives in the subarctic part of Norway, Sweden and Finland. Under the stated rule a named part fills each land whole; only the northern parts are meant.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “Northern Russia” and then Siberia, so its Russia is the part that lies in Europe: Russia in Europe is filled. It is filled whole, which is more land than the book’s “Northern Russia”",
+   "key_sha256": "b5236a08657c99ab1358fc2c3871e335e05612ce0aa47bf1a463e632b347f3b7",
+   "note": "The book names 'Northern Russia' and then 'across Siberia to Kamchatka', which sets Siberia apart from its Northern Russia. Reading that as Russia in Europe holds, and the line itself admits that filling it whole covers more land than the book's words.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book calls the bird a rare winter-visitor to Denmark. Rare is not a straggler, so the land is filled; and the visits fall in winter, so it is listed under “Winters”",
+   "key_sha256": "e02e171b66ee38cbf89fa4148eef7d03c61a6a40da2c13e5f185c52150f50add",
+   "note": "The book says 'To Denmark the Pine-Grosbeak is only a rare winter-visitor'. It keeps the word 'straggler' for the Kuril islands, so rare visits are not called straggling. The visits fall in winter, which carries 'Winters'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the bird is plentiful in Northern Russia”. The legend’s word rests on: The book names “Northern Russia” and then Siberia, so its Russia is the part that lies in Europe: Russia in Europe is filled. It is filled whole, which is more land than the book’s “Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "82828b701c3b0eb6b43cdd2edc95c05cf4de8df8f45b9d37965c6e6717409310",
+   "note": "'The bird is plentiful in Northern Russia' says the bird is found there, which carries 'Lives'. Siberia is named apart, so this Russia is the European part. The book means only its north, which the rule allows.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pinicola enucleator",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “To Denmark the Pine-Grosbeak is only a rare winter-visitor”. The legend’s word rests on: The book calls the bird a rare winter-visitor to Denmark. Rare is not a straggler, so the land is filled; and the visits fall in winter, so it is listed under “Winters”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7a6cb95f41619b3f0f0f47daf402d2702f17034e6ff6a90a4ed4bfa3cce5d392",
+   "note": "'To Denmark the Pine-Grosbeak is only a rare winter-visitor' names Denmark and says the bird comes there in winter, which carries 'Winters'. The book does not call it a straggler there, though the visits are rare.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

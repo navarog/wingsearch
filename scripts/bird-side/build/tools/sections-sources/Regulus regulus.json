@@ -1,0 +1,26 @@
+{
+ "bird": "Regulus regulus",
+ "files": {
+  "sections/wikipedia/Goldcrest.html": {
+   "url": "https://en.wikipedia.org/wiki/Goldcrest",
+   "fetched": "2026-12-07T15:13:32Z",
+   "bytes": 513021,
+   "sha256": "a1d9d0f12dc2842f9e3c718fa544dd91c99d2b8cd5a13287413a03efd9eb64af",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26657.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26657.json",
+   "fetched": "2026-12-05T02:53:11Z",
+   "bytes": 188210,
+   "sha256": "412159e2a97bd1ffeaa575f3bf1c54b59b9cd49c0cb944b1191f7d6a49507438",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26657.html": {
+   "url": "https://www.wikidata.org/wiki/Q26657",
+   "fetched": "2026-12-07T15:13:42Z",
+   "bytes": 672145,
+   "sha256": "c72ebcfb7688b974093c68037ec3eeeee8aa8e6ee286f815903a26a197664584",
+   "licence": "CC0 1.0"
+  }
+ }
+}

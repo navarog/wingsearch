@@ -1,0 +1,1151 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small bird is known for its song. The song is beautiful and powerful, and people often describe it as one of nature’s most beautiful sounds.",
+   "key_sha256": "86aa373eabaaeab696c8d40cb2c38f418fd2fe1e93a5e6b4043dab5165dcb949",
+   "note": "Grounds: \"small passerine bird […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nightingales got their name from a habit: they often sing by night, and by day as well.",
+   "key_sha256": "73b42b87cd6f1b18e98d4e51de6d5a8b51553b027bd5ca65bd72519e7c0fe2c6",
+   "note": "Grounds: \"so named because […]\". \"Often\" matches \"frequently\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few other birds sing at that hour, so its song is especially easy to notice at night.",
+   "key_sha256": "a54c9cc67a4cf8a96d88706013f1291471661055e77592083c08637f1219b31f",
+   "note": "Grounds: \"particularly noticeable at […]\". The line says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "hours",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it can sing in a night, without big breaks: about 7–8 hours",
+   "key_sha256": "ac5ad6fa732222898715710cd1fff401439b3823c2bde965e589924c24bb6377",
+   "note": "Grounds: \"Night-long singing […]\". The figure, the span, the hedge \"about\" and the name all match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s8"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only males that have no mate are regular night singers; the point of their night song is probably to win one.",
+   "key_sha256": "383f2d7728db93e26b0a3b66826f6538ca8e60856ac321fdd5838f41cb6bfe45",
+   "note": "Grounds: \"Only unpaired males […]\". The \"only\" and the hedge \"probably\" are both the source's.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 15–16.5 cm",
+   "key_sha256": "e6c1d03f863e20996c6d01b062959b1562675b52531a8e35659c7bcaa2d1cdf8",
+   "note": "Grounds: \"at 15–16.5 […]\". The number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a little larger than a European robin. Its upper side is plain brown, except for a reddish tail, and its underside is buff to white. Male and female look alike.",
+   "key_sha256": "3ba82b1fc0ce3ca853b60fe28e643948d5fe67bd71ae468d68fcd72470f40055",
+   "note": "Grounds: \"slightly larger than […]\", \"buff to white below\" and \"The sexes are similar\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book, which calls the bird simply the Nightingale and gives it the scientific name Daúlias luscínia, says the reddish-chestnut of the tail is very noticeable in flight.",
+   "key_sha256": "106a640ee765b4aa73e347dad3a0bbace0a1b309db94289b5a49b1c970b68cdc",
+   "note": "Grounds: Saunders 1899 heads the entry \"THE NIGHTINGALE. Daúlias luscínia\" and says the \"reddish-chestnut on the tail-coverts and tail, the colour of the latter being very noticeable in flight\". The source is a book and the year is 1899.",
+   "rests_on": [
+    "H:s",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This insect-eater breeds in forest and scrub.",
+   "key_sha256": "149fe4a77ce7430b0aacacc7a6f968cfba05a9f18b3af792fc7086882601bdf9",
+   "note": "Grounds: \"a migratory insectivorous […]\". The line leaves things out but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book names its favourite places: small woods not far from water, and coppices on the edge of damp meadows.",
+   "key_sha256": "94c28c2442803b42e9075f32cb42e01b652c0834ea2f7629c0c0d38874b063f9",
+   "note": "Grounds: Saunders 1899, \"Favourite resorts are small woods at no great distance from water and the coppices bordering damp meadows\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the adults live on worms, insects, ants’ eggs, fruit and berries, most of all the berries of the elder.",
+   "key_sha256": "6d4de8299601b44db0ec0ae623028806d8d149aa5bbafd1601455e004d570642",
+   "note": "Saunders 1899: 'the adults live on worms, insects, ants’ eggs, fruit and berries, especially those of the elder'. 'Most of all' renders 'especially', and the source and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says the nestlings’ food is spiders, ants and small green caterpillars, and that in July and August the young often visit fields planted with peas and beans.",
+   "key_sha256": "e1cbcb02eb1fe5e547bde24a81183f28cf0d44179772e98178eaae05a064a681",
+   "note": "Same 1899 passage: 'Spiders, ants, and small green caterpillars are the food of the nestlings, and in July and August the young frequent fields planted with peas and beans'. 'Often visit' is a fair rendering of 'frequent'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is placed among dense plants, on the ground or close to it.",
+   "key_sha256": "bc6c0e0ce97f0cf78c3b1966d577e3ab362591641cd1793bf562168029fd1a32",
+   "note": "'It nests on […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the nest is begun early in May and made of dead leaves, of the oak and other trees. It is usually low in underwood or at the bottom of a close hedge, and always on the warmer side.",
+   "key_sha256": "82c2a5b7a6b1fa8b3b223234a5bc73a9766f601c4857a028963b249e4521e8e6",
+   "note": "The book says the nest is 'commenced early in May', 'composed of dead leaves of the oak and other trees', 'usually placed on or near […] low underwood and close hedge-row bottoms—always on the warmer side'. The 'usually' hedge is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are mostly olive-brown, the 1899 book says. Some birds, which often come back to the same place, lay blue-green eggs mottled with reddish-brown.",
+   "key_sha256": "6a47fe85d19545196713ce2f3f451cf650a5e8735d37e85774ff48486d4b2024",
+   "note": "The book says the eggs 'are mostly of an olive-brown, but some birds, which often return to the same place, lay eggs of a blue-green mottled with reddish-brown'. The hedges 'mostly', 'some' and 'often' are kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its loud song runs through an impressive range of sounds: trills, gurgles and whistles.",
+   "key_sha256": "5cfd977c11b3d7f8eb25aadd763463f091475029f9307c31f0f0efb8d3745f96",
+   "note": "'The song is […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What marks the song out most is a loud whistle that swells, a crescendo. The thrush nightingale, a close relative, has no such sound in its song.",
+   "key_sha256": "d2c8035ff1bddb06d6c3ff00545dfdae6c97ccacc3862edfa5d26455009e1539",
+   "note": "'The most characteristic […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s10"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One piece of research notes that the common nightingale has a very large stock of syllables, reported at about 1,160, against 341 for the skylark and 108 for the blackbird.",
+   "key_sha256": "d16e27874711bd89d3ab1d85782e15151e9834071b852d6bb270185fda8f6e8e",
+   "note": "'A research by […]'. The figures and the 'about' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males have extraordinarily large stocks of songs: 190 song types on average and 250 as a maximum, though exceptional males can go past 300.",
+   "key_sha256": "02a0ad3573b1bff0d217d6d0c2c971e6f0513274c073148f21d3f499cc9369de",
+   "note": "'extraordinarily large song […])'. The figures match and are said of the males.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nightingales are generally thought of as elusive, secretive birds. Much of the time they stay hidden in thickets, undergrowth and dense shrubs, and when they sense a possible threat they often keep still, which makes them hard to spot.",
+   "key_sha256": "668b3263f69c44da4d19b3d726f49888d8f2f55c30130f23300a0bd46f37e503",
+   "note": "'generally considered elusive […]' and 'They often remain […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its alarm call sounds like a frog.",
+   "key_sha256": "b83e276dce3b4980cbde41d4c0cea99770a9e5cda28f395262870fcfbb52fd17",
+   "note": "The grounds say \"It has a […],\" and the line says just that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s11"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the alarm-note as “wate, wate, cur-cur”. It says the male gives up his song once the young hatch, in June, and keeps only a harsh croak.",
+   "key_sha256": "29ed2659a27f72ffd6bfb611556b21eff4b321b0c5865846058d5627ccaeb1be",
+   "note": "The 1899 book gives the alarm-note as \"wate, wate, cur-cur\". It says \"The young are hatched in June; after which the male discontinues his melodious song… and merely retains a harsh croak.\"",
+   "rests_on": [
+    "voice3",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Portugal, Spain and Italy are filled as their main parts, without their far islands. Russia in Europe is filled whole though the book has the bird only in its southern provinces, and all of Northern Africa is filled for the book’s “North Africa”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "6a24e7f8b92bf8a0d9a4ab88bdc60a95bba3b9f84e8f25dd158e13b31a2b4429",
+   "note": "The legend backs the claims about the main parts of Portugal, Spain and Italy, Russia (in Europe) and Northern Africa. The grounds call the list of undrawn places only \"Named in the book, not drawn\"; nothing shows a section titled \"About this map\".",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range2",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant. It breeds in Europe and in the lands the article calls the Palearctic, and it spends the winter in Africa south of the Sahara.",
+   "key_sha256": "4a95e9422bb69a8caeb07df18a0de3f34198a5708535bb7986540be1804a1bf6",
+   "note": "\"A migratory insectivorous […].\" The line only drops the forest-and-scrub habitat.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in autumn it leaves Europe, and even Asia Minor, and winters as far south as the lands it calls Abyssinia and the Gold Coast.",
+   "key_sha256": "25c1aa24428d7fbe54e04136005a5e94d4e1f7cd38f9c9b932b738eecb31549c",
+   "note": "The book says \"In autumn our Nightingale leaves Europe and even Asia Minor: wintering as far south as Abyssinia and the Gold Coast.\" The book's kind and year (1899) match.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book, a manual of British birds, says it “comes to us” in the first or second week in April, the males several days before the females.",
+   "key_sha256": "141a735315bc9cb3ea271da9a7226bc2af7644958b89287d547856a1ed6ea20a",
+   "note": "\"comes to us in the first or second week in April; the males preceding the females by several days\" is from An Illustrated Manual of British Birds.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The U.K. has it on the conservation red list, because the bird’s range there has shrunk in recent years.",
+   "key_sha256": "8daa7d9765609023d912486ccd45226d1d8d18c0622b896b6e7d176cc6ccc9df",
+   "note": "The sentence says the bird \"is […].\" It does not clearly say the shrinking is of the range in the U.K. (\"there\"), and the stated reason also includes being at the northern limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far numbers fell, 1995 to 2008: 53%",
+   "key_sha256": "280a9457a3559e8baebd895a1180e40089da6c20758a062e1428b93cb6bb175a",
+   "note": "\"numbers fell by […]\". The number, the span and the name all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some 3,300 territories were counted in a survey of the years 2012 and 2013. Most lay in a few counties of East Anglia and South East England, Kent, Essex and Suffolk among them.",
+   "key_sha256": "afa39632d97392cd082e9c6f90ede7c5e199ba88081193896198fcfbcdb6c211",
+   "note": "\"in 2012 and […]…\". The hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an estimate, Europe has from 3.2 to 7 million breeding pairs.",
+   "key_sha256": "93328aaa8576be55918663710caa43e1d22648910a6dadb90429ea9805a1fc0a",
+   "note": "\"the European breeding […]\". The hedge \"estimated\" is kept as \"By an estimate\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns and near them nightingales sing even louder, to get above the background noise.",
+   "key_sha256": "c6566b63a46fef1aa06407399f0dd91edfb2f691e887d37754ce142e81733282",
+   "note": "The grounds say \"sing even more […]\". The line keeps the place and the reason and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s9"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book passes on a Mr. T. J. Monk’s report: on 13 April 1872 nightingales were resting in numbers under the bathing-machines, along the whole length of the shore at Brighton.",
+   "key_sha256": "2e1d9f28766590e1c116a4662d2325593328203105b3a3cf1f3b58b01922905b",
+   "note": "The 1899 Saunders passage says \"Mr. T. J. Monk states that on April 13th, 1872, Nightingales were resting in numbers under the bathing-machines along the whole length of the shore at Brighton\". The line gives the source, the date and the place as written.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet the book says the bird is supposed to migrate singly and not in flocks.",
+   "key_sha256": "7564d4383d43d4daaf09c6e3a13630bdb4e08edb86a0af0d29d91eba016a6048",
+   "note": "The book says \"Migration is supposed to be performed singly and not in flocks\". The line keeps the hedge \"supposed\".",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once assumed that the female was the singer. In fact the singer is nearly always a male: a female will sing now and then, but singing regularly is something only males do.",
+   "key_sha256": "7347c8ef834ee3624f8fbb740057136bf70a57dd98b918fc8d13fb697edea9d4",
+   "note": "The grounds say \"historically, female nightingales […]\", \"nearly always the males\", \"females will occasionally sing\" and \"only males do […]\". The line keeps every one of these hedges.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “nightingale” comes from “night” and galan, which is Old English for “to sing”.",
+   "key_sha256": "fbf061fee532ff8f86441db9c3d995c81c5285b426d22dbecb06a34736ed84f9",
+   "note": "The grounds say \"derived from \"night […]\"\", which is what the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nihtegale, its form in Old English, means “night songstress”; the name has been in people’s mouths for over 1,000 years.",
+   "key_sha256": "95c5e1648085027e9891dd83e33d4873a38d59b1bba0f6ea4536c064955e7ba1",
+   "note": "The grounds say \"used for more […]\" and \"Old English form […]\"\". \"In people's mouths\" is only a plainer way of saying \"used\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Luscinia megarhynchos. Luscinia is the Latin for a nightingale, and megarhynchos is built from two Ancient Greek words that mean “great” and “bill”.",
+   "key_sha256": "a35ce3cbe21d01e3ce80517cf57eb55cf071c4c0a69fb7aafa4f7fd7b5c5f1ac",
+   "note": "The grounds give the binomial \"Luscinia megarhynchos\". They say Luscinia \"is Latin […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Iran has made the nightingale its official national bird.",
+   "key_sha256": "a3db5faa3a3dbd3f24ac826b82e4a0eb6d6a147732d80303c51c74e3f3a81d18",
+   "note": "The grounds say \"The nightingale is […].\"",
+   "rests_on": [
+    "wp:Cultural_connotations/p9/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight of the grown bird. Read for it: Wikipedia, “Common nightingale”, the revision of 4 December 2026: no sentence gives one. Wikidata, item Q25393: its only mass is 2.65 gram, marked “birth weight”. Saunders, 1899, pp. 39–40: a length and a wing, no weight.",
+   "key_sha256": "0440cb233ce3541877365016f18a66b08da26e8aed208820009386626218916c",
+   "note": "No sentence, list, table, caption or box entry of the article gives a weight. Wikidata's only P2067 mass is 2.65 gram, marked \"birth weight\", and the Saunders passages give only \"Length 6·5 in.\" and a wing of 3·35 in."
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three are words of an 1899 book: “insects” and “berries” are food of the adults, “caterpillars” of the nestlings.",
+   "key_sha256": "10809a97da9bd65a277b1c4bcfcc84c6bf3c5933b170f035a396e19131390ea8",
+   "note": "Saunders 1899 says \"small green caterpillars are the food of the nestlings\" and \"the adults live on ... insects ... fruit and berries\". The note honestly says that the scarab beetle picture only stands in for \"insects\".",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Northern Germany appears to be the highest authenticated latitude”, and the map does not draw it: a limit, the highest latitude the book is sure of; Germany is filled for a sentence of Wikipedia’s instead.",
+   "key_sha256": "0097d76ee4538e4030b3e6f9f1ab8e1dfef611fd3fd0c690df6c5b1404ea0030",
+   "note": "“appears to be the highest authenticated latitude” is a limit, not a place where the bird is said to live. The map lists Germany under Breeds, resting on the Wikipedia sentence “Research in Germany […]…”.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout Central Europe”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "d2cd86776b6e21b6d3d0fe6630b726165a57aa54707a018cb0d52fd181192418",
+   "note": "“throughout Central Europe” names a region, not a land. Nothing in the grounds shows an area of the map's set by that name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Palestine and Asia Minor”, and the map does not draw it: two old names of lands; no area of the map’s set is either land as the book means it.",
+   "key_sha256": "a917312feb27db72f7af789754f69e02a7ac4fc55f3acca1ede2db2093657662",
+   "note": "Asia Minor is an older name for a part of Turkey, which the map's set has and the map fills. Under the rule a partial area is no fault, so “no area of the map's set is either land” is open to question. The grounds do not show whether the set has an area for Palestine.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the valley of the Vistula”, and the map does not draw it: a limit (“north-eastern limit”), and the valley of a river.",
+   "key_sha256": "4e64b65b4ce391863d64d0f26032e0dbd1cce2caf242c81566464cd66dec4576",
+   "note": "“Its north-eastern limit in Europe appears to be the valley of the Vistula” is a limit, and the place it names is a river valley.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Abyssinia and the Gold Coast”, and the map does not draw it: a limit (“as far south as”): the book says how far south it goes for the winter.",
+   "key_sha256": "8d03415de803c82f982a1645818d804c1ab74cbd6b5d9119eb9a3222ad214589",
+   "note": "“wintering as far south as Abyssinia and the Gold Coast” is a limit, giving how far south the bird goes in winter.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for England and Germany, which sentences of Wikipedia’s add; of the U.K. only England is filled. Europe as a whole, the Palearctic and Africa south of the Sahara, named in the first line below, are not drawn: the map has no area for that part of Africa. Nor are Asia Minor, Abyssinia and the Gold Coast of the second line drawn.",
+   "key_sha256": "869602de34bc32597081bc936218ef095d51d6d4b6fcbec093fb175d94f65274",
+   "note": "Per the map's words, England and Germany rest on Wikipedia sentences, the other fills on the 1899 book, and of the U.K. only England is filled. Europe, the Palearctic and Sub-Saharan Africa, and Asia Minor, Abyssinia and the Gold Coast, do not appear among the drawn areas.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The legend’s word rests on: “while it breeds also in”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "376dd6dd2528a8b6484de97f46e56636bf7fb4fe9beadeecda5d2da1ee64f99b",
+   "note": "Of Portugal the book says only “it abounds in suitable localities”. “while it breeds also in” is said of North Africa, Palestine and Asia Minor, so it does not carry “Breeds” for Portugal.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The legend’s word rests on: “while it breeds also in”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cd134e86678e420944d00e2b819b8c91bdf10cc93eb257075ca574fa2e8815b7",
+   "note": "Of Spain the book says “it abounds in suitable localities”. “breeds also in” belongs to North Africa, Palestine and Asia Minor, so the Breeds fill is not what the book says of Spain.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The legend’s word rests on: “while it breeds also in”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "af9e220ea6d8574ace86ce9a6f878255e6ee9e627658ff43b58d3ebeb8a2a737",
+   "note": "Of Italy the book says “it abounds in suitable localities”, not that it breeds there. “breeds also in” is said of North Africa, Palestine and Asia Minor.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The legend’s word rests on: “while it breeds also in”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a419d00260fc21223a0786c6ca47050f7102281767421108b9ba99606ef85b3",
+   "note": "Of Greece the book says “it abounds in suitable localities”. The legend's word Breeds rests on “breeds also in”, which the book says of other lands.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The legend’s word rests on: “while it breeds also in”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a08e2b9ce16f3168de3f07de2f0215a04728f79340397523089f4e44fac263aa",
+   "note": "The book says the bird 'abounds' in Turkey, and 'while it breeds also in ... Asia Minor' says it breeds in the first list and in Asia Minor too, so Breeds is carried. The book's year (1899) shows, and filling the whole of Turkey is allowed by the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Breeds”, for these words of the book: “it breeds also in North Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7755d662d865ea970bb01870a91f5a816461debea2de26714b3ca8030465a547",
+   "note": "'It breeds also in North Africa' names the same land as 'Northern Africa' and says it breeds there. That the book likely means only part of the subregion is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Russia it is confined to the southern provinces”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32c14196e0e97d224f2ddb1d9fb9d4f1afe60f8d05bfd10a4fae501376bdf014",
+   "note": "'In Russia it is confined to the southern provinces' says the bird is found in Russia, but only in its south. The rule allows filling the whole area for a part.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” is filled and listed under “Lives”, for these words of Wikipedia’s: “South East England and East Anglia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "123bac350aa3aea965097e1f08513976601124281ea9e415a4c7feff179b0d65",
+   "note": "The survey recorded territories 'in South East […]', which is a part of England where the bird is present. By the page's clause, a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Germany” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "104bfedcae59a894e35b1fcf069e3bc931a296a89d9269a3c21104895347003b",
+   "note": "'Research in Germany […]...' names Germany as the place of the research. It does not plainly state that the bird breeds there, so Breeds may be more than the sentence says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8d07a64c159645e8515e00a15ad5ba9711b05e4745af4713e2cb297a116448a4",
+   "note": "The sentence gives only 'green conservation status […])', for the European population, with no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song in the night",
+   "key_sha256": "b5915ba84a3b3384dca19d4e49c3e1636788140ef14a730cb358004fb3f80d36",
+   "note": "The part speaks of the bird's song and of its singing 'at night' ('night-long singing sessions', 'sing regularly at night'), so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s8",
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "53114bc073c6467417d1c883259d3c2135eaf1a0f96476d666e7cc2d09bebe32",
+   "note": "Wikidata gives 'wingspan: 24 centimetre', and 'Wings spread' is a plain name for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "6171812e8f2ae064c947bb825b6011c11285ccace88338075f8f52c046d17efc",
+   "note": "The figure of 24 cm is Wikidata's: 'Wikidata's item of the bird (Q25393) says: wingspan: 24 centimetre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a765bbf5d55eac4e0343b374e6e9627e0e2ca2e515cbb9ba4f92fe41918d339d",
+   "note": "The sentence gives '15–16.5 cm […]', so 'Its length' names the figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "df316b8f67f11ecaf12522b30e6ebc2790040fd7611ec60b2c198353ff0b59bd",
+   "note": "Wikidata gives \"wingspan: 24 centimetre\", and \"Its wings, spread\" is a plain name for wingspan. It claims nothing more.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3331f0566f1efdcd754a7a4245a0c4d874abcb3a8510b70b2900f3956802c521",
+   "note": "The part holds the length \"15–16.5 cm\", the wingspan of 24 cm and the plumage (\"plain brown above\", \"buff to white below\", \"sexes are similar\", the tail \"very noticeable in flight\"). \"Size and look\" fits all of these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "H:s",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "4604b3c775694e3f7f92f2829b9f4f64560ce76d6ccd8d6926a18c3584e1c3f0",
+   "note": "The 1899 book says \"The 4–6 eggs\", meaning the set laid in one nest. \"Eggs in a clutch\" names that figure and claims no more.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "3383f8a0893ddc4ad7c68b04623a17367876cae2891014eaa37d8bb0a920049e",
+   "note": "The figure rests on Saunders, An Illustrated Manual of British Birds, 1899, p. 40. That is a book, and the year is 1899.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "69848e2d4ac7965a2a22049cc6716bcd80897d50ba7a9909a2e1556e9149933e",
+   "note": "Wikidata says \"egg incubation period: 14 day\". \"Days the eggs are sat on\" is a plain wording of incubation period.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ae3ae7dcc8da0b2eef11413f75edb7d2bb3b7c4806ea8a8cb9a4df6cc32752a4",
+   "note": "The 14 days come from Wikidata's item Q25393, \"egg incubation period: 14 day\", so \"Wikidata's figure\" names the right source.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the line only introduces that value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "2086e30423c606093959a54534a0a683871a22b6594569106ad10ed4caace752",
+   "note": "The part covers the song, the alarm call and the 1899 book's notes on voice (\"The song is loud…\", \"frog-like alarm call\"). It also covers behaviour: the birds are \"elusive and secretive\" and \"often remain motionless\". The title fits both.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p2/s10",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s11",
+    "voice3",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Portugal, Spain and Italy are filled as their main parts, without their far islands; Russia in Europe whole, though the book has the bird only in its southern provinces; and all of Northern Africa for the book’s “North Africa”. Turkey, filled for its own name, holds the book’s Asia Minor too. The book’s limits, its Central Europe and its Palestine are not drawn.",
+   "key_sha256": "831c44ca52d9ed98e372f6e00249368baa47045835999a937660517c74673ca2",
+   "note": "The legend fills Portugal, Spain and Italy as main parts and Russia in Europe for \"in Russia it is confined to the southern provinces\". It fills Northern Africa for \"breeds also in North Africa\", and Turkey covers the book's Asia Minor. The map's 'not drawn' list holds the limits, Central Europe and Palestine.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range2",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The U.K. lies at the northern edge of the bird’s range. That range has shrunk in recent years, and this places the bird on the conservation red list.",
+   "key_sha256": "e7ebc266c722dfa0300c0739a5d80d7d6a07fceee5b762b4f444418e12e2bf17",
+   "note": "The source says \"In the U.K. ... placing it on […]\", so the red list is the U.K.'s. The line drops that scope from the second sentence and can be read as the global Red List. It also reads \"its range which […]\" firmly as the whole range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Northern Germany appears to be the highest authenticated latitude”, and the map does not draw it: a limit: the highest latitude at which the book is sure of the bird.",
+   "key_sha256": "478b1ef516f43703ac27ddff767f4841b9eac1006531cfd5a698534afcf05039",
+   "note": "The book says \"Northern Germany appears to be the highest authenticated latitude\", which is a limit, and the page lists it as not drawn. \"Sure of\" is a plain gloss of \"authenticated\", though the book's \"appears to be\" softens it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: an old name: the Palestine of an 1899 book is no one area of the map’s set, and by a ruling of 7 Dec 2026 on that name it is not drawn.",
+   "key_sha256": "1fa7c589d3308c2a6624744f7b6f6a158cec5d35f9094acfce4c61a42d4bd280",
+   "note": "The book names \"Palestine\" and the page lists it as not drawn. An 1899 Palestine is a historical region, not one modern area. The ruling of 7 Dec 2026 is not among the grounds and could not be checked.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for England and Germany, which sentences of Wikipedia’s add; of the U.K. only England is filled. Europe as a whole, the Palearctic and Africa south of the Sahara, named in the first line below, are not drawn: the map has no area for that part of Africa. Nor are Abyssinia and the Gold Coast of the second line drawn.",
+   "key_sha256": "f524c143f783bdf45e8a6eec1e30cc17bd51f0558468db4a1711404b2690e44c",
+   "note": "The map lists England and Germany for Wikipedia's \"South East England […]\" and \"Research in Germany\", and all its other fills for the 1899 book. Europe, the Palearctic and Sub-Saharan Africa from \"breeding ... in Europe and […]\" are not among the fills. Abyssinia and the Gold Coast are listed as not drawn.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5840a9e5c7f3a2ce34114d11e4bed55d1a409884d29f86b0ebc049eafa7d4bb3",
+   "note": "\"In such southern countries as Portugal ... it abounds in suitable localities\" says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "83ab6919133ececc49ff46aab6dcd910973c4513a1df1fcfc1535cc46c7c3a7c",
+   "note": "\"In such southern countries as ... Spain ... it abounds in suitable localities\" says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e668bf8728bd5b21c5742e94fafa256f4442753d7f12c6126fa9375f9ad051e",
+   "note": "\"In such southern countries as ... Italy ... it abounds in suitable localities\" says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9a190e16f3e135ea0f4d5e171c0bebd8bdcddbd6c7c48131bb8573194934005e",
+   "note": "\"Greece ... it abounds in suitable localities\" fits Lives. The Greece of 1899 was smaller than today's area, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Portugal, Spain, Italy, Greece and Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c5f94c99d94f4dd60140570deec748064acb0869198a8fad98fb26c60ee304f6",
+   "note": "\"Turkey, it abounds in suitable localities\" fits Lives. Any part of modern Turkey beyond the book's Turkey lies in Asia Minor, where the book also says the bird is found (\"breeds also in ... Asia Minor\").",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Germany” is filled and listed under “Lives”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cc02f8e267225b9b0e75cc32e78ddda220461facfaf081574a45bcbefcf4c494",
+   "note": "The sentence names Germany as the place where the research was done (\"Research in Germany […]...\"). It does not plainly say the bird lives or breeds there. Presence is only implied by a sentence that is mainly about habitat factors, so it is unclear that it carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Portugal, Spain and Italy are filled as their main parts, without their far islands; Russia in Europe whole, though the book has the bird only in its southern provinces; and all of Northern Africa for the book’s “North Africa”. Turkey, filled for its own name, holds the book’s Asia Minor too. The book’s limits, its Central Europe and its Palestine are not drawn.",
+   "key_sha256": "be81a8fead0b0d85dbe8392f838d533944e9ea2972a8d77cf30a0ce193d0583c",
+   "note": "The legend fills Portugal, Spain and Italy as main parts, Russia (in Europe) for \"in Russia it is confined to the southern provinces\", and Northern Africa for \"it breeds also in North Africa\". Asia Minor lies within Turkey, and the map lists the Vistula, Northern Germany, Central Europe, Palestine, Abyssinia and the Gold Coast as \"named in the book, not drawn\", so the line matches what the grounds show.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range2",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Within the U.K. this bird stands on the conservation red list. It is there at its range’s northern limit, and the range has shrunk in recent years.",
+   "key_sha256": "446fb40b750e55510f4758e080accbbb949bd7965801b1e1686d878a6a51557b",
+   "note": "The line follows \"In the U […]\" and adds nothing to it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for England, which a sentence of Wikipedia’s adds. Of Europe, named in the first line below, only the lands those sources name are filled, and of the U.K. only England. The Palearctic and Africa south of the Sahara are not drawn: the map has no areas of those names. Abyssinia and the Gold Coast, in the second line, are ends of the winter range and are not drawn; nor is Iran, named under Its names only as the land whose national bird this is.",
+   "key_sha256": "9eda43709ae6d22f71105dbb3699aa0329a9adaebf980c82c27d9cf320a8f7e8",
+   "note": "All fills but England rest on the 1899 book, and England rests on \"South East England […]\". The map has no area named Palearctic or Sub-Saharan Africa, \"as far south as Abyssinia and the Gold Coast\" is a limit, and Iran appears only in \"official national bird […]\"; the grounds do not show the order of the page's lines or the section name \"Its names\", so those were not checked.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range6",
+    "wp:Cultural_connotations/p9/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "641",
+   "verdict": "false",
+   "line": "How far numbers fell in the U.K., 1995 to 2008: 53%",
+   "key_sha256": "8b1827dba45f58e515dbcd4a5318244a20a44cc62a4e51563943d9be417b5811",
+   "note": "The grounds say \"numbers fell by […]\" but name no place; the line's \"in the U.K.\" is a place the grounds do not carry.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia megarhynchos",
+   "fact": "con3",
+   "kind": "say",
+   "round": "642",
+   "verdict": "true",
+   "line": "The bird’s numbers in the U.K. went down by 53% from 1995 to 2008.",
+   "key_sha256": "f04bb1ca0aa993e0c33df5f7394b426a75bf1f1e59fcfaa84389795264a0f23b",
+   "note": "The grounds say \"numbers fell by […]\", and the sentence before it sets this \"In the U […] figure, the span and the place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  }
+ ]
+}

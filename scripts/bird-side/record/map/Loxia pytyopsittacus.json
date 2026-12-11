@@ -1,0 +1,69 @@
+{
+ "bird": "Loxia pytyopsittacus",
+ "fills": [
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "Germany, Russia, Sweden, and Norway",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Germany, Russia, Sweden, and Norway",
+   "fact": "map1"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "Germany, Russia, Sweden, and Norway",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "Germany, Russia, Sweden, and Norway",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "Russia, and Siberia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "Scotland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "It has also been taken in Holland, Belgium, and France; but in those countries, as in Britain, it must be regarded as an accidental visitor",
+   "why": "the book has the bird in these three countries, as in Britain, only as an accidental visitor",
+   "fact": "nd1"
+  },
+  {
+   "words": "once in Ireland and twice in Scotland",
+   "why": "the writer believes that since about 1776 the bird has only been found there once and twice",
+   "fact": "nd2"
+  },
+  {
+   "words": "many instances of its occurrence in England are on record",
+   "why": "another passage of the book says that in Britain the bird must be regarded as an accidental visitor, and a third that in the British Islands one cannot look for it with the certainty of finding it",
+   "fact": "nd3"
+  },
+  {
+   "words": "on the Kemi River, in Lapland, about lat. 68°",
+   "why": "a river, with the region it lies in and a line of latitude; the passage as held does not say what was found there",
+   "fact": "nd4"
+  },
+  {
+   "words": "near Riddlesworth Hall, in Norfolk, several years previously. He also mentions that he had obtained another, shot at Saxham, in Suffolk",
+   "why": "places of single specimens: Mr. Alfred Newton recorded one near the first and obtained another, shot at the second",
+   "fact": "nd5"
+  }
+ ]
+}

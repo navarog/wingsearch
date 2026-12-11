@@ -1,0 +1,640 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spinus magellanicus",
+ "common": "Hooded Siskin",
+ "card": {
+  "id": 636,
+  "common": "Hooded Siskin",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 19,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This little finch does not have a fixed migration pattern, but travels around its range.",
+  "power": "Draw 1 [card] from the deck. If it has [seed] in its cost, tuck it behind this bird. If not, discard it and gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 104,
+   "page": "64",
+   "lines": [
+    [
+     104,
+     20
+    ],
+    [
+     104,
+     21
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 104,
+     "page": "64",
+     "text_layer": "87. CHRYSOMITRIS ICTERICA (Licht.). (BLACK-HEADED SISKIN.)",
+     "text": "87. CHRYSOMITRIS ICTERICA (Licht.). (BLACK-HEADED SISKIN.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Chrysomitris icterica (Licht.), “Black-headed Siskin”: the card's bird under its older name",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n103/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 104,
+   "page": "64",
+   "lines": [
+    [
+     104,
+     29
+    ],
+    [
+     104,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 104,
+     "page": "64",
+     "text_layer": "Description. — Above light olive-green; lesser wing-coverts same as the back; wings black, a broad bright yellow band across the base of the feathers; rump yellow; upper tail-coverts olive-green; tail-feathers yellow at the base and black at the ends; head all round and throat velvety black; beneath and under wing-coverts bright yellow: total length 5'0 inches, wing 3-0, tail 1-8.",
+     "text": "Description.—Above light olive-green; lesser wing-coverts same as the back; wings black, a broad bright yellow band across the base of the feathers; rump yellow; upper tail-coverts olive-green; tail-feathers yellow at the base and black at the ends; head all round and throat velvety black; beneath and under wing-coverts bright yellow: total length 5·0 inches, wing 3·0, tail 1·8.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "5'0",
+       "scan": "5·0"
+      },
+      {
+       "text_layer": "3-0",
+       "scan": "3·0"
+      },
+      {
+       "text_layer": "1-8",
+       "scan": "1·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n103/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n103/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     1
+    ],
+    [
+     105,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "In the Buenos-Ayrean district it probably has a partial migration, as small flocks are seen to arrive in spring; but further south, in Patagonia, it appears to be strictly resident.",
+     "text": "In the Buenos-Ayrean district it probably has a partial migration, as small flocks are seen to arrive in spring; but further south, in Patagonia, it appears to be strictly resident.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     3
+    ],
+    [
+     105,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "In settled districts they are always more abundant than in the woods, and they have a special predilection for poplar groves, and always prefer a poplar to build in.",
+     "text": "In settled districts they are always more abundant than in the woods, and they have a special predilection for poplar groves, and always prefer a poplar to build in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     6
+    ],
+    [
+     105,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "They go in small flocks, seldom more than about a dozen birds together, have a rapid, undulating flight, feed chiefly on the ground like most Finches, and also frequently alight in the seeding-time on plants like the lettuce and Sonchus asper (a common weed) and, clinging to the stem, dexterously pick off the seed, scattering the down about them in a little cloud.",
+     "text": "They go in small flocks, seldom more than about a dozen birds together, have a rapid, undulating flight, feed chiefly on the ground like most Finches, and also frequently alight in the seeding-time on plants like the lettuce and Sonchus asper (a common weed) and, clinging to the stem, dexterously pick off the seed, scattering the down about them in a little cloud.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     12
+    ],
+    [
+     105,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "Being much admired for their song, they are often kept in cages; and certainly, for cheerfulness and constancy in singing, they take the foremost place amongst the Finches; but there is little expression in the song, which is composed of a variety of short twittering notes, uttered with great rapidity, as the bird sits perched on a twig or undulates from tree to tree.",
+     "text": "Being much admired for their song, they are often kept in cages; and certainly, for cheerfulness and constancy in singing, they take the foremost place amongst the Finches; but there is little expression in the song, which is composed of a variety of short twittering notes, uttered with great rapidity, as the bird sits perched on a twig or undulates from tree to tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     18
+    ],
+    [
+     105,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "Usually the notes flow in a continuous stream, but occasionally the bird sings in a different manner, making a pause of two or three seconds of silence after every eight or ten short notes.",
+     "text": "Usually the notes flow in a continuous stream, but occasionally the bird sings in a different manner, making a pause of two or three seconds of silence after every eight or ten short notes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     20
+    ],
+    [
+     105,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "When the female is on the nest the male sometimes perches near her amongst the leaves and sings sotto voce, apparently for her pleasure only, the notes being so low that, at a distance of ten yards, they can scarcely be heard.",
+     "text": "When the female is on the nest the male sometimes perches near her amongst the leaves and sings sotto voce, apparently for her pleasure only, the notes being so low that, at a distance of ten yards, they can scarcely be heard.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     24
+    ],
+    [
+     105,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "The nest is usually placed between the angle formed by a small branch arid the bole of the tree, and is a deep, well-made structure composed of many materials, and lined with horsehair, down, or feathers.",
+     "text": "The nest is usually placed between the angle formed by a small branch and the bole of the tree, and is a deep, well-made structure composed of many materials, and lined with horsehair, down, or feathers.",
+     "differences": [
+      {
+       "text_layer": "branch arid the",
+       "scan": "branch and the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     27
+    ],
+    [
+     105,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "The eggs are five, very small for the bird, pure white, and so frail that it is not easy to take them from the nest without breaking them.",
+     "text": "The eggs are five, very small for the bird, pure white, and so frail that it is not easy to take them from the nest without breaking them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 105,
+   "page": "65",
+   "lines": [
+    [
+     105,
+     30
+    ],
+    [
+     105,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "While engaged in building, the birds constantly utter a low, soft, trilling note; and when the nest is approached they break out into long, somewhat reedy notes, resembling those of the Canary, expressive of alarm or curiosity.",
+     "text": "While engaged in building, the birds constantly utter a low, soft, trilling note; and when the nest is approached they break out into long, somewhat reedy notes, resembling those of the Canary, expressive of alarm or curiosity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 104,
+   "page": "64",
+   "lines": [
+    [
+     104,
+     35
+    ],
+    [
+     104,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 104,
+     "page": "64",
+     "text_layer": "Brazil and Argentina.",
+     "text": "Brazil and Argentina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n103/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n103/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 104,
+   "page": "64",
+   "lines": [
+    [
+     104,
+     36
+    ],
+    [
+     105,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 104,
+     "page": "64",
+     "text_layer": "This beautiful little golden-plumaged Finch, the male distinguished from his consort by a brighter yellow colour and a black head, is extremely common throughout the entire length of the Argentine country",
+     "text": "This beautiful little golden-plumaged Finch, the male distinguished from his consort by a brighter yellow colour and a black head, is extremely common throughout the entire length of the Argentine country",
+     "differences": []
+    },
+    {
+     "leaf": 105,
+     "page": "65",
+     "text_layer": "from Brazil to Patagonia.",
+     "text": "from Brazil to Patagonia.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n103/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n103/mode/1up",
+    "https://archive.org/details/argentineornitho01sclarich/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "size1",
+     "habits1",
+     "habitat1",
+     "food1",
+     "voice1",
+     "voice2",
+     "nest1",
+     "nest2",
+     "nest3",
+     "nest4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 104,
+   "parts": [
+    [
+     "P. Z. S. 1868,",
+     "Barrows, Bull."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 104,
+   "parts": [
+    [
+     "La-Plata Reise, ii.",
+     "355 (Salta)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "size1",
+  "habits1",
+  "habitat1",
+  "food1",
+  "voice1",
+  "voice2",
+  "nest1",
+  "nest2",
+  "nest3",
+  "nest4"
+ ]
+}

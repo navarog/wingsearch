@@ -1,0 +1,836 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Bubo bubo",
+ "common": "Eurasian Eagle-Owl",
+ "card": {
+  "id": 382,
+  "common": "Eurasian Eagle-Owl",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 174,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "These owls prey on rodents, rabbits, and pigeons, and have been seen taking even larger animals.",
+  "power": "Up to 3 times, draw 1 [card] from the deck. When you stop, if the birds' total wingspan is less than 110 cm, tuck them behind this bird. If not, discard them.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-1",
+   "leaf": 273,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     273,
+     0
+    ],
+    [
+     273,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "unnumbered page",
+     "text_layer": "BUBO MAXIMUS, swa. Eagle Owl.",
+     "text": "BUBO MAXIMUS, Sibb. Eagle Owl.",
+     "differences": [
+      {
+       "text_layer": "swa.",
+       "scan": "Sibb."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Bubo maximus, “Eagle Owl”: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 273,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     273,
+     20
+    ],
+    [
+     273,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "unnumbered page",
+     "text_layer": "The Great Horned or Eagle Owl, which is unquestionably the largest and finest species of the birds for which the generic term of Budo is now employed, is a native of the northern regions of the Old World, and is represented in the New by the Budo Virginianus.",
+     "text": "The Great Horned or Eagle Owl, which is unquestionably the largest and finest species of the birds for which the generic term of Bubo is now employed, is a native of the northern regions of the Old World, and is represented in the New by the Bubo Virginianus.",
+     "differences": [
+      {
+       "text_layer": "of Budo is",
+       "scan": "of Bubo is"
+      },
+      {
+       "text_layer": "the Budo Virginianus",
+       "scan": "the Bubo Virginianus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 273,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     273,
+     23
+    ],
+    [
+     273,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "unnumbered page",
+     "text_layer": "The regions of the Old World in which the present bird dwells are the forest- or mountain-districts of Central Europe, Norway, Sweden, Russia, and Siberia, as far as the Athoor land.",
+     "text": "The regions of the Old World in which the present bird dwells are the forest- or mountain-districts of Central Europe, Norway, Sweden, Russia, and Siberia, as far as the Amoor land.",
+     "differences": [
+      {
+       "text_layer": "Athoor",
+       "scan": "Amoor"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 273,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     273,
+     26
+    ],
+    [
+     273,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "unnumbered page",
+     "text_layer": "In fact, should the traveller consider that if he made a journey to the European continent, whether it be to Norway or Switzerland, he would meet with this noble bird, and see its great fiery eyes blazing from the branch of a forest-tree, or its egrets standing erect in the sky-line when surmounting a rock, or hear its hollow hooting from a gully, he would probably be disappointed; for nowhere is the bird abundant, and it is only in some favoured locality, far from the abode of man, that it takes up its quarters for the purpose of breeding.",
+     "text": "In fact, should the traveller consider that if he made a journey to the European continent, whether it be to Norway or Switzerland, he would meet with this noble bird, and see its great fiery eyes blazing from the branch of a forest-tree, or its egrets standing erect in the sky-line when surmounting a rock, or hear its hollow hooting from a gully, he would probably be disappointed; for nowhere is the bird abundant, and it is only in some favoured locality, far from the abode of man, that it takes up its quarters for the purpose of breeding.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 273,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     273,
+     32
+    ],
+    [
+     273,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "unnumbered page",
+     "text_layer": "The areas over which the mated pairs tange must be of considerable extent, and the amount of food necessary for their existence commensurately great.",
+     "text": "The areas over which the mated pairs range must be of considerable extent, and the amount of food necessary for their existence commensurately great.",
+     "differences": [
+      {
+       "text_layer": "pairs tange must",
+       "scan": "pairs range must"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 273,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     273,
+     38
+    ],
+    [
+     273,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "unnumbered page",
+     "text_layer": "The food of this powerful Owl consists of fawns, hares, grouse, and other birds, which are pounced upon on the ground and seized with 4 its feet, the head being rarely advanced towards the prey until its struggles are over.",
+     "text": "The food of this powerful Owl consists of fawns, hares, grouse, and other birds, which are pounced upon on the ground and seized with its feet, the head being rarely advanced towards the prey until its struggles are over.",
+     "differences": [
+      {
+       "text_layer": "with 4 its",
+       "scan": "with its"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 274,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     274,
+     43
+    ],
+    [
+     274,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "unnumbered page",
+     "text_layer": "No person in England has been so successful in breeding this bird as Mr. Edward Fountaine, who informs me that he has reared thirty-five birds out of forty-six eggs—a fact of considerable interest.",
+     "text": "No person in England has been so successful in breeding this bird as Mr. Edward Fountaine, who informs me that he has reared thirty-five birds out of forty-six eggs—a fact of considerable interest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n273/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n273/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 274,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     274,
+     50
+    ],
+    [
+     274,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "unnumbered page",
+     "text_layer": "The colouring of the soft parts of the young at one day old is as follows: cere and bill purplish blue, with a distinct white projecting knob about an eighth of an inch from the point; body covered with buffy white down; soles of the feet flesh-colour.",
+     "text": "The colouring of the soft parts of the young at one day old is as follows: cere and bill purplish blue, with a distinct white projecting knob about an eighth of an inch from the point; body covered with buffy white down; soles of the feet flesh-colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n273/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n273/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range21",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 273,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     273,
+     25
+    ],
+    [
+     273,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "unnumbered page",
+     "text_layer": "In England, Ireland, and Scotland it is extremely scarce, and its presence, when it does occur therein, must be regarded as purely accidental.",
+     "text": "In England, Ireland, and Scotland it is extremely scarce, and its presence, when it does occur therein, must be regarded as purely accidental.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n272/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest21",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 274,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     274,
+     30
+    ],
+    [
+     274,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "unnumbered page",
+     "text_layer": "The Eagle Owl, however, does not always breed on rocks.",
+     "text": "The Eagle Owl, however, does not always breed on rocks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n273/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n273/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 274,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     274,
+     53
+    ],
+    [
+     274,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "unnumbered page",
+     "text_layer": "The sexes are alike in colour; but the female is somewhat smaller than the male.",
+     "text": "The sexes are alike in colour; but the female is somewhat smaller than the male.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n273/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n273/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "nest1",
+     "food1",
+     "size1",
+     "nest9",
+     "size7",
+     "range21",
+     "nest21",
+     "size21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 273,
+   "parts": [
+    "Orn., tom. i. pp. 447, 482, 486. nudipes, Daud."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 273,
+   "parts": [
+    [
+     "Traité d’Orn., tom.",
+     "microcephalus, Steph."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 273,
+   "parts": [
+    "Zool., vol. xiii. pt. 11. p. 55. —— Europeus, Less."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 273,
+   "parts": [
+    [
+     "Traité d’Orn., p.",
+     "Brehm, Vog."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 273,
+   "parts": [
+    [
+     "Deutschl., tom. i.",
+     "9. fig. 1."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 273,
+   "parts": [
+    "Class. of Birds, vol. ii. p. 217."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 273,
+   "parts": [
+    [
+     "Ir I were to",
+     "and economy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 273,
+   "parts": [
+    [
+     "I should suppose",
+     "Regent’s Park."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 273,
+   "parts": [
+    [
+     "By far the best",
+     "seen myself."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 273,
+   "parts": [
+    [
+     "After expressing the",
+     "been to."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 273,
+   "parts": [
+    [
+     "It was on the",
+     "of prey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 273,
+   "parts": [
+    [
+     "Whilst I was",
+     "came a full"
+    ],
+    {
+     "leaf": 274,
+     "p": [
+      "note from a Berg-ufo,",
+      "stranger bird."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 274,
+   "parts": [
+    "An active woodman accompanied me axe in hand."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 274,
+   "parts": [
+    [
+     "When we were",
+     "lying about."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 274,
+   "parts": [
+    [
+     "Satisfied on this",
+     "older brothers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 274,
+   "parts": [
+    [
+     "There did not",
+     "of soil."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 274,
+   "parts": [
+    [
+     "Uva-ursi and several",
+     "also perpendicular."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 274,
+   "parts": [
+    [
+     "We waited at",
+     "troubled note."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 274,
+   "parts": [
+    [
+     "I have visited",
+     "the cliffs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 274,
+   "parts": [
+    [
+     "Sunshine seems to",
+     "its eyrie."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 274,
+   "parts": [
+    [
+     "I have not unfrequently",
+     "the country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 274,
+   "parts": [
+    [
+     "The egg is the",
+     "2 inches.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 274,
+   "parts": [
+    [
+     "A nest containing",
+     "(p. 164)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 274,
+   "parts": [
+    [
+     "In his notes",
+     "and breeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 274,
+   "parts": [
+    [
+     "I was watching",
+     "I stood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 274,
+   "parts": [
+    [
+     "He had hardly",
+     "p. 133.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 274,
+   "parts": [
+    [
+     "It does not appear",
+     "with snow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "nest1",
+  "food1",
+  "size1",
+  "nest9",
+  "size7",
+  "range21",
+  "nest21",
+  "size21"
+ ]
+}

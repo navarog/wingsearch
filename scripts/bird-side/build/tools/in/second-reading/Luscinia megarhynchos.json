@@ -1,0 +1,93 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines: THE NIGHTINGALE. in full capitals; Daúlias in capital and small capitals with an acute on the U, luscínia wholly in small capitals with an acute on the I, then (Linnæus). in upper and lower case with the ligature æ. The stop after NIGHTINGALE is small and stands close against the E; it reads as a full stop but is not sharp in this small cut-out.",
+   "words": "THE NIGHTINGALE. Daúlias luscínia (Linnæus)."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "This noted songster comes to us in the first or second week in April; the males preceding the females by several days."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "On the Continent, Northern Germany appears to be the highest authenticated latitude for our Nightingale; south of which it is generally distributed throughout Central Europe."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "No comma before and Turkey nor before and Asia Minor, as in the words.",
+   "words": "In such southern countries as Portugal, Spain, Italy, Greece and Turkey, it abounds in suitable localities; while it breeds also in North Africa, Palestine and Asia Minor."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Its north-eastern limit in Europe appears to be the valley of the Vistula; and in Russia it is confined to the"
+  },
+  "range4-2": {
+   "same": true,
+   "words": "southern provinces."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "A colon after Minor, as in the words. The second i of wintering is a little broken but reads as i.",
+   "words": "In autumn our Nightingale leaves Europe and even Asia Minor: wintering as far south as Abyssinia and the Gold Coast."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The dash between bottoms and always is a dash (far longer than the hyphen of hedge-row), but it looks somewhat shorter than the long dashes in voice2-1 and has a little space at each side; I cannot say for certain from the cut-out whether it is the long dash the words give or a shorter one. The hyphen of hedge-row is faint and stands high, still a hyphen.",
+   "words": "The nest, commenced early in May, is composed of dead leaves of the oak and other trees, and is usually placed on or near the ground in low underwood and close hedge-row bottoms—always on the warmer side."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "4–6 has a short dash between old-style figures, as in the words. Both measures are printed with a raised point and no figure before it (·8 by ·6), as in the words. olive- stands at a line end and brown begins the next line, so the print cannot show whether the hyphen belongs to the word; the words give olive-brown; not counted. The hyphen of blue-green is faint but present.",
+   "words": "The 4–6 eggs are mostly of an olive-brown, but some birds, which often return to the same place, lay eggs of a blue-green mottled with reddish-brown, somewhat resembling those of the Bluethroat: measurements ·8 by ·6 in."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Two long dashes (song—uttered, weather—and) and one semicolon after June, as in the words.",
+   "words": "The young are hatched in June; after which the male discontinues his melodious song—uttered hitherto by day as well as by night in genial weather—and merely retains a harsh croak."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "ants’ has a curly apostrophe after the s in the print, as in the words. No comma before and berries, as in the words.",
+   "words": "Spiders, ants, and small green caterpillars are the food of the nestlings, and in July and August the young frequent fields planted with peas and beans; the adults live on worms, insects, ants’ eggs, fruit and berries, especially those of the elder."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Favourite resorts are small woods at no great distance from water and the coppices bordering damp meadows."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "wate, wate, cur-cur is in italics (type style); the hyphen of cur-cur is faint but present.",
+   "words": "The well-known song needs no description; the alarm-note being a wate, wate, cur-cur."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "Figures are old-style (13th, 1872). bathing- stands at a line end and machines begins the next line, so the print cannot show whether the hyphen belongs to the word; the words give bathing-machines; not counted.",
+   "words": "Migration is supposed to be performed singly and not in flocks; but Mr. T. J. Monk states that on April 13th, 1872, Nightingales were resting in numbers under the bathing-machines along the whole length of the shore at Brighton."
+  },
+  "size2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "greyish-white, turning to buff",
+     "picture_has": "greyish-white. turning to buff",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. The mark after greyish-white shows in the cut-out as a point on the line with no tail, unlike the commas after tail and bill in the same cut-out, which have clear tails; it may be a comma whose tail did not print (the next word begins with a small letter), but as it stands it looks like a full stop. All else agrees: reddish- stands at a line end and chestnut begins the next line (the words give reddish-chestnut; not counted); the hyphen of tail-coverts is faint but present; two semicolons (flight; breast;).",
+   "words": "In the adult the upper parts are russet-brown shading into reddish-chestnut on the tail-coverts and tail, the colour of the latter being very noticeable in flight; under parts greyish-white, turning to buff on the flanks and breast; bill, legs and feet brown.",
+   "then": "kept: enlarged to 300 %, the mark after “greyish-white” has a short tail to the lower left; it is a comma, and the first reading stands"
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Both decimal points are raised points (6·5, 3·35), the second standing rather high; figures are old-style; in.; with a full stop and a semicolon, as in the words.",
+   "words": "Length 6·5 in.; wing to tip of 3rd and longest primary 3·35 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 6·5, as in the words; the print goes on with a semicolon after in., which is after the last word given.",
+   "words": "Length 6·5 in."
+  }
+ }
+}

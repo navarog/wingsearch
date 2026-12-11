@@ -1,0 +1,1294 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is South Asia, but people have taken this bulbul to a good many places round the world. It has settled in Fiji, Tonga and Argentina, and in parts of Samoa, the Cook Islands and the USA.",
+   "key_sha256": "176a751577b4f4b818cbac4c099e3726c0068a9cc5b3ae581e9c84028a7b24ba",
+   "note": "The grounds say 'resident breeder across […]' and 'introduced in many […]'. They also say it 'established itself in […]', which the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One list names the 100 worst invaders among the world’s species. This bulbul is on it.",
+   "key_sha256": "4652107df891ea1d51d8e7c809e3d29f5aaf9504ee6648db2516098fb2d4c241",
+   "note": "Matches 'included in the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Labourers from India brought it to Fiji in 1903, and it spread widely there.",
+   "key_sha256": "4e17a42c7bcfdd44c6428ce28001f8a2e81886117c45b7fbf022c48e9602ad10",
+   "note": "Matches 'introduced into Fiji […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand wiped its bulbuls out in a campaign of 1955, yet birds are still reported there now and then.",
+   "key_sha256": "5e571a62a0821eb42f352fbd2a94e8e66607c966cf05383cb3ce73a4497f1006",
+   "note": "Matches 'a successful extermination […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Auckland had a wild population in the 1950s, and another found in 2006; both were wiped out. When more birds turned up in 2013, the authorities promised $1000 to anyone whose information got one caught.",
+   "key_sha256": "f0636e748b0c643f6a067af2a9852ea13d93977f86fc342bab8792381a8d0c69",
+   "note": "Matches 'established in Auckland […]'. Also matches 'In 2013 more […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 20 cm",
+   "key_sha256": "c1fb7de5596b2c3b9b3f55ceeabb82ddd2432184ca1d3ec5714c361a3b5f4034",
+   "note": "'about 20 cm […]': the figure, unit, hedge and name all agree.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A short crest makes its head look square-ish. Dark brown feathers in a scaly pattern cover the body; the head is darker still, or black.",
+   "key_sha256": "854ddf96e95618b660059881478296f09a1a09c209baed0d96a250be8430f703",
+   "note": "Matches 'short crest giving […]' and 'body is dark […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rump is white and the vent red; the long black tail has a white tip.",
+   "key_sha256": "1847f025d64ff1ca53e33173babf3de48f7e51058dc2a68906f3945acbbfa575",
+   "note": "Matches 'rump is white […]' and 'long black tail […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "bookm",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on Ceylon’s birds calls it the Madras Bulbul, and gives its length as 7·6 to 8·0 inches.",
+   "key_sha256": "0238577cb94718444d51cdee195d820a47ed6ae918fbac93b71df67b2f179fb2",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, heads the bird '(THE MADRAS BULBUL.)' and gives 'Length 7·6 to 8·0 inches'.",
+   "rests_on": [
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on farmland and plains, in open forest and in dry scrub.",
+   "key_sha256": "dd5263e1d834680536df875c53de4638abc3e02815183fe49e7f07823b4eb285",
+   "note": "Matches 'a bird of […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book finds it in gardens and cinnamon plantations, by roads, in low jungle, on open scrubby land and at the edges of forest.",
+   "key_sha256": "09c57d7f267f79a8ccaf3a8f86d4290b95894cf61c2f8ef9bbb25e6f16fede4d",
+   "note": "Legge 1880, p. 483: 'affects gardens, compounds, cinnamon-plantations, the vicinity of roads, low jungle, open scrubby land, and the edges of forest'. The line only leaves out 'compounds'.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flower petals and nectar are on its menu too, and now and then a house gecko.",
+   "key_sha256": "b11445f3ac52f322326c3c4b40691c39010669407d5a0e84d2332606bcb64814",
+   "note": "'feed on fruits […]': 'now and then' keeps the hedge 'occasionally'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book: insects, and fruit and seeds of all kinds; the berry of the Lantana plant is a favourite.",
+   "key_sha256": "d1749a5bf13625d69719f50c660e70fd4413ce63e528f13406739eb2733ac931",
+   "note": "Legge 1880, p. 483: 'insects, as well as fruit and seeds of all kinds, the berry of the Lantana-plant being a favourite diet'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By eating those berries, the book says, it helps that garden pest to spread.",
+   "key_sha256": "2fcac15eb7379f0592505b67c7673be8bdc9fdc108d12dff56a3d1ac7c859910",
+   "note": "'a fact which conduces to the propagation and spreading of this horticultural pest'. 'Garden pest' is a plainer word for 'horticultural pest'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–3 eggs",
+   "key_sha256": "02a0cc90ecd1328fe7838381fbaa5116c966c39404451b6500b6de946773fc06",
+   "note": "'lay two or […]': 'usually' fairly renders 'typical'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until hatching: about 14 days",
+   "key_sha256": "4f93ab20149592108af9051aade7d1bf1078714dc2f8535493fd74ba9ca9cf27",
+   "note": "'The eggs hatch […]', with the hedge kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest height, in bushes: about 2–3 m",
+   "key_sha256": "5915c1d9a15b49c7c4a1b3a914d96565cba4b255307b007867a2ba92bc3285ce",
+   "note": "'build their nests […]': the span, the unit and the hedge are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small, flat cup. The birds make it of spider web and small dry twigs, and sometimes work in metal wire.",
+   "key_sha256": "e3f34167905cbd8b99390d04bc0337408d292a3d1254665bfc13b70d223c1b70",
+   "note": "'small flat cups […]', with 'sometimes' kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book: a loosely made cup of fine twigs and grass, in the fork of a branch of a low bush, a few feet from the ground.",
+   "key_sha256": "187ef64b8f8353c4647d311e1ca75659163ab9bccd8baa8a412a63a7f7775e62",
+   "note": "Legge 1880, p. 484: 'loosely-made cup-shaped structure of fine twigs, grass... fixed in the fork of a branch in low bushes a few feet from the ground'. The line leaves out the bents and the lining.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: a pale pink with dark red spots, which crowd closest at the wide end.",
+   "key_sha256": "e25d8ca88443644dfd595b89acb1a09f4d4a07054ad60bcfbdef7c2dd8bda89b",
+   "note": "'pale-pinkish with […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book measured eggs: 0·84 to 0·87 inch long, 0·64 to 0·66 broad.",
+   "key_sha256": "c37815c2a46a6724bfd8548e17438c8f77cd940e6795de7b3dead834aab71994",
+   "note": "The book (Legge, Birds of Ceylon, 1880) gives \"from 0·84 to 0·87 inch in length by 0·64 to 0·66 in breadth\"; the figures, unit and year match.",
+   "rests_on": [
+    "nest6",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding runs from June to September. The birds can have more than one clutch in a year.",
+   "key_sha256": "9c8f5f40aae566b053205effd6423bddc4224210388a8489aa87e938bd0036f8",
+   "note": "\"They breed from […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it fearless and very sprightly: it sits on top of a bush, crest raised to full height, chirping to its companions.",
+   "key_sha256": "5e0b44b5a7d6639327aded97bf1f3738013f323b739190e417fb7f28645be863",
+   "note": "\"a fearless and very sprightly bird ... erecting its conspicuous crest to full height as it sits on the top of a bush chirping to its companions\" (1880) carries the line; the left-out words are no fault.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the evening, says the book, little parties gather and, after much excitement and chattering, choose a thick bush to roost in.",
+   "key_sha256": "279c780d1feb27d6a386cdd9a4a9fe6618111c0d3b65197c3a6aedb255590652",
+   "note": "\"In the evening little parties ... assemble, and after a great deal of excitement and chattering they choose a roosting-place in some thick bush or umbrageous shrub\" carries the line.",
+   "rests_on": [
+    "habitat8"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual call has been written down as “ginger beer”. It also makes several sharp calls of one note each, sounding like “pick”.",
+   "key_sha256": "57f3b581ad3ff4edd91ae0017827241e7a3a5fcc1dcf3029f579e87cd89c2591",
+   "note": "\"The typical call […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book finds little music in its notes, but hears its quick, chirruping warble constantly.",
+   "key_sha256": "5b7e269aa13f6f6db28378b998e9fdefd5be8c5f9df1f97bf725b7b3b5d0b567",
+   "note": "\"its notes have but little music in them; but it is constantly uttering its quick chirruping warble\" (1880) carries the line; leaving out the breeding-season clause is an omission, not a fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it calls in alarm, many other kinds of birds usually respond and take heed.",
+   "key_sha256": "ec6744b4872339dc57f77acbd5828fc48df9b5fca83a67974c15f26c8dcd5ec1",
+   "note": "\"Their alarm calls […]\": the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents bring food. In the first few days they swallow the chicks’ droppings, which come in little sacs; later they carry the sacs away and drop them elsewhere.",
+   "key_sha256": "4bf1aa0a6a97772e9cd27aee9fae3a34b6fdb82ce64732fa7b0b80ce05a075a9",
+   "note": "\"Both parents feed […]\" and \"Later they carry […]\" carry the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s7",
+    "wp:Behaviour_and_ecology/p3/s8"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“The island” is Ceylon, today’s Sri Lanka: the book is about Ceylon’s birds. India is filled whole, though the book’s words, given as Jerdon’s, speak of its south. The Nerbudda river and Sindh, limits in the book, are not drawn.",
+   "key_sha256": "4e4e576c54afb359989861629c07625d9fe36232f1a4cc4dd85f8e6e3565e15a",
+   "note": "The book is \"A History of the Birds of Ceylon\". The legend fills India for Jerdon's \"in the south of India\", and the map lists \"to the Nerbudda river; as far as Sindh\" as named but not drawn. The line describes this rightly; it calls Sindh a limit, though the book also says the bird is found there, in the deserts of Umarkot.",
+   "rests_on": [
+    "size5",
+    "habitat4",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At home it lives across South Asia, and eastward as far as Burma. It stays there all year and breeds there.",
+   "key_sha256": "628c03ea3a57cc4132c61e990e89ee6d59c8e86e26999d9e745c672fff191e0c",
+   "note": "\"a resident breeder […]\" carries staying all year and breeding there.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book found it abundant over the whole of Ceylon, in general up to about 3500 feet, and in Uva up to about 5900 feet.",
+   "key_sha256": "dd125358fed1cbdee595e04a107a900c9d9e8611dc21d77b4c8cb5a89f66ffbd",
+   "note": "The grounds say 'found abundantly throughout the whole of the island to a general altitude of about 3500 feet, and in Uva ranges to about 5900 feet'. The book is Legge's Birds of Ceylon of 1880, so the island is Ceylon and the year is right.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For India the book gives Jerdon’s words: one of the most common and widespread birds of the south. To the north-west, it adds, the bird reaches as far as Sindh.",
+   "key_sha256": "04dfc088946b8c7bf1e7276eb299be06fe94a9a97f0883ca55dbd6d679c9cddd",
+   "note": "Jerdon's words are 'one of the most common and generally-spread birds in the south of India'. The book adds in its own words that 'To the north-west it extends as far as Sindh', which the line rightly gives to the book, not to Jerdon.",
+   "rests_on": [
+    "habitat4",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is counted a pest, for its habit of spoiling fruit crops.",
+   "key_sha256": "843b6a54e05ebceab6a888b6bd059514a04bbb57f3cfb0641ce43ed163da23ae",
+   "note": "The grounds say 'considered as pests […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Hawaii two chemicals were used to keep it off cultivated orchids, but the birds learn to avoid them.",
+   "key_sha256": "613f6c06d88ccdb0cce3129b7006d7b734ab38133341376567b3d53e5340308b",
+   "note": "The grounds say 'Methiocarb and ziram […]', which are two chemicals, and that 'they learn to […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s10"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Caledonia it is an invader. A 2018 study found native species giving way to it, while other species brought in from outside did not.",
+   "key_sha256": "9a58fbd439a0a3393cb1eb170fc451f56ce7705dd7ee8206b30d7bb599c7407f",
+   "note": "The grounds say 'invasive in New Caledonia' and 'Thibault et al […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Oahu, in Hawaii, this bulbul and the red-whiskered bulbul prey on the orange form of a butterfly; so over 20 years its white form has grown in number.",
+   "key_sha256": "4ff1952a02f952e595e7e481ecd16815d68cf5f7eebca5efa1a264c0401a7fbe",
+   "note": "The grounds say that on Oahu, along with red […], 'white morphs ... has risen over […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p8/s1",
+    "wp:Behaviour_and_ecology/p8/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In scrub of southern India, what mainly kills fledglings, young birds just out of the nest, is predators, heavy rain and fire.",
+   "key_sha256": "ffc210c3cbec0a9a32656f96c19287bbb54fbb49b2443d189230f4438561514e",
+   "note": "The grounds say 'Fires, heavy rains […]'. The line keeps 'main' as 'mainly', and its gloss of fledglings adds no claim.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s10"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One pair nested inside a bus that was in regular use. Another nest was found afloat, on a mat of the leaves of water hyacinth.",
+   "key_sha256": "eb29a1c00b2701e4935792779fe9c0de0dd6f33fc84054acf00e5212f02b0f4e",
+   "note": "The grounds say 'a nest was […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Apart from humans, this bulbul was one of the first animals found to be unable to make vitamin C for itself.",
+   "key_sha256": "1cd293cd950fe3cfa19581edc3a0188e73d679939613245bdcb2120c353c7198",
+   "note": "The grounds say 'among the first […]', and the line keeps this as 'one of the first'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p6/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later it turned out that a great many other birds cannot make it either.",
+   "key_sha256": "2a1ffab7cbdf4815b36f146b237cf9cb065192fa537d7c82e43cc61662d3faa3",
+   "note": "The grounds say 'a large number […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p6/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India of the 1800s people often kept these birds in cages as pets, or to fight. A bird was held on a finger by a thread, and fighters would seize each other’s red feathers.",
+   "key_sha256": "569e519a0a7eddd4382a446cabdd33c6c4c076305f272c050deefc81a441599b",
+   "note": "\"frequently kept as […]\" carries \"often kept ... as pets, or to fight\". The thread on the finger and the seizing of red feathers are both in the grounds. Leaving out the Carnatic is no fault.",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Assam, a state of India, male birds were made to fight as a show at the Bihu festival, in the time of Ahom rule. A ban came in January 2016.",
+   "key_sha256": "f1626b6e1818a2dfcd036d70ed2bccba165fffe785ba1424d31d7e5d5c036d7c",
+   "note": "The grounds give male birds made to fight \"as a spectator […]\" and say \"This practice was […].\" The line matches both.",
+   "rests_on": [
+    "wp:In_culture/p4/s1",
+    "wp:In_culture/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nam0",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is named for its red vent. A phrase of Eha’s, which Hugh Whistler called immortal, speaks of the red patch on the seat of the bird’s trousers.",
+   "key_sha256": "b6716f197262746eaa36bf05ab6932d1c89bc2dbff968ed54efc93de2de857e3",
+   "note": "The grounds say \"the vent is red\" but never say the bird is named for it, so the line's account of the name is inferred. Eha's \"immortal phrase […]\" is rightly given as Whistler's words.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its scientific name carries a mistake. “Cafer” is a newer Latin word for South Africa, but this bulbul does not live in Africa.",
+   "key_sha256": "3e3607da0b1849280bfcd73264158cde6538aedcfad3d93d0d8ed50a48ac412d",
+   "note": "The grounds give \"cafer is Neo […]\" and Brisson's mistaken belief about the Cape. They never say outright that the scientific name came from that mistake, so \"carries a mistake\" is inferred.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s9",
+    "wp:Taxonomy_and_systematics/p1/s7",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1760 a French zoologist, Brisson, described it from a specimen he wrongly believed came from South Africa’s Cape of Good Hope.",
+   "key_sha256": "3452acd461510e019a5117904c8c2ab1eb64f1b55220556d0ff49f76721a8011",
+   "note": "\"In 1760 the […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book’s scientific name for it is Pycnonotus hæmorrhous. Today haemorrhous names the Sri Lankan race of the bird.",
+   "key_sha256": "b8c823d1adeee5da5a56d500efcfe769d4356886471396394f05ca3a669f91de",
+   "note": "Legge 1880, p. 482 heads the account \"PYCNONOTUS HÆMORRHOUS\". Wikipedia says \"The Sri Lankan […])\".",
+   "rests_on": [
+    "H:s",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a weight. Wikipedia’s article gives no figure for one; the words “body weight” stand there only in the title of a paper listed under “Further reading”. Read for it: Wikipedia, “Red-vented bulbul”, the revision of 18 November 2026: no sentence, table or caption gives a weight; the list “Further reading” names a paper of 1982 with “body weight” in its title, and the article gives no figure from it. Wikidata, item Q509455, as it stood on 14 November 2026: no mass. Legge, 1880, pp. 482–484: none among the passages held.",
+   "key_sha256": "1ff81505d25567dd9e96c46ff1a5411acaba2f85eff82def49ff7597c41e0dd9",
+   "note": "No sentence, table, caption or box row of the article gives a weight. \"body weight\" stands only in the title of Lal & Thapliyal (1982) under Further reading. Wikidata has no P2067, and the Legge passages give no weight."
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits” and a beetle for “insects”; both are Wikipedia’s words. “Seeds” is an 1880 book’s word.",
+   "key_sha256": "6a2bfea4718868aaf8b9176d64ce7ea7db9b33b88701f23e1df301e95b602197",
+   "note": "\"fruits\" and \"insects\" are both in the Wikipedia sentence on food, and \"seeds\" is in Legge 1880, p. 483. The pictures are a cherry and a beetle, as the line says.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the Nerbudda river”, and the map does not draw it: a limit (“to”), and a river.",
+   "key_sha256": "1e20b7b5e29a27ed3317ec273b8f2fac686397d5075eed626a58944f43056503",
+   "note": "Legge's words are \"extending ... to the Nerbudda river\". That is a limit, and the thing named is a river.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “as far as Sindh”, and the map does not draw it: a limit (“as far as”); and no area of the map’s set has that name.",
+   "key_sha256": "81715058033a4d820c2f2303c0c711b6c3075c65a10997677a03e8d706884e27",
+   "note": "\"extends as far as Sindh\" is indeed a limit. The map's set of area names is not among the grounds, so the claim that no area has the name Sindh cannot be checked.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the deserts of Umarkot”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "1d496e12c16e6c354e414aecbd0f79c81357dced04921236317899a845ed0bfd",
+   "note": "The book says 'it is found in the deserts of Umarkot'. The map's rule lists 'the deserts of Umarkot' under 'Named in the book, not drawn', so the line agrees with it.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India and Sri Lanka are filled from a book of 1880; Burma (Myanmar on the map) for a sentence of Wikipedia’s. Of South Asia, named in the first line below, the map fills India and Sri Lanka only. Sindh, a limit in the book, is not drawn. The map shows the bird’s home only. The lands where this page tells of it as brought in, wiped out or an invader stay plain: Argentina, Tonga, Fiji, Samoa, the Cook Islands, the USA with Hawaii, New Zealand and New Caledonia.",
+   "key_sha256": "65271546ce0fab2d19680afaac889fcc164e18952fece6c44a79e26429bebcda",
+   "note": "The map's rule gives 'Lives: Sri Lanka, India, Myanmar' and lists 'as far as Sindh' as not drawn, and Burma comes from the sentence 'extending east to Burma'. The lands left plain (Argentina, Tonga, Fiji, Samoa, Cook Islands, USA/Hawaii, New Zealand, New Caledonia) are all named on the page as introduced, exterminated or invasive.",
+   "rests_on": [
+    "size5",
+    "habitat4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Behaviour_and_ecology/p8/s1",
+    "wp:Behaviour_and_ecology/p8/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found abundantly throughout the whole of the island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d1b32e49553c674cd2162eec28f2203cc13ebc991a76d94465b2dd707f37d777",
+   "note": "The quoted words 'found abundantly throughout the whole of the island' do not hold the name of the land. Only the book's title, 'A History of the Birds of Ceylon', shows that the island is Ceylon (Sri Lanka), so the rule's need for a name in the book's words is met only indirectly.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the south of India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e53257567ea7cc9f7f6491b4281fe5a0a2d449fbbba5b50132bfc2f4312f04ee",
+   "note": "Jerdon's words call it 'one of the most common and generally-spread birds in the south of India', which names India and says the bird is found there. That this covers only the south of India is no fault under the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Burma”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "bd6aac39d57fc84b830c59dda29a48135e0effc667b0a95092d5542a8c7d27cb",
+   "note": "'Extending east to Burma' names Burma as the eastern limit of the range. It is unclear whether this says the bird lives in Burma, and the rules do not fill a land named only as a limit.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carried round the world",
+   "key_sha256": "41ba23c321ecc7cc6c62514139f9a9a65795a2af33dfbc0af06c9d7acbcd46ff",
+   "note": "'It has been […]…' carries the title 'Carried round the world'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "6efb8473d85e20a507ef243d7d6a5fb65ac6ce8a3a1b9cf9c4e38585a0704863",
+   "note": "Wikidata gives 'wingspan: 0.26 metre', and 'Wings spread' names that wingspan correctly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "21aefa19a4d508e374bd54e83bbeaad8253960ac1109fc52e626bf9e2ecfbe74",
+   "note": "The 0.26 m figure is from Wikidata's item Q509455, so 'Wikidata's figure' is correct.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ada35f7e6a548f59198abbfc2a84b1a639a5f17342e3112860afbc6cbe9223c1",
+   "note": "'The bird is […]' matches the label 'Its length' over 'about 20 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3d7eb863523d66e5b065edf6c2be727af742903c9df7aba6697e368e52d0945d",
+   "note": "The part gives length, wingspan and the bird's appearance (crest, scaly brown body, white rump, red vent, white-tipped tail), which is what 'Size and look' claims.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says:",
+   "key_sha256": "eda3db89a9633c9f4aaf11827fed9f3271cac2c93a25b6bca2aabbf22da79fb3",
+   "note": "The words under it, \"three or four in number\", are quoted from Legge, A History of the Birds of Ceylon, vol. 1, 1880, so \"An 1880 book\" is the right kind of source and year.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under the title.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "29e45f799f2b9419ae5df6ba9a3180b24962ac80111a87a4fc40191b6ffc1e6c",
+   "note": "Everything under the title is behaviour or voice: the fearless, sprightly manner, roosting in parties, the \"ginger beer\" and \"pick\" calls, the warble, the alarm calls other birds heed, and how the parents feed the […] deal with their droppings. The title claims nothing beyond these.",
+   "rests_on": [
+    "habitat7",
+    "habitat8",
+    "wp:Description/p2/s2",
+    "nest3",
+    "wp:Description/p2/s3",
+    "wp:Behaviour_and_ecology/p3/s7",
+    "wp:Behaviour_and_ecology/p3/s8"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "936e2070e0262636f6aa0e4b115d807a99302f907d9331b0b6a53268cf4037f3",
+   "note": "Everything under it is about range: Legge 1880 on Ceylon, south India, Sindh and Umarkot, and Wikipedia's \"resident breeder across […]\". The page's note says openly that India is filled whole though the book speaks only of its south, which the rule allows.",
+   "rests_on": [
+    "size5",
+    "habitat4",
+    "wp:lead/p1/s2",
+    "habitat4",
+    "range4",
+    "range4",
+    "size5",
+    "habitat4",
+    "range4",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India is filled whole, though the book’s words, given as Jerdon’s, speak of its south. “The island” of the book is Ceylon, today’s Sri Lanka: the book is about Ceylon’s birds. Those words hold no land’s name, so Sri Lanka is filled for words of Wikipedia’s. The Nerbudda river and Sindh, limits in the book, are not drawn.",
+   "key_sha256": "ba7cfbafe3ea4a5e5f0fea9b2bb957a08ab3eb1f5e1cca5ec3796ec05a1ceb45",
+   "note": "Jerdon's words speak of 'the south of India', and the book's title, 'A History of the Birds of Ceylon', makes 'the island' Ceylon. The legend fills Sri Lanka for the Wikipedia words 'Sri Lankan', and Nerbudda and Sindh appear only under 'not drawn'.",
+   "rests_on": [
+    "habitat4",
+    "size5",
+    "range4",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nam0",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its English name says “red-vented”, and its vent is indeed red. A phrase of Eha’s, which Hugh Whistler called immortal, speaks of the red patch on the seat of the bird’s trousers.",
+   "key_sha256": "bc7871e3aed339d1b080b61b5aa8b2c16cbcc61149c337c106582597355c979b",
+   "note": "The grounds say 'the vent is red', and Whistler's quote speaks of 'Eha's immortal phrase […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "“Cafer”, in its scientific name, is a newer Latin word for South Africa. Yet this bulbul does not live in Africa.",
+   "key_sha256": "f2ffbcc0c40db88fe1d7162f17268974193a51da3a53e4f0b68365f7dc4aa0b6",
+   "note": "The grounds say 'cafer is Neo […]' and 'does not occur […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s9",
+    "wp:Taxonomy_and_systematics/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “as far as Sindh”, and the map does not draw it: a limit (“as far as”).",
+   "key_sha256": "862cff722e021135844b42df9014efd20d4e5c1da74491014bbe1701e6417a3a",
+   "note": "The book says 'it extends as far as Sindh', and the map lists Sindh as 'not drawn'. The note fairly reports the page's reason, a limit ('as far as').",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “throughout the whole of the island”, and the map does not draw it: the words hold no name of a land; only the book’s title says which island is meant.",
+   "key_sha256": "5e8ada499023444b2e47ac660e62c17bda45a79f1d3161a87d55d345d3522908",
+   "note": "'throughout the whole of the island' names no land; only the title 'Birds of Ceylon' says which island is meant. The map lists the phrase as not drawn.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "India is filled from a book of 1880; Sri Lanka and Myanmar (the Burma of the first line below) for sentences of Wikipedia’s. Of South Asia, named in that line, the map fills India and Sri Lanka only. Sindh, a limit in the book, is not drawn. The map shows the bird’s home only. The lands where this page tells of it as brought in, wiped out or an invader stay plain: Argentina, Tonga, Fiji, Samoa, the Cook Islands, the USA with Hawaii, New Zealand and New Caledonia.",
+   "key_sha256": "a215f8707eaa46d9712c85ba91482d56ef7bf7342de5522455337a30a9aa4c98",
+   "note": "The map lives in 'India, Sri Lanka, Myanmar' only: India from the 1880 book, the other two from Wikipedia sentences. The introduced, exterminated and invasive lands named on the page (Argentina, Tonga, Fiji, Samoa, the Cook Islands, the USA/Hawaii, New Zealand, New Caledonia) are not filled.",
+   "rests_on": [
+    "habitat4",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s14",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Behaviour_and_ecology/p8/s1",
+    "wp:Behaviour_and_ecology/p8/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Sri Lanka” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sri Lankan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "33354f8b05e33a09e8720fd53edadae1e6adfb066393b81e505d6b1e729e0e31",
+   "note": "'The Sri Lankan […] ... has a dark mantle' speaks of plumage. It implies only in passing that a race lives in Sri Lanka and does not say that the bird lives there.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Myanmar”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1e4c8f6f5fe58b5f43aae3aaf6c8e9b592cc81211f60b071e3582146d2439bdc",
+   "note": "'In eastern Myanmar […]' speaks of hybridization, with the hedge 'some'. It only implies the bird's presence in a part of Myanmar.",
+   "rests_on": [
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f89fc99c6b5ff34e60542f17ef1edcb56bc0a75c9a04a7ad97a6afd0a6243823",
+   "note": "The title stands over the range words ('in the south of India', 'resident breeder across […]', 'throughout the whole of the island') and the map, which all say where it lives.",
+   "rests_on": [
+    "habitat4",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s14",
+    "habitat4",
+    "range4",
+    "size5",
+    "habitat4",
+    "size5",
+    "range4",
+    "wp:Description/p1/s12",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "India is filled whole, though the book’s words, given as Jerdon’s, speak of its south. “The island” of the book is Ceylon, today’s Sri Lanka: the book is about Ceylon’s birds. Those words hold no land’s name, so Sri Lanka is not filled. The Nerbudda river and Sindh, limits in the book, are not drawn.",
+   "key_sha256": "7e0872c5a06895b994244802a2bf48dfa0feb4eac5299788ec9039e8993823e8",
+   "note": "The map ground gives 'Lives: India' and lists 'to the Nerbudda river; as far as Sindh; … throughout the whole of the island' as named but not drawn. The book's title, 'A History of the Birds of Ceylon', carries 'the island' as Ceylon, and filling all of India from 'the south of India' is no fault under the rule.",
+   "rests_on": [
+    "habitat4",
+    "size5",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 alone and shows India. Sri Lanka, the Ceylon of that book, stays plain, because the book’s words say only “the island”. Burma and the rest of South Asia, named in the first line below, stay plain too: no words of the book fill them. So do the lands where this page tells of the bird as brought in, wiped out or an invader: Argentina, Tonga, Fiji, Samoa, the Cook Islands, the USA with Hawaii, New Zealand and New Caledonia. Sindh, a limit in the book, is not drawn.",
+   "key_sha256": "2e9f9bc846d445fdb019c41b2007699ae745c89d84b2c635ef1b51ddd3050a13",
+   "note": "The map ground shows only India, filled from the 1880 book, with Sindh and 'the whole of the island' not drawn. The lands named as introduced, exterminated or invasive (Argentina, Tonga, Fiji, Samoa, Cook Islands, USA/Hawaii, New Zealand, New Caledonia) and 'South Asia … to Burma' all stand in the page lines given.",
+   "rests_on": [
+    "habitat4",
+    "size5",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Behaviour_and_ecology/p8/s1",
+    "wp:Behaviour_and_ecology/p8/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "6891d136b17e81f71b993eabeb64f1703d843f913d3e3f1ce197102f1102e995",
+   "note": "The title stands over the bird's range: 'found abundantly throughout the whole of the island', 'in the south of India', 'a resident breeder […]'. It claims nothing more.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "range4",
+    "range4",
+    "size5",
+    "habitat4",
+    "size5",
+    "range4",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "look2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The rump (the lower back) is white and the vent (the patch under the tail) is red; the long black tail has a white tip.",
+   "key_sha256": "7ed6bb1a9dcfb88e70be336a6256284f7392f18069af53a5d6f069df1baa895d",
+   "note": "Grounds: \"The rump is […]\" and \"a long black […]\". The glosses in brackets only explain the words and add no claim.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1880 book calls it fearless and very sprightly, most active and animated: it sits on top of a bush, crest raised to full height, chirping to its companions.",
+   "key_sha256": "a5a6fb3bec81615ece10608b35f9701c6e8eee56cce86ab9af9f464169d7c400",
+   "note": "Grounds: \"fearless and very sprightly bird, most active and animated in its manners, erecting its conspicuous crest to full height as it sits on the top of a bush chirping to its companions\". The source is Legge's book of 1880, as the line says.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 alone and shows India. Sri Lanka, the Ceylon of that book, stays plain, because the book’s words say only “the island”. Burma and the rest of South Asia, named in the first line below, stay plain too: no words of the book fill them. So do the lands where this page tells of the bird as brought in, wiped out or an invader: Fiji, Tonga, Argentina, parts of Samoa, of the Cook Islands and of the USA, Hawaii, New Zealand and New Caledonia. Sindh, a limit in the book, is not drawn.",
+   "key_sha256": "d1ea1b097ed1672f966bc6c01b69b9b70c883f8265db704ac7b68ee9333b11e2",
+   "note": "The map fills only India, as Lives, from Jerdon's \"south of India\" in the 1880 book. \"Throughout the whole of the island\" and \"as far as Sindh\" stand among the book's words that are not drawn, and Burma and the lands where the bird was brought in stay unfilled. Calling Sindh a limit fits the words \"as far as Sindh\", though the book also says the bird is found in Umarkot's deserts.",
+   "rests_on": [
+    "habitat4",
+    "size5",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Behaviour_and_ecology/p8/s1",
+    "wp:Behaviour_and_ecology/p8/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3309fc8b7bd6d1137ac1a10bbf972e422b8918e8f4e892b434e2d53e3a5a88af",
+   "note": "What stands under the title is the bird's length (about 20 cm), its wingspan (0.26 m), its crest, plumage and tail, and the old book's name and length. All of it is size or look; the book's name \"Madras Bulbul\" is a small extra that claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7ab0bc486a8b8cd39c4f68fd06cdc084de8d97d5f8ccc4479a999a36eef81424",
+   "note": "What stands under the title is its manner, its roosting, its calls (\"ginger beer\", \"pick\", the chirruping warble), other birds heeding its alarm calls, and how the parents care for the chicks. All of it is behaviour or voice.",
+   "rests_on": [
+    "habitat7",
+    "habitat8",
+    "wp:Description/p2/s2",
+    "nest3",
+    "wp:Description/p2/s3",
+    "wp:Behaviour_and_ecology/p3/s7",
+    "wp:Behaviour_and_ecology/p3/s8"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "India is filled whole for the book’s words, though those words, given as Jerdon’s, speak of its south. “The island” of the book is Ceylon, today’s Sri Lanka: the book is about Ceylon’s birds. Those words hold no land’s name, so nothing is filled for them. The Nerbudda river and Sindh, limits in the book, are not drawn for the book.",
+   "key_sha256": "935e08ab0bd964370a1ed4dfd2369a3f8733c360b2fe146464d438d5eea17973",
+   "note": "Jerdon's words name only \"the south of India\", yet India is filled whole, as the line admits. The book's title \"A History of the Birds of Ceylon\" makes \"the island\" Ceylon, and the map's words list the Nerbudda river, Sindh and the island as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat4",
+    "size5",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "India is filled from a book of 1880; the rest of Southern Asia, for the words “South Asia” in a sentence of Wikipedia’s. The region is filled whole, as the map’s set of areas has it; that may be more land than the sentence means. Burma, named in the first line below as the eastern end of the range, stays plain. So do the lands where this page tells of the bird as brought in, wiped out or an invader: Fiji, Tonga, Argentina, parts of Samoa, of the Cook Islands and of the USA, Hawaii, New Zealand and New Caledonia.",
+   "key_sha256": "7a4b47eb21bdcc9d49cf229711a66b86e7a4f4966989043d07df80a36b81879e",
+   "note": "The map fills India (book of 1880) and Southern Asia (\"resident breeder across […]\"), and the note hedges that the whole region may be more than meant. Burma is not among the filled lands, and none of the introduced or invaded lands named on the page (Fiji, Tonga, Argentina, Samoa, Cook Islands, USA, Hawaii, New Zealand, New Caledonia) is filled.",
+   "rests_on": [
+    "habitat4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Behaviour_and_ecology/p8/s1",
+    "wp:Behaviour_and_ecology/p8/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Southern Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "51dc2f72e7602abea5f1fe14ca9f93f60267aca5f1a1ba6f062578f8fad9ac72",
+   "note": "\"It is a […]\" names South Asia without a hedge as a place where the bird lives, so \"Lives\" is carried.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pycnonotus cafer",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "364a81bef3d828cf0edf12a940fba6dcafa0522d677ca50f4c593d730d1c5b95",
+   "note": "The title stands over range statements, Wikipedia's \"resident breeder across […]\" and the 1880 book's distribution words, and claims nothing beyond where the bird lives.",
+   "rests_on": [
+    "habitat4",
+    "wp:lead/p1/s2",
+    "habitat4",
+    "range4",
+    "range4",
+    "size5",
+    "habitat4",
+    "size5",
+    "range4",
+    "wp:lead/p1/s2",
+    "size5",
+    "habitat4",
+    "range4"
+   ]
+  }
+ ]
+}

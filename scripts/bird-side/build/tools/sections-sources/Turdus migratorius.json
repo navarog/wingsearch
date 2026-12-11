@@ -1,0 +1,26 @@
+{
+ "bird": "Turdus migratorius",
+ "files": {
+  "sections/wikipedia/American_robin.html": {
+   "url": "https://en.wikipedia.org/wiki/American_robin",
+   "fetched": "2026-12-07T20:01:50Z",
+   "bytes": 420556,
+   "sha256": "8d369945ec5d33901f5a81da26a7087c718b7de3deddcd091273b85f1929875a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q460967.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q460967.json",
+   "fetched": "2026-12-05T02:35:38Z",
+   "bytes": 174024,
+   "sha256": "301e128d4175db6c1190c69a42eb132934d3758f7d5d369d7c77ad9ae217c885",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q460967.html": {
+   "url": "https://www.wikidata.org/wiki/Q460967",
+   "fetched": "2026-12-07T20:01:55Z",
+   "bytes": 633601,
+   "sha256": "1f501c4c476340729222584b685e8c6fbd2108f65bc748232c0265d4a35371b3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

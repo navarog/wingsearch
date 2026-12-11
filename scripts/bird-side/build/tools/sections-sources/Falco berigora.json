@@ -1,0 +1,26 @@
+{
+ "bird": "Falco berigora",
+ "files": {
+  "sections/wikipedia/Brown_falcon.html": {
+   "url": "https://en.wikipedia.org/wiki/Brown_falcon",
+   "fetched": "2026-12-07T16:31:40Z",
+   "bytes": 143192,
+   "sha256": "2aa98001a113582b130ddee7e2890ba269f08f56050c128cb2119bd52c821c15",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q605547.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q605547.json",
+   "fetched": "2026-12-05T03:01:10Z",
+   "bytes": 132625,
+   "sha256": "4095464a75e31f00fb3786e586cf90b42f453347f6a3749306bc8117469fa304",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q605547.html": {
+   "url": "https://www.wikidata.org/wiki/Q605547",
+   "fetched": "2026-12-07T16:31:50Z",
+   "bytes": 481784,
+   "sha256": "31b604d634a4cff44847fe8a7429bce8a004f3e1d8168bec0516d8a2cedc9ce7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

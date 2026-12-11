@@ -1,0 +1,77 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The closing bracket after TINAMOU. is a little heavy and broken but reads as a round bracket.",
+   "words": "430. NOTHURA MACULOSA (Temm.). (SPOTTED TINAMOU.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (11·0, 5·5, 1·6) are raised points in the print, as in the words.",
+   "words": "Description.—Above pale yellowish brown, barred with black and brown and streaked with fulvous white; wing-feathers ashy black, crossed on both webs by fulvous bands: beneath rich yellowish brown; throat white; breast and flanks spotted and banded with brownish black; bill and feet yellowish brown: whole length 11·0 inches, wing 5·5, tail 1·6."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The decimal point of 11·0 is a raised point in the print, as in the words.",
+   "words": "length 11·0 inches"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "comun is printed without an accent; the quotation marks round Perdiz grande and the apostrophe of naturalist's are curly in print and in the words; the comma stands inside the closing quotation mark in both.",
+   "words": "The Perdiz comun or Common Partridge of the pampas, as it is always called—the naturalist’s name of Tinamou being utterly unknown in the southern part of South America—is much smaller than the “Perdiz grande,” but in its form, slender curved beak, bare legs, and in the yellowish mottled plumage generally resembles it."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "A small faint dot stands at the foot of the line directly after grassy (before country), where the words have no mark; it is smaller and lighter than the full stops of the same lines and looks like a speck in the paper, but I cannot rule out a printed point for certain. every-where is divided at a line end.",
+   "words": "It also inhabits the same kind of open grassy country, and is abundant everywhere on the pampas and as far south as the valley of the Rio Negro in Patagonia."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "A thin pencil or hair line runs down through places and in front of three; the letters under it are still readable.",
+   "words": "It is solitary; but a number of individuals are usually found in proximity; and in lonely places on the pampas, where they are excessively abundant, I have seen three or four meet together and play in the manner of kittens, darting out from a place of concealment at each other, the pursued bird always escaping by turning off at right angles or by suddenly crouching down and allowing the pursuer to spring over it."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "It moves on the ground in a leisurely manner, uttering as it walks or runs a succession of low whistling notes."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "It has two distinct songs or calls, pleasing to the ear and heard all the year round; but with greater frequency in spring, and, where the birds are scarce and much persecuted, in spring only."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "One is a succession of twenty or thirty short impressive whistling notes of great compass, followed by half a dozen rapidly uttered notes, beginning loud and sinking lower till they cease: the other call is a soft continuous trill, which appears to swell mysteriously on the air, for the listener cannot tell whence it proceeds; it lasts several seconds, and then seems to die away in the distance."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "exclu-sively is divided at a line end.",
+   "words": "I believe the power of flight is used chiefly, if not exclusively, as a means of escape from danger."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "It continues to rise at a decreasing angle for fifty or sixty yards, then gradually nears the earth, till, when it has got to a distance of two or three hundred yards, the violent action of the wing ceases, and the bird glides along close to the earth for some distance, and either drops down or renews its flight."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "I suppose many birds fly in much the same way; only this Tinamou starts forward with such amazing energy that, until this is expended and the moment of gliding comes, the flight is just as ungovernable to the bird as the motion of a brakeless engine, rushing along at full speed, would be to the driver."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest is a slight hollow scratched in the ground under a thistle or in the grass, and lined with a few dry leaves."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The number of eggs laid varies from five to eight."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The comma after somewhat is blotted (a speck beside it makes it look doubled) and the last point after liver-colour is a little heavy; read as a comma and a full stop, as in the words.",
+   "words": "These are elliptical, with polished shells, and as a rule are of a wine-purple colour; but the hue varies somewhat, some eggs having a reddish tinge and others a deep liver-colour."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Argentine Republic."
+  }
+ }
+}

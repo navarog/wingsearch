@@ -1,0 +1,26 @@
+{
+ "bird": "Anthracothorax mango",
+ "files": {
+  "sections/wikipedia/Jamaican_mango.html": {
+   "url": "https://en.wikipedia.org/wiki/Jamaican_mango",
+   "fetched": "2026-12-07T15:12:55Z",
+   "bytes": 135908,
+   "sha256": "539ccbbfce64d7ce792e46e4f185d7f3e3e9b7148a290c47e442b0fecf49dbee",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q549247.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q549247.json",
+   "fetched": "2026-12-05T05:39:09Z",
+   "bytes": 112946,
+   "sha256": "601cd234f615072bca844da0f7925f26952361832d148bc7ceb9236c0d0f5418",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q549247.html": {
+   "url": "https://www.wikidata.org/wiki/Q549247",
+   "fetched": "2026-12-07T15:13:06Z",
+   "bytes": 411986,
+   "sha256": "566c6ab44a496e060dc5fb6067d0a392439e455cf56db180af0ee13ea9aa12f6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

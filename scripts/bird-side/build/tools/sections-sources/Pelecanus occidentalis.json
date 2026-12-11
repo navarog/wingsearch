@@ -1,0 +1,26 @@
+{
+ "bird": "Pelecanus occidentalis",
+ "files": {
+  "sections/wikipedia/Brown_pelican.html": {
+   "url": "https://en.wikipedia.org/wiki/Brown_pelican",
+   "fetched": "2026-12-07T16:31:25Z",
+   "bytes": 549227,
+   "sha256": "e481d7d157c4476c57e96c1cb9f4bdc87f3670b1c55776f72d3ee06051a13719",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q208714.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q208714.json",
+   "fetched": "2026-12-05T02:38:38Z",
+   "bytes": 158442,
+   "sha256": "574ac15ad89f3f04f1497ae7945747dbfc76b7b2cadb88a6c71b484957cc68e8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q208714.html": {
+   "url": "https://www.wikidata.org/wiki/Q208714",
+   "fetched": "2026-12-07T16:31:35Z",
+   "bytes": 576705,
+   "sha256": "ede6c472042bb847c8f7448d1c4b4ab86aa021cc870db531d3283e15607ee3ec",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in two lines of capitals; comma after the name and 'Vieill.' without brackets, as given.",
+   "words": "170. TYRANNUS MELANCHOLICUS, Vieill. (MELANCHOLY TYRANT.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 8·5, 4·6 and 4·0. The print sets the dash after 'Description.' without spaces (width of spaces not counted).",
+   "words": "Description. — Above grey with a slight greenish tinge; head with a concealed vertical crest of scarlet and yellow; lores and ear-coverts blackish; wings and tail brownish black with more or less of paler margins; beneath yellow, throat greyish white, breast more or less greyish, under wing-coverts pale yellow; bill and feet black; outer primaries attenuated; tail deeply forked: whole length 8·5 inches, wing 4·6, tail 4·0."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The words run over a line end in the print ('whole length' / '8·5 inches'); raised point in 8·5.",
+   "words": "whole length 8·5 inches"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The violent and bold temper exhibited by most Tyrant-birds during the breeding-season, a quality from which is derived the name of the family, is perhaps carried to a greater degree in this species than in any other; and when one spends many days or weeks in the marshy, littoral forests, where the bird is most abundant, and hears its incessant"
+  },
+  "nest1-2": {
+   "same": true,
+   "note": "'alto-gether' is divided at a line end in the print; read as one word.",
+   "words": "distressful screams, the specific name melancholicus does not seem altogether inappropriate; and that is the most that can be said of any specific name invented by science, and which does not merely describe some peculiarity of form or colour."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "This Tyrant is one of the largest of its kind, its total length being nearly nine inches."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "'aerial' is printed without a diaeresis, as given.",
+   "words": "The wings are long and suited for an aerial life; the legs are exceedingly short, and the feet are used for perching only, for this species never alights on the ground."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print sets the dash before 'perpetually' without spaces (width of spaces not counted).",
+   "words": "In Buenos Ayres these birds arrive in September, after which their shrill, angry cries are incessantly heard, while the birds are seen pursuing each other through the air or in and out amongst the trees — perpetually driven about by the contending passions of love, jealousy, and rage."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "I have frequently spent hours watching the male, successively attacking, with scarcely an interval of rest, every bird, big or little, approaching the sacred tree where its nest was placed."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "They are extremely active, and when not engaged in their endless aerial battles, are pursuing large insects on the wing, usually returning after each capture to their stand, from which they keep a jealous watch on the movements of all winged things about them."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "They are fond of marshy places and water-courses, where they perch on a tall stalk to watch for insects, and also frequently skim over the water like Swallows to drink and dip their feathers."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "A tall tree is usually selected for the nest, which is not unfrequently placed on the very topmost twigs, exposed to the sight of every creature passing overhead, and as if in defiance of birds of prey."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Not certain in one place: the print divides 'Cow-' / 'bird' at a line end, so this cut-out cannot show whether the hyphen of 'Cow-bird' belongs to the word or only to the line end. All else agrees.",
+   "words": "The parasitical Cow-bird never enters this nest, which is not strange."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Not certain in one place: the print divides 'parchment-' / 'white' at a line end, so this cut-out cannot show whether the hyphen of 'parchment-white' belongs to the word or only to the line end. All else agrees.",
+   "words": "The eggs are four in number, small for the bird, pointed, parchment-white, spotted with dark brown at the larger end."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Hab. Mexico and Central and South America down to Buenos Ayres."
+  }
+ }
+}

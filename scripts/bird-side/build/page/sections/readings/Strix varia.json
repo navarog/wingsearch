@@ -1,0 +1,1031 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Strix varia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eight hoots in a row: that is this owl’s usual call.",
+   "key_sha256": "c0f01767efdd28f201e4527c245e76d4e7242d04c4fbfaee2ef61ba4a9c1c67e",
+   "note": "The source says the usual call is […]\"'. The line presents the eight hoots as the one usual call and drops the alternative.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "carry",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far a call probably carries: over 0.8 km",
+   "key_sha256": "1c2a5ed53c8e556e3fb0a421b0a6ccba30ae1582e245888d04227a0ad353b82a",
+   "note": "'Calls probably carry […]': the line keeps the hedge 'probably' and the 'over'. Dropping 'well' only weakens the claim.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the commonest “hooting” owl. The strange bursts of noise heard at midnight near a farm-house or a camp-fire, it says, come from this owl more often than from the Great Horned Owl.",
+   "key_sha256": "b5300a65af6d90a512a04eea7dd64b4a9caf54c181a5bb8dcc756ae858d487c1",
+   "note": "The source is Coues, Key to North American Birds, 1903: 'the commonest \"hooting\" Owl, the strange outbursts of midnight discord … about the farm-house or camp-fire proceeding oftener from this species than from the Great Horned Owl.' The line paraphrases this faithfully, and the year matches.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 40–63 cm",
+   "key_sha256": "1e8096d8b07e2ee7278950b9b5a7a6d50f6f7c93bcf33a34584b27f67fe56e1d",
+   "note": "'The adult measures […] … in length' matches the line.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 96–125 cm",
+   "key_sha256": "aa95a71cd52643b00a1d766549bd4d3bacc9eaa65ac23fb4cb90632702335777",
+   "note": "'the wingspan may […]': same figure, and correctly named as the wingspan. Here 'may range' only states the span of the range and hedges nothing.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight: 468–812 g",
+   "key_sha256": "4f00c629c28eae683b801672560903b471685c16de11d6dabc91fe5e7e71f9a1",
+   "note": "'The weight range […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p5/s5"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight: 610–1,150 g",
+   "key_sha256": "51676d9cf9df04f1dfd00b569efcd402668774f3e283ffafa36d90ebd460a507",
+   "note": "'fully grown female […]' matches the line. Here 'may' only expresses the range.",
+   "rests_on": [
+    "wp:Description/p5/s7"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is brown to grey all over, and its rounded head has no ear tufts. Bars run across its throat and upper chest; on the belly bold streaks run up and down.",
+   "key_sha256": "f9127b47f22993b80af88661e497babd6e00fd6c0cc2e3fc4c6d7b1999e7b61e",
+   "note": "Each part is in the grounds: 'brown to gray overall'; 'rounded with no […] … barring'; 'the belly is […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes mature forest best: mostly old woods of trees that shed their leaves, or mixed woods, and now and then conifer forest.",
+   "key_sha256": "bf0b98f82e1bc9cbfeb125bda1581d08e1ce11c2d1d43f4e99e53ba9ec302bef",
+   "note": "'Mature forests are […]' and 'largely old deciduous […]' support the line, with the hedges 'mostly' and 'now and then' kept.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it common in the woodland of the United States, especially in the south.",
+   "key_sha256": "3aa68df0cbcf5a6455ab5d7fc4682aedd28fb63963be9b2eb4305e07be0006e5",
+   "note": "Coues 1903: 'common in woodland of the U. S., especially southerly'. Leaving out the alleni exception is an omission, not an addition.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "eat-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mammals: 71.9%",
+   "key_sha256": "8966c0f3923fa100e06147fdd0130b3d5b5a7ec0fe1aac4aa07852dd36147ecd",
+   "note": "The ground gives \"71.9% mammals\" among the prey items of a compilation study. The number and the name match.",
+   "rests_on": [
+    "wp:Diet/p3/s7"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "eat-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds: 9.5%",
+   "key_sha256": "268765fbcc64933322dfe06ab1e916bf28cf6ce5f69a5af570543f623cbbf0c2",
+   "note": "The ground gives \"9.5% birds\" in the same compilation study. The number and the name match.",
+   "rests_on": [
+    "wp:Diet/p3/s7"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "eats1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly on small mammals, most often rodents. The rodents it likes best are voles, some mice and rats of several kinds.",
+   "key_sha256": "1694517a33330a2f4655b500e944fb08cfdbc53694777d093316772a3405a56e",
+   "note": "The grounds say \"diet consists mainly […]\" and \"most often rely […]\". They name the preferred rodents as \"voles, mice of […]\" of several kinds.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Mammals/p1/s1",
+    "wp:Mammals/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "eats2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it is strong enough to prey on poultry, quail, rabbits and squirrels, as well as on humbler game, mostly mice.",
+   "key_sha256": "4a51edfe5afd76af96d1e82fb0a23e6710c3c585438f530ca038b61acd84d734",
+   "note": "Coues's 1903 Key, p. 628, says \"strong enough to prey upon poultry, quail, rabbits and squirrels, as well as humbler game, mostly mice\". The line keeps those words.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "d43bd21130b6f403c0cb31085e4f12f141391ca51624c15b54d1d6f12e71cc74",
+   "note": "The source says \"Normally... two or three […]\". The figure drops the hedge \"normally\" and can be read as the full clutch range.",
+   "rests_on": [
+    "wp:Reproduction/p4/s12"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 28 days",
+   "key_sha256": "53fce8968845423b08482983bd21c14b7196c344302110f97b8a1fe2a656de29",
+   "note": "The source says \"incubates, doing so […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p4/s18"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually likes to nest in a big tree with a hollow trunk, or in the stub left where a large branch broke off. Like every owl, it never builds a nest of its own.",
+   "key_sha256": "e7efc2d3e5062551a92e8391c035b21905a198851ddb519056b2907b3fecd692",
+   "note": "The grounds say \"preferred nest site […]\" and \"Like all owls […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p3/s12"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is oval and pure white, with a slightly rough shell that is not glossy. Normally there are two or three; up to five are possible.",
+   "key_sha256": "dac27cfdf427515c94199d104778531149bdc0affd1aac91286f3d8740013a51",
+   "note": "The grounds say \"pure white, slightly […]\" and \"Normally... two or three […]\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s15",
+    "wp:Reproduction/p4/s12"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the eggs laid from February to April.",
+   "key_sha256": "6f694f0226763c146b4e78e5b0b67f0a292f7024056db974161a3b77e2ff9733",
+   "note": "Coues's 1903 Key, p. 629, says the eggs are \"laid from February to April\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the mother sits on the eggs, while the father gathers food for her. Once the chicks hatch she tends to sit closely over them for three weeks, and all that time he alone brings the prey.",
+   "key_sha256": "3620a5c100188d7ba741a96b28198089ae1ed61060d243d498d4fd056ee39772",
+   "note": "The grounds say \"Only the female incubates... while the male […]\" and \"tends to closely […]\". They also say \"During the first […]\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s18",
+    "wp:Reproduction/p5/s1",
+    "wp:Reproduction/p5/s4"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young owls exploring round the nest tree often fall to the ground. They usually manage to climb the tree again, using feet and bill and flapping all the time.",
+   "key_sha256": "a672f26285b090ff79759049dea50b8ea8bfaa78724d8361d8e02a42dce2cad1",
+   "note": "'often falling to ground' and 'can usually clamber […]' carry the line, hedges kept.",
+   "rests_on": [
+    "wp:Reproduction/p6/s9",
+    "wp:Reproduction/p6/s10"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most owls it is made mostly for the night, yet it is less strictly a night bird than many owls. When it is active by day, that is often in the early morning or near dusk, and it prefers cloudy days.",
+   "key_sha256": "9dffa65d2d06b0e2e9e08f91d14601a2eb098bbe747c23c49cd4d8a0d949564d",
+   "note": "'largely adapted to nocturnality', 'not as fully […]… (overcast days being preferred)' carry it. Leaving out 'potentially at any time' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it thoroughly nocturnal and says it is very seldom seen out by day, even in the thickest woods.",
+   "key_sha256": "628af5b1dc3de6e5db3e62f9316b1c1d744c7941c344a5219012b624e7e532a3",
+   "note": "Coues, Key to North American Birds, 1903: 'thoroughly nocturnal, and very seldom seen abroad by day, even in the thickest woods'. The kind of source and the year match.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "hunt",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually hunts from a perch, gliding a short way from one perch to the next until it notices prey.",
+   "key_sha256": "3682ce881eb17ce5a9144fd9a799c199fa3b272e549848d8a3056085da5723bf",
+   "note": "'they usually hunt […]' and 'glide briefly from […]' match the line.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "hunt-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing feathers are soft and shaped like combs, so its flight is as good as silent when it hunts.",
+   "key_sha256": "40a196dece457960aa5438b510bbb7e0f53572a8104920b69fbeb1b342247581",
+   "note": "'uncharacteristically soft and […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "eyes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eyes are very large and take in as much light as they can, so it sees better at night.",
+   "key_sha256": "f1ce177d07d01d6ad3d7b1188f07743b559e8a50810c2892f26739f0d46c1c78",
+   "note": "'incredibly large eyes […]' matches the line.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United States and Canada are each filled whole, Alaska and Hawaii with them. The book says less: it calls the bird an owl of eastern North America, found only in some parts of Canada, and says that in the west of the United States, from the Rocky Mountains to the Pacific, another owl takes its place.",
+   "key_sha256": "471159cc9dcecd09737848b549f25ba2cd351d07d71f7a10baf7cc12921bbc47",
+   "note": "The legend fills 'United States of America' and 'Canada', but no ground says Alaska and Hawaii are filled. The picture's span (177° W–2° W, 86° N–20° N) only partly takes in Hawaii, so 'Alaska and Hawaii with them' goes past the grounds. The book's part of the line ('some parts of the Dominion of Canada', 'replaced in Western U. S. … from the Rocky Mountains to the Pacific') is faithful.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs largely to the east of North America: it is found across most of the United States’ east and in much of Canada’s south.",
+   "key_sha256": "f65907520f3b1237eafedc6f6894b10b2e88f87be009ef3469e212f3b92c1404",
+   "note": "'largely native to […]' and 'throughout most of […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the last hundred years or so it has spread west by itself, across southern Canada, and has reached North America’s West Coast.",
+   "key_sha256": "93cf022055049a71f4c35e05af2b35907f9cb111c8cd2bf54d3e4112c211af9b",
+   "note": "'introduced itself in […]' and 'expanded their range […]' carry the line, with the hedge kept.",
+   "rests_on": [
+    "wp:Range_expansions/p1/s1",
+    "wp:Range_expansions/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Great Plains once had too few trees, which presumably held it back. Then settlers put out wildfires and planted trees, and the forests that grew let the owl move west.",
+   "key_sha256": "faa8c5e100eaf662bbf06a997e40999f3e64a903eb21552a46bb5474d7c998a3",
+   "note": "'historical lack of trees… presumably acted as […]' and 'caused by European […]' carry the line. Leaving out the Native American fires is an omission, not a fault.",
+   "rests_on": [
+    "wp:Range_expansions/p1/s2",
+    "wp:Range_expansions/p1/s4",
+    "wp:Range_expansions/p1/s5"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among North America’s owls it ranks with the commonest. By one estimate there may be up to 3 million of them in the world.",
+   "key_sha256": "60b5332497de9d309a855bec2c73f96460e1aa926d1729a19a0ee388cd9810c9",
+   "note": "\"one of the […]\" and \"Partners in Flight […]\" carry both sentences, hedges kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west it counts as an invader. It is thought to share the blame that the northern spotted owl, a native owl there, has lately declined.",
+   "key_sha256": "9422e2b77c334921bec1c83620ecbcda185e8bb00366a6652f4a0b5ca5dc1416",
+   "note": "\"expanded their range […]\" and \"thought to be […]\" match the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Barred_owl_and_northern_spotted_owl/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A draft plan of December 2023, from the Fish and Wildlife Service of the United States, would encourage Pacific Northwest hunters to shoot over half a million of these owls. The aim: to help native animals, the spotted owl above all.",
+   "key_sha256": "f8746672ebac0b2732270d8c84484072bc303bd18b40c9451876b2d242cc88eb",
+   "note": "\"In December 2023 […]\" and \"to help protect […]\" carry the line.",
+   "rests_on": [
+    "wp:Barred_owl_and_northern_spotted_owl/p2/s7",
+    "wp:Barred_owl_and_northern_spotted_owl/p2/s8"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "gone-with",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Barred owls had moved in: 39%",
+   "key_sha256": "1fd8bc20fb6f24f63273f46d3adc88dc6cf5f28a1540df87de7dbf92c910bb6b",
+   "note": "The ground's condition is barred owls moving in \"within 0.8 […]\". The name drops that limit, and it does not say the 39% is the share of spotted owls that \"disappeared and were […]\".",
+   "rests_on": [
+    "wp:Barred_owl_and_northern_spotted_owl/p1/s9"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "gone-without",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "No barred owls yet: 11%",
+   "key_sha256": "5ef42d0b8853c4103a40a826a69b24dff045605bb6c4d94b5c86d11cc2cac1ce",
+   "note": "\"in areas still […]\" matches \"No barred owls yet: 11%\". The name gives the condition, not that the figure is the share of spotted owls that vanished.",
+   "rests_on": [
+    "wp:Barred_owl_and_northern_spotted_owl/p1/s9"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once, in New England, the stomach of a shot barred owl held a long-eared owl, and inside that owl was an eastern screech owl.",
+   "key_sha256": "27a32d2bff39b84c1103ea783d0e699c860cf27931a987671a025a7b24bc1455",
+   "note": "\"a barred owl […]\" carries the line. The ground's \"perhaps\" hedges only how conspicuous the case is.",
+   "rests_on": [
+    "wp:Interspecies_predatory_relationships/p5/s8"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book already says that it occasionally turns cannibal and devours small owls.",
+   "key_sha256": "fa6d576f27b8ea90ff73a6b47b7697c311ce18cd2fe1ddb44926c4714a9573d1",
+   "note": "Coues, Key to North American Birds, 1903: \"occasionally it turns cannibal, and devours small Owls\". The kind of source and the year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To catch fish it may walk into shallow water. Older accounts tell of these owls visiting the holes that people fishing had made in the ice.",
+   "key_sha256": "b6e96b1ba0ea44bdfa4ee8ce146ad1cd6ce1326f939ca9422e9c7d56877b237e",
+   "note": "\"may wade into […]\" carry the line.",
+   "rests_on": [
+    "wp:Diet/p1/s13",
+    "wp:Other_prey/p2/s7"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By several accounts it defends its nest fiercely against people, and is even reported to have knocked some out of trees.",
+   "key_sha256": "da0006a70c6a832da7a5f10df648c7e0861e4fcb28cc5ad73cf218906fea6843",
+   "note": "\"Several accounts indicate […]\" carries the line, and the hedge \"reported\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p5/s11"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “barred” is for the dusky marks on its underside, which look like bars. Its scientific name, Strix varia, comes from the varied directions those marks take.",
+   "key_sha256": "f2baebf8f753f08b51a9c114545885a76266f0f4439a4dd818165c369256c921",
+   "note": "\"The common name […]\" and \"gets its scientific […]\" match the line.",
+   "rests_on": [
+    "wp:Basics/p1/s2",
+    "wp:Basics/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are northern barred owl and striped owl and, less formally, eight hooter or hoot owl.",
+   "key_sha256": "0d826aef47fdbf73ef3bf7f76c82072185fdff53e45f54f22bad211002feed53",
+   "note": "The sentence gives \"also known as […]\". The line keeps the same names and the informal split.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists it under the scientific name S. nebulosa, from the Latin for “clouded”, and gives it four English names: Barred Owl, Hoot Owl, Rain Owl and American Wood Owl.",
+   "key_sha256": "19536879e22b6a7d9cd94ebee56a041b1df47b6778890a41b47e9b583595dd01",
+   "note": "Coues 1903, p. 628 gives \"S. nebulo'sa. (Lat. nebulosa, clouded.)\" and lists exactly four names: Barred Owl, Hoot Owl, Rain Owl, American Wood Owl.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a frog for “amphibians” and a beetle for “insects”. “Insects” is a 1903 book’s word; the other two are Wikipedia’s.",
+   "key_sha256": "0237e1de6d0563caa33513f89ca8a0b221646e617689c9f7d4f8ad6db372e819",
+   "note": "Wikipedia's sentence gives \"small mammals\" and \"amphibians\" but only \"invertebrates\", not insects. Coues 1903 gives \"insects\", so the line credits the words rightly. The pictures are stand-ins: a rodent, a frog and a beetle.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shares of 7,077 prey animals, counted in one study that put many counts together.",
+   "key_sha256": "64337bb649cb88ae0c399de2e4cddc207d4fae7b454a5530e2a048876a84e49b",
+   "note": "\"A compilation study […]\". A compilation study is one study putting many counts together, and the shares are of those 7,077 items.",
+   "rests_on": [
+    "wp:Diet/p3/s7",
+    "wp:Diet/p3/s7"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “eastern North America”, and the map does not draw it: a part of a continent, told by a direction; the two lands of it that the book goes on to name, the United States and Canada, are filled.",
+   "key_sha256": "6780878c4d689510770ed10452d14e4bd54ce82f51661e3e3ffeabaf9f74ff71",
+   "note": "\"Owl of eastern North America\" is a part of a continent marked by a direction. The book goes on to name \"the U. S.\" and \"the Dominion of Canada\", which the map fills.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “west to Colorado”, and the map does not draw it: a limit (“west to”): the book says how far west it goes; Colorado lies inside the land already filled.",
+   "key_sha256": "7e5143c23f4fad852f0002dfa4ec7b919b35f8ea62732ff3cc5c6b8489596a34",
+   "note": "\"west to Colorado\" is a limit of how far west the bird goes, and Colorado lies within the U. S., which is filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific”, and the map does not draw it: the book says the bird is missing there: another owl takes its place; the west lies inside the United States, which is filled whole.",
+   "key_sha256": "2b76efc71e392d38d2c0b7ea0e39b89ddcc47c8f2947e290980051262b1f24ce",
+   "note": "\"replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific\" says another owl takes its place there. Western U. S. lies within the filled United States.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1903: the United States and Canada, each whole, which is more land than the book means. The lines below say where the owl is at home and how far west it has spread; all of that lies inside the two filled countries.",
+   "key_sha256": "2f308aa323bdc456d6aeb25e3683230f9d2daf97c648c7fbf061715d111f10ed",
+   "note": "The book means part of each country (\"especially southerly\", \"some parts of the Dominion of Canada\"), so \"more land than the book means\" holds. But the grounds say \"largely native to […]\" and \"expanded their range […]\", and they do not say that all of this lies inside the United States and Canada.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Range_expansions/p1/s1",
+    "wp:Range_expansions/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The share of spotted owls that went missing and were not seen afterwards. “Moved in” means to within 0.8 km of a place where spotted owls nest.",
+   "key_sha256": "a2c04dc501026dee3d5e25538cddd3c068f05170fc23648b4a95c9fc740cf6cd",
+   "note": "\"barred owls moved […]\" against 11% where there were no barred owls. The line matches this.",
+   "rests_on": [
+    "wp:Barred_owl_and_northern_spotted_owl/p1/s9",
+    "wp:Barred_owl_and_northern_spotted_owl/p1/s9"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in woodland of the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5d1a4e646eb76c129a1a57657262fda0dab7ed352bf37db0bdc1e7c52f5ba164",
+   "note": "\"common in woodland of the U. S.\" names the area by a shorter name and says the bird is found there, which fits Lives. The book means mainly the east and south (\"especially southerly\", \"replaced in Western U. S.\"), only a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “occurring in some parts of the Dominion of Canada”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "283b980098aeedce266340b6aca5fecca2bd1c909d4c5333a594e14f2bb100a1",
+   "note": "The book says the owl is \"occurring in some parts of the Dominion of Canada\". The Dominion of Canada is an older name for Canada, and \"occurring\" carries \"Lives\". The book means only parts of Canada, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1ba1ef5ed5d0afc269b775ff54407f150d90d945824b93ffb89d8cf549f2834c",
+   "note": "The sentence speaks only of the spotted owl \"listed as threatened […]\". That is another bird on a national law, not a Red List status of the barred owl.",
+   "rests_on": [
+    "wp:Barred_owl_and_northern_spotted_owl/p2/s8"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "575eff0e2b7e7768b2d8b5ca114846cda5d00214abe9c7cd9b2b36e6351e0c2f",
+   "note": "The only status word is \"threatened\", and it is said of the spotted owl, another bird. The sentence gives no Red List status or year for the barred owl.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words most used to remember the call",
+   "key_sha256": "45683b748e159fa1cbc69db3715f3efbc0ee7c90558bfc024d1513bf56cba443",
+   "note": "The ground says \"The most common […] …\", which the label gives in plainer words.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eight hoots",
+   "key_sha256": "7c95281e85277931a48a6863e3e220ab078836e3f9928c20102944b8860dcf4f",
+   "note": "The ground says \"Its usual call […]\", and the part's lines all speak of the call. The title names the call the article calls usual and claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7d9ada4754486d2439dc807391afc3320e2fee52ac29b3e867d9dfdde28e69de",
+   "note": "The lines under the title give length, wingspan and weights (size) and the colours, ear tufts and barring (look), all from the grounds.",
+   "rests_on": [
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s2",
+    "wp:Description/p5/s5",
+    "wp:Description/p5/s7",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "a151b3d7296bb344c14f7f527d51878a2ced4574b49b643a63a343ae9df58cfc",
+   "note": "The quotation is from Coues, Key to North American Birds, vol. 2, 1903, p. 629, so \"A 1903 book\" is the right kind of source and the right year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what the label stands over.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eight hoots in a row, or a hoot in two phrases that falls in pitch at the end: that is this owl’s usual call.",
+   "key_sha256": "7d90042ba780523d48ac40bc305369a2e68ebd9e6e3e4aa6e2d5573a85aabdb3",
+   "note": "The source says \"a series of […]\". The line keeps both forms and the word \"usual\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An egg is oval and pure white, with a slightly rough shell that is not glossy.",
+   "key_sha256": "52a3908dc439fb4bd2148362e0f79bc42e052fbca1a90a0bfb68feca7c5fc278",
+   "note": "The source says \"pure white, slightly […]\". The line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p4/s15"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are each filled whole. The book says less: it calls the bird an owl of eastern North America, found only in some parts of Canada, and says that in the west of the United States, from the Rocky Mountains to the Pacific, another owl takes its place.",
+   "key_sha256": "d653bc8d97c08872a6869f97e876f107089dd44e1d7540b8d728530040ef1cf0",
+   "note": "The book says \"Owl of eastern North America\", \"not ranging much north of the U. S., though occurring in some parts of the Dominion of Canada\" and \"replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific\". The line renders this fairly, and the legend shows both lands filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the west it has also pushed north, as far as the south-east of Alaska and the far south-west of Yukon.",
+   "key_sha256": "330cfcd17d29a1fd2354d7f3d193f33e0ea4fdee1372a463d55beef0a107ac50",
+   "note": "The source says \"further northward expansion […]\". The line matches it.",
+   "rests_on": [
+    "wp:Range_expansions/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "gone-with",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Spotted owls that went missing and were not seen afterwards, where barred owls had moved to within 0.8 km of their nest area: 39%",
+   "key_sha256": "f01e72e2ef99053a3d77e682fd7f8dd3842effcf5929a04ffc4ce8cad8fdb278",
+   "note": "The source says \"where barred owls […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Barred_owl_and_northern_spotted_owl/p1/s9"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "gone-without",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Spotted owls that went missing and were not found afterwards, where there were still no barred owls: 11%",
+   "key_sha256": "e5aaa2d3bc6aa416a9a3dfc8a6d04f3031956129f8af3479f4a1f503342c1664",
+   "note": "The source says \"in areas still […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Barred_owl_and_northern_spotted_owl/p1/s9"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific”, and the map does not draw it: the book says the bird is missing there: another owl takes its place; the west lies inside the main part of the United States, which is filled whole.",
+   "key_sha256": "d08af9057c789bc06c8fed242717a8dedf29ccc12746cfea924f9696df1f3e18",
+   "note": "The book's words \"replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific\" carry \"another owl takes its place\". The note also admits truly that the main United States is filled whole.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903: Canada and the main part of the United States, each whole, which is more land than the book means. Alaska is not filled: a line below names only its south-east.",
+   "key_sha256": "55419814b156de3b512e393a1c325435ff8416e9971b9e989747134ce5df56fb",
+   "note": "The map lists only \"United States (main part), Canada\", from Coues 1903, and the book means less (\"eastern North America\", \"some parts of the Dominion of Canada\"). The line below does name only \"southeastern Alaska\", but Alaska is unfilled because the book does not name it; the note's wording implies a different reason.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Range_expansions/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in woodland of the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e1d38aaee7a903e716f0e4ab7bc15ffc3dc24ddea047dce4773e14278fc92f22",
+   "note": "The book does say \"common in woodland of the U. S.\". But it sets apart the west: \"replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific\". The whole main United States, as filled, therefore holds land the book says the bird is missing from.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The eight hoots",
+   "key_sha256": "893f9d3b5dba66ddbbd643bd7ae0555d009bc39ec56e0babae9a6d86c461c0d1",
+   "note": "The part under the title begins with \"a series of […]\" as the usual call, and the rest speaks of the call and hooting. The title claims nothing beyond this.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c36563b8ac933fa56b3bd9eab08423309c79a2ed01a8a2d1b97e923bee914182",
+   "note": "The label \"Eggs in a clutch\" stands over \"two or three […]\", which the sentence \"the female lays […]\" carries. The label claims nothing more than a count of eggs laid at one nesting.",
+   "rests_on": [
+    "wp:Reproduction/p4/s12"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Canada is filled whole, though the book has the owl only in some parts of it. The United States is not filled for the book, which has another owl take its place in the west of that land, from the Rocky Mountains to the Pacific; it is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "866eebfaf0a7ae651ae6827ecc4fac3e898fb3235fdcb0a4b372033a98e1ddaa",
+   "note": "The book says \"occurring in some parts of the Dominion of Canada\", which carries a Lives fill of Canada as a part. It also says \"replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific\", which sets the west apart, so the United States fill rests on Wikipedia's \"Eastern United States\", as the legend shows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “eastern North America”, and the map does not draw it: a part of a continent, told by a direction; of the lands the book goes on to name in it, Canada is filled.",
+   "key_sha256": "92819e533339aea606bed7204f42ac52f0223c42dc7decd59752e9fbb1ff7126",
+   "note": "\"Eastern North America\" is a direction within a continent, not an area of the map. Of the lands the book goes on to name, Canada is filled for the book's words \"occurring in some parts of the Dominion of Canada\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “common in woodland of the U. S., especially southerly (except the range of its subspecies alleni), west to Colorado”, and the map does not draw it: the book sets the west of this land apart, where another owl takes its place; filled whole, the land would hold that west. “West to Colorado” is a limit.",
+   "key_sha256": "d09473ea5408300dc325780fffdadff3ce8d664755d31bc3d4a949209e9bedc3",
+   "note": "The book's \"replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific\" sets the west apart, so a whole fill of the land from the book would cover that west. \"West to Colorado\" is only a limit.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific”, and the map does not draw it: the book says the bird is missing there: another owl takes its place.",
+   "key_sha256": "186dcaac7ca43d0bef062952ecd1f111e8431f6a0d5f377b6cd0038366965c96",
+   "note": "\"Replaced in Western U. S. by S. occidentalis\" says the bird is missing there and another owl takes its place.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Canada is filled from a book of 1903, the main part of the United States for a sentence of Wikipedia’s that names its east; each is filled whole. Alaska is not filled: a line below names only its south-east.",
+   "key_sha256": "eba267c9178a06c18840145cb760c6edda859417d1d5fc97b9f4708df5292503",
+   "note": "Canada rests on Coues 1903 (\"some parts of the Dominion of Canada\") and the main part of the United States on \"most of the […]\". Alaska is not drawn, and Wikipedia names only \"southeastern Alaska (Skagway […])\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Range_expansions/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strix varia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Eastern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cc46e18a8306bb3920d5775d1205cec97b0a9aa44aa00d8ea2e36dcf687177ea",
+   "note": "\"Distributed throughout most […]\" says the bird lives in a part of the land, and under the page's rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

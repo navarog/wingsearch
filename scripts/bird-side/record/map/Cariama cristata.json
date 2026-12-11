@@ -1,0 +1,50 @@
+{
+ "bird": "Cariama cristata",
+ "fills": [
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Campos of S.E. Brazil and Paraguay",
+   "fact": "map1"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Campos of S.E. Brazil and Paraguay",
+   "fact": "map1"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "eastern and southeastern Bolivia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Uruguay",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "northeastern Argentina",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it is said, into the adjoining parts of the Argentine Republic",
+   "why": "not filled for these words: the book gives it only as hearsay (“it is said”), and its writers add that they can give no exact authority for it",
+   "fact": "nd1"
+  },
+  {
+   "words": "often brought alive to Europe, and examples may always be seen in the Gardens of the Zoological Society of London",
+   "why": "birds that people brought there alive and showed in a zoological society’s gardens; the book does not give Europe as a home of the bird",
+   "fact": "nd2"
+  }
+ ]
+}

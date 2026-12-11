@@ -1,0 +1,49 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Names in small capitals (type style). Stress marks after 'clan' and 'america' are slanting prime-like marks; the words give straight apostrophes (marks present in both). BRASS- stands at a line end with EYED on the next line, so the print alone cannot show whether the hyphen of 'Brass-eyed' is a true hyphen or only the line division; the words keep it. COPPERHEAD is printed without a hyphen, as in the words.",
+   "words": "C. clan'gula america'na. (Fig. 649.) American Garrot. American Morillon. American Golden-eye. American Whistler. Whistle Duck. Whistle-wing. Brass-eyed Whistler. Whiffler. Jingler. Merry-wing. Great-head. Bull-head. Iron-head. Copperhead. Cub-head or Cob-head. Cur (Curre)."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'snuffy-' stands at a line end with 'brown' on the next line; the words keep the hyphen (cannot be told from the print whether it is a true hyphen or the line division).",
+   "words": "Adult ♀: Bill, eyes, and feet as in ♂, but former usually varied with yellowish at end. Head less puffy, snuffy-brown, without white loral space. White collar on neck."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Full-stop decimals and range dashes throughout, a long dash after the male sign, as in the words; '0.75-' ends a line and '0.85' begins the next.",
+   "words": "Length 17.00–20.00; extent 27.00–32.00; wing 8.00–9.00; tail 3.00–4.00; tarsus 1.30–1.50; middle toe and claw 2.50; bill 1.30 along culmen, about 2.00 along gape, 0.90–1.05 deep and 0.75–0.85 wide at base; nail 0.25 wide. ♀ smaller than ♂ — about at the minimum of the dimensions just given."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "North America at large, resident northerly or only forced S. from its summer home by freezing of the waters; a common winter Duck of the U. S., and somewhat farther S., breeding largely in high latitudes, N. to the limit of trees, but also from the northern borders of the U. S."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "eggs indefinitely many, 5 or 6 to 10–12 or more, 2.20–2.40 × about 1.70, smooth, rather glossy, pale greenish, ranging from clear sea-green to dingy grayish-green, but not buffy."
+  },
+  "male1-1": {
+   "same": true,
+   "words": "Adult ♂: Gloss of head chiefly green. A large round or oval spot before eye, not touching base of bill throughout; no white behind eye. Bill black, or greenish-dusky. Iris golden-yellow. Feet orange, with dusky webs and black claws."
+  },
+  "young1-1": {
+   "same": true,
+   "words": "Ducklings in down dark sooty-brown above; spotted with white; cheeks and throat white; lower parts dingy whitish, shaded across breast and along sides."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 17.00–20.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "'extent' ends one line and the figures begin the next.",
+   "words": "extent 27.00–32.00"
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "An expert diver, and very strong flier on its whistling wings; very handsome, too, but meat rank and fishy."
+  }
+ }
+}

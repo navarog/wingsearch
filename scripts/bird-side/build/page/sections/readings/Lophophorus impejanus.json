@@ -1,0 +1,737 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Nepal, whose national bird it is, people call it the danphe, or danfe.",
+   "key_sha256": "79841762bf5ca7dadd04e3644ddbfd5f7cb23e145df64cd5dafd4345e5d2963d",
+   "note": "The ground says \"national bird of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India it is the state bird of Uttarakhand, and goes by the name monal there.",
+   "key_sha256": "2a66e80dd0701aebdc3c74e337cff6b5ea072c57665c918c52246d72d7532893",
+   "note": "The ground says \"state bird of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is many-coloured all over: coppery feathers on his neck and back, a white rump, and a long crest of metallic green.",
+   "key_sha256": "d22cb90433a0cfb33f4a6ebcd202f7fca49e2fd8e9244aaa75db3ca3f93f7c73",
+   "note": "The grounds say \"adult male has […]\" and list \"long, metallic green […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white rump shows best when he is flying.",
+   "key_sha256": "19fb7a6f27966430196c65dd6c7b2ad50c23fd8b9b655719e619056c25170479",
+   "note": "The ground says the white rump is \"most visible […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 gives the male’s crest, head and throat as “metallic bronzy green” and the middle of his neck as purple with a coppery gloss: “all exceedingly brilliant and iridescent”.",
+   "key_sha256": "10c25b48f8002bdeee9d3ff1f1e890eabb0ee54b875614319453c81ddca9a60b",
+   "note": "Gould, The Birds of Asia, 1850–83, says \"crest, head and throat metallic bronzy green; middle of the neck purple, glossed with a coppery hue ... all exceedingly brilliant and iridescent\". The quote is applied to the same parts.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 61–76 cm",
+   "key_sha256": "29c05fee03c8cd1b61c0d246c3ce00e2d707f08570e95aee25bf64ad07458e18",
+   "note": "The ground says \"24–30 in […]\"; the number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.4–2.3 kg",
+   "key_sha256": "7a7e291ef19cf008820cc4e8fa18056c7cc476083da696b317c910dad9c4552b",
+   "note": "The ground says \"weighing 3–5 […])\"; the number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s tail is an even rufous, with feathers that darken towards their tips.",
+   "key_sha256": "b2f26027c808283140fab82f4936c1a00fe0975dd057a2131864b89c42162641",
+   "note": "The ground says \"male's tail feathers […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "fem1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is plainer in colour, as the hens of other landfowl are. On her throat is a prominent patch of white, and on her tail a white stripe.",
+   "key_sha256": "a60f929135df7d51be2fffe209895e43c86da8cf213d78d682aae079ef975711",
+   "note": "The grounds say \"the female, as […]\" and she has \"a prominent […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "fem1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1850–83 describes her as buffy brown, each feather striped and spotted with deep brown, and her chin as white.",
+   "key_sha256": "948b5fa4766737debf545ae251a67c78a933e103a0270088061d21eb59504f09",
+   "note": "Gould, 1850–83, says \"The female buffy brown, each feather striped and spotted with deep brown; chin white\".",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in his first year and a juvenile both look like the female. The young male, though, is larger, and a juvenile’s markings are less distinct.",
+   "key_sha256": "8e84f8cc952cff836d5ca15bd423d5e2881a5c2aa35bbbd914de9ad6e1437ebe",
+   "note": "The ground says the first-year […] juvenile resemble the female, the first-year […]. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it lives: 2,100–4,500 m",
+   "key_sha256": "b454a3c34eb39014c94084aaaee3110bcea624c782fa0ea4ff1e90fdae419fd7",
+   "note": "The ground gives \"at elevations of […]\" for where it is native. The figure and its name match.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "elev-most",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its commonest heights: 2,700–3,700 m",
+   "key_sha256": "37548555f2288a3f9df94c89c22024f0029ea93eba08fa435e73501a856c0362",
+   "note": "The ground says \"most common between […]\". The number, unit, span and name match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to the forests and shrublands of the Himalayas. Its home there is upper temperate forest of oak and conifer, broken by cliffs, alpine meadows and open slopes of grass.",
+   "key_sha256": "2fe1148699ba2b8ac201e4c34dcbea639f98ef3cbcfc29552b356318e7d6a8ad",
+   "note": "The ground has \"native to Himalayan […]\" and \"upper temperate oak […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it comes down to 2,000 m. It can stand snow.",
+   "key_sha256": "937a5376b2a60444657463516891101397abb5c51adfaa14a7da3b17dc6724a9",
+   "note": "The ground has \"It descends to […]\" and \"It tolerates snow\". \"Can stand snow\" is a plain rewording of the second.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1850–83 places it chiefly in those parts of the Himalayas that lie “between seven and ten thousand feet above the level of the sea”.",
+   "key_sha256": "07b33ef22dac97db36d3fab0b8139e0f7025d84553469ae2ed0067a11c903192",
+   "note": "The ground is Gould, The Birds of Asia, vol. 7, 1850–83, which says \"chiefly in those portions of the Himalayas which range between seven and ten thousand feet\". The line keeps the word \"chiefly\" and names the right kind of source and dates.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly tubers, nuts, shoots and tender leaves, and with them insects and other invertebrates.",
+   "key_sha256": "ac9248b91100213b469f9f0f5fceb6ea7f646233a064c131c87775d198c41669",
+   "note": "The ground says the diet \"consists primarily of […]\". The line's \"mainly\" keeps the hedge, and \"with them\" still includes the insects in the main diet.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For shoots, plant roots and invertebrates it digs down through snow.",
+   "key_sha256": "a92aff8d2600a4d64be58ad446583e4310b124bb2496e90100efb6ffb178d33f",
+   "note": "The line rests on two grounds: \"digs in snow […]\". It adds nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole, though the book speaks of “the hilly regions of Upper India”. The Himalayas, Europe and England, which the book also names, are not drawn.",
+   "key_sha256": "48e51d0ab41106efa0d9c4f5c01b2589251b8eae2fb62987e1bfbee8f7288bb1",
+   "note": "The legend shows India filled from the words \"hilly regions of Upper India\". Under the rule, it is no fault that the book means only a part of India. The map text lists the Himalayas, Europe and England as \"named in the book, not drawn\", and the book does name all three.",
+   "rests_on": [
+    "size1",
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native range begins in Afghanistan and Pakistan and runs along the Himalayas through India, Nepal, Bhutan and the south of Tibet.",
+   "key_sha256": "adf5b094c5f13e95f1f3ab41f9a296c8fa424a13c62f3fd1c90c8635a374585b",
+   "note": "The ground says the range \"extends from […]\". The line gives the same places in a different order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Pakistan’s Khyber Pakhtunkhwa province it is common. In India, records of it reach from Jammu and Kashmir right across to Arunachal Pradesh: the whole Indian Himalayan Region.",
+   "key_sha256": "145a7d16bafac34de269344d65df2a4ed92ab40c797cf4b6acc39c228fd03512",
+   "note": "The grounds say \"common in the […]\". The line drops the extra Pakistani records, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas it is under threat from poaching and from other things people do.",
+   "key_sha256": "9f6237ee6237afdf8e020b7180f9d71a1b1948358cb690d6126bb87311880dbe",
+   "note": "The grounds say \"In some areas … threatened due to […]\", and the hedge \"in some areas\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Poaching is the main threat, for its crest is valuable. The crest, it is thought, lends status to whoever wears it, and stands as a symbol of authority.",
+   "key_sha256": "dee462152750e33d9d95fb7e7e2211ea1ff2f54b5181e7836d51b658704365fc",
+   "note": "The grounds say \"main threat … is poaching, as […]\" and \"thought to bring […]\". The hedge \"thought\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where hydroelectric power was developed in the western Himalayas and people disturbed the birds, the population there reacted badly.",
+   "key_sha256": "cc3ae668ed16d62b713da55bc9d87223ebba50796dc9428198616f00971de04a",
+   "note": "The grounds say \"In the western […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Pakistan it is not held to be endangered, and can be found easily.",
+   "key_sha256": "5bd11f3e7e94a8d6f22b19033d575330729332027ed9447fd076863defb3f464",
+   "note": "The grounds say \"not considered endangered […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some areas hold as many as five pairs to the square mile.",
+   "key_sha256": "6f4d7fce3f92f569d9e167e41f2faa92b694c49504522dd8aa6226b4b2d7d17e",
+   "note": "The grounds say \"In some areas … as high as […]\". Both the hedge and the unit are kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lady Impey, whose name the bird carries, tried to bring living monals to England late in the 1700s. A book of 1850–83 says the attempt failed.",
+   "key_sha256": "5a8aedd9b12b0c11b7588b5f14d7d34853a5f195f00f2da60cd56a790b08b47d",
+   "note": "Gould (dated 1850–83, writing in June 1850) says Lady Impey tried \"in the latter part of the last century, but unfortunately the attempt was unsuccessful\", which places it in the 1700s. Wikipedia says the scientific name […].",
+   "rests_on": [
+    "voice7",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later, the book goes on, Lord Hardinge, a former Governor-General of India, brought many living birds of both sexes to England.",
+   "key_sha256": "6cda7819c794ad19065b7493a3e0dfb6d0b233156503a092dcb501e66e3b3409",
+   "note": "The book says \"what Lady Impey failed to do, has, however, been accomplished by others; Lord Hardinge, late Governor-General of India, brought many living examples of both sexes to England\".",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In June 1850, that book says, monals bred in England could be seen in the Earl of Derby’s aviary at Knowsley.",
+   "key_sha256": "93294662f4547f78012d05c1159807f9eedf766b2e788c4c18dee00b2793393c",
+   "note": "The book says \"at this time, June 1850, both native- and English-bred individuals may be seen in the aviary of the Earl of Derby at Knowsley\".",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the account went to press, its writer heard that young from seven eggs were expected any day.",
+   "key_sha256": "d3ef82c3c66e070aa6cf3514865badec101a400a476f2f6354516b5bfe995158",
+   "note": "The book says \"at the moment of going to press with this paper, I hear that a batch of young from seven eggs is daily expected\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A broken egg was sent to the book’s writer at the Earl of Derby’s direction: pale buff with small spots of reddish brown or chestnut, and about two inches and three-quarters long.",
+   "key_sha256": "41e4801592834eca733f67e63d07533089567b3a089fcdde0a0e3dc664a47eca",
+   "note": "Gould writes \"A broken egg, kindly transmitted to me by his Lordship's direction, is of a pale buff with small spots of reddish brown or chestnut, about two inches and three-quarters in length\". The nest passage shows that the Lordship is the Earl of Derby, and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "size2",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, Lophophorus impejanus, honours Lady Mary Impey. Her husband was Sir Elijah Impey, a British chief justice.",
+   "key_sha256": "e69a7a3f5f78e4034a4dafcc6af730057365a7812b61363ff4044e9d4279b04a",
+   "note": "The article says \"The scientific name […].\" The line only leaves out \"of Bengal\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives Impeyan monal as another name for it.",
+   "key_sha256": "56dab360ef0d2ca2c7a87444e1b9bbde9f1c3d5df53da74c83a6fb822cb00c01",
+   "note": "The article's first sentence says \"also called Impeyan monal\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 heads its account Lophophorus impeyanus, spelt with a y, and calls the bird the Monaul.",
+   "key_sha256": "60611ee8d5023e32b8f573e93f7302f7926ca53ca8515eeb4e9e338458155f5c",
+   "note": "The book's heading reads \"LOPHOPHORUS IMPEYANUS. Monaul.\" It is Gould's The Birds of Asia, vol. 7, 1850–83.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Himalayan monal”, the revision of 12 October 2026: no sentence, list or caption gives one. Wikidata, item Q742818, as it stood on 6 December 2026: none. Gould, 1850–83, the unnumbered page of the account: none in the passages held.",
+   "key_sha256": "6e20b8bb30c32e42c5cf1cc41a46ed928ca2aba8f66d288120add822daa4c4f1",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050, and the Gould passages give none."
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Wikidata has only a “litter size” of 3.9, which is no whole number and is not shown as a count. Read for it: Wikipedia, “Himalayan monal”, the revision of 12 October 2026: no sentence or list gives a number of eggs; one caption names a collection of the bird’s eggs in a museum, without a number. Wikidata, item Q742818, as it stood on 6 December 2026: a “litter size” of 3.9 and no other count of eggs. Gould, 1850–83, the unnumbered page of the account: one batch of seven eggs in a menagerie, which the book does not call a clutch.",
+   "key_sha256": "c1e2b85a4affc9137169e1ab5ec141cdf3052a873a75056c8e9dddb56d96b4d8",
+   "note": "The article gives no egg count; its caption \"Himalayan monal eggs collection in Museum Wiesbaden\" has no number. Wikidata has only \"litter size: 3.9\", and Gould has \"a batch of young from seven eggs\" in a menagerie, which he does not call a clutch."
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “chiefly in those portions of the Himalayas which range between seven and ten thousand feet above the level of the sea”, and the map does not draw it: a range of mountains and a span of heights, not the name of a land.",
+   "key_sha256": "0f8d04d42adc267b0f2e9796ac7b9c5e32ecdd3290e99a5fdaf2fae6ba77f4a6",
+   "note": "The words \"chiefly in those portions of the Himalayas which range between seven and ten thousand feet\" name a mountain range and a span of heights, not a land of the list.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “should not, like the Common Pheasant, have long since been naturalized in Europe”, and the map does not draw it: the book says here that the bird has not been naturalized in Europe.",
+   "key_sha256": "6f347bba102679b9dc63f425ff24b10d20f2d143a626fca4b54db2234b4709f8",
+   "note": "The book says the bird \"should not, like the Common Pheasant, have long since been naturalized in Europe\". That says it has not been naturalized there.",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “brought many living examples of both sexes to England”, and the map does not draw it: living birds were carried there and kept in a collection of birds and in an aviary; the book does not give England as a home of the bird in the wild.",
+   "key_sha256": "8a5306440b9284ddb7d22a8bf8a02954165e128b591875702355c806cae308a4",
+   "note": "The book says Lord Hardinge \"brought many living examples of both sexes to England\", where they were kept at the Zoological Gardens and in the Earl of Derby's aviary. It gives no wild range in England.",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole for a book of 1850–83, which speaks of “the hilly regions of Upper India”. Afghanistan, Pakistan, Nepal, Tibet (Xizang on the map) and Bhutan are filled for one sentence of Wikipedia’s on the native range; of Tibet it names only the south. Jammu and Kashmir and Arunachal Pradesh are filled for another, which names them as the two ends of the stretch where the bird is recorded in India. The Himalayas, a range of mountains, are not drawn by themselves. Europe, where the book says the bird has not been naturalized, is not filled; nor is England, to which it says living birds were brought.",
+   "key_sha256": "ccf019288a48a6a23eb3f2161a546cdcfc069b687bbe628450d34fff13d1bdd8",
+   "note": "The book says \"the hilly regions of Upper India\", which is only part of India; that is no fault under the rule. The range sentence names Afghanistan, Pakistan, Nepal, \"southern Tibet\" and Bhutan, and the other sentence says \"from Jammu and […]\". Europe and England are rightly left unfilled.",
+   "rests_on": [
+    "size1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "size1",
+    "voice7",
+    "voice7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The native habitat of this fine bird is the hilly regions of Upper India generally”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a1cf123523ed0f3cb12727f19f5a9460eff40560fd5e50043bc1cc5115820e5a",
+   "note": "The book says the bird's 'native habitat … is the hilly regions of Upper India generally', which names India as a place where it is found. 'Upper India' is only a part of the area, which the rule allows.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1a1bba5fa61e2ad5747cb73bf24dfa3bfb186b2b2c8b79ad2938d14c79bf9052",
+   "note": "'native range extends […]' places Afghanistan within the bird's native range, at one end of it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "fd90f5904cca90fa6f7a6e06754c1151b352b52abdc79321f51e5157b1183e98",
+   "note": "'native range extends […]' places Pakistan within the native range, at its western end.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "28710284b70547e14672c977de00427d9c19dd7b4bb2ab76cdfde3adfe90b3e3",
+   "note": "'through the Himalayas […]' names Nepal as part of the native range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Xizang” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Tibet”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5c3cfd5444bb3b61ed4fd39d909df08af1946e29a88bb2f5b84ab8173b3e3169",
+   "note": "'southern Tibet' is named in the native range. It is only part of Xizang, and the page's part rule fills the whole area; the note should say the sentence means only the south.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bhutan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bhutan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d03435e18086fc593d0dc828af4e6c2d1fbc82ff1be9c1263f70b1db989314d3",
+   "note": "'in Nepal, India […]' names Bhutan as part of the native range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jammu and Kashmir” is filled and listed under “Lives”, for these words of Wikipedia’s: “Jammu and Kashmir”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ed91783e0174a7aff787bcf88aacc8537cdb8600b688daa254ef489864d0242f",
+   "note": "'recorded throughout the […]' includes Jammu and Kashmir as one end of the recorded range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arunachal Pradesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Arunachal Pradesh”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ee478beac2b5ecb5c1a42c5278305fc5df1b4a37caa65aa50c41b6784cf909b8",
+   "note": "'throughout the Indian […]' includes Arunachal Pradesh as the other end of the recorded range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c92d9c6f74e33342495ef3c883ab44dbbeafe06c6893ec5a83f0ce755e61e4b7",
+   "note": "'listed as Least […]' matches Wikidata's status and gives no year, so it states no newer year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b6283bc9faa29546a58223bccc21983a09f5addaa59e4b8c31607508eab37b38",
+   "note": "'In some areas … threatened due to poaching' describes local threats and states no Red List status or year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9acf821d92c9562bfa84a6ba274484b61f2023410b167bbff79b35d38c4db3f9",
+   "note": "The sentence says only that the bird is \"not considered […]\". That is a judgement made within one country, not a Red List status, and it gives no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nepal’s national bird",
+   "key_sha256": "0ad64e300d3b8dfc97bc542a35d015d48d663c0b3776048fdbf278ccb3254f24",
+   "note": "The grounds say \"It is the […]\", and the title claims nothing beyond that. The parts under it on Uttarakhand and the plumage do not go against it.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "44abd7a828a1ae8908e944e359febcedfb270acff46fbfde68117eb70ffeb115",
+   "note": "What stands under the title is the length (61–76 cm), the weight (1.4–2.3 kg) and descriptions of the plumage of the male, the female and the young. \"Size and look\" covers that and claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "size4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lophophorus impejanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Its scientific name, Lophophorus impejanus, honours Lady Mary Impey. Her husband, Sir Elijah Impey, was the British chief justice in Bengal.",
+   "key_sha256": "35b67e9bd04bfe0cae88804165c201b1e8e47f987d9a2044d49680753da61843",
+   "note": "The grounds say 'The scientific name […].' 'Honours' and 'chief justice in Bengal' only put this in plainer words and add nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  }
+ ]
+}

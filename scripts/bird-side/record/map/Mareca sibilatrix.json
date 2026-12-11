@@ -1,0 +1,72 @@
+{
+ "bird": "Mareca sibilatrix",
+ "fills": [
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay, Argentina, Chili",
+   "fact": "map1",
+   "why": "“is the only species of the genus found in South America, and is most abundant on the pampas”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Paraguay, Argentina, Chili",
+   "fact": "map1",
+   "why": "“is the only species of the genus found in South America, and is most abundant on the pampas”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CHL",
+   "kind": "lives",
+   "words": "Paraguay, Argentina, Chili",
+   "fact": "map1",
+   "why": "“is the only species of the genus found in South America, and is most abundant on the pampas”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "URY",
+   "kind": "breeds",
+   "words": "Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FLK",
+   "kind": "breeds",
+   "words": "Falkland Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "winters",
+   "words": "southeastern Brazil",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Patagonia",
+   "why": "a region; the map marks no such place",
+   "fact": "nd1"
+  },
+  {
+   "words": "on the pampas",
+   "why": "a region of plains; the map marks no such place",
+   "fact": "nd2"
+  },
+  {
+   "words": "found in South America",
+   "why": "the book says here that no other bird of the genus is found on the continent, not that this one lives all over it; only the lands of the book’s own list are filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "acclimatization in England",
+   "why": "the book tells of birds brought to England and settled there by people, not of where the wild bird lives",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Rhodospiza obsoleta",
+ "files": {
+  "sections/wikipedia/Desert_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Desert_finch",
+   "fetched": "2026-12-07T16:29:14Z",
+   "bytes": 188716,
+   "sha256": "ee47c70c258a36c7f01d795d77bd5de171ae1bebb383a0aa66fec4afd0dec4da",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q900715.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q900715.json",
+   "fetched": "2026-12-05T05:23:47Z",
+   "bytes": 131840,
+   "sha256": "4c4d5df65b06e83ad40070dd4bb36cb0bc193b3cb5d7d749887c262cc96e231a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q900715.html": {
+   "url": "https://www.wikidata.org/wiki/Q900715",
+   "fetched": "2026-12-07T16:29:20Z",
+   "bytes": 465006,
+   "sha256": "90a16ce59e081b1478e3232619c4eedf3da975fa256c18980107f5eb512116a0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

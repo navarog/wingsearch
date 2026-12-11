@@ -1,0 +1,23 @@
+{
+ "bird": "Tigrisoma lineatum",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side: curled ringed body, pointed head with an eye, long feelers, small legs and a tail fan (could also be: a crayfish or small lobster (but no big claws, so shrimp is likelier))",
+   "verdict": "fits",
+   "note": "The picture shows a shrimp or prawn, which is a plain example of the group of crustaceans.",
+   "round": "620"
+  },
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side, head to the right: large eye, feelers, folded wings along the back and long bent hind legs (could also be: a cricket or locust; at small size the broken lines could be taken for a fly or another winged insect)",
+   "verdict": "fits",
+   "note": "The picture shows a grasshopper from the side with folded wings and long bent hind legs, the animal the word names.",
+   "round": "620"
+  }
+ ]
+}
