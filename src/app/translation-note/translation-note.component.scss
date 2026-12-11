@@ -9,6 +9,8 @@ $link: #33627a;
 $measure: 540px;
 // What a named text is tinted with while the box is open.
 $tint: #fff1b8;
+// The note's own face: the box's, and that of the button which begins the note's line.
+$face: Jost, var(--script-face, sans-serif), sans-serif;
 
 :host {
     display: flex;
@@ -16,9 +18,26 @@ $tint: #fff1b8;
     box-sizing: border-box;
     max-width: $measure;
     min-height: 28px;
+    // The line is as tall as what stands on it. In a bonus card's dialog it is an item of a column
+    // that can be full, and with a least height of its own such an item is squeezed down to it:
+    // the button to the language's texts, where it takes two lines, then reached out of the line.
+    flex-shrink: 0;
     margin-top: 10px;
     // The texts beside it are set light and wide; the note's own type is set below.
     line-height: 1;
+}
+
+// The button to every text of the language begins the line that the mark ends, and takes what room
+// the mark leaves it: the mark keeps its size and its place, and the room a finger has around it.
+.on-the-line {
+    order: -1;
+    flex: 0 1 auto;
+    min-width: 0;
+    margin-inline-end: auto;
+    padding-inline-end: 12px;
+    align-self: center;
+    // The line stands among the page's parts, which each set their own face: it has the note's.
+    font-family: $face;
 }
 
 .mark {
@@ -27,6 +46,7 @@ $tint: #fff1b8;
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
+    flex: none;
     width: 28px;
     height: 28px;
     margin: 0;
@@ -87,7 +107,7 @@ $tint: #fff1b8;
     background: #ffffff;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
     color: $ink;
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
+    font-family: $face;
     font-size: 15px;
     font-weight: 400;
     font-style: normal;

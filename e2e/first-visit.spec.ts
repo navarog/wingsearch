@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { events, heard, leave, visitor } from './analytics-stand-in'
 import { test, expect, tiles, birdTile, languageButton, languageName, openFilters, pickLanguage, pressesMissed } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
@@ -339,7 +340,10 @@ for (const [width, height] of SIZES) {
       // (The language picker's button is not beside the line: it stands in the filters, and
       // language-picker.spec.ts presses it there with the question unanswered.)
       const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, .list-links a')
-      expect(presses.tried).toBeGreaterThanOrEqual(3 * 5)
+      // The least there is beside a line, each pressed at three points: one way of the line, the
+      // question's two buttons and the links of the row under the form, which are the puzzle's and,
+      // while the site has that page, the rules question page's before it.
+      expect(presses.tried).toBeGreaterThanOrEqual(3 * (RULES_PAGE ? 5 : 4))
       expect(presses.missed).toEqual([])
 
       // The line and the question share no room, the line is whole inside the window, and the page
