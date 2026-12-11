@@ -6588,7 +6588,7 @@ in ten sections in one order (a lead, size and look, habitat, food, nesting, beh
 Some have fewer, because their sources say nothing for a section: most of those have nine, and a few have eight or seven.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 385 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 556 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -7151,10 +7151,10 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **724 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-385 of them are birds that have the part "The bird": their page has the frame in the Range section, with the sightings first and the range map one press away.
-The other 339 have no part, and their page ends with the map alone.
+556 of them are birds that have the part "The bird": their page has the frame in the Range section, with the sightings first and the range map one press away.
+The other 168 have no part, and their page ends with the map alone.
 23 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, 3 have lines only under a name that waits for a person's yes, and 2 are a race of a species.
-7 of the 23 have the part and show their range map alone, as before, and the pages of the other 16 are what they were.
+12 of the 23 have the part and show their range map alone, as before, and the pages of the other 11 are what they were.
 What is here is the tool that writes the request and draws the maps,
 the one way they come in,
 the check,
