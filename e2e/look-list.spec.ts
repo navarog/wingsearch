@@ -1,0 +1,527 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { Page } from '@playwright/test'
+import { contrast } from './contrast'
+import { test, expect, tiles, drawsCard, expectPath, pressesMissed } from './fixtures'
+import { manyLanguages, withLanguages } from './made-up-languages'
+
+// The list of cards as it looks (src/app/display/): the page's plain ground; a card on that ground
+// with a fine edge and no fill or shadow of a tile's own; how many cards stand in a row at each
+// width of window, and with the class that says the filters stand beside the list; the card's name
+// under the card on a narrow screen; the small line over the window's foot that says how many of
+// the cards found are shown, and the line after the last card; and the list's last row, which is
+// whole while cards are still to come.
+//
+// The colours are read from the page: a rule of the list names a token of src/_tokens.scss, and a
+// test asks the browser what that token comes to, so no colour is written here a second time.
+
+const data = (file: string) => JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', file), 'utf8'))
+/** Every card of the site: the birds, the hummingbirds and the bonus cards. */
+const ALL = data('master.json').length + data('hummingbirds.json').length + data('bonus.json').length
+/** The cards the list takes at a time, before they are made up to a whole row (SLICE_WINDOW in the reducer). */
+const PAGE_OF_CARDS = 18
+/** The first card of the English list. */
+const FIRST = data('master.json').find((card: { 'Common name': string }) => card['Common name'] === 'Abbott\'s Booby')
+/** From this width of window a card is wide enough for its own print, and no name stands under it. */
+const NAMES_UNDER = 660
+
+/** A colour as a browser writes it: red, green, blue, and how much of it shows. */
+const numbers = (colour: string) => {
+  const [r, g, b, a = 1] = (colour.match(/[\d.]+/g) ?? []).map(Number)
+  return [r, g, b, a]
+}
+/** What a value of the page's stylesheet comes to as a colour (`var(--ws-ink)`). */
+const colourOf = async (page: Page, value: string) => numbers(await page.evaluate(value => {
+  const probe = document.createElement('i')
+  probe.style.color = value
+  document.body.append(probe)
+  const colour = getComputedStyle(probe).color
+  probe.remove()
+  return colour
+}, value))
+/** One property of the first element that fits, or of a pseudo-element of it, as the browser works it out. */
+const styleOf = (page: Page, selector: string, property: string, pseudo?: string) =>
+  page.evaluate(([selector, property, pseudo]) => {
+    const style = getComputedStyle(document.querySelector(selector), pseudo || undefined)
+    return style.getPropertyValue(property)
+  }, [selector, property, pseudo ?? ''])
+
+const pill = (page: Page) => page.locator('app-display .shown-pill')
+const endLine = (page: Page) => page.locator('app-display .list-end')
+
+/** The list of a visit, drawn, with its fonts. */
+async function list(page: Page, at = './') {
+  await page.goto(at)
+  await expect(tiles(page).first()).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+}
+
+/** One scroll to the page's end, as it is then. */
+const toTheEnd = (page: Page) => page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
+
+interface Rows { cards: number, across: number, inLastRow: number, columnGap: number, rowGap: number, least: number, sideways: number }
+/**
+ * How the list's cards stand: how many there are, how many in the first row and in the last, the
+ * room between two cards of a row and between two rows, the narrowest tile, and how far the page
+ * scrolls sideways.
+ */
+const rows = (page: Page): Promise<Rows> => page.evaluate(() => {
+  const boxes = [...document.querySelectorAll('.card-grid .card-tile')].map(tile => tile.getBoundingClientRect())
+  const inRowOf = (box: DOMRect) => boxes.filter(other => Math.abs(other.top - box.top) < 1)
+  const first = inRowOf(boxes[0])
+  const second = boxes[first.length]
+  const round = (px: number) => Math.round(px * 100) / 100
+  return {
+    cards: boxes.length,
+    across: first.length,
+    inLastRow: inRowOf(boxes[boxes.length - 1]).length,
+    columnGap: first.length > 1 ? round(first[1].left - first[0].right) : 0,
+    rowGap: second ? round(second.top - Math.max(...first.map(box => box.bottom))) : 0,
+    least: round(Math.min(...boxes.map(box => box.width))),
+    sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  }
+})
+
+/** Says on the list's element that the filters stand beside the list, as the part that sets them there will. */
+const besideFilters = (page: Page) => page.evaluate(() => document.querySelector('app-display').classList.add('beside-filters'))
+
+test('the page stands on a plain ground, in the page\'s ink, and on no picture', async ({ page }) => {
+  await list(page)
+  const ground = await colourOf(page, 'var(--ws-ground)')
+  const ink = await colourOf(page, 'var(--ws-ink)')
+  expect(await styleOf(page, 'body', 'background-image'), 'the picture behind the page').toBe('none')
+  expect(numbers(await styleOf(page, 'body', 'background-color')), 'the page\'s ground').toEqual(ground)
+  expect(numbers(await styleOf(page, 'body', 'color')), 'the page\'s ink').toEqual(ink)
+  expect(ground[3], 'how much of the ground shows').toBe(1)
+  expect(contrast(ink, ground), 'the ink on the ground').toBeGreaterThanOrEqual(4.5)
+
+  // What the list writes on the ground: the name under a card, where a card has one, and the line
+  // after the last card. Each names its colour; a text further down the page than the window is
+  // tall is not read by where `body` is drawn, so each is held to the ground's colour itself.
+  await list(page, './?find=Belted%20Kingfisher')
+  await expect(endLine(page)).toBeVisible()
+  expect(contrast(numbers(await styleOf(page, 'app-display .list-end', 'color')), ground), 'the line after the last card, on the ground')
+    .toBeGreaterThanOrEqual(4.5)
+  expect(contrast(numbers(await styleOf(page, '.card-tile .card-name', 'color')), ground), 'a card\'s name, on the ground')
+    .toBeGreaterThanOrEqual(4.5)
+  // The site's name stands on the ground where the window is wide enough for it: large type, 3 to 1.
+  if (await page.locator('.wingsearch-title').isVisible())
+    expect(contrast(numbers(await styleOf(page, '.wingsearch-title', 'color')), ground), 'the site\'s name, on the ground')
+      .toBeGreaterThanOrEqual(3)
+})
+
+test('a card stands on the ground with a fine edge, and its tile has no fill and no shadow of its own', async ({ page }) => {
+  await list(page)
+  const ground = await colourOf(page, 'var(--ws-ground)')
+  const edge = await colourOf(page, 'var(--ws-ink-3)')
+  const paper = await colourOf(page, 'var(--ws-print-paper)')
+
+  // The tile: what a press opens. Nothing of it is painted but what it holds.
+  const tile = '.card-grid .card-tile mat-card'
+  expect(numbers(await styleOf(page, tile, 'background-color'))[3], 'how much of the tile\'s own fill shows').toBe(0)
+  expect(await styleOf(page, tile, 'box-shadow'), 'the tile\'s shadow').toBe('none')
+  expect(await styleOf(page, tile, 'padding'), 'the tile\'s padding').toBe('0px')
+  expect(numbers(await styleOf(page, '.card-grid .card-tile', 'background-color'))[3], 'the fill of the tile\'s place').toBe(0)
+
+  // The card: on its own paper, as wide as its tile, 28 wide for every 43 tall, with the edge over it.
+  const face = '.card-grid .card-tile .card-face'
+  expect(numbers(await styleOf(page, face, 'background-color')), 'the card\'s paper').toEqual(paper)
+  const shape = await page.evaluate(() => {
+    const tile = document.querySelector('.card-grid .card-tile').getBoundingClientRect()
+    const face = document.querySelector('.card-grid .card-tile .card-face').getBoundingClientRect()
+    const card = document.querySelector('.card-grid .card-tile .card-face > *').getBoundingClientRect()
+    return { tile: tile.width, face: face.width, tall: face.height, card: [card.width, card.height] }
+  })
+  expect(shape.face, 'the card is as wide as its tile').toBeCloseTo(shape.tile, 1)
+  expect(shape.tall / shape.face, 'the card\'s shape').toBeCloseTo(43 / 28, 2)
+  expect(shape.card[0], 'what draws the card fills the card\'s place, across').toBeCloseTo(shape.face, 1)
+  expect(shape.card[1], 'what draws the card fills the card\'s place, down').toBeCloseTo(shape.tall, 1)
+  expect(await styleOf(page, face, 'border-top-style', '::after'), 'the edge').toBe('solid')
+  expect(numbers(await styleOf(page, face, 'border-top-color', '::after')), 'the edge\'s colour').toEqual(edge)
+  // A browser draws a line of 1.5px as whole device pixels: 1px on a screen with one to a CSS pixel.
+  const wide = parseFloat(await styleOf(page, face, 'border-top-width', '::after'))
+  expect(wide, 'the edge\'s width, at least').toBeGreaterThanOrEqual(1)
+  expect(wide, 'the edge\'s width, at most').toBeLessThanOrEqual(1.5)
+  expect(await styleOf(page, face, 'pointer-events', '::after'), 'the edge takes no press').toBe('none')
+  expect(contrast(edge, ground), 'the edge on the ground').toBeGreaterThanOrEqual(3)
+  expect(contrast(edge, paper), 'the edge on the card\'s paper').toBeGreaterThanOrEqual(3)
+
+  // The card's own ink is the one it had: the page's ink does not reach into a card.
+  expect(numbers(await styleOf(page, `${face} .title`, 'color')), 'the ink of a card\'s name on the card').toEqual([0, 0, 0, 1])
+})
+
+test('a tile is a button named after its card, shows where the keyboard is and opens with Enter and with Space', async ({ page, isMobile }) => {
+  await list(page)
+  const ground = await colourOf(page, 'var(--ws-ground)')
+  const ring = await colourOf(page, 'var(--ws-focus)')
+  const first = tiles(page).first().locator('mat-card')
+  await expect(first).toHaveAttribute('role', 'button')
+  await expect(first).toHaveAttribute('tabindex', '0')
+  await expect(first).toHaveAttribute('aria-label', FIRST['Common name'])
+  await expect(page.getByRole('button', { name: FIRST['Common name'], exact: true })).toHaveCount(1)
+
+  // No ring for a pointer; a ring of the focus colour, clear of the card, for the keyboard.
+  expect(await styleOf(page, '.card-grid .card-tile mat-card', 'outline-style'), 'the ring with the keyboard elsewhere').toBe('none')
+  await first.focus()
+  await page.keyboard.press('Shift+Tab')
+  await page.keyboard.press('Tab')
+  await expect(first).toBeFocused()
+  const focused = '.card-grid .card-tile mat-card:focus-visible'
+  expect(await styleOf(page, focused, 'outline-style'), 'the ring').toBe('solid')
+  expect(await styleOf(page, focused, 'outline-width'), 'the ring\'s width').toBe('3px')
+  expect(await styleOf(page, focused, 'outline-offset'), 'the ring\'s room from the card').toBe('2px')
+  expect(numbers(await styleOf(page, focused, 'outline-color')), 'the ring\'s colour').toEqual(ring)
+  expect(contrast(ring, ground), 'the ring on the ground').toBeGreaterThanOrEqual(3)
+
+  for (const key of ['Enter', 'Space']) {
+    await first.focus()
+    await page.keyboard.press(key)
+    await expectPath(page, `card/${FIRST.id}`)
+    await drawsCard(page, FIRST.id)
+    await page.goBack()
+    await expectPath(page, '')
+    await expect(page.locator('.card-page')).toHaveCount(0)
+  }
+  // On a narrow screen the name under the card is part of what a press opens.
+  if (isMobile) {
+    await tiles(page).first().locator('.card-name').click()
+    await expectPath(page, `card/${FIRST.id}`)
+  }
+})
+
+const COLUMNS: [number, number][] = [
+  [320, 1], [329, 1], [330, 2], [390, 2], [494, 2], [495, 3], [659, 3], [660, 4],
+  [824, 4], [825, 5], [989, 5], [990, 6], [1280, 6], [1399, 6], [1400, 6], [1920, 6],
+]
+test('as many cards stand in a row as the window\'s width says, with the gaps of a narrow and of a wide list', async ({ page }) => {
+  await list(page)
+  for (const [width, across] of COLUMNS) {
+    await page.setViewportSize({ width, height: 800 })
+    await expect.poll(async () => (await rows(page)).across, `cards in a row in a window ${width}px wide`).toBe(across)
+    const stands = await rows(page)
+    if (across > 1) expect(stands.columnGap, `between two cards of a row at ${width}px`).toBeCloseTo(width < NAMES_UNDER ? 10 : 14, 1)
+    expect(stands.rowGap, `between two rows at ${width}px`).toBeCloseTo(width < NAMES_UNDER ? 12 : 16, 1)
+    expect(stands.sideways, `how far the page scrolls sideways at ${width}px`).toBe(0)
+    expect(stands.least, `the narrowest card at ${width}px`).toBeGreaterThan(150)
+  }
+})
+
+const BESIDE: [number, number][] = [[1080, 4], [1280, 4], [1399, 4], [1400, 5], [1920, 5]]
+test('with the filters beside it the list has four cards in a row, and five in a wide window', async ({ page }) => {
+  await list(page)
+  await besideFilters(page)
+  for (const [width, across] of BESIDE) {
+    await page.setViewportSize({ width, height: 800 })
+    await expect.poll(async () => (await rows(page)).across, `cards in a row in a window ${width}px wide`).toBe(across)
+    const stands = await rows(page)
+    expect(stands.columnGap, `between two cards of a row at ${width}px`).toBeCloseTo(16, 1)
+    expect(stands.rowGap, `between two rows at ${width}px`).toBeCloseTo(18, 1)
+    expect(stands.sideways, `how far the page scrolls sideways at ${width}px`).toBe(0)
+  }
+})
+
+/** What each tile of the list says: to a screen reader, under its card, and on the card itself. */
+const names = (page: Page) => page.evaluate(() => [...document.querySelectorAll('.card-grid .card-tile')].map(tile => {
+  const name = tile.querySelector<HTMLElement>('.card-name')
+  const opens = tile.querySelector('mat-card')
+  const box = name.getBoundingClientRect()
+  const within = tile.getBoundingClientRect()
+  return {
+    said: opens.getAttribute('aria-label'),
+    under: name.textContent.trim(),
+    shown: getComputedStyle(name).display !== 'none',
+    hidden: name.getAttribute('aria-hidden'),
+    inside: opens.contains(name),
+    belowCard: box.top >= tile.querySelector('.card-face').getBoundingClientRect().bottom - 0.5,
+    fits: box.width === 0 || (box.left >= within.left - 0.5 && box.right <= within.right + 0.5 && name.scrollWidth <= name.clientWidth),
+    printed: tile.querySelector('app-bird-card .title, app-hummingbird-card .title')?.textContent.trim() ?? null,
+    lang: name.getAttribute('lang'),
+    printedLang: tile.querySelector('app-bird-card .title > span, app-hummingbird-card .title > span, app-bonus-card .title').getAttribute('lang'),
+  }
+}))
+
+for (const [kind, at, first] of [
+  ['a bird', './', 'Abbott\'s Booby'],
+  ['a hummingbird', './?kind=hummingbird', null],
+  ['a bonus card', './?kind=bonus', null],
+  ['a bird in German', './?lang=de', 'Abbott-Tölpel'],
+  ['a bird in Japanese', './?lang=ja', null],
+  ['a bonus card in German', './?kind=bonus&lang=de', null],
+] as [string, string, string | null][]) {
+  test(`${kind} has its name under its card on a narrow screen and none on a wide one`, async ({ page, isMobile }) => {
+    const language = /lang=(\w+)/.exec(at)?.[1] ?? 'en'
+    await list(page, at)
+    await expect(page.locator('html')).toHaveAttribute('lang', language)
+    // The cards of another language come with its file: their names are then the tiles' names.
+    if (first) await expect(tiles(page).first().locator('mat-card')).toHaveAttribute('aria-label', first)
+    else await expect(tiles(page).first().locator('.card-name')).not.toHaveText('')
+    const narrow = page.viewportSize().width < NAMES_UNDER
+    expect(narrow, 'the phone is a narrow screen and the desk a wide one').toBe(isMobile)
+
+    const said = await names(page)
+    expect(said.length, 'tiles in the list').toBe(PAGE_OF_CARDS)
+    for (const tile of said) {
+      expect(tile.under, 'the name under a card is the name its tile says').toBe(tile.said)
+      expect(tile.said.length, `a name (${tile.said})`).toBeGreaterThan(1)
+      if (tile.printed !== null) expect(tile.under, 'the name under a card is the name printed on it').toBe(tile.printed)
+      expect(tile.hidden, `${tile.said}: its name under the card is not said a second time`).toBe('true')
+      expect(tile.inside, `${tile.said}: its name is part of what a press opens`).toBe(true)
+      expect(tile.shown, `${tile.said}: its name is drawn`).toBe(narrow)
+      // A name the language lacks is English and says so, under the card as on it.
+      expect(tile.lang, `${tile.said}: the language its name says`).toBe(tile.printedLang)
+      if (language === 'en') expect(tile.lang, `${tile.said}: an English name on the English site says nothing of its language`).toBeNull()
+      if (narrow) {
+        expect(tile.belowCard, `${tile.said}: its name stands under its card`).toBe(true)
+        expect(tile.fits, `${tile.said}: its name is no wider than its card`).toBe(true)
+      }
+    }
+    // Each name once among what a screen reader is told of the list.
+    for (const tile of said.slice(0, 6))
+      await expect(page.locator('.card-grid').getByRole('button', { name: tile.said, exact: true })).toHaveCount(1)
+    expect((await rows(page)).sideways, 'how far the page scrolls sideways').toBe(0)
+    if (narrow) {
+      const type = await page.evaluate(() => {
+        const style = getComputedStyle(document.querySelector('.card-tile .card-name'))
+        return { weight: style.fontWeight, align: style.textAlign, family: style.fontFamily, size: parseFloat(style.fontSize) }
+      })
+      expect(type.weight).toBe('600')
+      expect(type.align).toBe('center')
+      expect(type.family, 'the name is set in the page\'s text face').toMatch(/^Jost\b/)
+      expect(type.size, 'the name\'s size').toBe(15)
+    }
+  })
+}
+
+test('an Automa card\'s tile is named in words, under the card and to a screen reader', async ({ page }) => {
+  await list(page, './?find=Autwitcher')
+  await expect(tiles(page)).toHaveCount(1)
+  const said = (await names(page))[0]
+  expect(said.said).toBe('Automa: Autwitcher')
+  expect(said.under).toBe('Automa: Autwitcher')
+})
+
+test('a small line over the window\'s foot says how many of the cards are shown, and goes on with the list', async ({ page }) => {
+  await list(page)
+  const { height, width } = page.viewportSize()
+  const across = (await rows(page)).across
+  await expect(pill(page)).toHaveText(`${PAGE_OF_CARDS} of ${ALL} cards`)
+  await expect(endLine(page)).toHaveCount(0)
+  // It is drawn for the eye alone, takes no press, and nothing is told at each batch.
+  await expect(pill(page)).toHaveAttribute('aria-hidden', 'true')
+  expect(await styleOf(page, 'app-display .shown-pill', 'pointer-events')).toBe('none')
+  expect(await page.locator('app-display [aria-live], app-display [role="status"], app-display [role="alert"]').count(),
+    'parts of the list that speak by themselves').toBe(0)
+
+  // Ten pixels over the window's foot, in the middle, on the page's surface in the page's ink.
+  const box = await pill(page).boundingBox()
+  expect(box.y + box.height, 'the pill\'s lower edge').toBeCloseTo(height - 10, 0)
+  expect(box.x + box.width / 2, 'the pill\'s middle').toBeCloseTo(width / 2, 0)
+  const surface = await colourOf(page, 'var(--ws-surface)')
+  const ink = await colourOf(page, 'var(--ws-ink)')
+  expect(numbers(await styleOf(page, 'app-display .shown-pill', 'background-color'))).toEqual(surface)
+  expect(numbers(await styleOf(page, 'app-display .shown-pill', 'color'))).toEqual(ink)
+  expect(contrast(ink, surface), 'the pill\'s words on the pill').toBeGreaterThanOrEqual(4.5)
+  expect(contrast(await colourOf(page, 'var(--ws-edge)'), await colourOf(page, 'var(--ws-ground)')), 'the pill\'s edge on the ground')
+    .toBeGreaterThanOrEqual(3)
+  // What is under it takes the press: a card of the list.
+  const under = await page.evaluate(([x, y]) => !!document.elementFromPoint(x, y)?.closest('.card-grid'), [box.x + box.width / 2, box.y + box.height / 2])
+  expect(under, 'a press on the pill lands on the list under it').toBe(true)
+
+  // The list takes its next cards: the pill says so, and stays where it is.
+  await toTheEnd(page)
+  const more = 2 * PAGE_OF_CARDS + (across - 2 * PAGE_OF_CARDS % across) % across
+  await expect(tiles(page)).toHaveCount(more)
+  await expect(pill(page)).toHaveText(`${more} of ${ALL} cards`)
+  expect((await pill(page).boundingBox()).y, 'where the pill stands after the cards came').toBeCloseTo(box.y, 0)
+})
+
+test('after the last card a line says that every card is shown, and the pill says the same number twice', async ({ page }) => {
+  // A search whose cards fit one page of the list.
+  await list(page, './?find=heron')
+  const found = await tiles(page).count()
+  expect(found, 'cards the search finds').toBeGreaterThan(1)
+  expect(found, 'cards the search finds').toBeLessThan(PAGE_OF_CARDS)
+  await expect(endLine(page)).toHaveText(`All ${found} cards are shown.`)
+  await expect(pill(page)).toHaveText(`${found} of ${found} cards`)
+  // The line is a line of the page, after the cards and before the pill, and no part that speaks by itself.
+  await expect(endLine(page)).not.toHaveAttribute('aria-hidden')
+  await expect(endLine(page)).not.toHaveAttribute('role')
+  // (The page is first scrolled to its end: until the list's end is in the window the pill stays over the window's foot.)
+  await toTheEnd(page)
+  const order = await page.evaluate(() => {
+    const box = (selector: string) => document.querySelector(selector).getBoundingClientRect()
+    return { cards: box('.card-grid').bottom, line: box('app-display .list-end'), pill: box('app-display .shown-pill'), foot: innerHeight }
+  })
+  expect(order.line.top, 'the line stands after the cards').toBeGreaterThanOrEqual(order.cards)
+  expect(order.pill.top, 'the pill rests after the line').toBeGreaterThanOrEqual(order.line.bottom)
+  expect(order.pill.bottom, 'the pill is in the window').toBeLessThanOrEqual(order.foot)
+
+  // One card: its own two sentences.
+  await list(page, './?find=Belted%20Kingfisher')
+  await expect(tiles(page)).toHaveCount(1)
+  await expect(endLine(page)).toHaveText('The one card is shown.')
+  await expect(pill(page)).toHaveText('1 of 1 card')
+
+  // No card: neither line. (The page is given time to draw them, by the line that says nothing was found.)
+  await page.goto('./?find=qqqqxxzz')
+  await expect(tiles(page)).toHaveCount(0)
+  await expect(page.locator('app-display .card-grid')).toBeAttached()
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+  await expect(pill(page)).toHaveCount(0)
+  await expect(endLine(page)).toHaveCount(0)
+})
+
+test('the pill and the line count cards and never rulings', async ({ page }) => {
+  await list(page, './?find=tucked&rulings=on')
+  await expect(page.locator('.card-grid .ruling-tile').first()).toBeVisible()
+  const rulings = await page.locator('.card-grid .ruling-tile').count()
+  const found = await tiles(page).count()
+  expect(rulings, 'rulings in the list').toBeGreaterThan(0)
+  expect(found, 'cards in the list').toBeGreaterThan(1)
+  await expect(endLine(page)).toHaveText(`All ${found} cards are shown.`)
+  await expect(pill(page)).toHaveText(`${found} of ${found} cards`)
+
+  // A ruling's panel and the note of a guess are panels of the page: its surface, its ink, its corners.
+  const surface = await colourOf(page, 'var(--ws-surface)')
+  const ink = await colourOf(page, 'var(--ws-ink)')
+  for (const [panel, at] of [['.card-grid .ruling-tile', null], ['.card-grid .suggestion-note', './?find=ospray']] as [string, string | null][]) {
+    if (at) await list(page, at)
+    await expect(page.locator(panel).first()).toBeVisible()
+    expect(numbers(await styleOf(page, panel, 'background-color')), `${panel}: its ground`).toEqual(surface)
+    expect(numbers(await styleOf(page, panel, 'color')), `${panel}: its ink`).toEqual(ink)
+    expect(await styleOf(page, panel, 'border-top-left-radius'), `${panel}: its corners`).toBe('20px')
+    expect(await styleOf(page, panel, 'box-shadow'), `${panel}: its shadow`).toBe('none')
+  }
+  await expect(page.locator('.card-grid .suggestion-note')).toHaveAttribute('role', 'status')
+})
+
+// The last row of the list is whole while cards are still to come: the list takes a page of cards
+// made up to the next whole row, and makes its last row whole again when a change of the window's
+// width changes how many cards stand in a row.
+const WHOLE: { width: number, height: number, beside?: boolean, across: number, after: number[] }[] = [
+  { width: 1280, height: 800, across: 6, after: [18, 36, 54] },
+  { width: 390, height: 844, across: 2, after: [18, 36, 54] },
+  { width: 360, height: 640, across: 2, after: [18, 36, 54] },
+  { width: 844, height: 390, across: 5, after: [20, 40, 60] },
+  { width: 1920, height: 1080, across: 6, after: [18, 36, 54] },
+  { width: 1280, height: 800, beside: true, across: 4, after: [20, 40, 60] },
+]
+for (const { width, height, beside, across, after } of WHOLE) {
+  test(`the last row is whole after no, one and two scrolls at ${width}x${height}${beside ? ' with the filters beside the list' : ''}`, async ({ page, isMobile }) => {
+    test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the others in the desktop project')
+    await page.setViewportSize({ width, height })
+    await list(page)
+    if (beside) await besideFilters(page)
+    for (const cards of after) {
+      await expect(tiles(page)).toHaveCount(cards)
+      const stands = await rows(page)
+      expect(stands.across, 'cards in a row').toBe(across)
+      expect(stands.inLastRow, `cards in the last row of ${cards}`).toBe(across)
+      await expect(pill(page)).toHaveText(`${cards} of ${ALL} cards`)
+      await toTheEnd(page)
+    }
+  })
+}
+
+test('the last row is made whole when the window\'s width changes how many cards stand in a row', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'a window that changes its width is a desk\'s')
+  await page.setViewportSize({ width: 1280, height: 800 })
+  await list(page)
+  await expect(tiles(page)).toHaveCount(18)
+  // Six in a row, then five: eighteen cards would leave three in the last row.
+  await page.setViewportSize({ width: 900, height: 800 })
+  await expect(tiles(page)).toHaveCount(20)
+  expect((await rows(page)).inLastRow, 'cards in the last row at five in a row').toBe(5)
+  await toTheEnd(page)
+  await expect(tiles(page)).toHaveCount(40)
+  // Four in a row: forty is whole, nothing is taken. Then six: two more make forty-two.
+  await page.setViewportSize({ width: 700, height: 800 })
+  await expect.poll(async () => (await rows(page)).across).toBe(4)
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+  expect(await tiles(page).count(), 'cards at four in a row').toBe(40)
+  await page.setViewportSize({ width: 1280, height: 800 })
+  await expect(tiles(page)).toHaveCount(42)
+  expect((await rows(page)).inLastRow, 'cards in the last row at six in a row').toBe(6)
+  await expect(pill(page)).toHaveText(`42 of ${ALL} cards`)
+})
+
+test('at the list\'s end the last row holds what is left, and the line and the pill say every card', async ({ page }) => {
+  // The 61 bonus cards: more than three pages of the list, and no whole number of rows of two or six.
+  await list(page, './?kind=bonus')
+  const all = data('bonus.json').length
+  for (let scrolls = 0; scrolls < 6 && await tiles(page).count() < all; scrolls++) {
+    const before = await tiles(page).count()
+    expect((await rows(page)).inLastRow, `cards in the last row of ${before}, with cards still to come`).toBe((await rows(page)).across)
+    await expect(endLine(page)).toHaveCount(0)
+    await toTheEnd(page)
+    await expect.poll(() => tiles(page).count(), 'the list takes its next cards').toBeGreaterThan(before)
+  }
+  await expect(tiles(page)).toHaveCount(all)
+  await expect(endLine(page)).toHaveText(`All ${all} cards are shown.`)
+  await expect(pill(page)).toHaveText(`${all} of ${all} cards`)
+  const stands = await rows(page)
+  expect(stands.inLastRow, 'cards in the last row').toBe(all % stands.across || stands.across)
+})
+
+// The pill lies over the list alone. With the cookie question unanswered, what stands above the
+// list and under it takes its own presses, and the pill's box reaches none of them.
+const boxesOf = (page: Page, selector: string) => page.evaluate(selector =>
+  [...document.querySelectorAll(selector)].map(element => element.getBoundingClientRect())
+    .filter(box => box.width > 0).map(box => ({ left: box.left, right: box.right, top: box.top, bottom: box.bottom })), selector)
+const apart = (one: { left: number, right: number, top: number, bottom: number }, other: typeof one) =>
+  one.right <= other.left || other.right <= one.left || one.bottom <= other.top || other.bottom <= one.top
+
+for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
+  test(`with the cookie question unanswered the pill lies over no control at ${width}x${height}`, async ({ page, isMobile }) => {
+    test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the desktop\'s in the desktop project')
+    await page.setViewportSize({ width, height })
+    // A browser the site shows German by itself, so that the line about the language is there too.
+    await page.addInitScript(() => Object.defineProperty(navigator, 'languages', { get: () => ['de-DE', 'de', 'en'] }))
+    const made = await withLanguages(page, manyLanguages({ de: { state: 'shipped' } }))
+    await list(page)
+    expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
+    await expect(page.locator('app-first-visit .first-visit')).toBeVisible()
+    await expect(page.locator('app-consent mat-card')).toBeVisible()
+    await expect(pill(page)).toBeVisible()
+
+    const controls = 'app-first-visit .way, app-consent button, .list-links a'
+    const [where] = await boxesOf(page, 'app-display .shown-pill')
+    for (const control of await boxesOf(page, controls))
+      expect(apart(where, control), `the pill (${JSON.stringify(where)}) and a control above the list (${JSON.stringify(control)}) lie apart`).toBe(true)
+    const presses = await pressesMissed(page, controls)
+    expect(presses.tried).toBeGreaterThanOrEqual(3 * 4)
+    expect(presses.missed).toEqual([])
+
+    // The page's foot: the pill rests in the list, over the footer's links never.
+    await page.goto('./?find=heron')
+    await expect(endLine(page)).toBeVisible()
+    await toTheEnd(page)
+    const [rests] = await boxesOf(page, 'app-display .shown-pill')
+    const footer = await boxesOf(page, 'footer a, footer button')
+    expect(footer.length, 'links and buttons of the footer').toBeGreaterThan(2)
+    for (const control of footer)
+      expect(apart(rests, control), `the pill (${JSON.stringify(rests)}) and a control of the footer (${JSON.stringify(control)}) lie apart`).toBe(true)
+    expect((await pressesMissed(page, 'footer a, footer button')).missed).toEqual([])
+
+    // The question asked again from the footer floats over the window's corner, and over the pill:
+    // its two buttons take their presses with the pill under them or beside them.
+    await page.goto('./')
+    await expect(tiles(page).first()).toBeVisible()
+    await toTheEnd(page)
+    await page.locator('.cookie-settings').click()
+    await expect(page.locator('app-consent.floating mat-card')).toBeVisible()
+    await page.evaluate(() => window.scrollBy(0, -400))
+    await expect(pill(page)).toBeVisible()
+    const floating = await page.evaluate(() => {
+      const points: boolean[] = []
+      for (const button of document.querySelectorAll('app-consent.floating button')) {
+        const box = button.getBoundingClientRect()
+        for (const x of [box.left + 3, (box.left + box.right) / 2, box.right - 3])
+          points.push(button.contains(document.elementFromPoint(x, (box.top + box.bottom) / 2)))
+      }
+      return points
+    })
+    expect(floating.length, 'points of the floating question\'s buttons that were tried').toBe(6)
+    expect(floating, 'each point of the floating question\'s buttons is the button\'s own').toEqual(Array(6).fill(true))
+  })
+}
