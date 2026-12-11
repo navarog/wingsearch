@@ -10,7 +10,7 @@ ul {
     margin: 0;
     padding: 0;
     list-style: none;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 15px;
     line-height: 22px;
     color: daily.$ink;
@@ -28,7 +28,7 @@ li {
     border-radius: 4px;
     background-color: daily.$miss;
     color: #ffffff;
-    font-family: CardenioModernBold, sans-serif;
+    font-family: CardenioModernBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 18px;
     font-weight: 700;
     line-height: 22px;
@@ -38,7 +38,7 @@ li {
 
     &.hit {
         background-color: daily.$hit;
-        font-family: Jost, sans-serif;
+        font-family: Jost, var(--script-face, sans-serif), sans-serif;
         font-size: 20px;
     }
 

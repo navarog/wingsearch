@@ -10,7 +10,7 @@
     max-width: 1240px;
     margin: 0 auto;
     padding: 8px 12px 32px;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 16px;
     line-height: 24px;
     color: daily.$ink;
@@ -37,7 +37,7 @@
 
 // Jost has no arrows; Cardenio Modern, the face of the marks on the tiles, has.
 .back-arrow {
-    font-family: CardenioModernBold, sans-serif;
+    font-family: CardenioModernBold, var(--script-name-face, sans-serif), sans-serif;
 }
 
 // The puzzle's name, and under it one line: what the puzzle is, and the number of the day's puzzle.
@@ -47,7 +47,7 @@
 
     h1 {
         margin: 0;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         font-size: 40px;
         line-height: 40px;
         font-weight: normal;
@@ -316,7 +316,7 @@
 
     h2 {
         margin: 0 0 8px;
-        font: 500 15px/20px Jost, sans-serif;
+        font: 500 15px/20px Jost, var(--script-face, sans-serif), sans-serif;
         letter-spacing: 0;
     }
 }

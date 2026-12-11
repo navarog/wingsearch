@@ -16,14 +16,14 @@
 
 .name {
     font-size: large;
-    font-family: Pangolin, sans-serif;
+    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     color: #666666;
     line-height: 30px;
     text-transform: uppercase;
 }
 
 .description {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     line-height: 20px;
     white-space: normal;
@@ -33,7 +33,7 @@
 .explanation {
     font-style: italic;
     font-size: smaller;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     overflow-x: hidden;
     overflow-y: hidden;
@@ -47,7 +47,7 @@
 .points {
     display: flex;
     justify-content: space-around;
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     color: #666666;
     margin-left: auto;
     padding-right: 0.2em;
