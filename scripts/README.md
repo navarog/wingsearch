@@ -14,7 +14,8 @@ has a check that CI runs, in plain Python, to hold a part of some birds' pages t
 [docs/](docs/) is run by a data test as well, on the two guide files, and [ci/](ci/) on the log
 of a run that the test makes up. So is [i18n/](i18n/), which needs Node and nothing else: a data
 test runs its two tools with `--check`, to hold the translation memory to the workbooks and the
-language files to the memory.
+language files to the memory. And [flags/](flags/): a data test runs its check, which needs Node
+and nothing else, to hold the flag pictures to the record of where each is from.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -233,6 +234,41 @@ game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 `logo-before.json` lists, by SHA-256, the files of the logo the site had before; the tests fail
 on one of them under `src` or in a build.
 
+`share-picture.mjs` makes the picture that a shared link to the site shows,
+`src/assets/ogimage.jpg` (1200 by 630 pixels): the logo's mark, the site's name, the line "Search
+every Wingspan card" and, small, "An unofficial fan site", on the logo's own ground. The mark is
+the drawing's shapes, drawn by the functions of `pwa-icons.mjs` at the drawing's own size, with
+no square and no outline about them. The words are type in two of the site's own faces
+(`src/assets/fonts`). Type has to be set by something, so this script starts the browser of the
+tests (`@playwright/test`), hands it one page that holds the mark and the fonts as data, and fails
+if the page asked for an address: nothing comes from outside the repository.
+
+```bash
+node scripts/images/share-picture.mjs           # writes src/assets/ogimage.jpg
+node scripts/images/share-picture.mjs --check   # writes nothing; says what is wrong with the file that is there
+```
+
+Run it after a change of the drawing, of a face it sets or of the tables at its top, and commit
+the file. The mark's pixels are the same on every machine and the letters are the browser's, so
+a file is held to a new run by bounds and not by its bytes: the script's comments say what was
+measured for them and what they do not see. `test/share-picture.test.mjs` holds what the file's
+bytes and the script's page show without a browser, and `tools/card-pages/share-picture.test.mjs`
+(in `npm run test:pages`) has the script draw the picture anew and holds the build's file to it.
+
+## [flags/](flags/) — flag pictures, and where each is from
+
+`src/assets/icons/i18n/` holds a flag for a language, two files a code. The language picker
+draws the flag of every language of the site's list, and a build ships those and no other.
+Twelve were there before there was a record. The others are for languages that are being added,
+and each is made from the file "Flag of <country>" of Wikimedia Commons, whose page states that
+it is in the public domain; until its language is in the list, `angular.json` keeps such a flag
+out of every build. [flags/README.md](flags/README.md) has the detail.
+
+| | |
+|---|---|
+| `flags.json` | the record: for each flag the country, the file's page on Wikimedia Commons, what that page states about the file's rights, quoted, the file that was fetched (address, time, size, SHA-256) and the two pictures made of it; and the codes of the twelve from before |
+| `flags.mjs` | `--check` holds the record to the files (Node and nothing else; `test/flags.test.mjs` runs it), `--check <folder>` also to the fetched pages and files, and `make <folder>` makes the pictures with ImageMagick: 80 px high, a lossless `.webp` and a `.jpg`. It asks no server for anything |
+
 ## [plates/](plates/) — the historical plates
 
 The art pack behind "Historical plates" in the "Bird display" select: public-domain plates from
@@ -375,10 +411,25 @@ while it waits for its pictures and fonts) to the `Other` sheet of `i18n/templat
 row `Back to {name}` out of the template and of every language's workbook (the bar of a card's
 page has one control, its cross, and nothing reads that row any more), has
 `transform/sync-i18n-sheets.py` copy the new row into every workbook and regenerates the language
-JSON. It is the one script here that takes a row out: the others only add, and the sync never
+JSON. It was the first script here that takes a row out (`bird-display/strings.py` is the
+second, by this one's function): the others only add, and the sync never
 removes, so a row the site no longer shows would otherwise be asked of every translator for good.
 It stops at a row somebody has translated. `--check` writes nothing.
 `test/card-page.test.mjs` fails while the page's words lack a row or the row that went is back.
+
+## [bird-display/](bird-display/) — the words of the bird display
+
+`strings.py` is the one change that the display a visitor starts with, the historical plates,
+makes to the translation workbooks, as a script that can be run again on a newer `master`: it
+adds the row `The painted birds are plates from old bird books, not the game's art.` (the line
+at the foot of every page, before the footer's "Plate credits" button) to the `Other` sheet of
+`i18n/template.xlsx`, takes the row `You just selected a hidden asset pack! 🥚` out of the
+template and of every language's workbook (the note about a picture pack is headed by the
+pack's name, and nothing reads that row any more), has `transform/sync-i18n-sheets.py` copy the
+new row into every workbook and regenerates the language JSON. It works by the functions of
+`card-page/strings.py` and `daily/add-strings.py`, stops at a row somebody has translated, and
+writes no translation. `--check` writes nothing.
+`test/bird-display.test.mjs` fails while the footer's line lacks a row or the row that went is back.
 
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 

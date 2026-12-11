@@ -1,6 +1,6 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
-import { test, expect, searchBox, tiles, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The frame of the plate on a card's page (src/app/page-plate/plate-frame.ts). A plate's picture is
@@ -65,7 +65,7 @@ const pagePlate = (page: Page) => page.getByRole('dialog').locator('app-page-pla
 const frameOf = (page: Page) => pagePlate(page).locator('.frame')
 const credit = (page: Page) => pagePlate(page).locator('figcaption')
 
-/** A visitor who has answered the cookie question and chosen the historical plates. */
+/** A visitor who has answered the cookie question and has a choice of "Bird display" stored: the historical plates, or another. */
 async function withPlates(context: BrowserContext, baseURL: string, assetPack = 'plates') {
   const { hostname } = new URL(baseURL)
   await context.addCookies(Object.entries({ consent: 'denied', assetPack })
@@ -464,15 +464,14 @@ test('the file of boxes is asked for with the credits, once a visit, by the firs
   page, context, baseURL, guard,
 }) => {
   const asked = (address: RegExp) => guard.requests.filter(url => address.test(url)).length
-  const { hostname } = new URL(baseURL)
   const complete = async (name: string) => {
     await expect(page.getByRole('dialog').locator('.rail.links-pending')).toHaveCount(0)
     await expect(page.getByRole('dialog').locator('h1')).toHaveText(name)
     await page.waitForLoadState('networkidle')
   }
 
-  // Nothing chosen. The list asks the pack for nothing, and neither does the page of a card that has no plate.
-  await context.addCookies([{ name: 'consent', value: 'denied', domain: hostname, path: '/wingsearch' }])
+  // The silhouettes chosen. The list asks the pack for nothing, and neither does the page of a card that has no plate.
+  await withPlates(context, baseURL, 'silhouette')
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await page.waitForLoadState('networkidle')
@@ -493,8 +492,9 @@ test('the file of boxes is asked for with the credits, once a visit, by the firs
   await expect(credit(page).locator('.credit')).not.toBeEmpty()
   expect([asked(BOXES), asked(CREDITS)]).toEqual([2, 2])
 
-  // The plates chosen: the list paints its cards with plates and asks for no box and no credit.
-  await withPlates(context, baseURL)
+  // Nothing chosen, which is the plates: the list paints its cards with plates and asks for no box and no credit.
+  await context.clearCookies({ name: 'assetPack' })
+  expect((await context.cookies()).map(cookie => cookie.name)).toEqual(['consent'])
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await expect(page.locator('.card-grid .content-wrapper[style*="birds-plates/"]').first()).toBeVisible()
@@ -547,14 +547,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(tiles(page)).toHaveCount(18)
       const question = page.getByRole('region', { name: QUESTION })
       await expect(question).toBeVisible()
-      // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
-      await searchBox(page).fill('images')
-      await openFilters(page)
-      await page.locator('.assetPack-select mat-select').click()
-      await page.getByRole('option', { name: 'Historical plates', exact: true }).click()
-      const about = page.getByRole('dialog').filter({ hasText: 'You just selected a hidden asset pack!' })
-      await about.getByRole('button', { name: 'Close' }).click()
-      await expect(about).toHaveCount(0)
+      // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
+      await expect(page.getByRole('dialog')).toHaveCount(0)
       await searchBox(page).fill('Anthus spragueii')
       await expect(tiles(page)).toHaveCount(1)
       await tiles(page).first().click()
