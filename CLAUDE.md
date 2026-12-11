@@ -957,6 +957,7 @@ and five birds to a value that was read on no printed card (the points of one, a
 and the appendix entry about caching food to Mountain Chickadee,
 for which the publisher's appendix was not read,
 and the appendix entries of 44 birds to the words of the printed appendix,
+and the entries of 18 birds of the Americas expansion to the nine cells of that box's printed appendix,
 and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
@@ -1053,6 +1054,42 @@ and the French entry that stood on American Redstart,
 to which the print gives no passage,
 stands on White-Backed Woodpecker,
 to which the print gives it.
+The Americas expansion is the fifth box whose entries the test holds to the print, and until December 2026 no bird of the box showed an entry.
+Its printed appendix explains 18 of the box's birds in nine cells, on p. 9 and p. 10, a cell for the birds it names together.
+The test holds each of the 18 to the passage of its cell, the birds of one cell to one text, and every other bird of the box to having no entry.
+Six cells explain a power:
+Blue-Headed Parrot's;
+Ruddy Ground Dove's and Yellow-Headed Caracara's,
+on what counts as a reset of the birdfeeder;
+Rufous Hornero's;
+that of Greater Rhea,
+Orinoco Goose,
+Peruvian Sierra-Finch and Smooth-Billed Ani,
+on which birds are adjacent;
+that of Yellow-Headed Caracara,
+Plain Chachalaca,
+Barred Antshrike and Paradise Tanager,
+on the food in the birdfeeder after another player resets it;
+and that of Correndera Pipit,
+Red-Crested Cardinal and Ultramarine Grosbeak,
+on where the second bird is played.
+Three cells explain no power,
+and the test holds the data to agreeing with each:
+Firewood-Gatherer does not count for the Photographer bonus card,
+Horned Guan counts for Anatomist,
+and Greater Rhea,
+Titicaca Grebe and Western Rockhopper Penguin are flightless and have `*` for a wingspan.
+Two birds are named over two cells and carry both passages, in printed order, joined with `<br><br>`: Yellow-Headed Caracara and Greater Rhea.
+The two symbols of Blue-Headed Parrot's entry, `[seed]` and `[fruit]`, were taken from the bird's own power, in the power's order, and not from a look at the print's drawings.
+The paragraphs of a cell were read off the short lines of the print's text, not seen on a page, and are joined with `<br>`.
+The print's own spellings stand: "the bird feeder" in two words once, beside "birdfeeder", and "the feeder".
+A cell of at most 26 words stands in the test whole,
+and a longer one is held by its count of words and of paragraphs,
+by its first and last six words and by the SHA-256 of its text,
+not by a second copy of the passage.
+The print's two general paragraphs of p. 9, on the powers at a round's end and at the game's end, stand on no card.
+No language has an entry for a bird of the box, so every language shows the 18 entries in English.
+No other printing of that appendix was read.
 `test/note-sheet.test.mjs` holds the notes sheet (`scripts/transform/wingspan-note-list.xlsx`, sheet `Birds`) and the card data to each other,
 because the notebook takes a bird's native name and appendix entry from that sheet by position (see "Data pipeline"):
 every row that has a name,
