@@ -2244,7 +2244,7 @@ The list must never go against the panel,
 the room under the panel must stay between what it was and what it comes to,
 and with a banner of one row it must be within 2px of where the panel's own progress puts it.
 A banner whose buttons stand under its line is 28px taller than the form keeps room for under the open panel, and the room may be smaller by that in the frames of the closing, which is with the panel.
-For one build the closing did not slide: the list stepped 59px down in its first frame and then went up with the panel, and on a build of that commit each of the four tests fails and names the step.
+For one build the closing did not slide: the list stepped 59px down in its first frame and then went up with the panel, and on a build of that commit each of these tests fails and names the step.
 
 [languages.spec.ts](languages.spec.ts) is about the languages.
 The page says which one it is shown in:
