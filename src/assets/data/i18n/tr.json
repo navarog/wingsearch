@@ -14222,10 +14222,6 @@
       "Translated": "{card} sayfas\u0131ndaki kural a\u00e7\u0131klamalar\u0131",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "Az \u00f6nce gizli bir g\u00f6rsel paketi se\u00e7tin! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "Bu hayran sanat\u0131 Robbie taraf\u0131ndan {name} yard\u0131m\u0131yla \u00e7izilmi\u015ftir \ud83d\udc4f",
       "m": true
@@ -14938,6 +14934,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

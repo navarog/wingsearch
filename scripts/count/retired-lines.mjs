@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The lines of a retired sentence about the count, taken out of the translation memories.
+// The lines of a retired sentence, taken out of the translation memories.
 //
 // A sentence about the count that the site shows no more leaves the translators' sheets
 // (strings.json, `retired`): add-strings.py takes its row out of every workbook, and the importer
@@ -8,6 +8,10 @@
 // that still had the sentence, brings a machine's line of it. No file is built from such a line,
 // and test/count.test.mjs fails on it all the same: a translation of a retired sentence says what
 // the site no longer does, and is in no memory.
+//
+// The same holds for a row that the bird display's script took out of the sheets
+// (scripts/bird-display/strings.py, `GONE`): test/bird-display.test.mjs fails on a memory that
+// holds a line of it. Those rows are retired sentences here as well.
 //
 //     node scripts/count/retired-lines.mjs            every memory: takes those lines out, and names each
 //     node scripts/count/retired-lines.mjs de uk      these two
@@ -25,9 +29,24 @@ import { Memory, keyOf } from '../i18n/memory.mjs'
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
-/** The retired sentences (strings.json). */
-export const retired = (at = root) =>
+/** The retired sentences about the count (strings.json). */
+export const retiredOfTheCount = (at = root) =>
   Object.keys(JSON.parse(fs.readFileSync(path.join(at, 'scripts/count/strings.json'), 'utf8')).retired.strings)
+
+/**
+ * The rows the bird display's script took out of the sheets: the texts of its `GONE = [...]`,
+ * each written there in single or in double quotes. A script without the list has none.
+ */
+export const goneFromTheDisplay = (at = root) => {
+  const file = path.join(at, 'scripts/bird-display/strings.py')
+  if (!fs.existsSync(file)) return []
+  const list = /^GONE = \[([^\]]*)\]/m.exec(fs.readFileSync(file, 'utf8'))
+  if (!list) throw new Error('scripts/bird-display/strings.py: no list `GONE = [...]` of the rows it takes out')
+  return [...list[1].matchAll(/'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"/g)].map(text => (text[1] ?? text[2]).replace(/\\(.)/g, '$1'))
+}
+
+/** Every retired sentence: the count's, then the bird display's. */
+export const retired = (at = root) => [...retiredOfTheCount(at), ...goneFromTheDisplay(at)]
 
 /** The languages that have a memory in `memories`: `<code>.jsonl`, and not a list beside it. */
 const codesIn = memories => fs.readdirSync(memories).map(name => /^([A-Za-z0-9-]+)\.jsonl$/.exec(name)?.[1]).filter(Boolean).sort()

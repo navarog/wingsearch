@@ -1,4 +1,4 @@
-import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, cardArtUrl, hasPlate, showsPlate } from './asset-packs'
+import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, cardArtUrl, displayFor, hasPlate, showsPlate } from './asset-packs'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 import { initialState } from './app.reducer'
 
@@ -9,9 +9,70 @@ describe('asset packs', () => {
   const robin = idOf('American Robin')
   const booby = idOf('Abbott\'s Booby')
 
-  it('is on silhouettes for a visitor who has chosen nothing', () => {
-    expect(DEFAULT_ASSET_PACK).toBe(SILHOUETTES)
-    expect(initialState.assetPack).toBe(SILHOUETTES)
+  it('is on the historical plates for a visitor who has chosen nothing', () => {
+    expect(DEFAULT_ASSET_PACK).toBe(PLATES)
+    expect(initialState.assetPack).toBe(PLATES)
+  })
+
+  // A visitor with nothing stored: the plate on a card that has one, the silhouette on a card that
+  // has none, for a bird and for a hummingbird. `birdCards` holds both kinds.
+  describe('for a visitor with nothing stored', () => {
+    const chosen = displayFor('')
+    // Amethyst Woodstar has a plate; the Bee Hummingbird has none.
+    const woodstar = idOf('Amethyst Woodstar')
+    const bee = idOf('Bee Hummingbird')
+
+    it('paints a bird that has a plate with its plate, and says that it shows one', () => {
+      expect(cardArtUrl(chosen, robin)).toBe(`assets/cards/birds-plates/${robin}.webp`)
+      expect(showsPlate(chosen, robin)).toBe(true)
+    })
+
+    it('keeps the silhouette on a bird that has no plate, and names no file of the plates for it', () => {
+      expect(hasPlate(booby)).toBe(false)
+      expect(cardArtUrl(chosen, booby)).toBe(`assets/cards/birds/${booby}.webp`)
+      expect(showsPlate(chosen, booby)).toBe(false)
+    })
+
+    it('does the same for a hummingbird with a plate and for one without', () => {
+      expect(initialState.birdCards.find(card => card.id === woodstar).CardType).toBe('Hummingbird')
+      expect(initialState.birdCards.find(card => card.id === bee).CardType).toBe('Hummingbird')
+      expect(hasPlate(woodstar)).toBe(true)
+      expect(hasPlate(bee)).toBe(false)
+      expect(cardArtUrl(chosen, woodstar)).toBe(`assets/cards/birds-plates/${woodstar}.webp`)
+      expect(cardArtUrl(chosen, bee)).toBe(`assets/cards/birds/${bee}.webp`)
+      expect([showsPlate(chosen, woodstar), showsPlate(chosen, bee)]).toEqual([true, false])
+    })
+
+    // Every card, both ways round: a plate's file is named for exactly the cards the pack lists.
+    it('names a file of the plates for exactly the cards that have a plate', () => {
+      const cards = initialState.birdCards
+      const painted = cards.filter(card => cardArtUrl(chosen, card.id).includes('birds-plates'))
+
+      expect(painted.map(card => card.id)).toEqual(cards.filter(card => hasPlate(card.id)).map(card => card.id))
+      expect(painted.length).toBe(Object.keys(ExtraAssets.plates).length)
+      expect(painted.length).toBeLessThan(cards.length)
+      for (const card of cards.filter(other => !hasPlate(other.id)))
+        expect(cardArtUrl(chosen, card.id)).toBe(`assets/cards/birds/${card.id}.webp`)
+    })
+  })
+
+  // What the store starts with for each thing a visitor can have stored.
+  describe('the display a stored choice asks for', () => {
+    it('is the plates where nothing is stored', () => {
+      for (const nothing of ['', undefined, null])
+        expect(displayFor(nothing)).toBe(PLATES)
+    })
+
+    it('is the stored choice where the site has that display: the silhouettes, Robbie\'s birds, the plates', () => {
+      expect(displayFor(SILHOUETTES)).toBe(SILHOUETTES)
+      expect(displayFor('robbie')).toBe('robbie')
+      expect(displayFor(PLATES)).toBe(PLATES)
+    })
+
+    it('is what a visitor who never chose sees where the stored choice is a pack the site does not have', () => {
+      for (const gone of ['diffusion', 'no such pack', 'constructor', 'toString', 'Silhouette', ' plates'])
+        expect(displayFor(gone)).withContext(gone).toBe(DEFAULT_ASSET_PACK)
+    })
   })
 
   it('paints the chosen pack\'s picture on a card the pack covers', () => {
@@ -24,7 +85,7 @@ describe('asset packs', () => {
     expect(cardArtUrl(PLATES, booby)).toBe(`assets/cards/birds/${booby}.webp`)
   })
 
-  // The request count with nothing or another pack chosen: a pack's file is only ever named for the chosen pack.
+  // The request count with the silhouettes or another pack chosen: a pack's file is only ever named for the chosen pack.
   it('names no plate file for any card while another pack is chosen', () => {
     const ids = initialState.birdCards.map(card => card.id)
     for (const pack of [SILHOUETTES, 'robbie', 'no such pack'])

@@ -14179,10 +14179,6 @@
       "Translated": "Clarific\u0103ri de pe pagina lui {card}",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "Tocmai ai selectat un pachet de imagini ascuns! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "Aceast\u0103 fan art este desenat\u0103 de Robbie cu ajutorul lui {name} \ud83d\udc4f",
       "m": true
@@ -14895,6 +14891,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

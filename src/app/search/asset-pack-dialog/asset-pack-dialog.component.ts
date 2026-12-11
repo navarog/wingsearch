@@ -13,6 +13,8 @@ export interface DialogData {
   // The value of a pack in the "Bird display" select. A pack that only a local build has is one
   // too, so this cannot be a list of names.
   assetPack: string
+  // The pack's name as the select shows it, which heads the note.
+  name: string
 }
 
 /** How many birds have a historical plate, and of how many. */

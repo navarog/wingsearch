@@ -14796,10 +14796,6 @@
       "Translated": "Ofici\u0101lie skaidrojumi k\u0101rts {card} lap\u0101",
       "m": true
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": "Tikko izv\u0113l\u0113jies sl\u0113pto resursu paketi! \ud83e\udd5a",
-      "m": true
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": "\u0160o fanu m\u0101kslu z\u012bm\u0113jis Robijs ar {name} pal\u012bdz\u012bbu \ud83d\udc4f",
       "m": true
@@ -15512,6 +15508,9 @@
       "Translated": null
     },
     "Correct or add to this page": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

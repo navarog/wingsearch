@@ -2339,7 +2339,6 @@
 {"kind":"ui","en":"Yes, clear","t":"Ya, hapus","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Yes, show it","t":"Ya, tampilkan","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"You can ask for a hint after {n} guesses.","t":"Kamu dapat meminta petunjuk setelah {n} tebakan.","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"You just selected a hidden asset pack! 🥚","t":"Kamu baru saja memilih paket aset tersembunyi! 🥚","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"You need a GitHub account. The picture must be your own work and not made with AI.","t":"Kamu perlu akun GitHub. Gambarnya harus karyamu sendiri dan tidak dibuat dengan AI.","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Your guesses","t":"Tebakanmu","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your languages","t":"Bahasamu","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}

@@ -2534,7 +2534,6 @@
 {"kind":"ui","en":"Yes, clear","t":"Jah, kustuta","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Yes, show it","t":"Jah, näita","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"You can ask for a hint after {n} guesses.","t":"Vihjet saab küsida pärast {n} pakkumist.","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
-{"kind":"ui","en":"You just selected a hidden asset pack! 🥚","t":"Valisid just peidetud graafikapaki! 🥚","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"You need a GitHub account. The picture must be your own work and not made with AI.","t":"Vajad GitHubi kontot. Pilt peab olema sinu enda töö ja mitte tehisintellektiga tehtud.","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Your guesses","t":"Sinu pakkumised","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Your languages","t":"Sinu keeled","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}

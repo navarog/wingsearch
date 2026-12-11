@@ -14,6 +14,7 @@ import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
 import { changeAssetPack } from './app.actions'
 import { initialState } from './app.reducer'
+import { displayFor } from './asset-packs'
 import { LOCAL_PACKS, LocalPack, addLocalPack } from './local-packs'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 
@@ -55,11 +56,11 @@ describe('picture packs', () => {
     }
 
     /** What the dialog says for a pack, paragraph by paragraph, and its links: the words and the address. */
-    function openDialog(assetPack: string): { paragraphs: string[], links: string[][], text: string } {
+    function openDialog(assetPack: string, name: string): { paragraphs: string[], links: string[][], text: string, title: string } {
         TestBed.configureTestingModule({
             declarations: [AssetPackDialogComponent, ...WORDS],
             providers: [
-                { provide: MAT_DIALOG_DATA, useValue: { assetPack } },
+                { provide: MAT_DIALOG_DATA, useValue: { assetPack, name } },
                 // The dialog's own words go through the lookup; a local pack's are the pack's.
                 provideMockStore({ initialState: { app: initialState } }),
                 { provide: MatDialog, useValue: {} },
@@ -76,6 +77,7 @@ describe('picture packs', () => {
             paragraphs: Array.from(element.querySelectorAll('p')).map(p => tidy(p.textContent)),
             links: Array.from(element.querySelectorAll('a')).map(a => [tidy(a.textContent), a.href]),
             text: tidy(element.textContent),
+            title: tidy(element.querySelector('h2').textContent),
         }
     }
 
@@ -104,8 +106,9 @@ describe('picture packs', () => {
         })
 
         it('says nothing about the AI-made pictures in the dialog of the pack it has', () => {
-            const dialog = openDialog('robbie')
+            const dialog = openDialog('robbie', 'Robbie\'s birds')
 
+            expect(dialog.title).toBe('Robbie\'s birds')
             expect(dialog.paragraphs).toEqual(['This fan art is drawn by Robbie with the help from nightpool 👏'])
             expect(dialog.text).not.toMatch(/\bAI\b|diffusion/i)
         })
@@ -120,12 +123,20 @@ describe('picture packs', () => {
                 form = openForm()
             })
 
+            // What a visitor who never chose is shown: the historical plates.
             it('shows the default display, in the select and on the cards', () => {
-                expect(form.assetPack).toBe('silhouette')
+                expect(form.assetPack).toBe('plates')
                 // The select's closed field prints this. With the stored value left in place it
                 // threw, because the list has no such pack.
-                expect(form.currentAssetPackDisplay()).toBe('Silhouettes')
-                expect(assetPackChanges()).toEqual([changeAssetPack({ assetPack: 'silhouette' })])
+                expect(form.currentAssetPackDisplay()).toBe('Historical plates')
+                expect(assetPackChanges()).toEqual([changeAssetPack({ assetPack: 'plates' })])
+            })
+
+            // The store starts with the same display, on the pages that draw no search form too
+            // (the daily puzzle), where the stored choice stays until the visitor is at the list.
+            it('starts every page on the default display, before the form has taken the choice away', () => {
+                expect(displayFor('diffusion')).toBe('plates')
+                expect(displayFor('diffusion')).toBe(displayFor(''))
             })
 
             it('takes the stored choice away, where the select wrote it and on the base path', () => {
@@ -141,7 +152,7 @@ describe('picture packs', () => {
             cookieJar = { assetPack: 'diffusion' }
             const form = openForm()
 
-            expect(form.assetPack).toBe('silhouette')
+            expect(form.assetPack).toBe('plates')
             expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack', true)
             expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', '', -1, true, '/')
         })
@@ -160,7 +171,7 @@ describe('picture packs', () => {
         it('writes and deletes nothing for a visitor who never chose', () => {
             const form = openForm()
 
-            expect(form.assetPack).toBe('silhouette')
+            expect(form.assetPack).toBe('plates')
             expect(cookies.deleteCookie).not.toHaveBeenCalled()
             expect(cookies.setCookie).not.toHaveBeenCalled()
             expect(assetPackChanges()).toEqual([])
@@ -208,6 +219,7 @@ describe('picture packs', () => {
             cookieJar = { consent: 'granted', assetPack: 'sketches' }
             const form = openForm()
 
+            expect(displayFor('sketches')).toBe('sketches')
             expect(form.assetPack).toBe('sketches')
             expect(form.currentAssetPackDisplay()).toBe('Sketches (local)')
             expect(cookies.deleteCookie).not.toHaveBeenCalled()
@@ -215,8 +227,10 @@ describe('picture packs', () => {
         })
 
         it('says what the pack is in its dialog, in the pack\'s own words and with its links', () => {
-            const dialog = openDialog('sketches')
+            const dialog = openDialog('sketches', 'Sketches (local)')
 
+            // The note is headed by the pack's own name, as the select has it.
+            expect(dialog.title).toBe('Sketches (local)')
             expect(dialog.paragraphs.length).toBe(1)
             expect(dialog.paragraphs[0].startsWith('These pictures are part of this local build only.')).toBe(true)
             expect(dialog.links).toEqual([
@@ -227,7 +241,8 @@ describe('picture packs', () => {
         })
 
         it('leaves the dialog of the other pack as it is', () => {
-            expect(openDialog('robbie').paragraphs).toEqual(['This fan art is drawn by Robbie with the help from nightpool 👏'])
+            expect(openDialog('robbie', 'Robbie\'s birds').paragraphs)
+                .toEqual(['This fan art is drawn by Robbie with the help from nightpool 👏'])
         })
     })
 })
