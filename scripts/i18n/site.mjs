@@ -38,6 +38,11 @@ export const places = (root = ROOT) => ({
   data: path.join(root, 'src', 'assets', 'data'),
   languageFiles: path.join(root, 'src', 'assets', 'data', 'i18n'),
   rulingsFiles: path.join(root, 'src', 'assets', 'data', 'rulings'),
+  // The part "The bird" of a card's page: the birds' files and their record, which
+  // scripts/bird-side/take-in.py writes, and the folder of their texts in a language (pages.mjs).
+  birdSides: path.join(root, 'src', 'assets', 'data', 'bird-side'),
+  record: path.join(root, 'scripts', 'bird-side', 'record'),
+  pagesFiles: path.join(root, 'src', 'assets', 'data', 'bird-texts'),
 })
 
 // [the field of a language file, the kind of its line, the field of the English card]
