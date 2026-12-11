@@ -233,7 +233,9 @@ const layoutFaults = (page: Page) => page.evaluate(() => {
   const wrong: string[] = []
   const part = document.querySelector<HTMLElement>('app-bird-side')
   const scroller = document.querySelector('.card-page')
-  const sheet = document.querySelector('.sheet')
+  // The page's own sheet, by its element: the button to a language's workbook has the class too, and in a
+  // language with a machine's text one stands in the footer, before the card's page in the document.
+  const sheet = document.querySelector('.card-page article.sheet')
   const pad = parseFloat(getComputedStyle(sheet).paddingLeft)
   const inside = { left: sheet.getBoundingClientRect().left + pad - 0.5, right: sheet.getBoundingClientRect().right - pad + 0.5 }
   const words = (el: Element) => (el.getAttribute('aria-label') ?? el.textContent).trim().slice(0, 40)
