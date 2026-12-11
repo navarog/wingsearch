@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Locator, Page } from '@playwright/test'
-import { test, expect, tiles, birdTile, searchBox } from './fixtures'
+import { test, expect, tiles, birdTile, drawsCard, searchBox } from './fixtures'
 import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import { languageFile, withLanguages } from './made-up-languages'
@@ -113,6 +113,8 @@ async function open(page: Page, id: number, german_ = true, files = german(germa
   await page.goto(`./card/${id}?lang=de`)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   await expect(dialog(page)).toBeVisible()
+  // A bird's or a hummingbird's card opens as a page, which is in the document before it is drawn and marked as held back.
+  if (await dialog(page).locator('.card-page').count()) await drawsCard(page, id)
   await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
 }
@@ -252,6 +254,8 @@ test('no tile of the list has a mark, also of a card whose page has one', async 
 test('the build as it is: a German card has no mark and the footer no sentence about translations', async ({ page }) => {
   await page.goto(`./card/${MACAW}?lang=de`)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+  // No mark is true of a page that is not drawn yet: the page first draws the card, and is then shown.
+  await drawsCard(page, MACAW)
   await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
   await expect(page.locator('app-translation-note')).toHaveCount(0)
   await expect(page.locator('footer .translated')).toHaveCount(0)
@@ -875,6 +879,7 @@ for (const consent of [undefined, 'denied', 'granted'] as const) {
     await noTabs(told.page)
     await told.page.goto(`./card/${BIRD.id}?lang=de`)
     await expect(told.page.locator('html')).toHaveAttribute('lang', 'de')
+    await drawsCard(told.page, BIRD.id)
     await expect(dialog(told.page).locator('.card-page.arriving')).toHaveCount(0)
     await told.page.waitForLoadState('networkidle')
     const before = { attempts: told.attempts.length, events: events(told) }
