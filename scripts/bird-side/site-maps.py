@@ -11,8 +11,8 @@ pictures that the site's browser test took of the map where it stands in a card'
 count is taken on what a visitor is shown, in the workflow, with the browser the tests have.
 
     <pictures>   a folder with, for each picture, <bird>.<name>.png and <bird>.<name>.json:
-                 the picture is what lies inside the map's border, from the whole device pixel nearest to
-                 where the box begins, as build/tools/page_maps.mjs cuts it; the JSON says
+                 the picture is what lies inside the map's border, from the map's first pixel as the
+                 browser paints it (mapPicture() in e2e/bird-side.spec.ts says where that is); the JSON says
                  {"width": how wide that is in CSS pixels, "scale": device pixels per CSS pixel,
                   "radius": how far the box's corners are rounded, in CSS pixels}
     <pages>      the pages as they were handed over (check.py --pages <folder>): the measure reads from a

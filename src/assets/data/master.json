@@ -29315,7 +29315,7 @@
     "Wildlife Gardener":null,
     "id":298,
     "Native name":null,
-    "Note":null,
+    "Note":"You first draw 1 bonus card, then decide how many additional cards you want to draw and discard the corresponding amount of food. This is a one-time decision.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -29489,7 +29489,7 @@
     "Wildlife Gardener":null,
     "id":299,
     "Native name":null,
-    "Note":"You first draw 1 bonus card, then decide how many additional cards you want to draw and discard the corresponding amount of food. This is a one-time decision.",
+    "Note":null,
     "CardType":"Bird",
     "rulings":[
 
