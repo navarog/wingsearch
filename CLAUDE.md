@@ -6795,7 +6795,7 @@ the lists a newcomer's clicks give;
 
 ### Every control of the panel takes the keyboard
 
-The search bar and the open panel hold 48 controls before anything is filtered:
+The search bar and the open panel hold 49 controls before anything is filtered:
 the panel's header,
 the two text fields,
 the six counts of the list,
@@ -6803,8 +6803,9 @@ the 27 buttons of the rows,
 the eight handles of the sliders,
 the rulings switch,
 the language picker's button,
-the list of expansions and Reset.
-The Fan Art Pack's switch is one more, between the promo packs and Reset, while the site has that filter (see "The Fan Art Pack").
+the list of expansions,
+the "Bird display" list and Reset.
+The Fan Art Pack's switch is one more, between the promo packs and the "Bird display" list, while the site has that filter (see "The Fan Art Pack").
 Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
 Seven were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`) and the rulings switch.
 Tab passed them by, and a screen reader was told a number and nothing else.
@@ -6881,8 +6882,7 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   The rules are in a file of their own because `search.component.scss` is at the size at which the build warns.
 - **In an open list the option the keyboard is on has the ring too, and only while the keyboard works the list.**
   Material shows that option by a shade of its ground, 1.27 to 1 beside the options around it, whether a key or a pointer opened the list.
-  The rule for a list of the form (Expansions, and "Bird display" while the form shows it) asks whether the list's field shows the keyboard (`mat-select:focus-visible`),
-  which it does not after a press with a pointer.
+  The rule for a list of the form (Expansions and "Bird display") asks whether the list's field shows the keyboard (`mat-select:focus-visible`), which it does not after a press with a pointer.
   The bonus cards field is a text field, and a text field shows the keyboard however it was reached.
   So the form says on that field whether the keyboard works it (the class `by-keys`, `bonusByKeys` in `search.component.ts`):
   when a key brought the focus to it and from the first key pressed in it,

@@ -1092,6 +1092,7 @@ to showing where the keyboard is and to saying its state where it has one.
 The list reads the flag of the Fan Art Pack filter and has that switch while the build draws it, and no test names how many controls there are.
 The language picker's button is one of the stops, among the filters, after the beaks and before the list of expansions.
 Nothing else of the picker is held here; [language-picker.spec.ts](language-picker.spec.ts) and [language-in-filters.spec.ts](language-in-filters.spec.ts) are its own.
+The "Bird display" list is the stop between the promo packs and Reset, for every visitor.
 The six counts are the stops after the search field: in the search row from the width of window at which the row holds them (`STATS_IN_THE_ROW`), and inside the open filters in a narrower window.
 The list says which for the window the page has, and the walk holds each count to standing there.
 **The counts at the row's narrow end** are walked at six widths on either side of that width,
@@ -1118,6 +1119,8 @@ the arrow keys on every handle of the sliders;
 the list of expansions,
 opened,
 with a set switched off and on in it;
+the "Bird display" list,
+opened and put away by Escape with the display left as it was;
 a search typed and cleared,
 with the keyboard in the search box after its cross;
 a bonus card chosen and taken away by the cross of its chip,
@@ -1150,6 +1153,8 @@ A press with the pointer on a count or on the rulings switch must leave no ring.
 which `ringedOptions()` reads from the option's own style:
 the list of expansions opened by Space,
 one arrow further and back,
+the "Bird display" list opened by Enter,
+on the display that is chosen and one arrow further,
 and the suggestions of the bonus cards field when the keyboard comes to it and after typing.
 A list that a pointer opened must show no ring on any option, the suggestions too, until a key is pressed in their field.
 **No picture in this file is of the whole page**:

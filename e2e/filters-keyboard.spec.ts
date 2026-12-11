@@ -20,6 +20,9 @@ import { faults, row } from './search-row'
 // showing the keyboard, and nothing else of it (e2e/language-picker.spec.ts and
 // e2e/language-in-filters.spec.ts are the picker's own).
 //
+// The "Bird display" list stands at the panel's foot, after the promo packs and before Reset, for
+// every visitor, and is a stop of the walk like the list of expansions.
+//
 // The six counts stand in the search row in a window wide enough for the row to hold them
 // (src/app/search/stats-in-the-row.ts) and inside the open filters in a narrower one. They are the
 // stops after the search field either way, and the walk holds each to standing where the window's
@@ -61,6 +64,8 @@ const slider = (page: Page, name: string) => page.getByRole('slider', { name, ex
 const select = (page: Page, name: string) => page.getByRole('combobox', { name, exact: true })
 const searchField = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
 const bonusField = (page: Page) => select(page, 'Search birds by applicable bonus cards')
+/** The "Bird display" list: its name is its label and, after it, the display that is chosen. */
+const display = (page: Page) => page.getByRole('combobox', { name: /^Bird display( |$)/ })
 const reset = (page: Page) => button(page, 'Reset all filters')
 const question = (page: Page) => page.getByRole('region', { name: QUESTION })
 /** What a press on a button of three states told a screen reader. */
@@ -103,6 +108,7 @@ function controls(page: Page): Control[] {
     { name: 'the expansions', at: select(page, 'Expansions'), state: OPEN, field: true },
     ...PACKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
     ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
+    { name: 'the bird display', at: display(page), state: OPEN, field: true, within: FILTERS },
     { name: 'Reset', at: reset(page), state: null },
   ]
 }
@@ -468,6 +474,25 @@ for (const { name, answered } of VISITS) {
       await expect(expansions).toBeFocused()
       // Escape put the list away and nothing else: the panel is still open.
       await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
+
+      // The "Bird display" list is a list of the form too. It opens on the display that is chosen,
+      // the ring goes with the arrows, and Escape puts it away with nothing chosen.
+      const displays = display(page)
+      await tabTo(page, displays)
+      const chosen = (await displays.innerText()).trim()
+      await page.keyboard.press('Enter')
+      await expect(displays).toHaveAttribute('aria-expanded', 'true')
+      const offered = await page.getByRole('option').allInnerTexts()
+      expect(offered.length, 'the displays the list offers').toBeGreaterThan(1)
+      await expect.poll(() => ringedOptions(page), 'the display the list opens on').toEqual([chosen])
+      const up = offered.indexOf(chosen) > 0
+      await page.keyboard.press(up ? 'ArrowUp' : 'ArrowDown')
+      await expect.poll(() => ringedOptions(page), 'one arrow further').toEqual([offered[offered.indexOf(chosen) + (up ? -1 : 1)]])
+      await page.keyboard.press('Escape')
+      await expect(displays).toHaveAttribute('aria-expanded', 'false')
+      await expect(displays).toBeFocused()
+      await expect(displays, 'the display after Escape').toHaveText(chosen)
+      await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
     })
 
     test('the keyboard types a search and a bonus card, takes each away again, and opens and closes the panel',
@@ -696,6 +721,14 @@ for (const { name, answered } of VISITS) {
       // Put away by the pointer as well: a press beside the list, which the layer behind an open list takes.
       await page.mouse.click(2, 2)
       await expect(expansions).toHaveAttribute('aria-expanded', 'false')
+
+      const displays = display(page)
+      await displays.click()
+      await expect(displays).toHaveAttribute('aria-expanded', 'true')
+      await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
+      expect(await ringedOptions(page), 'the bird displays, opened by a press').toEqual([])
+      await page.mouse.click(2, 2)
+      await expect(displays).toHaveAttribute('aria-expanded', 'false')
 
       // A press on the field, where a visitor presses it: on a narrow screen that is on its label, which lies over its middle.
       await page.locator('mat-form-field.long-field').click()
