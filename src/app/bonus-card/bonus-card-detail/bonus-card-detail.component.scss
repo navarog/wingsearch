@@ -94,7 +94,7 @@
 }
 
 .note {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     font-style: italic;
     padding: 0 5% 0%;
@@ -104,7 +104,7 @@
 
     h2 {
         margin: 0px 0 6px;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         text-align: center;
     }
 }
@@ -121,14 +121,14 @@
 }
 
 .rulings {
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-weight: 300;
     padding: 0 5% 3%;
     font-size: 18px;
 
     h2 {
         margin: 12px 0 0px;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         text-align: center;
     }
 
@@ -246,7 +246,7 @@ button.close {
 .carousel-title {
     font-size: 2vw;
     line-height: calc(2vw + 2px);
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     color: #666666;
     text-align: center;
     margin-bottom: 0.4vw;
@@ -304,7 +304,7 @@ button.close {
     border-radius: 1vw;
 
     .bonus-card-title {
-        font-family: Pangolin, sans-serif;
+        font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
         text-transform: uppercase;
         font-size: 2.3vw;
         line-height: calc(2.3vw + 2px);
@@ -314,7 +314,7 @@ button.close {
     .bonus-card-vp-average {
         font-size: 1.8vw;
         line-height: calc(1.8vw + 2px);
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     }
 }
 
@@ -345,7 +345,7 @@ button.close {
     .carousel-title {
         font-size: 2em;
         line-height: calc(1em + 2px);
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         color: #666666;
         text-align: center;
         margin-bottom: 0.2em;

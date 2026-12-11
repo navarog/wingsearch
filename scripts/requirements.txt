@@ -34,5 +34,7 @@ numpy>=1.26
 # jost-ukrainian.py needs the same two, for the same reason: it is checked to write the
 # two jost-ukrainian files byte for byte, and test/fonts.test.mjs compares them with their
 # recorded SHA-256.
+# script-subset.py and language-names.py need the same two, for the same reason, and stop
+# with any other version.
 fonttools==4.69.1
 brotli==1.2.1
