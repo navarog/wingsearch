@@ -8293,6 +8293,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   from the link's own words (`siteOf()` in `src/app/count-part.ts`):
   each is looked up in the list of three sites and is sent only if it is one of them.
   **A link that is added later without such a word, or with a word the code does not have, is counted by the fixed name alone**, and `count.directive.spec.ts` holds it.
+  So is a link of a card's page where the card's own number is not sent: over Birdle `link-source` and `link-species` say no second name (below).
   **Not counted**,
   each because of what it is:
   the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
@@ -8768,6 +8769,11 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `filter-food` is how many used the row of foods and `filter-food-fish` how many pressed fish,
   and a visitor who pressed two foods is in both members and once in the total:
   the members of a family add up to its total or to more.
+  **Three families can add up to less than their total**:
+  `link-source`,
+  `link-species` and `bird-page-form`,
+  because a press on a card over Birdle says the fixed name alone (above),
+  as can any family for a visitor in a hurry (below).
   `view-card-bird-182` is how many had that card's page drawn, not how often it was opened.
   A name is sent once for a page load, so a visitor's second page load in those eight hours sends it again and the counter counts it no second time.
   That is how the counter is described; nothing in the repository has tried it against a counter.

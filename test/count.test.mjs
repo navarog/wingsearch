@@ -801,7 +801,7 @@ test('what a page met is told by a few calls, each with a name written out and a
   const service = read('src/app/count.service.ts')
   assert.match(service, /\n {2}namesCards\(\): boolean \{\n {4}return !this\.fromPuzzle\n {2}\}\n/)
   assert.match(service, /if \(state === 'error-file' && OF_A_CARD\.files\.has\(member\) && !\(asked === true && this\.namesCards\(\)\)\)\n {6}return\n/)
-  assert.match(service, /if \(!ofTheCard && OF_A_CARD\.controls\.has\(control\)\)\n {6}return\n/)
+  assert.match(service, /\n {4}const ofTheCard = this\.namesCards\(\)\n {4}if \(!ofTheCard && OF_A_CARD\.controls\.has\(control\)\)\n {6}return\n/)
   assert.match(service, /isFamily\(control\) && \(ofTheCard \|\| !OF_A_CARD\.members\.has\(control\)\) \? memberName\(control, member\) : undefined/)
   assert.deepEqual(calls('holds'), [
     'src/app/bird-card/bird-card-detail/bird-card-detail.component.ts: id, \'view-bird-maps\', mapsOf(side, seen)',
