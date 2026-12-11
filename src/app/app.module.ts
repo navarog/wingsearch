@@ -58,6 +58,7 @@ import { RulingNoteComponent } from './ruling-note/ruling-note.component'
 import { LanguagePickerComponent } from './language-picker/language-picker.component'
 import { FirstVisitComponent } from './first-visit/first-visit.component'
 import { CorrectionComponent } from './correction/correction.component'
+import { LanguageSheetComponent } from './language-sheet/language-sheet.component'
 import { RulingOriginalComponent } from './ruling-original/ruling-original.component'
 import { TranslationNoteComponent } from './translation-note/translation-note.component'
 import { TranslationFooterComponent } from './translation-note/translation-footer.component'
@@ -108,6 +109,7 @@ import { SitePlatformLocation } from './browser-history'
     LanguagePickerComponent,
     FirstVisitComponent,
     CorrectionComponent,
+    LanguageSheetComponent,
     RulingOriginalComponent,
     TranslationNoteComponent,
     TranslationFooterComponent,

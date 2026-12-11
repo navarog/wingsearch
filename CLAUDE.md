@@ -25,6 +25,7 @@ npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
+node scripts/i18n/sheets.mjs <built site>   # a workbook of every text of each language, for readers, into <built site>/translations: the last step of build-pages and build-preview; `--check` writes nothing (see "The translation memory, and the files built from it")
 node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
 node scripts/images/share-picture.mjs   # draws the picture a shared link shows, src/assets/ogimage.jpg, in the tests' browser; `--check` writes nothing (see "The picture a shared link shows")
 npm run preview        # build + serve an exact production replica (see below)
@@ -427,6 +428,18 @@ and another card in its place.
 `src/app/translation-note/translation-footer.component.spec.ts` holds the footer's sentence to a language that has a machine's text and to no other, and its mark to having a name.
 `src/app/store/english-card.spec.ts` holds a card's texts that are not printed to their English text, in place, with the printed ones left alone.
 `src/app/correction/correction.component.spec.ts` holds the button to the form for a better translation: a button and no link, the address it opens, and its words.
+`src/app/language-sheet/language-sheet.component.spec.ts` holds the button to the workbook of a language's texts (see "The translation memory, and the files built from it"):
+a button and no link,
+nothing asked for until it is pressed,
+the one file of the page's language and the name it is saved under,
+one request while a file is on its way,
+nothing on an English page,
+the line that says a file could not be had,
+after an error and after a page in the file's place,
+its words in a language that has them,
+the keyboard,
+and that a file is saved through a link that is in no document.
+The specs of the note on a card's texts, of the footer's sentence and of the language picker hold where that button stands in each, and the note's that the note takes none of its presses.
 `src/app/ruling-original/ruling-original.component.spec.ts` holds "English original" (see that section):
 closed at first,
 the English text it opens and its mark,
@@ -774,6 +787,50 @@ the rulings files to the rulings memories,
 the four templates that draw a ruling to asking for its text in the visitor's language,
 and the English rulings to a hash,
 whose message says what a changed ruling does to its translations.
+`test/i18n-sheets.test.mjs` holds the workbooks of a language's texts that the build makes for readers (see "The translation memory, and the files built from it"):
+a workbook for every language of the list but English;
+every text of a committed language file to being a row,
+once,
+with no row more,
+by a count of the test's own;
+a row's English text to the English card;
+what a row says of who wrote its text to the file's mark and to the line of the memory that the builder takes,
+which the test finds by a reading of its own;
+the first sheet to saying what the marks mean,
+that a machine's text may be wrong and how a correction is sent,
+and to "1 text" where a writer has one;
+a text of the interface that is,
+word for word,
+the translation that a record of `scripts/` brings for it to a note that says so,
+every other row to having no such note,
+the first sheet to counting such texts,
+each such note to the words of the repository it rests on,
+and the maker's list of those records to every file of `scripts/` that holds translations;
+and the address in a row to the address the site's own button opens for that text,
+with the maker's copy of that function held to the app's.
+With a language that is made up and stands in no file of the repository it holds a text of each kind of writer to a row that says so,
+a flag,
+a goal,
+a word of the interface,
+a ruling and a heading among them,
+a text that is not built to being no row,
+what a line's `read`,
+`check` and `mcheck` and the record of aligned lines put into a row,
+and a label that a made-up record brought to its note,
+with a label that was worded anew,
+a machine's and a printed one to none.
+It holds the maker to stopping where a built file's mark and its line say two things,
+to the same bytes twice and in another process,
+to naming a changed workbook and a file that is no language's with `--check`,
+to the list as it is (a language more is a workbook more, and a language without a memory stops it),
+to a text cell for a text that begins as a formula begins,
+and to naming a text that no workbook can hold.
+It holds the importer to refusing such a workbook,
+`package.json` to making the workbooks as the build's last step,
+the app to the folder's name,
+`src` to holding no workbook,
+and `ngsw-config.json` to reaching none by any group,
+which it tries on a copy with a workbook put into a group the worker fetches by itself.
 `test/flags.test.mjs` holds the flag pictures that came in with their source on record to that record,
 `scripts/flags/flags.json` (see "Flag pictures"):
 every flag of the record has its two files,
@@ -891,6 +948,16 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+`test/note-sheet.test.mjs` holds the notes sheet (`scripts/transform/wingspan-note-list.xlsx`, sheet `Birds`) and the card data to each other,
+because the notebook takes a bird's native name and appendix entry from that sheet by position (see "Data pipeline"):
+every row that has a name,
+a native name or a note carries the name of the bird with its id,
+every bird's `Note` and `Native name` in `master.json` are what its row holds,
+and it plants faults in copies of the sheet (two rows swapped,
+five rows turned by one,
+a note moved under names that stay,
+a name written with a letter that only looks the same,
+a row no bird has) and fails on one that is not found.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
@@ -1426,6 +1493,19 @@ the service worker fetches the manifest and the tab's icon with every version an
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
+`tools/card-pages/translations.test.mjs`,
+part of `npm run test:pages` as well,
+holds the build to the workbooks of the languages' texts (see "The translation memory, and the files built from it"):
+the folder `translations` has one for every language of the list but English and nothing else;
+each is,
+byte for byte,
+what the maker makes of the repository's memories;
+its rows are the texts of the language file this build serves;
+the service worker's list names none,
+no group of it reaches one,
+and the worker would not answer a request for one with the page;
+no page and no stylesheet of the build names one,
+and no script holds the address of one.
 `tools/card-pages/share-picture.test.mjs`,
 part of `npm run test:pages` too,
 holds the build to the picture a shared link shows (see "The picture a shared link shows"):
@@ -1963,6 +2043,8 @@ when a picture and the lands of the map are asked for,
 and a map whose lands come late;
 that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels,
 in a test for every five birds;
+that the picture of a map which that measure is handed begins on the map's first row as the browser paints it,
+read from the rows of the box's border above the picture;
 that the measure of a map's pixels sees a land a shade off its colour,
 and the look at a map's lines an area that is given a stroke;
 another language of the site;
@@ -2354,6 +2436,33 @@ one tab that the browser opens itself,
 in a browser profile of the test's own where the form's address is answered by the test;
 and that Analytics is told nothing.
 `e2e/correction-form.ts` is what those tests share of the form: its address, and a `window.open` of the test's own that writes down what it was asked to open, so that no test goes to GitHub.
+`e2e/language-sheet.spec.ts` holds the button to the workbook of a language's texts on the build (see "The translation memory, and the files built from it"),
+with a list of languages of its own and a language that it reads from the build:
+the button at the start of the note's line,
+under the footer's sentence and at the foot of the picker's panel,
+each named,
+each a button and no link,
+each fetching one file at a press,
+which is the build's workbook byte for byte under a name that says where it is from;
+a press on the note's line closing a box that is open;
+the button inside the note's line in a bonus card's dialog,
+with nothing else of the dialog in that line,
+at the project's size and in a window 850px wide,
+where its words take two lines and the dialog's column is full;
+the keyboard in the note and in the picker;
+no button and no request on an English page;
+the line that says a file could not be fetched,
+for a language the build has no workbook for and without a connection;
+a first visit with the cookie question unanswered at three sizes,
+which asks for no workbook,
+with every button taking a press at its middle and just inside each end and no cookie written;
+with the service worker registered,
+that the worker fetches no workbook when it installs,
+passes a press on to the server,
+answers 504 without a connection and keeps nothing of a file;
+and that Analytics is told nothing of a press in each of the three states of the question,
+by a stand-in for Google's tag that also listens for clicks on links,
+which reports the link to the same file that the test then puts into the page.
 `e2e/daily-languages.spec.ts` plays the daily puzzle in German:
 every sentence of the board,
 of "How to play",
@@ -4762,6 +4871,95 @@ No language has one yet, so the folder is not there, and every ruling is shown i
 - **What is not there yet**: the rules question page searches the English texts whatever language a result is shown in, and the page written at build time for a card is English.
   A rulings file is a file of the service worker's lazy group, like a language file: one line of `ngsw.json`, fetched for nobody ahead of time, and kept once a visit has asked for it.
 
+**A language's texts are also a workbook for readers, which the build makes.**
+`node scripts/i18n/sheets.mjs <built site>` writes `<built site>/translations/<code>.xlsx` for every language of `i18n/languages.json` but English:
+every text the site shows in the language,
+a row a text,
+beside its English text and with who wrote it.
+A reader who knows the language can go through all of its texts at once, and send a better wording through the form.
+It is the last step of `build-pages` and of `build-preview`, plain Node with no package, and it makes no request.
+
+- **The workbooks are made by the build and are in no commit.**
+  A text that changes changes its line of the memory and its language file, and no binary file.
+  The maker reads the memories, the translators' workbooks (for the order of the rows), the English card data and the list of languages.
+  So `npm start` has no workbook: the dev server answers a workbook's address with the page, the button does not take that for a workbook, and the line under it says that the file could not be fetched.
+  `npm run preview` has them.
+- **A workbook's rows are the texts of the built language file, each once and no other.**
+  The first sheet, "About this file", says in English what the file is, how many of its texts each kind of writer has, that a machine's text may be wrong, and how a correction is sent.
+  Then come the sheets of the translators' workbook by their names (Birds, Bonuses, Goals, Other), and Rulings where the language's rulings memory builds any.
+  A bird's mark for one of the four bonus cards that go by a bird's name is a row of Birds, a goal's texts are rows though the site reads no goal, and the parameters are settings and no rows.
+  The columns are `Id`, `Card`, `Text`, `English`, `Translation`, `Written by`, `Credit`, `Source`, `Read by a person`, `Note`, `Kind` and `Correction`.
+- **`Written by` is the line of the memory that the builder took.**
+  The maker has the builder say which line it took for each text (`lineTaken` in `build.mjs`, which nothing else sets), and stops where a built file's mark and that line say two things.
+  A row says one of four things,
+  in fixed words (`WRITTEN` in `sheets.mjs`):
+  "typed in by a player from the printed edition" for a printed text from a translators' workbook,
+  "from the printed edition or the publisher's rules" for a printed text from elsewhere,
+  "written by people",
+  which the memory says of the labels of the site's own pages,
+  and "machine-made".
+  Today every row says the first or the third: no memory has a line by a machine, or a printed line that is not from a workbook.
+  `Credit` and `Source` are the line's `by` (with its `licence`) and its `source`, and `Read by a person` is its `read`.
+  `Note` says of a line that it is still to be confirmed (`check`),
+  that a machine read it a second time (`mcheck`),
+  and that a script set its numbers to the English card's (`i18n/aligned-with-english.json`).
+- **A text that came with the site's code says so in its `Note`.**
+  Two records hold translations that a script writes into the empty cells of the translators' workbooks when a text of the interface is new:
+  `scripts/count/strings.json` and `scripts/plates/strings.json` (`BROUGHT` in `sheets.mjs`).
+  The importer reads such a cell as it reads every cell of the `Other` sheet that no card prints,
+  as a text of the workbook's translators,
+  so the memory and the built file know no more of it,
+  and its row says "written by people" with the credit "the translators of the workbook".
+  That alone would say more than is known: the first record says of its translations that they were made by machine, and no native speaker has read those of either.
+  So a row of `Other` whose text is, word for word, the translation a record holds for it says so in its `Note`, with what the repository says of that record's translations.
+  The first sheet says how many of the texts "written by people" are such and how many of those a machine made by their record,
+  that they are not among the machine-made texts it counts,
+  and that such a text may be wrong.
+  A text that a translator has worded anew in the workbook is no longer the record's, and its row has no such note.
+  **The memory, the language file and the site say nothing of it**: such a text has no mark in the built file, so no card's note and no sentence of the footer speaks of it.
+  Whether those lines become a machine's in the memory, which would show on the site, is for the site's owner to rule.
+  **A new record of that kind is added to `BROUGHT`** with what its own words say of its translations:
+  the data test finds every file of `scripts/` with a `translations` block and fails on one that is not listed.
+- **`Correction` is a link to the form for a better translation, filled in for the row** with what the note on a card's texts hands the form for that text.
+  `sheets.mjs` has a copy of the app's function (`correctionAddress`), and the data test holds the copy to the app's.
+  With the links the workbooks are about three fifths larger than without.
+  A workbook holds no address of another host than the form's and the site's own.
+- **A cell that holds a text is a text cell.**
+  No cell is a formula, whatever its text begins with (`=`, `+`, `-`, `@`), so a spreadsheet program is handed nothing of a translation to work out.
+  The same input gives the same bytes: nothing in a file says when it was made.
+- **Nothing reads such a workbook back.**
+  A correction goes through the form, and a printed text is typed into the translators' workbook.
+  `import.mjs` refuses a workbook whose first sheet is "About this file", and says why, so that one that is put into `i18n/` in a translators' workbook's place is never read as one.
+- **The site fetches a workbook when its button is pressed, and never before** (`app-language-sheet`, [src/app/language-sheet/](src/app/language-sheet/)).
+  "All texts in this language as a spreadsheet" stands in three places,
+  for the language the page is shown in:
+  at the start of the line of the note on a card's texts (see "The note on a card's texts that are not printed"),
+  on a line of its own under the footer's sentence about such texts,
+  and at the foot of the language picker's panel.
+  An English page has no such button: English has no workbook.
+  **It is a button, and never a link.**
+  The tag of a property that counts file downloads reports a click on a link to an `.xlsx` file with the file's address, which names the language.
+  That was measured offline,
+  with a copy of a tag of another property that has that measurement on,
+  run against a local build:
+  it sent `file_download` with the address for a link that was put into the page,
+  and nothing for a press on the button.
+  So no element of the page holds the address:
+  a press fetches `translations/<code>.xlsx`,
+  and the bytes are handed to the browser to save as `wingsearch-<code>.xlsx` through a link that is in no document (`SAVE_FILE`),
+  whose click no listener of the page hears.
+  **A spec replaces `SAVE_FILE` with a spy**, or the test browser saves a file.
+  What is no workbook is not saved: the answer has to begin as a zip begins (`isWorkbook`), because a server can answer an address it has no file for with a page.
+  A file that cannot be had is said in a `role="status"` line under the button, "The spreadsheet could not be fetched.", and the next press asks again.
+  The two texts are rows of the `Other` sheet (`sheet` in `src/app/language-words.ts`) that no language has translated, so they are English and say so.
+  The button sends no event, and Analytics hears nothing of a press.
+- **No list of the service worker names a workbook.**
+  The maker runs after the build has written `ngsw.json`, so the worker fetches none by itself, and no group of `ngsw-config.json` reaches one.
+  The worker passes a press on to the server and keeps nothing of the answer; without a connection it answers 504, and the line says that the file could not be fetched.
+  `test/i18n-sheets.test.mjs` holds the configuration, `tools/card-pages/translations.test.mjs` the build's list, and `e2e/language-sheet.spec.ts` the worker itself.
+- **Nothing names a language or a number of languages.**
+  The maker goes by the list, so a language that joins the list with a memory has a workbook with the next build, and a language of the list without a memory stops the maker.
+
 ### The language picker
 
 The language is chosen among the filters: a button in the open filter panel, where the language select stood, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
@@ -4820,6 +5018,10 @@ A visitor who does not read English finds the button in the open filters, as the
   **Every row begins with the language's flag**, in both lists (the point about the flags, below, says which file).
   A language that is only partly there (`state: "listed"`, next section) is tagged "partly translated".
   At the panel's foot is the way to the dialog about helping with a language, which the `help_outline` mark beside the select used to open: the same dialog and the same analytics event.
+  Before it,
+  on a page that is not English,
+  stands the button to the workbook of the language in use,
+  "All texts in this language as a spreadsheet" (see "The translation memory, and the files built from it").
   The rows are drawn only while the panel is open, so a closed picker adds no `lang` to a page.
   The panel's search field is in the page while the panel is closed too, among the filters.
   So the page holds two search fields,
@@ -5118,6 +5320,19 @@ No language file of the site has such a text today, so no card of today's eleven
   described by the box's sentences whether the box is drawn or not,
   and each row's button to the form is described by its row.
   The mark is 28px for a mouse and takes a finger's press on 44px.
+- **The mark's line begins with the button to the language's workbook** (see "The translation memory, and the files built from it").
+  The mark ends the line as it always did.
+  The button is written after the note's box and drawn at the line's start, so Tab goes from the mark through the open box to the button.
+  It is no part of the note: a press on it opens no box, and the keyboard on it shows none (`apart` of `NoteBox`, a control inside the note's element that is not the note's).
+  A press on it is a press elsewhere on the page: it closes a box that is open, and the file is saved all the same.
+  The keyboard that goes on to it from the box has left the note, and a box that the keyboard showed closes.
+  It is not in the box: the box is about the card's texts, and `e2e/translation-note.spec.ts` holds it to a button for each row and one more.
+  On a bird's page the button is one line from 320px of window.
+  In a bonus card's dialog it takes two lines wherever the dialog's card is narrow, and the note's line is 39px tall there where it was 28px.
+  That is a window up to 390px wide and one of 600 to 900px; at 414 to 599px and from 999px it is one line (measured at fourteen widths from 320 to 1280px).
+  From 850px the line is an item of a column that is full there, and such an item is squeezed down to a least height that it names for itself.
+  So the line does not shrink (`flex-shrink: 0`): squeezed to its mark's 28px, it let the button's two lines reach 5px out of it above and below at 850 and 900px.
+  The page's parts each name the site's face themselves, so the note's stylesheet has one variable for the face of its box and of this line.
 - **The footer has a sentence,
   in a language that has a machine's text and in no other** (`app-translation-footer`, `hasMachineText` in `machine-texts.ts`):
   "Card names and texts come from the printed edition where one exists.
@@ -5126,6 +5341,7 @@ No language file of the site has such a text today, so no card of today's eleven
   It is one row with the place `{mark}`, which is drawn as the icon of the note's mark and named as the mark is.
   Material hides an icon from a screen reader unless it is told otherwise, so this one says `aria-hidden="false"`: without it the sentence was read with a hole in it.
   Beside the sentence is the button to the form with the language alone filled in.
+  Under the sentence, on a line of its own, is the button to the language's workbook: the sentence keeps its one button.
   In English and in today's eleven languages the footer is as it was.
 - **Analytics hears nothing of the note**, of "Show the English text" or of a button to the form.
 
@@ -11079,6 +11295,9 @@ and write nothing in the tree:
 `i18n-files.test.mjs` runs `i18n/import.mjs` and `i18n/build.mjs`,
 which need Node and nothing else,
 with `--check` and on copies in a temp folder,
+`i18n-sheets.test.mjs` runs `i18n/sheets.mjs`,
+which needs Node and nothing else,
+in memory and into a temp folder,
 `pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
 which needs Node and nothing else,
 in memory,
@@ -11130,6 +11349,12 @@ only the request's writer (`sightings_request.py`),
 the tool on a download (`sightings.py`),
 the proposal from GBIF's list of names (`sightings_names.py`) and the way in (`sightings_take_in.py`) are run by hand.
 
+`scripts/i18n/sheets.mjs` is of a third kind: it is a step of the build.
+`build-pages` and `build-preview` end with it.
+It writes the workbooks of the languages' texts into the built site and nothing into the tree,
+needs Node and nothing else,
+and makes no request (see "The translation memory, and the files built from it").
+
 Source spreadsheets in [scripts/transform/](scripts/transform/),
 transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):
 
@@ -11159,6 +11384,19 @@ when `additionalRulings` became row references).
 If you change it, re-verify that way before committing regenerated data: `git show HEAD:src/assets/data/<f>.json` into a temp dir, run the notebook, `cmp` each file.
 Beware chained assignment — pandas 3 copy-on-write makes `df['col'].loc[mask] = x` a silent no-op, which previously would have blanked `Nest type` on the 8 brood parasites.
 Use `df.loc[mask, 'col'] = x`.
+
+**The notes sheet is taken by position**:
+the notebook gives the bird with id N the `Native name` and the `Note` of row N of `wingspan-note-list.xlsx`,
+sheet `Birds`,
+and nothing sorts that sheet,
+so its rows have to stand in the order of the sorted birds (by set, then by name),
+each named as the card list names it,
+and a bird that is added to the card list needs its row put in at its place.
+The notebook stops at a row that does not carry its bird's name,
+and `test/note-sheet.test.mjs` holds the committed sheet and `master.json` to each other,
+because such a row gives its note to another bird with nothing looking wrong anywhere:
+five rows stood in an older order until December 2026,
+and Kea's appendix entry was shown on Kelp Gull's page.
 
 Note `scripts/transform/wingspan-bonuscard-list.xlsx` is *not* read by the notebook — bonus card data comes from `wingspan-note-list.xlsx`.
 Only `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `extra-assets.json`, and `parameters.json` are consumed by the app; `goals.json` is generated but currently unused at runtime.

@@ -7109,6 +7109,12 @@
     },
     "What is counted": {
       "Translated": "Ce qui est compt\u00e9"
+    },
+    "All texts in this language as a spreadsheet": {
+      "Translated": null
+    },
+    "The spreadsheet could not be fetched.": {
+      "Translated": null
     }
   },
   "parameters": {
