@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { Page } from '@playwright/test'
+import { BrowserContext, Page } from '@playwright/test'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { GUESS_LIMIT } from '../src/app/daily/daily-clues'
 import { numberOn } from '../src/app/daily/daily-schedule'
@@ -338,15 +338,15 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await expect(tiles(page).first()).toBeVisible()
 })
 
-// The historical plates are a "Bird display" a visitor chooses, and the puzzle draws its birds in
-// the chosen display, on the reveal's card as beside a guess. A card has no place for a plate's
-// credit; the bird's page has, and that page shows the bird's plate with its credit to every
-// visitor. So on a day whose bird has a plate, a visitor who chose nothing is sent nothing of the
-// plates while the game is played and at its reveal: no plate's file, and not the file of the
-// plates' credits. The bird's own page, which the reveal's card opens, then shows the plate whole
-// with its credit under it, beside a card that is still the silhouette. A visitor who chose the
-// plates sees the plate on the reveal's card, as on a card of the list, and the card opens the
-// page where the plate stands with its credit.
+// The puzzle draws its birds in the visitor's "Bird display", on the reveal's card as beside a
+// guess, and a visitor who has chosen nothing is shown the historical plates. A card has no place
+// for a plate's credit; the bird's page has, and that page shows the bird's plate with its credit
+// to every visitor. So on a day whose bird has a plate, a visitor who chose nothing sees the plate
+// on the reveal's card, as on a card of the list, and the card opens the page where the plate
+// stands with its credit; so does a visitor whose stored choice is the plates. A visitor who chose
+// the silhouettes is sent nothing of the plates while the game is played and at its reveal: no
+// plate's file, and not the file of the plates' credits. The bird's own page then shows the plate
+// whole with its credit under it, beside a card that is still the silhouette.
 test.describe('on a day whose bird has a historical plate', () => {
   const PLATES: Record<string, unknown> =
     JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'extra-assets.json'), 'utf8')).plates
@@ -391,8 +391,16 @@ test.describe('on a day whose bird has a historical plate', () => {
   const thumbs = (page: Page) => rows(page).locator('img.thumb')
     .evaluateAll((pictures: HTMLImageElement[]) => pictures.map(picture => picture.getAttribute('src')))
 
-  test('a visitor who chose no display is sent nothing of the plates by the game and its reveal, and the bird\'s page shows the plate with its credit',
-    async ({ page, guard }) => {
+  /** A visitor who has answered the cookie question and whose stored choice of a display is `pack`. */
+  async function chose(context: BrowserContext, baseURL: string, pack: string) {
+    const { hostname } = new URL(baseURL)
+    await context.addCookies(Object.entries({ consent: 'denied', assetPack: pack })
+      .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+  }
+
+  test('a visitor who chose the silhouettes is sent nothing of the plates by the game and its reveal, and the bird\'s page shows the plate with its credit',
+    async ({ page, context, baseURL, guard }) => {
+      await chose(context, baseURL, 'silhouette')
       const ofThePlates = () => guard.requests.filter(url => OF_THE_PLATES.test(url)).map(url => url.replace(/^.*\/assets\//, 'assets/'))
       expect(DAY, 'a day of the first thirty whose bird has a plate').toBeGreaterThan(0)
       expect(await solve(page)).toBe(silhouette(BIRD))
@@ -426,13 +434,13 @@ test.describe('on a day whose bird has a historical plate', () => {
       expect(await thumbs(page)).toEqual([BIRD, birdNamed(WITHOUT), birdNamed(WITH_PLATE)].map(silhouette))
     })
 
-  test('a visitor who chose the historical plates sees the plate on the reveal\'s card, and its credit on the bird\'s page', async ({
-    page, context, baseURL, guard,
-  }) => {
-    const { hostname } = new URL(baseURL)
-    await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
-      .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+  for (const [who, stored] of [['chose nothing', ''], ['has the plates stored as their choice', 'plates']]) test(
+    `a visitor who ${who} sees the plate on the reveal's card, and its credit on the bird's page`, async ({ page, context, baseURL, guard }) => {
+    if (stored) await chose(context, baseURL, stored)
+    expect(DAY, 'a day of the first thirty whose bird has a plate').toBeGreaterThan(0)
     expect(await solve(page)).toBe(plate(BIRD))
+    // The game asked for the plates of its birds and never for the file of the plates' credits.
+    expect(guard.requests.filter(url => /\/assets\/data\/plates\.json/.test(url)), 'requests for the plates\' credits by the game').toEqual([])
     // The plate's file arrived, and the card says which way the printed card faces, as a card of the list does.
     expect(guard.requests.filter(url => url.endsWith('/' + plate(BIRD))).length).toBeGreaterThan(0)
     await expect(reveal(page).locator('.card app-bird-card .beak.printed')).toHaveCount(1)

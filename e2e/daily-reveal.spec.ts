@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { TODAY, ZONE, answerOf, at, atRest, drawn as hasDrawn, guess, guessBox, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, birdTile, tiles } from './fixtures'
@@ -13,6 +15,11 @@ const ANSWER = answerOf()
 const NAME = ANSWER['Common name']
 const ADDRESS = 'https://navarog.github.io/wingsearch/birdle'
 const card = (page: Page) => reveal(page).locator('.card')
+// The picture a visitor who has chosen no "Bird display" is shown of the day's bird: its historical
+// plate where the site has one (the index the site reads says so), and its silhouette otherwise.
+const WITH_PLATE: Record<string, boolean> =
+  JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'extra-assets.json'), 'utf8')).plates
+const PICTURE = `/assets/cards/${WITH_PLATE[ANSWER.id] ? 'birds-plates' : 'birds'}/${ANSWER.id}.webp`
 
 /** Ends the game in one of its three ways, after `wrong` wrong guesses. */
 async function finish(page: Page, how: 'win' | 'loss' | 'give-up') {
@@ -86,7 +93,7 @@ test('the reveal draws the day\'s bird as the card the list draws for it', async
   expect(inTheReveal.text.toUpperCase()).toContain(NAME.toUpperCase())
   expect(inTheReveal.text).toContain(ANSWER['Scientific name'])
   expect(inTheReveal.text).toContain(`${ANSWER.Wingspan}cm`)
-  expect(inTheReveal.painted).toContain(`/assets/cards/birds/${ANSWER.id}.webp`)
+  expect(inTheReveal.painted).toContain(PICTURE)
   expect(inTheReveal.symbols.length).toBeGreaterThan(5)
   expect(inTheReveal.symbols.filter(symbol => !symbol.endsWith(' true')), 'symbols of the card that did not arrive').toEqual([])
   // The words around the card are the reveal's own, as they were.

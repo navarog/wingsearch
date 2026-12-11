@@ -1,4 +1,6 @@
-<h2 matDialogTitle appWords="You just selected a hidden asset pack! 🥚"></h2>
+<!-- The chosen pack's name, as the "Bird display" list says it. The list is in plain sight in the
+     filter panel, so the note no longer speaks of a hidden pack. -->
+<h2 matDialogTitle [appWords]="data.name"></h2>
 
 <div matDialogContent>
   @if (data.assetPack === 'robbie') {
