@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ANATOMIST, HABITATS, KINDS, ROWS, SETS, pickSets } from './controls-walk'
 import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, isUse, member, membersOf } from './count-names'
 import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
@@ -80,7 +81,7 @@ for (const [consent, who] of WHO) {
   const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { consent, views, more })
 
   test.describe(`a visitor who ${who}`, () => {
-    test('a screen says its name the first time it is drawn after a page load: the list, a card\'s page and the rules question page, opened by a press',
+    test(`a screen says its name the first time it is drawn after a page load: the list${RULES_PAGE ? ', a card\'s page and the rules question page' : ' and a card\'s page'}, opened by a press`,
       async ({ browser, baseURL }) => {
         const told = await visitor(browser, baseURL)
         const { page } = told
@@ -104,14 +105,16 @@ for (const [consent, who] of WHO) {
         await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(expected))
         expect(told.cards()).toEqual([own(cards[0]), own(cards[1])])
 
-        // The rules question page, by its link, and a card from one of its results.
-        await page.getByRole('link', { name: /Rules question\?/ }).click()
-        const finder = page.getByRole('dialog', { name: 'Rules questions' })
-        await expect(finder).toBeVisible()
-        expected.push('rules-link', 'view-rulings')
-        await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(expected))
-        await finder.getByRole('button', { name: 'Close', exact: true }).click()
-        await expect(finder).toHaveCount(0)
+        // The rules question page, by its link: only while the site has that page (src/app/store/rules-page.ts).
+        if (RULES_PAGE) {
+          await page.getByRole('link', { name: /Rules question\?/ }).click()
+          const finder = page.getByRole('dialog', { name: 'Rules questions' })
+          await expect(finder).toBeVisible()
+          expected.push('rules-link', 'view-rulings')
+          await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(expected))
+          await finder.getByRole('button', { name: 'Close', exact: true }).click()
+          await expect(finder).toHaveCount(0)
+        }
 
         // Birdle is no screen of the count's: its own line is that count. And the list, which is drawn again, says nothing again.
         await page.getByRole('link', { name: 'Birdle Guess today\'s bird Play', exact: true }).click()
@@ -123,7 +126,7 @@ for (const [consent, who] of WHO) {
         await expect.poll(() => told.plain().filter(count => count.startsWith(VISITS)), soon).toEqual([visit, `${VISITS} p=/birdle`])
         await page.waitForTimeout(1500)
         expect(sinceVisit(told)).toEqual(sorted(expected))
-        expect(told.views().filter(name => !/bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', 'view-rulings'])
+        expect(told.views().filter(name => !/bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', ...(RULES_PAGE ? ['view-rulings'] : [])])
         for (const name of told.views()) expect(VIEW_NAMES).toContain(name)
         await expectOnlyNames(told)
         // Google Analytics is told nothing of it, whatever the visitor answered.
@@ -148,8 +151,9 @@ for (const [consent, who] of WHO) {
         [`./card/${of('bird', true).number}?find=heron&food=fish&nest=bowl&lang=en#range`, pageOf(of('bird', true)), 'a card\'s address with a view'],
       ]],
       ['the rules question page, Birdle, and an address that names no card', 6, () => [
-        ['./rulings', ['view-rulings'], 'the rules question page'],
-        ['./rulings?ask=cowbird%20egg', ['view-rulings'], 'the rules question page with a question'],
+        // The page's screen while the site has the page (src/app/store/rules-page.ts), and the list's otherwise.
+        ['./rulings', [RULES_PAGE ? 'view-rulings' : 'view-list'], 'the address of the rules question page'],
+        ['./rulings?ask=cowbird%20egg', [RULES_PAGE ? 'view-rulings' : 'view-list'], 'the address of the rules question page with a question'],
         // Birdle has its own line, and no name of a screen.
         ['./birdle', [], 'Birdle'],
         // An address that names no card, and one the site has no page for: the list, which is what the app shows there.
@@ -178,6 +182,68 @@ for (const [consent, who] of WHO) {
         await expectOnlyNames(told)
         await leave(told)
       })
+
+    // The site has no rules question page (src/app/store/rules-page.ts): nothing leads to it, and
+    // its old address shows the list at the list's own address. The two names that are the page's,
+    // `rules-link` and `view-rulings`, stay in the service's lists and nothing sends them. These
+    // tests hold that state. While the site has the page they are skipped, and the tests of its
+    // link and of its screen run instead.
+    test.describe('without the rules question page', () => {
+      test.skip(RULES_PAGE, 'the site has the rules question page: the tests of its link and of its screen run instead')
+      const names = (told: Counted) => told.arrived.map(address => new URL(address).searchParams.get('p'))
+
+      test('no press says the name of its link: the row between the search panel and the cards holds the link to Birdle alone, and a press on it says that link\'s name',
+        async ({ browser, baseURL }) => {
+          const told = await visitor(browser, baseURL)
+          const { page } = told
+          await page.goto('./')
+          await expect(tiles(page)).toHaveCount(18)
+          await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
+          // Nothing of the page's link is drawn, and no element of the page is one that says its name.
+          await expect(page.locator('app-ruling-finder-link, a.finder-link, [appcount="rules-link"]')).toHaveCount(0)
+          const links = page.locator('.list-links a')
+          await expect(links).toHaveCount(1)
+          // The one link of the row, pressed: one press, and one name.
+          await links.first().click()
+          await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+          await expect.poll(told.controls, soon).toEqual(['birdle-link'])
+          await page.waitForTimeout(1500)
+          expect(told.controls()).toEqual(['birdle-link'])
+          expect(told.views()).toEqual(['view-list'])
+          expect(names(told)).not.toContain('rules-link')
+          expect(names(told).filter(name => /rulings/.test(name)), 'no name of the page, at either address').toEqual([])
+          await expectOnlyNames(told)
+          await leave(told)
+        })
+
+      for (const [address, what] of [['./rulings', 'without a question'], [`./rulings?ask=${WORD}%20cowbird%20egg`, 'with a question']] as const)
+        test(`the page's old address, ${what}, is counted as the list: the visit, the language and the list's name, never the page's, and no word of the address`,
+          async ({ browser, baseURL }) => {
+            const told = await visitor(browser, baseURL)
+            const { page } = told
+            await page.goto(address)
+            await expect(tiles(page)).toHaveCount(18)
+            await expect(page.getByRole('dialog')).toHaveCount(0)
+            // The list's own address takes the entry's place: no question is left in it.
+            await expect.poll(() => new URL(page.url()).pathname + new URL(page.url()).search).toBe('/wingsearch/')
+            const loaded = sorted(['language-shown-en', 'view-list'])
+            await expect.poll(() => sinceVisit(told), soon).toEqual(loaded)
+            await page.waitForTimeout(1500)
+            expect(sinceVisit(told)).toEqual(loaded)
+            // Beside them the visit, and with a views address one view of the list: of the kind of page, the list's too.
+            expect(told.plain()).toEqual(views ? [visit, `${VIEWS} p=wingsearch-view-list e=true`] : [visit])
+            expect(names(told)).not.toContain('rules-link')
+            expect(names(told).filter(name => /rulings/.test(name)), 'no name of the page, at either address').toEqual([])
+            // No word of the question and nothing of the address is in any request to the counter,
+            // and no word of the question in what Google is told, for the visitor who accepted.
+            const counter = told.counts.map(count => decodeURIComponent(count.url) + ' ' + JSON.stringify(count.headers)).join(' ')
+            expect(counter).not.toMatch(new RegExp(`${WORD}|cowbird|ask=|rulings`))
+            const google = [...told.google, ...told.hits.map(String)].map(each => decodeURIComponent(each)).join(' ')
+            expect(google).not.toMatch(new RegExp(`${WORD}|cowbird|ask=`))
+            await expectOnlyNames(told)
+            await leave(told)
+          })
+    })
 
     // Two tests, so that neither waits half a minute for its names: the 38 buttons are 38 names, and four leave a second.
     const PANEL_ROWS = ['filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs']

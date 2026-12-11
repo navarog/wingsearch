@@ -1,4 +1,5 @@
 import { BrowserContext, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { TODAY, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
 import { expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
 
@@ -271,7 +272,10 @@ export async function list(page: Page, said: Walked) {
   await card.locator('.ruling .marks a[target="_blank"]').first().click()
   await closeCard(page)
 
-  // The link to the rules question page, a question, and the source of a ruling it shows.
+  // The link to the rules question page, a question, and the source of a ruling it shows: only
+  // while the site has that page (src/app/store/rules-page.ts). Without it the list has no such
+  // link, and the walk of the list ends here.
+  if (!RULES_PAGE) return
   said.press('rules-link', 'Rules questions')
   await page.getByRole('link', { name: /Rules question\?/ }).click()
   const finder = page.getByRole('dialog', { name: 'Rules questions' })

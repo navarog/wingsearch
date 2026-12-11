@@ -7,6 +7,7 @@ import { CookiesService } from './cookies.service'
 import { CountShown } from './count-shown'
 import { CountService } from './count.service'
 import { LANGUAGES, Language } from './store/languages'
+import { tryRulesPage } from './store/rules-page'
 import { FakeAddressBar } from './view-address.fake'
 import { ADDRESS_BAR, BROWSER_LANGUAGES, SITE_LANGUAGES, ViewAddressService } from './view-address.service'
 
@@ -101,6 +102,12 @@ describe('CountShown, on a first visit', () => {
   let shownIn: jasmine.Spy
   let store: MockStore
   let routerEvents: Subject<unknown>
+
+  // The rules question page is one of the pages off the list while the site has it
+  // (store/rules-page.ts), and these specs are about the site with it. Without it its address is
+  // the list's: the last spec.
+  beforeEach(() => tryRulesPage(true))
+  afterEach(() => tryRulesPage())
 
   /** A first visit by the plain address of the list, or of the page at `path`: nothing kept, the cookie question unanswered. */
   function start(browser: string[], list: readonly Language[], path = '/') {
@@ -213,5 +220,20 @@ describe('CountShown, on a first visit', () => {
     expect(address.current.language).toBe('en')
     expect(moved).toEqual([])
     expect(told()).toEqual(['en'])
+  })
+
+  it('without the rules question page tells the browser\'s language, and never English, at the address that page had: it is the list\'s', () => {
+    tryRulesPage(false)
+    const address = start(GERMAN_BROWSER, shipped('de'), '/rulings')
+    // The router turns the address to the list's.
+    routerEvents.next(new NavigationEnd(1, '/rulings', '/'))
+
+    // Nothing is held back: the site shows German by itself, and nothing is told for the English of the moment before its file.
+    expect(address.current.language).toBe('de')
+    expect(told()).toEqual([])
+
+    shows('de')
+
+    expect(told()).toEqual(['de'])
   })
 })

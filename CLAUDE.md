@@ -2446,14 +2446,22 @@ the count through the service worker;
 and the words about the count and the question's place on a first visit (see "The count without cookies").
 `e2e/count-controls.spec.ts` holds what the count is told of the controls (see "The count without cookies"),
 under the published name with the same stand-in:
-a walk through each screen (`e2e/controls-walk.ts`: the search and the filter panel, the list with a bonus card and the rules question page, a bird's page, the part about the bird, Birdle),
+a walk through each screen (`e2e/controls-walk.ts`:
+the search and the filter panel,
+the list with a bonus card and,
+while the site has it,
+the rules question page,
+a bird's page,
+the part about the bird,
+Birdle),
 on both screens,
 for a visitor who has not answered,
 one who declined and one who accepted,
 with each control's name once in the order of first use,
 no cookie but the site's own,
 and nothing of it at a views address;
-that the walks and the test of a bird's two maps send every name of the list between them;
+that the walks and the test of a bird's two maps send every name of the list between them,
+but for the name of the link to the rules question page while the site has no such page;
 every button of a row,
 every handle of a slider,
 every count chip and every set by its row's one name,
@@ -2466,7 +2474,8 @@ which the credit of a made-up picture under a ShareAlike licence has,
 and in "Fan art" Robbie's credit,
 a player's name and a player's licence);
 each of the three links to a card of the rules question page,
-after a load of its own (the card a question names, the card that heads a ruling and a card a general ruling applies to);
+after a load of its own (the card a question names, the card that heads a ruling and a card a general ruling applies to),
+which is skipped while the site has no such page;
 the two links of a bird's page that lead to a form,
 the way to propose the part about the bird and the way to correct it,
 which say nothing,
@@ -2487,6 +2496,12 @@ none of which is in any request,
 and of a card opened and a language picked the card's number and the language's code alone;
 nothing for what the page does by itself or for a control that is looked at and not pressed;
 the keyboard;
+the six counts of the list and the rulings switch,
+which are buttons,
+each pressed twice by a pointer,
+with Space and with Enter,
+each way after a load of its own,
+with the control's name once and which count it was once for all three ways;
 a tap,
 and a finger that scrolls;
 and twenty controls pressed in one moment,
@@ -2500,6 +2515,11 @@ on both screens:
 every screen by its fixed name,
 opened by a press and by an address,
 with an address that names no card and one the site has no page for;
+the site without the rules question page,
+where the row under the search panel holds the link to Birdle alone and no press says the name of the other link,
+and the page's old address,
+with a question and without,
+is counted as the list and tells the counter no word of the question (these are skipped while the site has the page, as the tests of its link and of its screen are without it);
 every button of every row of the filter panel,
 every count chip and every set by its own name,
 as the search form's query calls it;
@@ -7887,6 +7907,23 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `AppComponent` tells the service what the router is at (`drawn()`), when the page loads and at every arrival of the router, so a page that an address opened is counted as one that a press opened.
   Each name is sent once for a page load, the first time its screen is drawn after the page was seen.
   An address `/card/<id>` that names no card is the list, which is what the app shows there.
+  **The two names of the rules question page are sent only while the site has that page** (`RULES_PAGE` in `src/app/store/rules-page.ts`; see "The rules question page"),
+  and the default branch has had none since 11 Dec 2026.
+  `rules-link` and `view-rulings` stay in the service's lists,
+  in the tables below and in the tests' lists,
+  and nothing sends them:
+  the link is not drawn,
+  and the page's old address,
+  with a question or without,
+  is the list's to `pageKind()` as it is to the router,
+  so a visit that begins there says `view-list`.
+  **So a zero beside either name says that the site has no such page, and not that nobody wanted one.**
+  No line of the count's code asks the flag: the link's element and what the app takes for the page's address do.
+  `src/app/rules-page.spec.ts` holds the shell and the service to it both ways,
+  and `e2e/count-usage.spec.ts` holds the site as it ships:
+  no press says `rules-link`,
+  and a load of the old address says the list's name,
+  no name with `rulings` in it and no word of a question.
   The list under a card that a visit started on is counted when the card is left for it.
   **A card's page is also counted by the card's number**, a family of each of the three kinds (`view-card-bird-182`), once for each card for a page load.
   **A card opened over Birdle sends none of it**: it is not opened by an address, the router does not move, and nothing of the card is told, whether it is a guess's bird or the day's.
@@ -8000,7 +8037,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and a visit that ends within a second of a card's address is counted without its language,
   and on a bird's address without the card's number.
   There is no most for a page load beyond that: a visitor who reads through a hundred cards slowly sends a hundred names.
-  **What it costs** was measured on 10 Dec 2026 in the test browser, with the counter answered on the machine.
+  **What it costs** was measured on 10 Dec 2026 in the test browser, with the counter answered on the machine, while the site had the rules question page.
   A request is its address and seven headers of the browser's, 363 to 393 bytes as HTTP/1.1 writes them, and has no body.
   With the views address the site has,
   a page that is loaded sends four of them on the list,
@@ -8062,7 +8099,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `link-species` | A link to the bird on another site: eBird, All About Birds or Wikipedia | Under the card of a bird's page, and at the end of the part about the bird | `src/app/bird-side/bird-side.component.ts`, `src/app/species-links/species-links.component.html` |
 | `link-source` | A link to where something comes from: a ruling's source, a plate's scan or its licence, the credit of a picture of "Fan art", a source of the part about the bird | A card's page, a bonus card's dialog, a ruling among the cards, the rules question page, the list of plate credits | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html`, `src/app/bird-side/bird-side.component.ts`, `src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.html`, `src/app/fan-art/fan-art.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/plates/plate-credits-dialog.component.html`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html`, `src/app/ruling-note/ruling-note.component.html` |
 | `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
-| `rules-link` | The link to the rules question page | Under the search panel | `src/app/ruling-finder/ruling-finder-link.component.html` |
+| `rules-link` | The link to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | Under the search panel | `src/app/ruling-finder/ruling-finder-link.component.html` |
 | `birdle-link` | The link to Birdle | Under the search panel | `src/app/daily/daily-link.component.html` |
 | `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
@@ -8070,8 +8107,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 
 | Screen | What is drawn | Reached by |
 | --- | --- | --- |
-| `view-list` | The list of cards, with the search panel | The site's own address or any address the app has no page for, a card that is left for the list, the way back from the rules question page or from Birdle |
-| `view-rulings` | The rules question page | Its link under the search panel, its address, Back and Forward |
+| `view-list` | The list of cards, with the search panel | The site's own address or any address the app has no page for, a card that is left for the list, the way back from the rules question page or from Birdle, and the address the rules question page had while the site has no such page |
+| `view-rulings` | The rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026: its address is then counted as `view-list`) | Its link under the search panel, its address, Back and Forward |
 | `view-card-bird` | The page of a bird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
 | `view-card-hummingbird` | The page of a hummingbird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
 | `view-card-bonus` | The dialog of a bonus card | A tile of the list, a link to the card, the card's address, Back and Forward |

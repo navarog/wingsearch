@@ -1,4 +1,5 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import {
   ANATOMIST, AVOCET, HABITATS, KINDS, ROBIN, ROWS, SETS, SLIDERS, birdPage, birdPart, birdle, list, listens, panel, pickSets, slide, staysHere,
 } from './controls-walk'
@@ -37,8 +38,11 @@ const PANEL = [
   'filter-expansions', 'filter-reset',
 ]
 // The list is loaded three times, once for each kind of card; the source of a ruling is pressed after the first and the third,
-// and after the first a link to a card under a ruling.
-const LIST = ['link-source', 'card-link', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'link-source', 'rules-link']
+// and after the first a link to a card under a ruling. The link to the rules question page is on the list, and is pressed,
+// only while the site has that page (src/app/store/rules-page.ts).
+const LIST = ['link-source', 'card-link', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'link-source', ...(RULES_PAGE ? ['rules-link'] : [])]
+/** The names no control of the site sends as it is: the link to the rules question page, while the site has no such page. */
+const NOT_ON_THE_SITE = RULES_PAGE ? [] : ['rules-link']
 const PAGE = (phone: boolean) => ['card-words-fold', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit']
 const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
 const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
@@ -81,9 +85,11 @@ async function expectOnlyNames(told: Counted) {
 
 test('the walks of this file send every name of the list between them, and the map\'s test the last', () => {
   const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP])
-  expect([...walked].sort()).toEqual([...CONTROL_NAMES].sort())
+  // Every name of the list but one that no control of the site sends as it is (the link to a page the site does not have).
+  expect([...walked].sort()).toEqual(CONTROL_NAMES.filter(name => !NOT_ON_THE_SITE.includes(name)).sort())
   // The fold of the related rulings is a phone's: a wide page shows those rulings open.
-  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP]).has(name))).toEqual(['related-rulings-fold'])
+  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP]).has(name)))
+    .toEqual(['related-rulings-fold', ...NOT_ON_THE_SITE])
 })
 
 // One walk through every control of a screen, as a visitor with a pointer makes it, two buttons of
@@ -115,7 +121,7 @@ for (const [consent, who] of WHO) {
       await walked(told, PANEL)
     })
 
-    test('the list: a tile of each kind of card, a ruling\'s source, the link to the rules question page', async ({ browser, baseURL }) => {
+    test(`the list: a tile of each kind of card, a ruling's source${RULES_PAGE ? ', the link to the rules question page' : ''}`, async ({ browser, baseURL }) => {
       const told = await visitor(browser, baseURL)
       await staysHere(told.context)
       const said = listens()
@@ -297,6 +303,7 @@ test.describe('every button of a row says the row\'s name', () => {
 // load, so each is pressed after a load of its own. Such a link takes the page it stands on away
 // at the click, and its name is heard all the same.
 test('every link to a card on the rules question page says the link\'s name after a load of its own: the card a question names, the card that heads a ruling and a card a general ruling applies to', async ({ browser, baseURL }) => {
+  test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts): count-usage.spec.ts holds what is counted without it')
   const told = await counted(browser, baseURL)
   const { page } = told
   const finder = page.getByRole('dialog', { name: 'Rules questions' })
@@ -524,14 +531,23 @@ test.describe('what is never in a name', () => {
     await expect.poll(told.cards, { timeout: 10_000 }).toEqual(drawn)
     await expect.poll(told.languages, { timeout: 10_000 }).toEqual(['language-shown-en', 'language-shown-de'])
 
-    // The rules question page: a question typed, a result's source pressed.
-    await page.goto('./rulings')
-    const finder = page.getByRole('dialog', { name: 'Rules questions' })
-    await finder.getByRole('textbox', { name: 'Ask a rules question' }).pressSequentially(`${WORD} cowbird egg`)
-    await expect(finder.locator('.finder-results a.source').first()).toBeVisible()
-    await finder.locator('.finder-results a.source').first().click()
-    await expect(page).toHaveURL(new RegExp(`ask=${WORD}`))
-    await sent(told, [...onTheList, 'link-source'])
+    // The rules question page: a question typed, a result's source pressed. While the site has
+    // no such page (src/app/store/rules-page.ts) the word comes in the page's old address, as a
+    // link from before brings a question: the list is shown, and no control is used.
+    if (RULES_PAGE) {
+      await page.goto('./rulings')
+      const finder = page.getByRole('dialog', { name: 'Rules questions' })
+      await finder.getByRole('textbox', { name: 'Ask a rules question' }).pressSequentially(`${WORD} cowbird egg`)
+      await expect(finder.locator('.finder-results a.source').first()).toBeVisible()
+      await finder.locator('.finder-results a.source').first().click()
+      await expect(page).toHaveURL(new RegExp(`ask=${WORD}`))
+    } else {
+      await page.goto(`./rulings?ask=${WORD}%20cowbird%20egg`)
+      await expect(tiles(page).first()).toBeVisible()
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+    }
+    const afterTheQuestion = [...onTheList, ...(RULES_PAGE ? ['link-source'] : [])]
+    await sent(told, afterTheQuestion)
     await expect.poll(() => told.languages().length, { timeout: 10_000 }).toBe(3)
 
     // Birdle: a name typed into the guess box.
@@ -544,7 +560,7 @@ test.describe('what is never in a name', () => {
     await page.waitForTimeout(1500)
 
     // What was told of all that: which controls, and of the site's own things which one.
-    expect(told.controls()).toEqual([...onTheList, 'link-source'])
+    expect(told.controls()).toEqual(afterTheQuestion)
     await expectOnlyNames(told)
     // The bonus card that was picked, by its number, and what the typing in the search field came to: one of four words.
     const which = told.members()
@@ -601,8 +617,10 @@ test.describe('what is never in a name', () => {
     // The page scrolled to its end, where the part about the bird asks for its pictures and its map.
     await sheet.locator('.card-page').evaluate(scroller => scroller.scrollTo(0, scroller.scrollHeight))
     await expect(page.locator('app-bird-side nav.sx-links')).toBeVisible()
+    // A rules question opened by its address: the page with its results while the site has it, and the list otherwise.
     await page.goto(`./rulings?ask=cowbird%20egg`)
-    await expect(page.getByRole('dialog', { name: 'Rules questions' }).locator('.finder-results .ruling').first()).toBeVisible()
+    if (RULES_PAGE) await expect(page.getByRole('dialog', { name: 'Rules questions' }).locator('.finder-results .ruling').first()).toBeVisible()
+    else await expect(tiles(page).first()).toBeVisible()
     await page.goBack()
     await expect(sheet.locator('.sheet')).toBeVisible()
     await page.goForward()
@@ -782,7 +800,11 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
     if (COUNTER.test(request.url())) left.push({ at: Date.now(), name: new URL(request.url()).searchParams.get('p') })
   })
 
-  const pressed = await page.evaluate(() => {
+  // The fourth press is a link that the router follows from the list: the link to the rules
+  // question page while the site has that page (src/app/store/rules-page.ts), and otherwise a
+  // link to a card under a ruling of the list.
+  await expect(page.locator(RULES_PAGE ? '.list-links a.finder-link' : 'app-ruling-card a.card-link').first()).toBeAttached()
+  const pressed = await page.evaluate(rulesPage => {
     const names: string[] = []
     const one = (selector: string) => document.querySelector<HTMLElement>(selector)
     const named = (name: string) => one(`[role="button"][aria-label="${name}"]`)
@@ -795,7 +817,7 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
       ['link-source', () => one('app-ruling-card a[target="_blank"]').click()],
       ['card-opened-bird', () => one('.card-tile mat-card:has(app-bird-card)').click()],
       ['card-opened-bonus', () => one('.card-tile mat-card:has(app-bonus-card)').click()],
-      ['rules-link', () => one('.list-links a.finder-link').click()],
+      rulesPage ? ['rules-link', () => one('.list-links a.finder-link').click()] : ['card-link', () => one('app-ruling-card a.card-link').click()],
       ['filter-power', () => named('pink power').click()],
       ['filter-food', () => named('fish').click()],
       ['filter-nest', () => named('bowl nest').click()],
@@ -819,7 +841,7 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
       names.push(name)
     }
     return { names, took: performance.now() - began }
-  })
+  }, RULES_PAGE)
   expect(pressed.names.length).toBe(20)
   expect(pressed.took, 'the twenty presses were made within a second').toBeLessThan(1000)
 
@@ -830,7 +852,8 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   // All of them within the five seconds the last may wait.
   expect(left[19].at - left[0].at).toBeLessThan(6000)
   // After them the screens that the presses drew (a bird's page, a bonus card's and the rules question
-  // page: the router arrives between two presses of one moment), by their fixed names: none of them
+  // page, or without that page the page of the card the fourth press's link leads to: the router
+  // arrives between two presses of one moment), by their fixed names: none of them
   // took a control's place. Then what says which one, in the order it came: the cards by their own
   // names, and which one each control was, for the eight that have such a name, in the order of the presses.
   const which = [
@@ -842,7 +865,8 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   await expect.poll(() => after().filter(name => !isView(name) && !isCard(name)), { timeout: 15_000 }).toEqual(which)
   await page.waitForTimeout(1500)
   const screens = after().filter(isView)
-  expect(screens, 'the screens that were drawn').toContain('view-rulings')
+  expect(screens, 'the screens that were drawn').toContain(RULES_PAGE ? 'view-rulings' : 'view-card-bird')
+  if (!RULES_PAGE) expect(screens, 'no screen of a page the site does not have').not.toContain('view-rulings')
   expect(after().slice(0, screens.length), 'the screens first: no name that says which one before a screen\'s fixed name').toEqual(screens)
   expect(after().slice(screens.length).filter(name => !isCard(name)), 'which one each control was, in the order of the presses').toEqual(which)
   for (let first = 0; first + 4 < left.length; first++)

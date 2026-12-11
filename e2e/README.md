@@ -121,8 +121,9 @@ while the site has it,
 and Birdle is exactly the views of the pages that were opened,
 and none for closing a card,
 with Birdle's own line once at the visits address,
-and there the names of the four controls the walk presses (a bird's tile, the two links under the search panel and the link to a card under a result of the rules question page),
-of the screens it draws and of the three cards,
+and there the names of the controls the walk presses (a bird's tile and the link to Birdle,
+and while the site has the rules question page the link to it and the link to a card under one of its results),
+of the screens it draws and of the cards whose pages it draws (three with that page, two without),
 and nothing of them at the views address;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
 The build as it is sends what its two lines say and nothing else,
@@ -210,7 +211,9 @@ the language picker's button and the filter panel;
 the list,
 with a ruling among the cards,
 a tile of each kind of card,
-a bonus card's dialog and the rules question page;
+a bonus card's dialog and,
+while the site has it,
+the rules question page (`RULES_PAGE` in `src/app/store/rules-page.ts`: without the page the list has no link to it, and the walk of the list ends at the bonus card);
 a bird's page;
 the part about the bird;
 and Birdle,
@@ -227,7 +230,13 @@ each once after a load,
 nothing else at the visits address but the visit and what a game of Birdle sends,
 nothing at a views address but page views (the visitor who declined is handed one),
 and no cookie but the site's own.
-The first test holds the walks to the list: between them, and with the test of a bird's two maps, they send every name the service has.
+The first test holds the walks to the list:
+between them,
+and with the test of a bird's two maps,
+they send every name the service has,
+but for `rules-link` while the site has no rules question page:
+the name stays in the service's list,
+and no control of the site sends it.
 [count-names.ts](count-names.ts) reads that list from the service's own file, so a name is written once.
 **A name that is counted is sent in a walk**, or that test fails on the name nothing sends.
 **A walk holds a name, and not every element that has the name.**
@@ -263,6 +272,7 @@ and the pack has no such picture,
 so for those two presses the page is answered with the credit of a made-up one (made-up-licensed-plate.mjs) on the card that the made-up plates stand on.
 A press on a scan first reads which of the template's two lines it is on ("Scan:" or "Source:"), and the test tries all eleven and names together the ones that said something else.
 One presses the three links to a card of the rules question page, each after a load of its own: the card a question names, the card that heads a ruling and a card a general ruling applies to.
+It is skipped while the site has no such page.
 One presses the two links of a bird's page that lead to a form,
 the way to propose the part about the bird and the way to correct it,
 and requires that neither says anything:
@@ -286,7 +296,13 @@ on the phone,
 by a finger;
 the frame as the page draws it says nothing.
 What is never in a name:
-one test types a made-up word into every field of the site (the search field, the field of the bonus cards, the search field of the language picker, the rules question, Birdle's guess box),
+one test types a made-up word into every field of the site (the search field,
+the field of the bonus cards,
+the search field of the language picker,
+the rules question,
+Birdle's guess box;
+while the site has no rules question page the word comes as a question in that page's old address,
+which shows the list),
 moves a slider,
 opens a card by its German name,
 presses a ruling's link to a card,
@@ -302,15 +318,27 @@ Of the card and of the language the count is told the card's number and the lang
 One holds that nothing is sent for what the page does by itself:
 a search,
 filters and a language from the address,
-a card and a rules question opened by their address,
+a card and a rules question opened by their address (the list, while the site has no rules question page),
 the note beside a ruling under the mouse and with the keyboard's focus,
 Back and Forward,
 the sheet a newcomer to Birdle is shown,
 and the list scrolled.
 One makes the presses from the keyboard, one, on the phone, with a finger, after a finger that scrolls the list and opens nothing.
+Three are the six counts of the list and the rulings switch,
+which are real buttons:
+each of the seven is pressed twice,
+by a pointer in one test,
+with Space in the next and with Enter in the third,
+each way after a page load of its own,
+and all three are held to the same requests:
+the control's name once,
+and after the names which count it was,
+once for each.
+A food pressed at the end is how the test knows that nothing more is on its way.
 The last presses twenty controls in one moment,
 from inside the page,
-and requires twenty requests in the order of the presses and never more than four in any second;
+and requires twenty requests in the order of the presses and never more than four in any second (the fourth of the twenty is the link to the rules question page while the site has that page,
+and otherwise a link to a card under a ruling of the list);
 after them the screens that the presses drew,
 by their fixed names,
 and then what says which one.
@@ -331,15 +359,25 @@ a language or a section is known to the tests without a line of them changing.
 For a visitor who has not answered the cookie question,
 one who declined (with a views address, which is told nothing of it) and one who accepted,
 on both screens:
-the screens by a press (the list, two birds' pages and the first again, the rules question page, and Birdle, which has no name of a screen);
+the screens by a press (the list, two birds' pages and the first again, the rules question page while the site has it, and Birdle, which has no name of a screen);
 the screens by an address,
 thirteen loads in two tests:
 a card of each kind with the part about the bird and without,
-the rules question page with a question and without,
+the address of the rules question page with a question and without,
+which is that page's screen while the site has the page and the list's otherwise,
 Birdle,
 an address that names no card,
 one the site has no page for,
 and a card's address with a view after it;
+the site without the rules question page,
+in three tests that are skipped while the site has it:
+the row between the search panel and the cards holds the link to Birdle alone,
+no element of the page says `rules-link` and a press on that one link says `birdle-link`;
+and the page's old address,
+without a question and with one,
+shows the list at the list's own address and is counted as the list (the visit, the language, `view-list`, and with a views address one view of the list),
+with no name that holds `rulings` at either address,
+no word of the question in any request to the counter and none in what Google is told;
 every button of every row of the filter panel,
 every count chip and every set,
 each by the name the search form's query has for it,
