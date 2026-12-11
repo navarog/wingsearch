@@ -2523,7 +2523,8 @@ that what was cancelled never runs,
 that a press is handled inside its click and drawn late,
 that without the variable the timers and the frames are the browser's own,
 that the fixtures hand every worker's browser to the tool,
-and that a browser which is handed over with a number makes late contexts.
+that a browser which is handed over with a number makes late contexts,
+and that a context which the spec makes itself asks no other host for anything.
 One of its tests runs only in a run with the variable set,
 which no run of the suite or of the workflow is:
 that the pages of such a run are late,

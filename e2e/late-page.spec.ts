@@ -179,3 +179,17 @@ test('with E2E_LATE_MS every page of the suite is that late, also in a context t
   expect(await timersOf(other)).toEqual({ late: LATE_MS, native: false })
   await context.close()
 })
+
+test('a context that these tests make themselves asks no other host for anything', async ({ browser, baseURL }) => {
+  const context = await ownContext(browser, baseURL)
+  const page = await context.newPage()
+  await standIn(page)
+  // A name that no server can have. The request ends at the context's route, before any network: its
+  // error is the one of a request that a route refused, and not the one of a network that was tried.
+  const refused = page.waitForEvent('requestfailed')
+  await page.evaluate(() => { fetch('https://elsewhere.invalid/').catch(() => undefined) })
+  const request = await refused
+  expect(request.url()).toBe('https://elsewhere.invalid/')
+  expect(request.failure().errorText).toBe('net::ERR_BLOCKED_BY_CLIENT.Inspector')
+  await context.close()
+})
