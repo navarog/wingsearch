@@ -2,6 +2,7 @@ import { NgComponentOutlet } from '@angular/common'
 import { ChangeDetectionStrategy, Component, ElementRef, computed, input, output, viewChild } from '@angular/core'
 import { BirdCardComponent } from '../bird-card/bird-card.component'
 import { BirdCard, englishOnly } from '../store/app.interfaces'
+import { CountDirective } from '../count.directive'
 import { WordsModule } from '../words.directive'
 import { ClueRow, GUESS_LIMIT } from './daily-clues'
 import { Result } from './daily-progress'
@@ -24,7 +25,7 @@ import { WORDS, endWords } from './daily-words'
  */
 @Component({
   selector: 'app-daily-reveal',
-  imports: [NgComponentOutlet, DailyTileComponent, WordsModule],
+  imports: [NgComponentOutlet, DailyTileComponent, WordsModule, CountDirective],
   templateUrl: './daily-reveal.component.html',
   styleUrls: ['./daily-reveal.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,

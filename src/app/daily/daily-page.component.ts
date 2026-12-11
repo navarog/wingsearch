@@ -17,6 +17,7 @@ import { CountService } from '../count.service'
 import { AppState, BirdCard, englishOnly } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
 import { NOWHERE_AFTER, ownWish } from '../way-back.service'
+import { CountDirective } from '../count.directive'
 import { WordsModule } from '../words.directive'
 import { CLUES, GUESS_LIMIT, allMatch, valuesOf } from './daily-clues'
 import { Game, HINT_AFTER, answerOf, gameOf, guessable, wasSent, withGiveUp, withGuess, withHint, withSent } from './daily-game'
@@ -103,7 +104,7 @@ interface OpenCard {
 @Component({
   selector: 'app-daily-page',
   imports: [NgTemplateOutlet, RouterLink, DailyRowComponent, DailyLegendComponent, DailyRevealComponent, DailyHelpComponent,
-    DailyStatsComponent, WordsModule],
+    DailyStatsComponent, WordsModule, CountDirective],
   templateUrl: './daily-page.component.html',
   styleUrls: ['./daily-page.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
