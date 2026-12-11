@@ -449,9 +449,9 @@ for (const [consent, who] of WHO) {
       expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-fr'])
       // The picker stands among the filters, which were opened for each pick, and it was opened four times: each of the two
       // names once. What was picked in it is told by the language that is then shown, and since a pick has a name of its
-      // own (count-met.spec.ts) by that name and by which language it was, each pick once.
+      // own (count-met.spec.ts) by that name and by which language it was, each language once.
       expect(told.controls()).toEqual(['filters-opened', 'language-opened', 'language-picked'])
-      expect(told.members()).toEqual(['language-picked-de', 'language-picked-fr'])
+      expect(told.members()).toEqual(['language-picked-de', 'language-picked-en', 'language-picked-fr'])
 
       // A page loaded again is shown in the language that was picked last, for every visitor: a cookie keeps it for one who
       // has answered, and the address carries it for one who has not. It is told once its words are there, and English is not.

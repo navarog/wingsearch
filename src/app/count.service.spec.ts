@@ -2209,6 +2209,29 @@ describe('CountService', () => {
         .toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range', 'error-file-species', 'error-app'])
     })
 
+    it('tells what a card\'s page holds beyond the four once a control was used and a part of the page says it again', () => {
+      const { count, sent, pass } = browseAll({ installed: true })
+      count.visit('card')
+      count.drawn('card', A.withPlate)
+      count.met('error-file', 'species')
+      count.met('error-file', 'plates')
+      // The page's fifth and sixth: what the card's page holds, which its parts say whenever they are drawn.
+      count.holds(A.withPlate, 'view-fan-art')
+      count.holds(A.withPlate, 'view-bird-maps', 'range')
+      pass(60000)
+      const four = ['visit-installed', 'view-plate', 'error-file-species', 'error-file-plates']
+      expect(states(sent)).toEqual(four)
+
+      // A control is used: nothing was put by, so nothing follows it.
+      count.used('card-words-fold')
+      pass(60000)
+      expect(states(sent)).toEqual(four)
+      // The "Fan art" part is drawn again and says what it said: the page says what it holds from then on.
+      count.holds(A.withPlate, 'view-fan-art')
+      pass(60000)
+      expect(states(sent)).toEqual([...four, 'view-fan-art', 'view-bird-maps-range'])
+    })
+
     it('counts toward the four only what was sent: a name that is met again, and a string that is no name, take no place', () => {
       const { count, sent, pass } = browseAll()
       count.visit('list')

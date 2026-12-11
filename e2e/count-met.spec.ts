@@ -606,10 +606,12 @@ test.describe('a file that does not arrive is told by its kind', () => {
 
 // A page load says at most four names of what it met before a control is used on it, which is
 // what the page of a bird has in the installed app. Where one file after the other fails on such
-// a page, the count is not told a name for each: the fifth and the later ones are neither sent
-// nor kept to be sent.
+// a page, the count is not told a name for each: the fifth and the later ones are not sent, and
+// none of them is put by to be sent. Once a control was used the page says what it meets as it
+// meets it: a file that failed before is not met again, and what the card's page holds is said
+// again by its parts when they are drawn.
 test('a page that is loaded says no more than four names of what it met before anything is pressed, whatever fails on it, '
-  + 'and keeps none of the rest to say later', async ({ browser, baseURL }) => {
+  + 'and puts no failed file by to say later', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL, { views: VIEWS })
   const { page, context } = told
   await asInstalled(told)
@@ -625,11 +627,19 @@ test('a page that is loaded says no more than four names of what it met before a
   // The page load as a whole: the visit, the view of the page, the three names of the card's screen, the language, and those four.
   expect(sinceLoad(told).length + 1, `the requests of the page load: ${sinceLoad(told).join(', ')}`).toBe(1 + 1 + 3 + 1 + 4)
 
-  // A control is used: its name, and nothing of what was not sent before.
+  // Five files failed, and two of the four names were the installed app's and the plate's: three files or more were never told.
+  const failed = () => met(told).filter(name => name.startsWith('error-file-'))
+  const first = failed()
+  expect(first.length, `the files that were told: ${first.join(', ')}`).toBeLessThanOrEqual(2)
+
+  // A control is used: its name. No file that failed before it follows: nothing was put by to be sent.
+  // What the card's page holds is said again by its parts as they are drawn, and is told from now on.
   await sheet(page).locator('details.fold > summary').click()
   await expect.poll(() => pressed(told), soon).toEqual(['card-words-fold'])
   await page.waitForTimeout(2500)
-  expect(met(told).length, 'nothing was kept to be sent').toBe(4)
+  expect(failed(), 'no failed file was kept to be sent').toEqual(first)
+  const later = met(told).slice(4)
+  expect(later.filter(name => !['view-fan-art', 'view-bird-maps-none'].includes(name)), `what the page said after the press: ${later.join(', ')}`).toEqual([])
   await expectOnlyNames(told)
   await leave(told)
 })

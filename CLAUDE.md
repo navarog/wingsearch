@@ -8490,6 +8490,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **a page that is loaded sends at most four requests more than it sent before a page said what it met**,
   whatever fails on it.
   Once a control was used, the page says what it meets as it meets it.
+  An error or a file that the limit held back is then told only if it happens again.
+  What a card's page holds is said again by its parts whenever they are drawn, so a name of the card's page that the limit held back is told once a control was used on that page.
   `src/app/count-told.spec.ts` holds the handler of errors,
   the hearer of requests,
   the list's watcher,
