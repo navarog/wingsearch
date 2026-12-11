@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "CARRION- ends the first line and CROW. begins the second, so the hyphen of Carrion-crow cannot be told from a line-end division in this picture alone (the pictures habits1-1, size3-1 and habits2-1 show Carrion-crow with a hyphen inside a line). No stress mark is printed on urubu. The names are in small capitals with larger initials, agreeing with the capitals of the words.",
+   "words": "C. urubu. (South American name of some bird of this family. Figs. 480, 481.) Carrion-crow. Black Vulture."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "di-mensions is divided at a line end; the fraction is printed as 4 with a small one-half.",
+   "words": "Smaller than C. aura, in linear dimensions, but a heavier bird; length about 2 feet; extent only about 4½ feet; wing 17.00 inches; tail 8.00; tarsus 3.00; middle toe rather less; chord of culmen without cere 1.00 or less."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The words run over a line end: length about / 2 feet.",
+   "words": "length about 2 feet"
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The words run over a line end: wing 17.00 / inches.",
+   "words": "wing 17.00 inches"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "indistin-guishable is divided at a line end.",
+   "words": "Nesting like that of C. aura; eggs similar, but averaging larger, or at any rate longer, being usually a little over 3.00 × 2.00, though ranging from 3.35 × 2.20 down to 2.75 × 1.85; they are also tinged with pale greenish or bluish rather than creamy in the ground color, but in markings are indistinguishable from those of the other species; the number is 2 as a rule, rarely 1 or 3, and the period of deposition runs from March to May."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "semi-domesti-cated and occur-ring are divided at line ends; Turkey-Buzzards has a capital B in print and in the words.",
+   "words": "Chiefly S. Atlantic and Gulf States, especially in maritime regions, there very numerous, outnumbering Turkey-Buzzards, and semi-domesticated in the towns, where their good offices are appreciated; N. regularly to North Carolina, thence straggling to Massachusetts and even Maine; and up the Mississippi Valley to Ohio, Indiana, Illinois, Iowa, and Kansas, and casually South Dakota; not authenticated as occurring on Pacific side, but of general distribution in Central and South America."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Turkey- ends the first line and buzzard begins the second (small b), so the hyphen of Turkey-buzzard cannot be told from a line-end division in this picture.",
+   "words": "No one can fail to observe with interest the great difference in the form and general appearance of the Turkey-buzzard and Carrion-crow when he compares them sitting side by side sunning themselves upon chimney or house-top; and especially the discrepancy in their mode of flight as they wheel together overhead in endless inosculating circles."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Comparing now the Carrion-crows, they are seen to be more thick-set, with less sweep of wing and shorter and more rounded tail, beyond which the feet may project; the front edge of the wing is almost straight, and the back border sweeps around in a regular curve to meet it at an obtuse point, where the ends of the quills are neither spread apart nor bent upward."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "And, finally, the Carrion-crows flap their wings five or six times in rapid succession, then sail a few moments; their flight appears heavy, and even laborious, beside the stately motion of their relatives."
+  }
+ }
+}

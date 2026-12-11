@@ -1,0 +1,26 @@
+{
+ "bird": "Nyctidromus albicollis",
+ "files": {
+  "sections/wikipedia/Pauraque.html": {
+   "url": "https://en.wikipedia.org/wiki/Pauraque",
+   "fetched": "2026-12-07T16:37:08Z",
+   "bytes": 163557,
+   "sha256": "bedb5c1b3e0c69c5f2a3ca4b17eaa3d669b8b1acd5214774c760c4544fc17352",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1122212.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1122212.json",
+   "fetched": "2026-12-05T05:31:05Z",
+   "bytes": 146526,
+   "sha256": "5689fd9ba7fabfc46e7affc4c6cdd39cdf15e66007c1c85e06237a10d3b0fc65",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1122212.html": {
+   "url": "https://www.wikidata.org/wiki/Q1122212",
+   "fetched": "2026-12-07T16:37:13Z",
+   "bytes": 529600,
+   "sha256": "d2484bbe61c632b84b56aed6da20890b068a512180aeec78818f376a576158dd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

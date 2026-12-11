@@ -1,0 +1,357 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sturnus unicolor",
+ "common": "Spotless Starling",
+ "card": {
+  "id": 520,
+  "common": "Spotless Starling",
+  "set": "promoEurope",
+  "points": 5.0,
+  "wingspan_cm": 38,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "Starlings are able to mimic birds they have heard only once before.",
+  "power": "Draw and discard 1 [card] from the deck. If it has a “When Activated” (brown) power, you may copy that power.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1837-3",
+   "leaf": 259,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     259,
+     0
+    ],
+    [
+     259,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "unnumbered page",
+     "text_layer": "SARDINIAN STARLING. Sturnus unicolor, Marm. L/Etourneau unicolore.",
+     "text": "SARDINIAN STARLING. Sturnus unicolor, Marm. L’Etourneau unicolore.",
+     "differences": [
+      {
+       "text_layer": "L/Etourneau",
+       "scan": "L’Etourneau"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Sardinian Starling”, Sturnus unicolor: the card's bird under an older English name",
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 259,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     259,
+     3
+    ],
+    [
+     259,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "unnumbered page",
+     "text_layer": "Tus Sturnus unicolor does not possess that wide range of habitat which characterizes the preceding species, the Sturnus vulgaris.",
+     "text": "The Sturnus unicolor does not possess that wide range of habitat which characterizes the preceding species, the Sturnus vulgaris.",
+     "differences": [
+      {
+       "text_layer": "Tus Sturnus",
+       "scan": "The Sturnus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 259,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     259,
+     4
+    ],
+    [
+     259,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "unnumbered page",
+     "text_layer": "It is dispersed over the warmer parts of Spain, Sardinia, and the rocky shores of the Mediterranean generally.",
+     "text": "It is dispersed over the warmer parts of Spain, Sardinia, and the rocky shores of the Mediterranean generally.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 259,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     259,
+     5
+    ],
+    [
+     259,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "unnumbered page",
+     "text_layer": "In these situations it may be observed in small numbers throughout the year, building in the recesses of the rocks, in the absence of which, old towers and ruins offer it an asylum equally suited as a place of repose, and a situation where it may raise its progeny: in fact, its general habits and manners bring it in close connexion with the Sturnus vulgaris; and if it is not seen congregated in almost countless flocks, it must be attributed to the limited number of the species, rather than to any difference in manners.",
+     "text": "In these situations it may be observed in small numbers throughout the year, building in the recesses of the rocks, in the absence of which, old towers and ruins offer it an asylum equally suited as a place of repose, and a situation where it may raise its progeny: in fact, its general habits and manners bring it in close connexion with the Sturnus vulgaris; and if it is not seen congregated in almost countless flocks, it must be attributed to the limited number of the species, rather than to any difference in manners.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 259,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     259,
+     10
+    ],
+    [
+     259,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "unnumbered page",
+     "text_layer": "We have not, with any degree of satisfaction, been able to trace the extent of the range which this species takes in Northern Africa: it would appear, however, to be somewhat limited, as we have never received or seen it in any collection from that continent, with the exception of Egypt and Abyssinia.",
+     "text": "We have not, with any degree of satisfaction, been able to trace the extent of the range which this species takes in Northern Africa: it would appear, however, to be somewhat limited, as we have never received or seen it in any collection from that continent, with the exception of Egypt and Abyssinia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 259,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     259,
+     16
+    ],
+    [
+     259,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "unnumbered page",
+     "text_layer": "The outward sexual differences are but trifling: the male may be always distinguished by the elongated feathers of the throat, which in fine adults are carried to an extreme, and which are displayed in the most beautiful manner when the throat is distended by their simple whistling strain.",
+     "text": "The outward sexual differences are but trifling: the male may be always distinguished by the elongated feathers of the throat, which in fine adults are carried to an extreme, and which are displayed in the most beautiful manner when the throat is distended by their simple whistling strain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 259,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     259,
+     23
+    ],
+    [
+     259,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "unnumbered page",
+     "text_layer": "The adult male has the whole of the plumage of the body, wings and tail of a shining black, which is enlivened by reflections of purple and violet; beak blackish brown at the base, the point yellow; feet light brown. .",
+     "text": "The adult male has the whole of the plumage of the body, wings and tail of a shining black, which is enlivened by reflections of purple and violet; beak blackish brown at the base, the point yellow; feet light brown.",
+     "differences": [
+      {
+       "text_layer": "brown. .",
+       "scan": "brown."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "habitat1",
+     "habits2",
+     "range1",
+     "voice1",
+     "size1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "habits1",
+  "habitat1",
+  "habits2",
+  "range1",
+  "voice1",
+  "size1"
+ ]
+}

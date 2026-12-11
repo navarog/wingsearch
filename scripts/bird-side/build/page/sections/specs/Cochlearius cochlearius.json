@@ -1,0 +1,624 @@
+{
+ "bird": "Cochlearius cochlearius",
+ "slug": "boat-billed-heron",
+ "name": "Boat-Billed Heron",
+ "sources": {
+  "wikipedia": "Boat-billed_heron",
+  "wikidata": "Q210341"
+ },
+ "why": [
+  "The bird is named for its bill, and the article comes back to that bill again and again: its shape, how it is used on fish, and one study’s idea of what it can feel. So the lead is the bill; the night and the light, which the article tells under feeding, stand under Behaviour and Fun facts.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The article is short and has few numbers; the page draws the ones it has (the length, the clutch, the two clutches of a season, the depth of the pond water, the subspecies). Its map is filled only for sentences that name a land of the map’s set, each with its clause."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bill like a scoop",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its bill is huge and wide, shaped like a scoop. The bird is named for it.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "To catch prey it lunges at a fish, or it scoops at the top of the water with its bill.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A study put forward an idea: the bill is sensitive to touch, so that the bird can feel for prey in darkness and in muddy shallows.",
+      "on": [
+       "wp:Food_and_feeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It belongs to the herons, but it is not a typical one.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "54",
+        "unit": "cm",
+        "as": "about 54 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is white to pale grey, with a chestnut belly and black flanks.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Most of the big bill is black.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "crest1",
+      "say": "It wears a crest too. Males have the larger one, so the crest is thought to help in attracting a mate.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "crest2",
+      "say": "Male and female look alike. The female is slightly smaller and greyer, and her crest is shorter.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A chick just out of the egg has green-yellow skin and legs, grey down on its upper side and a black upper bill.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "young2",
+      "say": "Young birds are darker than grown ones and have no crest.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Mangrove swamps are its home.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Estuaries and seasonal lagoons are where it tends to live; its nests are in mangroves.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For food it tends to search lagoons, shallow water and streams with plants.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on small fish, a kind of sleeper goby among them, and on molluscs and annelid worms.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "shrimp"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat5",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A frog stands for amphibians, a beetle for insects and a rat for small mammals."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mullet, snook and catfish are other fish it preys on.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Clutches recorded in one rainy season",
+       "stat": {
+        "id": "clutches",
+        "fig": "2",
+        "unit": "clutches",
+        "as": "two clutches",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are bluish-white. The first clutch of a season holds more eggs than the second.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is made of twigs and sits in a mangrove tree.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest2",
+      "say": "It usually nests in a colony, but birds have also been seen nesting alone.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "It breeds in the season of rains. Where two clutches were recorded, the first came in February, at the dry season’s end.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It looks for food by night. Birds were seen to set out from their roost 30 minutes after sunset to feed.",
+      "on": [
+       "wp:Food_and_feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "label": "Pond water it walks in",
+        "other": true,
+        "stat": {
+         "id": "depth",
+         "fig": "10",
+         "unit": "cm",
+         "as": "up to 10 cm",
+         "on": [
+          "wp:Food_and_feeding/p1/s5"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "In ponds it wades slowly, or it searches close to the water’s edge."
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "By a stream it perches above the water on mangrove roots and low branches.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Two ways of feeding have been watched: it stands and stalks its prey slowly, or it disturbs the water and gives chase.",
+      "on": [
+       "wp:Food_and_feeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northeastern Argentina"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru, Brazil and Argentina are each filled whole. The sentences name Peru and Brazil as the southern end of the range, and of Argentina only the north-east.",
+    "on": [
+     "wp:lead/p1/s3",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s: Peru, Brazil and Argentina, each whole, though of Argentina the sentence names only the north-east. Mexico, the other end of the range in the first line below, is not filled. French Guiana, where the bird described in 1760 was collected, is not filled either.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native range is huge. Mexico is one end of it; Peru, Brazil and the north-east of Argentina are the other.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It does not migrate.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Being disturbed by people can make its breeding less successful: these herons tend to keep away from people and, if need be, will leave their nests.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Watchers found that it does not feed while a light shines: not by day, not in moonlight, not in light made by people.",
+      "on": [
+       "wp:Food_and_feeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its scientific name is one word said twice: Cochlearius cochlearius.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It was once put in a bird family that held no other kind of bird, the Cochleariidae.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How many subspecies",
+       "stat": {
+        "id": "subsp",
+        "fig": "5",
+        "unit": "subspecies",
+        "as": "five subspecies",
+        "on": [
+         "wp:Taxonomy/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In everyday speech people call it the boatbill.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Mathurin Jacques Brisson, a zoologist from France, described it in 1760 from a bird collected in French Guiana. He called it La Cuillière in French and Cochlearius in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3",
+      "say": "In 1766 Carl Linnaeus added it to his Systema Naturae, among 240 species Brisson had described before. He coined the name Cancroma cochlearia for it.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Cochlearius comes from Latin words for a spoon shaped like a snail’s shell.",
+      "on": [
+       "wp:Taxonomy/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nam5",
+      "say": "Today it is placed in Brisson’s genus, Cochlearius, and is the only bird in it.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Among the shrimp it eats are Penaeus and Macrobrachium.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "two names of genera that tell a child nothing; shrimp stand under a picture"
+  },
+  {
+   "say": "The fish it is named with, the sleeper goby, is Dormitator latifrons.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "the first line of Food names the goby in plain words; its Latin name is left out for length"
+  },
+  {
+   "say": "The commission that rules on animal names does not accept Brisson’s Latin names for species; his names for genera it accepts.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "a rule of naming, not a fact of the bird; Its names says whose genus the bird stands in today"
+  },
+  {
+   "say": "Linnaeus gave a short description of his own and pointed to Brisson’s work.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "left out for length; the name he coined is told"
+  },
+  {
+   "say": "The bill’s shape is unique and made for its way of catching prey.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "the lead already says what the bill looks like and how it is used; “unique” would be said of the shape a second time"
+  },
+  {
+   "say": "It breeds in loose colonies.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the article’s opening has a word for half-colonial nesting, its part on breeding says usually in colonies and sometimes alone; the page tells the second, which is the plainer"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Boat-billed heron”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q210341, revision 2570231585: no wingspan among its statements."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Boat-billed heron”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q210341, revision 2570231585: no weight among its statements."
+  }
+ ],
+ "doubts": [
+  "The clutch: the article says two to four eggs twice (its opening and its part on breeding); the figure rests on the second. Wikidata’s 25 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown; the article names no number of days.",
+  "The two clutches of a season: the sentence says they have been recorded, not that every pair lays twice; the name over the figure keeps “recorded”.",
+  "The wingspan: the card prints 76 cm; a page shows only the card’s nest, and neither the article’s sentences nor the item give a wingspan.",
+  "Nesting in colonies: the opening has the bird breed half-colonially, the part on breeding usually in colonies and now and then alone. The page tells the second.",
+  "Where it lives: the opening says mangrove swamps, the part on habitat lagoons of a season and estuaries, with the nests in mangroves. Habitat shows both, each with its sentence.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article was found to speak of a status.",
+  "The map rests on sentences alone. Filled: Peru and Brazil (lives, clause “end”: the opening has the bird live from Mexico south to these two, and they join each other on the map) and Argentina (lives, clause “part”: the sentence on the range names its north-east; filled whole). Not filled: Mexico, the other end of the range, which would stand apart from the three fills; French Guiana, named only for the bird Brisson described, in a sentence about his book.",
+  "The lands between Mexico and Peru: no sentence of the article names one. A second reader noted in round 601 that the article’s list of subspecies names Belize, Honduras, Costa Rica and Panama, and that a caption names Costa Rica. A page cites sentences only, so none of these is drawn, and the line under the map no longer speaks of the lands between.",
+  "Wikidata’s range map image has no source of its own, and a page reads nothing from a map of someone else’s.",
+  "The food pictures: the build holds no picture of a fish, a mollusc or a worm; these are said in the first line of Food. A reader of pictures has yet to hold the five pictures against their words.",
+  "The length of time after sunset (30 minutes) is told in a line: the build has no unit for minutes."
+ ]
+}

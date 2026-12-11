@@ -1,0 +1,1127 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Booming, its mating ritual, is among the things this bird is most famous for.",
+   "key_sha256": "5b6029c63ea4ebea032e9d345d3c0c09d5c6468349542e1d97dec5237719ac67",
+   "note": "\"One of the […]\" carries \"among the things this bird is most famous for\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males display on booming grounds, hoping to draw females; the birds often defend these grounds. Such a ground usually has very short plants or none.",
+   "key_sha256": "0640a6fec80a6339b973fbefa5a83fa5bb0bc35b588a206fee6a147da53dadf6",
+   "note": "The grounds say \"display in hopes of […]\" and \"usually have very […]\"; the line keeps both hedges.",
+   "rests_on": [
+    "wp:Sexual_behavior/p1/s2",
+    "wp:Sexual_behavior/p1/s3",
+    "wp:Sexual_behavior/p1/s5",
+    "wp:Sexual_behavior/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A displaying bird blows up the air sacs on the side of its neck and snaps its tail.",
+   "key_sha256": "8c78bc7eb3eb056dc24627adefd7f54ee740b719fddc2c13bad4f66c08d54983",
+   "note": "\"inflating air sacs […]\" matches the line.",
+   "rests_on": [
+    "wp:Sexual_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The round, bare patch on a grown male’s neck, which he can blow up, is orange.",
+   "key_sha256": "83e940ef882f798af781fc5dc2c43aa2c8bc450e58b22e8509550e51971a9d01",
+   "note": "\"They also possess […] ... is also orange\" follows \"Adult males have...\", so it is said of the grown male.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "stay",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time the males spend displaying there: nearly 2 months",
+   "key_sha256": "8f9370ae7e05a5126a0afb873d34705193b8f12fb74a4a75cdf7d79316ca6ecd",
+   "note": "\"stay on this […]\" matches \"nearly 2 months\" for the males.",
+   "rests_on": [
+    "wp:Sexual_behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "top",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chances to mate that the top one or two males can win: 90%",
+   "key_sha256": "57e0e415a3e7f12b205d473c9851ca336c3d21a750f14fa29dd8925bb3fde209",
+   "note": "\"The one or […]\" keeps both the figure and the \"can\".",
+   "rests_on": [
+    "wp:Sexual_behavior/p1/s9"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the winter packs usually break up in March. Then comes a time of courtship, with strange antics and much booming noise, before the birds quietly pair off.",
+   "key_sha256": "4bd00019375043ea671d599aa685f6073b4320fff50218132a010f78d930debf",
+   "note": "Coues, Key to North American Birds, 1903: \"break up usually in March; ... period of courtship with strange antics and much booming noise before the birds quietly pair off\". The source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 43 cm",
+   "key_sha256": "487e01f33ec7324f06cc4333a74962aa0088e7604028bdfa37a15de718cb0024",
+   "note": "\"Adults are about […]\" gives the same figure with the same hedge.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 69.5–72.5 cm",
+   "key_sha256": "5520c20b6e10f0e7e7e4ba2d7e9a53d5a44971e2fc2be664887649f9452f8a6f",
+   "note": "\"a wingspan range […]\" is the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 700–1,200 g",
+   "key_sha256": "2281f066698060af017f6f892288b6c91b3aee5cf8327fdbd06d65c04678a8fe",
+   "note": "\"weigh between 700 […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes are stocky birds shaped like a chicken, medium to large, with round wings. The tail is short and typically rounded.",
+   "key_sha256": "074db19249ce1ce5438769aa446cba255559a58f010f1e62be53feb9c3577c4f",
+   "note": "The grounds say 'Adults of both […]' and 'short tails which […]'. The line keeps the hedge 'typically'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has orange feathers like a comb above his eyes, and long dark head feathers he can raise or lay along his neck.",
+   "key_sha256": "f5c615e0e7454871f264cdc83184ab063899d74a422b1fc677002ac3bc36dd71",
+   "note": "The grounds say 'Adult males have […]'. 'Long' is a plain word for 'elongated'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female has shorter head feathers, and she has neither the male’s comb nor his orange neck patch.",
+   "key_sha256": "96cd45aff21cd223193fd9ce96dc868797aec97cc4178dba19caeaa9c656e96c",
+   "note": "The grounds say 'adult females have […]'. Leaving out 'yellow' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes prairie best where it has been left undisturbed. Originally it lived in tallgrass prairie.",
+   "key_sha256": "eb27b83007bf19ac8c29caebeb32ea6a44bc3d615b25df8a84a0d2731c6710cf",
+   "note": "The grounds say it 'prefers undisturbed prairie […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can put up with farmland where prairie is mixed in. Where there is more farming, the birds are spread more thinly.",
+   "key_sha256": "f858ac216cf37484bd4cd6a19c91449042cb22270e7f6898cc90b646ff421149",
+   "note": "The grounds say it 'can tolerate […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "prairie",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tallgrass prairie of the United States turned into cropland: over 95%",
+   "key_sha256": "7ce6a1eaa2550b55d2a4f3018c34d3a395c469086b4528e02e3f02e46f4b4e6f",
+   "note": "The grounds say 'More than 95 […]'. 'Over 95%' keeps the figure and the hedge.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds and fruit are its main food. Summer adds insects (beetles, crickets and grasshoppers, for example) and green plants.",
+   "key_sha256": "ddaeb78298a7e6cc9e87b93ef7562e1392d4fd41faa6582df494f7a2326992fa",
+   "note": "The grounds say the diet 'consists primarily […]' and that 'during the summer […]'. 'Main' keeps 'primarily', and 'for example' keeps 'such as'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its food was largely cultivated grain, with seeds, berries and insects as well.",
+   "key_sha256": "9c926cddbc0f301a85de39e2472d9f6eb29ee3e988238f32551d795ed6827149",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says the food 'consists largely of cultivated grain, as well as of a great variety of seeds and berries, and also insects'. The kind of source, the year and 'largely' all match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–17 eggs",
+   "key_sha256": "7eac9a4bf86573453b70f587a191d739e12b06094262f32ee43dbdd331d0af45",
+   "note": "The grounds say 'Hens lay between […]'.",
+   "rests_on": [
+    "wp:Sexual_behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 23–24 days",
+   "key_sha256": "ee811de2a9ecd6c7d6dbc9a790ecdbdf91cf161a27e3478006d5264f3473c19a",
+   "note": "The grounds say 'the eggs take […]'.",
+   "rests_on": [
+    "wp:Sexual_behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mated hen leaves the booming ground. About one mile away she begins building her nest.",
+   "key_sha256": "f9bcf159ebe8eaf26c6d2a43ba019f460c61c49303948839ff12f3d61e92d8c5",
+   "note": "The grounds say \"After mating has […]\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Sexual_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female raises the young. They fledge at one to four weeks and are on their own by week ten to twelve.",
+   "key_sha256": "d3313c3ee29b2fa6b088abef0adf7d2e958f94da4410e61ed9cfdc1618544cd5",
+   "note": "The grounds say \"raised by the […]\"; the spans match.",
+   "rests_on": [
+    "wp:Sexual_behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs as pale greenish-gray, usually unmarked, sometimes very finely dotted with brown.",
+   "key_sha256": "140db9487d5fdd4f8b3aff395cf7497a4e2d2eeffb568b471e99d8ad3b0b8b5f",
+   "note": "Coues, Key to North American Birds, 1903, says \"pale greenish-gray … usually unmarked, sometimes very minutely dotted with brown\". The line keeps both hedges and names the right kind of source and year.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "nests-before",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting success before: 33%",
+   "key_sha256": "98d9c568221af045110f066cd88dabce4dcfa74cbe127c3cb0d8c840ad79febe",
+   "note": "The grounds say \"increased nesting success […]%\", and 33% is the figure before the predators were removed.",
+   "rests_on": [
+    "wp:Threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "nests-after",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "With the egg predators removed: 82%",
+   "key_sha256": "58023ef3f639d9e7c31ade1612faa77215ad34cce1de820903932c23960fa5ab",
+   "note": "The grounds say \"experimental removal of […] … to 82%\". The predators named are the ones that \"increase egg mortality\", so \"egg predators\" is fair.",
+   "rests_on": [
+    "wp:Threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each state is filled whole; the book says its usual range takes them in “wholly or in part”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "a61c0fc963fdf9e2239ec55946e5149710f580eb97f94e308add274570d2cc67",
+   "note": "The book says \"Its usual range includes, wholly or in part\" these states, and the map fills them whole. The map's \"Named in the book, not drawn\" list does hold the unfilled names, among them the Indian Territory.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a North American bird. Once plentiful, it is now extremely rare, or gone, in much of its range.",
+   "key_sha256": "99b964fde1010d022c64cd92159d44e183a7b0a5d9a381040e0d3b683ec9784b",
+   "note": "The grounds say \"This North American […]\", and the line keeps \"much of\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it formerly ranged across much of the United States.",
+   "key_sha256": "e8071ee7700de4d81dd569c9eb8c12497d90819eaa4b7cd5e6d0c69447da5519",
+   "note": "Coues, 1903, p. 739, says it \"formerly ranged across much of the U. S.\"; the source and year are right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. A 1903 book calls it a resident for the most part, wherever found.",
+   "key_sha256": "a78fdc438e0bb3c1b2d51167193bf9b40e09e4ed8e94028496f17566c378d906",
+   "note": "Wikipedia says \"Greater prairie-chickens […]\". The 1903 book says \"a resident bird for the most part, wherever found\", and the line keeps that hedge.",
+   "rests_on": [
+    "wp:Sexual_behavior/p1/s1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Canadian range was Alberta, Saskatchewan, Manitoba and Ontario. Birds are still sighted in the south-central parts of the first two and in southern Ontario, where a sighting is extremely rare.",
+   "key_sha256": "cd2787a35e4bad24d58d6c654a3fe08d3daa545e052b7b710faacdc2a878aeae",
+   "note": "The grounds say the bird was listed as extirpated \"in […])\". They also say \"sightings and encounters […]\", which the line follows.",
+   "rests_on": [
+    "wp:Conservation/p2/s6",
+    "wp:Conservation/p2/s8"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under Canada’s Species at Risk Act the bird was listed in May 2000 as extirpated, meaning gone, from its range in Canada. A Canadian committee confirmed this in November 2009.",
+   "key_sha256": "d451a8e49a7a69111bac00c4dae3cd0af957a2b9ed1531f4f65f602afcde497e",
+   "note": "Grounds: 'In May 2000 […]' and 'again confirmed by […]'.",
+   "rests_on": [
+    "wp:Conservation/p2/s6",
+    "wp:Conservation/p2/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds thought to be left in North America, 2020: about 360,000 birds",
+   "key_sha256": "ded425db1c20bfd5f601af94029d454a24f6ae3ccd158c56a0a6fc9caa39eec4",
+   "note": "Grounds: 'it is thought […]'. The hedge and the year are kept.",
+   "rests_on": [
+    "wp:Conservation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "wis-1929",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wisconsin’s first estimate, 1929: 55,000 birds",
+   "key_sha256": "846e0442b23246f426200678fe853ac200ac78e7feb68730a1d614cf78e09461",
+   "note": "Grounds: 'down from 55,000 […]'. The figure and its name as the first estimate match.",
+   "rests_on": [
+    "wp:Conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "wis-1998",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Booming males, central Wisconsin, 1998: 649 birds",
+   "key_sha256": "c46c30b65f6041fc01183e194cce6f9b472c3a63d928e2d99300c1507fda2f2e",
+   "note": "Grounds: 'a census of […]'.",
+   "rests_on": [
+    "wp:Conservation/p4/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Through history, loss of habitat has been the greatest threat to prairie-chickens. In the 1930s the bird was almost extinct, because of that loss and of hunting.",
+   "key_sha256": "c9e23e2a0ecbd5c8618d119c752a3eee45bc76cfa45c3af4e7b0dee14a5a021e",
+   "note": "Grounds: 'Habitat loss is […]' and 'almost extinct in […]'.",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1800s Illinois alone had millions of them. In 2019 it had around 200 wild birds.",
+   "key_sha256": "0e369c377d559ba498372ace5f364d00b94e1eb2f0d54bc3f3a74c52852ee52d",
+   "note": "Grounds: 'In Illinois alone […]' and 'wild bird population […]'.",
+   "rests_on": [
+    "wp:Conservation/p2/s2",
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ring-necked pheasants put eggs of their own into prairie-chicken nests. Those eggs hatch sooner, and the prairie-chickens then leave the nest, as if their own young had hatched.",
+   "key_sha256": "38ee1ec399debcb9c319de4b963d5aefca9dbd9e21ca7439fbda390f01bd275b",
+   "note": "Grounds: 'Pheasants lay their […]' and 'The pheasant eggs […]'.",
+   "rests_on": [
+    "wp:Sexual_behavior/p2/s7",
+    "wp:Sexual_behavior/p2/s8",
+    "wp:Sexual_behavior/p2/s9"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The prairie-chicken eggs stay unhatched. With nobody sitting on them, the young usually die.",
+   "key_sha256": "c7fb4b0e2400bda92231b51e279e201e3112a307b8b46082b294d1e5d069d837",
+   "note": "Grounds: 'prairie-chicken eggs […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Sexual_behavior/p2/s10"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heath hen, one subspecies of this bird, is extinct. By late 1928 a single male was left, known as Booming Ben. March 1932 was the last time he was seen.",
+   "key_sha256": "f6e6619def4621ab1ed7823997981a37be710368d897e2ac01afe607658072e6",
+   "note": "Grounds: 'By late 1928 […]' and 'last seen in […]'.",
+   "rests_on": [
+    "wp:Conservation_of_subspecies/p2/s1",
+    "wp:Conservation_of_subspecies/p2/s2",
+    "wp:Conservation_of_subspecies/p2/s6",
+    "wp:Conservation_of_subspecies/p2/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In 1840 a steamboat captain saw huge flocks of prairie chickens: by the millions, he wrote, running up and down the river banks until they had worn paths and roads.",
+   "key_sha256": "671f32a1abf0c0da40f425c431c45fc6a4b051a7df6c885c12d07fcb55b7dc13",
+   "note": "The article says the captain saw 'great flocks of […]', but his quoted words that 'by the millions' they ran 'until they had […]' are about 'a mass of […]'. Putting 'he wrote' to prairie chickens, and 'worn' for 'made', goes beyond what the words carry.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the pinnated grouse, and sometimes a boomer.",
+   "key_sha256": "1f44c568e9bc02616fe8e82a8c7cbf7b941a9fd8bfd503d47ed12a9b63557744",
+   "note": "The ground has \"or pinnated grouse\" and \"sometimes called a boomer\", and the line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Common Pinnated Grouse, and the Prairie Hen or Chicken.",
+   "key_sha256": "ceb341445aaba4bff27e75a82029df5dd523c053de8f7341eff4279cc7278e68",
+   "note": "The 1903 Coues entry gives \"Common Pinnated Grouse. Prairie Hen or Chicken.\", and the kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cupido, the second half of its scientific name, recalls Cupid: people thought the neck feathers, which can be raised, looked like his wings.",
+   "key_sha256": "50f70d38128c8abdb65e95f258b32d6a529cc502cda951ea2061ff1264b7220a",
+   "note": "The ground says \"specific epithet cupido […]\". The line's \"people thought\" keeps the hedge \"were thought\", and \"Tympanuchus cupido\" shows cupido is the second word.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Seeds” is Wikipedia’s word; “berries” and “insects” are a 1903 book’s words.",
+   "key_sha256": "d73cfee4056ec2f314c7b1c604981d870d5c5ac4f1177800311b9fadcb0a55e8",
+   "note": "Wikipedia has \"seeds\", and the 1903 book has \"seeds and berries, and also insects\". The beetle picture is judged a \"stand-in\" for \"insects\", which the line rightly marks.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an experiment that removed predators such as opossums, raccoons and striped skunks, which studies found to raise the loss of eggs.",
+   "key_sha256": "5873e65693f5cec255a99e9f90cddf352cf71322226daf5c8eee5864e030be89",
+   "note": "The ground says \"mesopredators such as […]%\". The line leaves out \"significantly\" but adds nothing.",
+   "rests_on": [
+    "wp:Threats/p2/s1",
+    "wp:Threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “formerly ranged across much of the U. S., in open country, to the Atlantic coast in some latitudes”, and the map does not draw it: a range of former days: the book says where the bird once ranged, not where it is found; and a coast is no area of the map’s set.",
+   "key_sha256": "6c238283a193359daa75655f3d967fd4d3712bfb3798421fd21c129c8089209c",
+   "note": "The book's words \"formerly ranged across much of the U. S. ... to the Atlantic coast in some latitudes\" describe a former range, and they name a coast rather than an area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “a bird of the Mississippi Valley at large, S. to some portions of Texas and Louisiana, and in the other direction extending in the Great Lake region into Ontario”, and the map does not draw it: the valley of a river, which no area of the map’s set names, and the ends of the range: the book says how far it reaches to the south and how far in the other direction, and an end is not a place of its own.",
+   "key_sha256": "7eadc6f809a75cd91af05918b042c3e12aae1d35aa95b3c88da3da87fe52514d",
+   "note": "\"S. to some portions of Texas and Louisiana\" is a southern limit. But \"extending in the Great Lake region into Ontario\" can be read as saying the bird is found in part of Ontario, so calling it only \"an end ... not a place of its own\" is not clearly carried by the words.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Indian Territory”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "48f9fdb1b1872c6656684fec19661675e1131147c9f78350aa8ff0afc79fd1fd",
+   "note": "The book lists \"the Indian Territory\" in the usual range, and the map's words do not draw it. The map's set of names is not given here, so I judged only what the grounds show.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a 1903 book’s list of the usual range in its day: fourteen states, and of the United States only these. Today the bird is extremely rare, or gone, in much of its range; no line below says in which states. North America as a whole is not filled, nor is Canada, where the bird is listed as gone from Alberta, Saskatchewan, Manitoba and Ontario.",
+   "key_sha256": "ea769119ac553fe8e7ad31528f98ce363b9065ab7b1b657134d5d98271eca6e2",
+   "note": "The book's list \"Kentucky ... Arkansas\" holds fourteen states, with \"wholly or in part\" covered by the partial-area rule. \"extremely rare or […]\" and \"listed ... as extirpated in […])\" carry the rest, and the map's words fill only those states.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:Conservation/p2/s6",
+    "wp:Conservation/p2/s8",
+    "wp:Conservation/p2/s6",
+    "wp:Conservation/p2/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1998 census counted booming males only, so the two rows are not the same kind of count.",
+   "key_sha256": "1d04db5afd4957310d1eabc8a544af13fc8bde57584b0b29f944fbc1de122773",
+   "note": "The 1998 ground is \"a census of […]\", while the 1929 figure is a first estimate of 55,000. The two rows are different kinds of count.",
+   "rests_on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kentucky” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "08fe744a98f120ddce6fc21d8955b9d2b447f2876defcb343c3e27634be69e47",
+   "note": "Coues (1903) says \"Its usual range includes, wholly or in part, Kentucky\", so the bird is found there. \"In part\" means the book may cover only part of the state, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ohio” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "781f1fda65fc8c609826c03af2e93839d80db58232ca9ab83030cc04fa46d8f0",
+   "note": "Coues (1903) names Ohio in the bird's \"usual range … wholly or in part\". That the book may mean only part of the state is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0eebbde73922a1e448eb9b875a9a24ba7e9a59f205771d4a02bbede2133d3658",
+   "note": "Coues (1903) names Indiana in the bird's \"usual range … wholly or in part\". That the book may mean only part of the state is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Illinois” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0fa93fb11c1790fb9cd2a1b68a9416e7c568bed92a41d57a8c4ec6fce37f93db",
+   "note": "Coues (1903) names Illinois in the bird's \"usual range … wholly or in part\". That the book may mean only part of the state is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Michigan” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe1f744c39b5571e9bd96472c2e01241670f763512c543e11dcd2b39ac3a8d82",
+   "note": "Coues (1903) names Michigan in the bird's \"usual range … wholly or in part\". That the book may mean only part of the state is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wisconsin” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "acfcdc906f60aeb211ccafdca1d99b46a7d0fd8614a3946705c0cc55e72c232d",
+   "note": "Coues (1903) names Wisconsin in the bird's \"usual range … wholly or in part\". That the book may mean only part of the state is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Minnesota” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e44a1a0a6c17146c793d81b798d096fc25d3283586adc47d81f105a5a6cce902",
+   "note": "Coues (1903) names Minnesota in the bird's \"usual range … wholly or in part\". That the book may mean only part of the state is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Dakota” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a298c5783c5de207c6e0af365dc582424482aa547d7076f1a50994368d05cf45",
+   "note": "\"N. and S. Dakota\" is a shorter name for North Dakota and South Dakota, and the book puts it in the bird's \"usual range … wholly or in part\". That only part of the state may be meant is allowed.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Dakota” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "289acdcfdbb15cb4ec608db0b7e4752da3edf172361f00ebcbc8b8201d058983",
+   "note": "\"N. and S. Dakota\" is a shorter name for North Dakota and South Dakota, and the book puts it in the bird's \"usual range … wholly or in part\". That only part of the state may be meant is allowed.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iowa” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d6b8f2a9a85f0750ca38b52bc86a5442b7d47cbb9217a47dea45a181643f80d8",
+   "note": "Coues (1903) names Iowa in the bird's \"usual range … wholly or in part\". That the book may mean only part of the state is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kansas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f7b8e05df8904175a4e476af961a312c419afb2696d3d4b706b6381c3b1b3998",
+   "note": "The book says \"Its usual range includes, wholly or in part, ... Kansas\", so the bird is found there. That it may mean only part of the state is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nebraska” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dce49d11e309c2fdd1c41aea60f2aab3f714460adfbfdbb94a08bbcf9fdccc72",
+   "note": "The book says \"Its usual range includes, wholly or in part, ... Nebraska\". The bird is found there, which carries \"Lives\"; a partial range is allowed by the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Missouri” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "46458c9abe2fe3d810fa0aafb7e2d2cc05bda7fbd04f2b7883f691efece40dc9",
+   "note": "The book says \"Its usual range includes, wholly or in part, ... Missouri\". This names the state as within the bird's range, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arkansas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Kentucky, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, N. and S. Dakota, Iowa, Kansas, Nebraska, Missouri, Arkansas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "25b313731a3b73747878a3d02caade262246c4a15bd3938b76eccd08ba9a20db",
+   "note": "The book says \"Its usual range includes, wholly or in part, ... Arkansas\". The state is named as part of the usual range, which carries \"Lives\"; a partial range is no fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0bfc2c42081fed493a6a9e25acad57126720df8603e00945a8b5a03213a6ae43",
+   "note": "\"once abundant but […]\" describes decline but states no Red List status or year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c42d8bc3e1f4c071cb7f1d468e69c08c96576917934adfb589e0e9dfcec5e424",
+   "note": "The sentence speaks of the heath hen's extirpation by 1870 and a relict population […]. It states no Red List status.",
+   "rests_on": [
+    "wp:Conservation_of_subspecies/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "aafb594fb15e417854e1bf03ad8175c5545174c004f6216ebfd478c5a9628a66",
+   "note": "\"one of the […]\" is said of the Attwater's prairie chicken, a subspecies. It is not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Conservation_of_subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The booming ground",
+   "key_sha256": "533925fbffd7a3adc2c85ed3a9a854ed6be356a5d76e2d334a9926ee62783be8",
+   "note": "The grounds speak of booming grounds (\"the area in […]\"), the displays and the courtship booming. The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Sexual_behavior/p1/s2",
+    "wp:Sexual_behavior/p1/s3",
+    "wp:Sexual_behavior/p1/s5",
+    "wp:Sexual_behavior/p1/s8",
+    "wp:Sexual_behavior/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Sexual_behavior/p1/s6",
+    "wp:Sexual_behavior/p1/s9",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "84e87299323d32e61a880b0702ef29cafa4a8236cdc3e7eed69a0b2088be621c",
+   "note": "\"Adults are about […]\": the figure is a length, so the row name fits.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "836a99ab4a16eec67be9ebc1300992a1cf2fae9dabf035eadb6d07131b18bcb2",
+   "note": "\"a wingspan range […]\": the figure is the wingspan, so \"Its wings, spread\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "51c487ce0b89715c3702c1fee672b0c800451c276b019a32d810309515399cc5",
+   "note": "The title 'Size and look' fits what stands under it: length (about 43 cm), wingspan (69.5–72.5 cm), weight (700–1,200 g) and the plumage lines. It claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "e6d1f8e496330fe56a23e377119212ddb8da1074bdd1b265b5695122818c13a5",
+   "note": "The grounds cite Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 740. That is a book of 1903, as the label says.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each state is filled whole; the book says its usual range takes them in “wholly or in part”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "c96fc35ce7c8e6895a3698cce41f679c7dea1e4615534141ccd90bf397979ccb",
+   "note": "The book says \"Its usual range includes, wholly or in part,\" these states, and the map fills each one whole. The map's own words carry a \"Named in the book, not drawn\" list, which matches what the line says \"About this map\" holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In 1840 a steamboat captain saw huge flocks of prairie chickens. He wrote of river banks that were a mass of birds, quail or partridges as he called them, there by the millions and running up and down until paths and roads were made.",
+   "key_sha256": "e610a762fa9082f3e0e27c90f0bc87aced6da6b51876fa544da10483505cf43b",
+   "note": "The grounds say \"great flocks of […] ... in 1840\", \"a mass of […]\" and \"there they were […]\". The line's \"quail or partridges as he called them\" follows from the sentence that frames his words as speaking of prairie chickens; dropping Bird's Point is an omission, not a fault.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “a bird of the Mississippi Valley at large”, and the map does not draw it: the valley of a river: no area of the map’s set has that name.",
+   "key_sha256": "08bbe2598df34299e24c094903f8e7f0f8b39d6d9a47bb50422cffeb15b9224c",
+   "note": "\"a bird of the Mississippi Valley at large\" names the valley of a river, which is not an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “S. to some portions of Texas and Louisiana”, and the map does not draw it: a limit (“S. to”): the book says how far south the range reaches, and only in some portions of the two states.",
+   "key_sha256": "745934f2bd97d9b4e4f457f5c5abc0e1e6303109b34430b628cd76448a56d37f",
+   "note": "\"S. to some portions of Texas and Louisiana\" is a southward limit, and it is hedged to \"some portions\" of the two states, as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in the other direction extending in the Great Lake region into Ontario”, and the map does not draw it: a direction: the book says how far the range extends the other way, as “S. to” says for the south; its own list of the states of the usual range, which the map fills, does not name Ontario.",
+   "key_sha256": "645ee5d05909e0f640dec12aa60a95ebb43342e8171e156a17852971631c6e90",
+   "note": "\"in the other direction extending in the Great Lake region into Ontario\" is a direction set against the \"S. to\" limit. The list on p. 740 (\"Kentucky ... Arkansas, and the Indian Territory\") does not name Ontario.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a 1903 book’s list of the usual range in its day: fourteen states, and of the United States only these. Today the bird is extremely rare, or gone, in much of its range; no line below says in which states. North America as a whole is not filled, nor is Canada, where the bird is listed as gone from Alberta, Saskatchewan, Manitoba and Ontario.",
+   "key_sha256": "58daa8da520df050712d8e07f797c99ec9f33fd10c5aad26e2b5f4024454316f",
+   "note": "The 1903 list names fourteen states (with N. and S. Dakota counted as two) plus the Indian Territory, which is not drawn. \"has become extremely […]\" and \"listed ... as extirpated in […])\" carry the rest of the line.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "range1",
+    "wp:Conservation/p2/s6",
+    "wp:Conservation/p2/s8",
+    "wp:Conservation/p2/s6",
+    "wp:Conservation/p2/s7"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "food2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book says its food was largely cultivated grain.",
+   "key_sha256": "3f8be02943c4299bf490ccfef43b6520910b2db21ef96590cbedbd553dbe0467",
+   "note": "Coues 1903 says \"The food of this bird consists largely of cultivated grain.\" The line leaves out the seeds, berries and insects, which is allowed.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In 1840 a steamboat captain saw huge flocks of prairie chickens. Birds by the millions, quail or partridges as he called them, ran up and down the rivers until paths and roads were made.",
+   "key_sha256": "6efc6b22024ada0e8035e5c0c4d7e86cdae8aa5d1bd9395cf00e35f02a789241",
+   "note": "The grounds say the captain recalled \"great flocks of […]\" in 1840, \"a mass of […].\" The line adds nothing to this.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus cupido",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "From an experiment that removed predators such as opossums, raccoons and striped skunks.",
+   "key_sha256": "4b3b7e77c30f4133b50e9200d02d585e2a3795d246faffaf68b478b8b182a323",
+   "note": "The grounds say \"experimental removal of […]\") raised nesting success \"from […]%\", which are the figures beside the note.",
+   "rests_on": [
+    "wp:Threats/p2/s1",
+    "wp:Threats/p2/s1"
+   ]
+  }
+ ]
+}

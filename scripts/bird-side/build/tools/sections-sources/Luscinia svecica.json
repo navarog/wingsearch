@@ -1,0 +1,26 @@
+{
+ "bird": "Luscinia svecica",
+ "files": {
+  "sections/wikipedia/Bluethroat.html": {
+   "url": "https://en.wikipedia.org/wiki/Bluethroat",
+   "fetched": "2026-12-07T20:30:22Z",
+   "bytes": 203113,
+   "sha256": "f2f79c6ecfa0ba3c67eb7d7fb4b1a29b7b7ad45cd8d35299f24816cb253d077a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26578.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26578.json",
+   "fetched": "2026-12-07T20:30:43Z",
+   "bytes": 197119,
+   "sha256": "5881162f34082cbff3306b9880c8850143d25d68ad8fa19db042693cc609cd80",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26578.html": {
+   "url": "https://www.wikidata.org/wiki/Q26578",
+   "fetched": "2026-12-07T20:30:33Z",
+   "bytes": 704261,
+   "sha256": "dedccd050d2ae62fb3a27ac421847924ab3200aeb6f5cc2b50dc7fe755e35ac4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

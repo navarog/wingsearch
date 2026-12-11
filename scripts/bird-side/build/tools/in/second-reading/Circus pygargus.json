@@ -1,0 +1,96 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals with a curly apostrophe (MONTAGU’S HARRIER.); second line in capitals and small capitals as type style (CIRCUS CINERÁCEUS, large C only), acute accent over the A present, then (Montagu). in ordinary type.",
+   "words": "MONTAGU’S HARRIER. Circus cineráceus (Montagu)."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "This species, first distinguished from the Hen-Harrier by Montagu, is smaller and more slender than that bird, with proportionately longer wings; and in any stage of plumage it may infallibly be recognized by the outer web of its 5th primary having no emargination."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The St. Petersburg district and the Gulf of Finland appear to mark the extreme northern breeding-limits of this Harrier; but it is abundant in summer in Central and Southern Russia, and on the steppes of the latter a few remain throughout the winter."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It seldom visits Heligoland, and is not numerous in Denmark or Northern Germany; but to the central and southern districts of the latter it is a regular visitor, arriving in March and leaving in October; while in Holland, Belgium, and many parts of France it is more or less common; large flocks often congregating at the time of migration."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "A considerable number breed in the Spanish Peninsula and other parts of the south of Europe, passing through in autumn and again in spring, and many are killed in Malta on their migrations to and from Africa."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Apostrophe in Montagu’s is curly in print and in the words.",
+   "words": "Montagu’s Harrier also nests in Morocco and Algeria, while in winter it visits the Canaries and occurs in Africa as far south as Cape Colony."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In Asia its range extends to Turkestan and the south-west of Siberia in summer, and to India, Ceylon and Burma in winter."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The nest is often a mere hollow lined with dry grass and bordered with twigs, in the middle of a small clearing in gorse or heather, and, on the Continent, in a field of grain; but in the fens it is more substantially built of sedge."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Raised decimal points in 1·7 and 1·3 in print and in the words; colon after reddish-brown and comma after measurements both present.",
+   "words": "The 4–5 eggs, laid at intervals of two or three days, towards the end of May, are usually pale bluish-white, but sometimes spotted with reddish-brown: measurements, 1·7 by 1·3 in."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Like other Harriers, this species eats small mammals and birds, but its food consists principally of grass-snakes, vipers, lizards and other reptiles, large insects, such as grasshoppers and locusts, and, during the season, eggs of ground-nesting birds."
+  },
+  "nest6-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "I once took two unbroken",
+     "picture_has": "I once took: two unbroken (a small colon-like mark after 'took' at the line end)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. At the very end of the first line, close after 'took', the picture shows two small dots one above the other, like a colon. It may be a speck on the scan or a risen space that took ink rather than a point of the text (a colon makes no sense there), but it cannot be read for certain, so it is reported and not passed. All letters and the other points agree.",
+   "words": "From the crop of a male I once took two unbroken eggs of the Crested Lark, and the crushed remains of others.",
+   "then": "kept: enlarged to 300 %, the mark after “took” is two faint grey points at the right-hand edge of the type, lighter than the ink of the letters; no colon can stand there in the sentence; it is a mark of the press or of the scan and no point of the text, and the first reading stands"
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The flight is very light and elegant."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The adult male has the upper parts slate-grey, with a black bar across the secondaries; tail-feathers greyish, with five dark bars, except on the middle pair; throat and breast ash-grey; lower parts white streaked with rufous."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised decimal points in 19·25 and 15·4 in print and in the words.",
+   "words": "Length: male about 18 in., wing 14 in.; female 19·25 in., wing 15·4 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing 14 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised decimal point in 15·4 in print and in the words.",
+   "words": "wing 15·4 in."
+  },
+  "number3-1": {
+   "same": true,
+   "words": "Length: male about 18 in."
+  },
+  "number4-1": {
+   "same": true,
+   "words": "Length:"
+  },
+  "number4-2": {
+   "same": true,
+   "note": "'female' ends the first line and '19·25 in.,' begins the second; raised decimal point in print and in the words.",
+   "words": "female 19·25 in."
+  }
+ }
+}

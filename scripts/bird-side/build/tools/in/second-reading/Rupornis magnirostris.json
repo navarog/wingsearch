@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The apostrophe in NATTERER'S is the curved printer's apostrophe, as in the words.",
+   "words": "ASTURINA NATTERERI. (NATTERER’S BUZZARD-HAWK)."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The apostrophe in Pelzeln's is the curved printer's apostrophe, as in the words.",
+   "words": "As will be seen from von Pelzeln’s list, Natterer collected a large number of this species in various parts of Southern and Inner Brazil; but the specimens referred to as obtained by him at Barra do Rio Negro are more probably referable to the true A. magnirostris."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print has 'Neuweid' with that spelling, as the words give it.",
+   "words": "Prince Max. of Neuweid, tells us this Hawk is one of the commonest birds of prey in all the provinces of Brazil which he visited, and was met with in the open districts as well as in the forests."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It appears to frequent most such parts of the country as are varied with bushes, woods and roads, and may be often seen perched on the branch of a moderately sized tree, watching for its prey, which consists of all sorts of small animals."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In its crop Prince Max. usually found grasshoppers, and the remains of birds, mice, and other small mammals."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The flight and cry of this bird are stated to resemble those of the European Buzzard."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "We have, therefore, thought it better to call the present bird nattereri, after the illustrious Naturalist who first appreciated the differences between the two species."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "'under-' stands at a line end with 'surface' on the next line, so the print cannot show whether the hyphen belongs to the word; the words give 'under-surface'.",
+   "words": "The name magnirostris must therefore be retained for the Guianan representative of this section of the genus, from which the present species may be easily distinguished by the rich rufous colouring of the under-surface, particularly of the flanks and thighs."
+  }
+ }
+}

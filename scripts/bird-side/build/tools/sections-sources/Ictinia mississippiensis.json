@@ -1,0 +1,26 @@
+{
+ "bird": "Ictinia mississippiensis",
+ "files": {
+  "sections/wikipedia/Mississippi_kite.html": {
+   "url": "https://en.wikipedia.org/wiki/Mississippi_kite",
+   "fetched": "2026-12-07T15:10:24Z",
+   "bytes": 186191,
+   "sha256": "efce61f9e2534022c6100788678092f3ff867b294c840cb80be249db704717d6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1262840.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1262840.json",
+   "fetched": "2026-12-05T02:43:32Z",
+   "bytes": 138497,
+   "sha256": "431183301ac8905d82c4c1e1417a548607d977e8b344cdda73f2b092f72f7fb8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1262840.html": {
+   "url": "https://www.wikidata.org/wiki/Q1262840",
+   "fetched": "2026-12-07T15:10:34Z",
+   "bytes": 512219,
+   "sha256": "e6eb26323812c46f5574c2366dbeab9069c315b59b8529018ec3cca84b745096",
+   "licence": "CC0 1.0"
+  }
+ }
+}

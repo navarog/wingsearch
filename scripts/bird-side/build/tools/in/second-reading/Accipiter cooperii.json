@@ -1,0 +1,39 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Names are set in small capitals in the print (type style, not counted). The stress mark after 'coo' is printed as a slanting prime-like mark; the words give it as a straight apostrophe (mark present in both). The apostrophe in COOPER'S is printed curly, as in the words.",
+   "words": "A. coo'peri. (To Wm. Cooper. Figs. 452, 453.) Cooper’s Hawk. Chicken Hawk (a name shared by species of Buteo.) Big Blue Darter."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The sentence runs across a full-page figure in the cut-out; all words are present above and below it.",
+   "words": "In either species, the yellow of the cere and feet is often or usually obscured with greenish."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Temperate N. Am. at large, and southward; one of the common “chicken” Hawks, and a fellow of great audacity and prowess, preying on birds up to the size of Grouse and domestic poultry."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nesting substantially as described for velox, but the choice of a site is more variable in height and kind of tree, and the structure is relatively smaller; also, the nest of some other Hawk, or of a Crow, is often utilized."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Three or four eggs are the usual nest-complement, but the number ranges from 2 to 6; in the Northern and Middle States they are laid in May, in the Southern also in the latter part of April, and in some localities they are found fresh in June."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The chief differences are: crown of adult usually appreciably darker slate than back; white scapular spots smaller, fewer, or wanting; in high plumage the upper parts clearer bluish, while the breast has a fine glaucous bloom overlying the rufous and white ground-color; tail more decidedly"
+  },
+  "look1-2": {
+   "same": true,
+   "words": "white-tipped."
+  },
+  "eggs1-1": {
+   "same": true,
+   "words": "The ground is bluish-white, faintly tinted with livid or greenish-gray, rarely quite greenish; if marked, it is usually with faint, sometimes almost obsolete, blotches of drab, liable to be overlooked without close inspection; but a good many specimens are found with decided, though still dull and sparse, spots and scrawls of pale brown."
+  }
+ }
+}

@@ -1,0 +1,854 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "This woodpecker is a very large one. On a grown bird, whitish lines run from the bottom of its bill down its neck and over its shoulders.",
+   "key_sha256": "9084ac564122b8648f6b383f451f29315722c012416ef1675b19ee28accb2994",
+   "note": "The grounds say adults have whitish lines 'down the neck […]' but add that south-eastern birds 'commonly lack the […]'. Read alone, the line drops that exception, though item lead2b gives it separately.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lineatus in its scientific name is Latin. It means marked with lines, or lined.",
+   "key_sha256": "73722f8c9af4c7f91c4633b2be9d9880de1954ab0158683cf4017189bee7ab10",
+   "note": "'lineatus is Latin […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds from the south-east of its range often have no line on their shoulders.",
+   "key_sha256": "48aa4b7e8979af81c8b1e97d2f9299792da466fd75e7bb760cd9e180058b0888",
+   "note": "'individuals from the […]'; 'often' keeps the hedge of 'commonly'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A close relative, the pileated woodpecker, lives in Canada and the United States, and the two look alike.",
+   "key_sha256": "058a28c0079063f7d143f7574deb2b73eb35c7af1fa01e1ce34585123d7f4ade",
+   "note": "'resembles the closely […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 31.5–36 cm",
+   "key_sha256": "4176ae98f19fbd294317b884251955b25daad578f86243071ff211307d6f8045",
+   "note": "'is 31.5 to […] ... long': the number, unit and span match, and the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are mostly black on top, with a red crest. Underneath they are whitish, with heavy black bars.",
+   "key_sha256": "1a8e4ade8218edca0bef50e233ba40ad0c6e0d7ae38a61d8c56c2f7a2d0c628d",
+   "note": "'Adults are mainly […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they fly, white shows on their wings.",
+   "key_sha256": "b323786e96fd6fb7995e1fd3a404b6b728f05271a3064b1630ce754e439b3e41",
+   "note": "'They show white […].'",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has a red forehead, and a red line from his bill to his throat. On a grown female these parts are black.",
+   "key_sha256": "65e2d8d8eb567ef4b3eedc158f5d9f1e37a61b9b315202c8ec39f0828f973313",
+   "note": "'Adult males have […]' and 'In adult females […].'",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female usually have a black bill, but birds with a pale one turn up regularly.",
+   "key_sha256": "40037bf988d9f133e81cb53fe441ae044f1ca4336a3c379bf095b247ee10da53",
+   "note": "'typically black in […]'; 'usually' keeps the hedge of 'typically'.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives along the edges of forests and in other open woods.",
+   "key_sha256": "fa778f7c193ecc34b51f7e47d30d7ed14083287713abdf25f737ee5cc3c43bef",
+   "note": "'habitat of this […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mountains are not its usual home. Now and then, though, it has been recorded in uplands, for example in Colombia’s Serranía de las Quinchas.",
+   "key_sha256": "e2a76b8c22a861815a42ee960be658caf53e081d234af1e1982cc77836b59df0",
+   "note": "Matches \"not generally a […])\"; the hedges \"generally\" and \"occasionally\" are kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mainly eats insects, above all ants and beetles with their larvae, termites and caterpillars.",
+   "key_sha256": "39d27ef642fef7640b44590ea01cc0ffc0a7b4e36468a1e76b01f3ae64bae4e5",
+   "note": "\"mainly eat insects […]... caterpillars\"; \"mainly\" is kept and leaving out the orthopterans is no fault.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nuts, berries and fruits are eaten too, and some seeds, for example those of Clusia rosea and Heliconia.",
+   "key_sha256": "b4a04f83dfed85213c129a55897202a6bb7c9c2c885395959a4ea39cd142bb53",
+   "note": "\"some seeds, such […]\"; the hedge \"some\" and the \"for example\" are kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "e61d0b22d41bebf807e531e624cdb24da92d49d97f5bf47ae324a7cddcce8f8b",
+   "note": "\"Clutch size ranges […]\"; the figure and span match, and leaving out the Trinidad figure is no fault.",
+   "rests_on": [
+    "wp:Ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest’s height above ground: 2–27 m",
+   "key_sha256": "a5bd9dd621a6dfa249b06da9d198a4b8c93a654cd4eed7dc04d5c32ce6d6612c",
+   "note": "\"from 2 to […] ... above the ground\" for nest cavities; the figure, unit and span match.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nest-d",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Depth of the nest: about 45 cm",
+   "key_sha256": "7b5a942206ca27808f0c01401b770c759153d4b27769598cd2e6f97b933dae97",
+   "note": "\"about 45 cm […]\"; the figure, unit and hedge \"about\" match.",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nest-e",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The way in, across: about 9 cm",
+   "key_sha256": "9fccd37b3f33e0e82cc7d956a049402a57e4b485a633e657e6f07620104f7b4a",
+   "note": "\"an entrance about […]\"; \"the way in, across\" is the entrance diameter, and \"about\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both the male and the female dig the nest hole, in a dead tree.",
+   "key_sha256": "0ec1bf208ca143262ed78b41ad77af8e6acaa147cafc7a17e8796da375625a9f",
+   "note": "\"Both sexes excavate […]\" and \"Nest cavities are […]\".",
+   "rests_on": [
+    "wp:Ecology/p3/s2",
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Panama it breeds in March and April, in Belize in April and May, and in Trinidad and Suriname from February to April.",
+   "key_sha256": "5a79573d6f2d1cad1bb15c0e4e8c6cfa74369158e07973c108bfd43ecf874924",
+   "note": "\"breed March–April […]\"; the places and months match.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. Both parents sit on them.",
+   "key_sha256": "013f33ccfc467b2f0c202f1ce4d9c629becd00eb49ede369aa585680df4c8031",
+   "note": "\"Three white eggs […]\"; leaving out the number of eggs is no fault.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the chicks, about once an hour, with food they have swallowed and bring back up. Most of the feeding is the female’s work; the male keeps guard at the nest meanwhile.",
+   "key_sha256": "15739a0a6094db7094812b4e13132117077851cf0c4a1070e29936bafcc967c1",
+   "note": "The grounds say 'fed about once […]'. The line keeps the 'about'.",
+   "rests_on": [
+    "wp:Ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both drum.",
+   "key_sha256": "1d8223f07630b13a1818679a4771e26f126187e25cd26d3657457b17bbfab92d",
+   "note": "'Both sexes drum.'",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is found far and wide, yet it is wary.",
+   "key_sha256": "2a9176a83b4d7016edc6eebffeb2d3f9139b31a37ac0b9ee46c60720c0a19e4f",
+   "note": "'this widespread but […]'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looking for insects in trees, it chips out holes, and these are often quite big.",
+   "key_sha256": "3e9bdbde7e3d50aac57c9f0e0e9b662268a637babb7a1c5c496ffed93c296a73",
+   "note": "'chip out holes […]'. The 'often' is kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Mexico is filled whole, though the sentence names only its south. Belize, Panama, Trinidad and Suriname are each filled whole: the sentence names each land alone.",
+   "key_sha256": "3ada0c618ad346c8f1baa96f830453fbb56267cbef5e32199086607b26b71b2e",
+   "note": "Mexico filled whole for 'southern Mexico' is stated honestly, and Belize, Panama and Suriname are named alone in the breeding sentence. But the map fills 'Trinidad (main part)', so saying Trinidad is 'filled whole' may claim more than the legend shows.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year, and breeds, from the south of Mexico to the north of Argentina, and on Trinidad.",
+   "key_sha256": "eb5220856441f9834bbf889f3ee2b337c51f7371f16ec74c9eb54e94b4fd53d4",
+   "note": "'a resident breeding […]'. 'Resident breeding' carries both 'stays all year' and 'breeds'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are believed to be going up.",
+   "key_sha256": "00e1b107519a30029d6f46fc98cb4da9e9dbbaa3bda1d299666143a6266a3dce",
+   "note": "'The population of […] hedge 'believed' is kept.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has estimated how many there are.",
+   "key_sha256": "bf30d30f336a004ca15bbc20b0e28ab3fec251fc4631ec94e7e0688b9db300a6",
+   "note": "'Neither has an […].'",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No particular threat to it has been found.",
+   "key_sha256": "e88b01c589f27341970911aa4c832ec059d2897781faa5456cc8744d23a2816b",
+   "note": "'No specific threats […].'",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It has a double. Over most of its range, the bird it is most likely to be taken for is the crimson-crested woodpecker, which is like it in size and plumage.",
+   "key_sha256": "fe446033cfc2c3116547509319b0ad26c16127b4d4c51c1c11f68e7640ec38e9",
+   "note": "The grounds say only 'most likely confused […]'. 'It has a double' can be read as near-identical, which is more than 'similar'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female crimson-crested has a much broader pale line on her face, and her white shoulder lines join on the lower back in a V.",
+   "key_sha256": "0bd3e9bd4c82e8da59b9c8b43d5b5f612c3dca473d3f805e7e24779788c68f3a",
+   "note": "The grounds say \"the light face […]\")\" of the crimson-crested female. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night only the male sits on the eggs. By day, male and female take turns of two to three hours.",
+   "key_sha256": "0da318a21f1386ae2c4001a50c43ed9ed60c9c438f584366ba5bcd7f582f905c",
+   "note": "The grounds say \"take 2- to […]\", which the line restates faithfully.",
+   "rests_on": [
+    "wp:Ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two things are not on record for this bird: how long its eggs take to hatch, and how long its chicks need until they fledge and leave the nest.",
+   "key_sha256": "9431aef979439f5c95d8a8fd0b544a10c0fe980237757c1b53dc20156b9639b8",
+   "note": "The grounds say \"Incubation and fledging […].\" The line's \"not on record\" says the same, and describing fledging as leaving the nest is only a plain gloss.",
+   "rests_on": [
+    "wp:Ecology/p3/s7"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a zoologist from France, described it in 1760. The specimen he worked from had been collected at Cayenne in French Guiana.",
+   "key_sha256": "0b645fc30283d91776947d09f81e9ecaf117784a2a7d27589b354786a4c5a601",
+   "note": "The grounds say \"In 1760 the […]\", which matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1766 Carl Linnaeus, a naturalist from Sweden, gave it the two-word name Picus lineatus, citing what Brisson had written.",
+   "key_sha256": "f8c1503517ab2dc47ea0b7bb79c9f58346f4b093b391613213386188b440c73c",
+   "note": "The grounds say \"in 1766 the […]\", which matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dryocopus, the genus it is placed in, was set up in 1826 by Friedrich Boie, a German naturalist.",
+   "key_sha256": "2a7c605a9636e7852489df00a68a9a1ce40eefc141f3c7fd233a47976da635e4",
+   "note": "The grounds say \"Genus Dryocopus was […]\", and the IOC and Clements place the bird in Dryocopus.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s11",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Lineated woodpecker”, the revision of 7 December 2026: no sentence gives one. Wikidata, item Q1269603, as it stood on 2 December 2026: no wingspan.",
+   "key_sha256": "b7ad5f684fc92f9c3b269654b14fd0413897921740999f97a69639f2e5d2fefe",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan; the only figures are length, nest size, heights and body mass. The Wikidata statements hold no P2050 wingspan."
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s, each marked as the weight of a grown bird.",
+   "key_sha256": "7cc2b66b5ddc3dd3f96f9327a3b7bb3ede2d4e79b9d663b086186219b6f5578f",
+   "note": "Both Wikidata mass statements (194 g for the male, 173 g for the female) are marked \"object of statement has role: adult weight\".",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “beetles”. Insects are the main food; seeds and berries come with them.",
+   "key_sha256": "00839fc6fce0cedf35d6de1d1810b6f2a683d0de5cf06bffa3e067521263e4c6",
+   "note": "Only the beetles picture is judged a \"stand-in\" (a scarab), and the source says \"They mainly eat insects ... with some seeds ... and fruits, berries\". \"Come with them\" keeps seeds and berries secondary to insects.",
+   "rests_on": [
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is deeper than the bird is long.",
+   "key_sha256": "76a05e5988349905136ee77df873886a1a7aa3306c1e69dc7f8b0b912a201643",
+   "note": "The nest is \"about 45 cm […]\" and the bird is \"31.5 to […]\" long. Even with the \"about\" hedge, 45 cm exceeds the greatest length of 36 cm.",
+   "rests_on": [
+    "wp:Ecology/p3/s3",
+    "wp:Ecology/p3/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Mexico is filled whole, though the range only begins in its south. Argentina, in whose north the range ends, is left plain: on this map it would stand far apart from the other fills. Not filled either: Colombia (named for occasional records in uplands), French Guiana (where the bird that Brisson described was collected), Canada and the United States (the home of another woodpecker).",
+   "key_sha256": "e19a2821a4738f88f209417c3cf14bbd7800b64e02a07854e13b042586c79c5d",
+   "note": "Every claim matches its ground. The sentences say \"from southern Mexico […]\", Colombia appears only as \"occasionally been recorded […]\", Cayenne is where Brisson's \"specimen collected\" came from, and the pileated woodpecker is \"of the United […]\". The map's fills are Mexico, Belize, Panama, Trinidad and Suriname, so Argentina would indeed stand apart from them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:Ecology/p1/s2",
+    "wp:Taxonomy/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d25ef2531111b92e38fd875f8c2d82d0fec022ba698b2c943e89d69aa3a1ee09",
+   "note": "\"a resident breeding […]\" names Mexico as an end of the breeding range, which carries Breeds. The fill covers the whole of Mexico though the sentence means only its south, which the page's note admits.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bb85bdf437c4c4e501013fd07ce13048741d0e747a03d6fb7454ce87b4525b38",
+   "note": "\"breed ... April–May in Belize\" says the bird breeds in Belize, with no hedge.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "46fd04267a125637f3f0d896e7cd73e9399fe6af41d30c6bfa46a3ed7b8a645a",
+   "note": "\"breed March–April […]\" says the bird breeds in Panama, with no hedge.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2024747f86d53069d846c544a2540dbfaa05ef7936f0ab7519c0eaaa760a4f86",
+   "note": "\"breed ... February–April in Trinidad\" says the bird breeds on Trinidad, with no hedge.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Suriname” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Suriname”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "40acd27b420f374279afbaca4cc579314ae741052a043a30abe551029d44fef1",
+   "note": "\"breed ... February–April in […]\" says the bird breeds in Suriname, with no hedge.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "389597da6c3782674beb57acabe68646d7fa5b411bee66dcae9af4b2c7bb5352",
+   "note": "The sentence says only that the IUCN \"has assessed the […]\". It states no status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c9cecb992cf6f93c4198c03282341d4c782473d63c11804964a390662b819691",
+   "note": "\"Both are assessed […]\" agrees with \"least concern\" and gives no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lines in its name",
+   "key_sha256": "dbd973a019983918cdde5ca4089c4b88ad65fa4f8d31fb1b8f275449ecc25edb",
+   "note": "The part tells of the \"whitish lines from […]\" and says lineatus means \"lined\" or […]\", so the lines are both on the bird and in its name. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Taxonomy/p1/s7",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "d750e71a009c1e1a5a395bdb08002036a8a80fc0a91d25e122a0987e85efb0bd",
+   "note": "Wikidata gives mass 194 gram, marked \"male organism\" and \"adult weight\", which is a grown male's weight.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "f674f69e9e81f9e5f5426a50855093c5ecc7502b9cde0d99973b204e0171fe2d",
+   "note": "Wikidata gives mass 173 gram, marked female organism, role adult weight; \"A grown female's weight\" says no more than that.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c7b79bad734fe38da47066a0dcc99317f1fc461e7b0df2ac9f01b192de54733e",
+   "note": "The title covers the length (31.5 to 36 cm), the weights and the plumage and bill lines, and each line keeps its source's hedges (\"mainly\", \"typically\", \"regularly\").",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Trinidad it is 2 to 3.",
+   "key_sha256": "b886d5fdc90f612bb5c7df23d6e7c4bb146f58f4f1043f00ec6ba83b0f65c861",
+   "note": "\"Clutch size ranges […])\" carries \"In Trinidad it is 2 to 3.\"",
+   "rests_on": [
+    "wp:Ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s own length",
+   "key_sha256": "067cc26ba8655820aa4ca5fa832104c28ce5caa61cc9c5f3080bd9d8bdccca83",
+   "note": "\"The lineated woodpecker […] ... long\" is a measure of the bird's own length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "1ad4177fc920d45f62cf81c0d0edec8b44021e5f3dd584ad5933144ee2a09da6",
+   "note": "The block quotes Wikipedia's words \"The call ... is a loud […]\", so \"Its call, in Wikipedia's words\" is accurate.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "adcb7fa67df1713f30219c050d112a4c39f7b08a5cdc8ae2f13ebc3ff73c086f",
+   "note": "The block holds the call (voice), and drumming, wariness and chipping out holes (behaviour), so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s1",
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "This woodpecker is a very large one. On a grown bird, whitish lines run from the bottom of its bill down its neck and over its shoulders, though birds from the south-east of its range often have no line on the shoulders.",
+   "key_sha256": "27b47706549f281eba0a8a50a346255941361e8a3a33ae4baf6600bcd4251150",
+   "note": "The grounds say \"very large woodpecker\" and \"whitish lines […]\". \"Often\" fairly renders \"commonly lack the […]\" for south-eastern birds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the sentence names only its south. Belize, Panama and Suriname are each filled whole, and Trinidad without Tobago: the sentence names these lands by themselves.",
+   "key_sha256": "fbbbf8ffea03c631255276253c8402c551517be51314e20d83792865798cd959",
+   "note": "The line rightly says the sentence names only \"southern Mexico\" while the whole of Mexico is filled. \"breed … in Panama, … in Belize, and … in Trinidad and Suriname\" names those lands by themselves, and Trinidad is filled without Tobago, as the legend shows.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Over most of its range, the bird it is most likely to be taken for is the crimson-crested woodpecker, which is like it in size and plumage.",
+   "key_sha256": "c2063e11d35ed9a60bbf48c41f0afb2953dae62de1545a68ab56388cf59d7a7b",
+   "note": "The line restates \"In most of […]\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The lines in its name",
+   "key_sha256": "e7754bad124de132fe22a97e3b637956eb9f4b203cefc00e4d95732bc3149cf2",
+   "note": "The grounds give \"whitish lines\" on the bird and lineatus meaning \"lined\" or \"marked […]\". They never say the name was given for those neck and shoulder lines, which the title \"The lines in its name\" can be read to claim.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Taxonomy/p1/s7",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryocopus lineatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Marked with lines",
+   "key_sha256": "12845c870659593840c2c4d8338b3d64613cb1f6eac3f2f08d6b75879713d5a8",
+   "note": "The title quotes the gloss of the name ('lineatus is […]\"'). It also fits the lines the section describes, 'whitish lines from […]'. Birds that lack the shoulder line still have the neck lines, so the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Taxonomy/p1/s7",
+    "wp:Description/p1/s2"
+   ]
+  }
+ ]
+}

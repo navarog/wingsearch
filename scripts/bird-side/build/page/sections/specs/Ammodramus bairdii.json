@@ -1,0 +1,705 @@
+{
+ "bird": "Ammodramus bairdii",
+ "slug": "bairds-sparrow",
+ "name": "Baird's Sparrow",
+ "sources": {
+  "wikipedia": "Baird%27s_sparrow",
+  "wikidata": "Q1593784"
+ },
+ "why": [
+  "The lead is the long gap in the bird’s record. The article has Audubon describe it in 1843 and no one record it again for 29 years; the writer of the 1903 book calls it long almost unknown until he found it breeding in Dakota. Two sources tell one story, each from its own side.",
+  "The article is short (33 sentences), so the page is small and uses nearly all of it. It has no picture: the packet names no figure of the book. The numbers are few: length and wingspan stand on one ruler, the clutch and Wikidata’s two weights are figures. The running on foot, the bison and the book’s song are the fun facts. The map is the book’s Dakota with four lands from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "29 years without a record",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "John James Audubon first described this sparrow in 1843, in North Dakota. After that, nobody recorded the species again for 29 years.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The writer of a 1903 book says the sparrow was long almost unknown, until he found it breeding in profusion in Dakota. He took 75 specimens there in the summer of 1873.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, generally",
+       "stat": {
+        "id": "len",
+        "fig": "12",
+        "unit": "cm",
+        "as": "generally about 12 cm",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "A 1903 book, naming no unit:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1",
+         "from": "Length 5.10–5.85, averaging 5.67",
+         "to": "Length 5.10–5.85, averaging 5.67"
+        }
+       }
+      },
+      {
+       "kicker": "An adult weighs",
+       "stat": {
+        "id": "weight",
+        "fig": "17–21",
+        "unit": "g",
+        "as": "17–21 g",
+        "on": [
+         "wp:Description/p1/s7"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread, usually",
+       "stat": {
+        "id": "span",
+        "fig": "23",
+        "unit": "cm",
+        "as": "usually around 23 cm",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "This sparrow is small and brown, with streaks. Down the middle of its crown runs a broad ochre stripe: a unique mark, by which it can be told from others.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its face is yellow-brown with subtle black markings. On its chest, brown streaks form a narrow band.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "alike1",
+      "say": "It is a larger bird than LeConte’s sparrow, with no orange on its face. Henslow’s sparrow is very like it in colour and pattern, but this bird has no green on its face.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Young birds have similar colours, but often more streaks. Adult males and females are similar in size.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in grassland. It relies on three kinds of prairie in southern Canada and the north of the United States: tallgrass, mixed-grass, and the moister fescue prairie.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab-book",
+      "say": "A 1903 book gives its home as the Central Plains.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Land where woody plants grow, and farmed land, generally do not suit it.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food on the ground: there it picks up insects and the seeds of grasses.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "usually two to six white-gray eggs",
+        "on": [
+         "wp:Reproduction/life_cycle/p1/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "eggs 5",
+         "to": "eggs 5"
+        }
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "hatch-w",
+        "wd": "P2067:1"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground, in a hollow or in a tuft of grass. It is usually of grass and has two layers, the inner one of finer material.",
+      "on": [
+       "wp:Reproduction/life_cycle/p1/s1",
+       "wp:Reproduction/life_cycle/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest-book",
+      "say": "A 1903 book calls the nest very hard to find: a slight structure of grasses and weed-stalks, about 4 inches across.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white-gray, with brown spots.",
+      "on": [
+       "wp:Reproduction/life_cycle/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs-book",
+      "say": "A 1903 book has them white, irregularly speckled and blotched with pale and dark reddish-browns, and laid in June and July.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "This is an altricial bird: after it hatches, it needs its parents’ care to survive.",
+      "on": [
+       "wp:Reproduction/life_cycle/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh-book",
+      "say": "A 1903 book finds it quite like the Savanna Sparrow in its general habits and in its look in life. It mixes freely, the book says, with those sparrows and with three other birds, named there as Otocorys, Anthus spraguei and Calcarius ornatus.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "alike-sav",
+      "say": "The Savannah sparrow has heavier streaks, and one more white mark on its head.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "colony",
+      "say": "Their nests are grouped loosely, in small colonies.",
+      "on": [
+       "wp:Reproduction/life_cycle/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-ND",
+       "US-SD"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest3",
+       "from": "breeding in profusion in Dakota",
+       "to": "breeding in profusion in Dakota"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "Central Plains",
+       "to": "Central Plains"
+      },
+      "why": "plains, which are no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "N. to the Saskatchewan",
+       "to": "N. to the Saskatchewan"
+      },
+      "why": "a limit (“N. to”): the book says how far north the range reaches, not that the bird fills a land of that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "E. to Red River of the North",
+       "to": "E. to Red River of the North"
+      },
+      "why": "a limit (“E. to”), told by a river"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "S. to Nebraska",
+       "to": "S. to Nebraska"
+      },
+      "why": "a limit (“S. to”): the book says how far south the range reaches, not that the bird lives all through that state"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat2",
+       "from": "S. to Texas, New Mexico, Arizona, and Chihuahua in migration",
+       "to": "S. to Texas, New Mexico, Arizona, and Chihuahua in migration"
+      },
+      "why": "a limit (“S. to”): the book says how far south the bird goes in migration"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat2",
+       "from": "W. to Rocky Mts.",
+       "to": "W. to Rocky Mts."
+      },
+      "why": "a limit (“W. to”), told by a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "habitat2",
+       "from": "casually beyond, in Idaho, Oregon, and Washington",
+       "to": "casually beyond, in Idaho, Oregon, and Washington"
+      },
+      "why": "the book says the bird is there only casually: a straggler’s places"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Dakota”; the map fills North Dakota and South Dakota, each whole: the site’s own match of an old name. The book’s other words are not drawn: the Central Plains are no area of the map, and the rest are limits of the range (“N. to”, “E. to”, “S. to”, “W. to”) or lands the bird reaches only casually.",
+    "on": [
+     "nest3",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "South Central Canada"
+     }
+    },
+    {
+     "area": [
+      "US-MN",
+      "US-MT"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Minnesota",
+      "to": "Montana"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North Dakota and South Dakota are filled from a book of 1903, as breeding land. The other fills rest on sentences of Wikipedia’s, and each land is filled whole: Canada, though the sentence speaks of its south central part; Mexico, though it speaks of the north; Minnesota and Montana, where the bird is found in summer. The United States’ southern tip, a winter home in the second line below, is not filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native lands are Canada, the United States and Mexico. It migrates.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Summer is spent breeding on tall grass prairie, in south central Canada and the north central United States. Winter is spent in northern Mexico and at the United States’ southern tip, close to Texas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "On migration it may be seen anywhere across the Midwest of the United States. In summer it is found most often in Canada, Montana, Minnesota, South Dakota and North Dakota.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng-book",
+      "say": "A 1903 book has it go south in migration to Texas, New Mexico, Arizona and Chihuahua, and casually west beyond the Rocky Mountains, in Idaho, Oregon and Washington.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are down from what they once were, and some concern is felt about how the species stands.",
+      "on": [
+       "wp:Conservation_status_and_threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The prairies it relies on are now shrinking.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "As this habitat dwindles, many animals whose way of life depends on it are in peril.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Keeping its original habitat matters: habitat that people make anew does not suit these birds.",
+      "on": [
+       "wp:Conservation_status_and_threats/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "When habitat is broken into pieces, conditions can turn against the sparrows; more nest parasitism is one example.",
+      "on": [
+       "wp:Conservation_status_and_threats/p1/s3",
+       "wp:Conservation_status_and_threats/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Faced with danger or a possible predator, this sparrow may escape by running away on foot instead of flying off.",
+      "on": [
+       "wp:Reproduction/life_cycle/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The number of these sparrows that breed goes up and down from one year to the next.",
+      "on": [
+       "wp:Reproduction/life_cycle/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The most likely reason is a changing environment: wildfires, drought, and herds of American bison on the move.",
+      "on": [
+       "wp:Reproduction/life_cycle/p2/s1",
+       "wp:Reproduction/life_cycle/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book calls its song peculiar and writes it down as “zip-zip-zip-zr-r-r-r”: two or three tinkling syllables, then a trill.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is named after Spencer Fullerton Baird, an American naturalist.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book’s heading names it “Baird’s Sparrow. Prairie Sparrow.” and notes “To Prof. S. F. Baird” beside the scientific name.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Wikipedia’s article gives it the scientific name Centronyx bairdii. Its family there is Passerellidae, its order Passeriformes.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata says it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number, without a readable name"
+  },
+  {
+   "say": "A 1903 book gives an “extent” of 8.60–9.85, on average 9.50.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit and does not say that the extent is the spread of the wings; the article’s wingspan stands, and the book’s length is shown in its own words"
+  },
+  {
+   "say": "A 1903 book measures the eggs as 0.80 × 0.60.",
+   "on": [
+    "size2"
+   ],
+   "why": "no unit is named, and the article gives no size of the egg to set it beside"
+  },
+  {
+   "say": "It is a bird of North America.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the range lines name its three countries, which says more"
+  },
+  {
+   "say": "A 1903 book has its range reach east to the Red River of the North and south to Nebraska.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "limits of the range in 1903; they stand in the box “About this map” as places not drawn, and the range has three lines already"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The scientific name: the card has Ammodramus bairdii, the article Centronyx bairdii, and the 1903 book’s heading “P. (C.) baird'i”, which the passage does not spell out. The page’s head shows the card’s name; Its names tells the article’s as the article’s.",
+  "The gap in the record: the article’s 1843 and 29 years lead to 1872; the 1903 book’s writer found the bird in Dakota in the summer of 1873. The page tells both and does not say that they are one event, or that the writer made the first new record.",
+  "The length: the article has about 12 cm, with “generally” before it (the name over the figure carries that word). The 1903 book’s length is 5.10–5.85 with no unit named; if inches are meant it lies above the article’s figure. It is shown under the figure in the book’s own words, with the note that no unit is named, and is not turned into centimetres.",
+  "The weight: the article gives 17–21 g; Wikidata’s 18.4 gram, marked as an adult weight, lies inside it and is shown under it. Wikidata’s other mass, 2.21 gram, is marked as a birth weight and stands under Nesting as that.",
+  "The wingspan: the article’s figure of around 23 cm stands alone; the card prints 23. The 1903 book’s “extent” has no unit and is not shown.",
+  "The clutch: the article has usually two to six, the 1903 book 5. Both are shown. Wikidata’s “litter size” is 4.2, no whole number, and is not shown.",
+  "The eggs’ colour: the article says white-gray with brown spots, the 1903 book white with speckles and blotches of reddish-browns. Both are shown, each as its source’s.",
+  "The sentence on the Savannah sparrow does not say against which bird it is more heavily streaked; the page keeps the comparison open as the sentence does and sets it under the book’s line that likens the two birds.",
+  "Hard words kept because the sources do not explain them: altricial (the sentence itself adds the need of care after hatching) and nest parasitism.",
+  "The line on broken-up habitat rests on two sentences: the one on fragmentation names no habitat by itself, the one before it does.",
+  "The map, the book: only “Dakota” is a land of the map’s set (drawn as North Dakota and South Dakota, as breeding land). The line of the range in the book is all limits: Nebraska, Texas, New Mexico, Arizona and Chihuahua follow “S. to”; Idaho, Oregon and Washington are places it reaches casually; the Saskatchewan and the Red River are rivers. None is filled.",
+  "The map, the article: Canada is filled as “Breeds” for the sentence on the summer breeding habitat (clause “part”: its south central part), Mexico as “Winters” (clause “part”: the north), Minnesota and Montana as “Lives” (clause “named”) for the sentence that has the bird found there most often in summer; that sentence does not say that it breeds there, so the legend’s word is the weaker one. Both countries are filled whole, far more land than the bird uses; the line under the map says so. Not filled: the United States as a whole (the fill would cover the book’s Dakotas, and the sentence only calls the bird native there); the Midwest (the sentence says the bird may be spotted there on migration: a hedge); Texas (the sentence places the winter land near Texas, not in it).",
+  "The status: Wikidata’s Least Concern carries the year in which Wikidata looked it up, 2025. The article gives the same status and no year; its sentence before that one speaks of some concern and of lower numbers, which the page tells in a line of Conservation.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), “diel cycle: diurnality” (its source is given only as an item number) and the litter size of 4.2 (a fraction).",
+  "The page uses nearly every sentence of this short article, each in the site’s own words; little was cut for length."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status_and_threats/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status_and_threats/p1/s1",
+   "why": "it speaks of concern and of lower numbers; it names no status and no year"
+  }
+ ]
+}

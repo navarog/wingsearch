@@ -1,0 +1,102 @@
+{
+ "bird": "Oenanthe deserti",
+ "fills": [
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "North Africa, Egypt, Nubia",
+   "fact": "map1"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Persia, Afghanistan",
+   "fact": "map2"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Persia, Afghanistan",
+   "fact": "map2"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "In winter the bird occurs in North-western India",
+   "fact": "map3"
+  },
+  {
+   "area": "SOL",
+   "kind": "winters",
+   "words": "Somali-land and Abyssinia",
+   "fact": "map4",
+   "why": "“In winter the bird occurs”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "ETH",
+   "kind": "winters",
+   "words": "Somali-land and Abyssinia",
+   "fact": "map4",
+   "why": "“In winter the bird occurs”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "SAU",
+   "kind": "breeds",
+   "words": "Saudi Arabia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "lives",
+   "words": "Central Asia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRQ",
+   "kind": "winters",
+   "words": "Iraq and Pakistan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "winters",
+   "words": "Iraq and Pakistan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MNG",
+   "kind": "lives",
+   "words": "Mongolia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "obtained on three occasions in Great Britain",
+   "why": "the book has the bird there only as a wanderer, got three times: a straggler’s land is not filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "Arabia",
+   "why": "the old name is a whole peninsula’s, and no one area of the map’s set is that peninsula",
+   "fact": "nd2"
+  },
+  {
+   "words": "Palestine",
+   "why": "the Palestine of a book of 1899 is a region of that time; the page does not match it to a land of today, and draws nothing for it",
+   "fact": "nd3"
+  },
+  {
+   "words": "the plains of Turkestan up to an elevation of over 12,000 feet, and the mountain ranges to the north of Kashmir",
+   "why": "no area of the map’s set has the name Turkestan, and the rest is ranges of mountains, placed by a direction from Kashmir",
+   "fact": "nd4"
+  }
+ ]
+}

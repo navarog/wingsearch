@@ -1,0 +1,71 @@
+{
+ "bird": "Monticola solitarius",
+ "fills": [
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "found in France, Portugal, and Spain; it also occurs in the south of Germany",
+   "fact": "map1"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "lives",
+   "words": "found in France, Portugal, and Spain; it also occurs in the south of Germany",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "found in France, Portugal, and Spain; it also occurs in the south of Germany",
+   "fact": "map1"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "found in France, Portugal, and Spain; it also occurs in the south of Germany",
+   "fact": "map1"
+  },
+  {
+   "area": "EGY",
+   "kind": "lives",
+   "words": "Egypt, Algeria, Northern Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "DZA",
+   "kind": "lives",
+   "words": "Egypt, Algeria, Northern Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "Egypt, Algeria, Northern Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "even in India",
+   "fact": "map3"
+  },
+  {
+   "area": "MLT",
+   "kind": "lives",
+   "words": "what I saw of it in Malta",
+   "fact": "map4"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in Savoy",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "Palestine",
+   "why": "an old name: the Palestine of an 1873 book is no one area of the map’s set, and by a ruling of 7 Dec 2026 on that name it is not drawn",
+   "fact": "nd2"
+  }
+ ]
+}

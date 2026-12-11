@@ -1,0 +1,704 @@
+{
+ "bird": "Thinocorus rumicivorus",
+ "slug": "least-seedsnipe",
+ "name": "Least Seedsnipe",
+ "sources": {
+  "wikipedia": "Least_seedsnipe",
+  "wikidata": "Q1259564"
+ },
+ "why": [
+  "The lead is what the bird’s name says: it lives on seeds. The article has it feeding mostly on seeds and on plants alone in the wild, and the writer of the 1888–89 book opened many gizzards to make sure of it. The packet names no figure of the book, so the page opens without a picture.",
+  "The article is short (34 sentences), so the 1888–89 book carries the flocks, the hiding on the ground, the map and one of the fun facts. Of Wikipedia’s own words the page shows only the clutch as written and one word under a food picture. The two weights are Wikidata’s and stand on a ruler; the temperatures are told in lines, for the build has no unit for them."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The seed-eater",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The least seedsnipe lives up to its name: it feeds mostly on seeds. It eats leaves and buds as well, and in the wild it eats nothing but plants.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The writer of a book of 1888–89 opened the gizzards of many scores of these birds, to be sure that they never eat insects. Nothing was in them but seed, usually clover-seed, and tender buds and leaves, mixed with tiny bits of gravel.",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "quote": "food3"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Captive seedsnipes, though, are known to have eaten mealworms.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s, and each is marked there as an adult’s."
+     }
+    },
+    {
+     "line": {
+      "id": "small1",
+      "say": "No other bird in its family, the Thinocoridae, is as small.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1",
+      "say": "Its tail is short and its wings are long and pointed. The bill is ash-coloured and cone-shaped, like a finch’s or a sand grouse’s.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "male1",
+      "say": "Grown males are grey on the face, neck and breast. Black lines at the middle of the throat make the shape of a T turned upside down.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "legs1",
+      "say": "Its legs are dull greenish yellow, and so are its toes.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "A book of 1888–89 describes it as buffy brown above, marbled and banded with black, and white beneath, with a black collar on the breast, a dark brown bill and yellow feet. It gives these measures:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "meas-book",
+      "quote": "size1",
+      "from": "whole length 6·5 inches",
+      "to": "tail 1·9."
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its natural homes are temperate grassland, high-altitude grassland of the tropics or subtropics, and pasture land.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Other places where it can be found run from sandy beaches to open steppe; some open deserts in the north of Chile are among them.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1888–89 says that a flock wintering on the pampas always picks a patch of whitish earth with scanty, withered plants as its feeding-ground.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dry1",
+      "say": "Seedsnipes are well suited to dry country: between 20 °C and 36 °C their loss of water does not go up.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "dry1b",
+      "say": "This species can still get rid of heat when it is as hot as 42 °C, by letting water evaporate.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "“Seeds” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It has been watched feeding from a crouch: it quickly snaps off bits of plants and swallows them whole.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It also stretches up to bite the tops off grasses and tall herbs.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "four eggs",
+        "on": [
+         "wp:Nesting/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The eggs are laid in a plain scrape for a nest. Whenever the female leaves, she buries it, using her feet and not her bill.",
+      "on": [
+       "wp:Nesting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "why1",
+      "say": "The main reason for covering the nest is most likely to hide it from predators; control of temperature probably plays a part as well.",
+      "on": [
+       "wp:Nesting/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are sat on by the female alone.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "If there is loose, dry plant material about, she covers the hatchlings with it until she comes back.",
+      "on": [
+       "wp:Nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "booknest",
+      "say": "The writer of a book of 1888–89 met a few of these birds in the valley of Rio Negro in summer, but could not find their nests.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1888–89 says they usually go about in flocks of about forty or fifty birds, flying fast and keeping very close together.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "On the ground, the same book says, the birds of a flock are always much scattered.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The 1888–89 book finds them so unwilling to fly up that a person can walk or ride through the flock. Each bird creeps into a little hollow in the ground, or behind a tuft of grass, to escape notice.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "On the whitish earth where a winter flock feeds, the book says, the grey birds crouch without moving and match the ground so closely that they are very hard to make out.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "When it lands, says the 1888–89 book, it drops its body straight onto the ground and sits close. When it rises, it rushes off suddenly with a snipe’s wild, hurried flight and sharp, scraping alarm-cry.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "legs2",
+      "say": "The book calls its legs and feet extremely small and feeble, scarcely able to bear the weight of the body.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Males commonly call from a perch on a bush that stands out, or on a fence post. Their courting call is a fast run of notes, something like pu-pu-pu, and very like a Common Snipe’s.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "PER",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Western Peru",
+       "to": "Western Peru"
+      }
+     },
+     {
+      "area": "BOL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Bolivia",
+       "to": "Bolivia"
+      }
+     },
+     {
+      "area": "CHL",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "Chili",
+       "to": "Chili"
+      }
+     },
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "Argentina",
+       "to": "Argentina"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "range1",
+       "from": "These birds inhabit Patagonia",
+       "to": "to the pampas in winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "Patagonia",
+       "to": "Patagonia"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "migrating north to the pampas in winter",
+       "to": "migrating north to the pampas in winter"
+      },
+      "why": "a direction (“north to”) and plains; no area of the map’s set is named for the pampas"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "In the valley of Rio Negro",
+       "to": "In the valley of Rio Negro"
+      },
+      "why": "the valley of a river, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Peru is filled whole, though the book names only “Western Peru”. Chile is filled for the book’s “Chili”; Bolivia and Argentina are filled as the book names them. “About this map” lists what the book names that is not drawn: Patagonia, the pampas and the valley of Rio Negro.",
+    "on": [
+     "range2",
+     "range1",
+     "nest1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1888–89 and shows Peru, Bolivia, Chile and Argentina as lands where the bird lives; the first line below says that it breeds in all four. Peru is painted whole, though the book names only “Western Peru”. The book’s Patagonia, its pampas and the valley of Rio Negro are not filled by themselves: the map has no area for them. Brazil, Uruguay, the Falkland Islands, Ecuador and Antarctica are not filled: the second line below gives only records of the bird there. South America as a whole is not filled either, though that line calls the bird common across it; the map shows only the four lands the book names.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "nd1",
+     "nd2",
+     "nd3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in four lands: Peru, Chile, Bolivia and Argentina.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "It is common across South America. There are records of it from Brazil, Uruguay, the Falkland Islands and Ecuador, and even from far-off Antarctica.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 says these birds live in Patagonia and migrate north to the pampas for the winter, arriving there in April.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is extremely large, and in southern Patagonia it is among the most common birds.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "Its numbers appear to be stable, the IUCN finds.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is very seldom seen drinking. Succulent plants give it most of the water it needs, if not all.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It visits beds of a flower named Calceolaria uniflora to eat fleshy growths that sit on the lower lip of each flower. As it feeds, it carries pollen from flower to flower.",
+      "on": [
+       "wp:Diet/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Stand still in the middle of a flock, says a book of 1888–89, and the birds soon give themselves away. They answer one another with strange notes: like pigeons cooing, like loud taps on hollow ground, and other sounds that seem to come from under the earth.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1888–89 calls it the “Common Seed-snipe”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Eschscholtz described the bird in 1829.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Thinocorus, the genus name, is built from Greek for sand or desert and a Latin word, itself from Greek, for lark.",
+      "on": [
+       "wp:Etymology/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4",
+      "say": "The species name, rumicivorus, is made from Latin words for sorrel and for eater.",
+      "on": [
+       "wp:Etymology/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article puts its metabolic rate 38% under that of other birds of like weight that are not passerines.",
+   "on": [
+    "wp:Behavior/p2/s3"
+   ],
+   "why": "“metabolic rate” and “non-passerine” are hard words that no source in hand explains to a child of ten"
+  },
+  {
+   "say": "Its thermoneutral zone runs from 33 °C to 38 °C.",
+   "on": [
+    "wp:Behavior/p2/s2"
+   ],
+   "why": "a term the page cannot explain from its sources; the line on shedding heat rests on the same sentence"
+  },
+  {
+   "say": "Unlike most Charadriiformes it has a gizzard, a crop and long caeca in its gut.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "three hard words that no source in hand explains; the gizzard is told of in the lead, in the old book’s words"
+  },
+  {
+   "say": "The article estimates the range at about 1,300,000 and writes the unit as km.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "km measures a length; whether an area is meant the page cannot tell from the sentence, so the figure is not shown (see the doubts)"
+  },
+  {
+   "say": "It has three subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the article names them only in a list, which a page does not cite, and the bare number says little to a child"
+  },
+  {
+   "say": "Its eyes are dark grey.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a small detail; Size and look has four tiles already"
+  },
+  {
+   "say": "Covering the nest seems to have arisen in the seedsnipe family by itself.",
+   "on": [
+    "wp:Nesting/p1/s4"
+   ],
+   "why": "needs the history of a whole family of birds explained; not for a child of ten"
+  },
+  {
+   "say": "The article’s first sentence calls it a xerophilic species.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a hard word that the article does not explain; Habitat says in plain words that seedsnipes are suited to dry country"
+  },
+  {
+   "say": "It is well suited to browsing.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "the two lines on how it feeds show as much"
+  },
+  {
+   "say": "The 1888–89 book likens the way it sits close to the ground to a “Goatsucker”.",
+   "on": [
+    "food1"
+   ],
+   "why": "an older name of another bird that no source in hand explains"
+  },
+  {
+   "say": "The 1888–89 book: wing-feathers black with white edges, tail black with a broad white tip.",
+   "on": [
+    "size1"
+   ],
+   "why": "the line on the book’s description keeps to the main colours"
+  },
+  {
+   "say": "Wikidata: a “litter size” of 4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the same number as the article’s clutch, which stands as the figure"
+  },
+  {
+   "say": "Wikidata: a mass of 8 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the ruler shows the two adult weights; a hatchling’s weight beside them would need a line that no source carries"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Least seedsnipe”, the revision of 3 October 2025: no sentence gives one, and neither do its list, its captions or its box. Wikidata, item Q1259564, as it stood on 21 August 2026: no wingspan. Sclater & Hudson, 1888–89, vol. 2, pp. 176–177: the length of one wing only (“wing 3·9”); no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The weight: Wikidata gives 49 gram for the male and 60 gram for the female, each marked as an adult weight; they stand on the ruler. The article gives no weight of the bird outright: its sentence on the metabolic rate speaks of other birds of like mass and puts about 50 g in brackets. Wikidata’s 8 gram is marked as a birth weight and is not shown.",
+  "The clutch: the article’s figure is an average, a hedge the generator does not know, so the name over the figure carries it (“on average”). Wikidata’s “litter size” of 4 agrees and is not shown a second time.",
+  "Days on the eggs: Wikidata has 26 days, but its source is a work this site links and never copies, so it is not shown. The article gives none.",
+  "What the female buries: the article’s sentence can be read of the eggs or of the scrape they lie in. The page says “it”, the nest with what lies in it; the next sentences speak of covering the hatchlings and of covering the nest.",
+  "The bill and the legs: the article has an ash-coloured bill and dull greenish-yellow legs and toes, the 1888–89 book a dark brown bill and yellow feet. Each stands as its source’s.",
+  "The throat: the article has black lines that form an upside-down T, the book a broad line on each side of the throat that joins in the middle of the neck and widens into a collar. The page takes them for one pattern in two wordings and shows both.",
+  "Insects: the book’s writer says they never eat insects; the article says wild birds eat plants alone but captive ones have been known to take mealworms. Both stand in the lead.",
+  "Seedsnipes or this species: the article’s sentence on the loss of water from 20 °C to 36 °C speaks of seedsnipes, the next one of this species. The page keeps each sentence’s own subject.",
+  "Temperatures: the build has no unit for degrees Celsius as a figure, so the two temperatures are told in lines. No request was written: a writer of one bird writes only its spec.",
+  "The range as a figure: the article estimates it at about 1,300,000 and gives the unit as km, which measures a length. The page does not show it.",
+  "The map, Peru: the book’s line names “Western Peru”, a part for which the map’s set has no area. Peru is filled whole by the rule of names (a part fills the land), and the line under the map says so. The article names Peru whole as a breeding land.",
+  "The map, Chile: the book writes “Chili”, taken as the older spelling of Chile. The whole land is filled (the area CHL, with its far islands), as the guide says where the book names no far part by itself.",
+  "The map, Argentina: filled for the book’s “Argentina”; the legend gives as its ground the account’s words that the birds inhabit Patagonia and go north to the pampas in winter. Patagonia, the pampas and the valley of Rio Negro have no area in the map’s set and are listed as not drawn.",
+  "The map, the kind: the book says only where the bird is found, so the four lands are “Lives”. The article says it breeds in all four; a sentence may not paint over a book’s fill, so the line under the map says it instead.",
+  "The map, lands not filled: Brazil, Uruguay, Ecuador, the Falkland Islands and Antarctica are named by the article only as places where the bird has been recorded; that is taken as a hedge, like “reported”, and they are not filled. South America as a whole, which the same sentence says the bird is common across, is not filled either: the generator refuses a fill of Wikipedia’s that would paint over the book’s four lands, and the continent would show far more than the four breeding lands.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The book’s names: “Common Seed-snipe” and “Chili” are shown as the book writes them, in quotation marks, and are not explained. The passages speak as “I”; the page says “the writer”, for they name none.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "names the IUCN for the trend of the numbers; it states no status and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

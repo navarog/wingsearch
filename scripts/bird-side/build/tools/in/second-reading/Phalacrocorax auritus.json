@@ -1,0 +1,202 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines agree; the plate number reads CCCCXVI with four C. The scientific name and MALE are set in capitals and small capitals (type style); a handwritten pencil cross stands before PHALACROCORAX and is not print.",
+   "words": "THE DOUBLE-CRESTED CORMORANT. Phalacrocorax dilophus, Swains. PLATE CCCCXVI.—Male.",
+   "read_again": {
+    "same": true,
+    "note": "Three lines of heading. Line 1 in full capitals with hyphen and full stop, as the words. Line 2 is set in capital and small capitals (large P, the rest small capitals), then a comma and italic 'Swains.'; line 3 'PLATE CCCCXVI.' in full capitals, a long dash, then 'Male.' in capital and small capitals. A faint grey slanting cross or tick stands just before the P of line 2; it is lighter than the type and looks like a pencil mark by a reader, not print, but I cannot be certain it is not a printed sign.",
+    "words": "THE DOUBLE-CRESTED CORMORANT. Phalacrocorax dilophus, Swains. PLATE CCCCXVI.—Male."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "A small speck like a short dash stands between 'of' and 'May'; it looks like a blemish of the paper, not a printed mark.",
+   "words": "To the low islands above alluded to, the beautiful Cormorant represented in the plate before you, resorts each spring, for the purpose of breeding. It arrives from the south about the beginning of May, or as soon as the waters of the Gulf are sufficiently free of ice to enable it to procure food.",
+   "read_again": {
+    "same": true,
+    "note": "All words and marks agree. A short faint dash-like speck stands between 'of' and 'May' in line 3; it is lighter and shorter than a printed hyphen and looks like a flaw in the paper, not a mark of punctuation.",
+    "words": "To the low islands above alluded to, the beautiful Cormorant represented in the plate before you, resorts each spring, for the purpose of breeding. It arrives from the south about the beginning of May, or as soon as the waters of the Gulf are sufficiently free of ice to enable it to procure food."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The winter it spends on our eastern coasts, but it rarely proceeds farther south than the Capes of North Carolina, about which it meets its southern friend the Florida Cormorant, on whose dominions, however, it does not venture.",
+   "read_again": {
+    "same": true,
+    "words": "The winter it spends on our eastern coasts, but it rarely proceeds farther south than the Capes of North Carolina, about which it meets its southern friend the Florida Cormorant, on whose dominions, however, it does not venture."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The print has 'fresh-' at a line end and 'water.' on the next line, so the cut-out cannot show whether the hyphen belongs to the word (fresh-water) or only divides it (freshwater). The letters agree.",
+   "words": "They enter our large bays, rivers and creeks, going up as far as the tide, but are seldom or never seen fishing in fresh-water.",
+   "read_again": {
+    "same": true,
+    "note": "The print has 'fresh-' at the end of a line and 'water.' at the start of the next, so the hyphen falls exactly at the line end. The cut-out cannot show whether it is the hyphen of a compound ('fresh-water', as the words give it) or only the division of one word ('freshwater').",
+    "words": "They enter our large bays, rivers and creeks, going up as far as the tide, but are seldom or never seen fishing in fresh-water."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "range10-1": {
+   "same": true,
+   "note": "RICHARDSON is in small capitals (type style); curly apostrophe in Baffin's as given.",
+   "words": "Their stay along the Middle Districts continues from the beginning of October to the middle of April; farther east they are seen a month earlier, and disappear a fortnight later. A good number breed on the Seal Islands off the Bay of Fundy, but the greater part return to Labrador and Baffin’s Bay, where Dr. Richardson found this species.",
+   "read_again": {
+    "same": true,
+    "note": "'RICHARDSON' is in capital and small capitals (type style). The apostrophe in 'Baffin's' is a curly one in the print, as in the words. A tiny speck stands over the u of 'number'; it is a flaw, not an accent.",
+    "words": "Their stay along the Middle Districts continues from the beginning of October to the middle of April; farther east they are seen a month earlier, and disappear a fortnight later. A good number breed on the Seal Islands off the Bay of Fundy, but the greater part return to Labrador and Baffin’s Bay, where Dr. Richardson found this species."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "range5-1": {
+   "same": true,
+   "words": "A few miles from one of the entrances of the Harbour of Whapatiguan, is a low and flat island about a mile in length, on which the present species breeds. As we sailed past it, we could easily observe the birds on their nests, all over the rock, which was completely white-washed with their excrement, that emitted a disagreeable odour to a great distance.",
+   "read_again": {
+    "same": true,
+    "words": "A few miles from one of the entrances of the Harbour of Whapatiguan, is a low and flat island about a mile in length, on which the present species breeds. As we sailed past it, we could easily observe the birds on their nests, all over the rock, which was completely white-washed with their excrement, that emitted a disagreeable odour to a great distance."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'disagree-able' is divided at a line end.",
+   "words": "At the first shot, hundreds of young ones scrambled out of their nests, and huddled together in packs of fifteen or twenty. When the men approached them, they opened their bills, squeaked, hissed, and puffed in a most outrageous manner; and the noise produced by the multitudes on the island was not merely disagreeable, but really shocking.",
+   "read_again": {
+    "same": true,
+    "note": "'disagree-' / 'able' is divided at a line end; one word, as the words give it.",
+    "words": "At the first shot, hundreds of young ones scrambled out of their nests, and huddled together in packs of fifteen or twenty. When the men approached them, they opened their bills, squeaked, hissed, and puffed in a most outrageous manner; and the noise produced by the multitudes on the island was not merely disagreeable, but really shocking."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The Double-crested Cormorant forms its nest of sea-weeds, some sticks, moss, and clods of earth, with grass adhering to them, which it piles up into a solid mass, often as high as three feet from the rock, with a diameter of fifteen or eighteen inches at the top, and of two and a half feet at the base.",
+   "read_again": {
+    "same": true,
+    "note": "'Double-crested' and 'sea-weeds' both stand within a line with their hyphens.",
+    "words": "The Double-crested Cormorant forms its nest of sea-weeds, some sticks, moss, and clods of earth, with grass adhering to them, which it piles up into a solid mass, often as high as three feet from the rock, with a diameter of fifteen or eighteen inches at the top, and of two and a half feet at the base."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "The nests are placed as near each other as the nature of the ground will permit, and a great number which appeared to have stood out against the winter storms, had been enlarged and repaired that season.",
+   "read_again": {
+    "same": true,
+    "words": "The nests are placed as near each other as the nature of the ground will permit, and a great number which appeared to have stood out against the winter storms, had been enlarged and repaired that season."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "size3-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "greenish-blue tint.",
+     "picture_has": "greenish-blue tint,",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. Everything else agrees. The last mark, after 'tint' at the end of the paragraph, looks like a point with a short tail below it, that is more like a comma than like the clean round full stops after 'day' and 'form' in the same cut-out. It may be a full stop with spread ink or a speck under it; I could not read it for certain and did not decide in favour of the words.",
+   "words": "The eggs are three or four, average two and a half inches in length by one inch and four and a half eighths in breadth, and have an elongated form. They are covered with a calcareous coating, which is more or less soiled with filth, but when carefully scraped, shews a fine light greenish-blue tint.",
+   "then": "corrected: enlarged to 700 % and set beside the full stop after “form” in the same cut-out, the mark after “tint” has a tail below the line: the print has a comma where the paragraph ends, a misprint; the passage now ends at “tint”, before that mark, so that no mark is shown that the print does not have; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "All the words given agree. After the last word 'tint' the print has a closing mark that is slightly worn: it looks like a full stop, possibly a comma; it lies after the last word given and is not compared. A small raised speck stands before 'inch' in line 2; it looks like a flaw in the paper.",
+    "words": "The eggs are three or four, average two and a half inches in length by one inch and four and a half eighths in breadth, and have an elongated form. They are covered with a calcareous coating, which is more or less soiled with filth, but when carefully scraped, shews a fine light greenish-blue tint"
+   }
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The young when just hatched, are of a bluish-black colour, tinged with purple, and look extremely odd. They remain blind for several days, and for about a fortnight are fed by the parents with the greatest care, the food being regurgitated into their open throats.",
+   "read_again": {
+    "same": true,
+    "words": "The young when just hatched, are of a bluish-black colour, tinged with purple, and look extremely odd. They remain blind for several days, and for about a fortnight are fed by the parents with the greatest care, the food being regurgitated into their open throats."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'Newfound-land' is divided at a line end.",
+   "words": "By the middle of August all these birds remove southward, along Newfoundland, by Cape Breton Island, and the shores of Nova Scotia, scarcely any remaining on the coast of the first during winter, when indeed not many are seen farther east than the Bay of Halifax.",
+   "read_again": {
+    "same": true,
+    "note": "'Newfound-' / 'land' is divided at a line end; one word, as the words give it.",
+    "words": "By the middle of August all these birds remove southward, along Newfoundland, by Cape Breton Island, and the shores of Nova Scotia, scarcely any remaining on the coast of the first during winter, when indeed not many are seen farther east than the Bay of Halifax."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The flight of this species is strong and well sustained, although not so rapid as that of the Florida Cormorant. It sails at times in a beautiful manner, and at a great height above the waters.",
+   "read_again": {
+    "same": true,
+    "words": "The flight of this species is strong and well sustained, although not so rapid as that of the Florida Cormorant. It sails at times in a beautiful manner, and at a great height above the waters."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "The print has 'Double-' at a line end and 'crested' on the next line, so this cut-out alone cannot show whether the hyphen belongs to the word; the letters agree.",
+   "words": "Like other species, the Double-crested Cormorants are fond of sunning themselves, with their wings spread out. They walk awkwardly, and cannot run without the aid of their wings. In order to arise from the water, in which they sink so as nearly to be covered when swimming, they are obliged to run and beat the surface for many yards, before they get fairly on wing.",
+   "read_again": {
+    "same": true,
+    "note": "The print has 'Double-' at the end of a line and 'crested' at the start of the next, so the hyphen falls at the line end; the cut-out alone cannot show whether it belongs to the compound. (The same name stands as 'Double-crested' within a line in the cut-out size2-1 and with a hyphen in the heading s-1.)",
+    "words": "Like other species, the Double-crested Cormorants are fond of sunning themselves, with their wings spread out. They walk awkwardly, and cannot run without the aid of their wings. In order to arise from the water, in which they sink so as nearly to be covered when swimming, they are obliged to run and beat the surface for many yards, before they get fairly on wing."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "food8-1": {
+   "same": true,
+   "words": "Their food consists of shrimps, lents, capelings, codlings, and other fishes, scarcely any kind coming amiss unless too strong or of too great a size.",
+   "read_again": {
+    "same": true,
+    "words": "Their food consists of shrimps, lents, capelings, codlings, and other fishes, scarcely any kind coming amiss unless too strong or of too great a size."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "range8-1": {
+   "same": true,
+   "words": "Common as far south as the coast of Maryland, in winter. Breeds in Newfoundland and Labrador, as well as on the Saskatchewan.",
+   "read_again": {
+    "same": true,
+    "words": "Common as far south as the coast of Maryland, in winter. Breeds in Newfoundland and Labrador, as well as on the Saskatchewan."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "size14-1": {
+   "same": true,
+   "words": "Male, 33, 51.",
+   "read_again": {
+    "same": true,
+    "words": "Male, 33, 51."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length to end of tail 33 inches",
+   "read_again": {
+    "same": true,
+    "note": "The print goes on after 'inches' with a comma and further words; these lie after the last word given.",
+    "words": "Length to end of tail 33 inches"
+   },
+   "then": "read again after the correction: the same"
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Length to end of tail 33 inches, to end of wings 29, to end of claws 33; extent of wings 51",
+   "read_again": {
+    "same": true,
+    "note": "The print goes on after '51' with a semicolon and further measures; these lie after the last word given.",
+    "words": "Length to end of tail 33 inches, to end of wings 29, to end of claws 33; extent of wings 51"
+   },
+   "then": "read again after the correction: the same"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree; 'Black-throated Bunting.' is set in small capitals with larger B's (type style). One thing to know: the stress mark after 'america' is printed as a slanted prime-like stroke (′), and the words give it as a straight apostrophe ('). It is present at the same place, so it is not counted as left out or added.",
+   "words": "S. america'na. (Lat., of America. Fig. 302.) Black-throated Bunting."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points stand on the line (full stops). The range marks in '10.50–11.00', '3.25–3.50' and '2.30–2.75' are en dashes. The stroke after '6.00' stands at the end of a line, set off a little, at the very right edge of the cut-out; it reads as the range dash but its length is hard to judge there. 'sharp-' ends a line and 'pointed' begins the next, so that hyphen cannot be told from a line-end division in this cut-out.",
+   "words": "Length 6.00–7.00; extent 10.50–11.00; wing 3.25–3.50, sharp-pointed; tail 2.30–2.75, emarginate."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'reach-ing' and 'Amer-ica' are divided at line ends.",
+   "words": "An elegant species, of trim form, tasteful colors, and very smooth plumage, abundant in fertile portions of the Eastern U. S.; N. to Massachusetts; W. to Kansas, Nebraska, Colorado, and S. W. even to Arizona; rather southerly, scarcely reaching the N. border of the U. S. anywhere, except in the region of the Great Lakes, where it extends into southern Ontario; winters wholly extralimital, in Central and even South America; breeds throughout its U. S. range."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Two worn letters on the first line: in 'the' before 'birds' the second letter is broken (a stem with a short stroke, looking like 'tLe' or 'tke'), and it cannot be read for certain as h; the o of 'distribution' is weak at the top and looks nearly like a u. Everything else is clear and agrees. 'gen-eral' is divided at a line end.",
+   "words": "The local distribution of the birds within their general range is irregular, apparently fortuitous, and seems to have changed of late years, the species being rare E. of the Alleghanies, and absent from many Atlantic localities where it used to be common, as in the District of Columbia, for example."
+  },
+  "nest1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "eggs 4–5, normally",
+     "picture_has": "eggs 4-5, normally",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The stroke between 4 and 5 is short, to my eye no longer than the hyphen of 'greenish-white' on the same line, so it looks like a hyphen where the words have an en dash. The type is small in this cut-out and I cannot be certain of the length of the stroke; I do not decide it in favour of the words. All letters, figures, the semicolons, the decimal full stops and the multiplication sign agree.",
+   "words": "Nest on the ground, or in a low bush; eggs 4–5, normally plain greenish-white, rarely speckled; 0.80 × 0.65.",
+   "then": "kept: enlarged to 400 %, the stroke between 4 and 5 is short, about as long as the hyphen of “greenish-white” on the same line, as the second reader says; the strokes of “10.50–11.00” and “2.30–2.75” in the same account, enlarged beside it, are the same short stroke: it is the dash this book prints between two figures, which the build sets as an en dash in every figure range of the book, and the first reading stands"
+  }
+ }
+}

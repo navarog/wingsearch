@@ -1,0 +1,767 @@
+{
+ "bird": "Megascops kennicottii",
+ "slug": "western-screech-owl",
+ "name": "Western Screech-Owl",
+ "sources": {
+  "wikipedia": "Western_screech_owl",
+  "wikidata": "Q1264818"
+ },
+ "why": [
+  "The lead is the voice: the article has this owl looking so much like two other screech owls that its calls are the best way to know it, and it gives the calls, the two songs and a figure for how far a male sings below a female. The page has no picture: the book’s account holds no figure among its text.",
+  "The book of 1869 knew one specimen and nothing of the bird’s life, so food, nesting and every measure are the article’s. The book gives what only it has: the story of the specimen (Fun facts, Range), the reason for the name (Its names) and a hidden white tuft (Size and look). The map is filled from one sentence of the article, because the book’s only place for the bird, Sitka, is no area of the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Known by its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small owl looks quite like two other screech owls, the eastern and the whiskered. It is best told from them by its calls.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its main call is a row of short whistles that speed up, or a short trill and then a long one that drops a little at the end.",
+      "on": [
+       "wp:Call/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its two main songs are called the bounce and the double trill.",
+      "on": [
+       "wp:Call/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "On average, a male’s bounce song is lower than a female’s by roughly",
+       "stat": {
+        "id": "lower",
+        "fig": "30",
+        "unit": "%",
+        "as": "~30% lower",
+        "on": [
+         "wp:Call/p2/s3"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "22",
+        "unit": "cm",
+        "as": "averages 22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, on average",
+       "stat": {
+        "id": "span",
+        "fig": "55",
+        "unit": "cm",
+        "as": "wingspan 55 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata says:",
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "88–220",
+        "unit": "g",
+        "as": "88 to 220 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, on average"
+       },
+       {
+        "of": "span",
+        "label": "Its wings spread, on average",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Females are bigger than males. Owls of the north are notably bigger than those of the south.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its round head has ear tufts, its eyes are yellow and its bill is yellowish. The feathers are brown or dark grey with streaks below, never red.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "tuft",
+      "say": "An 1869 book counts among its most distinctive marks one that is concealed: a tuft of white feathers just above the ears.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and hiding",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its homes include deserts and shrubland, fields in the countryside, temperate forests, mountain forests of the tropics and subtropics, even the parks and gardens of suburbs.",
+      "on": [
+       "wp:Range_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "camo1",
+      "say": "Its streaky colouring of brown and grey lets it match the trees, and so stay hidden from predators.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Hunting_and_prey/p1/s3",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Hunting_and_prey/p1/s3",
+        "from": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a beetle for “large insects”: Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats small mammals (rats, mice, bats or flying squirrels, for example), birds, and large insects like cicadas.",
+      "on": [
+       "wp:Hunting_and_prey/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is an opportunist, though: it will even take crayfish, scorpions, worms, small trout, amphibians, reptiles and smaller birds.",
+      "on": [
+       "wp:Hunting_and_prey/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Its young hatch when birds are on their spring migration. Once the migrants have passed, the owls catch the fledglings of local birds.",
+      "on": [
+       "wp:Hunting_and_prey/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–7",
+        "unit": "eggs",
+        "as": "2–7 eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks the mother first stays with her young",
+       "stat": {
+        "id": "stay",
+        "fig": "3",
+        "unit": "weeks",
+        "as": "three weeks",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks she then hunts with the father",
+       "stat": {
+        "id": "hunt",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "two weeks",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It lives not in a nest of the usual kind but in a hole in a tree, a bank or a cliff. The trees include cottonwoods, willows, oaks and cacti.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p1/s2",
+       "wp:Nesting/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "More often than not the male finds the hole. Nature made it, or another animal such as a woodpecker.",
+      "on": [
+       "wp:Nesting/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "While the female sits on the eggs the male brings her food. After they hatch he still brings food, and she feeds the owlets.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents guard the tree hole against dangers such as crows, jays and snakes.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "By night it waits on a perch, then swoops down on prey that does not expect it. It may catch insects in the air too.",
+      "on": [
+       "wp:Hunting_and_prey/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It finds prey by its excellent hearing and its night vision, and is out near dusk, at night or at dawn.",
+      "on": [
+       "wp:Hunting_and_prey/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "To attract a female, a male carries food to her and makes a string of clicking sounds.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A courting pair sing duets, and each bird preens the other’s feathers.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It barks and chuckles too, like its eastern relative, and gives a high-pitched screech.",
+      "on": [
+       "wp:Call/p1/s2",
+       "wp:Call/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "CAN",
+      "CRI",
+      "SLV",
+      "GTM",
+      "HND",
+      "MEX",
+      "NIC",
+      "USA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range_and_habitat/p1/s1",
+      "from": "Canada",
+      "to": "Nicaragua"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the eight lands the sentence names is filled whole; for the 1869 book nothing is filled.",
+    "on": [
+     "wp:Range_and_habitat/p1/s1",
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, for the eight lands it names; neither North America nor Central America is filled whole. Sitka, an 1869 book’s one place for the bird, is no area of the map. America, Asia and the Yukon stand in that book for a telegraph line and a man’s death; nothing is filled for them.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng3",
+     "nam3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is North and Central America: Canada, the United States, Mexico, Costa Rica, El Salvador, Guatemala, Honduras and Nicaragua.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Range_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "These owls are permanent residents: they stay the whole year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1869 book knew a single specimen, obtained in Sitka by naturalists of an expedition that was stretching telegraph lines to join America and Asia.",
+      "on": [
+       "range1",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the Pacific Northwest it is slowly declining. Still, the species is held to be of low concern: it is active by night and can generally live beside people, in the trees around them.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "A database of conservation scores for birds puts its numbers at an estimated 180,000.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Where people live close together, their destruction of forests harms the owls’ habitat.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con4",
+      "say": "People have tried to give them man-made shelter, nest boxes for example, and the owls have proved willing to take it.",
+      "on": [
+       "wp:Conservation_status/p1/s5",
+       "wp:Conservation_status/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1869 book says that nothing was known of this owl: a single specimen was the only evidence that it existed.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The specimen was kept at the Chicago Academy of Natural Sciences, which lent it for its portrait in the book.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "This small owl is known to hunt cottontail rabbits and mallard ducks now and then.",
+      "on": [
+       "wp:Hunting_and_prey/p2/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Cameras set off by movement have photographed these owls eagerly feeding on an opossum killed on a road.",
+      "on": [
+       "wp:Hunting_and_prey/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name honours Robert Kennicott, an American naturalist.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1869 book calls it Kennicott’s Screech-Owl, with the scientific name Scops kennicotti.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The book says why: to honour a man who twice went into the far north for his science, and who died young on the banks of the Yukon.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "quote": "range2",
+      "from": "Ornithology has met no greater loss",
+      "to": "Robert Kennicott"
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "This owl and the eastern screech owl, a close relative, were once held to be one species.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In a study of taped songs, males also sang the trill lower than females, and the double trill of a female had wider gaps between its first notes.",
+   "on": [
+    "wp:Call/p2/s2",
+    "wp:Call/p2/s5",
+    "wp:Call/p2/s6"
+   ],
+   "why": "a study’s detail; the lead keeps the one figure of the bounce song"
+  },
+  {
+   "say": "Length, number and spacing of the notes of the bounce song were the same in both sexes.",
+   "on": [
+    "wp:Call/p2/s4"
+   ],
+   "why": "a finding of no difference; hard words for a child of ten"
+  },
+  {
+   "say": "On average it weighs 143 g.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the span from the lightest to the heaviest is shown; the page ran long"
+  },
+  {
+   "say": "It is larger than the whiskered screech owl, with bigger feet and more streaks.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a comparison with a bird the page does not show; the page ran long"
+  },
+  {
+   "say": "The colour forms have names: Mexican, Mojave, Great Plains, and a grey and a brown Pacific one.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "names of forms that read like places; the map could not say what they mean, and the article does not explain them"
+  },
+  {
+   "say": "An 1869 book describes its one specimen: head and upper parts light rufous brown, each feather streaked down the middle and barred with brownish black; ear tufts light buff; tarsi reddish brown, feet yellowish white.",
+   "on": [
+    "look3",
+    "look4",
+    "size1"
+   ],
+   "why": "one specimen’s colours in a collector’s words; the look is told from the article, and the book’s hidden white tuft is shown"
+  },
+  {
+   "say": "The 1869 book sets it between two other owls in size, which it names Scops Asio and Otus Wilsonianus.",
+   "on": [
+    "look1"
+   ],
+   "why": "two old scientific names that the page cannot explain from its sources"
+  },
+  {
+   "say": "The 1869 book places the hidden white patches halfway between the ear tufts and the ears.",
+   "on": [
+    "look5"
+   ],
+   "why": "says again, more finely, what the line on the hidden tuft says"
+  },
+  {
+   "say": "Among the birds it eats are American robins, pine siskins, northern cardinals and white-throated sparrows; a photo from the west of Montana shows a male that brings a pika to its nest.",
+   "on": [
+    "wp:Hunting_and_prey/p1/s3"
+   ],
+   "why": "a list of examples; Food has four tiles, and the pika is one photo"
+  },
+  {
+   "say": "The pair lays its eggs once male and female have come together.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "says nothing beyond the clutch, which is shown as a figure"
+  },
+  {
+   "say": "Roughly translated, the scientific name means the great, or large, owl of Kennicott.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the article gives a rough translation only; the page keeps to whom the name honours"
+  },
+  {
+   "say": "Nine subspecies are recognised.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "a bare count; the list that follows it in the article is not cited, and Its names is full"
+  },
+  {
+   "say": "The article places these permanent residents in the north-west of North America and Central America.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a region that fits badly with the eight lands the Range sentence names; the page says only that the owls stay all year"
+  },
+  {
+   "say": "For breeding it uses woods that are open, or mixed woods at the edge of a forest.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; Habitat keeps the list of its homes"
+  },
+  {
+   "say": "The holes it lives in give it shelter and help to hide it from possible predators, too.",
+   "on": [
+    "wp:Nesting/p3/s1"
+   ],
+   "why": "the page ran long; the line on its colouring tells of hiding"
+  },
+  {
+   "say": "A nest hole is around one foot across and up to one and a half feet deep, and lies roughly 10 to 30 feet up from the ground; the owls could nest in such holes for several years.",
+   "on": [
+    "wp:Nesting/p1/s4",
+    "wp:Nesting/p3/s2",
+    "wp:Nesting/p2/s2"
+   ],
+   "why": "the article gives these measures in feet only, and the page converts no figure of Wikipedia’s; the page ran long"
+  },
+  {
+   "say": "What it eats changes with the season and with the exact place where it lives.",
+   "on": [
+    "wp:Hunting_and_prey/p1/s4"
+   ],
+   "why": "the page ran long; the line on the opportunist says as much"
+  },
+  {
+   "say": "Among the insects it eats are stoneflies, in some places.",
+   "on": [
+    "wp:Hunting_and_prey/p1/s3"
+   ],
+   "why": "one example more; the line keeps the cicadas"
+  },
+  {
+   "say": "Young that have left the nest keep together in sheltered spots close by and beg their parents for food; at about five weeks they get better at catching food for themselves.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the page ran long; the two figures in weeks under Nesting tell of the young"
+  },
+  {
+   "say": "The 1869 book could not even say whether the owl was rare where it was found.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the first fun fact says that nothing was known; the page ran long"
+  },
+  {
+   "say": "Heat waves, fires and other disasters of the climate can put the owls’ living at risk.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "the page ran long; Conservation keeps the two threats that people can do something about"
+  },
+  {
+   "say": "Where many people live, their noise can disturb the owls in what the article calls their creation of nest holes.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "against the Nesting line, which has the holes made by nature or by another animal; taken out after the review, since no wording that the sentence carries leaves the making out"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives an average of 55 cm, and the game card prints 55. Wikidata has 0.6 metre, from a paper on the wing loading of North American owls. The two differ; both are shown, Wikidata’s as Wikidata’s, under the article’s figure.",
+  "The figures of length, wings and weight in the article’s first Description sentence are averages; the page says so over each. The weight shown is the span of the next sentence (88 to 220 g); the average of 143 g is among the candidates.",
+  "The song figure: the article writes it with a tilde (about 30%) and “on average”. The figure itself cannot carry the tilde as a hedge, so the name over it says “roughly and on average”. The article says “lower in frequency”; the page says “lower”.",
+  "The measures of the nest hole stand in the article in feet only. The page gives them in a line, in feet, as the article does: it converts no figure of Wikipedia’s.",
+  "The nest holes: one sentence of the Conservation section has noise disturbing the owls in the making of nest holes, while the Nesting section has the holes made by nature or by other animals and found by the male. The page first repeated both, and the review found that the two lines contradict each other. The noise half is now left out: a wording that spoke of the owls’ nesting was read “doubt” as wider than the sentence, and no wording that the sentence carries leaves the making out. The Conservation line keeps the forests alone; the noise stands among the candidates.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List category and no year; its Conservation section calls the species one of low concern for conservation, in quotation marks and without naming a list. That sentence is named in status_read though the generator’s words for a status do not find it, and a line of Conservation rests on it.",
+  "The numbers: 180,000 is an estimate that the article takes from a database of conservation scores; the sentence names no year and no unit word, so it stands in a line and not as a figure.",
+  "The map, the book: its only place for the bird is Sitka, where the one specimen was obtained. The map’s set has no area of that name, so nothing is filled for the book (the rule of names; the set has Alaska, but the book does not name it). America and Asia (the telegraph line) and the Yukon (where Kennicott died; the set has an area of that name, but the book means the river) are named in passing. The Range has no map of the book’s at all: the box “About this map” of a map that no book fills may not list a book’s places (the checker’s measure), so the three names are told in the lines of the page (Range, Its names) and in the line under the map, not in the box.",
+  "The map, the article: one sentence names eight lands as the bird’s native lands, with no hedge; all eight are filled whole as “Lives” (one place of the legend, clause “named”), though the guide speaks of about six areas: by the rule of 6 Dec 2026 a land that a sentence names alone as a place of the bird is filled. The continents North America and Central America, named in the opening sentence, are not filled whole: the Range sentence says which lands. In the legend the eight lands stand in the order of the alphabet, not in the sentence’s order: the map’s words for a screen reader may not follow the sentence name by name.",
+  "The map, the five lands of Central America: the article’s sentence names Costa Rica, El Salvador, Guatemala, Honduras and Nicaragua, and the card prints Central America as a continent of the bird. No other source in hand speaks of the bird there; the page cannot check the sentence and fills what it says.",
+  "The map, Montana: the article names the west of Montana once, for a photograph of one male with its prey. That is a state named in passing, in a list of prey; it is no place of its own on the map, and the United States is filled whole, not in that state alone.",
+  "The map, the Pacific Northwest: named for a slow decline; no area of the map’s set has that name, and it lies inside the filled lands.",
+  "The permanent residents: the article’s Breeding sentence places them in the north-west of North America and Central America, which fits badly with the eight lands of the Range sentence. The page says only that the owls stay all year.",
+  "The name: the article’s rough translation of the scientific name is not shown. The 1869 book writes the species name with one i at the end (kennicotti), today’s name has two.",
+  "The book’s words on the name stand in quotation marks in the book itself; the page says that the book prints them, and quotes one sentence of them.",
+  "The lead: the voice is taken as what the bird is known for, on the article’s word that its calls are the best way to tell it from two owls that look like it. The story of the single specimen of 1869 stands among the fun facts.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "names no Red List category and no year; it calls the species one of low concern for conservation, which is no other status than Wikidata’s Least Concern"
+  }
+ ]
+}

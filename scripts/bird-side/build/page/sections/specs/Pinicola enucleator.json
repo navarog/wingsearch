@@ -1,0 +1,763 @@
+{
+ "bird": "Pinicola enucleator",
+ "slug": "pine-grosbeak",
+ "name": "Pine Grosbeak",
+ "sources": {
+  "wikipedia": "Pine_grosbeak",
+  "wikidata": "Q214571"
+ },
+ "why": [
+  "The lead is the bird’s wandering: the article tells of a big finch of the subarctic that travels far for food in some years, and the 1899 book, a manual of British birds, knew it in the British Islands as a very rare visitor at the most. The book’s account of the bird’s home stands under Habitat and Range.",
+  "Where the sources give numbers they are drawn: length, weight and spread wings, with the book’s single wing on the ruler. The article gives no clutch, so Nesting rests mostly on the book. The map is filled from the book for Russia and Denmark and from one sentence of the article for the other lands."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf371",
+  "alt": "An old black-and-white engraving of a stout bird perched on a bare, slanting branch, seen from the side with its head bent down to the right. It has a short, thick bill, scale-like marks on its back and a long tail; behind it stand small fir trees among rocks, with a peak far off.",
+  "credit": "From Saunders, 1899, p. 199, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A big finch that can travel far for food",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "How much fruit there is changes from year to year. The pine grosbeak, like many birds that live in the subarctic, is “irruptive”: in an irruption year, birds can go long distances to look for food, and reach places farther south, lower down the slopes, or both, than is usual in years when the fruit crop is large.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a large finch, found in conifer woods, and among the true finches, its family, it ranks with the largest species.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book of British birds calls it “at the utmost a very rare visitor” to the British Islands.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–25.5",
+        "unit": "cm",
+        "as": "20 to 25.5 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "52–78",
+        "unit": "g",
+        "as": "52 to 78 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "33",
+        "unit": "cm",
+        "as": "33 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "One wing alone (an 1899 book)",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a large bill. Its wings are black with white bars, and its tail is black, long and forked.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Young birds show less contrast in their plumage overall. They look shaggy while moulting the coloured feathers of the head.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The grown male is rose-red on head, back and rump. An 1899 book has his under parts rose-red as well, turning to grey on the flanks.",
+      "on": [
+       "wp:Description/p1/s6",
+       "plum1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The grown female has an olive-yellow head and rump; her back and under parts are grey. The 1899 book says that where the male is rose she is “more or less golden-yellow”, except on her slate-grey back.",
+      "on": [
+       "wp:Description/p1/s7",
+       "plum2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in conifer forests: the boreal forests of North America and of the north of Eurasia.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book puts its home mainly in the conifer country near the Arctic Circle. Sometimes, it says, the bird goes on into the birch woods as far as 70° north, as at Pulmak in Lapland.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book says its food is partly insects, but mainly buds, birch catkins, seeds and berries of various kinds.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is a fruit-eater, most of all in winter. Small fruits are its favourites, for instance those of rowans, which the New World calls mountain-ashes.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest3",
+        "from": "4 eggs",
+        "to": "4 eggs"
+       },
+       "whose": "An 1899 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is set on a level branch of a conifer, or in a fork.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book likens the nest to a bullfinch’s: birch twigs woven together on the outside, a lining of fine stiff grass. It is usually placed near the trunk, the book says, on level branches of a fir or a birch.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs as deep greenish-blue, with spots of brownish-purple.",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "quote": "nest3",
+      "from": "measurements 1 in. by ·72 in.",
+      "to": "measurements 1 in. by ·72 in."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its voice varies from one region to another. Among its sounds is a whistle written “pui pui pui”, or else “chii-vli”.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "The song is a warble, short and musical; an 1899 book has it described as loud and flute-like.",
+      "on": [
+       "wp:Description/p2/s2",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flight1",
+      "say": "An 1899 book calls its flight “undulating”: wavy, rising and falling.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "Away from the nesting season, flocks of them often feed together.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-RUE",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat3",
+       "from": "the bird is plentiful in Northern Russia",
+       "to": "the bird is plentiful in Northern Russia"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "The book names “Northern Russia” and then Siberia, so its Russia is the part that lies in Europe: Russia in Europe is filled. It is filled whole, which is more land than the book’s “Northern Russia”",
+       "on": [
+        "habitat3"
+       ]
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat3",
+       "from": "across Siberia to Kamchatka",
+       "to": "across Siberia to Kamchatka"
+      }
+     },
+     {
+      "area": "su-DNK",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "To Denmark the Pine-Grosbeak is only a rare winter-visitor",
+       "to": "To Denmark the Pine-Grosbeak is only a rare winter-visitor"
+      },
+      "why": {
+       "id": "map3w",
+       "say": "The book calls the bird a rare winter-visitor to Denmark. Rare is not a straggler, so the land is filled; and the visits fall in winter, so it is listed under “Winters”",
+       "on": [
+        "habitat1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "name1",
+       "from": "at the utmost a very rare visitor to the British Islands",
+       "to": "at the utmost a very rare visitor to the British Islands"
+      },
+      "why": "the book allows the bird there as a very rare visitor at the most: a stray guest, and a land of strays is not filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "its occurrences",
+       "to": "are irregular"
+      },
+      "why": "the book says the bird turns up in those lands only irregularly; it tells of no home and of no season there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat3",
+       "from": "as at Pulmak in Lapland",
+       "to": "as at Pulmak in Lapland"
+      },
+      "why": "the book names one place there, Pulmak, and Lapland is not filled under that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat3",
+       "from": "as a straggler",
+       "to": "to the north of Japan"
+      },
+      "why": "the book calls the bird a straggler there, and names Japan only to say where the islands lie"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat4",
+       "from": "migrating southward in winter to California",
+       "to": "the northern portions of the Eastern States"
+      },
+      "why": "a limit (“southward … to”): the words say how far south the bird comes in winter"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Russia in Europe is filled whole though the book says “Northern Russia”, and Russia in Asia whole though the book takes the bird no farther south there than Lake Baikal. Denmark’s main part is listed under “Winters” though the book calls the bird only a rare winter-visitor there. The book also has the bird in the Arctic and sub-Arctic forests of America: Canada and Alaska are filled for a sentence of Wikipedia’s, which names them. “About this map” lists other places of the book’s that are not drawn.",
+    "on": [
+     "habitat1",
+     "habitat3",
+     "habitat4",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "western mountains of the United States"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": [
+      "su-NOR",
+      "SWE",
+      "FIN"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Fennoscandia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Russia in Europe and Russia in Asia are filled from a book of 1899, each whole; the same book gives Denmark (main part) its “Winters”, though it calls the bird only a rare winter-visitor there, and a line below, from the article, has the bird as a very rare vagrant in the temperate parts of Europe. Alaska, Canada, the United States (main part) and, for “Fennoscandia”, Norway (main part), Sweden and Finland are marked for a sentence of Wikipedia’s. Each is filled whole, though of the United States the sentence names only the mountains in the west, and of Fennoscandia only the subarctic part. Not filled: Germany, Silesia and Poland, where the lines below tell of a very rare vagrant and of irregular visits, the Kuril islands and the British Islands. The winter lands of the lines below get no mark of their own: the Great Lakes region, New England, California, Colorado and the Eastern States lie in the United States, which is marked “Lives”.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "nd4",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in conifer woods: in Alaska, in Canada and in the mountains of the western United States, and also in the subarctic part of Fennoscandia and on across the Palearctic, as far as Siberia. Over most of its range it stays the whole year; in the far north, or when food is hard to find, birds may migrate farther south.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the New World its usual winter range lies in the United States: the north of the Great Lakes region and the north of New England. In irruption years more birds travel to the southern parts of the boreal forests. Some move on farther south, and can then turn up well south of that usual range.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In the temperate parts of Europe it counts as a very rare vagrant. Germany as a whole, for example, has recorded at most 4 birds in a year since 1980, and often none.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book calls the bird plentiful in Northern Russia and across Siberia to Kamchatka, as far south as Lake Baikal. In America, it says, the bird is found throughout the Arctic and sub-Arctic forests, and migrates south in winter to California, Colorado and the northern parts of the Eastern States.",
+      "on": [
+       "habitat3",
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "To Denmark, the same book says, it is only a rare winter visitor; in north-eastern Germany, Silesia and Poland it appears irregularly, even in conifer woods that would suit it. In the Kuril islands it had been obtained as a straggler.",
+      "on": [
+       "habitat1",
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1899 book called the bird plentiful in Northern Russia and on across Siberia.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the breeding season male and female both grow pouches, called gular pouches. They store seeds in them and then feed the seeds to their young.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book thanks John Wolley for the first knowledge of this bird’s nesting and eggs: he discovered its breeding places in Lapland.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Pinicola, the name of its genus, is made of two Latin words: pinus, for a pine tree, and colere, for dwelling. Its second name, enucleator, goes back to enucleare, a Latin word for taking the kernel out.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described it in 1758. He named it Loxia enucleator.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Pine-Grosbeak” and names the bird Pyrrhula enucleator. Pyrrhula is the genus of the bullfinches, and the article counts them as the pine grosbeak’s sister group.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Today the genus Pinicola holds no other species. Louis Pierre Vieillot, an ornithologist from France, set the genus up in 1808.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It forages in trees and bushes; mainly it eats buds, seeds, insects and berries.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "the book’s line names the same foods, and the page ran long"
+  },
+  {
+   "say": "Its average mass is given as 56.4 g.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the span of the weight is shown; one more figure in Wikipedia’s own words would add little"
+  },
+  {
+   "say": "Standard measurements of the folded wing (10.2–11.6 cm), of the tail (7.8–9.5 cm), of the bill (1.4–1.65 cm) and of the tarsus (1.9–2.3 cm).",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "four more figures in Wikipedia’s own words would pass this page’s share of them, and need hard words; the book’s wing stands on the ruler"
+  },
+  {
+   "say": "The male’s wings and tail are black and his beak is conical.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the line on grown birds already gives wings, tail and bill"
+  },
+  {
+   "say": "An 1899 book: the male’s wings are ash-brown with broad pinkish-white tips to the wing-coverts, his tail dusky-brown, his bill dark brown and his legs blackish-brown.",
+   "on": [
+    "plum1"
+   ],
+   "why": "a specimen’s details in hard words; the article calls wings and tail black, which the doubts tell"
+  },
+  {
+   "say": "It is known from other woods of that kind as well.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "vague; Habitat keeps to the conifer forests"
+  },
+  {
+   "say": "Typically it stays near where it breeds, or moves a fairly short way to the southern edge of the boreal forests.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the small line under the first Range line says as much from another sentence"
+  },
+  {
+   "say": "Sweden is the type locality.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "needs “type locality” explained; not for a child of ten"
+  },
+  {
+   "say": "Eight subspecies are counted.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a bare count: the sentences do not name the eight"
+  },
+  {
+   "say": "The crimson-browed finch once stood in Pinicola as well; studies of DNA that came out in 2012 and in 2013 led to its move into Carpodacus, the genus of the rosefinches.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "about another bird; Its names has four tiles already"
+  },
+  {
+   "say": "Linnaeus’s description is in his Systema Naturae, its tenth edition.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the year and the name are told; the title of the work adds little for a child"
+  },
+  {
+   "say": "An 1899 book gives the bird’s length as 8·25 inches and its wing as 4·25 inches.",
+   "on": [
+    "size1"
+   ],
+   "why": "shown already: the length behind the “i” of the article’s figure, the wing on the ruler"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Pine grosbeak”, the revision of 23 November 2026: no sentence speaks of either. Wikidata, item Q214571, as it stood on 14 November 2026: the status, and nothing on either. Saunders, 1899, pp. 199–200: only that the bird was plentiful in Northern Russia and Siberia."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia’s 20–25.5 cm stands on the face; the 1899 book’s 8·25 inches (21.0 cm) lies inside that span and stands behind the “i”.",
+  "The wing: the book’s 4·25 inches (10.8 cm) is one wing of a measured bird and stands on the ruler as the book’s. Wikipedia’s wing chord (10.2 to 11.6 cm) holds it and is not shown. The wingspan (33 cm) is Wikipedia’s; the card prints 33 too.",
+  "Wings and tail: the article calls them black; the 1899 book calls the male’s wings ash-brown and his tail dusky-brown. The page says black, from the article; the book’s words are among the candidates.",
+  "The female: olive-yellow in the article, “more or less golden-yellow” in the book. Both are told in one line.",
+  "The food: the book has mainly buds, catkins, seeds and berries and partly insects; the article calls the bird a fruit-eater above all in winter and, in another place, lists buds, seeds, insects and berries as its main food. The book’s list and the fruit-eater are shown; the article’s list is among the candidates.",
+  "The song: a short musical warble in the article, “loud and flute-like” in the book (which only reports how it has been described). Both stand in one line.",
+  "The clutch: the article gives none. The book’s “4 eggs” stands as the figure, in the book’s words. Wikidata has no clutch.",
+  "The nest’s tree: a conifer in the article, a fir or a birch in the book. Both are shown.",
+  "Hard words kept as the article has them, with no ground to explain them from: “irruptive”, “subarctic”, “Fennoscandia”, “Palearctic”, “gular pouches”, “vagrant”.",
+  "The map, Russia: the book’s “Northern Russia” is drawn as Russia in Europe and its “Siberia” as Russia in Asia, by the rows of the rulings of 7 Dec 2026; each is filled whole, also south of Lake Baikal, which the book gives as the southern end.",
+  "The map, Denmark: the book calls the bird “only a rare winter-visitor” there. It is filled as “Winters” (main part) by the rows “rare is not a straggler” and “a visitor of a season” of the same rulings. The article today counts the bird a very rare vagrant in temperate Europe, and Denmark lies there: a reader may well doubt this fill. The British Islands (“at the utmost a very rare visitor”) and Germany, Silesia and Poland (“irregular”) are not filled.",
+  "The map, America: Alaska and Canada are filled for the article’s sentence, which names them; the book’s Arctic and sub-Arctic forests of America are the same north. The United States (main part) is filled whole as “Lives” for the article’s mountains of its west (clause “part”); the winter lands of both sources lie inside it and have no mark. The article’s boreal forests of “North America” do not fill the continent: the named lands are taken instead.",
+  "The map, Fennoscandia: drawn as Norway (main part), Sweden and Finland, each whole, by the clause “part”, for the sentence has the bird only in the subarctic part. Two second readers doubted the place while the legend showed the word “subarctic” with the name; with the name alone in the legend it was read true, and the line under the map says that only the subarctic part is meant. Lapland, which the book names twice, has no fill of its own.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no status.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,873 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Plegadis chihi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This wading bird of the Americas belongs to the ibis family. A breeding adult has a bare pink face with a border of white feathers.",
+   "key_sha256": "c92e70b0a1566578c711f5b16f6a97f96ff8af3947e78d0c22390e54d2613f8c",
+   "note": "The line matches \"a wading bird […]\" and \"Breeding adults have […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes the bird with “a white band round the base of the bill”.",
+   "key_sha256": "59f687f6583fdac197a32627c805dd9198abfed3bc5ba570b8d6c2cb3f23e022",
+   "note": "Sclater and Hudson's Argentine Ornithology, 1888–89, p. 109, has the words \"with a white band round the base of the bill\"; the quote and the year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not in breeding plumage it looks very much like the glossy ibis, but it tends to be a little smaller and its feathers are somewhat warmer in colour.",
+   "key_sha256": "c2cc6f769d5414d03a20af9297117f41574c0ae3fd9aedfac9ea18cb9f376326",
+   "note": "This follows \"In its non […]\"; the hedges \"tends\" and \"somewhat\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown white-faced ibis has red eyes all year round; a glossy ibis has dark eyes.",
+   "key_sha256": "d709c49c6e41fbe7a3cd8b0107cf2c0a11370a54dfa60f5f77f51ab2ed4410ad",
+   "note": "This follows \"Adults have red […]\"; \"grown\" stands for adults.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes it: head, neck and underside purplish chestnut; wings and tail bright green “with bronzy reflexions”; the bill reddish grey, the feet brown. Its measures:",
+   "key_sha256": "f17247dd28b9636333a31ec5834061744654bad1eac21a7237b4fd57ea79bfa6",
+   "note": "Each part matches the 1888–89 book: \"Head, neck, and under surface purplish chestnut\", \"wings and tail bright green, with bronzy reflexions\", \"bill reddish grey; feet brown\". The book also gives measures.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young white-faced ibises and young glossy ibises look nearly the same.",
+   "key_sha256": "92c3919c04ba270d54aedab69ad20726bfbc981b688ba8c84cda66c1bb7d21b6",
+   "note": "This follows \"Juveniles of the […]\"; the two species are the white-faced and glossy ibis named in the sentence before.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This ibis depends heavily on marshes and other wetlands: it feeds there and it nests there.",
+   "key_sha256": "be66327d8c4470ff4a6a3735ad816083a183b9f912c9a0e826cfb20fccc299a8",
+   "note": "This follows \"this species is […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s5"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that in summer the birds are found “beside every marsh and watercourse”. But they often leave the marshy places, it adds, and are seen scattered about the grassy plains, “feeding like land-birds”.",
+   "key_sha256": "704593b892c4315ec62e9133325117128c1b354bf95a1079adeebe65eb82549b",
+   "note": "The book has \"In summer they are found beside every marsh and watercourse\" and \"They frequently leave the marshy places and are seen scattered about the grassy plains, feeding like land-birds\". \"Often\" fairly renders \"frequently\", and the quotes and year are right.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of living things. Many of them are animals without a backbone, such as snails, insects, earthworms, leeches and crayfish.",
+   "key_sha256": "e9ca1f07f1d3f945953ed3a2808ee2d3330160936c14573900c76c573b98578a",
+   "note": "This follows \"eats a variety […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animals with a backbone may be eaten too, such as frogs, newts and fish.",
+   "key_sha256": "ae01b7bba39f6dcddaaf49fe0795669da3c77266053866b7974219f897d26223",
+   "note": "This follows \"It may also […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds by probing for prey with its bill.",
+   "key_sha256": "640228aacadddc2f3dc87739660a087e403d21b3d7799a102463932350e4d0fb",
+   "note": "The line restates \"Its feeding style […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes them wading briskly in shallow water and “plunging their long curved beaks downwards at every step”.",
+   "key_sha256": "4a177562346d28adc621126ff2e46d737c663f7e5f0c858f644ed6f45beb4a9f",
+   "note": "Sclater and Hudson's Argentine Ornithology, 1888–89, says \"briskly wading about in the shallow water and plunging their long curved beaks downwards at every step\". The line leaves out \"In summer\", which is allowed.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–4 eggs",
+   "key_sha256": "d804349d86c763e9c8689d506110146b9b02299cf853b16c34d1f94f8c197cef",
+   "note": "\"usually lays three […]\": the line keeps the number, the span and the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in colonies in marshes. The nest is usually in a bush or a low tree.",
+   "key_sha256": "662ff5f0f7dcb7e87586646421c14cf3a150de21bb5589ffc853d68c519ff306",
+   "note": "\"breeds colonially in […]\": the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the nest it chooses a part of the marsh where plants grow thick: cattails, bulrush, shrubs or short trees, for example. It then builds the nest from reeds.",
+   "key_sha256": "849154eeb3c911917ffe47b93589ec9e79a8e97a0f426b582ae66755222ba270",
+   "note": "\"parts of a […]\" and \"It will then […]\". \"For example\" renders \"such as\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s4",
+    "wp:Breeding_and_nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are blue-green.",
+   "key_sha256": "31169f62cda5523156957db50ef465928a34005e7b95e66ef92b2a1a7fa68013",
+   "note": "The ground says \"blue-green eggs\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls their flight “singularly graceful”. On migration, it says, flock follows flock in quick succession; a flock usually holds fifty to a hundred birds, sometimes many more.",
+   "key_sha256": "fa227cb511d169e417b25aae8494224667173b4b1f22cb391333690a0360fc7c",
+   "note": "The 1888–89 book says \"singularly graceful\", \"follow each other in rapid succession\" and \"usually composed of from fifty to a hundred individuals, sometimes of a much larger number\". The hedges are kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All the while the flock keeps changing its shape, “as if at the signal of a leader”.",
+   "key_sha256": "89b78c0d401cfa1f6c3ca0d394a2045a367ee72d9d635de1d82e8bb1970ce097",
+   "note": "\"The flock is meanwhile continually changing its form or disposition, as if at the signal of a leader.\" The quote matches.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the pampas, the book of 1888–89 says, the bird “appears in spring in flocks”; but many stay through the winter, and the book thinks that their migrations “probably do not extend very far”.",
+   "key_sha256": "0394510d6a34fdcb69b82bf1c99fc8611df3671dafd8602d0d2d9cf6d3c02e6b",
+   "note": "The book says \"one of our most abundant waterfowl on the pampas, and appears in spring in flocks\", \"many individuals remain with us through the winter\" and \"probably do not extend very far\". The hedge \"probably\" is kept; leaving out the irregular movements is an omission, not a fault.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America, the birds that breed in the northern parts of the range fly south for the winter.",
+   "key_sha256": "c75571f59819dc800531da2a84b25fd963b7bc29e170ca2c1969def7bcd51f43",
+   "note": "\"Within North America […].\"",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies of North America and of South America stay apart: no migration and no exchange of birds takes place between them.",
+   "key_sha256": "d7cce9d8f66ddde37887cdf46469a81eb96a32b37389d74b27e7abc88855a7f6",
+   "note": "Matches \"Migration and interchange […].\"",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s line “Central and South America”. Central America is filled for a sentence of Wikipedia’s, not for the book. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "ebd7694fd38484460617f0ac12b03b55c68c21434a2b47393c41fe45ad22f802",
+   "note": "The book's line \"Central and South America\" names South America as the bird's range, and the legend fills South America for it; the book is about Argentina, so it may mean only part of the continent, which the rule allows. The legend credits Central America to Wikipedia's words, and the page's list of what the book names but does not draw is \"on the pampas\" and \"the well-known 'Glossy Ibis' of Europe\".",
+   "rests_on": [
+    "range1",
+    "habits1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is found in Central America, the United States and Canada. A second subspecies lives in South America: in its southern half, on the eastern side of the Andes mountains.",
+   "key_sha256": "e6f201f3464d9be2b4fa568323bea88737e5ea2811b3f6f1002b464fe0eac435",
+   "note": "Matches \"occurs in Canada […].\"",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from the south-west of Canada and the west of the United States southward through Mexico. In South America it breeds from the south-east of Brazil and of Bolivia south to the middle of Argentina, and on central Chile’s coast.",
+   "key_sha256": "6603da85d846b34573b4a13f7a326470db8adc4d6f4d42a0c578ae85e1536126",
+   "note": "Matches \"from southwestern Canada […].\"",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its winter range begins in the south of California and in Louisiana, and runs southward over the rest of the lands where it breeds. Some birds spend the winter in Texas, among other places.",
+   "key_sha256": "7cfa7addc7ca5129c02f4cd2a3c99e3c7275d68697d06be9e84238ee89dd4b73",
+   "note": "Rests on \"winter range extends […]\" and \"Some birds ... will overwinter in […]\". The line leaves out that these are Yellowstone breeders, but it keeps the hedges \"some\" and \"among other places\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate of 2012 put the whole population at 1.2 million birds, and rising.",
+   "key_sha256": "93a9bad5514ab04e6ae6116d2b9bec2a6017d9a20146ff95c3fc6e8939a6ae3d",
+   "note": "Matches \"In 2012, the […].\"",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some debate goes on about whether its populations have recovered and are increasing in every region.",
+   "key_sha256": "90b99d90d5f8d0e4e4a21f841178b86e5f04761f8c3218435c09ccfb860d2d7a",
+   "note": "Matches \"still some debate […].\"",
+   "rests_on": [
+    "wp:Threats/p1/s7"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past this ibis faced many dangers from people. The main causes of its decline were pesticides and the destruction of its habitat.",
+   "key_sha256": "749f319e46e43e33955f4ed1a04178f69046cb8df8498a1f263fd6d070e53887",
+   "note": "Matches \"faced many threats […]\" and \"the main causes […].\"",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "shot",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recorded deaths of banded birds that were due to shooting (Utah studies, 1960s): 82.9%",
+   "key_sha256": "61d02f20e23e4330a5327c84b18813107b22bf13d03eb089ead6aadac76c786d",
+   "note": "Matches \"Studies completed in […].\"",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life in the wild: usually 9 years",
+   "key_sha256": "25524c71a80b5f57291bfb0f877c249b38c041444fcf5824056a5e274db3733d",
+   "note": "Matches \"In the wild […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Lifespan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times, says a book of 1888–89, a travelling flock seems “suddenly seized with frenzy or panic”: every bird rushes wildly away from the others and comes down in a violent zigzag.",
+   "key_sha256": "e5a2776cdaa87a2b92b32f96cf273799f3c4c88cdf42894d075bbd5cf3a2a7ce",
+   "note": "The grounds say \"the flock appears as if suddenly seized with frenzy or panic, every bird rushing wildly away from its fellows, and descending with a violent zigzag flight\". \"Travelling\" is carried by \"resume their journey\" and \"during migration\"; the book is of 1888–89.",
+   "rests_on": [
+    "habits4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few moments later the fit is over. The birds rise, gather again in the air and go on with their journey.",
+   "key_sha256": "139c9190f30d355afc96cbf1fcd76b25437a199d4ddf3c53d67c866cb837501b",
+   "note": "The grounds say \"in a few moments the mad fit leaves them, they rise again, reassemble in the air, and resume their journey\".",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the pampas, says the book of 1888–89, they often gather round the carcass of a dead horse or cow, to feed on the larvae of the flesh-fly.",
+   "key_sha256": "70c02cd515b65f08c67c711a72440fe257b1084a5b8f939c1124180e9a82759b",
+   "note": "The grounds say \"on the pampas they often congregate about the carcass of a dead horse or cow, to feed on the larvæ of the flesh-fly\". The hedge \"often\" is kept; leaving out the Milvago and the Hooded Gull is no fault.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because of the pesticide DDT, eggshells became so fragile and thin that the parents crushed the eggs they were sitting on. A ban on DDT came in 1970.",
+   "key_sha256": "f0bd1a6079930a1cdf174c0060c66c59ce6c38d2139bc46b985328b345cfbfc8",
+   "note": "The grounds say \"DDT caused eggshells […]\" and \"DDT was banned […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s6"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives the scientific name Plegadis chihi. A book of 1888–89 lists the bird as “Plegadis guarauna”, the “White-faced Ibis”.",
+   "key_sha256": "b145b6ef59170d2a183aba57770d64be70cde3d95fc0b461b05c38ed0fcb7109",
+   "note": "The article gives \"(Plegadis chihi)\". The book heads its entry \"327. PLEGADIS GUARAUNA (Linn.). (WHITE-FACED IBIS.)\" and is of 1888–89.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past it was sometimes counted as a subspecies of its relative the glossy ibis, which it strongly resembles.",
+   "key_sha256": "60dff9ecd20b718402b61e90a3805e7129356202f2716d69bb353d04e2c28d3a",
+   "note": "The grounds say \"bears a strong […]\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Origin/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book speaks of it as a form of Europe’s well-known Glossy Ibis.",
+   "key_sha256": "2c7ed319bf99c8f45bc9879aabf470f3faecd193a708a9ac610fa2a90f3bb1ff",
+   "note": "The book says \"This form of the well-known “Glossy Ibis” of Europe\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recent studies of how these birds are related add this: it appears that white-faced ibises from the United States have closer kin among glossy ibises than among the white-faced ibises of southern Brazil.",
+   "key_sha256": "8dbb054ff2e9ef0367a1fae5cc7182517a9923dc2d96413839b980e8dd6866f7",
+   "note": "The grounds give \"recent molecular phylogenetic studies\" followed by \"In fact, members ... in the United […]\". The hedge \"appear\" is kept, and the line does not claim the paraphyly that the article hedges with \"may\".",
+   "rests_on": [
+    "wp:Origin/p1/s3",
+    "wp:Origin/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives one only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “White-faced ibis”, the revision of 2 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Sclater & Hudson, 1888–89, vol. 2, pp. 109–110: the length of one wing, without a unit, and no spread of both. Wikidata, item Q746696: no wingspan.",
+   "key_sha256": "1e9377bee215f97ce0c539abc29be055024c7df8ad42fdfcf5d21834da804b0c",
+   "note": "The wingspan stands only in the list under Description (\"Wingspan: 35.4–36.6 in (90–93 cm)\"), in no sentence. The book gives \"wing 9·0\" without a unit, and Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: Wikipedia’s weight. The article gives one only in a list of measurements, which this page does not cite; the two weights on this page are Wikidata’s. Read for it: Wikipedia, “White-faced ibis”, the revision of 2 November 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so that figure is not shown. Wikidata, item Q746696: two masses, one marked for the male and one for the female, each with a source of its own; these are shown. Sclater & Hudson, 1888–89, vol. 2, pp. 109–110: no weight.",
+   "key_sha256": "6b74dda8ec527733f64c1c882a81472e79bc71cff2ff3973b49bf513d68fa28a",
+   "note": "Wikipedia's weight stands only in the list under Description (\"Weight: 15.9–18.5 oz (450–525 g)\"). Wikidata has two P2067 masses, 679 g marked male and 546 g marked female, each with a source, and the book passages give no weight."
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives one weight for each sex and marks both as adult weights.",
+   "key_sha256": "4ef0185f6f3b06b372b3765bff8efe5d418358714e8d167da1a2028c8f8b6a42",
+   "note": "Wikidata gives 679 gram marked 'male organism' and 546 gram marked 'female organism', and both carry the role 'adult weight'.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "6ac40f0593659dcf8a96bd02538bba4d96dcd388131b0009cc09445d4fa5421a",
+   "note": "'insects' and 'frogs' both stand in Wikipedia's sentences ('invertebrates such as insects', 'vertebrates such as […]'). The beetle picture is marked a stand-in for 'insects'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the pampas”, and the map does not draw it: the pampas are plains, and the map marks no plains by themselves.",
+   "key_sha256": "ad92595994a5f621620dc0fde1c3e98fd48befbebe6fabc5b30d9265e0a8e73e",
+   "note": "The book does name 'on the pampas', next to 'the grassy plains'. Leaving out a plain that is not an area of the map's set is in line with the rule.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the well-known “Glossy Ibis” of Europe”, and the map does not draw it: the book names Europe as the home of another bird, the Glossy Ibis, and does not place this bird there.",
+   "key_sha256": "1ce00d6fdcdaafee0c3c3321eb1f36f32322f4e0fa3fcf0b4f2ee369df7fe464",
+   "note": "'This form of the well-known “Glossy Ibis” of Europe' names Europe as the home of the Glossy Ibis. It does not place this bird there.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89, the other lands for sentences of Wikipedia’s. Canada and the main part of the United States are painted whole, though the breeding range in the lines below takes in only the south-west of the one and the west of the other; California is painted whole for its south. South America is painted whole, where the lines name its southern half. Not filled: the Americas as a whole, named at the top of the page; Europe, which the book names for the Glossy Ibis; and the book’s pampas, which are plains.",
+   "key_sha256": "157ef6c68751d0705a6c96bb9129da008aff5a07aa4732cde2c87f115e718f74",
+   "note": "The map lists Lives: South America, Central America, United States (main part), Canada, and Winters: California, Louisiana, Texas. The note's caveats match the grounds: breeding only in 'southwestern Canada and […]', 'southern California', and 'southern half of […]'. Its 'not filled' list matches 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:Distribution/p2/s4",
+    "food1",
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The legend’s word rests on: “one of our most abundant waterfowl on the pampas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "172d7bdb0752550e670d7640ea35fbd8bd8805b6c9da8f0e10cd8ad807140d32",
+   "note": "The book's range line 'Central and South America.' names the area, and 'one of our most abundant waterfowl on the pampas' says the bird is found there. The book means only part of the continent, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5ed63e88d1ea4d8f1e6316bc806b1f3e6b6cad25c758bbe3e704400a62a7890c",
+   "note": "'The white-faced […] ... Central America' names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “the United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "26f382e7e7f8b3bf5ce379f735b13749b9e42e24fa8275841995f2a7c734e68c",
+   "note": "'The white-faced […]' names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3e7d4049730b830e466b88c0173ebc070354a9dbed3e3fcc10c5aac371bc5413",
+   "note": "'The white-faced […]' names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern California”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "5f1e1b234ec1e4c24da2fca7d70d4de1784b83181ce3422716928334fd585313",
+   "note": "'Its winter range […] ... south' takes southern California into the winter range as its starting end. Only the south of California is meant, though the whole state is filled.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” is filled and listed under “Winters”, for these words of Wikipedia’s: “Louisiana”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b1cfd1984da405ac5b5dc879328ca65333dcd76f6a78f258ebec24d8f5300741",
+   "note": "\"Its winter range […]\" names Louisiana as an end of the winter range, so the bird winters there.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Winters”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d92b1e2b9e1b3386fa7f744b2d4750c00165e8f15c5e3a69348146cf56d5ddf6",
+   "note": "\"Some birds breeding […]\" says birds winter in Texas. \"Some\" limits which birds go there, not the land, so the Winters fill holds.",
+   "rests_on": [
+    "wp:Distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5535228de19e42b9b9f02d57a7982480b387c5b6c2652e57c3310f61f56df2a2",
+   "note": "\"The IUCN rates […]\" gives the same status and no newer year.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white-edged face",
+   "key_sha256": "1678e22405b37e58d76de71426efd4e082e0d12ea608fb79fef6055aeff52cc5",
+   "note": "The part rests on \"a pink, bare […]\" and the 1888–89 book's \"white band round the base of the bill\", which carry \"white-edged face\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male’s weight",
+   "key_sha256": "c98ce7b7947a217cdf41b93738bc6c2696e61f8fc46e172861cf03786fa30433",
+   "note": "Wikidata's 679 gram is marked \"male organism\" with the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult female’s weight",
+   "key_sha256": "a10533e719b86890a1912d653d92cfd1d34c8afbd49c77426179d0fd45eb554c",
+   "note": "Wikidata's 546 gram is marked \"female organism\" with the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e8c3b1075769338232f9b1c52f47b35a7ade138fe31d45ff2b7bab7f342de441",
+   "note": "Under the title stand the weights, the 1888–89 book's colours and measures, and \"Juveniles of the […]\", all of size and look.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "size1",
+    "size1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks and journeys",
+   "key_sha256": "26dcb28b6a4f15b7db6c3bf505382e12263f632ccdd1512dba3116441ebfabd8",
+   "note": "Under the title stand the book's lines on flocks and migration and Wikipedia's lines on birds moving south to winter and on no interchange between subspecies; all are of flocks and journeys.",
+   "rests_on": [
+    "voice1",
+    "habits2",
+    "habits1",
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest wild bird on record lived",
+   "key_sha256": "6c16f8b420e5013743f7883e551b506552a2a650bdd2ca426c6694542a29c4c6",
+   "note": "\"the oldest recorded […]\" carries the row name.",
+   "rests_on": [
+    "wp:Lifespan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "a363be1e4b97505d6b0fe14bbd4c1d10ef9295e9f3c8d376dbeb58b3efee2caf",
+   "note": "The part holds the Red List status (least concern), the 2012 population estimate, past threats and the 82.9% of deaths from shooting, all conservation matters. It also holds the wild life span ('usually live for […]', oldest 'fourteen years and […]'), so the title claims nothing beyond them.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution/p1/s2",
+    "wp:Threats/p1/s7",
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s3",
+    "wp:Threats/p1/s2",
+    "wp:Lifespan/p1/s2",
+    "wp:Lifespan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and relatives",
+   "key_sha256": "5f265d188e4f59af5858b680a978a44408aa3be7d527d23667bf15f2c8194ec7",
+   "note": "The part gives the scientific name Plegadis chihi, the 1888–89 book's name 'Plegadis guarauna' / 'White-faced Ibis', and the bird's relation to the glossy ibis and to its own populations, which is what 'names and relatives' claims.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s",
+    "wp:Origin/p1/s1",
+    "habits1",
+    "wp:Origin/p1/s3",
+    "wp:Origin/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plegadis chihi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "0f016b949a4507d6e69564bb160126d56d7e27a98bafebd217e4b0cc1cd2abb5",
+   "note": "The picture under “insects” is a beetle (a scarab), held as a stand-in, so “a beetle stands for insects” is fair. Both food words stand in Wikipedia's sentences: “insects” in “many invertebrates such […]…” and “frogs” in “It may also eat… frogs”. The note says nothing of how often the bird eats them, so the hedge “may” is not lost.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  }
+ ]
+}

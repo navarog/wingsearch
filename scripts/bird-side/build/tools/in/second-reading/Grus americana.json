@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "A pale cross (+) stands just before GRUS; it looks pencilled by hand, not type, the words leave it out, and it is not counted. A small reddish speck above AMERICANA is dirt.",
+   "words": "THE WHOOPING CRANE. GRUS AMERICANA, Forster."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'observer' is divided at a line end ('ob-' / 'server').",
+   "words": "The Ducks and Geese have already reached the waters of the western ponds; here a Swan or two is seen following in their train, and as the observer of nature stands watching the appearances and events of this season of change, he hears from on high the notes of the swiftly travelling but unseen Whooping Crane."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "Proud of its beautiful form, and prouder still of its power of flight, it stalks over the withering grasses with all the majesty of a gallant chief."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'glistening' is divided at a line end ('glis-' / 'tening').",
+   "words": "With long and measured steps he moves along, his head erect, his eye glistening with delight."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "'represented' is divided at a line end ('repre-' / 'sented'). The syllables 'kewrr, kewrr, kewrooh;' are in italics (type style only), with a semicolon after the last.",
+   "words": "If startled or shot at, they utter loud and piercing cries. These cries, which I cannot compare to the sounds of any instrument known to me, I have heard at the distance of three miles, at the approach of spring, when the males were paying their addresses to the females, or fighting among themselves. They may be in some degree represented by the syllables kewrr, kewrr, kewrooh; and strange and uncouth as they are, they have always sounded delightful in my ear."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "A small speck above the g of 'Whooping' is dirt. The stretch ends at the semicolon after 'Herons'.",
+   "words": "On looking over my notes, I find that I have omitted to inform you that the extraordinary strength of the thighs, legs, and feet of the Whooping Crane, tends greatly to make it more terrestrial than the Herons;"
+  },
+  "size9-1": {
+   "same": true,
+   "note": "Colon and long dash after 'follows' as in the words. The three fractions are small piece fractions: 11 with 1 over 4, 4 with 1 over 4, and 3 over 4; the lower figures are small but read as 4 in each.",
+   "words": "The measurements of the adult bird of my plate, drawn at New Orleans, in the month of April, were as follows:—Length from tip of bill to end of claws, 5 feet 5 inches; to end of tail, 4 feet 6 inches; the drooping feathers 1 foot beyond; alar extent 7 feet 8 inches; length of wing 22 inches; naked part of thigh 5 inches; tarsus 11¼ inches; length of middle toe 4¼, of its claw ¾."
+  },
+  "habitat15-1": {
+   "same": true,
+   "words": "From Texas to North Carolina during autumn and winter, and across to the Rocky Mountains."
+  },
+  "size13-1": {
+   "same": true,
+   "note": "Figures read 54, 53, 65, 92, 22½, 7; semicolon after 'inches', comma after 53, semicolons after 65, 92, 22½ and 7, as in the words.",
+   "words": "Length to end of tail 54 inches; to end of wings 53, to end of claws 65; extent of wings 92; wing from flexure 22½; tail 7;"
+  },
+  "habits10-1": {
+   "same": true,
+   "note": "A small speck under 'Gradually' is dirt.",
+   "words": "Gradually they descend, dress their extended lines, and prepare to alight on the earth."
+  },
+  "plumage1-1": {
+   "same": true,
+   "note": "'brownish-black' is divided at a line end ('brownish-' / 'black.'), so the picture alone cannot show whether the hyphen belongs to the word.",
+   "words": "Bill dusky, towards the base yellow. Iris yellow. Bare part of head carmine, with the hairs black. Feet black. The plumage is pure white, excepting the alula, primaries, and primary coverts, which are brownish-black."
+  },
+  "food9-1": {
+   "same": true,
+   "note": "The stretch begins in the middle of a sentence at 'while' (small w in the print, as in the words).",
+   "words": "while searching in the ground or mud for roots and other vegetable substances, on which the bird principally feeds."
+  }
+ }
+}

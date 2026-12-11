@@ -1,0 +1,674 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sialia currucoides",
+ "common": "Mountain Bluebird",
+ "card": {
+  "id": 170,
+  "common": "Mountain Bluebird",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 36,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These birds can be found from prairies up to alpine zones above treeline.",
+  "power": "Play an additional bird in your [grassland]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-2",
+   "leaf": 444,
+   "page": "178",
+   "lines": [
+    [
+     444,
+     10
+    ],
+    [
+     444,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "178",
+     "text_layer": "ARCTIC BLUE-BIRD. +-Sratra arctica, Swains. PLATE CXXXVI.—Mate anp Femate.",
+     "text": "ARCTIC BLUE-BIRD. Sialia arctica, Swains. PLATE CXXXVI.—Male and Female.",
+     "differences": [
+      {
+       "text_layer": "+-Sratra arctica, Swains.",
+       "scan": "Sialia arctica, Swains."
+      },
+      {
+       "text_layer": "Mate anp Femate.",
+       "scan": "Male and Female."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Arctic Blue-bird”, Sialia arctica of Swainson: the card's bird under an older name",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n315/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name and the words after the plate's number in capitals and small capitals; they are set here with small letters. The cross the text layer has before the scientific name is a faint mark on this copy's page, not print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 444,
+   "page": "178",
+   "lines": [
+    [
+     444,
+     13
+    ],
+    [
+     444,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "178",
+     "text_layer": "This beautiful species, first introduced to the notice of ornithologists by Dr. Ricwarpson, who procured a single specimen at Fort Franklin, in July 1825, is merely a summer visitor to the Fur Countries.",
+     "text": "This beautiful species, first introduced to the notice of ornithologists by Dr. Richardson, who procured a single specimen at Fort Franklin, in July 1825, is merely a summer visitor to the Fur Countries.",
+     "differences": [
+      {
+       "text_layer": "Ricwarpson",
+       "scan": "Richardson"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n315/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 450,
+   "page": "180",
+   "lines": [
+    [
+     450,
+     1
+    ],
+    [
+     450,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 450,
+     "page": "180",
+     "text_layer": "Bill and feet black; iris brown.",
+     "text": "Bill and feet black; iris brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 450,
+   "page": "180",
+   "lines": [
+    [
+     450,
+     10
+    ],
+    [
+     450,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 450,
+     "page": "180",
+     "text_layer": "Length to end of tail 74 inches",
+     "text": "Length to end of tail 7¼ inches",
+     "differences": [
+      {
+       "text_layer": "74 inches",
+       "scan": "7¼ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 450,
+   "page": "180",
+   "lines": [
+    [
+     450,
+     27
+    ],
+    [
+     450,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 450,
+     "page": "180",
+     "text_layer": "The above descriptions are taken from skins procured by Mr. TownszEnp on the Columbia river.",
+     "text": "The above descriptions are taken from skins procured by Mr. Townsend on the Columbia river.",
+     "differences": [
+      {
+       "text_layer": "TownszEnp",
+       "scan": "Townsend"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plate1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 444,
+   "page": "178",
+   "lines": [
+    [
+     444,
+     15
+    ],
+    [
+     444,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "178",
+     "text_layer": "Both the male and the female are represented in my plate. The latter I believe has not hitherto been figured.",
+     "text": "Both the male and the female are represented in my plate. The latter I believe has not hitherto been figured.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n315/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 450,
+   "page": "180",
+   "lines": [
+    [
+     450,
+     1
+    ],
+    [
+     450,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 450,
+     "page": "180",
+     "text_layer": "The general colour of the upper parts is light azure blue, approaching to smalt blue; the quills and larger coverts dark greyish-brown, the outer tinged with blue, the primaries broadly margined with light blue, the secondaries with greyish-blue, the inner chiefly with dull white.",
+     "text": "The general colour of the upper parts is light azure blue, approaching to smalt blue; the quills and larger coverts dark greyish-brown, the outer tinged with blue, the primaries broadly margined with light blue, the secondaries with greyish-blue, the inner chiefly with dull white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 450,
+   "page": "180",
+   "lines": [
+    [
+     450,
+     6
+    ],
+    [
+     450,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 450,
+     "page": "180",
+     "text_layer": "The sides of the head, the fore part and sides of the neck, and the anterior half of the breast, light greenish-blue; that colour gradually fading on the hind part of the breast; the abdomen and lower tail-coverts greyish-white.",
+     "text": "The sides of the head, the fore part and sides of the neck, and the anterior half of the breast, light greenish-blue; that colour gradually fading on the hind part of the breast; the abdomen and lower tail-coverts greyish-white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 450,
+   "page": "180",
+   "lines": [
+    [
+     450,
+     13
+    ],
+    [
+     450,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 450,
+     "page": "180",
+     "text_layer": "Adult Female. The female differs greatly. The parts which retain the same colour are the rump, wings, and tail, of which, however, the blue edgings are less pure and of less extent, and the outer primary and outer tail-feathers are margined externally with white.",
+     "text": "Adult Female. The female differs greatly. The parts which retain the same colour are the rump, wings, and tail, of which, however, the blue edgings are less pure and of less extent, and the outer primary and outer tail-feathers are margined externally with white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 450,
+   "page": "180",
+   "lines": [
+    [
+     450,
+     28
+    ],
+    [
+     450,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 450,
+     "page": "180",
+     "text_layer": "That of the male is from a specimen shot in June 1835; and that of the female from one shot on the 26th of the same month and year.",
+     "text": "That of the male is from a specimen shot in June 1835; and that of the female from one shot on the 26th of the same month and year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "size3",
+     "size4",
+     "habitat3",
+     "plate1",
+     "looks1",
+     "looks2",
+     "looks3",
+     "habitat4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice2",
+   "leaf": 444,
+   "parts": [
+    [
+     "About fifty or",
+     "not uncommon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 444,
+   "parts": [
+    [
+     "The female utters",
+     "decayed cedar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 444,
+   "parts": [
+    [
+     "The nest is made",
+     "insignificant quantity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 444,
+   "parts": [
+    [
+     "They are more",
+     "an insect."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 444,
+   "parts": [
+    [
+     "We afterwards saw",
+     "the West."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 444,
+   "parts": [
+    "The female and male were both feeding their brood."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 444,
+   "parts": [
+    [
+     "The former chirped",
+     "plaintive yéow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 449,
+   "parts": [
+    [
+     "quaintly and monotonously",
+     "the Columbia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 449,
+   "parts": [
+    [
+     "This species,’’ he",
+     "S. occidentalis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 449,
+   "parts": [
+    [
+     "They confine themselves",
+     "their stomachs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 449,
+   "parts": [
+    [
+     "After procuring an",
+     "most delightfully."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 449,
+   "parts": [
+    [
+     "Its note, although",
+     "easily recognised."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 449,
+   "parts": [
+    [
+     "Feet of ordinary",
+     "upper mandible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 449,
+   "parts": [
+    [
+     "Wings very long;",
+     "the lateral."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 450,
+   "parts": [
+    "tail 74 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 450,
+   "parts": [
+    [
+     "Length to end of tail 62",
+     "its claw 2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 450,
+   "parts": [
+    "tail 62 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "size3",
+  "size4",
+  "habitat3",
+  "plate1",
+  "looks1",
+  "looks2",
+  "looks3",
+  "habitat4"
+ ]
+}

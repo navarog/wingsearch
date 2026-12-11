@@ -1,0 +1,62 @@
+{
+ "bird": "Pipilo maculatus",
+ "fills": [
+  {
+   "area": "US-WA",
+   "kind": "all-year",
+   "words": "California, Nevada, Arizona, Utah, Oregon, Washington, Idaho",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OR",
+   "kind": "all-year",
+   "words": "California, Nevada, Arizona, Utah, Oregon, Washington, Idaho",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "all-year",
+   "words": "California, Nevada, Arizona, Utah, Oregon, Washington, Idaho",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ID",
+   "kind": "all-year",
+   "words": "California, Nevada, Arizona, Utah, Oregon, Washington, Idaho",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NV",
+   "kind": "all-year",
+   "words": "California, Nevada, Arizona, Utah, Oregon, Washington, Idaho",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-UT",
+   "kind": "all-year",
+   "words": "California, Nevada, Arizona, Utah, Oregon, Washington, Idaho",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "all-year",
+   "words": "California, Nevada, Arizona, Utah, Oregon, Washington, Idaho",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "all-year",
+   "words": "British Columbia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

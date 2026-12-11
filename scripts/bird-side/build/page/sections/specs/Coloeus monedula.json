@@ -1,0 +1,892 @@
+{
+ "bird": "Coloeus monedula",
+ "slug": "western-jackdaw",
+ "name": "Western Jackdaw",
+ "sources": {
+  "wikipedia": "Western_jackdaw",
+  "wikidata": "Q25345384",
+  "wikidata_status": "Q25394"
+ },
+ "why": [
+  "The lead is the jackdaw beside people: a bird of the crow family that nests in holes of buildings, in chimneys and in church steeples, and that the 1873 book says is liked for its love of human company. A child can see that for itself on a roof.",
+  "The bird has a book and no picture, so the page opens with its lead. Where the article gives numbers they are drawn: the days on the eggs against the days in the nest, and the share of plants in its food. The map has one place from the 1873 book, the United Kingdom for its “British Islands”; the book’s wider range stands under an “if” and is not drawn for it, and the rest of the map is filled for sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crow of towers and chimneys",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The jackdaw belongs to the crow family. Its feathers are black, its nape is grey, and its pale eye stands out. It is sociable and vocal, and lives in small groups.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It nests in holes: in trees and cliffs, in buildings that are lived in or in ruins, and in chimneys. It may nest in church steeples too.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1873 book says people like the jackdaw for its love of their company, its graceful flight round church towers and its droll and comical ways.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "34–39",
+        "unit": "cm",
+        "as": "34–39 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "240",
+        "unit": "g",
+        "as": "around 240 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most of its feathers are shiny black. The nape, the neck and the cheeks are light grey or a silvery grey; underneath it is slate-grey.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown bird has greyish or silver-white eyes. A young one starts with light blue eyes, which go brownish and then whiten at about a year old.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on wooded steppe, on pasture and farmed land, on cliffs by the sea and in towns.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers places that mix open ground with buildings and large trees. The rook gets the open fields, and the Eurasian jay the places with more trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat4",
+        "word": "food1",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a cherry for “fruits”. The four words are an 1873 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals alike and takes what chance offers: a wide range of plant food, animals without backbones, and food waste from towns.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Plant food, on average, when it is not breeding",
+        "stat": {
+         "id": "plants",
+         "fig": "84",
+         "unit": "%",
+         "as": "84%",
+         "on": [
+          "wp:Feeding/p2/s5"
+         ]
+        }
+       }
+      ],
+      "note": "While it breeds, insects are its main food."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It tends to take small animals without backbones that are found above the ground and are up to 18 mm long, such as beetles, snails and spiders. Small rodents, bats, the chicks and eggs of birds, and animals found dead are eaten too.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "usually contain 4 or 5 eggs",
+        "on": [
+         "wp:Breeding/p7/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "four or five in number",
+         "to": "four or five in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–18",
+        "unit": "days",
+        "as": "17–18 days",
+        "on": [
+         "wp:Breeding/p7/s5"
+        ],
+        "others": [
+         {
+          "id": "incub-wd",
+          "wd": "P7770"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young fly",
+       "stat": {
+        "id": "fledge",
+        "fig": "28–35",
+        "unit": "days",
+        "as": "28–35 days",
+        "on": [
+         "wp:Breeding/p7/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Until the young fly",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A pair usually begins by dropping sticks into a crevice until they form a platform; the nest goes on top.",
+      "on": [
+       "wp:Breeding/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1873 book: the bird seems to pile up more from year to year, to raise its nest to the mouth of the hole; left alone for some years, it generally gets there.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are smooth and glossy: blue-green or a pale blue, with darker speckles on them. In colour they are lighter than the eggs of other birds of the crow family.",
+      "on": [
+       "wp:Breeding/p7/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Jackdaws are highly sociable; as a rule one sees them in flocks, large or small. Yet a male and a female pair for life, and a pair keeps together inside the flock.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Counted at one winter roost in Uppsala, Sweden",
+       "stat": {
+        "id": "roost",
+        "fig": "40,000",
+        "unit": "birds",
+        "as": "40,000 birds",
+        "on": [
+         "wp:Behaviour/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalisations/p1/s2",
+      "from": "a metallic and squeaky",
+      "to": "kak-kak"
+     },
+     "lead_in": "Its main call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Konrad Lorenz wrote about a flock that lived round his house at Altenberg in Austria. By his account the flock has one line of rank: higher birds dominate lower ones, and the two birds of a pair hold the same rank.",
+      "on": [
+       "wp:Behaviour/p3/s1",
+       "wp:Behaviour/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "GBR",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits2",
+       "from": "strictly indigenous to the British Islands",
+       "to": "strictly indigenous to the British Islands"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "central Europe",
+       "to": "the islands of the Mediterranean"
+      },
+      "why": "a part of a continent with a limit to the north, and islands told only by their sea: no area of the map’s set has either name; and the book says both under an “if”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "North Africa, Cashmere, and Amoorland",
+       "to": "North Africa, Cashmere, and Amoorland"
+      },
+      "why": "the book gives these lands only under an “if”: if the jackdaw of Macedonia is counted as a mere variety of this bird"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United Kingdom is filled whole for the book’s “the British Islands”; Ireland is not filled for those words. The book’s wider range, from central Europe to Amoorland, stands under an “if” and is not drawn for the book’s words.",
+    "on": [
+     "habits2",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "sub-western-europe",
+      "sub-eastern-europe",
+      "su-NOR",
+      "SWE",
+      "FIN",
+      "ALD",
+      "DNK",
+      "EST",
+      "LVA",
+      "LTU",
+      "IRL",
+      "IMN",
+      "JEY",
+      "GGY",
+      "su-PRX",
+      "su-ESX",
+      "su-ESI",
+      "AND",
+      "su-FXC",
+      "ITA",
+      "SMR",
+      "VAT",
+      "SVN",
+      "HRV",
+      "BIH",
+      "SRB",
+      "MNE",
+      "ALB",
+      "MKD",
+      "GRC"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": "sub-central-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "central Asia"
+     }
+    },
+    {
+     "area": "TUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Turkey"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Iran"
+     }
+    },
+    {
+     "area": "IRQ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Iraq"
+     }
+    },
+    {
+     "area": "AFG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Afghanistan"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Pakistan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United Kingdom is filled from a book of 1873, the other lands for sentences of Wikipedia’s. “Europe” is drawn as Europe’s other parts, each whole, so the subarctic north that the first line below leaves out is filled too; Norway is drawn as its main part only. Left plain: Iceland and the Faroe Islands (reached by vagrants), Malta and Tunisia (the bird no longer lives there), and India (only its north-west is named). Not drawn: north-west Africa (a part of a continent), Lake Baikal (a lake), and the Caucasus and the eastern Himalayas (mountains).",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives from north-west Africa right across Europe, though not in Europe’s subarctic north, and on eastwards through central Asia. In the east it reaches Lake Baikal and the eastern Himalayas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most populations of jackdaws stay where they are all year. Those of the north and the east migrate more: they leave for winter quarters from September to November, and come back from February to early May.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Vagrants, birds that have strayed, reach the Faroe Islands and occasionally Iceland. In Malta and in Tunisia the jackdaw no longer lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is vast and its numbers are large. Europe alone is thought to hold between 15.6 and 45 million of them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The United Kingdom’s jackdaws were estimated at 780,000 in 1970 and at 2.5 million in 1998.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Milk bottles that the milkman leaves on doorsteps have foil caps, and jackdaws have learned how to peck them open.",
+      "on": [
+       "wp:Parasites_and_diseases/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Jackdaws hand food to one another of their own accord, to a number of others, whatever their sex and whether kin or not. They give far more than has been recorded for other species, chimpanzees among them.",
+      "on": [
+       "wp:Feeding/p4/s1",
+       "wp:Feeding/p4/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A jackdaw will sit on a sheep’s back, or another mammal’s, and ride along. There it hunts for ticks and gathers hair or wool to take to its nest.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Daw” is the bird’s native English name, a less common one than “jackdaw”. It is thought to copy one of the bird’s commonest calls.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Etymology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Jackdaw” is first found in writing in the 1500s. Its first half is believed to be the man’s name Jack, which in the names of animals can mean a small kind (the jack snipe) or laddish ways. Or “jack” may echo the bird’s “chyak” call, a metallic sound.",
+      "on": [
+       "wp:Etymology/p4/s1",
+       "wp:Etymology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Linnaeus chose the species name monedula for it. The word comes from moneta, the Latin root of “money”: the bird was supposed to be fond of picking up coins.",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1873 book: a young bird’s eyes are generally dark brown in its first autumn, and pearly white in the end.",
+   "on": [
+    "size3"
+   ],
+   "why": "the page ran long; the article’s line on the eyes says how they change"
+  },
+  {
+   "say": "An 1873 book describes it perched on a sheep’s back, perfectly at ease.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the fun fact tells the ride from the article"
+  },
+  {
+   "say": "An 1873 book calls it the Jackdaw, and once simply the Daw.",
+   "on": [
+    "habits2",
+    "nest1"
+   ],
+   "why": "the page ran long, and the line on “daw” tells the old name"
+  },
+  {
+   "say": "An 1873 book lists where pairs go to breed: belfries, towers and steeples, steep rocks on the shore, chalk pits, old gateways, holes of pollard trees, and rabbit or fox holes left empty.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the lead’s line on holes says the kinds of place from the article; a second list would crowd it"
+  },
+  {
+   "say": "An 1873 book: sticks and roots are gathered at the start of April for the platform, and wool, old rags or other soft stuff for the lining; the article names hair, wool and dead grass.",
+   "on": [
+    "nest2",
+    "wp:Breeding/p7/s1"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "An 1873 book: the eggs are laid in May, and by the end of June the young can fly.",
+   "on": [
+    "nest10"
+   ],
+   "why": "Nesting has its four tiles; the days are drawn from the article"
+  },
+  {
+   "say": "An 1873 book also names carrion, grubs, worms, shelled mollusks, crustaceans, eggs and even weakly birds as its food.",
+   "on": [
+    "food1"
+   ],
+   "why": "four words of the book stand under the food pictures already"
+  },
+  {
+   "say": "An 1873 book: it keeps company with rooks for the greater part of the year; the article has it often with rooks or hooded crows.",
+   "on": [
+    "habits2",
+    "wp:Behaviour/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Only the female sits on the eggs. The chicks hatch naked; after they fly, the parents feed them for about four more weeks.",
+   "on": [
+    "wp:Breeding/p7/s5",
+    "wp:Breeding/p7/s6"
+   ],
+   "why": "the page ran long; the two figures of days say the most of it"
+  },
+  {
+   "say": "A female who pairs moves to her mate’s rank; females without a mate stand lowest.",
+   "on": [
+    "wp:Behaviour/p3/s5",
+    "wp:Behaviour/p3/s6"
+   ],
+   "why": "the page ran long; the line on rank keeps to the order itself"
+  },
+  {
+   "say": "They sometimes gang up on bigger birds and drive them off, after one bird has raised the alarm.",
+   "on": [
+    "wp:Behaviour/p2/s7"
+   ],
+   "why": "Behaviour has its four tiles"
+  },
+  {
+   "say": "It is clever, as its relatives are, and has been seen to use tools.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the article says no more of the tools; the milk bottles and the shared food show the cleverness"
+  },
+  {
+   "say": "People can teach a jackdaw to copy human speech; the 1873 book speaks of its powers of imitating the human voice.",
+   "on": [
+    "wp:Vocalisations/p1/s12",
+    "voice1"
+   ],
+   "why": "three fun facts are the most a page holds"
+  },
+  {
+   "say": "Sticks dropped down chimneys have blocked them, and nests have even crashed into fireplaces.",
+   "on": [
+    "wp:Breeding/p5/s3"
+   ],
+   "why": "the lead already has the chimneys; three fun facts are the most a page holds"
+  },
+  {
+   "say": "Gilbert White wrote that jackdaws once nested under Stonehenge’s lintels; he also tells of one nest in a rabbit burrow.",
+   "on": [
+    "wp:Breeding/p6/s1"
+   ],
+   "why": "a third story of odd nest places; left out for length"
+  },
+  {
+   "say": "Further east it is found throughout Iran, Iraq, Turkey and the Caucasus, Pakistan and Afghanistan, and in the north-west of India.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the map’s legend names five of these lands; the page ran long"
+  },
+  {
+   "say": "In the 1980s a few reached the north-east of North America.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ],
+   "why": "strays; Range keeps to where the bird lives and where it has gone"
+  },
+  {
+   "say": "In Britain’s uplands, counts show a great rise from the 1970s to 2010, which may be a recovery from times when jackdaws were treated as pests.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "the page ran long; the two estimates for the United Kingdom show the rise"
+  },
+  {
+   "say": "People hunted it as a pest, for harming grain and because it nests in belfries; that went on to the middle of the 1900s.",
+   "on": [
+    "wp:Pest_control/p1/s1",
+    "wp:Pest_control/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "One study in Slovakia found clutches of 2 to 9 eggs.",
+   "on": [
+    "wp:Breeding/p7/s4"
+   ],
+   "why": "one study; the figure shows the usual clutch"
+  },
+  {
+   "say": "In a wind tunnel it chose to glide at 6 to 11 metres a second.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "the build has no unit for metres a second, and the fact needs much explaining"
+  },
+  {
+   "say": "The Czech word for the bird is “kavka”; Hermann Kafka, father of Franz, had a jackdaw painted on his shop sign.",
+   "on": [
+    "wp:Cultural_depictions_and_folklore/p4/s2"
+   ],
+   "why": "about a family more than about the bird; Its names ran long"
+  },
+  {
+   "say": "A flock of jackdaws used to be called a “clattering”; “train” is another word for one.",
+   "on": [
+    "wp:Etymology/p6/s1",
+    "wp:Etymology/p6/s2"
+   ],
+   "why": "Its names ran long"
+  },
+  {
+   "say": "Four subspecies are counted; they differ mostly in how dark or pale the grey of head and nape is.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Where forest is cleared for fields and open land, jackdaws do well.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "Habitat keeps to two lines"
+  },
+  {
+   "say": "Dialect or obsolete names for it include chimney-sweep bird, from the way it nests, and sea-crow, from how often it is found on coasts.",
+   "on": [
+    "wp:Etymology/p5/s2"
+   ],
+   "why": "Its names ran long; the lead has the chimneys"
+  },
+  {
+   "say": "In summer the range stretches north into Russia, as far as Siberia; in winter it draws back.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "Siberia is not drawn on the map (a second reader would not pass the fill), so the line would need words of its own under the map; the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Days on the eggs: the article gives 17–18 days, Wikidata 20 days (its source: the British Trust for Ornithology). The article’s span stands on the face; Wikidata’s figure is behind the “i” as another source.",
+  "The clutch: the article’s part on breeding says usually 4 or 5 and its opening about five; the 1873 book says four or five. Both are shown. Wikidata’s “litter size” of 4 (from a paper on clutch sizes) lies inside them and is not shown.",
+  "The wingspan: the article gives no figure for it. Wikidata’s 0.65 metre (its source is a paper on flight speeds) is shown and named as Wikidata’s; the card prints 70 cm.",
+  "Time in the nest: 28–35 days in the article’s part on breeding, four to five weeks in its opening: the same span. The 1873 book has the eggs laid in May and the young flying by the end of June, which fits.",
+  "A young bird’s eyes: light blue, then brownish, in the article; generally dark brown in the first autumn in the 1873 book. Not at odds; the book’s line is among the candidates.",
+  "The food line leaves out two groups of insects that the article gives by their scientific names only, and the cockchafers and weevils it names among the beetles.",
+  "Europe’s 15.6 to 45 million and the United Kingdom’s 780,000 and 2.5 million are said in lines: the build has no unit for millions, and one of the two British figures stands in its sentence without a unit word.",
+  "No line rests on the 1873 book’s heading; the passages are used, and they call the bird the Jackdaw and the Daw.",
+  "The map, the book: “the British Islands” is drawn as the United Kingdom, as “Lives” (the book says strictly indigenous; it does not say that the bird stays all year). Ireland was first filled for the same words, as the guide has it for a name that holds several areas; in round 601 a second reader answered false for Ireland (the words name a group of islands, not Ireland itself), so Ireland is drawn with Europe for the article’s word instead. The paint on the map is the same. The book’s wider range (central Europe up to nearly 65° north, the islands of the Mediterranean, North Africa, Cashmere, Amoorland) stands under an “if” about the jackdaw of Macedonia and is not drawn for the book: a place is filled when the book says the bird is there, and here it says so on a condition that the sources in hand do not settle. Without the “if”: central Europe and the islands of the Mediterranean have no area in the map’s set; North Africa would fill the set’s Northern Africa, seven lands with Egypt and Sudan among them; Cashmere would fill Jammu and Kashmir; Amoorland lies in eastern Russia, where the article puts another species of jackdaw.",
+  "The map, Europe: the article’s opening says the bird is found across Europe. The generator refuses Europe as one fill of Wikipedia’s, because it would paint over the whole of the book’s fill of the British Islands. So “Europe” is drawn as Europe’s other parts: 30 areas of the set (Western Europe, Eastern Europe and 28 lands, Ireland among them), which with the book’s United Kingdom paint the continent. Left out of the list: Iceland and the Faroe Islands (the article has only vagrants there), Malta (the bird is gone from it), and Svalbard and Jan Mayen (Norway is drawn as its main part). Another sentence leaves out Europe’s subarctic north; the map cannot cut that out of Norway, Sweden, Finland and Russia, and the line under the map says so.",
+  "The map, Asia: central Asia is drawn as the set’s Central Asia (five lands), and Turkey, Iran, Iraq, Afghanistan and Pakistan each whole, for the sentence that lists them. Not drawn: the Caucasus (no area of the set); north-western India (a small part of a large land); the far north-west of China (the set’s Northwest China is five provinces, the sentences mean a corner of it); western Asia as a whole (the set’s Western Asia holds Arabia, and the article has only vagrants in Lebanon); north-west Africa (no area; the set’s Northern Africa is far larger, and the article has the bird gone from Tunisia); Syria (vagrants and rare residents); Cyprus and Israel (named in passing); and the lands named for strays.",
+  "The map, Siberia: one sentence has the range reach north into Russia, as far as Siberia, in summer. By the clause “end” (the land joins the other fills) and the ruling of 7 Dec 2026 on the word “Siberia”, Russia in Asia was filled whole as “Lives”; the map then took the frame of the whole world. In round 605 a second reader doubted the fill: the sentence gives Siberia only as a summer limit, and it is unclear that the word covers the whole of Russia in Asia. The fill was taken out. Russia east of the Urals is plain, and the line under the map says that Lake Baikal is not drawn.",
+  "The status is Wikidata’s, of the Red List’s edition 2021.3; no sentence of the article names a Red List status of the species. One sentence says the bird has died out in two lands, Malta and Tunisia: the page says so in a line of Range, and the sentence is named in status_read. A sentence on a listing for hunting under a directive of the European Union is no status and is not shown.",
+  "The lead: the bird beside people (towers, chimneys, the 1873 book’s praise) is taken as what it is known for; its social life and its cleverness stand under Behaviour and Fun facts.",
+  "The food pictures: four words of the 1873 book (insects, grain, seeds, fruits), each under a picture that a reader of pictures had already held against that very word; the page asks for no new pair. Acorns, elderberries and cherries, which the article names, are not pictured.",
+  "Length: 53 statements and about 1,200 words on the face, above the guide’s aim. Range alone takes over 320 of them: the legend lists 30 areas for Europe and five lands of Asia one by one, and the line under the map names every land left plain. Lines were cut for it and stand among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p1/s3",
+   "why": "says the bird is gone from two lands, Malta and Tunisia; it names no Red List status of the species and no year"
+  }
+ ]
+}

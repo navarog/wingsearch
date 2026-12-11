@@ -1,0 +1,805 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small finch is mostly a desert bird. Its song is a nasal, buzzing trill that sounds like a tin trumpet.",
+   "key_sha256": "e07a4c5bd94ef3f9ad62de043b0d38daf6b3dac41b02e0fdc670ea27da27d197",
+   "note": "'mainly a desert species' is kept as 'mostly a desert bird'. 'a buzzing nasal […]' matches the song line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould’s book of 1850–83 calls the song peculiar and says it gave the bird its name of Trumpeter.",
+   "key_sha256": "7b7d6fcf86ffceb2e63915120e9ffbd533935f79ddaa75b82823ee40e79a6f10",
+   "note": "Gould, The Birds of Asia, vol. 5, 1850–83: 'Of the peculiar song, from which the species gets its name of Trumpeter'. Source kind and years match the grounds.",
+   "rests_on": [
+    "voice21"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bucanetes, the name of its genus, says the same thing: it goes back to an Ancient Greek word for “trumpeter”.",
+   "key_sha256": "549adcd53ed7ac8fd2811f552b882fae8eb44e804b9d924a42e3f8eca297d522",
+   "note": "'Bucanetes is from […] βυκανητής … \"trumpeter\"' carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small bird with long wings, a big head and a short bill that is very thick.",
+   "key_sha256": "8589c992fa930025cf882e747a509e98e96c439ec3ba291249763d3b7f501024",
+   "note": "'small, long-winged bird' and 'large head and […]' match.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer the male’s bill is red and his head and neck are grey; above he is pale brown.",
+   "key_sha256": "e521165b06f53173133de34c8f6fb4072b62e721496ce755e624e1ec29afd52c",
+   "note": "'The summer male […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His tail, rump and breast are pink, and the tail ends in dark feathers.",
+   "key_sha256": "640b03979eda954ccc557c6daf6953390f374f6519482d706d91bcdcfa1f89ca",
+   "note": "'The breast, rump […]' matches. In the grounds this sentence follows the summer-male sentence, so 'His' is fair.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds, females and winter males look like the breeding male, only very washed out.",
+   "key_sha256": "e296a705fe5f3bbca57c3ff5fde4028bf86ea614941abfc1776d6952e9d2025d",
+   "note": "'Winter males, females […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in desert and half-desert, and along the edges of deserts.",
+   "key_sha256": "a61bf18c028c58ba53570a1558557512f479a84c2347a8d6976fd777d42232fb",
+   "note": "'found in desert […]' matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould’s book of 1850–83 calls it essentially a bird of the Desert region.",
+   "key_sha256": "1a0adc9282824a4b434d9105f32b3a6879dbefe4a6fbe17da3e7580722cab43f",
+   "note": "Gould, 1850–83: 'It is essentially a bird of the Desert region'. Source kind and years match the grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can also be met on mountain slopes, at field edges, on treeless stony plains, and on vast open steppe where the hills are dry and bare and the scrub is low and thin.",
+   "key_sha256": "56126da28b1ea85bde22be4d52790d5e6d5947dc60240439cd01d9d61306d717",
+   "note": "'can also be […]' carries every part of the line. Leaving out cliffs, ravines, gorges […] is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North Africa’s desert regions it may also be seen in villages and gardens. Where the desert is open sand, it is often at oases.",
+   "key_sha256": "6c281a4735f49a701414c4ff824eacfc9fa3907b2a5b3d799c284464f687fce6",
+   "note": "The grounds say \"can also occur […]\" in northern Africa's desert regions, and \"in regions […]\". \"May also be seen\" and \"often at oases\" keep that sense.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Canary Islands the birds make their nests on plains of sand, among scrub that stands salt and drought, and in more usual places too.",
+   "key_sha256": "fcba0aa718a40405abc9c8a20e7486f1a41a2396f73f72c1c9277a2097149ab4",
+   "note": "The grounds say Canary Islands birds \"nest on sandy […]\". \"Stands salt and drought\" is a plain rendering of halophytic and xerophytic.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly plants: small seeds, and the buds and shoots of grasses and of low plants that hug the ground.",
+   "key_sha256": "e0c2e8bc3339a37be1d544019f5f087678a4b2480bb9875a6cc56e596f883f17",
+   "note": "The grounds say \"mainly vegetarian... small seeds, shoots […]\". The line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of its food is insects, mostly grasshoppers.",
+   "key_sha256": "e4999f1f3bb97c17c59d89cc5cdcebc11a3156031759fab65b97b0c5dab5af93",
+   "note": "The grounds say \"They will eat […]\". \"Some\" and \"mostly\" keep both hedges.",
+   "rests_on": [
+    "wp:Behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high a nest may sit: up to 6 m",
+   "key_sha256": "0c54e4c42c1f9f705cc558a3fb4be4ae1cd5b060b7076e7c8c06ee5914cbf47e",
+   "note": "The grounds say the nest \"may also be […]\". \"Up to 6 m\" matches the figure, unit and hedge.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest. It is a simple one: plant stems, twigs, fibres and down, loosely put together.",
+   "key_sha256": "0f85574acb750a965912ee501fd5904d7842d9e16cc889c67f6cd58159e4fe4c",
+   "note": "The grounds say \"The female builds […]\". The line leaves out the examples, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest lies in a shallow dip in the ground, shaded by a rock, a bush or a tuft of grass. One may also be up in a wall or a pipe, off the ground.",
+   "key_sha256": "e6bac796c2187260384a83e11f65ea8961770a79f172ba070fd0e6cf54c683f5",
+   "note": "The grounds say \"placed in a […]\" and \"may also be situated... above ground in […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding lasts from February to June, and a male has one mate. The eggs of one nest are normally four to six.",
+   "key_sha256": "2f67c22a26587a7930f06ef152dc4751b088b2a747daf7a0d559e5eb1b03930c",
+   "note": "The grounds say they \"breed from February […]\" and \"The clutch is […]\". \"A male has one mate\" is a plain rendering of monogamous pairs.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can stay in one place all year, spread out from it, or wander like a nomad.",
+   "key_sha256": "cc6359e2a1b277e1a421f3172e0577355dbd3ec218c1d303b48e88979a41bc03",
+   "note": "The grounds say they \"can be resident […]\". The line renders these three plainly and keeps \"can\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s8"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "A flock: up to 20 birds",
+   "key_sha256": "d7c983349a31413725bc979946d82efbaa937b5e2ae8afeed8d67c9a544c5176",
+   "note": "The grounds say \"flocks of up […]\" but also \"larger flocks can […]... rarely reaching 1,000 birds\". A plain \"up to 20\" for any flock goes against this.",
+   "rests_on": [
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "flock-big",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Larger flocks, rarely this big: 1,000 birds",
+   "key_sha256": "0cb6e365bbf5d016e7e0481c72e890402731f21ecfa6018b5efa1418a944c819",
+   "note": "The source says larger flocks are \"rarely reaching 1,000 birds\". The label keeps both the hedge \"rarely\" and the number.",
+   "rests_on": [
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can also go about in pairs.",
+   "key_sha256": "3fdd34058ffd406f8e4c617f9614afc8947155a8cb2ff1a6353081b9a7fc3870",
+   "note": "The line matches \"They can occur […]\" and keeps the modal \"can\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Canary Islands and Egypt are filled whole from the book’s words. The other places that the book names are not drawn.",
+   "key_sha256": "bdc65107779a2583206d4d31f43932ca664537b9ab2caa8a6897d0671aad7a04",
+   "note": "The legend fills Canary Islands and Egypt from the book's words. The map lists \"Named in the book, not drawn\" for the Mediterraneo-Persic Subregion, North-western Africa, Nubia, Arabia, Palestine and Scinde, so the line describes the page as the grounds show it.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range starts on the Canary Islands and crosses North Africa to the east. Southwards it reaches Mauritania, Mali and Chad; Sudan, Ethiopia and Djibouti have populations cut off from the rest.",
+   "key_sha256": "5a89159d6c4e494e4ec076b706960fef440079b0ca9856b71cb7bc3241c2ae44",
+   "note": "This follows \"breeds from the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From Egypt its range goes on east as far as Iraq. It reaches Turkey and Armenia in the north, and Oman and Yemen in the south.",
+   "key_sha256": "f47d53158090009e3759ff7a131f6ca8c946ef929a14d01e24c277fa164defb4",
+   "note": "This follows \"found in Egypt […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From Iran it ranges northwards as far as Kazakhstan, and eastwards as far as India.",
+   "key_sha256": "d6bfabf8732fdc6fefc725f970e0f15cc012c0a13c9d908a5df876e3218de8fb",
+   "note": "This follows \"ranges from Iran […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southern Spain is new ground for it: the first proof of breeding there dates from 1971.",
+   "key_sha256": "bb250d0e71b60fcd2d598ee81538a5f757fd356f3923554f8b3b2ad32cb93e6c",
+   "note": "This follows \"It has colonised […]\". \"New ground\" is a plain rendering of \"colonised\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that spread over from North Africa join the ones in Spain and help to keep that population going.",
+   "key_sha256": "a16d6136410b6edba539a918f516838e7eb21e203214076236f5f08f8bee99bc",
+   "note": "This follows \"The population in […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s12"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To find water to drink, it will fly quite a long way late in the afternoon and in the evening.",
+   "key_sha256": "18a39dc78731bcc48a302a44a9d4153d677fbd198ecd4d9246fb5173ae2f57ca",
+   "note": "This follows \"fly quite long […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s11"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One summer, in 2005, a striking number of these finches burst into north-western Europe, and several got as far as England.",
+   "key_sha256": "9fc838f25ca6267121198d0ebb6dce8075c388a1e629f80f6e763d6f1b3d87ed",
+   "note": "This follows \"In the summer […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Canary Islands it flocks together with Spanish sparrows and common linnets.",
+   "key_sha256": "59b4b1005fb85b935bf9055e762f973712c53853f404b497a76da9d55b9cbd85",
+   "note": "The ground says \"In then Canary […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Behaviour/p1/s10"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hinrich Lichtenstein, a German naturalist, described it in 1823 and named it Fringilla githaginea. His specimen had been collected in Upper Egypt.",
+   "key_sha256": "3439cd946b29c19cb6d3edee8ee4b08b449486f9a886d815eb4f2d77fb74e6a1",
+   "note": "The ground gives 1823, \"German naturalist Hinrich Lichtenstein\", \"Fringilla githaginea\" and \"a specimen collected […]\", all as the line has them.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it shares the genus Bucanetes with the Mongolian finch. Jean Cabanis introduced that genus in 1851.",
+   "key_sha256": "c868b42c8bb88bf6a9fc1a71744f916d487eca7ec2ae0461567eaa907ade5574",
+   "note": "The ground says it is \"now placed […]\", which matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word githagineus is Latin. It is made from Githago, which is the corn cockle. Temminck believed the bird got its name from that plant’s.",
+   "key_sha256": "5e8ace1ee978aeb6f386fe9866e8fdcf185eb214ab92d5060f0b49a16460b236",
+   "note": "The grounds say \"githagineus is Latin […]\" and \"Temminck believed that […]\"; the line drops only the etymology of Githago.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould’s book of 1850–83 heads its account “Erythrospiza githaginea. Trumpeter Bullfinch”, and says the bird was also known as the Desert-Bullfinch, a name that tells where it lives.",
+   "key_sha256": "c54b05e9923e1a830d67f9bd97aee6fd05d2ccb267fc81ea94f5dd9c6899fd57",
+   "note": "The heading \"ERYTHROSPIZA GITHAGINEA. Trumpeter Bullfinch\" and \"also known by the name of the Desert-Bullfinch, an appellation which conveys ... the habitat affected by the bird\" carry the line. The source is Gould's Birds of Asia, vol. 5, 1850–83, as named.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer found “Bullfinch” somewhat of a misnomer, since bullfinches generally have gay plumage.",
+   "key_sha256": "b369fbf20a524148617eba816d5008868bf3cd84bd7a143ae83ef1547f1dc6ed",
+   "note": "The ground says \"somewhat of a misnomer when one recalls the gay plumage which is generally characteristic of the latter group\", and the line keeps both \"somewhat\" and \"generally\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Trumpeter finch”, the revision of 15 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q559883, as it stood on 30 November 2026: none. Gould, The Birds of Asia, vol. 5, 1850–83: none in the heading and the four passages held.",
+   "key_sha256": "ef6d7994102bffc621e3238877f34e21f0e534c558c29f042e430709fe1fd153",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata statements have no P2050, and the book passages have none."
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Trumpeter finch”, the revision of 15 November 2026: no sentence, list, caption or box gives a weight. Wikidata, item Q559883, as it stood on 30 November 2026: no mass. Gould, The Birds of Asia, vol. 5, 1850–83: none in the heading and the four passages held.",
+   "key_sha256": "4ac1fe14dde9ad27c7f4780ad32ed48c169109628bc0a4288155ff3017246f4f",
+   "note": "No part of the article gives a weight or mass. The Wikidata statements have no P2067, and the book passages give none."
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Trumpeter finch”, the revision of 15 November 2026: no sentence names a threat or says that its numbers rise or fall. Wikidata, item Q559883, as it stood on 30 November 2026: the status, and nothing on either. Gould, The Birds of Asia, vol. 5, 1850–83: nothing on either in the heading and the four passages held.",
+   "key_sha256": "97f90a744dac2dd4aa4cfcd8a974479aaa330a9b6d226a7881485acdb00a53d1",
+   "note": "No part of the article names a threat or a rise or fall in numbers. \"It has colonised […]\" and the 2005 irruption speak of range, not of a numbers trend, and Wikidata gives only the status on this point."
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The larger flocks can gather outside the breeding season; often most of their birds are young.",
+   "key_sha256": "1884f1247f4329a8479758c9da0c7ea8a7cd1c3ab25440b5f22c7bf14d9f3287",
+   "note": "The ground says \"larger flocks can […]\", and \"often most of their birds are young\" keeps both hedges.",
+   "rests_on": [
+    "wp:Behaviour/p1/s9",
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Mediterraneo-Persic Subregion”, and the map does not draw it: a region as naturalists of the book’s day divided the world, not a land with borders of its own.",
+   "key_sha256": "9d052023b3c5e82872aabe9207b096d50e113758130762c36902eafce2299ca5",
+   "note": "The book calls it what \"naturalists of the present day\" know \"as the Mediterraneo-Persic Subregion\". That is a zoogeographic division, not a bordered land, so leaving it undrawn is correctly explained.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the whole of North-western Africa”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "9f58c6145421b8f2f012b4c1fe05a1ffa59fdb708d81e53dd2185e196264ec8b",
+   "note": "\"throughout the whole of North-western Africa\" names part of a continent by a direction. The map's areas, as listed in note-7, include no area of that name.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Nubia, and Arabia”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "04fce85e87ca1c9cffe7fac635a930f500ac3078f8e25f0717d1895fe8916f2f",
+   "note": "\"Nubia, and Arabia\" are historical or regional names. No area of the map's set as shown carries either name.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extending to Palestine”, and the map does not draw it: a limit (“extending to”): the book says how far the range reaches.",
+   "key_sha256": "8f856d3dcd85082310966f9e6c32dbb476b26b67a0bafd39b8afdaa2ccc6c6a1",
+   "note": "\"extending to Palestine\" is worded as a limit of the range, as the line says.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “eastwards as far as Scinde”, and the map does not draw it: a direction and a limit (“as far as”): the book says how far east the range reaches.",
+   "key_sha256": "3f0900ea0104b23cafff936f601d35b664aec224697a1a0c4d1ab391330c2c45",
+   "note": "\"eastwards as far as Scinde\" is a direction plus a limit (\"as far as\"), as the line says.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1850–83: the Canary Islands and Egypt. Filled for sentences of Wikipedia’s: five lands of North Africa, Mauritania, Mali, Chad, and Spain’s main part, though its sentence names only the south. Sudan, Ethiopia and Djibouti are not filled: their birds are cut off from the rest. Iraq, Yemen, Oman, Turkey, Armenia, Iran, Kazakhstan and India are not filled: each is an end of the range and joins no filled land. England and north-western Europe are not filled: birds reached them in one irruption. The book’s North-western Africa, Nubia, Arabia and Mediterraneo-Persic Subregion are not drawn: the map has no area of those names. Palestine and Scinde are not drawn: the book gives them as how far the range reaches.",
+   "key_sha256": "2ca610b22311bcad7aecede52fa4d29be2c262f3ade367a2ab234200015053be",
+   "note": "The note matches the map text: Lives: Canary Islands, Egypt; Breeds: the five North African lands, Mauritania, Mali, Chad and Spain (main part), and it admits the sentence says only \"southern Spain\". The other reasons also match the grounds: \"isolated populations\", \"east to Iraq … to Yemen and Oman … into Turkey and Armenia\", \"from Iran north […]\", and the 2005 \"irruption\"; calling Iran \"an end\" fits \"ranges from Iran\" as the start of a span.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it ranges from the Canary Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a6cdcfc98be35debe760cee68144437a49b6004866a6520a7cbe36c1f09ef4c4",
+   "note": "\"it ranges from the Canary Islands\" names the Canary Islands as part of the bird's range, its starting point, not as a bare outer limit. That carries \"Lives\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "33bbfdaad9fc99aad4412337dc2022773f807dd92edf88ca2989510f45e5159f",
+   "note": "Egypt is listed in the book among the lands the bird \"ranges\" through. That carries \"Lives\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Morocco”, “Algeria”, “Tunisia”, “Libya” and “Western Sahara” are filled and listed under “Breeds”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "26b1c7c78e272f59978d481d676358b7c418a8ff0c961b195c2420dc7a354f73",
+   "note": "\"breeds … eastwards across North Africa\" states breeding across the region with no hedge. The isolated populations are said only of Sudan, Ethiopia and Djibouti, so filling the five lands under \"Breeds\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Mauritania”, “Mali” and “Chad” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Mauritania, Mali and Chad”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ec02ca97f15ee3ec191d36232f9ab6b886a74f3cd6c9c8ee998d969125a1b9aa",
+   "note": "\"as far south […]\" is a limit of the breeding range. It says the range reaches these countries, not that the bird breeds throughout them, so filling each whole under \"Breeds\" may claim more than the sentence carries.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Spain”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0fcae33d3f2a6ad52237a0b66b12f9ffffa91eeb1b15a70971923b0f83aa5f88",
+   "note": "\"It has colonised […]\" says the bird breeds there. Southern Spain is only a part of Spain (main part), which the page's stated clause allows to fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tin-trumpet song",
+   "key_sha256": "f76b1c6159db2543b3b0bb5b850884dc37f214d1f3c053f76abb372b8bf22393",
+   "note": "\"The song of […]\" and Gould's \"peculiar song, from which the species gets its name of Trumpeter\" carry a title naming the tin-trumpet song as what the bird is known for.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s6",
+    "voice21",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "254aeb47d69d03f091ed4d2f22ce1f8a8656ef84d3e84f81be30e056e6702929",
+   "note": "Everything under the title describes looks: \"small, long-winged bird\", \"large head and […]\", the summer male's colours, and the washed-out winter males, females […]. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "71b7c1a50761cd48e6132697962926734a884275ef3cde0d389ed4c120a1058b",
+   "note": "\"The clutch is […]\" is a count of eggs in a clutch. The hedge \"normally\" is kept in the figure beneath the title.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "\"The game card: nest: ground\" matches the lead-in and the value \"ground\" shown under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The smaller flocks: up to 20 birds",
+   "key_sha256": "bc56c8b58728cc441da5c1c02774ce2eb811eaf3df4ccac6e08377be544070ed",
+   "note": "The sentence says \"flocks of up […]\", so \"smaller flocks: up to 20 birds\" keeps the figure, the unit and the \"up to\", and the name fits.",
+   "rests_on": [
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Canary Islands and Egypt are filled whole from the book’s words. The other places that the book names are not drawn.",
+   "key_sha256": "cb7d5add1285380b47548bd3b9112ae7645b704afebb4fba805190f518278595",
+   "note": "The map's rule lists Lives: Canary Islands, Egypt from the book's words, and lists the Subregion, North-western Africa, Nubia, Arabia, Palestine and Scinde as \"Named in the book, not drawn\". The line describes this correctly.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The larger flocks can gather outside the breeding season; often most of their birds are young.",
+   "key_sha256": "a27033601b142e39dac6b334b1379301b8c8aefd9c8c5bab8b8b1132cca64e83",
+   "note": "\"larger flocks can […]\" carries \"can gather\", \"often\" and \"most of their birds are young\" with the hedges kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s9",
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1850–83: the Canary Islands and Egypt. Filled for sentences of Wikipedia’s: five lands of North Africa, and Spain’s main part, though its sentence names only the south. Mauritania, Mali and Chad are not filled: the sentence gives them only as how far south the range reaches. Sudan, Ethiopia and Djibouti are not filled: their birds are cut off from the rest. Iraq, Yemen, Oman, Turkey, Armenia, Iran, Kazakhstan and India are not filled: each is an end of the range and joins no filled land. England and north-western Europe are not filled: birds reached them in one irruption. The book’s North-western Africa, Nubia, Arabia and Mediterraneo-Persic Subregion are not drawn: the map has no area of those names. Palestine and Scinde are not drawn: the book gives them as how far the range reaches.",
+   "key_sha256": "dcb1c681672d4f200216122a1f2cba2130f4d23d459fd54a29b16de099069885",
+   "note": "Each claim matches the grounds: the book of 1850–83; five North African lands and Spain (main part) for \"southern Spain\"; \"as far south […]\"; the Middle East and central Asia end points, none bordering a filled land; the 2005 \"irruption\" to England; and the book's \"extending to Palestine\" and \"as far as Scinde\".",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  }
+ ]
+}

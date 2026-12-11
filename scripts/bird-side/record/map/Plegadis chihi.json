@@ -1,0 +1,67 @@
+{
+ "bird": "Plegadis chihi",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map1",
+   "why": "“one of our most abundant waterfowl on the pampas”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "the United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Canada",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "winters",
+   "words": "southern California",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-LA",
+   "kind": "winters",
+   "words": "Louisiana",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "winters",
+   "words": "Texas",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "on the pampas",
+   "why": "the pampas are plains, and the map marks no plains by themselves",
+   "fact": "nd1"
+  },
+  {
+   "words": "the well-known “Glossy Ibis” of Europe",
+   "why": "the book names Europe as the home of another bird, the Glossy Ibis, and does not place this bird there",
+   "fact": "nd2"
+  }
+ ]
+}

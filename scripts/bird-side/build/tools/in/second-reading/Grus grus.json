@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'GRUS CINEREA.', then 'Common Crane.', then 'Ardea grus, Linn. Faun. Suec., p. 57.'",
+   "words": "GRUS CINEREA. Common Crane. Ardea grus, Linn. Faun. Suec., p. 57."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The Common Crane, the species here represented, enjoys perhaps a wider range than any of the others; for it is found in all suitable situations throughout North Africa, India, and China."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'Arctic circle' has a capital A in the print, as in the words.",
+   "words": "In Europe, it breeds in Spain and probably in most other countries in a northerly direction to the verge and even within the limits of the Arctic circle."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Still, scarcely a year passes without one being observed, the last instance with which I am acquainted being one seen in a field of barley on the estate of A. Hamond, Esq., at Westacre, near Brandon, in Norfolk, in June 1859."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Thompson, speaking of the Crane in Ireland, states that although it formerly bred there, its visits are now as uncertain as in Britain."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "The Crane is a bird of passage, migrating north and south according to the seasons."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "In winter it is more abundant in Africa and India, while in summer it goes much further north."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "During its migrations it becomes gregarious; and both wonderful and interesting is the appearance which the moving flocks present to the inhabitants of the regions over which they pass in spring and autumn."
+  },
+  "range10-1": {
+   "same": true,
+   "words": "By the earlier writers, who associated the Cranes with the Storks and Herons, we are told that it nested in Britain; but this is no longer the case, and we now only hear of an example having been captured in our islands at uncertain intervals, our country having evidently become unfitted for such fine birds as the Crane, the Ibis, and the Spoonbill, all of which are now rarely seen."
+  }
+ }
+}

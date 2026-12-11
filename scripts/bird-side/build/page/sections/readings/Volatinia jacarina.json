@@ -1,0 +1,843 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male shows off by jumping, and he often keeps it up for a long time. In some places people call the bird johnny jump-up for it.",
+   "key_sha256": "6bfd22820919fce19eb52b86cb2cc408fda21382b62d37b20fc1079f8481e4f6",
+   "note": "The grounds say \"a jumping display […]'\". The hedge \"often\" is kept, and \"in some places\" matches \"local name\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With the jumps goes a wheezy call that he gives over and over. He jumps several times each minute.",
+   "key_sha256": "1c9d2ba9a22fd635e8ffa766d767437208229d72f33a6f660794fc6dea787644",
+   "note": "The grounds say \"accompanied by a […]\". \"Over and over\" renders \"persistent\", and \"several times each minute\" matches \"several times in […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The show has its price: it catches the eye of predators too, and more nests are lost to them.",
+   "key_sha256": "62288550cbdab995e1f174e46d5c0640bb87a92bef2689d33c52de54e7252ae7",
+   "note": "The grounds say the display \"has a cost […]\". \"More nests are lost to them\" is a plain rendering of that.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 8.7–10.9 cm",
+   "key_sha256": "c8cd58dbf9d5febfbd2263a4bacd3254ad02563bc49e17fb4a8855bae435cfc5",
+   "note": "The grounds say \"8.7 to 10.9 cm ... long\". The number, unit and span all match, and the figure is a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 8–12 g",
+   "key_sha256": "efde9010ba7860ca921cad382777e3eec2e8a7e1aae9d33d4958b467a09a7584",
+   "note": "The grounds say \"weighs 8 to […]\". The number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male of the subspecies jacarina is black for the most part, with a dark blue gloss.",
+   "key_sha256": "d03795b0e6a2432053579408cb4f973a2f3982d170d5b5194e3d9f005fb37bca",
+   "note": "The grounds say \"Adult males of […]\". \"For the most part\" keeps \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under the wing he has a white patch. Usually it shows only when he flies.",
+   "key_sha256": "e1c13dafe477b7f926033669a31e13eae139c264f75420716c7d4b00e34d4f7b",
+   "note": "The grounds place \"a white patch […]\" on the \"axillaries, underwing coverts […]\". \"Under the wing\" fits these, and \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown females are warm brown on the head and above, and warm buff on the throat and below. Darker streaks cross the breast in a band and go on along the sides.",
+   "key_sha256": "348a2beda094a60721ef4fc098ced78608336f6bf9c0de69d9529e961f9c202a",
+   "note": "The grounds give \"warm brown head […]\" and \"a band of […]\". The line leaves out the faint crown streaks and the cinnamon wash, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look much like grown females. Their wings and tail are darker, though, and they are streakier underneath.",
+   "key_sha256": "912543bc4e46a9d4631ee25f91596437eefd457eafa18ee91242b8771a679bd2",
+   "note": "The grounds say juveniles are \"similar […]\". The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is shaped like a cone and is rather long.",
+   "key_sha256": "d6bcdb397134262d1ac32aa1bf0dd8620b50aa7ed9f2b69689a0bb059664fa20",
+   "note": "The grounds say \"a longish conical bill\". \"Rather long\" matches \"longish\" and \"shaped like a cone\" matches \"conical\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is described as a bird of pastures and farmland, of low grassland that is wet for part of the year, of dry lowland scrub, of scrub that has grown back, and of thickets beside rivers.",
+   "key_sha256": "cb7f2526c3cf6369f8933cc5848347cf52cc5386ea3a9ad2c0474eacc2e6522c",
+   "note": "The five habitats \"Second-growth Scrub […]\" are all given in plainer words, and \"described as\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tropical zone is where it mostly lives.",
+   "key_sha256": "df02f34d8f4c3f53f0bc3da19b4cf422d24cb9900114ab084988c2ff3bf2a714",
+   "note": "The grounds say \"mostly in the […] the line keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "elev1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height above the sea, mostly up to: 1,100 m",
+   "key_sha256": "eae9d1a12bc83ff4d89a867364b1c617ecfc5839ce82ea87f10a903a2e349d9c",
+   "note": "The grounds say \"mostly ... from sea level […]\". The figure, the unit and the hedge \"mostly\" match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sources do not agree on its greatest height, though: 1,700 m is given for Costa Rica, 2,200 m for Colombia and 2,400 m for Peru.",
+   "key_sha256": "3f6a4c7bed247aff91c72d5ed18d4e93453c6c2d5a4360cc9480cd9fb4641bcc",
+   "note": "The grounds say \"sources differ on […]\" and give 1,700 m for Costa Rica, 2,200 m for Colombia and 2,400 m for Peru. The line leaves out the other countries, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly on seeds. Its favourites come from grasses named Paspalum and Panicum.",
+   "key_sha256": "c5e720eaddef2860de52f526def308bc38e385f9c08ae7069d8be5426cc969c4",
+   "note": "The grounds say \"feeds primarily on […]\", which the line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food it finds on the ground, but it also plucks seeds right off the grasses.",
+   "key_sha256": "3d23be6c335b9496f80d7255c8fea9280a8e84bcb8853a8d5a9679b2ae4d11d5",
+   "note": "The grounds say \"forages mostly on […]\". The line is a fair plain rewording that keeps the hedge.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3 eggs",
+   "key_sha256": "248f9b30b7a86f21da7670691b68d74d2109e1fc41d81621ded83f22733bc285",
+   "note": "The grounds say \"The clutch is […]\", and the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: about 9 days",
+   "key_sha256": "5c5eb15627215c88bc10a2525f123a0fb3ca49ed892d9a4925beaaf59684b940",
+   "note": "The grounds say \"Fledging occurs about […] the line keeps \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small cup made of little roots, built by male and female alike. It is found in soft-stemmed plants 10 to 50 cm high.",
+   "key_sha256": "f1a8e71247e7e56679164b078c8ee7e59b0ab833db4e5ca5eb262c96ff626a61",
+   "note": "The grounds say \"small cups of rootlets\", \"built by both sexes\" and \"herbaceous vegetation 10 […]\". Calling herbaceous plants soft-stemmed is plainer wording.",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season differs from place to place, but in general it falls between April and October.",
+   "key_sha256": "2a8577c2e47fd751fa093948253b254f961813990a95b560fb0f6fa8d0c28158",
+   "note": "The grounds say the season \"varies geographically […]\", which the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, from side to side: about 7.5 cm",
+   "key_sha256": "6c9334e6bb3fa1b1a3cc833b6d5c26ba8380478b7f2a015d5d8f4b0d81416da7",
+   "note": "The ground gives \"diameter about 7.5 cm\". The hedge, number and unit are kept, and \"from side to side\" is a plain word for diameter.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is a bluish white and has darker spots.",
+   "key_sha256": "1f61b53e7a27733f71472315d00e5c6cbfa625f5fc348f90adcf0ad11b9f061b",
+   "note": "The ground says \"the eggs are […]\". Saying this of each egg adds nothing beyond that general statement.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents bring food to the chicks. When breeding fails, predators are the main cause.",
+   "key_sha256": "b0415e9c5ab5b13396f40b20925af345f48334c197bbdbbdd38117f9076eaf88",
+   "note": "The grounds say \"both parents provision nestlings\" and \"Predation is the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time, males guard small territories.",
+   "key_sha256": "b76d4de6f7bdd6f4776d1f626a79a44f7750fc27bc79e779c87648a7777e7363",
+   "note": "The ground says \"During the breeding […]\". The figures are left out, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding it looks for food in pairs. At other times it usually feeds in flocks, often with other seed-eating birds in them.",
+   "key_sha256": "305f29a69aec1a6b928b40800be77b5e1f768d8b894c7cadadf1d81d4f982b11",
+   "note": "The ground says \"forages in pairs […]\". Both hedges, \"usually\" and \"often\", are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People write its song down in different ways: one as two simple notes said over and over, another as a dry sizzle.",
+   "key_sha256": "68d1e2f9c771dd3379245859fd47732c33ff0ff9fc8dd7d6664766e7dde38cad",
+   "note": "The grounds give \"simple, 2-noted […]\" and \"a dry, sizzling […]\" as different writers' renderings, which the line reports faithfully.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is believed to stay in the same place all year round, though some moves to higher or lower ground are suspected.",
+   "key_sha256": "058f3ca93d2320bdce10289ce4ffeca365bdd8257c2f246f4ff01544658131cd",
+   "note": "The ground says \"believed to be […]\". The hedges \"believed\" and \"suspected\" are kept.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though a sentence starts the bird’s range there in the south of Sonora and of Tamaulipas. Chile’s main part, Uruguay and Argentina are filled whole as well, though sentences name only the north-west of Chile and the north of the other two.",
+   "key_sha256": "2c597e083a7deb1df743291144b4501ddc2b1bbbf8e7b05c8a34b9e8351be7ce",
+   "note": "The map's rule fills Mexico, Chile (main part), Uruguay and Argentina. The cited sentences name \"from southern Sonora\" and \"from southern Tamaulipas\", \"into northwestern Chile\", and \"northern Uruguay, and […]\", as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Mexico, in every country of Central America, in every country on the mainland of South America, and on the islands of Trinidad, Tobago and Grenada.",
+   "key_sha256": "c422e75a0e1cba7daec7cdc1d6ee84e6558d2dfff76066fe814ea31698e0d024",
+   "note": "The grounds say \"found in Mexico […]\" and \"inhabits Trinidad, Tobago […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico it is found on the west side from the south of Sonora southwards, and on the east side from the south of Tamaulipas.",
+   "key_sha256": "c9ac56417df12a248705f19cd5d9d3b59fd98b80335aeedf2a6b419e350e138c",
+   "note": "The ground says \"in Mexico on […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Bonaire and in Arizona, strays have turned up.",
+   "key_sha256": "57c3d2d6083bb23bb99cbc9d5d84d63ee849658eea18800b49c916ff256982b6",
+   "note": "The grounds say 'It has also […]', and the line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Chile it is found in the north-west. In Uruguay and Argentina it is found in the north, in Argentina as far south as three provinces: northern Buenos Aires, Córdoba and Mendoza.",
+   "key_sha256": "8d455b3ae99c3f2bd9e9f332fd355f38b8ee85837c6eb0f87ba2262acfaa61fe",
+   "note": "The grounds give 'into northwestern Chile' and 'northern Uruguay, and […]'. The line keeps 'northern' on Buenos Aires and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "pop1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are estimated at 50 million grown birds or more, and are believed to be rising.",
+   "key_sha256": "2d06e561dd9dcab43ce33d0a0183bc969d692f240ac5bc4ac56953d9f3934f9c",
+   "note": "The grounds say 'estimated population of […]'. The line keeps both hedges and the figure.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives across an extremely large area, and no pressing threats to it have been found.",
+   "key_sha256": "fe0c9c30eef94a1dfa63ce717171aa6796cef8aceb78c83df59f6dc35f963b0c",
+   "note": "The grounds say 'extremely large range' and 'No immediate threats […]'. 'Pressing' is a fair plain word for 'immediate'.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long its eggs must be sat on before they hatch is not known.",
+   "key_sha256": "16c7d76073dcd96fa6414973971489a485b463d318c94b8eb99a94a5628f4048",
+   "note": "The grounds say 'The incubation period […]', and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Long ago, in 1648, Georg Marcgrave, a German naturalist, described the Jacarni in his book Historia Naturalis Brasiliae. Linnaeus built his own description on that.",
+   "key_sha256": "a87293dc5375b159b0348559c151f27580688a309c8e70fbb4012e50600d6227",
+   "note": "The grounds say 'Linnaeus based his […]'. The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The calls of a predator can set off an immune-related reaction in this bird.",
+   "key_sha256": "5043c05ea06f55db3b4f9b24f927f2073870e9924f30b70c0b739949f75edcbb",
+   "note": "The grounds say 'predator vocalizations can […]'. The line keeps 'can'.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described the bird for science in 1766 and named it Tanagra jacarina.",
+   "key_sha256": "968d958cd695091bf6e726d445679bd315daec0edcb98bbbc0ad3f324925cc0e",
+   "note": "The grounds say 'formally described by […]'. The line only leaves out the edition.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jacarina goes back to a word of the Tupi language for a sort of finch.",
+   "key_sha256": "7324d8b440a7a7d08c0c93740763d9c2e444eec70a6ab5196e4ccb1e8bfef75b",
+   "note": "The grounds say 'derived from the […]', and the line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is the only species in its genus, Volatinia. That name is a diminutive (a form for something small) of the Latin word volatus, which means flying.",
+   "key_sha256": "bb05632f09c82f45e04c42c0cb628b01472a153da85876cb88114cc7fcce8098",
+   "note": "The grounds say 'now the only […]' and 'a diminutive of […]\"'. The line matches both.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the tanagers and their relatives, a family called Thraupidae. In earlier days it was placed with the buntings.",
+   "key_sha256": "e23defaf47ccc422140c60289525966d71b2cd5e3a915c4d85933442273044e2",
+   "note": "The grounds say \"in the family […]\" and \"formerly placed with […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Blue-black grassquit”, the revision of 18 November 2026: it gives the bird’s length and weight and no wingspan. Wikidata, item Q1099397, revision 2553305696: no wingspan among its statements.",
+   "key_sha256": "7ee7aed8f83f4ee3b0570e73d5ca66aeb8ac1f72a83742b2cf25b08a7d51f7f6",
+   "note": "The article gives \"8.7 to 10.9 cm … long and weighs […]\" and no wingspan in its sentences, lists, captions or box. The Wikidata item has only P141 and P181, so no P2050 wingspan. The revision dates match: 18 November 2026 and revision 2553305696."
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are the main food; berries and insects are eaten in small amounts. A beetle stands for “insects”.",
+   "key_sha256": "f496d1da61250007bf06c0a542e50e4696274d2ccf717e97bdac5e769b2208f7",
+   "note": "The grounds say \"feeds primarily on seeds\" and \"also eats small […]\", which carries \"main food\" and \"small amounts\". The beetle picture is judged a stand-in, and the line says so.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is not as wide as the bird is long.",
+   "key_sha256": "8e8b0cff571099d7f2186265f89a1c9b0695f533974bbf2f34ef2d7f21996ddb",
+   "note": "The nest is \"diameter about 7.5 cm\" and the bird is \"8.7 to […] … long\". Even with the hedge \"about\", the nest is narrower than the bird's shortest length.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, and each land whole (Ecuador and Chile without their far islands). French Guiana is filled for the words “the Guianas”. The north of Mexico and the south of Chile, Uruguay and Argentina are filled too, though the lines below place the bird only in parts of those lands. Arizona and Bonaire, where it has only strayed, are not filled.",
+   "key_sha256": "28c451bc17baf7bbc3cb4e8c210539f863e38b6bd724f4536ce1fdf709a3ff84",
+   "note": "The map's list matches the line. The Guianas sentence carries French Guiana. The range lines say \"from southern Sonora … southern Tamaulipas\", \"northwestern Chile\" and \"northern Uruguay, and […]\", so those lands are filled beyond the bird's range. Arizona and Bonaire are named only as places where it \"appeared as a vagrant\" and are unfilled.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "24b8cd8e4edd8ab6e0576fca436166c9bb311a716bbe1f92db9c4c9545412a21",
+   "note": "The sentence says \"It is found […]\" without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “every Central American country”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9dac08fb6a170153f00421dfa368b20f0a5cba7639439a4a738b4321f9e1a083",
+   "note": "The sentence says \"It is found in … every Central American country\", which covers the seven listed lands.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Colombia”, “Venezuela”, “Guyana”, “Suriname”, “Ecuador (main part)”, “Peru”, “Brazil”, “Bolivia”, “Paraguay”, “Uruguay”, “Argentina” and “Chile (main part)” are filled and listed under “Lives”, for these words of Wikipedia’s: “every mainland South American country”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "415ee873a6a79a138180199027380f6596a36c5b2c7efccfa36e8e2071e9c908",
+   "note": "The sentence says \"every mainland South […]\", which covers the twelve listed countries. Ecuador and Chile are filled only in their main parts, and French Guiana, which is not a country, is not claimed from these words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8ae0cb7baa933845fd3711a7c6eb22577b98106195197e1ad7ae138eec22c82f",
+   "note": "The sentence says \"It is found … in Trinidad and Tobago\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Grenada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Grenada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "680efc8f525983dfceea55882f5b112df32c83c4f49996a6c609e8181b04dfb0",
+   "note": "The sentence says \"It is found … in Grenada\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “French Guiana” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Guianas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4336be3e64965679d2fa4ccfac37118ed05daacdfb0617108e55ec38119ffc9c",
+   "note": "The sentence says the range continues \"across the Guianas\" with no hedge. Under the 6 Dec 2026 ruling, a name holding several map areas fills each of them, and French Guiana is one of the Guianas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "81855b28a199a80a77f710e659e3de0770e5daea08314fc8b941701d6dee479c",
+   "note": "The sentence states only \"Least Concern\" from the IUCN and gives no year, so it states no other or newer Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The displaying male’s voice, in Wikipedia’s words",
+   "key_sha256": "ee7fde69baaf249fcde08a535d537a6d7224d8d10b5de5badd6f40998211f674",
+   "note": "The words are a quotation that Wikipedia gives from \"Another author\", so calling them \"Wikipedia's words\" can be read to misplace their source. \"Breeding males ... during the display\" does carry \"displaying male's voice\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johnny jump-up",
+   "key_sha256": "182971469f91a8e9b48a154402ed2169df168ed38ffcd11b83e97fe0418789e3",
+   "note": "The part is about the jumping display, which \"gives rise […]'\". The title names that local name and claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8657328cc89c7db42f8212454d1d68e44866507c9960c5f3489c17f9718213a5",
+   "note": "Everything under the title is length, weight, plumage and bill shape, all drawn from the description sentences.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two eggs in a nest are known as well.",
+   "key_sha256": "5a548535d4ff5b885f803a2f38f270101e73b485b465a895fd3493c7757d70d5",
+   "note": "The grounds say \"though clutches of […]\", which the line restates without adding anything.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "3c4a5fac277a2120246562cbf02a6e456bb73a0d5ab71e2d4f39fc12037ec5fc",
+   "note": "The figure 8.7–10.9 cm is what the bird \"is ... long\" in the sentence, so it is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The displaying males’ voice, as one author puts it",
+   "key_sha256": "cf1bfadb3c4e001c1450fde8d2ee478f136ba5dc5fbf9de39c128774dba497cb",
+   "note": "The ground says \"Another author says […]\". That carries the label's \"displaying males' voice\" and \"as one author puts it\", and the label claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The calls of a predator can set off an immune-related reaction in this bird (a reaction of the body’s own defences).",
+   "key_sha256": "fd3296ff2ab97eb8988f9cbf35496f0ba51871f9d54fde8750e8d2c5e227b4d7",
+   "note": "The grounds say \"predator vocalizations can […]\". The line keeps the hedge \"can\", and the gloss \"a reaction of the body's own defences\" is only a plainer wording of \"immune-related\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Volatinia jacarina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "Johnny jump-up",
+   "key_sha256": "1f25c9b61e3d098ec312b968f817acb1767ebfda518eb4905e9bb425910b6674",
+   "note": "The title only gives the name, and the grounds carry it: the jumping display \"gives rise to […]\\\"\". It fits the part beneath it, which is about that display, and as a bare name it claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "bird": "Ardea cocoi",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map1"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "in Paraguay, where it is very scarce",
+   "fact": "map2"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Panama",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TTO",
+   "kind": "lives",
+   "words": "Trinidad and Tobago",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "North",
+   "why": "North America, the first of the two continents the book names; the page does not fill it on the old book’s word alone",
+   "fact": "nd1"
+  },
+  {
+   "words": "the southern part of South America",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "On the pampas",
+   "why": "the pampas are no land of the map’s set: no area has that name",
+   "fact": "nd3"
+  }
+ ]
+}

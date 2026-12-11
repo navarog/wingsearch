@@ -1,0 +1,26 @@
+{
+ "bird": "Jacana jacana",
+ "files": {
+  "sections/wikipedia/Wattled_jacana.html": {
+   "url": "https://en.wikipedia.org/wiki/Wattled_jacana",
+   "fetched": "2026-12-07T14:45:41Z",
+   "bytes": 158701,
+   "sha256": "52de14e8a3ea83da401ca9e5ac2eb40f17a663185ec287a1f57a7d7c52874445",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q856201.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q856201.json",
+   "fetched": "2026-12-05T05:37:36Z",
+   "bytes": 137206,
+   "sha256": "e8e9b345db1ed31da46c2d40db6d4b742fefb1a04dfef2aabb39c2f35c6510e8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q856201.html": {
+   "url": "https://www.wikidata.org/wiki/Q856201",
+   "fetched": "2026-12-07T14:45:46Z",
+   "bytes": 492574,
+   "sha256": "661e98c6a72213d78afd1cfb96058570fc82287bbb2a76e2522b875c380e8fe7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "ERYTHROSPIZA OBSOLETA. Rosy-winged Finch."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THIS), a paragraph-opening type style; not counted. The cut-out is small in scale, but every letter and mark could be read.",
+   "words": "This is one of the most charming of the insessorial birds inhabiting the great plains of Central Asia, and forms a part of a group of Finches characterized by many harmonious tints. To state the range of the present bird over the highlands of Asia is beyond my power; it appears to be as familiar to the Kirghiz and other inhabitants of those desert countries as the Greenfinch and Chaffinch are to the people of England; and so stationary does it appear to be, that it never crosses the Himalayas towards the south and but seldom descends to the lower countries of Russia and Siberia on the north."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'horn-' stands at a line end with 'colour' on the next line, so the print cannot show whether the hyphen belongs to the word; the words give 'horn-colour'.",
+   "words": "In the winter plumage the bills are yellowish horn-colour, with small black feathers at the base of the mandibles."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The line goes on after the words given ('; wing 3, tail 2 1/2, ...'); that part is not compared. The cut-out is very small, but '5' is clear.",
+   "words": "Total length 5 inches"
+  },
+  "size21-1": {
+   "same": true,
+   "words": "I am also able to give a drawing from very perfect specimens of both sexes, killed in the height of summer, when the bills are black and the markings of the plumage delicate and beautifully contrasted."
+  },
+  "size22-1": {
+   "same": true,
+   "note": "'co-' / 'louring' is divided at a line end; read as the one word 'colouring'.",
+   "words": "I have made a point of speaking of the colouring of the bill, because, as in the Sparrow and many other fringilline birds, this organ is totally different at opposite periods of the year."
+  },
+  "size23-1": {
+   "same": true,
+   "words": "The male, in summer plumage, has a very narrow reddish brown band across the forehead, while in the female the face is uniform; crown of the head and upper surface of the body, chest, and flanks greyish brown; centre of the abdomen and under tail-coverts white; centre of the wings rosy red; primaries and tail-coverts black, largely margined with white feathers."
+  }
+ }
+}

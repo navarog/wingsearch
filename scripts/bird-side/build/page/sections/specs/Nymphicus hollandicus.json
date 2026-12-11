@@ -1,0 +1,819 @@
+{
+ "bird": "Nymphicus hollandicus",
+ "slug": "cockatiel",
+ "name": "Cockatiel",
+ "sources": {
+  "wikipedia": "Cockatiel",
+  "wikidata": "Q514809"
+ },
+ "why": [
+  "The lead is the cockatiel as a companion of people: Wikipedia counts it with the parrots kept most often, and the 1848 book already praises it as a cage bird. The page has no picture, so the lead carries a ruler: how long such a companion lives.",
+  "That it is the smallest cockatoo stands under Size and look, on a ruler against the other cockatoos. The article says nothing of the wild bird’s numbers, so Conservation stands together with the care a kept bird needs. The map is the 1848 book’s: the mainland of Australia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The companion parrot",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The cockatiel takes strongly to people, and so it is among the parrots most often kept as companions worldwide.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An estimated 4.8 million households in the United States keep cockatiels.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is widely known by its sociable, playful nature, its long tail feathers and its bright orange cheek patches.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Roughly half of its whole length is tail feathers.",
+      "on": [
+       "wp:Appearance/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1848 book found it particularly interesting as a cage bird: readily tamed, playful and amusing.",
+      "on": [
+       "habits5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average life span",
+        "stat": {
+         "id": "life",
+         "fig": "12–15",
+         "unit": "years",
+         "as": "12 to 15 years",
+         "on": [
+          "wp:Breeding_and_life_span/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Expected in captivity, in good conditions",
+        "other": true,
+        "stat": {
+         "id": "life-kept",
+         "fig": "16–25",
+         "unit": "years",
+         "as": "from 16 to 25 years",
+         "on": [
+          "wp:Breeding_and_life_span/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Oldest living, confirmed bird (reportedly)",
+        "stat": {
+         "id": "oldest",
+         "fig": "36",
+         "unit": "years",
+         "as": "36 years old",
+         "on": [
+          "wp:Breeding_and_life_span/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The cockatiel",
+        "stat": {
+         "id": "len",
+         "fig": "30–33",
+         "unit": "cm",
+         "as": "30 to 33 cm",
+         "on": [
+          "wp:Appearance/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Cockatoos",
+        "other": true,
+        "stat": {
+         "id": "len-cockatoos",
+         "fig": "30–60",
+         "unit": "cm",
+         "as": "generally larger at between 30 and 60 cm",
+         "on": [
+          "wp:Appearance/p1/s6"
+         ],
+         "q": "usually"
+        }
+       }
+      ],
+      "note": "No cockatoo is smaller than the cockatiel."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, for an adult."
+      },
+      {
+       "kicker": "Age at the first moult, typically",
+       "stat": {
+        "id": "moult",
+        "fig": "6–9",
+        "unit": "months",
+        "as": "typically occurring about six to nine months",
+        "on": [
+         "wp:Sexual_dimorphism/p2/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The wild-type cockatiel is mainly grey; bold white flashes mark the outer edges of its wings.",
+      "on": [
+       "wp:Appearance/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Until the first moult, most wild chicks and young birds look like females.",
+      "on": [
+       "wp:Sexual_dimorphism/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Both sexes have a round orange patch at each ear, often called “cheddar cheeks”. The male’s face is yellow or white, the female’s mainly grey or light grey.",
+      "on": [
+       "wp:Appearance/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1848 book gives the male a lemon-yellow forehead, crest and cheeks, and ear feathers of a rich reddish orange.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives largely in dry or half-dry country, yet always with water close by.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "One body of water sometimes draws hundreds of them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1848 book: it was not unusual to see hundreds together on the dead branches of gum trees near water.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book calls it a bird of Australia’s interior: thousands on the plains inland of the mountains, only a few between the mountains and the sea.",
+      "on": [
+       "range1",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Distribution_and_habitat/p1/s5",
+        "from": "wheat"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In the wild it typically eats seeds, above all those of sorghum, sunflower, wheat and acacia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "It often eats farm crops as well, to the dismay of many farmers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1848 book says its build suits it to walking on the ground, so that it easily gets the seeds of grasses, on which it lives almost entirely.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "4-7 eggs",
+        "on": [
+         "wp:Breeding_and_life_span/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "five or six in number",
+         "to": "five or six in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the hen sits on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "17–23",
+        "unit": "days",
+        "as": "17–23 days",
+        "on": [
+         "wp:Breeding_and_life_span/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Chicks fledge after",
+       "stat": {
+        "id": "fledge",
+        "fig": "5",
+        "unit": "weeks",
+        "as": "5 weeks",
+        "on": [
+         "wp:Breeding_and_life_span/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a tree hollow near fresh water, often in a eucalyptus, or gum tree.",
+      "on": [
+       "wp:Breeding_and_life_span/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The hen lays one egg every second day. An 1848 book calls the eggs white and gives their size in inches:",
+      "on": [
+       "wp:Breeding_and_life_span/p1/s3",
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "quote": "size1",
+      "from": "one inch long",
+      "to": "of an inch broad."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its crest shows its mood: straight up when startled or excited, gently slanted when relaxed, flat against the head when angry or defensive.",
+      "on": [
+       "wp:Appearance/p1/s1",
+       "wp:Appearance/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Small flocks or pairs are the usual sight.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1848 book says that after the breeding season it gathers in immense flocks before it leaves.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1848 book: roused from the ground, it flies up into the nearest tree, almost always to a dead branch, and often perches on it lengthwise.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "They can be very vocal birds, and by copying they learn to say many words and phrases.",
+      "on": [
+       "wp:Speech_and_vocalization/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "the whole of the southern portion of Australia",
+       "to": "the whole of the southern portion of Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "the York district near Swan River",
+       "to": "the York district near Swan River"
+      },
+      "why": "a district beside a river; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "the Liverpool Plains in the eastern portion of the country",
+       "to": "the Liverpool Plains in the eastern portion of the country"
+      },
+      "why": "plains, placed by a direction (“the eastern portion”); no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "on the Upper Hunter",
+       "to": "other rivers which flow northwards"
+      },
+      "why": "rivers, and districts along them; no area of the map’s set has these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of its southern portion. The district, the plains and the rivers that the book names are not drawn; “About this map” lists them.",
+    "on": [
+     "habitat2",
+     "nest2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1848. The parts of Australia that a line below names as places without the bird are not taken out. Pet birds, as in the United States, are not drawn.",
+    "of": [
+     "map1",
+     "rng2",
+     "lead1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Australia is the cockatiel’s native land. Largely a nomad, it moves to wherever food and water can be had.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is absent from Cape York Peninsula, from the deepest deserts of Western Australia, and from the country’s most fertile corners, in the south-west and the south-east.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1848 book calls it strictly migratory: in September it moved south, to within a hundred miles of the coast, and in February and March, after breeding, it went north again.",
+      "on": [
+       "habitat2",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and care",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Not knowing enough about its care is one reason why few kinds of pet bird are given up as often.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Proper care includes regular company from its owners, toys, and about two hours out of the cage each day.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Because many owners do not know these needs, many cockatiels are often handed to a shelter within about a year and a half of being adopted.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some cockatiels have taught themselves to copy the sounds of a household, among them phones, tunes, alarm clocks, or birds from outdoors.",
+      "on": [
+       "wp:Speech_and_vocalization/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At least once, on record, a galah and a cockatiel have had young together. Such mixed birds are often called galatiels.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p4/s2",
+       "wp:Taxonomy_and_etymology/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "This bird seemed to need plenty of water, so an 1848 book guessed that Australia’s interior was not as barren as people imagined.",
+      "on": [
+       "range1",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the weero, or weiro, and the quarrion.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1848 book calls it the Cockatoo Parrakeet, with the scientific name Nymphicus novæ-hollandiæ.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its species name, hollandicus, is taken from New Holland, a name Australia used to have.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus name, Nymphicus, recalls mythical nymphs. Travellers in one of the first groups of Europeans to meet the birds in the wild thought them that beautiful.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s2",
+       "wp:Taxonomy_and_etymology/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It shares every mark of the cockatoo family, among them a crest it can raise and powder down.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p4/s1"
+   ],
+   "why": "needs “powder down” explained; the crest has its own line under Behaviour"
+  },
+  {
+   "say": "It may be seen in and around the west of New South Wales, Queensland, the Kimberley region, Alice Springs and Western Australia’s north-west corner.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the sentence’s “western” can be read of one state or of two, and the page does not choose; all these places lie inside the mainland that the map fills"
+  },
+  {
+   "say": "No other cockatoo species may breed before its first year is over.",
+   "on": [
+    "wp:Breeding_and_life_span/p1/s5"
+   ],
+   "why": "the page ran long; Nesting keeps its figures, the nest and the eggs"
+  },
+  {
+   "say": "Seasonal rain sets off breeding.",
+   "on": [
+    "wp:Breeding_and_life_span/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1848 book: it breeds in holes of gum trees and other trees that grow on the flats and near water.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the article’s line on the nest says the same of today; the page ran long"
+  },
+  {
+   "say": "An 1848 book: in the summer of 1839 it bred on all the apple-tree flats of the Upper Hunter and the Peel.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a note on one summer and two rivers; the rivers are listed under the map as named and not drawn"
+  },
+  {
+   "say": "An 1848 book: the birds reached the York district in the west at exactly the time they appeared on the Liverpool Plains in the east.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the line on the book’s migration says when they came; two place names more would need the map to explain them"
+  },
+  {
+   "say": "An 1848 book thought it more numerous in the east of Australia than in the west.",
+   "on": [
+    "range2"
+   ],
+   "why": "the book’s own “would appear”; Range is full"
+  },
+  {
+   "say": "An 1848 book could not find out how far north the birds went after breeding.",
+   "on": [
+    "nest1"
+   ],
+   "why": "tells what the writer did not know; Range is full"
+  },
+  {
+   "say": "A tired cockatiel holds its crest halfway up, usually with the tip curled upward.",
+   "on": [
+    "wp:Appearance/p1/s4"
+   ],
+   "why": "the page ran long; the crest line keeps three moods"
+  },
+  {
+   "say": "Males usually learn to talk, mimic or sing faster, and their calls are more varied.",
+   "on": [
+    "wp:Speech_and_vocalization/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "They can be taught to sing particular tunes, and some have been shown to sing in time with people’s songs.",
+   "on": [
+    "wp:Speech_and_vocalization/p2/s1"
+   ],
+   "why": "the fun fact on the sounds of a household is the one a child would repeat"
+  },
+  {
+   "say": "It favours bushland, scrubland and wetland.",
+   "on": [
+    "wp:lead/p4/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the dry country and the water"
+  },
+  {
+   "say": "In grown males the orange of the cheek is generally bright, in females often quite dull.",
+   "on": [
+    "wp:Appearance/p2/s3"
+   ],
+   "why": "Size and look has four tiles; the 1848 book’s colours of the male stand there"
+  },
+  {
+   "say": "In the United States it counts among the five most popular pet birds.",
+   "on": [
+    "wp:lead/p2/s2"
+   ],
+   "why": "the page ran long; the lead keeps the number of households"
+  },
+  {
+   "say": "Breeders have 22 colour forms of the cockatiel, eight of them only in Australia; California saw the first pied birds, in 1949.",
+   "on": [
+    "wp:Colour_mutations/p1/s1",
+    "wp:Colour_mutations/p1/s6"
+   ],
+   "why": "about breeding in cages, and “mutation” would need explaining to a child of ten"
+  },
+  {
+   "say": "Like other cockatoos it often sheds a fine white powder, which can cause health problems when breathed in often.",
+   "on": [
+    "wp:Dander/p1/s1",
+    "wp:Dander/p1/s3"
+   ],
+   "why": "advice for keepers more than a fact of the bird; the care lines under Conservation are enough"
+  },
+  {
+   "say": "Gmelin described it in 1788, Kerr named it hollandicus in 1792, and Wagler gave it a genus of its own in 1832; it is the only species there.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:lead/p4/s1"
+   ],
+   "why": "three names and three years; Its names keeps the names a child can use"
+  },
+  {
+   "say": "An 1848 book: the male’s back, shoulders and under side are greyish chocolate brown, with a white mark down the middle of the wing.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line gives the grey and the white of the wing; the book’s yellow and orange are shown"
+  },
+  {
+   "say": "An 1848 book’s writer saw the ground quite covered by feeding birds.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the book’s hundreds on dead branches are shown"
+  },
+  {
+   "say": "It breeds easily in a cage when it is given a nest box and more hours of light.",
+   "on": [
+    "wp:Breeding_and_life_span/p1/s6"
+   ],
+   "why": "about keeping; Nesting tells of the wild bird"
+  },
+  {
+   "say": "Proper care also asks for a fitting diet, a yearly visit to the vet, perches of different thickness and UV light.",
+   "on": [
+    "wp:lead/p3/s1"
+   ],
+   "why": "a long list; the care line keeps three things a child can picture"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Cockatiel”, the revision of 7 December 2026: no sentence, list, caption or box gives a wingspan. Wikidata, item Q514809, as it stood on 7 December 2026: no wingspan among its statements. Gould, 1848, vol. 5: the passages kept from the account of the Cockatoo Parrakeet measure the eggs and not the bird."
+  }
+ ],
+ "doubts": [
+  "The size: the article gives 30 to 33 cm without saying what was measured (its sentence before speaks of the total length). The page names the rows of the ruler for the birds and says no “length”. The 1848 book gives no measure of the bird.",
+  "The weight is Wikidata’s alone: 86 gram, marked “adult weight”, from a paper on avian body sizes; the article has none. Wikidata’s other mass, 5.68 gram, is marked “birth weight” and is not shown.",
+  "The clutch: Wikipedia has 4 to 7 eggs, the 1848 book five or six; both are shown. Wikidata’s “litter size” is 4.6, by its look a mean: not shown.",
+  "Days on the eggs: Wikipedia’s 17 to 23 are shown. Wikidata’s 20 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it lies inside Wikipedia’s span and is not shown.",
+  "The eggs’ size stands in the book’s own words and inches, not converted: the passage is a quotation, no figure of the proved data.",
+  "Moving: the 1848 book calls the bird strictly migratory (south in September, north again in February and March); the article calls it largely nomadic, going where food and water are. Both are shown, each as its source’s.",
+  "Flocks: the article has pairs or small flocks, and sometimes hundreds at one water; the 1848 book has thousands on the plains, hundreds on dead branches and immense flocks after breeding. Both are shown.",
+  "Food: the 1848 book has it live almost only on the seeds of grasses; the article names seeds of sorghum, sunflower, wheat and acacia, and farm crops. Both are shown.",
+  "The life span: the article’s sentence calls 12 to 15 years the average and does not say whether of wild or kept birds; the row is named as the sentence names it. “Reportedly” is the article’s own word for the oldest bird.",
+  "The map: the 1848 book’s words name the southern portion of Australia. By the rule of names the area that holds the name is filled whole; the page fills the mainland (“Australia (main part)”) and not the country with Tasmania, because the book’s account speaks of the continent and the area for the whole country holds Tasmania, which no source names. The same book names Western Australia for one district (York, near Swan River); the state lies inside the fill and has no place of its own in the legend.",
+  "The map and the article: one sentence names western New South Wales, Queensland and a corner of Western Australia with “may be observed”; all three lie inside the book’s fill, so no place rests on a sentence. Another says where the bird is absent (two corners of the country, deserts of Western Australia, Cape York Peninsula): the map’s set has no area for any of these, they stay filled, and the line under the map says so.",
+  "The lead: the companion bird is taken as what the cockatiel is known for, by the article’s second paragraph and the 1848 book’s remark on the cage bird. That it is the smallest cockatoo stands under Size and look.",
+  "Conservation: the article has no sentence on a status, a threat to the wild bird or its numbers (its box alone names Least Concern). The part holds Wikidata’s status and what the article says of kept birds given up.",
+  "Names: the 1848 book’s scientific name is Nymphicus novæ-hollandiæ, with Wagler’s name after it; today’s is Nymphicus hollandicus. The page gives each with its source and does not explain the change.",
+  "Not used from Wikidata: “endemic to: Australia” (no source), the range map image (a file of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The card prints a wingspan of 32 cm; a page shows only the card’s nest, and no source in hand gives a wingspan (the note in the sources)."
+ ],
+ "status_read": []
+}

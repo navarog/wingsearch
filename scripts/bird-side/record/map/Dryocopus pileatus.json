@@ -1,0 +1,48 @@
+{
+ "bird": "Dryocopus pileatus",
+ "fills": [
+  {
+   "area": "US-LA",
+   "kind": "lives",
+   "words": "While in Louisiana, I have several times crept up to one",
+   "fact": "map1"
+  },
+  {
+   "area": "US-PA",
+   "kind": "lives",
+   "words": "the Great Pine Forest of Pennsylvania",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "USA",
+   "kind": "breeds",
+   "words": "the eastern United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "inhabits the Oregon territory about the Columbia river",
+   "why": "a territory, which the book places by a river (“about the Columbia river”)",
+   "fact": "nd3"
+  },
+  {
+   "words": "From Texas to the Columbia river, and along the Atlantic coast, as well as in the interior, to the Fur Countries",
+   "why": "the two ends of a stretch (“from … to …”), the second of them a river; a coast and an inland without a name; and a limit (“to”) that no area of the map’s set is named for",
+   "fact": "nd1"
+  },
+  {
+   "words": "in the interior of the Fur Countries, up to the 62nd or 63d parallel, rarely appearing near Hudson’s Bay, but frequenting the most gloomy recesses of the forests that skirt the Rocky Mountains",
+   "why": "no area of the map’s set is named the Fur Countries; the parallel is a limit, Hudson’s Bay is a bay near which the book says the bird rarely appears, and the Rocky Mountains are a range of mountains",
+   "fact": "nd2"
+  }
+ ]
+}

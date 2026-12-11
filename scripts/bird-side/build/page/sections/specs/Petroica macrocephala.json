@@ -1,0 +1,797 @@
+{
+ "bird": "Petroica macrocephala",
+ "slug": "tomtit",
+ "name": "Tomtit",
+ "sources": {
+  "wikipedia": "Tomtit",
+  "wikidata": "Q139526"
+ },
+ "why": [
+  "The lead is the island forms: the article has five subspecies, each on one island or one group of islands, and they differ in colour and in weight. The page has no picture, so the lead opens with its line and a ruler: a bird of the main islands beside a bird of Snares Island.",
+  "The book (Buller, 1888) is an account of the South Island’s tomtit, with the Chatham and the Auckland Islands; it keeps the tomtit of the north as another species. Range says so once in plain words, and every line from the book is told as the book’s and of the South Island. Habitat is left out, for no source in hand describes one; Behaviour is titled for what the article tells, the raising of the young, and how the bird hunts stands under Food."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "An island bird in five forms",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The tomtit comes in five forms, called subspecies. Each one is found on just one island, or one group of islands, of New Zealand.",
+      "on": [
+       "wp:Taxonomy/p5/s1",
+       "wp:Taxonomy/p5/s2",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight, main islands",
+        "stat": {
+         "id": "w-main",
+         "fig": "11",
+         "unit": "g",
+         "as": "around 11g",
+         "on": [
+          "wp:Description/p2/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Weight, Snares Island",
+        "other": true,
+        "stat": {
+         "id": "w-snares",
+         "fig": "20",
+         "unit": "g",
+         "as": "20 g",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "On the North Island the male has a black head, back and wings, a white bar on the wings, and a white belly. Tomtits of the Auckland Islands, the Chatham Islands and the South Island are similar, but they wear a band of yellow on the breast, where the black head ends and the white belly begins.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The tomtit of Snares Island is black all over, and people call it the black tit.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Tomtits of the outlying islands are considerably bigger in body than their relatives on the mainland, that is, on New Zealand’s main islands. This tendency is known as the island effect, or Foster’s rule.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A small bird",
+       "stat": {
+        "id": "len",
+        "fig": "13",
+        "unit": "cm",
+        "as": "13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is small, and its head is large and its bill short.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Where the male is black, the female is brown; the Snares Island form is entirely black.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1888 book describes the male of its South-Island Tomtit: pale lemon-yellow underneath where its northern ally is white, the yellow deepening to orange where it meets the black of the fore neck.",
+      "on": [
+       "look1",
+       "nest1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "meas",
+      "quote": "size2",
+      "from": "Total length 5·4 inches",
+      "to": "extent of wings 8·5"
+     },
+     "more": {
+      "id": "measb",
+      "say": "An 1888 book’s measures of its South-Island Tomtit; the second is the spread of the wings.",
+      "on": [
+       "size2",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "Fruit"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”, cherries for “Fruit”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The tomtit mostly eats insects and other small animals without a backbone, among them wētā, moths, spiders, flies, earthworms, caterpillars and beetles.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In autumn and winter it takes fruit.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1888 book on the South-Island Tomtit reports that the stomachs of all the birds its author opened were crammed with small flies, beetles and caterpillars; to him that showed a strictly insect-eating bird.",
+      "on": [
+       "food1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Most forms feed in the vegetation: the bird waits on a perch and watches for prey. It also picks insects off leaves and branches.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "The Snares tomtit feeds on the ground too, much as the robins of the North and South Islands do.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "usually contains 3–4 creamy white eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1888 book, of its South-Island Tomtit:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size8",
+         "from": "generally three in number, but occasionally four",
+         "to": "generally three in number, but occasionally four",
+         "also": [
+          "H:s"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Broods a season, often",
+       "stat": {
+        "id": "broods",
+        "fig": "2–3",
+        "unit": "broods",
+        "as": "two or three broods",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is bulky. It is tucked into a tree hole or into tangled vines; sometimes it sits on a sheltered bank or ledge.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1888 book says the nest of its South-Island Tomtit was a common thing to find, often in exposed places; a favourite spot was under the head of the ti (Cordyline australis).",
+      "on": [
+       "nest1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestq",
+      "quote": "size5",
+      "from": "a very typical example",
+      "to": "a little over three inches"
+     },
+     "more": {
+      "id": "nestqb",
+      "say": "An 1888 book, whose tomtit is the South Island’s, on a nest it calls very typical. It was built of moss, dry leaves, roots and tiny bits of bark bound tightly together, and its cup was thickly lined with soft tree-moss.",
+      "on": [
+       "size5",
+       "size6",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are creamy white, covered with spots of light brown or grey. Each is around 18.2 mm by 14.9 mm in size.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1888 book describes the eggs of its South-Island Tomtit as white, with a broad freckled band of purplish brown at the larger end and paler brown dusted over the whole shell; sometimes the band is missing.",
+      "on": [
+       "size8",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Raising the young",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The female builds the nest, though sometimes the male brings her material. She sits on the eggs, and she broods the chicks, which at first are almost naked.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "15–17",
+         "unit": "days",
+         "as": "15–17 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Chicks fledge at",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "17–20",
+         "unit": "days",
+         "as": "17 to 20 days",
+         "on": [
+          "wp:Breeding/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Father and mother both feed the young, and they clear away the chicks’ droppings (the faecal sacs).",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Once the chicks have fledged, both parents keep on feeding them for ten more days. Should the female nest again, the male feeds them by himself.",
+      "on": [
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "This Tomtit is the South-Island representative",
+       "to": "This Tomtit is the South-Island representative"
+      }
+     },
+     {
+      "area": "su-NZC",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "I obtained specimens at the Chatham Islands",
+       "to": "I obtained specimens at the Chatham Islands"
+      }
+     },
+     {
+      "area": "NZ-X06",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "brought some from the Auckland Islands",
+       "to": "brought some from the Auckland Islands"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "only found north of Cook’s Strait",
+       "to": "only found north of Cook’s Strait"
+      },
+      "why": "the book says this of the species before this one in its pages, not of this Tomtit; and it is a direction from a strait, not the name of a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Chatham Islands, the Auckland Islands and the South Island are each filled whole for the book’s words. For the two island groups the book’s ground is that specimens came from them. Its words on the land north of Cook’s Strait are said of another species and fill nothing: “About this map” lists them.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New Zealand is filled whole for a sentence of Wikipedia’s; that sentence has the bird on the main islands and on several of the outlying ones, not on every island. Three places inside it are filled for a book of 1888 as well: the South Island, the Auckland Islands and the Chatham Islands. The book’s fills leave out the land north of Cook’s Strait, where the book has another species. Snares Island, named in the first line below, has no fill of its own: it counts as a part of New Zealand.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "nd1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The tomtit is found nowhere but New Zealand: on the main islands and on several of the outlying ones. The article names tomtits of the North Island, the South Island, the Auckland Islands, the Chatham Islands and Snares Island.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The Tomtit of an 1888 book is the bird of the South Island; its author also got specimens at the Chatham Islands, and an expedition brought some from the Auckland Islands. The book treats its counterpart, found only north of Cook’s Strait, as another species.",
+      "on": [
+       "H:s",
+       "range1",
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In the article all tomtits are one species, with five subspecies. Four of the five have at some time been ranked as species of their own, but studies of their genes found that the subspecies parted relatively recently.",
+      "on": [
+       "wp:Taxonomy/p5/s1",
+       "wp:Taxonomy/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The article says the tomtit is not threatened, and that it has adapted as New Zealand’s variety of living things was changed.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A tomtit lays one egg a day, soon after sunrise.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On the second of James Cook’s voyages to the Pacific Ocean, the tomtit was sighted at Queen Charlotte Sound, a place on the South Island’s north coast. Georg Forster, who sailed with Cook, painted the bird.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The painting is kept in London now, at the Natural History Museum.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In a tradition of Te Arawa, Te Rongorere had a pet miromiro, a North Island tomtit, and with its help he searched for his mother, who had been carried off.",
+      "on": [
+       "wp:Cultural_depictions/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Māori the tomtit of the North Island is called miromiro, and that of the South Island ngirungiru.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Tomtit” began as a short form of “Tom titmouse”. In England the name tomtit was most commonly given to the blue tit.",
+      "on": [
+       "wp:Taxonomy/p4/s2",
+       "wp:Taxonomy/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "“Tit” at first meant any small thing, animal or object.",
+      "on": [
+       "wp:Taxonomy/p4/s5",
+       "wp:Taxonomy/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Macrocephala, in its scientific name, is from an Ancient Greek word meaning “great-headed”. Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1789; he put it with the tits and named it Parus macrocephalus.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1888 book heads its account “Myiomoira macrocephala” and “South-Island Tomtit”.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Today the tomtit stands in the genus Petroica with 13 other species. Four of the genus are found in New Zealand; their ancestors came over from Australia.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1888 book: the birds of its South-Island Tomtit vary much in size and in colour; some males are pale lemon-yellow below, others a rich canary-yellow that deepens into orange on the breast.",
+   "on": [
+    "look3"
+   ],
+   "why": "the page ran long; the line before it gives the male’s colours from the same book"
+  },
+  {
+   "say": "It has also been called the pied tomtit, the black tomtit, the yellow-breasted tit and the New Zealand tomtit.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "the page ran long; Its names keeps the two Māori names and where “tomtit” comes from"
+  },
+  {
+   "say": "An 1888 book: the female of its South-Island Tomtit has breast and belly washed with very pale lemon-yellow, and a wing-bar tinged with fulvous.",
+   "on": [
+    "look2"
+   ],
+   "why": "the look has the male’s colours from the book already, and “fulvous” needs explaining"
+  },
+  {
+   "say": "An 1888 book gives the eggs of its South-Island Tomtit as ·75 inch long by ·6 broad.",
+   "on": [
+    "size8"
+   ],
+   "why": "the article’s measure in millimetres stands in the line on the eggs; the book’s is about the same and would be a second figure in another unit"
+  },
+  {
+   "say": "An 1888 book: the cup of the nest was fully an inch and a half deep.",
+   "on": [
+    "size6"
+   ],
+   "why": "the quotation already gives the nest’s width and depth"
+  },
+  {
+   "say": "An 1888 book gives further measures of its South-Island Tomtit: the folded wing, the tail, the bill, the tarsus and the toes.",
+   "on": [
+    "size2"
+   ],
+   "why": "the length and the spread of the wings are what a reader can picture"
+  },
+  {
+   "say": "Gmelin worked from John Latham’s “great-headed titmouse”, described and pictured in 1783; Joseph Banks had given Latham either a picture or a specimen of the tomtit.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page stood over 60 statements; Its names keeps who named the bird and when"
+  },
+  {
+   "say": "The genus Petroica was set up in 1829 by William Swainson.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a date of a genus, not a fact about the bird"
+  },
+  {
+   "say": "It was once thought to descend from the scarlet robin; newer research has questioned that.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "an idea given up, and the scarlet robin would need a line of its own"
+  },
+  {
+   "say": "It seems likely that the ancestors arrived twice: once for the two robins of the main islands, once for the black robin and the tomtit.",
+   "on": [
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "Its names already says the ancestors came from Australia; two arrivals and three other birds are much for one line"
+  },
+  {
+   "say": "In the story, the mother was Te Aotepairu; she was taken to Whangaruru, in Northland, and her home was the Bay of Plenty.",
+   "on": [
+    "wp:Cultural_depictions/p1/s2"
+   ],
+   "why": "the fun fact keeps to the pet bird; the names of the places would make it long"
+  },
+  {
+   "say": "The word “tit” is used today for various small birds, above all those of the family Paridae.",
+   "on": [
+    "wp:Taxonomy/p4/s4"
+   ],
+   "why": "about the word today, and the family’s name would need explaining"
+  },
+  {
+   "say": "Breeding runs from September to February.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "weighed for Nesting, which has its four tiles; the broods in a season are shown as a figure"
+  },
+  {
+   "say": "The Chatham Islands’ subspecies stayed with the tomtit of the South Island when the others were ranked as species.",
+   "on": [
+    "wp:Taxonomy/p5/s3"
+   ],
+   "why": "a detail of old classifications; the line under Range says what a child needs of it"
+  },
+  {
+   "say": "The game card prints a wingspan of 18 cm, a forest habitat and a food of invertebrates or fruit.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "only the card’s nest is shown on a page, named as the card’s"
+  },
+  {
+   "say": "Joseph Banks owned Forster’s painting of the bird.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the fun fact keeps to the voyage, the painter and where the painting is now"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Tomtit”, the revision of 13 September 2026: its opening calls the species not threatened; no sentence names a threat or says how its numbers change. Wikidata, item Q139526, as it stood on 6 December 2026: nothing on either beside the status. Buller, 1888, vol. 1, the passages proved for this page: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The book’s bird: Buller’s “Myiomoira macrocephala, South-Island Tomtit” (1888) is the tomtit of the South Island, with birds from the Chatham and the Auckland Islands; he keeps the tomtit found north of Cook’s Strait as another species, M. toitoi. The article has one species with five subspecies. So no line of the book’s stands for the North Island’s birds: each names the book, its year and the South Island, and Range says the difference once.",
+  "Food: the 1888 book calls its bird strictly insect-eating, from the stomachs its author opened; the article says mostly, and has it take fruit in autumn and winter. Both are shown, each as its source’s.",
+  "The nest: the game card prints “cavity”; the article gives a tree hole, tangled vines and sometimes a sheltered bank or ledge; the 1888 book found the South Island’s nests often in exposed places, a favourite one under the head of the ti. All three are shown, each as its source’s.",
+  "The clutch: the article’s usual 3–4 and the 1888 book’s three, occasionally four, agree; both are shown. Wikidata’s “litter size” is 3.9, a number with a fraction and by its look a mean: not shown. Wikidata’s 16 days on the eggs names the Handbook of the Birds of the World as its source, a work this site links and never copies: not shown; the article’s 15–17 days stands.",
+  "The length: the article gives “13 cm” in brackets after the word small and does not say that it is the length; a second reader doubted the name “How long”, so the figure stands under “A small bird”. The 1888 book has a total length of 5·4 inches for its South Island bird (about 13.7 cm; the page shows the book’s own words and units, since the measure is no figure of the data). The wings: the article gives no wingspan; the book’s “extent of wings 8·5” (inches) stands in the quotation; the card prints 18 cm, which is not shown.",
+  "The weight: the article gives 11 g for the bird in one sentence, and in another around 11 g for birds of the main islands against 20 g on Snares Island. The lead’s ruler draws the second pair; Size and look shows the length alone, so that 11 g is not said twice.",
+  "The eggs: the article has creamy white, spotted in light brown or in grey; the 1888 book white with a freckled band of purplish brown, or speckled all over with brown. Both are shown. The book’s egg measure (·75 by ·6 inch) is about the article’s and stays among the candidates.",
+  "Which islands: the article names subspecies of the North Island, the South Island, the Auckland Islands, the Chatham Islands and Snares Island, and says the bird ranges over the main islands and several outlying ones. It writes both “Snares Island” and “the Snares”; the page keeps the first.",
+  "The map: the South Island, the Auckland Islands and the Chatham Islands are filled for the 1888 book’s words; the book’s tomtit leaves the North Island out. For the article’s bird the North Island was tried twice as a fill of its own: first for the sentence that describes the male of the North Island’s subspecies (a second reader: named in passing, false), then for the two words “main islands” of the opening (a second reader: they do not name the island, doubt). So the map fills New Zealand whole, for the opening’s sentence that names the land as the bird’s (clause “named”); the parts that sentence tells of, the main islands and several outlying ones, are no areas of the map’s set, and the line under the map says that the sentence means less than the whole. Filled with it though no source names them for the bird: the Campbell Islands and whatever small islands the country’s shape holds; Stewart Island lies in the set’s South Island (the province of Southland). Snares Island is no area of the set; it has no fill of its own and belongs to the filled land. The book’s “only found north of Cook’s Strait” is said of its other species and is listed as not drawn. The frame is the rule’s: it must hold the Chatham and the Auckland Islands, so it shows Australia and Melanesia too.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s opening calls the species not threatened and names no list and no year; the generator’s pattern does not find the sentence, it is named in status_read all the same.",
+  "Not used from Wikidata: “endemic to: New Zealand” names no source and may not be shown; the line under Range rests on the article’s opening instead.",
+  "Fledging: the page keeps the article’s word “fledge” in the name of the ruler’s row and in one line; no source in hand explains the word, so the page does not either.",
+  "Habitat has no part: the article describes none (the card’s “forest” is not shown), and the book speaks only of where nests were found.",
+  "The story of Te Rongorere is told as a tradition, in the article’s words for it; it is about a miromiro, which the article gives as the Māori name of the North Island tomtit."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s6",
+   "why": "calls the species not threatened, which agrees with Wikidata’s Least Concern; it names no list, no other status and no year"
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Zonotrichia querula",
+ "common": "Qupanuaq",
+ "card": {
+  "id": 491,
+  "common": "Qupanuaq",
+  "set": "promoCA",
+  "points": 2.0,
+  "wingspan_cm": 27,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Also called Harris's sparrow, this passerine is Canada's only endemic breeding songbird.",
+  "power": "Tuck up to 5 [card] from your hand behind this bird. For each, draw 1 new bonus card; keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-7",
+   "leaf": 593,
+   "page": "331",
+   "lines": [
+    [
+     593,
+     3
+    ],
+    [
+     593,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 593,
+     "page": "331",
+     "text_layer": "HARRIS’ FINCH. FriIngIttA Harrisi, ud.",
+     "text": "HARRIS’ FINCH. FRINGILLA HARRISII, Aud.",
+     "differences": [
+      {
+       "text_layer": "FriIngIttA Harrisi, ud.",
+       "scan": "FRINGILLA HARRISII, Aud."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Harris’ Finch”, “Fringilla Harrisii, Aud.”: the card’s bird, Harris’s Sparrow, under the name Audubon gave it when he described it",
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n470/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 593,
+   "page": "331",
+   "lines": [
+    [
+     593,
+     6
+    ],
+    [
+     593,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 593,
+     "page": "331",
+     "text_layer": "The discovery of this beautiful bird is due to my excellent and constant friend Epwarp Harris, Esq., who accompanied me on my late journey to the Upper Missouri river, &c., and after whom I have named it, as a memento of the grateful feelings I will always entertain towards one ever kind and generous to me.: The first specimen seen, was procured May 4th, 1843, a short distance below the Black Snake Hills.",
+     "text": "The discovery of this beautiful bird is due to my excellent and constant friend Edward Harris, Esq., who accompanied me on my late journey to the Upper Missouri river, &c., and after whom I have named it, as a memento of the grateful feelings I will always entertain towards one ever kind and generous to me. The first specimen seen, was procured May 4th, 1843, a short distance below the Black Snake Hills.",
+     "differences": [
+      {
+       "text_layer": "Epwarp Harris",
+       "scan": "Edward Harris"
+      },
+      {
+       "text_layer": "generous to me.:",
+       "scan": "generous to me."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n470/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n470/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 594,
+   "page": "332",
+   "lines": [
+    [
+     594,
+     3
+    ],
+    [
+     594,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 594,
+     "page": "332",
+     "text_layer": "All our exertions to discover the nest of this species were fruitless, and I concluded by thinking that it proceeds further northward to breed.",
+     "text": "All our exertions to discover the nest of this species were fruitless, and I concluded by thinking that it proceeds further northward to breed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n471/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n471/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 594,
+   "page": "332",
+   "lines": [
+    [
+     594,
+     18
+    ],
+    [
+     594,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 594,
+     "page": "332",
+     "text_layer": "Bill along the ridge 4 inch, along the gap 3; from bill to pinion 13; to end of wing 5 inches, to end of claws 64, to end of tail 7; alar extent 1074; wing from flexure 375; tarsus 7;",
+     "text": "Bill along the ridge ½ inch, along the gap ⅝; from bill to pinion 1⅝; to end of wing 5 inches, to end of claws 6⅛, to end of tail 7; alar extent 10 7⁄16; wing from flexure 3 7⁄16; tarsus ⅞;",
+     "differences": [
+      {
+       "text_layer": "ridge 4 inch",
+       "scan": "ridge ½ inch"
+      },
+      {
+       "text_layer": "the gap 3;",
+       "scan": "the gap ⅝;"
+      },
+      {
+       "text_layer": "pinion 13;",
+       "scan": "pinion 1⅝;"
+      },
+      {
+       "text_layer": "claws 64,",
+       "scan": "claws 6⅛,"
+      },
+      {
+       "text_layer": "extent 1074;",
+       "scan": "extent 10 7⁄16;"
+      },
+      {
+       "text_layer": "flexure 375;",
+       "scan": "flexure 3 7⁄16;"
+      },
+      {
+       "text_layer": "tarsus 7;",
+       "scan": "tarsus ⅞;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n471/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n471/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 594,
+   "page": "332",
+   "lines": [
+    [
+     594,
+     8
+    ],
+    [
+     594,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 594,
+     "page": "332",
+     "text_layer": "Found on the Upper Missouri. Not abundant.",
+     "text": "Found on the Upper Missouri. Not abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n471/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n471/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 594,
+   "page": "332",
+   "lines": [
+    [
+     594,
+     9
+    ],
+    [
+     594,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 594,
+     "page": "332",
+     "text_layer": "Adult Male. Bill dusky; head and throat black, descending by streaks of the same colour on the breast.",
+     "text": "Adult Male. Bill dusky; head and throat black, descending by streaks of the same colour on the breast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n471/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n471/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "nest1",
+     "size2",
+     "range2",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 593,
+   "parts": [
+    [
+     "I afterwards had",
+     "cutting wood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 593,
+   "parts": [
+    [
+     "This was on the",
+     "maple sugar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 593,
+   "parts": [
+    [
+     "The country was",
+     "the sugar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 593,
+   "parts": [
+    [
+     "As I was on the",
+     "the wing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 593,
+   "parts": [
+    [
+     "Upon our return",
+     "Ibid. p. 138."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 594,
+   "parts": [
+    "wing 5 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "nest1",
+  "size2",
+  "range2",
+  "look1"
+ ]
+}

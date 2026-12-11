@@ -1,0 +1,40 @@
+{
+ "bird": "Thinornis novaeseelandiae",
+ "files": {
+  "sections/wikipedia/Shore_plover.html": {
+   "url": "https://en.wikipedia.org/wiki/Shore_plover",
+   "fetched": "2026-12-07T21:33:55Z",
+   "bytes": 199001,
+   "sha256": "295324ec530bd06c9b27aa8d88bc2d49403a85ed8ae3e200c23c86ebb530fb76",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q11842208.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11842208.json",
+   "fetched": "2026-12-06T13:15:59Z",
+   "bytes": 22270,
+   "sha256": "2975c47372c00c0a476a97076a44ec36bf2c8ffc6a5c446d6db58a429b7792fb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q11842208.html": {
+   "url": "https://www.wikidata.org/wiki/Q11842208",
+   "fetched": "2026-12-07T21:34:06Z",
+   "bytes": 132177,
+   "sha256": "5773d90e22f21f2128bbcac0e6c8ce4ee039d91e5402c30c0efad51a261d7384",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q472850.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q472850.json",
+   "fetched": "2026-12-05T05:51:21Z",
+   "bytes": 123134,
+   "sha256": "6a75ce2b15a3099bdde82b34aeed0e4a27f511152c05e9ae146d2af3d5110a72",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q472850.html": {
+   "url": "https://www.wikidata.org/wiki/Q472850",
+   "fetched": "2026-12-07T21:34:01Z",
+   "bytes": 434688,
+   "sha256": "6230b1b703e1b08a3532beddf49786468c0847c9e0cfcce962613cd16f9249dc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

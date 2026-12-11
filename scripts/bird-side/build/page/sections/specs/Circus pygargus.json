@@ -1,0 +1,938 @@
+{
+ "bird": "Circus pygargus",
+ "slug": "montagus-harrier",
+ "name": "Montagu's Harrier",
+ "sources": {
+  "wikipedia": "Montagu%27s_harrier",
+  "wikidata": "Q26574"
+ },
+ "why": [
+  "The lead is the nest in the farmer’s field: the article has an estimated 70% of western Europe’s pairs nesting on farmland, where the harvest endangers them, and the 1899 book already knew the nest in a field of grain. It is the thing people who guard this bird know it for.",
+  "Where the sources give numbers they are drawn: male against female in weight (Wikidata) and in length (the 1899 book), the days on the eggs against the days in the nest, and how far from the nest each parent hunts. Habitat stands with Range under “Where it lives”, because the map with its legend takes many of the page’s statements."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf533",
+  "alt": "An old black-and-white engraving of one bird of prey standing on a small mound among grass and low plants, seen from the side and facing left. Its back and long folded wings are dark, its breast and belly pale, its bill short and hooked, and its long tail has dark bars.",
+  "credit": "From Saunders, 1899, p. 319, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A nest among the crops",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Montagu’s harrier is a bird of prey that will nest in a farmer’s field. It does so where it finds no other place that suits it, and then picks grassland and cereal crops above all, such as oats, barley and wheat.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Habitat/p2/s1",
+       "wp:Habitat/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs in western Europe nesting on farmland, by an estimate",
+       "stat": {
+        "id": "farm70",
+        "fig": "70",
+        "unit": "%",
+        "as": "an estimated 70%",
+        "on": [
+         "wp:Conservation_issues/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A field is a risky home. Crops now grow faster, and the harvesting machines can destroy the clutches of eggs before the birds have finished nesting.",
+      "on": [
+       "wp:Habitat/p2/s1",
+       "wp:Population_trends/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy, a male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "How heavy, a female",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        },
+        "other": true
+       }
+      ],
+      "note": "Both are Wikidata’s weights of a grown bird."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long, a male",
+        "stat": {
+         "id": "len-m",
+         "number": "number3"
+        }
+       },
+       {
+        "label": "How long, a female",
+        "stat": {
+         "id": "len-f",
+         "number": "number4"
+        },
+        "other": true
+       }
+      ],
+      "note": "Both are an 1899 book’s measures, turned from inches."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male is pale grey all over, with black wingtips. Compared with other harriers, the species has black bands on the wing, above and below, and rust-coloured streaks on the flanks and belly.",
+      "on": [
+       "wp:Plumage/p1/s2",
+       "wp:Plumage/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A grown female is dark brown above with a white rump, and mostly pale yellow-brown below, with stripes along her belly.",
+      "on": [
+       "wp:Plumage/p1/s4",
+       "wp:Plumage/p1/s5",
+       "wp:Plumage/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "reptiles",
+        "to": "reptiles"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food2",
+        "from": "large insects",
+        "to": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a snake for “reptiles” and a beetle for “large insects”. All three are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main foods are large insects, reptiles (snakes among them), birds’ eggs, small birds and small rodents.",
+      "on": [
+       "wp:Food_and_foraging_methods/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1899 book says it eats small mammals and birds, but mainly reptiles such as grass-snakes, vipers and lizards, large insects such as grasshoppers and locusts and, in season, the eggs of birds that nest on the ground.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3 to 5 eggs",
+        "on": [
+         "wp:Social_behaviour_and_breeding/p2/s9"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "4–5 eggs",
+         "to": "4–5 eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "27–40",
+         "unit": "days",
+         "as": "27–40 days",
+         "on": [
+          "wp:Social_behaviour_and_breeding/p2/s9"
+         ]
+        }
+       },
+       {
+        "label": "Days the young stay in the nest",
+        "stat": {
+         "id": "fledge",
+         "fig": "28–42",
+         "unit": "days",
+         "as": "28–42 days",
+         "on": [
+          "wp:Social_behaviour_and_breeding/p2/s10"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Two weeks after they have left the nest, the young can fend for themselves."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest, and always among tall plants. She makes it simply, out of grass, and it serves for one season only.",
+      "on": [
+       "wp:Social_behaviour_and_breeding/p2/s7",
+       "wp:Social_behaviour_and_breeding/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book says the nest is often just a hollow, lined with dry grass and edged with twigs, in a small clearing among gorse or heather or, on the Continent, in a field of grain.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book says the eggs are usually pale bluish-white, sometimes with reddish-brown spots, and are laid two or three days apart, towards the end of May.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Flight and behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Its flight is particularly smooth: strong, elegant wingbeats make it seem to float along with ease. An 1899 book calls the flight very light and elegant.",
+      "on": [
+       "wp:Flight/p1/s1",
+       "habits2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How far from the nest a male hunts",
+        "stat": {
+         "id": "far-m",
+         "fig": "12",
+         "unit": "km",
+         "as": "up to 12 km",
+         "on": [
+          "wp:Food_and_foraging_methods/p4/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "And a female",
+        "stat": {
+         "id": "far-f",
+         "fig": "1",
+         "unit": "km",
+         "as": "up to 1 km",
+         "on": [
+          "wp:Food_and_foraging_methods/p4/s5"
+         ],
+         "q": "up to"
+        },
+        "other": true
+       }
+      ],
+      "note": "She goes hunting only after her chicks have come out of the egg."
+     }
+    },
+    {
+     "line": {
+      "id": "soc1",
+      "say": "At times it lives alone and at times in company, whether breeding or in its winter lands. Pairs may join in a loose colony: up to 30 nests in one area, at times only 10 m from one another.",
+      "on": [
+       "wp:Social_behaviour_and_breeding/p1/s1",
+       "wp:Social_behaviour_and_breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-RUE",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest2",
+       "from": "abundant in summer in Central and Southern Russia",
+       "to": "abundant in summer in Central and Southern Russia"
+      }
+     },
+     {
+      "area": [
+       "su-DNK",
+       "DEU"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habits1",
+       "from": "not numerous in Denmark or Northern Germany",
+       "to": "not numerous in Denmark or Northern Germany"
+      }
+     },
+     {
+      "area": [
+       "su-NLD",
+       "BEL",
+       "su-FXX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habits1",
+       "from": "in Holland, Belgium, and many parts of France",
+       "to": "in Holland, Belgium, and many parts of France"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "A considerable number breed in the Spanish Peninsula",
+       "to": "A considerable number breed in the Spanish Peninsula"
+      }
+     },
+     {
+      "area": "MLT",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range4",
+       "from": "many are killed in Malta on their migrations",
+       "to": "many are killed in Malta on their migrations"
+      }
+     },
+     {
+      "area": [
+       "MAR",
+       "DZA"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map6",
+       "word": "nest3",
+       "from": "also nests in Morocco and Algeria",
+       "to": "also nests in Morocco and Algeria"
+      }
+     },
+     {
+      "area": [
+       "su-ESC",
+       "con-africa"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map7",
+       "word": "nest3",
+       "from": "in winter it visits the Canaries",
+       "to": "as far south as Cape Colony"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "LKA",
+       "MMR"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map8",
+       "word": "range5",
+       "from": "to India, Ceylon and Burma in winter",
+       "to": "to India, Ceylon and Burma in winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "The St. Petersburg district and the Gulf of Finland",
+       "to": "The St. Petersburg district and the Gulf of Finland"
+      },
+      "why": "the book says the two appear to mark the northern limits of breeding, and a limit is not filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "It seldom visits Heligoland",
+       "to": "It seldom visits Heligoland"
+      },
+      "why": "the book says the bird seldom comes there, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "other parts of the south of Europe",
+       "to": "other parts of the south of Europe"
+      },
+      "why": "the book does not say which lands of the south these parts are"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range5",
+       "from": "to Turkestan and the south-west of Siberia in summer",
+       "to": "to Turkestan and the south-west of Siberia in summer"
+      },
+      "why": "no area of the map’s set has the name Turkestan, and none is the south-west corner of Siberia; the book names the two as how far the summer range reaches in Asia"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Whole lands are filled where the book names a part: Germany, France and Russia in Europe. Africa is filled whole too: the book has the bird there “as far south as Cape Colony”. Spain is filled for “the Spanish Peninsula”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "nest2",
+     "habits1",
+     "range4",
+     "nest3",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ENG",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Status_in_Britain/p1/s2",
+      "from": "southern England"
+     }
+    },
+    {
+     "area": [
+      "BLR",
+      "POL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Status_and_distribution/p1/s7",
+      "from": "Belarus and Poland"
+     }
+    },
+    {
+     "area": "su-PRX",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Status_and_distribution/p1/s3",
+      "from": "Portugal"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; England, Portugal, Belarus and Poland are marked for words of Wikipedia’s. Only lands that a source names are filled: the other countries of Europe are not filled, though the first line below gives most of them a population, and Russia is filled in its European part only. Africa is filled whole, north of the Sahara too. Of the Indian subcontinent, India and Sri Lanka are filled, and Myanmar beside them; its other lands are not filled. Nor are the book’s summer lands in Asia, Turkestan and the south-west of Siberia.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "map7",
+     "map8",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most countries of Europe have a population, even if a small one; Norway has none. The breeding lands run from Portugal east to the Urals, and some birds breed in the north of Africa, in Morocco for the most part.",
+      "on": [
+       "wp:Status_and_distribution/p1/s2",
+       "wp:Status_and_distribution/p1/s3",
+       "wp:Status_and_distribution/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Britain has it as a breeding bird, but a rare one, in two areas: round the Wash, and on downland in the south of England.",
+      "on": [
+       "wp:Status_in_Britain/p1/s1",
+       "wp:Status_in_Britain/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates over long distances. Birds of Europe and Asia pass the winter south of the Sahara in Africa, and those of the east of the range go to the Indian subcontinent.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The Gulf of Guinea is as far south as birds of the west go. Some from the east get all the way to South Africa.",
+      "on": [
+       "wp:Migration/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Nests have been found as high as 1,500 m, but it is above all a bird of low land: most nest in wide river valleys, on plains and on flat land beside lakes or the sea.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "To breed, it needs a wide open space where the plants on the ground are tall enough to hide it, yet not overgrown.",
+      "on": [
+       "wp:Habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Since the 1940s its numbers have dropped fast. Pesticides used on farms, DDT among them, and other poisons did great harm to the harriers themselves and made their prey scarcer, the large insects most of all.",
+      "on": [
+       "wp:Population_trends/p2/s3",
+       "wp:Population_trends/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The bird depends very much on people guarding its nests. Bird protection groups work with the landowners: a nest found in a field can be moved to a safer place, or a patch around it is left unharvested.",
+      "on": [
+       "wp:Conservation_issues/p1/s2",
+       "wp:Conservation_issues/p1/s3",
+       "wp:Conservation_issues/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nestlings saved this way in France and Iberia, on average",
+       "stat": {
+        "id": "saved",
+        "fig": "60",
+        "unit": "%",
+        "as": "an average 60%",
+        "on": [
+         "wp:Conservation_issues/p1/s5"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A male hands food to his mate in mid-air: she flies in below him, he lets the prey fall, and she catches it.",
+      "on": [
+       "wp:Food_and_foraging_methods/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When a pair returns to its nesting place, both birds put on sky-dances and aerobatics, crying loudly. The figures differ from bird to bird, and the males’ shows are the more frequent and spectacular.",
+      "on": [
+       "wp:Social_behaviour_and_breeding/p2/s1",
+       "wp:Social_behaviour_and_breeding/p2/s2",
+       "wp:Social_behaviour_and_breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The author of an 1899 book once found two whole eggs of the Crested Lark in a male’s crop, with crushed bits of more.",
+      "on": [
+       "nest6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its English name honours George Montagu, a British naturalist.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1899 book says Montagu was the first to tell this bird apart from the hen harrier. The book lists it under another scientific name, Circus cineraceus.",
+      "on": [
+       "name1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1758 Carl Linnaeus, a naturalist from Sweden, was the first to describe it formally. He named it Falco pygargus; pygargus is built from Greek words meaning “rump” and “shining white”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A dark form turns up regularly: such a male has a black head, and such a female is chocolate brown but for her grey flight feathers.",
+   "on": [
+    "wp:Plumage/p3/s1",
+    "wp:Plumage/p3/s2",
+    "wp:Plumage/p3/s3"
+   ],
+   "why": "the page ran long; Size and look keeps the usual male and female"
+  },
+  {
+   "say": "It takes what its nesting area offers: ground squirrels and rabbits in the north of the range, large insects and small reptiles in southern Europe.",
+   "on": [
+    "wp:Food_and_foraging_methods/p2/s1"
+   ],
+   "why": "cut for length; the two lines of Food name the same kinds of prey"
+  },
+  {
+   "say": "In Africa its food is mostly birds and insects, and it may be that it goes after swarms of locusts.",
+   "on": [
+    "wp:Migration/p1/s6"
+   ],
+   "why": "the article itself only calls it possible"
+  },
+  {
+   "say": "It hunts low along fixed routes at a steady, slow speed of some 30 km/h.",
+   "on": [
+    "wp:Food_and_foraging_methods/p3/s1"
+   ],
+   "why": "cut for length; the ruler of the hunting distances is the better picture"
+  },
+  {
+   "say": "While the eggs are sat on the male brings food 5 or 6 times a day, and 7 to 10 times once there are young.",
+   "on": [
+    "wp:Food_and_foraging_methods/p4/s1",
+    "wp:Food_and_foraging_methods/p4/s2"
+   ],
+   "why": "cut for length; the hand-over in mid-air is the fact a child would repeat"
+  },
+  {
+   "say": "A pair defends only some 300 to 400 m round its nest, and a colony may answer an enemy together; large birds of prey, crows and foxes are mobbed.",
+   "on": [
+    "wp:Social_behaviour_and_breeding/p1/s4",
+    "wp:Social_behaviour_and_breeding/p1/s5"
+   ],
+   "why": "cut for length; the line on colonies stays"
+  },
+  {
+   "say": "It looks bigger than it is: its wings are large and its body light.",
+   "on": [
+    "wp:Dimensions/p1/s1"
+   ],
+   "why": "cut for length; the flight line says how light it seems"
+  },
+  {
+   "say": "It searches the land from low down, generally with its wings raised in a V.",
+   "on": [
+    "wp:Flight/p1/s2"
+   ],
+   "why": "the article’s term for the raised wings could not be put plainly with a source"
+  },
+  {
+   "say": "First breeding is mostly at the age of two or three; now and then a female of one year tries.",
+   "on": [
+    "wp:Social_behaviour_and_breeding/p2/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A male may have two mates, and then feeds both of them and later two broods.",
+   "on": [
+    "wp:Social_behaviour_and_breeding/p3/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "From 1900 until the 1940s its numbers and its range grew, at a time when other birds of prey were dwindling under persecution.",
+   "on": [
+    "wp:Population_trends/p2/s1",
+    "wp:Population_trends/p2/s2"
+   ],
+   "why": "cut for length; Conservation keeps the fall that followed and what people do about it"
+  },
+  {
+   "say": "The western Palearctic is put at 35,000 to 50,000 pairs; the world total is not known and may be 150,000 to 200,000 birds.",
+   "on": [
+    "wp:Population_trends/p1/s1",
+    "wp:Population_trends/p1/s2"
+   ],
+   "why": "needs “western Palearctic” explained, which no source in hand does; the second figure is a guess of 2004"
+  },
+  {
+   "say": "Some winter in Arabia too, in parts of its peninsula.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the map’s set has no area of that name, and the lines under the map are full"
+  },
+  {
+   "say": "Young birds seem to stay in the winter lands for their first summer.",
+   "on": [
+    "wp:Migration/p1/s7"
+   ],
+   "why": "cut for length; the article calls it evidence, not a settled fact"
+  },
+  {
+   "say": "In Europe the first set off as August begins and most are gone by the middle of October; the return is at its height in April.",
+   "on": [
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s7"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "In Ireland it is seldom seen; the last record of breeding there is of 1971.",
+   "on": [
+    "wp:Status_and_distribution/p1/s6"
+   ],
+   "why": "a land named with a hedge; not on the map and not in a line"
+  },
+  {
+   "say": "Heaths, moors, dunes and steppe are used too, and wetlands, gorse and heather scrub and young conifer plantings.",
+   "on": [
+    "wp:Habitat/p1/s3",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p1/s5"
+   ],
+   "why": "cut for length; Habitat stands with Range and has two lines"
+  },
+  {
+   "say": "It likes posts to rest on and look out from, and generally keeps away from places where many people live.",
+   "on": [
+    "wp:Habitat/p3/s2",
+    "wp:Habitat/p3/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Local gains of the 1990s, in Sweden and in Germany, show that numbers can still grow where habitat and food are right.",
+   "on": [
+    "wp:Population_trends/p2/s6",
+    "wp:Population_trends/p2/s7"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "An 1899 book: on the steppes of Southern Russia a few stay through the winter.",
+   "on": [
+    "nest2"
+   ],
+   "why": "against the article, which has the bird leave for Africa and India; told in the doubts"
+  },
+  {
+   "say": "An 1899 book gives the wing as 14 in. for the male and 15·4 in. for the female.",
+   "on": [
+    "number1",
+    "number2"
+   ],
+   "why": "cut for length; the two lengths show the same difference"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements as 1·7 by 1·3 in.",
+   "on": [
+    "nest4"
+   ],
+   "why": "a bare measure in inches; the page converts nothing the packet does not give as a number"
+  },
+  {
+   "say": "An 1899 book: the grown male is slate-grey above with a black bar across the secondaries, and has five dark bars on most tail-feathers.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s line on the male says as much in plainer words"
+  },
+  {
+   "say": "An 1899 book: large flocks often gather at the time of migration.",
+   "on": [
+    "habits1"
+   ],
+   "why": "against the article, which has only small numbers seen where migrants are funnelled; told in the doubts"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: no sentence of the article gives one. The page shows the 1899 book’s two measures (about 18 in. for the male, 19·25 in. for the female), turned into centimetres as the packet gives them.",
+  "The wingspan is Wikidata’s 1.09 m (its source is a paper on flight speeds); the card prints 113 cm, which a page does not show. The weights are Wikidata’s for a grown male and a grown female (source: a handbook of the birds of Europe); its third mass, 24 g marked as birth weight, is not shown.",
+  "The clutch: Wikipedia has 3 to 5 eggs, the 1899 book 4–5; both are shown. Wikidata’s “litter size” of 3.9 is a mean and is not shown.",
+  "Days on the eggs: Wikipedia’s 27–40 stands on the face. Wikidata’s 28 days (source: the British Trust for Ornithology) lies inside that span and is not shown.",
+  "The 70%: two sentences of the article carry it, one of pairs on farmland (an estimate), one of the population in man-made habitats (“up to”). The page shows the first, with its hedge in the name over the figure, because the generator knows no hedge word for “estimated”; the same holds for “on average” over the 60%.",
+  "Food: the article puts small rodents first in its list and names one group of insects as the most common by number; a second reader could not tell whether that is said of all prey, so the page leaves it out. The 1899 book says the food is principally reptiles and large insects. Both sources stand in Food, each named.",
+  "Wintering: the 1899 book says a few stay through the winter on the steppes of Southern Russia, and that large flocks gather on migration; the article has a long-distance migrant that crosses on a broad front. The article’s account stands on the face; the book’s two remarks are among the candidates.",
+  "The article calls the bird very vulnerable (Conservation issues, second sentence). The page reads the word in its plain sense, takes from the sentence only that the bird depends on guarded nests, and names the sentence in status_read so that a second reader holds it against Wikidata’s Least Concern (edition 2021.3). The generator’s search by words did not name it.",
+  "The book’s scientific name is printed with an accent mark over one letter; the page writes it without, Circus cineraceus.",
+  "The lead: the nest in farm crops is taken as what the bird is known for; its light flight, which both sources praise, stands under Flight and behaviour.",
+  "The map, Europe (ruling 1 of 7 Dec 2026): Denmark, the Netherlands, France, Spain and Portugal are drawn as their main parts, since the book speaks of the bird in Europe and names none of their far parts. “Not numerous in Denmark or Northern Germany” is filled: not numerous is not a straggler. Germany has no main part in the set and is filled whole.",
+  "The map, Russia: the book’s “Central and Southern Russia” is drawn as Russia in Europe (the ruled row “Southern Russia”), under “Lives”: the book says abundant in summer, not that it nests there. The article names Russia among the lands with strong populations, in a sentence about Europe’s birds, and ends the breeding range at the Urals; Russia in Asia is therefore not filled, and the generator would refuse Russia whole over the book’s fill.",
+  "The map, the south of Europe: “the Spanish Peninsula” is drawn as Spain and Portugal, main parts, as the ruled row says. For Spain the fill rests on the book’s words. For Portugal a second reader would not take those words (round 601: the name is the peninsula’s, not Portugal’s), so Portugal is filled as “Breeds” for the article’s sentence that makes it the western end of the breeding lands (clause “end”; it joins Spain), and the legend marks it “Wikipedia”. “Other parts of the south of Europe” is not drawn: the book names no land, and the set’s Southern Europe would hold Madeira and the Azores, against ruling 1. Malta is filled under “Lives” for birds the book has passing there on migration: the rule fills a land where the book says the bird is, and the legend has no word for passage.",
+  "The map, Africa: Morocco and Algeria are filled as “Breeds” (the article names Morocco and northern Africa). The continent is filled whole as “Winters” for “occurs in Africa as far south as Cape Colony”: the book names the continent, and the limit is the continent’s far end, so no land lies beyond it (unlike the ruled row “Asia down to the Himalayas”). The set’s Africa holds Madeira and other islands the book does not name, and the lands north of the Sahara, where the article has no winter birds; the line under the map says so of the Sahara. The Canaries are a far part the book names by itself; they rest on the book alone and lie beside Morocco.",
+  "The map, Asia (ruling 2): “to India, Ceylon and Burma in winter” stands after “its range extends”; the page reads the three as lands of the winter range and fills them. India and Sri Lanka lie inside the Indian subcontinent, which the article names for winter. Myanmar rests on the book alone and lies beside that region: between the two cases of the ruling, so it is filled as the guide says. “Turkestan and the south-west of Siberia” is not drawn: no area has the first name, and the second is a small corner of Russia in Asia (the ruled row “Siberia”), which filled whole would run to the Pacific, where the article ends the breeding range at the Urals. The line under the map names both.",
+  "The map, Wikipedia’s places: England is filled as “Breeds” for the article’s southern England (clause “part”), Belarus and Poland as “Lives” (clause “named”), Portugal as told above. Not added: Sweden (named for a local gain in the 1990s), Ireland (rarely seen: a hedge), Norway (the bird is missing, and no book’s fill is there to take away), South Africa (inside the filled Africa), the Arabian Peninsula and the Gulf of Guinea (no area of the set).",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: 59 statements and about 1350 words on the face, above the guide’s aim; the map with its legend, its two lines and six lines of Range takes about 450 of them (16 of the statements are the map’s own, and six are the lines under it). The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_issues/p1/s2",
+   "why": "“vulnerable” is said there in its plain sense, of a bird that depends on guarded nests; the sentence names no Red List category and no year"
+  }
+ ]
+}

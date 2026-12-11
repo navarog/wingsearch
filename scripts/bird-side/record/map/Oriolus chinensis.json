@@ -1,0 +1,107 @@
+{
+ "bird": "Oriolus chinensis",
+ "fills": [
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "the Philippine archipelago, the species was known to occur in the islands of Luzon, Guimaras, Negros, and Zebu",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "eastern Siberia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-region-northeast-china",
+   "kind": "breeds",
+   "words": "northeastern China",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KOR",
+   "kind": "breeds",
+   "words": "Korea, Japan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRK",
+   "kind": "breeds",
+   "words": "Korea, Japan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "breeds",
+   "words": "Korea, Japan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "breeds",
+   "words": "northern Vietnam",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-INX",
+   "kind": "winters",
+   "words": "India",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "winters",
+   "words": "Thailand and Myanmar",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "winters",
+   "words": "Thailand and Myanmar",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-AN",
+   "kind": "all-year",
+   "words": "Andaman and Nicobar Islands",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Singapore",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "never to occur in China",
+   "why": "the book says its bird is missing there",
+   "fact": "nd1"
+  },
+  {
+   "words": "Mindanao and Balabac",
+   "why": "no area of the map’s set has either name",
+   "fact": "nd2"
+  }
+ ]
+}

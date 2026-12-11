@@ -1,0 +1,26 @@
+{
+ "bird": "Aechmophorus clarkii",
+ "files": {
+  "sections/wikipedia/Clark%27s_grebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Clark%27s_grebe",
+   "fetched": "2026-12-07T16:32:27Z",
+   "bytes": 212723,
+   "sha256": "73bae8c3f7aef3223175b44993283a8c0ee66d804d369471335c5a1ceb157479",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q432327.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q432327.json",
+   "fetched": "2026-12-05T02:40:06Z",
+   "bytes": 127932,
+   "sha256": "329b0b699f12fbf781845ca814f1007917eb14bf0e17e0f653c6d94c0f39c84b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q432327.html": {
+   "url": "https://www.wikidata.org/wiki/Q432327",
+   "fetched": "2026-12-07T16:32:37Z",
+   "bytes": 468069,
+   "sha256": "00c7c6da784232d5519f254b0b30669f3c06d86a06ce78fb22662f58cb73be58",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines in capitals except (Shaw). A speck stands after FURCIFERA at half height; a mark on the paper.",
+   "words": "235. CALLIPERIDIA FURCIFERA (Shaw). (ANGELA HUMMING-BIRD.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print sets the long dash close up to both sides (Description.—Crown); the words have a space on each side of it. Taken as width of spaces, not counted.",
+   "words": "Description. — Crown of head luminous metallic green, changing in some lights to aquamarine, in others to bluish green, and in others to golden green; all the"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "The three decimal points are raised points in the print (5·2, 2·3, 1·7), as in the words. Colon after 'blackish brown'.",
+   "words": "upper surface and wing-coverts golden green, the golden hue predominating on the lower part of the back; wings purplish brown; tail purplish black, glossed with dark green; behind the eye a spot of white, and on the cheeks a streak of grey; centre of throat rich metallic purplish crimson, on each side of which is a series of elongated feathers of a rich deep metallic blue; under surface deep green, passing into rich blue on the middle of the body; tuft on each side and vent white; under tail-coverts green, fringed with white; bill black; feet blackish brown: whole length 5·2 inches, wing 2·3, tail 1·7."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Hylocharis' is divided at a line end (Hylo-charis). The print sets the long dash close up (Ceiba-tree—a species); the words have a space on each side of it. Taken as width of spaces, not counted.",
+   "words": "It is occasionally seen in the riverain wood, and like the other two (Hylocharis sapphirina and Chlorostilbon splendidus) may generally be found hovering over the flowers of the Ceiba-tree — a species of Erythrina."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Further to the north this species would seem to be more abundant."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Hab. S. Brazil, Paraguay, and Argentina."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Of the three Humming-birds which visit the vicinity of Buenos Ayres in the summer months, Mr. Durnford tells us this is the rarest."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 5·2, as in the words.",
+   "words": "whole length 5·2 inches"
+  }
+ }
+}

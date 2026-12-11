@@ -1,0 +1,839 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Branta bernicla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small goose. Its three subspecies all nest on the tundra of the high Arctic and winter on sea coasts of the temperate zone.",
+   "key_sha256": "78d727ab1c3324927fe3b5b1f6e7284006fb69bea02a5a388c9072e57d4e5589",
+   "note": "Matches \"a small goose\" and \"three subspecies, all […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 55–66 cm",
+   "key_sha256": "cd18260b460ba630ce15b89843d55be2eabe998ef4df50874c8facf89e5bb46a",
+   "note": "\"It measures 55 […]\": the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 106–121 cm",
+   "key_sha256": "6b17438582be53099d3d4e6cba28dd319f3090913ced52e737e2347abb33bc49",
+   "note": "\"106–121 cm […]\": this is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "north1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says its breeding-home lies in countries so distant that, with few exceptions, the hardiest sailors had failed to reach it.",
+   "key_sha256": "7f3dd7d02510c6f77201307d742258bfce4328bb7a7e1422b3f4c0a74125e5b0",
+   "note": "Gould 1873: \"in countries so distant that, with few exceptions, the hardiest of our mariners ... have failed to reach its breeding-home\". Leaving out the egg-collectors is an omission only, and the book and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 0.88–2.2 kg",
+   "key_sha256": "37d30e90d1546be23ff21e93f7e8cf1a5465cc9094be705886f74d7fda463723",
+   "note": "\"weighs 0.88–2.2 kg\": the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "wt-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives the average weight of two birds as “three pounds and a quarter”.",
+   "key_sha256": "fdce3d9e66cd456e65af15235a806c5c7e2cb8e7285c015c4271f9f050974e0f",
+   "note": "Gould 1873: \"The average weight of the two birds was three pounds and a quarter.\"",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is short and stubby. Its black tail is the shortest any goose has, and under the tail it is pure white.",
+   "key_sha256": "31e2e8f7e32ad93db2dd6df693d0f10e77833619521f68ae0a891a94b19c59a9",
+   "note": "\"short, stubby bill\"; \"The under-tail […]).\"",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both neck and head are black. On each side of the neck sits a small patch of white.",
+   "key_sha256": "cfbc5ef75f025514747122d6cf958ed04c156ab2960972658e9c8ee962c88aa2",
+   "note": "\"The head and […].\"",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it was once strictly a bird of the coast, and seldom left the tidal estuaries.",
+   "key_sha256": "eeb693e1134d8e5c36cf2f422883694ff24cb4711f55b70115fbd9d4c8ee0610",
+   "note": "\"was once a […]\": the line keeps the hedge as \"seldom\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent decades it has begun to feed on farmland a short way inland, on winter-sown cereals and on grass.",
+   "key_sha256": "99f5397eed723d903ca1023ede2b477e80468e8514a35c9bd8b552ded030feac",
+   "note": "\"In recent decades […].\" Dropping \"extensively\" is an omission, not a hedge lost.",
+   "rests_on": [
+    "wp:Habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats almost nothing but plants.",
+   "key_sha256": "d2791a8ea10a25cc4d3c37522fe2b26a7d512f557e8d5275d2ff2ff7516bc7fb",
+   "note": "\"almost exclusively herbivorous\" is carried by \"almost nothing but plants\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the estuaries it favours above all sea lettuce (Ulva), a seaweed, and eelgrass (Zostera marina), among other water plants.",
+   "key_sha256": "62c2a6b2e90cf667725957368cede59b18c0fffb4e30690509220f940622de89",
+   "note": "\"tidal estuaries, where […]\" carries the line. The order is swapped and \"primarily\" becomes \"above all\", which adds nothing.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it feed, it would seem, on Zostera marina in Ireland and Scotland and on Ulva latissima on the coast of Northumberland.",
+   "key_sha256": "a2137eaf22e59ce24cc4146160ec52e398468767d161cc9f88d3456ec273334c",
+   "note": "The 1873 Gould book says \"It would seem\", \"on the coast of Northumberland it appears to feed on Ulva latissima, in Ireland and Scotland on Zostera marina\". The hedge and the places match.",
+   "rests_on": [
+    "food8"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 23–24 days",
+   "key_sha256": "4d1ae78d831308ef7a24ece72bfd902388768a0d3ba2f2a4294365c4ac436bb0",
+   "note": "\"Incubation takes 23 […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a bowl on the ground, lined with down and grass. It sits on a raised spot, close to water.",
+   "key_sha256": "3211d9c1529c084213345a95ad190320a041517f07a3b84482bdea608e1cd513",
+   "note": "\"nests on the […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Habitat/p1/s10"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale olive or creamy white. Within a day of hatching the young can feed, swim and walk.",
+   "key_sha256": "2d1f778107b8cb6d930049493372d0ce92d1d11649bebe70a893815db9709f01",
+   "note": "\"creamy white or […]\" and \"young hatch ready […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for life, yet in the egg-laying season many females also mate with other males.",
+   "key_sha256": "6ca7c234a633c8e7b7ee12c1d6f26be5ae2cad91b7070a453d719d0b4b9650a0",
+   "note": "\"pairs for life […]\" keeps \"many\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most geese, they travel to their winter quarters as families. There the adults defend feeding ground around their young.",
+   "key_sha256": "45d349508c9f6f90c3fd914389d171bede40283509eb48525c9913a619fea41b",
+   "note": "\"Like most geese […]\" and \"adults will defend […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of companies of forty, fifty or sixty, and of flights of hundreds or, “speaking within bounds”, of thousands.",
+   "key_sha256": "1cea7ff678e6b04c298d9619202ddcbdf1192c29e9a2e5af7201c7bbe5b3d18d",
+   "note": "The 1873 Gould book gives \"Companies of forty, fifty, or sixty individuals\" and \"flights of hundreds or, speaking within bounds, of thousands\"; the line quotes these correctly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Lives” at the Faroe Islands and in Iceland stands for the book’s “summer months”; in Iceland, it adds, the bird “seems to be rare”.",
+   "key_sha256": "0830dec3ee7378c07d7ad21d39925b33aac609a4d978d9fd8e08f0e7ac0c4e90",
+   "note": "The book says \"During the summer months, the Brent Goose is to be met with at the Faroe Islands, and in Iceland ... but seems to be rare\". The legend shows Lives: Faroe Islands, Iceland, so the line describes both correctly.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dark-bellied birds breed on Siberia’s Arctic coasts, in its centre and west, and winter on western Europe’s coasts, over half of them in southern England.",
+   "key_sha256": "ddd3064b5c4c8c6ee305c2871e3de23b3f103ac2390537083c8e06619b13145d",
+   "note": "Matches 'breeds on the […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main group of pale-bellied birds breeds in north-eastern Canada and winters on the United States’ Atlantic coast; two smaller groups winter in Denmark, Scotland, England and Ireland.",
+   "key_sha256": "6e648edc5bc6756730b6aa00225beea4ceffd13e9136a2fbb26c9a363909b118",
+   "note": "Matches 'main population breeding […].' The two smaller populations winter in 'Denmark, northeast […] 'Ireland, southwest England' (France is left out, which is allowed).",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black form breeds in eastern Siberia, Alaska and north-western Canada, and winters mostly on North America’s west coast; some in east Asia, chiefly Japan.",
+   "key_sha256": "e0955190faf1be8faea1c6e9edb4b2e1a71fd9f6b67886b81de36ef16b8e0295",
+   "note": "Matches 'breeds in northwestern […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its three forms number about 250,000 (dark-bellied), about 250,000 (pale-bellied) and about 125,000 birds (black).",
+   "key_sha256": "0198beb2607f90a2c509b72a6c2dc1965a0fbee44aef0de1218a982365285797",
+   "note": "The figures 'about 250,000', 'about 250,000' and 'about 125,000' stand under bernicla, hrota and nigricans, each with its hedge.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1931 a blight on eelgrass nearly wiped out the brant on North America’s east coast. The few survivors took sea lettuce into their diet, and brants have kept it since.",
+   "key_sha256": "54a58bb976fb64ca7ca4536fb518eb77beb36607cf171dab33c72fa3c823211f",
+   "note": "Matches 'On the east […]' and 'Brants have since […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s2",
+    "wp:Habitat/p1/s3",
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once took this goose and the barnacle goose for one species, and believed the bird and the barnacle to be one and the same creature.",
+   "key_sha256": "252ba36deec89517e02bc768cde53adef6db3ded508f15b773b8da410c492fc1",
+   "note": "Matches 'previously considered to […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1100s nobody knew that birds migrate, and nobody had seen these geese nest. The legend died out only as the 18th century ended.",
+   "key_sha256": "c6c58a7eed486a0b58838afdc99132dd492bb24c6a9d6d8ca8c13456829d538f",
+   "note": "Matches 'in the 1100 […]' and 'persisted until the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until fairly recently, Catholics of County Kerry, in Ireland, were allowed this goose on a Friday: it counted as fish.",
+   "key_sha256": "d308786cd26323a03c021ec6c8438a9b86b06aced67cda144d66d0185bcdcd1d",
+   "note": "Matches 'In County Kerry […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s6"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book’s writer was sent a pair from Ireland, tried the flesh, and found it “juicy and excellent”.",
+   "key_sha256": "a0a8d9e73e491961578517895c9d39162689cb4358a54a78fac323ad25cede9d",
+   "note": "The ground is Gould's 1873 book, whose author was sent 'a fine pair of these birds from Ireland' and found the flesh 'juicy and excellent'; the line names the right kind of source and year.",
+   "rests_on": [
+    "food21"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Branta, the name of its genus, is a Latin form of brandgás, Old Norse for “burnt (black) goose”.",
+   "key_sha256": "ad4aded724beac33d8a6014b6277af7eeb60ef7ec84a2f548764e95a4cc9d041",
+   "note": "Matches 'Branta is a […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its second name, bernicla, means barnacle in Medieval Latin.",
+   "key_sha256": "ec7f19c9d54972c7eeeb0e09da8830f76b7ebf795b3daaf33a635bbaae6977cd",
+   "note": "The grounds say \"The specific epithet […].\" The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account Bernicla brenta, “Brent Goose”. Brent goose is still one of its two English names.",
+   "key_sha256": "4cc72fe11d0d29030aceb0f5ed1137a33bcd59e83372c122464b004069fc9b8a",
+   "note": "Gould 1873 heads the account \"BERNICLA BRENTA. Brent Goose.\" The article opens \"The brant or […]\", which gives the two English names.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the eastern parts of America it is as numerous in winter as in our islands”, and the map does not draw it: a part of a continent (“the eastern parts”); the book’s words hold the name of no single land.",
+   "key_sha256": "7632c48b9474f4fed29f4eecc89322a8c16c8864765063e2a8f990dde44a2693",
+   "note": "The book says \"In the eastern parts of America\" and then \"that continent\". These words name part of a continent, not one land of the map.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has not yet been found on the Pacific side of that continent”, and the map does not draw it: the book says, on Dr. Baird’s word, that the bird had not yet been found there.",
+   "key_sha256": "19b3cfb4a80dde5ba1ffaa47f70f8e04bbebba55fe271caeb892e6101ef5161f",
+   "note": "The book says \"according to Dr. Baird, of Washington, has not yet been found on the Pacific side of that continent\". The note gives this faithfully.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it breeds in numbers on the coasts and islands of Hudson’s Bay and the Arctic Sea”, and the map does not draw it: a bay and a sea; no area of the map’s set has either name.",
+   "key_sha256": "7a96e946ecbed8c12c452848986792b516000a21c5a05a809e07a41612f57903",
+   "note": "The book names \"Hudson's Bay and the Arctic Sea\", a bay and a sea. The note rightly says the map has no area of either name.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it did not remain near Felix Harbour, Boothia, to breed”, and the map does not draw it: the book reports Captain Ross: the bird did not stay there to breed; and no area of the map’s set has that name.",
+   "key_sha256": "dd36e6edf94221f764b6ee1e995a4e80374096746e6a05a27df87b6280146aa9",
+   "note": "The book says \"Captain James C. Ross says that it did not remain near Felix Harbour, Boothia, to breed\". The note reports this correctly.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It was found breeding on Parry’s Islands”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "05acf972c1ca88a979c5901845763f7d9bcc385b0af7972d86062e8d99862bf4",
+   "note": "The book has \"It was found breeding on Parry's Islands\", and no area of the map's set has that name.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Mediterranean is the limit of its occurrence in a southern direction, since Loche states that it only occasionally appears in Algeria”, and the map does not draw it: a sea named as a limit, and a land where, on Loche’s word, the bird appears “only occasionally”.",
+   "key_sha256": "31ede56eef043ce596ef06101df3e38c3ee5227cdc375f9ae8b08de2ee43fa7c",
+   "note": "The book says \"it would seem that the Mediterranean is the limit... Loche states that it only occasionally appears in Algeria\". The note gives the limit and the hedge rightly.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1873 and, where marked “Wikipedia”, from the article. Where the article names a part, the land is filled whole: Russia in Asia for Siberia’s Arctic coasts, Canada for its north-east, the United States’ main part for its Atlantic coast. Nothing is filled for the book’s “eastern parts of America”, which name no single land, nor for America’s “Pacific side”, where it had the bird “not yet” found. Algeria is not filled: the book has the bird there “only occasionally”. Hudson Bay, the Arctic Sea, Boothia and the Parry Islands are not drawn: the map has no area of those names.",
+   "key_sha256": "50fc630c6d40220614a3338294ed370ce66b1459fdf610393245b90ad0077a73",
+   "note": "The map lists Russia (in Asia), Canada and United States (main part), resting on \"Arctic coasts of […]\", \"northeastern Canada\" and \"Atlantic coast of […].\". It leaves Algeria (\"only occasionally\"), the eastern parts of America and the Pacific side (\"not yet been found\") unfilled, and does not draw Hudson's Bay, the Arctic Sea, Boothia or Parry's Islands, all as the note says.",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "nest4",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p4/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s4",
+    "wp:Description/p4/s3",
+    "range1",
+    "range1",
+    "range3",
+    "range4",
+    "nest2",
+    "range5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “England, in Scotland, and in Ireland”. The legend’s word rests on: “during November and the three following months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ceca49f822129cf7794cff6025f37abe3c2e4b5d800452a22addebe03e868598",
+   "note": "The book names \"other parts of England\" as a place to see the bird \"during November and the three following months\", i.e. the winter months, which carries \"Winters\". The book means only parts of England (the Thames, Sussex, Suffolk, Norfolk); the rule allows the whole area to be filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “England, in Scotland, and in Ireland”. The legend’s word rests on: “during November and the three following months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a2e65a2ace71d3d69cc8d2d891e388fea0e2a65478067c2a23d4fc49fe0407d5",
+   "note": "The book says the bird is to be seen \"during November and the three following months\" in \"Scotland\". Those are winter months, so \"Winters\" holds; the book means only coastal parts, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “England, in Scotland, and in Ireland”. The legend’s word rests on: “during November and the three following months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b633078b796b4f6772aefcefa511f8fc8c3e7f6480c26e29bd6a6c75fc932ac8",
+   "note": "The book says the bird is found \"in Ireland\" from November through the next three months, so \"Winters\" holds. The country of Ireland lies within the island the book names, and meaning only a part of the area is allowed.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “England, in Scotland, and in Ireland”. The legend’s word rests on: “during November and the three following months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cf3d7b0ac3b23191b33818981ebc3931f33ef797d5b97da24331d8f68e6d662e",
+   "note": "The book's \"Ireland\" (1873) is the whole island; it does not name Northern Ireland or say the bird is found in that part. The item names no ruling that lets one book name fill two areas, so it is unclear the words carry this area.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “at the Faroe Islands, and in Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4b7d48c9e3f59a027872bf1e0103fd3a645c1ae4c93c34d5ee53b2d0e551edde",
+   "note": "\"During the summer months, the Brent Goose is to be met with at the Faroe Islands\" says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “at the Faroe Islands, and in Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b99e7c5045c9acf03e268ece0b3549f08faf74ec32f0ca03a25ee41805cbedf",
+   "note": "\"is to be met with ... in Iceland, where ... it arrives about the middle of April\" says it is found there. \"Seems to be rare ... only met with occasionally\" hedges how many there are, but does not call it a straggler.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Svalbard” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “numerous all round Spitsbergen”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d36bc66b96988057dd59c717859dfcfb7cc05b3b985dc0e5dbd272bf64cea7a8",
+   "note": "\"numerous all round Spitsbergen\": Spitsbergen is the main island and an older name for Svalbard, and \"numerous\" says the bird is found there. Meaning only a part of the area is allowed under the rule.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Siberia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "956ffc5d1b365e52f0af728c21165ce83ac5248e294f1828b467f0a7864e3ed3",
+   "note": "\"it breeds on […]\": Siberia is a part of Russia in Asia, and the part clause fills it.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "288f2b10bb95caa34ae745787ed96e2a021fc4cd55def9429ca445c302f923ac",
+   "note": "\"the main population […]\" names a part of Canada as a breeding place, so the part clause fills Canada under \"Breeds\".",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "600f377fd12ee6acbcc31393f27c1020a267a73c6286808ec8422e740db0417e",
+   "note": "\"breeds in northwestern […]\" names Alaska as a breeding place, with no hedge on it.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “U.S.”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e1b5cf994ccb1d85161e5a6420f6ba59beff77e6df87c8e24079f2655f37532a",
+   "note": "\"wintering along the […]\" names a part of the main United States as a wintering place, so the part clause fills it.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “Denmark”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d887efecda3ca56b2f48bfc9e8dba9ff2285b5f0fca5b8a860bf7e9285ad1e0e",
+   "note": "The sentence says one population is 'wintering in Denmark […]'. It is a named population of the species, not a stray bird, and there is no hedge on Denmark.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Winters”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "771473ad922f3e02f34a26c87ed2b31d102a0ce941a370589eaed0a648ae586d",
+   "note": "The sentence says the population 'winters … also some in […]'. That states the bird winters in Japan. 'Some' gives the share of birds and does not make Japan doubtful; 'mainly Japan' marks it as the chief wintering land in east Asia.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "661694b57c7dc42264bb45311ed05f10b8c1b241380e06b67b15637e387781f6",
+   "note": "The sentence states only 'Least Concern' by the IUCN. It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small goose from the high Arctic",
+   "key_sha256": "2069aa4f0319cff588d9c868c347d5fecfe691734ccdd53cf19d38f4c844cdff",
+   "note": "The grounds say it 'is a small goose' and that all subspecies 'breed on the […]'. 'From the high Arctic' fairly names where it nests. The 1873 book only adds that its breeding-home is distant.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "72b063d03f694fec5375e406427fd7574eddc144210a38223fc1c3585f35ef4e",
+   "note": "Under this title stand the weight, the bill, the tail and the head and neck plumage. These are size and look, as the title says.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0c96c42b70aeeb9a25f253a4ad72643eee9d4b7431a062997fe962c6544f4dbb",
+   "note": "The grounds say 'A clutch consists […] … eggs', and the label names that figure exactly.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "“Lives” at the Faroe Islands and in Iceland stands for the book’s “summer months”; in Iceland, it adds, the bird “seems to be rare”.",
+   "key_sha256": "33d8777afc3d15dea92c653032e3e0f0d9ba1976ab0cd794e50c909d96f32219",
+   "note": "The book says \"During the summer months, the Brent Goose is to be met with at the Faroe Islands, and in Iceland, where ... [it] seems to be rare\". The line quotes both phrases correctly and ties them to the right places.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Branta bernicla",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1873 and, where marked “Wikipedia”, from the article. Where the article names a part, the land is filled whole: Russia in Asia for Siberia’s Arctic coasts, Canada for its north-east, the United States’ main part for its Atlantic coast. Nothing is filled for the book’s “eastern parts of America”, which name no single land, nor for America’s “Pacific side”, where it had the bird “not yet” found. Algeria is not filled: the book has the bird there “only occasionally”. Northern Ireland is not filled: the book names “Ireland” alone. Hudson Bay, the Arctic Sea, Boothia and the Parry Islands are not drawn: no area has those names.",
+   "key_sha256": "348b96a2894d3822464397e5bd2190c04a1bc4399ad8cc2f2cb364549ba3eadd",
+   "note": "Each claim matches its grounds: \"Arctic coasts of […]\", \"northeastern Canada\", \"Atlantic coast of […].\", the book's \"eastern parts of America\" and \"not yet been found on the Pacific side\", \"only occasionally appears in Algeria\", and \"in Ireland\" as the book's only Irish name. Leaving Northern Ireland unfilled is the page's choice; the note only says, rightly, that the book names \"Ireland\" alone.",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "nest4",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p4/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s4",
+    "wp:Description/p4/s3",
+    "range1",
+    "range1",
+    "range3",
+    "range4",
+    "nest2",
+    "range5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ]
+  }
+ ]
+}

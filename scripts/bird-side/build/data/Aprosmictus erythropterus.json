@@ -1,0 +1,678 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aprosmictus erythropterus",
+ "common": "Red-Winged Parrot",
+ "card": {
+  "id": 333,
+  "common": "Red-Winged Parrot",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": 49,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The male of this species has a blue back that he reveals in his mating display.",
+  "power": "Give 1 [nectar] from your supply to another player. If you do, lay 2 [egg] on this bird or gain 2 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     0
+    ],
+    [
+     81,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "APROSMICTUS ERYTHROPTERUS. Red-winged Lory.",
+     "text": "APROSMICTUS ERYTHROPTERUS. Red-winged Lory.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Red-winged Lory”, Aprosmictus erythropterus: the card’s bird, the Red-winged Parrot, under the scientific name it has today",
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     9
+    ],
+    [
+     81,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "Tuts beautiful Lory is very widely distributed over the greater portion of the continent of Australia, and its range also extends to New Guinea and Timor; I must not, however, fail to remark, that specimens from the latter countries, as well as those from Port Essington, are smaller in all their admeasurements than those from the southern and eastern portions of Australia; no difference whatever exists in the markings or colouring of the individuals from all these various localities, [ am therefore induced to consider them as so many races of the same bird, rather than as distinct species.",
+     "text": "This beautiful Lory is very widely distributed over the greater portion of the continent of Australia, and its range also extends to New Guinea and Timor; I must not, however, fail to remark, that specimens from the latter countries, as well as those from Port Essington, are smaller in all their admeasurements than those from the southern and eastern portions of Australia; no difference whatever exists in the markings or colouring of the individuals from all these various localities, I am therefore induced to consider them as so many races of the same bird, rather than as distinct species.",
+     "differences": [
+      {
+       "text_layer": "Tuts beautiful",
+       "scan": "This beautiful"
+      },
+      {
+       "text_layer": "[ am therefore",
+       "scan": "I am therefore"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     18
+    ],
+    [
+     81,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "The extensive belts of Acacia pendula which stretch over and diversify the arid plains of the great Australian basin, are tenanted with thousands of this bird, besides numerous other species, roaming about either in small companies of six or eight, or in flocks of a much greater number.",
+     "text": "The extensive belts of Acacia pendula which stretch over and diversify the arid plains of the great Australian basin, are tenanted with thousands of this bird, besides numerous other species, roaming about either in small companies of six or eight, or in flocks of a much greater number.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     21
+    ],
+    [
+     81,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "It is beyond the power of my pen to describe or give a just idea of the extreme beauty of the appearance of the Red-winged Lory when seen among the silvery branches of the Acacia, particularly when the flocks comprise a large number of adult males, the gorgeous scarlet of whose shoulders offers so striking a contrast to the surrounding objects.",
+     "text": "It is beyond the power of my pen to describe or give a just idea of the extreme beauty of the appearance of the Red-winged Lory when seen among the silvery branches of the Acacia, particularly when the flocks comprise a large number of adult males, the gorgeous scarlet of whose shoulders offers so striking a contrast to the surrounding objects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     24
+    ],
+    [
+     81,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "It is rather thinly dispersed among the trees skirting the rivers which intersect the Liverpool Plains, but from thence towards the interior it increases in number, and probably extends over the whole of the interior, for it is as abundant at Port Essington on the north coast as it is on the southern: I have also received it from South Australia and the north-west coast, but not as yet from Swan River.",
+     "text": "It is rather thinly dispersed among the trees skirting the rivers which intersect the Liverpool Plains, but from thence towards the interior it increases in number, and probably extends over the whole of the interior, for it is as abundant at Port Essington on the north coast as it is on the southern: I have also received it from South Australia and the north-west coast, but not as yet from Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     28
+    ],
+    [
+     81,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "In its actions and disposition it has much of the character of the King Lory, being morose and indocile: as it is naturally shy and wary, it is much more difficult of approach than the generality of the Parrots; and although the contrary is sometimes the case, it seldom becomes tame or familiar in captivity.",
+     "text": "In its actions and disposition it has much of the character of the King Lory, being morose and indocile: as it is naturally shy and wary, it is much more difficult of approach than the generality of the Parrots; and although the contrary is sometimes the case, it seldom becomes tame or familiar in captivity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     32
+    ],
+    [
+     81,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "Its powers of flight are fully adequate and in every way adapted to the extensive plains it is destined to inhabit, enabling it readily to pass, frequently at a great height in the air, from one part of the plain to another.",
+     "text": "Its powers of flight are fully adequate and in every way adapted to the extensive plains it is destined to inhabit, enabling it readily to pass, frequently at a great height in the air, from one part of the plain to another.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     34
+    ],
+    [
+     81,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "Its flight is, however, performed with a motion of the wings totally different from that of any other member of the great family of Psittactde I have seen, and has frequently reminded me of the heavy flapping manner of the Pewit, except that the flapping motion was even slower and more laboured, like that of the Terns.",
+     "text": "Its flight is, however, performed with a motion of the wings totally different from that of any other member of the great family of Psittacidæ I have seen, and has frequently reminded me of the heavy flapping manner of the Pewit, except that the flapping motion was even slower and more laboured, like that of the Terns.",
+     "differences": [
+      {
+       "text_layer": "Psittactde",
+       "scan": "Psittacidæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     37
+    ],
+    [
+     81,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "It has a loud screeching piercing cry, which it frequently utters during flight.",
+     "text": "It has a loud screeching piercing cry, which it frequently utters during flight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     38
+    ],
+    [
+     81,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "Its food consists of berries, the fruits of a species of Loranthus, and the pollen of flowers, to which is added a species of scaly bug-like insect, which infests the branches of its favourite trees; in all probability small caterpillars also form a part, as I have found them in the crops of several of the Platycerci.",
+     "text": "Its food consists of berries, the fruits of a species of Loranthus, and the pollen of flowers, to which is added a species of scaly bug-like insect, which infests the branches of its favourite trees; in all probability small caterpillars also form a part, as I have found them in the crops of several of the Platycerci.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     41
+    ],
+    [
+     81,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "It breeds in the holes of the large Eucalypti growing on the banks of rivers; the eggs, which are white, being four or five in number, about an inch and an eighth long by seven-eighths broad.",
+     "text": "It breeds in the holes of the large Eucalypti growing on the banks of rivers; the eggs, which are white, being four or five in number, about an inch and an eighth long by seven-eighths broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     46
+    ],
+    [
+     81,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "The male has the head and back of the neck verditer green; throat, all the under surface, edge of the shoulder and upper tail-coverts bright yellowish green; back black; rump lazuline blue; wing-coverts deep rich crimson-red; scapularies dark green, tipped with black; primaries black at the base, with the external webs and the apical portion of the inner webs deep green; secondaries black, edged with deep green, and one or two with a tinge of red at the tip; tail green above, passing into yellow at the tip, the extreme end fringed with pink; under surface of the tail black, tipped with yellow and pink as above; irides reddish orange in some, scarlet in others; bill rich orange-scarlet; feet olive-brown.",
+     "text": "The male has the head and back of the neck verditer green; throat, all the under surface, edge of the shoulder and upper tail-coverts bright yellowish green; back black; rump lazuline blue; wing-coverts deep rich crimson-red; scapularies dark green, tipped with black; primaries black at the base, with the external webs and the apical portion of the inner webs deep green; secondaries black, edged with deep green, and one or two with a tinge of red at the tip; tail green above, passing into yellow at the tip, the extreme end fringed with pink; under surface of the tail black, tipped with yellow and pink as above; irides reddish orange in some, scarlet in others; bill rich orange-scarlet; feet olive-brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 81,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     81,
+     53
+    ],
+    [
+     81,
+     55
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "unnumbered page",
+     "text_layer": "The female has the head and upper surface dull green; under surface dull yellowish green; a few of the wing-coverts crimson-red, forming a stripe down the wing; rump pale verditer blue; tail-feathers more largely tipped with pink than in the male; irides olive-brown; bill light horn-colour.",
+     "text": "The female has the head and upper surface dull green; under surface dull yellowish green; a few of the wing-coverts crimson-red, forming a stripe down the wing; rump pale verditer blue; tail-feathers more largely tipped with pink than in the male; irides olive-brown; bill light horn-colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "habits1",
+     "habitat2",
+     "habits2",
+     "habitat3",
+     "habits3",
+     "voice1",
+     "food1",
+     "size1",
+     "size2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 81,
+   "parts": [
+    [
+     "Syst., vol. i.",
+     "et Gaim."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 81,
+   "parts": [
+    "Zool. de la Voy. autour du Monde, pl. 27.—Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 81,
+   "parts": [
+    "Zool., vol. vill. p. 467.: Crimson-winged Parrot, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 81,
+   "parts": [
+    "Syn., vol. 1. p. 299; and Supp. p. 60.—Ib."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 81,
+   "parts": [
+    "Trans., vol. xv. p. 284.—Less."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 81,
+   "parts": [
+    "Psitt. in Abhand., tom. i. pp. 492 and 536.—Steph."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 81,
+   "parts": [
+    [
+     "In Australia, the",
+     "to inhabit."
+    ]
+   ],
+   "why": "read on the picture and not kept: the print itself has a stray point between “being” and “beautifully” (“being .beautifully”), and no fix corrects the book"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "habits1",
+  "habitat2",
+  "habits2",
+  "habitat3",
+  "habits3",
+  "voice1",
+  "food1",
+  "size1",
+  "size2",
+  "size3"
+ ]
+}

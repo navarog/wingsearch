@@ -1,0 +1,858 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A white stripe runs down the middle of this hummingbird’s underside. Breeding males have it, and females have it too.",
+   "key_sha256": "6e1dcf767714341140ccafc23b2546e26b21969cb88c351ecd8911b9a0b9a492",
+   "note": "Breeding males' \"underparts are greenish […]\". Females' \"chest and belly […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Round the stripe, a breeding male is greenish-black below. A female’s chest and belly are greyish.",
+   "key_sha256": "90133d7967f98f252ca675031c4593cbf2c7f9dd62108c3fe3cceb0a2e36db7e",
+   "note": "Breeding males' \"underparts are greenish-black\". Females' \"chest and belly […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male’s throat patch, called a gorget, glitters violet, and its sides flare out.",
+   "key_sha256": "1c037b36c47c64bb975a2daba9b81ae04e32aa4124baf2369944792bb37c0d16",
+   "note": "\"Their gorget is […]\" follows the sentence on males in breeding plumage.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, a breeding male is bronzy green, with a shimmering green crown.",
+   "key_sha256": "77bda8bb6daebb1ad0dc1011e80339ef471a3dbcb1f3eb9fcc8b3963b9af66eb",
+   "note": "\"Males in breeding […]\"; \"shimmering\" is a plain word for iridescent.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is coloured like the male above. The feathers of her throat are blackish green, edged in white, and her flanks are greenish.",
+   "key_sha256": "113f230ad9e2ce8bf04c407a4472d905820b019dce0ace16971d49f743ef8342",
+   "note": "\"Females' upperparts are […]\"; \"the flanks are greenish\".",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11.2–12.4 cm",
+   "key_sha256": "79474f9d294ba52090f05e8fc2fa32ce0e44212cab67bf515991c1ef4ed4335a",
+   "note": "\"is 11.2 to […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 5–6.5 g",
+   "key_sha256": "e096561d7f2dca6928a3d5564dc8394065fbdd3c13185efa5ca79dba16a4ba48",
+   "note": "\"weighs 5 to […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both have a long black bill that curves down slightly.",
+   "key_sha256": "98b9255f440d4ef0e84e770f89ebd911b8e283db219cf6a8278017d6a57d4e11",
+   "note": "\"Both sexes have […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behind the eye runs a streak of white, and each wears what looks like a white moustache.",
+   "key_sha256": "d2471c924300fd11929d480983eb10741a4a3acd7110483d60ba39bd6c62f284",
+   "note": "\"Both sexes have ... a white streak […]\\\"\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is forked in both. A male’s fork is cut deeper than a female’s; a breeding male’s middle tail feathers are black, the others dark blue-green.",
+   "key_sha256": "ac571e655941f725140d6de9664eb1738efc82c6d7a8d7c516b99003df6eeccb",
+   "note": "\"Both have a […]\" stands in the run of sentences on males in breeding plumage.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s tail is green. Its outer feathers have white tips and, near the end, a band of steel blue.",
+   "key_sha256": "1de0f7e9fc306e8fec89442338b9946636032ccf14d920a13a25a06616909516",
+   "note": "The grounds say \"The tail is […].\" That sentence stands with \"Females' upperparts are […]\", so it reads as the female's description, though it does not name the female itself.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forest and in savannah.",
+   "key_sha256": "df57a7252f0e5ad0d347376c38c5e7f529dd144007035677e4a9f9b700a8467c",
+   "note": "The grounds say \"It inhabits forest […].\" Leaving out the elevation is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest ground it lives on: 800 m",
+   "key_sha256": "2ac81dd76732a2c263a84ec5e4fbf1cdbceda02f27d064062b5690d611b02c15",
+   "note": "The grounds say \"at elevations from […]\", so 800 m is the upper limit of where it lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks nectar, and takes it from many different kinds of flowering plants.",
+   "key_sha256": "a7607724a80d78ca739743437b7a80630024cb5e0cff2a21b76f3103b26d6d4a",
+   "note": "The grounds say \"feeds on nectar […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small insects are part of its food too. It catches them in flight.",
+   "key_sha256": "36ee0d5c4ba525bde40bc3f4337805fbc8d257394c8ac51ad592adccd0f11544",
+   "note": "The grounds say \"In addition to […]\". Hawking means catching them in flight.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it looks for food, it usually keeps 3 to 8 m above the ground.",
+   "key_sha256": "92d96f991ff633271092b2e14528f3789aacf083c563779666418f865f2b027a",
+   "note": "The grounds say \"It typically forages […] above the ground\", and the line keeps the hedge as \"usually\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "2e04b80da910df07e7698a716ca91ee835724cf8f708e32d91ac3c27b027e7bc",
+   "note": "The grounds say \"the clutch of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 14–16 days",
+   "key_sha256": "659b110c2a20b3ac9773cedfc7e77dde8db6cabb0da10a11a6b53e67effb6587",
+   "note": "The grounds say \"incubates the clutch ... for 14 to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 21–24 days",
+   "key_sha256": "58159998cca1510729a7ad53a63bceafee1477f9aefec54c2f85817145398506",
+   "note": "The grounds say \"fledging occurs 21 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds a little cup for a nest. The cup usually rests 6 to 8 m up from the ground, where a branch of a tree grows level.",
+   "key_sha256": "6cbde5e3671a293a9c47ed778c159f63bd3b4f99e6fef2f93695f970b580681d",
+   "note": "The grounds say \"a small cup […] above the ground\". The line keeps the hedge as \"usually\" and gives the horizontal branch as one that \"grows level\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some nests have been found higher up.",
+   "key_sha256": "03980492634c84f41d1253fbf9eb75ba4b9881f2caeda761b57d849e18f219a1",
+   "note": "The grounds say \"Some nests have […]\", against the usual 6 to 8 m; the line keeps \"some\" and says no more.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the female who sits on the eggs.",
+   "key_sha256": "6ef07ab5636d880ab64eb26b6496d51660cf3db3f7689e17cd6cc9d44c2e56ce",
+   "note": "The grounds say \"The female incubates […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it breeds between February and April. In November, too, it has been found sitting on eggs.",
+   "key_sha256": "ef862530385df9449023f89e061f586a989a4a1cf048c79174c509ee3649f8d1",
+   "note": "The grounds say \"usually February to […]\"; the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Patches of flowers are its territory, and it defends them.",
+   "key_sha256": "3b8099ed7e9a0373c74e61c670b152f165cf6c882ece9c8ce2a4f510f38d9645",
+   "note": "The grounds say \"It is territorial […]\". The line leaves out \"from others of […]\" but adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the most part it stays where it lives and does not migrate.",
+   "key_sha256": "690e43e3f7e099c469b18e0bb049e5bdfad5f25021d346ca46dc6475bda3de6e",
+   "note": "The grounds say \"essentially sedentary\"; the line's \"for the most part\" keeps that hedge.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then, though, it may wander higher up than usual.",
+   "key_sha256": "2480c64d98ed7dbe09718c94050be7f487ac3a02988fc159ac1f1fae40a811b5",
+   "note": "The grounds say \"may occasionally wander […]\"; the line keeps both \"may\" and \"now and then\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the sentence places the bird in the country’s east: from Pernambuco south as far as São Paulo state.",
+   "key_sha256": "a2a377a19e23cd5bfa46e8ac7d9f99623ab4ca7950afd9f9ab79feafdc0279b9",
+   "note": "The map fills Brazil whole under \"Lives\", and the sentence says \"eastern Brazil from […]\"; the note describes both rightly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives nowhere but Brazil.",
+   "key_sha256": "f30e70609d6e868fe8125f088dcaf7b3d39bad50bc9537c3361532612295999e",
+   "note": "The grounds say \"It is endemic […]\", which carries \"nowhere but Brazil\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the east of Brazil. The range runs from Pernambuco south as far as São Paulo state.",
+   "key_sha256": "c6ef61b9bb8f1f4b4d39320cc88344ede79ff8e0ddc9455e032b293920bee42e",
+   "note": "The grounds say \"found in eastern […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Argentina, too, a stray has been recorded: in the Iguazú National Park.",
+   "key_sha256": "c4af285e992cdf3a3d3a4b888c5247ae87c7624c10c0b93552f564c9b593bd79",
+   "note": "The grounds say \"recorded as a […]\"; \"a stray\" stands for \"a vagrant\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near Threatened was the IUCN’s first rating for this bird. Since 2004 its rating has been Least Concern.",
+   "key_sha256": "8349c58339d95d470d251b96ea7fa8cea84490302059e08aecb717a7c221b18d",
+   "note": "The grounds say \"originally assessed ... as Near Threatened […]\", which matches the line.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many of these birds there are, but their number is believed to be steady.",
+   "key_sha256": "badccbc053b4018f1b639d00c66d553341360a6d259265d296abe42d0e953e01",
+   "note": "The grounds say \"population size is […]\", and the line keeps the hedge \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is counted as common in some places.",
+   "key_sha256": "85e8443f978cb5d12967f3013c14f5fcaab00a5a1fd3000543cf63f9eb9b68f4",
+   "note": "\"considered to be […]\" is rendered plainly as \"counted as common in some places\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least one national park in Brazil is home to it.",
+   "key_sha256": "be25d6b4a77027ff0bd305cb2fae554ea28ee4905bc9e35df39a8181b4c19bca",
+   "note": "The grounds say it \"occurs in at […]\", and the line keeps \"at least one\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest, if not more, was found on a utility wire.",
+   "key_sha256": "87b62a0128681207b0b608dd4f930ce84401fd3d6344d516cbdc4840823b8dba",
+   "note": "The grounds say \"at least one […]\". \"One nest, if not more\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When breeding is over, a male’s violet throat turns greyish, spotted with black.",
+   "key_sha256": "d971b294851f5195161e6ad2605733b89caa6fd335276f0a075b879b0dfdf652",
+   "note": "The grounds give the male's gorget as \"glittering violet\" and say \"After breeding its […]\"; read in order, \"its\" refers to the male.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It guards its flower patches more against its own kind than against other hummingbirds.",
+   "key_sha256": "281dbb6f5b7c9f7f141a527608fb821d54ac5f5d9b380667c465357c9bfc6e4b",
+   "note": "The grounds say it \"defends flower patches […]\", which the line restates.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was once placed in a genus called Lepidolarynx. Since the middle of the 1900s its genus has been Heliomaster.",
+   "key_sha256": "b946b3133213e0affed230784b580eb23db40caefa867184d13e72fbff9ffdfb",
+   "note": "The grounds say \"At one time ... placed in genus […] ... Heliomaster\", which matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to a group of hummingbirds known as the “mountain gems”.",
+   "key_sha256": "aaeaa8a24b34f875d53e3a038f707d04b8dfecaca3d4164d46ae24ca749c3f7a",
+   "note": "The grounds say it is \"a species […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not split into subspecies.",
+   "key_sha256": "2ee62e519f638c20a9a85ae8036f3fb387a5778639d741f5ecc36fa4bccad675",
+   "note": "The grounds say \"It is monotypic\", which means it has no subspecies.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Stripe-breasted starthroat”, the revision of 15 November 2026: nothing in it gives one. Wikidata, item Q839013, as it stood on 8 September 2026: no wingspan.",
+   "key_sha256": "be73224cd725031dbf0913f816c95df57b688a08566802ad24e1fffde79f8848",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. The Wikidata statements read include no P2050."
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia, “Stripe-breasted starthroat”, the revision of 15 November 2026: no sentence names one. Wikidata, item Q839013, as it stood on 8 September 2026: nothing on threats.",
+   "key_sha256": "af25867425534e7aabd42db6e7b7b3a847f8f38d3343c7d18b4b62183d8136af",
+   "note": "The Status section gives Least Concern, a population believed stable and 'locally common'. No sentence, list or box row names any threat, and Wikidata has nothing on threats."
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s. It places the bird in the east of Brazil; the map fills the whole country. Pernambuco and São Paulo state, the two ends of the range in the second line below, are not marked on their own. Argentina, named in the third line for a stray, is not filled.",
+   "key_sha256": "d4380df6ee217faaafd2cbcbdf9662a49ba14bb77666857a03799a895e714179",
+   "note": "'found in eastern […]' and 'endemic to Brazil' carry Brazil filled whole. Argentina is named only for 'a vagrant in […]', matching the note's stray and its line order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fbec20798161d7da90a2bc4413406516d199aa9d2c8ca6714130691538fea5e6",
+   "note": "'is found in […]' names a part of Brazil as where the bird lives, and the lead's 'endemic to Brazil' agrees. The part filling the whole land is allowed by the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A white stripe and a violet throat",
+   "key_sha256": "b5b4ef6a0889714b18047401c936610c412c22164fa78d5b0f222e01ec9c80a8",
+   "note": "The white stripe is said of both sexes, but 'gorget is glittering violet' is said only of breeding males. Females have 'blackish green' throat feathers and males after breeding are 'grayish with black spots', so 'a violet throat' can be read as true of the bird generally, which the grounds do not carry.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a52a85092abf6c31df20f17e01a8b599ccfc57e06e0aa1c154da5de25a8738f3",
+   "note": "'is 11.2 to […]' is a length, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "43ba3d96a807e856b9b1d5f26bfd1c14d1179e25398d1def83fb05cd5d568599",
+   "note": "The part holds the length and weight ('11.2 to 12.4 cm ... long and weighs […]') and plumage, bill and tail descriptions; 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lowest is the level of the sea.",
+   "key_sha256": "e0120764654282d1eb5c3d4e06702d5a774bb1fcb8abc3c13846df46739bd88c",
+   "note": "'at elevations from […]' makes sea level the lowest elevation.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints 'nest: none', and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The white stripe",
+   "key_sha256": "4ee908316227745082e6ca97dbaf66df130edd9265a758b1c51fb58fd141af8a",
+   "note": "The grounds carry the stripe ('a white stripe […]' in both sexes), but the part also holds the gorget line ('glittering violet and […]'), which the title does not cover. No ground says the bird is known for the stripe.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8951097ed260d343116091fadbfa966a6fd5a011756634a73d8de9613f620f8c",
+   "note": "Under it stand the length and weight ('11.2 to 12.4 cm', '5 to 6.5 g') and plumage, bill and tail descriptions, all from the grounds. 'Size and look' claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Round the stripe, a breeding male is greenish-black below.",
+   "key_sha256": "0dc2402c7c0044a19bc380087bd2f02b53034adaaef553e70afe3c95327bb0f5",
+   "note": "The grounds say 'Their underparts are […]' of males in breeding plumage, which is what the line says.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Round a female’s stripe, her chest and belly are greyish.",
+   "key_sha256": "e6a7c6d33302d5398cf07371fe0a606dd5d281e102ddd57d54ffb6a24e13a4db",
+   "note": "The grounds say the female's 'chest and belly […]'; the line leaves out the greenish flanks, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Male and female both have a long black bill that curves down slightly. Behind the eye runs a streak of white, and each wears what looks like a white moustache.",
+   "key_sha256": "f59ce329fafc462bf9046feff0e2094188935321315715a473cd513b1b14feb7",
+   "note": "The grounds say 'Both sexes have […]\"'; the line restates this in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The tail is forked in both. A male’s fork is cut deeper than a female’s.",
+   "key_sha256": "3cdb2be86e5cedf724132caa98264b0fca276f141caf9ff9154bd6d96b656641",
+   "note": "The grounds say 'Both have a […]', which is the same as a deeper fork in the male.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Above, a breeding male is bronzy green, with a shimmering green crown. His middle tail feathers are black, the others dark blue-green.",
+   "key_sha256": "0e59c51bb8ee6641971c73995f0b816aa8943d226fb1f8f32f68352ede613196",
+   "note": "The grounds give 'bronzy green upperparts […]' and 'The central tail […]'. The tail sentence stands among the sentences about the breeding male, so 'his' is carried.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "A white stripe on its underside",
+   "key_sha256": "f9f865c84dc56713c48e1facb899f570d032f235d4ae7cbda9e5ed158f22029e",
+   "note": "Each line under the title rests on 'a white stripe […]' of the underparts, given for both the breeding male and the female, so the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Heliomaster squamosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7cada370f110af3f90247724c17bd83b174a76c8437e34829e2fe70fcb728bf8",
+   "note": "Under the title stand the length (11.2 to 12.4 cm), the weight (5 to 6.5 g) and the plumage descriptions, which are size and look; the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ]
+  }
+ ]
+}

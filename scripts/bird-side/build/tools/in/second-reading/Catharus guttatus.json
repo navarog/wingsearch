@@ -1,0 +1,66 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines: 'HERMIT THRUSH.' in capitals; 'Turdus solitarius,' in small capitals with a larger T, 'Wils.' in italics; 'PLATE CXLVI.—' in capitals, 'Male and Female.' in small capitals with larger M and F. A faint grey cross (+), lighter than the type and looking like a pencil mark, stands just before 'Turdus'; it is not in the words.",
+   "words": "HERMIT THRUSH. Turdus solitarius, Wils. PLATE CXLVI.—Male and Female."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This, kind reader, is another constant resident in the Southern States, more especially those of Mississippi and Louisiana, where it abounds during the winter months, and is found in considerable numbers during spring and summer."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "No comma after 'Indiana' in the print, as in the words.",
+   "words": "In the lower parts of Kentucky, Indiana and Tennessee, it is also observed during spring and summer; but it becomes scarcer as you advance towards the Middle Districts, where a few are occasionally seen about the low woodlands of the Atlantic shores."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Except during winter, this Thrush prefers the darkest, most swampy, and most secluded cane-brakes along the margins of the Mississippi, where it breeds and spends the summer, retiring to higher lands during the period when the alluvial grounds are covered with the water which, during freshets, generally inundates these low cane-brakes and swampy retreats."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "All the nests of the Hermit Thrush which I have found were in every instance placed lower on the branches of trees than those of the Wood Thrush, seldom above seven or eight feet from the ground, and sometimes so low that I could easily look into them."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'cane-' ends a line and 'brakes.' begins the next, so the hyphen cannot be told from a line-end division in this cut-out alone; the same word is printed 'cane-brakes' within a line in the cut-out habitat2-1.",
+   "words": "They were smaller, and had no mud or plaster of any kind, but were extremely compact, the outer parts being formed of coarse dry weeds, and here and there a withered leaf, the interior composed of a long delicate kind of grass, which is found growing along the edges of cane-brakes."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "This grass is arranged in a circular manner, to the whole extent of its length, and gives the inner part of the nest of this bird a remarkable appearance of neatness and finish. The female lays from four to six eggs, of a light blue colour, sprinkled with dark dots towards the large end."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The first set are laid early in April, the second about the middle of June; for, in Lower Louisiana, this species rears two broods in the year."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "In fact, its food is altogether composed of different fruits and berries, which are at all seasons abundant in our woods."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "It arrives in the States of New Jersey and New York between the end of April and the middle of May, generally in a desultory manner, and, throwing itself into the depths of the forests, there spends the summer months, frequenting the lowest and most shady thickets."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The print goes on ', extent of wings 10½; ...' after the last word given.",
+   "words": "Length 7 inches"
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'Red-breast' is in italics in the print (type style); 'hop-ping' is divided at a line end.",
+   "words": "This Thrush is most frequently seen on the ground, where it hops with the same movements employed by the well-known little Red-breast of Europe, in other words, before it hops its breast almost comes in contact with the ground, the tail is a little raised, the wings droop, and after hopping, it runs a few steps, erects its head, and looks around."
+  },
+  "looks1-1": {
+   "same": true,
+   "words": "The general colour of the upper parts is light yellowish-brown, changing on the rump and tail into dull yellowish-red."
+  },
+  "looks2-1": {
+   "same": true,
+   "words": "Under parts greyish-white, the neck and breast spotted with dark brown."
+  }
+ }
+}

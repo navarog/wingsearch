@@ -1,0 +1,69 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: number, name in bold capitals, '(Licht.).' with stop inside and outside the bracket, then the English name in capitals in brackets with the stop before the closing bracket.",
+   "words": "87. CHRYSOMITRIS ICTERICA (Licht.). (BLACK-HEADED SISKIN.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised decimal points in the print (5·0, 3·0, 1·8), as in the words. The print goes on with 'Female', outside the words given.",
+   "words": "Description.—Above light olive-green; lesser wing-coverts same as the back; wings black, a broad bright yellow band across the base of the feathers; rump yellow; upper tail-coverts olive-green; tail-feathers yellow at the base and black at the ends; head all round and throat velvety black; beneath and under wing-coverts bright yellow: total length 5·0 inches, wing 3·0, tail 1·8."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "A small speck stands after 'appears' at mid height; it is dirt, not a mark.",
+   "words": "In the Buenos-Ayrean district it probably has a partial migration, as small flocks are seen to arrive in spring; but further south, in Patagonia, it appears to be strictly resident."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In settled districts they are always more abundant than in the woods, and they have a special predilection for poplar groves, and always prefer a poplar to build in."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'Sonchus asper' in italics (type style). A small speck stands after 'alight' at mid height; it is dirt, not a mark.",
+   "words": "They go in small flocks, seldom more than about a dozen birds together, have a rapid, undulating flight, feed chiefly on the ground like most Finches, and also frequently alight in the seeding-time on plants like the lettuce and Sonchus asper (a common weed) and, clinging to the stem, dexterously pick off the seed, scattering the down about them in a little cloud."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'certainly' is divided at a line end (cer-tainly).",
+   "words": "Being much admired for their song, they are often kept in cages; and certainly, for cheerfulness and constancy in singing, they take the foremost place amongst the Finches; but there is little expression in the song, which is composed of a variety of short twittering notes, uttered with great rapidity, as the bird sits perched on a twig or undulates from tree to tree."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Usually the notes flow in a continuous stream, but occasionally the bird sings in a different manner, making a pause of two or three seconds of silence after every eight or ten short notes."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'sotto voce' in italics (type style).",
+   "words": "When the female is on the nest the male sometimes perches near her amongst the leaves and sings sotto voce, apparently for her pleasure only, the notes being so low that, at a distance of ten yards, they can scarcely be heard."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest is usually placed between the angle formed by a small branch and the bole of the tree, and is a deep, well-made structure composed of many materials, and lined with horsehair, down, or feathers."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The eggs are five, very small for the bird, pure white, and so frail that it is not easy to take them from the nest without breaking them."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "While engaged in building, the birds constantly utter a low, soft, trilling note; and when the nest is approached they break out into long, somewhat reedy notes, resembling those of the Canary, expressive of alarm or curiosity."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Hab.' before 'Brazil', outside the words given.",
+   "words": "Brazil and Argentina."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'extremely' is divided at a line end (ex-tremely). The cut-out ends with 'country', with no stop, as the words do.",
+   "words": "This beautiful little golden-plumaged Finch, the male distinguished from his consort by a brighter yellow colour and a black head, is extremely common throughout the entire length of the Argentine country"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "from Brazil to Patagonia."
+  }
+ }
+}

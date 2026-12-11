@@ -1,0 +1,640 @@
+{
+ "bird": "Rhodopis vesper",
+ "slug": "oasis-hummingbird",
+ "name": "Oasis Hummingbird",
+ "sources": {
+  "wikipedia": "Oasis_hummingbird",
+  "wikidata": "Q593018"
+ },
+ "why": [
+  "The article tells more of the male’s courtship display than of anything else, down to what high-speed video showed of it. So the lead is the display, with the one figure it has (how near he hovers); that figure stands again on a ruler beside the bird’s own length.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and clutch, and on the card. The map is filled for the one sentence that names Peru and Chile; the regions that other sentences name are no areas of the map’s set and stand in the lines under it. Food is short because the article gives it a single sentence."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dance in the air",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "To attract a mate, a male hovers before a female and swings up and down and from side to side, in the shape of a U.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How close to her he hovers",
+       "stat": {
+        "id": "hover",
+        "fig": "10–15",
+        "unit": "cm",
+        "as": "about 10 to 15 cm",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "All the while he sings and flares his bright gorget: a patch of shimmering colour that only males have.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "He also spreads his tail feathers and waves them from side to side.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In ordinary flight these birds beat their wings without a break, at a fairly even rate. But high-speed video of the display shows a trick: for a tiny part of a second the male stops flapping and tucks his wings in.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "He sinks a little before he flaps again, so he seems to bounce on the spot.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–13.5",
+        "unit": "cm",
+        "as": "11 to 13.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "4",
+        "unit": "g",
+        "as": "about 4 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "hover",
+        "label": "His distance from the female",
+        "other": true
+       }
+      ],
+      "note": "In his display the male hovers about as far from the female as the bird is long."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In male and female alike the bill is long and black and curves downward. Above, the birds are olive green, with a cinnamon rump.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Behind the eye a female has a little white dot, a male a longer white stripe.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The male’s gorget shimmers in colours that run from a rosy violet to purple, and it is turquoise at the back. His tail is deeply forked.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The female has no such bright patch. Her tail is shorter than his, with only a slight fork.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in dry scrubland and in the oases there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Riversides, farmland and gardens are home to it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The highest it goes",
+        "stat": {
+         "id": "alt-top",
+         "fig": "3,800",
+         "unit": "m",
+         "as": "3,800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Across most of Peru, mostly under",
+        "other": true,
+        "stat": {
+         "id": "alt-peru",
+         "fig": "2,600",
+         "unit": "m",
+         "as": "2,600 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "The lowest places it lives in are near sea level."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It searches for nectar at every height in the plants.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Small arthropods are part of its food as well.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "What exactly it eats is not known in detail.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days captive females sat on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "16",
+        "unit": "days",
+        "as": "about 16 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ],
+        "q": "about"
+       },
+       "whose": "The article adds: fledging came about 27 days after hatching."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup that hangs from a branch of a tree or a shrub.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In Chile, eggs have been found in nests only from September to December. Still, the bird possibly nests the whole year round.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Not much else is known about when it breeds.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male holds a territory of his own, at least against other oasis hummingbirds.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "What seems to be its song goes up in pitch and comes down afterwards.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "A rich note, a quick thin chatter, and a tuneful run of notes at changing speeds are among its calls.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "Not many recordings of its voice have been made.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move1",
+      "say": "No migration is known for this bird, nor any other long journey. Yet it has settled oases and valleys that lie apart from others, so it must at least make trips to explore.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "move1b",
+      "say": "With the seasons it might move up or down the slopes as well.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "CHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Chile"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru and Chile are each filled whole, for a sentence that gives the two lands by name and no part of them. Other sentences name parts for which the map has no area: Peru from the Department of Piura southward, and in Chile the Tarapacá Region and the stretch from the Atacama region to the Santiago Metropolitan one.",
+    "on": [
+     "wp:lead/p1/s3",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s that names Peru and Chile; each is filled whole. The lines below place the bird in parts only: on the coast and near it, in Peru from Piura southward, and in Chile they name nothing south of the Santiago Metropolitan region. The map has no area for these parts, so the rest of both lands is filled too.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found in two countries, Peru and Chile, in landscapes on the coast and near it.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One subspecies, koepckeae, is known only from one place in the Department of Piura, in north-western Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A second, vesper, starts just to the south of that place and reaches through Peru into the Tarapacá Region of Chile.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The third, atacamensis, lives in Chile further south, from the Atacama region to the Santiago Metropolitan one. The spread to the south of Atacama has come about since the 1960s.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large. How many birds there are is not known, but the number is believed to be steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People have lived in its range and habitat for thousands of years. So, for the near future at least, human activity seems to trouble it little.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The male can whistle with his tail. In a dive display he soars up and swoops down past the females, and his tail feathers make a sharp whistling sound.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The genus Rhodopis holds this one species and no other.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Among the hummingbirds it belongs to the group called the “bee hummingbirds”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its subspecies are three: atacamensis, koepckeae and vesper.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The first of these, atacamensis, was once treated as a species of its own. Since the middle of the twentieth century it has been counted as a subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The subspecies vesper is bigger than the other two, and its bill is stouter and longer. In everything else the three are alike.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A male is dull white below, his flanks washed with dull green; a female is pale grey to pale buff below, darker on the flanks.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9"
+   ],
+   "why": "plumage in detail; Size and look has its four tiles, and the marks that tell the sexes apart stand there"
+  },
+  {
+   "say": "The middle feathers of the male’s tail are greyish olive, the others purplish brown.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "a detail of colour; the fork of the tail is told, which a child sees first"
+  },
+  {
+   "say": "Above, a female’s tail is bronzy green or olive green; all but its middle pair of feathers end in a wide black bar and a white tip.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "a detail of colour; left out for length"
+  },
+  {
+   "say": "The feathers that cover the base of the tail above are cinnamon too.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the sentence’s word for those feathers is one a child does not know; the cinnamon rump is told"
+  },
+  {
+   "say": "A grown bird weighs about as little as 4 g.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "weighed as a fun fact: the weight stands as a figure under Size and look, and a fun fact is not said elsewhere on the page"
+  },
+  {
+   "say": "It has reached oases and valleys that lie apart from others.",
+   "on": [
+    "wp:Movement/p1/s1"
+   ],
+   "why": "weighed as a fun fact: it stands under Behaviour, with what the article concludes from it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Oasis hummingbird”, the revision of 10 June 2026: no sentence gives one. Wikidata, item Q593018, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The card is one of the game’s hummingbird cards: its data gives “none” for the nest and 0 for the wingspan, so the card prints no nest type. The article describes a hanging cup nest. The page shows the card’s “none” as the card’s, beside the article’s nest.",
+  "The clutch: the article says two eggs, and Wikidata’s “litter size” is 2, with a paper on clutch sizes as its reference. Both are shown; they agree.",
+  "The 16 days on the eggs were counted on captive females. The sentence gives the 27 days to fledging right after them and does not say outright that these were the same birds. In round 601 one second reader would not pass the 27 days without the captive setting, another would not pass “counted in captivity” for them. So the 27 days are no figure and no row of a ruler: they stand in a small line under the figure of the captive females, as what the article adds.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year.",
+  "The map rests on one sentence, the article’s third, which gives Chile and Peru as the lands of the bird. Peru (PER) and Chile (CHL) are filled whole, clause “named”, kind “lives”. Other sentences name parts: the Department of Piura, the Tarapacá Region, the Atacama and the Santiago Metropolitan regions. None is an area of the map’s set, so nothing smaller can be filled; the line under the map says which parts the lines name.",
+  "Chile is filled as the whole land (CHL), not as its main part (su-CHL): the guide takes the main part only where a source names a land’s far parts by themselves, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe. The whole land holds Easter Island and Isla Sala y Gomez, which no sentence names for the bird. Put to the builder as a decision.",
+  "Whose tail is deeply forked: the sentence on the forked tail names no sex. It stands between the sentences on the male and those on the female, and a later sentence makes the female’s tail the shorter of the two, forked only a little; the page tells the deep fork as the male’s.",
+  "Whose spread: the sentence on the growth of the range beyond Atacama since the 1960s begins with “Their” and does not say whether it means the southern subspecies or the species. The page names neither.",
+  "The “bee hummingbirds”: the opening sentence sets the words after a tribe and a subfamily and does not say which of the two they name. The page says only that the bird belongs to the group so called.",
+  "The gorget: the article says what colours it has and that females lack it, not where on the bird it sits. The page explains the word by those two things alone.",
+  "The song: the article itself hedges (“what appears to be”), and so does the line on the song. The article gives the song and the calls inside quotation marks, as the words of another work; the page words them anew and shows no written-out sound.",
+  "Food: the article has one sentence on it and says itself that the details are missing. The build holds no picture for nectar, the first food named; both foods are said in lines and the part has no pictures.",
+  "Whose displays: the sentences on the shuttle display and on the dive say “they”. The sentence before them is about males, and a later one says outright that the males perform the shuttle display; the lines that tell the displays as the male’s cite those sentences too."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

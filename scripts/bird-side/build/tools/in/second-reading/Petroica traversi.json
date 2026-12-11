@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines in capitals, each closed by a full stop; the second in round brackets with a hyphen in CHATHAM-ISLAND.",
+   "words": "MIRO TRAVERSI. (CHATHAM-ISLAND ROBIN.)"
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult male. The whole of the plumage black, the base of the feathers dark plumbeous; wing-feathers and their coverts tinged with brown, the former greyish on their inner surface; tail-feathers black, very slightly tinged with brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All decimal points stand raised in the print (3·4, 2·6, ·5, ·7, 1·1, ·8), as in the words.",
+   "words": "Total length 6 inches; wing, from flexure, 3·4; tail 2·6; bill, along the ridge ·5, along the edge of lower mandible ·7; tarsus 1·1; middle toe and claw 1; hind toe and claw ·8."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 6 inches"
+  },
+  "look2-1": {
+   "same": true,
+   "words": "Female. Slightly smaller than the male, and without the brown tinge on the wings and tail."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "First word printed with a large initial and small capitals (type style only).",
+   "words": "This species was discovered by Mr. Henry Travers during an exploratory visit to the Chatham Islands in 1871."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The print divides 'pro-' / 'posed' at a line end.",
+   "words": "In dedicating the species to the enterprising naturalist who had discovered it, I thus unavoidably anticipated Professor Hutton, who had proposed the same name for it, but did not publish his description till after mine had appeared."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'New-Zealand Robin' has the hyphen in the print, as in the words. The print goes on after 'Mangare' with a comma and more words, which are not part of the words given.",
+   "words": "This form appears to be the small degenerate representative of the New-Zealand Robin, which, strangely enough, does not occur in the Chatham Islands; but it is even more remarkable still that, so far as our information goes, the present bird is not found either on the main island or on its satellite, Pitt Island, being confined exclusively to Mangare"
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'New Zealand' is printed here without a hyphen, as in the words.",
+   "words": "The antipathy, mentioned by Mr. Travers, on the part of Anthornis melanocephala towards this species is quite unaccountable, because the ordinary habits of the two birds do not conflict in any way, whilst between Anthornis melanura and the Robin in New Zealand the most perfect amity exists."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "Possibly the pugnacious habit has been developed by the insular nature of its environment, and the more severe conditions of life in the struggle for existence."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'lat. 42° S.' with the degree sign, and 'South-east Island' with a hyphen and a small e, stand in the print as in the words.",
+   "words": "It may be here stated that the Chatham Islands, to which frequent reference will be made in the course of this work, are situated about 450 miles eastward of New Zealand, in lat. 42° S. The group consists of Wharekauri, about seventy miles in extent, shaped like an isosceles triangle, and presenting a low diversified surface of bush, lake, and open land, with much fertile soil; Pitt Island, about ten miles in circumference, separated from the main island by a deep channel, and now occupied by a sheep-farmer; Mangare, the home of Miro traversi, as mentioned above; South-east Island and other small rocky satellites, which are uninhabited."
+  }
+ }
+}

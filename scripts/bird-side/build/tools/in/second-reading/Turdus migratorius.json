@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with full stop. Second line in small capitals (capital T, the species word beginning with a small-capital m), comma, then 'Linn.' in italics. A handwritten pencil cross stands before the second line; it is not print.",
+   "words": "AMERICAN ROBIN OR MIGRATORY THRUSH. Turdus migratorius, Linn."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The first land-bird seen by me, when I stepped upon the rugged shores of Labrador, was the Robin, and its joyful notes were the first that saluted my ear."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'notwithstanding' (not-/withstanding) and 'however' (how-/ever) are divided at line ends. The last letter of 'times' in 'at all times of the year' is blotted but reads as s.",
+   "words": "This bird breeds from North Carolina, on the eastern side of the Alleghany Mountains, to the 56th degree of north latitude, and perhaps still farther. On the western side of those mountains, it is found tolerably abundant, from the lower parts of Kentucky to Canada, at all times of the year; and, notwithstanding the snow and occasional severe winters of Massachusetts and Maine, flocks remain in those States the whole season. Thousands, however, migrate into Louisiana, the Floridas, Georgia, and the Carolinas, where, in winter, one cannot walk in any direction without meeting several of them."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "During the winter they feed on the berries and fruits of our woods, fields, gardens, and even of the ornamental trees of our cities and villages."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "During summer and spring they devour snails and worms, and at Labrador I saw some feeding on small shells, which they probed or broke with ease."
+  },
+  "voice7-1": {
+   "same": true,
+   "words": "Whenever the sun shines warmly over the earth, the old males tune their pipe, and enliven the neighbourhood with their song."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'ofttimes' one word with double t, 'Every one' two words, in the print as in the words.",
+   "words": "His lays are modest, lively, and ofttimes of considerable power; and although his song cannot be compared with that of the Thrasher, its vivacity and simplicity never fail to fill the breast of the listener with pleasing sensations. Every one knows the Robin and his song. Excepting in the shooting season, he is cherished by old and young, and is protected by all with anxious care."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'forest-tree'; it is after the last word given.",
+   "words": "The nest of this bird is frequently placed on the horizontal branch of an apple-tree, sometimes in the same situation on a forest-tree"
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "'internally' is divided at the line end (inter-/nally).",
+   "words": "Wherever it may happen to be placed, the nest is large and well secured. It is composed of dry leaves, grass, and moss, which are connected internally with a thick layer of mud and roots, lined with pieces of straw and fine grass, and occasionally a few feathers. The eggs are from four to six, of a beautiful bluish-green, without spots. Two broods are usually raised in a season."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "During the pairing season, the male pays his addresses to the female of his choice frequently on the ground, and with a fervour evincing the strongest attachment. I have often seen him, at the earliest dawn of a May morning, strutting around her with all the pomposity of a pigeon."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The flight of the Robin is swift, at times greatly elevated and capable of being long sustained. During the periods of its migrations, which are irregular, depending upon the want of food or the severity of the weather, it moves in loose flocks over a space of several hundred miles at once, and at a considerable height."
+  },
+  "voice14-1": {
+   "same": true,
+   "words": "It will follow its owner, and come to his call, peck at his finger, or kiss his mouth, with seeming pleasure. It is a long-lived bird, and instances are reported of its having been kept for nearly twenty years."
+  },
+  "nest8-1": {
+   "same": true,
+   "note": "'river' after Columbia with a small r in the print as in the words.",
+   "words": "The extent of migration of this bird, and its breeding from the Texas to the 56th degree of north latitude, and from the Atlantic coast to the Columbia river, seem to me to afford a strong argument against the necessity of migration in birds."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "Not certain from the picture alone: 'wing-' ends a line and 'coverts' begins the next, so the print cannot show whether the hyphen of 'wing-coverts' in the words is the compound's own hyphen or only the line-end division; the print has 'tail-coverts' with a hyphen inside the line just after. All letters agree.",
+   "words": "Male with the bill yellow, the upper part and sides of the head black; upper parts dark grey, with an olivaceous tinge; quills blackish-brown, margined with light grey; tail brownish-black, the outer two feathers tipped with white; three white spots about the eye, throat white, densely streaked with black; lower part of fore neck, breast, sides, axillars, and lower wing-coverts reddish-orange; abdomen white; lower tail-coverts dusky, tipped with white. Female with the tints paler."
+  },
+  "size9-1": {
+   "same": true,
+   "note": "All figures, commas and full stops read clearly as 'Male, 10, 14. Female, 9, 13.' Not certain: between the comma after 9 and the figure 13 there is a faint thin short horizontal stroke at mid-height, much lighter than the printed ink; it looks like a blemish of the paper or scan and not a printed hyphen or dash, but I cannot rule a printed mark out from this picture.",
+   "words": "Male, 10, 14. Female, 9, 13."
+  }
+ }
+}

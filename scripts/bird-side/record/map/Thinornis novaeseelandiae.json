@@ -1,0 +1,44 @@
+{
+ "bird": "Thinornis novaeseelandiae",
+ "fills": [
+  {
+   "area": "su-NZS",
+   "kind": "lives",
+   "words": "In the South Island",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NZC",
+   "kind": "breeds",
+   "words": "the Chatham Islands, where it has been found breeding",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Queen Charlotte’s Sound",
+   "why": "a sound, which is a water and no land; no area of the map’s set has that name, and the South Island, where the book places it, is filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "the various inlets on the eastern and south-eastern coasts",
+   "why": "inlets of coasts that the book tells only by direction; they have no name of their own, and their island is filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "The mouth of the Piako river, in the Hauraki Gulf",
+   "why": "the mouth of a river in a gulf; no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the broad flats of Manukau harbour",
+   "why": "the flats of a harbour; no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "the sandspits off Tauranga",
+   "why": "sandspits off a place called Tauranga; no area of the map’s set has that name",
+   "fact": "nd5"
+  }
+ ]
+}

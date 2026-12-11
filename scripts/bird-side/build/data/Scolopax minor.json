@@ -1,0 +1,1198 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Scolopax minor",
+ "common": "American Woodcock",
+ "card": {
+  "id": 13,
+  "common": "American Woodcock",
+  "set": "core",
+  "points": 9.0,
+  "wingspan_cm": 46,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The woodcock's amazing mating display involves repeated dives from 90 meters.",
+  "power": null,
+  "color": null,
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-6",
+   "leaf": 29,
+   "page": "15",
+   "lines": [
+    [
+     29,
+     12
+    ],
+    [
+     29,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "15",
+     "text_layer": "THE AMERICAN WOODCOCK, OR BOGSUCKER. +MicrorpTERA AMERICANA, ud. PLATE CCCLII.—Matz, Femate, anp Youne.",
+     "text": "THE AMERICAN WOODCOCK, OR BOGSUCKER. Microptera americana, Aud. PLATE CCCLII.—Male, Female, and Young.",
+     "differences": [
+      {
+       "text_layer": "+MicrorpTERA AMERICANA, ud.",
+       "scan": "Microptera americana, Aud."
+      },
+      {
+       "text_layer": "Matz, Femate, anp Youne.",
+       "scan": "Male, Female, and Young."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The American Woodcock, or Bogsucker”, Microptera americana of Audubon: the card's bird under the name Audubon gave it",
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name and the words after the plate's number in capitals and small capitals; they are set here with small letters. The cross the text layer has before the scientific name is a thin pencil mark on this copy's page, not print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 30,
+   "page": "16",
+   "lines": [
+    [
+     30,
+     9
+    ],
+    [
+     30,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "16",
+     "text_layer": "The former is a much gentler bird than the latter, and although both see at night, the Woodcock is more nocturnal than the Snipe.",
+     "text": "The former is a much gentler bird than the latter, and although both see at night, the Woodcock is more nocturnal than the Snipe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n25/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n25/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 30,
+   "page": "16",
+   "lines": [
+    [
+     30,
+     21
+    ],
+    [
+     30,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "16",
+     "text_layer": "It is that the Woodcock, although a prober of the mire, frequently alights in the interior of extensive forests, where little moisture can be seen, for the purpose of turning up the dead leaves with its bill, in search of food beneath them, in the manner of the Passenger Pigeon, various Grakles, and other birds.",
+     "text": "It is that the Woodcock, although a prober of the mire, frequently alights in the interior of extensive forests, where little moisture can be seen, for the purpose of turning up the dead leaves with its bill, in search of food beneath them, in the manner of the Passenger Pigeon, various Grakles, and other birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n25/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n25/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 30,
+   "page": "16",
+   "lines": [
+    [
+     30,
+     28
+    ],
+    [
+     30,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "16",
+     "text_layer": "The American Woodcock, which in New Brunswick is named the Bogsucker, is found dispersed in abundance during winter over the southern parts of the Union, and now and then, in warm and sequestered places, even in the Middle Districts.",
+     "text": "The American Woodcock, which in New Brunswick is named the Bogsucker, is found dispersed in abundance during winter over the southern parts of the Union, and now and then, in warm and sequestered places, even in the Middle Districts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n25/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n25/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 32,
+   "page": "18",
+   "lines": [
+    [
+     32,
+     20
+    ],
+    [
+     32,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "18",
+     "text_layer": "The nest, which is formed of dried leaves and grass, without much apparent care, is usually placed in some secluded part of the woods, at the foot of some bush, or by the side of a fallen trunk.",
+     "text": "The nest, which is formed of dried leaves and grass, without much apparent care, is usually placed in some secluded part of the woods, at the foot of some bush, or by the side of a fallen trunk.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n27/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 32,
+   "page": "18",
+   "lines": [
+    [
+     32,
+     25
+    ],
+    [
+     32,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "18",
+     "text_layer": "The eggs, which are laid from February to the first of June, according to the latitude of the place selected, are usually four, although I have not very unfrequently found five ina nest.",
+     "text": "The eggs, which are laid from February to the first of June, according to the latitude of the place selected, are usually four, although I have not very unfrequently found five in a nest.",
+     "differences": [
+      {
+       "text_layer": "ina nest",
+       "scan": "in a nest"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n27/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 32,
+   "page": "18",
+   "lines": [
+    [
+     32,
+     27
+    ],
+    [
+     32,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 32,
+     "page": "18",
+     "text_layer": "They average one inch and five and a half eighths in length, by one inch and an eighth in breadth, are smooth, of a dull yellowish clay colour, varying in depth, and irregularly but pretty thickly marked with patches of dark brown, and others of a purple tint.",
+     "text": "They average one inch and five and a half eighths in length, by one inch and an eighth in breadth, are smooth, of a dull yellowish clay colour, varying in depth, and irregularly but pretty thickly marked with patches of dark brown, and others of a purple tint.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n27/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 34,
+   "page": "20",
+   "lines": [
+    [
+     34,
+     13
+    ],
+    [
+     34,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "20",
+     "text_layer": "Its flight is performed by constant rather rapid beats of the wings, and while migrating it passes along with great speed.",
+     "text": "Its flight is performed by constant rather rapid beats of the wings, and while migrating it passes along with great speed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n29/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 34,
+   "page": "20",
+   "lines": [
+    [
+     34,
+     27
+    ],
+    [
+     34,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "20",
+     "text_layer": "The food of the Woodcock consists principally of large earthworms, of which it swallows as many in the course of a night as would equal its own weight; but its power of digestion is as great as that of the Heron’s, and it is not very often that on opening one you find entire worms in its stomach.",
+     "text": "The food of the Woodcock consists principally of large earthworms, of which it swallows as many in the course of a night as would equal its own weight; but its power of digestion is as great as that of the Heron’s, and it is not very often that on opening one you find entire worms in its stomach.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n29/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 34,
+   "page": "20",
+   "lines": [
+    [
+     34,
+     31
+    ],
+    [
+     34,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "20",
+     "text_layer": "It obtains its food by perforating the damp earth or mire, and also by turning the dead leaves in the woods, and picking up the worms that lie beneath them.",
+     "text": "It obtains its food by perforating the damp earth or mire, and also by turning the dead leaves in the woods, and picking up the worms that lie beneath them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n29/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 35,
+   "page": "21",
+   "lines": [
+    [
+     35,
+     38
+    ],
+    [
+     35,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 35,
+     "page": "21",
+     "text_layer": "Extremely abundant in the Middle and Eastern Districts, as well as in the interior, where it breeds, as far as Nova Scotia.",
+     "text": "Extremely abundant in the Middle and Eastern Districts, as well as in the interior, where it breeds, as far as Nova Scotia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n30/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n30/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-6",
+   "leaf": 35,
+   "page": "21",
+   "lines": [
+    [
+     35,
+     40
+    ],
+    [
+     35,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 35,
+     "page": "21",
+     "text_layer": "Equally abundant in winter in the Southern States, though many migrate southward.",
+     "text": "Equally abundant in winter in the Southern States, though many migrate southward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr06audu/page/n30/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr06audu/page/n30/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat3",
+     "food1",
+     "name1",
+     "nest8",
+     "nest9",
+     "size3",
+     "habits3",
+     "food4",
+     "food5",
+     "range3",
+     "range4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 29,
+   "parts": [
+    [
+     "There is a kind",
+     "savage grasp."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 29,
+   "parts": [
+    [
+     "Regardless of her",
+     "her brood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 29,
+   "parts": [
+    [
+     "On an occasion",
+     "lay herself"
+    ],
+    {
+     "leaf": 30,
+     "p": [
+      "down on the middle",
+      "barbarous sport."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 30,
+   "parts": [
+    [
+     "The mother might",
+     "her behalf."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 30,
+   "parts": [
+    [
+     "The American Woodcock,",
+     "in form."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 30,
+   "parts": [
+    [
+     "The latter often,",
+     "short distance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 30,
+   "parts": [
+    [
+     "When rambling unconcernedly,",
+     "under night."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 30,
+   "parts": [
+    [
+     "The largeness of",
+     "acute observer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 30,
+   "parts": [
+    [
+     "Indeed, although the",
+     "the woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 30,
+   "parts": [
+    [
+     "Its stay in any",
+     "the weather."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 30,
+   "parts": [
+    [
+     "The limits of",
+     "yet unascertained."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 30,
+   "parts": [
+    [
+     "From the beginning",
+     "I am per-"
+    ],
+    {
+     "leaf": 31,
+     "p": "suaded, are much greater than is usually supposed.",
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 31,
+   "parts": [
+    [
+     "As it feeds by",
+     "or profit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 31,
+   "parts": [
+    [
+     "It is, however,",
+     "its season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 31,
+   "parts": [
+    [
+     "You may at times",
+     "of guns."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 31,
+   "parts": [
+    [
+     "At the time when",
+     "the other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 31,
+   "parts": [
+    [
+     "This is particularly",
+     "swiftest birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 31,
+   "parts": [
+    [
+     "See them flying",
+     "the woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 31,
+   "parts": [
+    [
+     "While travelling with",
+     "the woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 31,
+   "parts": [
+    [
+     "This species finds",
+     "South Carolina."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 31,
+   "parts": [
+    [
+     "I have never",
+     "breeds abundantly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 31,
+   "parts": [
+    [
+     "In the Middle",
+     "month earlier."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 31,
+   "parts": [
+    [
+     "At this season,",
+     "Vox, Vi; 3"
+    ],
+    {
+     "leaf": 32,
+     "p": [
+      "ferent from the",
+      "a fortnight."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 32,
+   "parts": [
+    [
+     "While on the",
+     "toward him."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 32,
+   "parts": [
+    [
+     "On observing the",
+     "your ear."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 32,
+   "parts": [
+    [
+     "This over, the",
+     "repeats it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 32,
+   "parts": [
+    [
+     "I feel pretty",
+     "a female."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 32,
+   "parts": [
+    [
+     "In one instance,",
+     "several inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 33,
+   "parts": [
+    [
+     "At this age they",
+     "his appearance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 33,
+   "parts": [
+    [
+     "The nose of the",
+     "your shot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat13",
+   "leaf": 33,
+   "parts": [
+    [
+     "Thousands of persons",
+     "Woodcock shooting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat14",
+   "leaf": 33,
+   "parts": [
+    [
+     "You well know",
+     "dog at all."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 33,
+   "parts": [
+    [
+     "Well, you have",
+     "will not."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat15",
+   "leaf": 33,
+   "parts": [
+    [
+     "Should he, however,",
+     "the marsh."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat16",
+   "leaf": 33,
+   "parts": [
+    [
+     "Aye, you have",
+     "of shooting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat17",
+   "leaf": 33,
+   "parts": [
+    [
+     "But when once",
+     "and fire"
+    ],
+    {
+     "leaf": 34,
+     "p": [
+      "again from morning",
+      "Woodcock season."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat18",
+   "leaf": 34,
+   "parts": [
+    [
+     "Now and then,",
+     "upon it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 34,
+   "parts": [
+    [
+     "In such cases",
+     "upon them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat19",
+   "leaf": 34,
+   "parts": [
+    [
+     "When in clear",
+     "from you."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 34,
+   "parts": [
+    [
+     "I am inclined",
+     "little Partridge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 34,
+   "parts": [
+    [
+     "It is less addicted",
+     "brackish places."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat20",
+   "leaf": 34,
+   "parts": [
+    [
+     "Rivulets that run",
+     "of temperature."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 34,
+   "parts": [
+    [
+     "In eaptivity, Woodcocks",
+     "in water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 34,
+   "parts": [
+    [
+     "On watching several",
+     "one end,"
+    ],
+    {
+     "leaf": 35,
+     "p": [
+      "~~ and suck it",
+      "and Godwits."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat21",
+   "leaf": 35,
+   "parts": [
+    [
+     "The quickness of",
+     "opposite corner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat22",
+   "leaf": 35,
+   "parts": [
+    [
+     "At other times,",
+     "its mouth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 35,
+   "parts": [
+    [
+     "How comfortable it",
+     "your palate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat23",
+   "leaf": 35,
+   "parts": [
+    [
+     "When you have",
+     "reader!—But alas!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat24",
+   "leaf": 35,
+   "parts": [
+    [
+     "No, reader, I",
+     "to come."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 36,
+   "parts": [
+    [
+     "Feet rather short;",
+     "side behind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 36,
+   "parts": [
+    "Feet flesh-coloured; claws brownish-black."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 37,
+   "parts": [
+    [
+     "Length to end",
+     "its claw 4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 37,
+   "parts": [
+    "tail 11 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 37,
+   "parts": [
+    [
+     "Length to end of tail 1144,",
+     "its claw 4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat3",
+  "food1",
+  "name1",
+  "nest8",
+  "nest9",
+  "size3",
+  "habits3",
+  "food4",
+  "food5",
+  "range3",
+  "range4"
+ ]
+}

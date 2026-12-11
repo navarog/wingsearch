@@ -1,0 +1,51 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The mark after KENNICOTTI is small and a little worn, sitting low on the line; it looks like a full stop but its shape cannot be told for certain from a comma. The apostrophe in KENNICOTT'S is a printed (curly) apostrophe.",
+   "words": "SCOPS KENNICOTTI. KENNICOTT’S SCREECH-OWL."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is printed THIS, a capital T followed by small capitals; taken as type style.",
+   "words": "This new form of Screech-Owl was obtained in Sitka by the naturalists attached to the expedition engaged in stretching the lines which are to place in telegraphic communication the two great continents of America and Asia; and is a most interesting addition to our Avi-fauna."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Nothing is known regarding this bird, the single specimen sent to us being the only evidence we have of its existence, and I cannot even state if it is rare in the locality where it is found."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Not counted, but named: the words have a space between the opening quotation mark and 'In'; in the print the mark stands close against 'In' with no space I can see. Worn places: the full stop after 'Yukon' is very faint (a wide gap follows and 'Ornithology' begins with a capital); the marks after 'ornithologists' and after 'loss' are blotted and look like commas, but cannot be read for certain.",
+   "words": "“ In bestowing on this Owl the name which I trust it is ever destined to bear, I simply express the desire which I am sure is felt by all ornithologists, to render honor to him, who, combining the intrepidity of the explorer with the enthusiasm of the naturalist, twice penetrated the forbidding cheerless districts of the far north, in order to extend the knowledge of his favorite science; and who perished in his early manhood, in the full tide of his usefulness, on the banks of the Yukon. Ornithology has met no greater loss, in these later days, than in the death of Robert Kennicott.”"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Tarsi reddish-brown, feet yellowish-white."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "KENNICOTT'S is printed in small capitals after a capital K; taken as type style. The point after 'ears' at the end is smeared and looks like a full stop.",
+   "words": "Kennicott’s Owl is intermediate in size with the Scops Asio and Otus Wilsonianus, but is very different from both of these; one of its most distinctive characters being a concealed tuft of white feathers just above the ears."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "The specimen whose portrait is here presented, is unique, and forms one of the attractions of the Chicago Academy of Natural Sciences, and was kindly loaned to me, for the purpose of being introduced into this work, by the officers of that institution."
+  },
+  "look3-1": {
+   "same": true,
+   "note": "'brownish-' stands at a line end and 'black' begins the next line, so the print cannot show whether the hyphen belongs to the word; other compounds in the same text (reddish-brown, blackish-brown) are printed with a hyphen.",
+   "words": "The specimen may be described as follows: Head and upper parts light-rufous brown, each feather having a central streak of brownish-black, and also barred with the same color."
+  },
+  "look4-1": {
+   "same": true,
+   "note": "The point after 'webs' at the end is smeared sideways and looks like a full stop.",
+   "words": "Ear-tufts light buff, with a central streak of black, and barred with the same; broadest on the outer webs."
+  },
+  "look5-1": {
+   "same": true,
+   "words": "Concealed patches of white equi-distant between the ear-tufts and the ears."
+  }
+ }
+}

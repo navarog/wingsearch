@@ -1,0 +1,824 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male wears bright yellow on his head and yellow underneath. His song has a rhythm that people often put into words.",
+   "key_sha256": "50f9e8593bd7d62f3be9e95991673126b71525469395b137bcf5cedee706bcc9",
+   "note": "The line matches \"bright yellow head ... and yellow under parts\" and \"It is often […]'\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 16–16.5 cm",
+   "key_sha256": "5da6b471b737ce912368efbc3457dade4eedd299fbb954f80bba6a960ee58b64",
+   "note": "\"16–16.5 cm […]\": the number, unit and span are the same, and it is the body length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 23–29.5 cm",
+   "key_sha256": "79c304e2169eba4a974851cdb6431414f10f91a4f8be9282b8868d8a1bc7e730",
+   "note": "\"with a 23 […]\": the figure is the wingspan, not the wing, and the span matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book finds the song neither melodious nor varied, yet with a natural simplicity that cannot fail to please.",
+   "key_sha256": "a6f416b737bfb1978f37e183bd6cfc279f70637bf8d1015421988d7e2bd29857",
+   "note": "Gould, The Birds of Europe, 1837: \"although neither melodious nor varied, nevertheless has a natural simplicity which cannot fail to please\". The source kind and year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 20–36.5 g",
+   "key_sha256": "302a5810509f8709a947bc2a5374d28dbacb989e46d024d650e21ca156fd2917",
+   "note": "\"it weighs 20 […])\": the figure, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides the yellow, a male has a brown back with streaks and a chestnut rump.",
+   "key_sha256": "b63568866317ccd48a88fd606f320a46a9d12ef25196f39b9e92179ed400a173",
+   "note": "\"The male yellowhammer has ... streaked brown back […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book calls his yellow “rich gamboge yellow”, and his rump brownish orange.",
+   "key_sha256": "ea9aae47eec29542d0cc9c355c08f06f5aa658c1f8c5db08138bca1702b94e65",
+   "note": "Gould 1837 says the male's crown, throat, chest and under surface are \"rich gamboge yellow\" and gives \"rump brownish orange\". The line says nothing more than this.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is duller, with more streaking on her flanks, breast and crown.",
+   "key_sha256": "a1798756d431fb2a8ff4d990fe9da6372f76fc768ebc112e378cc561f9658fcf",
+   "note": "\"The female is […]\" carries \"duller\" and the streaking.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is open, dry country, preferably with varied plant growth and some trees to sing from.",
+   "key_sha256": "17aff1680b9834d9ea70c5f8a582e8aedfa67c005bcbc07f0c8af39a5d7d131d",
+   "note": "\"a bird of […]\": the hedge \"preferably\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not found in towns, forests or wetlands.",
+   "key_sha256": "b9d1fda64013c1e1a69466bc9ad377678f91d31b84d676e205f905ea2082dfc2",
+   "note": "\"It is absent […]\": \"towns\" is a plainer word for urban areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It probably began at forest edges and in big clearings. Old-style farming helped it, by making wide open land dotted with tree clumps and hedges.",
+   "key_sha256": "dccc7d9830068047e64ae734bf881c563da91398a16d24edff7bde21702930dd",
+   "note": "The grounds say 'Probably originally found […]' and that traditional agriculture 'created extensive open […]'. The line keeps the hedge 'probably'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly looks for its food on the ground, and what it eats is mainly seeds.",
+   "key_sha256": "d33d0a9b18fcf43707e23245a1ca6783c34cb7b4eef7e9f4322238f301000a3a",
+   "note": "The grounds say 'Foraging is mainly […]'. The line keeps both hedges as 'mostly' and 'mainly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn and winter grain is a significant share of its food; it would rather have wheat and oats than barley.",
+   "key_sha256": "dd493cc4f123763e2545925a058d5065a3190212b08d581a29cabee4930407b6",
+   "note": "The grounds say 'grain makes up […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds it eats invertebrates too, animals without a backbone. Its growing chicks get nothing else for their first few days.",
+   "key_sha256": "4ae9f5832d3e2f4583c8220cba0f5ac7de5eba6a8274755b66923a92a221687b",
+   "note": "The grounds say it 'adds invertebrates to […]' and that 'During the first […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "ebb06bf7fab8e067500ef87d76ecc9df78cec62468b797c493827b557be767cd",
+   "note": "The grounds say 'The clutch is […]'. The figure, the span and the hedge 'usually' all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–14 days",
+   "key_sha256": "14785b33f543d35ee9e2f907478de6f01f0a83094e751ecda55f66415dccc600",
+   "note": "The grounds say 'The female incubates […]'. The name 'days the eggs are sat on' fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, on the ground or close to it. Typically she hides it well: low in a bush, in a tussock or up against a bank.",
+   "key_sha256": "a510d588659daa2cdef2d2ecef78243dca058a27d4078c0f5d857006a82766c7",
+   "note": "The grounds say the nest is […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are whitish, typically covered with a net of fine dark lines. The chicks fledge 11–13 days after hatching.",
+   "key_sha256": "806ddaf03c45337540bb6f366ad85b113b3aa64be1875d1212056670450101fb",
+   "note": "The grounds say the eggs are 'whitish ... typically patterned with […]' and the chicks 'fledge 11–13 […]' after hatching.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book describes the eggs as pale bluish white, marked with spots and lines of chocolate red.",
+   "key_sha256": "7322f30f162f9979147c9a102964e3a9d5b4c6a85a9929d1d884492dfc8133a4",
+   "note": "The ground is Gould's 'The Birds of Europe', 1837, a book, which says 'of a pale bluish white, marked with spots and lines of chocolate red'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male learns his song from his father. Over time, regions have grown dialects that differ a little in how the song ends.",
+   "key_sha256": "68a291ead799a81a45cf3c9e2082e310f3df7e3dd190b7d612c7e33f19f8e831",
+   "note": "The grounds say 'males learn their […]'.",
+   "rests_on": [
+    "wp:Voice/p2/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females tend to pair with males of their own dialect, and prefer those that know the most variants.",
+   "key_sha256": "9dc88d0ceca1b5492d86a44d9fba9e83082e774719da5b13f40aaf3dc4db935e",
+   "note": "The grounds say \"females tend to […]\". \"Know the most variants\" is a plain rewording of that, and the hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Voice/p2/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it feeds in flocks, often with finches and other buntings; occasionally a flock holds hundreds of birds.",
+   "key_sha256": "2e8e697350d93612c4517c0042c4f31bebff78672af4cbe2f91a7be008cee1ba",
+   "note": "The grounds say \"forage in flocks […]\". Both hedges, \"occasionally\" and \"often\", are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says that in severe weather the winter flocks resort to farm-yards.",
+   "key_sha256": "7f2e7a9867cbf146068985bad19a88bd4c0f287bfcc27dfbd8eda7d3c836733d",
+   "note": "Gould's The Birds of Europe, 1837, says of the winter flocks \"in severe weather resorting to farm-yards\". The book and the year match the grounds.",
+   "rests_on": [
+    "habits22"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole but for the Isle of Man; the book names no other land.",
+   "key_sha256": "97d9f3dd15269674610861897e800a8f11ebd0c66cd6baabe0a62c20e80de02f",
+   "note": "The book says only \"indigenous in every part of Europe\", and indeed names no other land. But the Isle of Man is set apart by Wikipedia's words in the legend, not the book's, so the line can be read as if the book made that exception. The line also drops the book's hedge \"we believe\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No bunting of Europe is commoner or more widespread. It breeds east to Irkutsk in Russia, and its range reaches north-west Turkey and northern Kazakhstan.",
+   "key_sha256": "fe24caec44d91f3f54a0df6eb489c06c981d669345239d91e8f632d41ca45e00",
+   "note": "The grounds give \"the commonest and […] ... and northern Kazakhstan\". The line says no more than these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is missing from high mountains, the Arctic, and the greater part of Iberia and of Greece.",
+   "key_sha256": "9b5695c6d58076a0a7b02df7d5a59d1978a3d7da5e3be659044197e38a6c0ecc",
+   "note": "The grounds say \"absent from high […]\". \"The greater part\" keeps the hedge \"most\", and the items the line leaves out are allowed omissions.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most European birds winter inside their breeding range, leaving only its far north. Asian birds migrate more, wintering in lands such as Iraq and Iran.",
+   "key_sha256": "64613688ad575238831e28dc3bff26a10df55ae0b65c75e7003e41351e2b95a9",
+   "note": "The grounds say \"Most European yellowhammers […]\" and \"Asian birds are […]\". \"Such as\" marks Iraq and Iran as only part of the list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stray birds have reached Iceland, the Faroes, Malta and the Balearic Islands.",
+   "key_sha256": "ef9fd6203b848b774ff28e1194ddc557d8d8f47c890d5f03a17db62ce1304ef3",
+   "note": "Malta, the Balearic Islands […] all stand in the grounds' list of places where it \"has occurred as […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1862 people took birds of the race of Britain and Ireland to New Zealand. Before long they had spread across its main islands.",
+   "key_sha256": "5e5d5e93c342b3b4c2486a23980538f641b660fe42e26235ebc2f9fcbc30a71a",
+   "note": "The grounds say \"of the British […]\". \"People took\" is a plainer way of saying the societies introduced them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Ireland and in the UK it is a red-list species, one in severe decline.",
+   "key_sha256": "bbcd1b28a5f7f293f9834c63725a3f593097a56c5578d7a40ab774089d87c646",
+   "note": "The grounds say \"a red-list […]\", and the line matches that.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent decades its numbers have fallen in western Europe. Changes in farming are thought to be behind it.",
+   "key_sha256": "ee8101b7b5a86a331324a496d44e26ad04dc532412d7cd59dea319e2451b8431",
+   "note": "The grounds say 'Populations have declined […]' and 'Changes to agricultural […]'. The line keeps the hedge 'are thought'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s5",
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The IUCN estimates Europe’s yellowhammers at 54 to 93 million, which suggests 73 to 186 million in all.",
+   "key_sha256": "9a1907d71e747ceef2c338bd686f20019f5aa6b2e55698ef02788d6c47ceb4a5",
+   "note": "The figures and 'estimates' match the source. But the source says 'a Eurasian total […]', and 'in all' can be read as a world total that includes the birds brought to New Zealand.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand, where people brought it in, it breeds much more densely than in the UK.",
+   "key_sha256": "3dd93517c6e35e92f3e116897e92afa28daca8fad5be17d473c0fe83ea5dd772",
+   "note": "The grounds say 'The introduced population […]'. 'Where people brought it in' is a plain wording of 'introduced'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s6"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pupil and a biographer of Beethoven both suggested that this bird’s call gave him the idea for the four notes that open his 5th symphony. More likely it was the opening of his 4th Piano Concerto.",
+   "key_sha256": "db7358ec837e3b9cada141bda84d12905a70b01dcf1823be9ef70ef157d9035c",
+   "note": "The grounds say 'Beethoven's student, Carl […]'. The line keeps the hedges 'suggested' and 'more likely'.",
+   "rests_on": [
+    "wp:In_culture/p4/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an old legend, a drop of the devil’s blood was supposed to sit on this bird’s tongue.",
+   "key_sha256": "8ea3bf9f042d7d6faf58c85abb6d180f2f6c3ff057c8cdfda2aaba9ce84098af",
+   "note": "The grounds say 'An old legend […]' and 'Its tongue was […]'.",
+   "rests_on": [
+    "wp:In_culture/p6/s1",
+    "wp:In_culture/p6/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The intricate pattern on its eggs was said to hide a message, possibly an evil one; such beliefs sometimes got the bird persecuted.",
+   "key_sha256": "11a4b1962ec1a61135dd8d0aa529d07105f4e97e5a1afc224d6e7ce01c5daf85",
+   "note": "The grounds say 'said to carry […]'. The line keeps both 'possibly' and 'sometimes'.",
+   "rests_on": [
+    "wp:In_culture/p6/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its English name, people think, goes back to Ammer, German for a bunting. The oldest record, of 1553, spells it yelambre.",
+   "key_sha256": "f02e319ffe4e3731875236e1ab44e654cf6d41aa1a1fdf128dab613137a0d513",
+   "note": "The grounds say 'is thought to […]'. The line keeps the hedge, and 'oldest record' matches 'first recorded'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The odd look of its eggs earned it other names: scribble lark, writing lark and scribble jack.",
+   "key_sha256": "35681994b3f2ddd1294c41909b001277e33910177d6498d8a63a890116bc3e05",
+   "note": "The grounds give 'scribble lark' or […]' from the egg pattern, and say 'The unusual appearance […]'. All three names are carried.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:In_culture/p6/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book heads its account “Yellow Bunting”, and adds “Le Bruant jaune”.",
+   "key_sha256": "c52569879b1f18ba67e05cdfb2ca9e0f313007e947008c961e7427b13786b1b1",
+   "note": "The grounds show 'YELLOW BUNTING… Le Bruant jaune' in John Gould, The Birds of Europe, vol. 3, 1837. That is a book, and the year is right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled from an 1837 book: also the Faroe Islands, Iceland, Malta and the Balearic Islands, where the lines below tell only of stray birds, and the parts of Europe where they have the bird missing. Sentences of Wikipedia’s add Russia in Asia (east to Irkutsk), Turkey (its north-west), Kazakhstan (its north), Iraq, Iran and New Zealand’s two main islands, each filled whole. The Isle of Man is left plain: the bird died out there.",
+   "key_sha256": "a18244985b84d395599bf3c7ee11b2a9aa77d5113321f4dd43ba0d0ea18982bb",
+   "note": "The note matches the map: Europe is filled from Gould's 'indigenous in every part of Europe', and the note says openly that this covers vagrant-only lands and the parts where the bird is absent. Russia (in Asia), Turkey, Kazakhstan, Iraq, Iran, North and South Island are filled whole from 'east to Irkutsk', 'northwest Turkey', 'northern Kazakhstan', 'winter in Iraq […] 'the main islands', and the Isle of Man is left plain from 'went extinct on […]'. The count 'two' for the main islands is not in the sentence; it comes from the map's North Island and South Island.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “we believe, indigenous in every part of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ab5cc5429fa383a32c974e093a77bb842f92ec5674d0cc16d3444797717d25d0",
+   "note": "The book says \"indigenous in every part of Europe\", which names the area and says the bird is found in all of it. The hedge \"we believe\" softens the claim, but the book's rule names no hedge as a bar.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Russia east to Irkutsk”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f00e05812120964ecb1063692c3c83c5b2dd9a5970b2d8e25b0de80fe050cbdb",
+   "note": "\"It breeds in […]\": Irkutsk lies in Asian Russia, so the sentence says the bird breeds in part of Russia (in Asia), and a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwest Turkey”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "db87338120204bff2ef7ad31eea638f18946bfdd9af68475362a8948c7fb88ec",
+   "note": "\"The Asian range […]\" names a part of Turkey as within the bird's range, which carries \"Lives\" under the part clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Kazakhstan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7863c9fcadd1921353b6333e2b0998986d14c4d104c18a89c2948fd37574f62b",
+   "note": "\"The Asian range […] ... northern Kazakhstan\" names a part of Kazakhstan as within the range, which carries \"Lives\" under the part clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Iraq” and “Iran” are filled and listed under “Winters”, for these words of Wikipedia’s: “Iraq, Iran”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1545402ab42caaa4a75c9069bee1d1ee8a5f0601083601be794cf1fa7b298cd8",
+   "note": "\"to winter in […]\" names both lands as wintering places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “North Island (New Zealand)” and “South Island (New Zealand)” are filled and listed under “Lives”, for these words of Wikipedia’s: “the main islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2d48ac309c360381c97174c9bb950eadfe39ea96ed422f01d80bab24f159c3bd",
+   "note": "The birds were introduced to […]\", i.e. North and South Island, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Isle of Man” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “the Isle of Man”.",
+   "key_sha256": "1c2968ce9a44562f0dd43b9accdcbfdb7a5fb5699c185790370854ad845047d5",
+   "note": "\"In 2016 the […]\" says the bird is missing there.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8095b90c3869b3ef0bdb4807b526c8c80261c2ad5126b9492a12fa8253c78043",
+   "note": "\"classed as being […]\" states the same status and gives no year.",
+   "rests_on": [
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5a0c875433044160b887d19767cfca96221752d4a981618ccc610d6286c2fe7a",
+   "note": "The sentence gives only a population estimate (\"54–93 million individuals\"), with no Red List status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6c96f716efc4dbb5a53c7d7cab8e0ad37f0680e2debea9a64b8893ae96dfdbcc",
+   "note": "\"the decrease is […]\" states no other status and no year; it agrees with least concern.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4e4a5e5c61d515533e7102748709507ae48a757e149e041f26223906c40ee77d",
+   "note": "The sentence says only that the IUCN classifies the bunting \"as being of […]\". It gives no year and no other status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "691aa1c5509d90b14cff380856ad50d8b8c00f761df41bf21c43ae4e51f4d238",
+   "note": "\"In 2016 the […]\" is a local loss, not a Red List status, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song, as it is often put",
+   "key_sha256": "1236f5e2c3b2b6558825813e8118958e86de49927326f93199d2ea1fd177cafc",
+   "note": "The ground says \"It is often […]'\", which matches \"as it is often put\" and keeps the hedge.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bread and no cheese",
+   "key_sha256": "5166a9d70f3a2a4ccdbf3f6b27222ba56e5cacacc46877692be7f5782d30bc15",
+   "note": "The title quotes the song as the ground gives it: \"often represented as […]'\". It names one thing the part covers and claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3de75b752001b70aee0f244b0e8577f3dafba2e1f98450ff8b7d76325c00ed8c",
+   "note": "Under the title stand the weight (\"weighs 20–36.5 g\") and the plumage of male and female, so \"Size and look\" fits what follows.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "size1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says:",
+   "key_sha256": "743719e0205b1c3d49eeedbdcb77b9ac720baa1931b14ae92b1508326a8700b7",
+   "note": "The quotation is from John Gould, The Birds of Europe, vol. 3, 1837, a book, and it says \"the eggs are four or five in number\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which is exactly what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and song",
+   "key_sha256": "f33760094728cdbe0472b4d3221bde9e1149a55f656420e8f09798930b4b255d",
+   "note": "Under the title stand song learning and dialects, mate choice by song, and flocking when not breeding, which are both behaviour and song.",
+   "rests_on": [
+    "wp:Voice/p2/s1",
+    "wp:Voice/p2/s2",
+    "wp:Feeding/p1/s5",
+    "habits22"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole: the book believes the bird native to every part of it, and names no other land. The Isle of Man is left plain for words of Wikipedia’s, not the book’s.",
+   "key_sha256": "b75aa174504ca4358b0bb994429f4ed37a2c9f643b297650920c55c586dca2d9",
+   "note": "The book says \"It is, we believe, indigenous in every part of Europe, to which quarter of the world it appears to be strictly confined\", which carries the hedge and names no other land. The legend lists \"Not here: the Isle of Man\" as Wikipedia's words, so the line describes the map as it stands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Emberiza citrinella",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The IUCN estimates that Europe holds 54 to 93 million yellowhammers.",
+   "key_sha256": "0eec19607bee018e823055e75f5cb553b3ea14be46f264301bbd191ea6507935",
+   "note": "The grounds say \"The International Union […]\". The line keeps the estimate, the span and the unit.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  }
+ ]
+}

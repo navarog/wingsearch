@@ -1,0 +1,26 @@
+{
+ "bird": "Passerina cyanea",
+ "files": {
+  "sections/wikipedia/Indigo_bunting.html": {
+   "url": "https://en.wikipedia.org/wiki/Indigo_bunting",
+   "fetched": "2026-12-08T00:07:07Z",
+   "bytes": 249924,
+   "sha256": "5f0b1da31ea4f8af485a959d8402dea47f85f5c72754fbe52eb9a47bb3d219d2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1049642.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1049642.json",
+   "fetched": "2026-12-05T02:42:51Z",
+   "bytes": 162698,
+   "sha256": "ad63d8246663e539edd9d776bf5cb1d037cf1f4a2f8f3e5b78134c4198fd5a29",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1049642.html": {
+   "url": "https://www.wikidata.org/wiki/Q1049642",
+   "fetched": "2026-12-08T00:07:18Z",
+   "bytes": 605615,
+   "sha256": "633c95d0b3576b8ec776d8bf6d723160e6343aabf570bd4575213ab8868c2845",
+   "licence": "CC0 1.0"
+  }
+ }
+}

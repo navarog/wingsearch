@@ -1,0 +1,90 @@
+{
+ "bird": "Corvus corone",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "very general in England and the southern parts of Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "very general in England and the southern parts of Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "in Ireland it is much less frequently seen",
+   "fact": "map2"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "lives",
+   "words": "is rare in Denmark",
+   "fact": "map3"
+  },
+  {
+   "area": "sub-western-europe",
+   "kind": "lives",
+   "words": "western Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "Japan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "entirely absent from the Orkneys and Shetlands",
+   "why": "the book says the bird appears to be entirely absent from these islands",
+   "fact": "nd1"
+  },
+  {
+   "words": "found in all the middle, southern, and western countries",
+   "why": "a wide stretch of the continent of Europe, told by three directions; the words name no single country",
+   "fact": "nd2"
+  },
+  {
+   "words": "entirely absent from Sweden and Norway",
+   "why": "according to Temminck, whom the book cites, the bird is entirely absent from both lands",
+   "fact": "nd3"
+  },
+  {
+   "words": "It occurs in Algeria",
+   "why": "the book does say that the bird occurs there; the map leaves this land of Africa unfilled all the same, and keeps the book’s words here",
+   "fact": "nd4"
+  },
+  {
+   "words": "I am not aware of its having been found in South Africa",
+   "why": "the book’s writer says he is not aware of the bird having been found there",
+   "fact": "nd5"
+  },
+  {
+   "words": "it does not occur in Palestine",
+   "why": "Mr. Tristram, as the book reports, states that the bird does not occur there",
+   "fact": "nd6"
+  },
+  {
+   "words": "included it in the birds of India on the authority of Dr. Adams",
+   "why": "a listing that the book passes on: Mr. Jerdon included the bird on the authority of another man, Dr. Adams",
+   "fact": "nd7"
+  },
+  {
+   "words": "it is common in Cashmere",
+   "why": "the book does give Dr. Adams’s statement that the bird is common there; the map fills no area for the name Cashmere all the same, and keeps the book’s words here",
+   "fact": "nd9"
+  },
+  {
+   "words": "secured one of two examples seen by him on Naochow, a small island lying off the right of the peninsula of Luichow, in China",
+   "why": "a record of two birds on one small island: Mr. Swinhoe saw two examples on Naochow, off a peninsula of China, and secured one",
+   "fact": "nd8"
+  }
+ ]
+}

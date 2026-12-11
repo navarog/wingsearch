@@ -1,0 +1,642 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tadorna ferruginea",
+ "common": "Ruddy Shelduck",
+ "card": {
+  "id": 426,
+  "common": "Ruddy Shelduck",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 123,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Some say the Buddha used the way these ducks call for their mates as a symbol of attachment.",
+  "power": "Draw 5 [card] from the deck. Add 1 to your hand, tuck 1 behind this bird, and discard the rest.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 673,
+   "page": "421",
+   "lines": [
+    [
+     673,
+     1
+    ],
+    [
+     673,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 673,
+     "page": "421",
+     "text_layer": "THE RUDDY SHELD-DUCK. Tadorna casarca (Linnaeus).",
+     "text": "THE RUDDY SHELD-DUCK. Tadorna casárca (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Tadorna casarca (Linnaeus)",
+       "scan": "Tadorna casárca (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Ruddy Sheld-Duck”, Tadorna casarca (Linnæus): the card's bird under an older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n672/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 673,
+   "page": "421",
+   "lines": [
+    [
+     673,
+     20
+    ],
+    [
+     674,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 673,
+     "page": "421",
+     "text_layer": "This emigration in 1892 did not stop at the British Islands, for some wanderers actually found their way to Iceland and even to Greenland; while solitary examples have been recorded from Norway, Sweden, Bornholm in the Baltic, and Lake Ladoga; but",
+     "text": "This emigration in 1892 did not stop at the British Islands, for some wanderers actually found their way to Iceland and even to Greenland; while solitary examples have been recorded from Norway, Sweden, Bornholm in the Baltic, and Lake Ladoga; but",
+     "differences": []
+    },
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "as a rule the Ruddy Sheld-Duck is almost unknown to the north of the Alps and the Carpathians.",
+     "text": "as a rule the Ruddy Sheld-Duck is almost unknown to the north of the Alps and the Carpathians.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n672/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n672/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     2
+    ],
+    [
+     674,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "Individuals have been obtained near Toulouse in France, and a few breed in the extreme south of Spain, but otherwise the Ruddy Sheld-Duck is rare in the Mediterranean to the west of the Adriatic.",
+     "text": "Individuals have been obtained near Toulouse in France, and a few breed in the extreme south of Spain, but otherwise the Ruddy Sheld-Duck is rare in the Mediterranean to the west of the Adriatic.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     5
+    ],
+    [
+     674,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "Eastward it becomes more abundant, nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet and other elevated districts of Asia up to 16,000 ft., and as far as Japan and China.",
+     "text": "Eastward it becomes more abundant, nesting in Macedonia, the Danubian and Black Sea districts, Southern Russia, Tibet and other elevated districts of Asia up to 16,000 ft., and as far as Japan and China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     8
+    ],
+    [
+     674,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "In India, where it is known as the \" Brahminy Duck,\" it is very common during the cold season; while it is resident in suitable localities throughout Northern Africa from Egypt to Morocco.",
+     "text": "In India, where it is known as the “Brahminy Duck,” it is very common during the cold season; while it is resident in suitable localities throughout Northern Africa from Egypt to Morocco.",
+     "differences": [
+      {
+       "text_layer": "\" Brahminy Duck,\"",
+       "scan": "“Brahminy Duck,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     14
+    ],
+    [
+     674,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "The nest, well lined with down, is placed in almost any sort of hole: sometimes in the middle of a corn-field, or in a marmot's burrow on the plains, sometimes in clefts of precipitous rocks, the deserted abodes of birds of prey, hollow trees, the fireplaces of abandoned Mongol villages, &c.",
+     "text": "The nest, well lined with down, is placed in almost any sort of hole: sometimes in the middle of a corn-field, or in a marmot’s burrow on the plains, sometimes in clefts of precipitous rocks, the deserted abodes of birds of prey, hollow trees, the fireplaces of abandoned Mongol villages, &c.",
+     "differences": [
+      {
+       "text_layer": "marmot's",
+       "scan": "marmot’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     18
+    ],
+    [
+     674,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "The eggs, 9-16 in number, are similar to those of the preceding species, but a trifle smaller: measurements 2 \"6 by i\"8in.",
+     "text": "The eggs, 9–16 in number, are similar to those of the preceding species, but a trifle smaller: measurements 2·6 by 1·8 in.",
+     "differences": [
+      {
+       "text_layer": "9-16",
+       "scan": "9–16"
+      },
+      {
+       "text_layer": "2 \"6 by i\"8in.",
+       "scan": "2·6 by 1·8 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the dash between 9 and 16 is now set as an en dash, as the print has it, and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "9-16 in number",
+        "picture_has": "9–16 in number",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Between 9 and 16 the print has a long (en) dash, clearly longer than the hyphens of corn-field and Sheld-Duck on the same page; the words give a short hyphen. The decimal points in 2·6 and 1·8 are raised in the print, as given.",
+      "words": "The eggs, 9-16 in number, are similar to those of the preceding species, but a trifle smaller: measurements 2·6 by 1·8 in.",
+      "then": "corrected: the dash between 9 and 16 is now set as an en dash, as the print has it, and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Three printed lines, clean and sharp; the words begin after '&c.' on the first line and end at 'in.' on the third. Both decimal points are raised points in the print (2·6 and 1·8), as in the words; the dash in 9–16 is a short dash of en width; the figures are old-style (the 1 has the form of a small capital I), which is type style. The print sets a thin space before the colon after 'smaller' (width of spaces, not counted). A faint speck stands after the full stop of 'in.', outside the words given. Nothing was unreadable.",
+       "words": "The eggs, 9–16 in number, are similar to those of the preceding species, but a trifle smaller: measurements 2·6 by 1·8 in."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     20
+    ],
+    [
+     674,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "When uttered on the wing the call may be syllabled as d-ouiig, but the usual note is kark or kape, several times repeated.",
+     "text": "When uttered on the wing the call may be syllabled as à-oung, but the usual note is kark or kape, several times repeated.",
+     "differences": [
+      {
+       "text_layer": "d-ouiig",
+       "scan": "à-oung"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     23
+    ],
+    [
+     674,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "Though usually found in pairs during the summer, it is gregarious at other seasons, thousands being mentioned by Jerdon as frequenting the Chilka Lake in April.",
+     "text": "Though usually found in pairs during the summer, it is gregarious at other seasons, thousands being mentioned by Jerdon as frequenting the Chilka Lake in April.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     26
+    ],
+    [
+     674,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "In its style of walking it resembles a Goose; and it feeds in a similar manner, grazing in fields of young corn and eating grass freely, as well as molluscs and crustaceans.",
+     "text": "In its style of walking it resembles a Goose; and it feeds in a similar manner, grazing in fields of young corn and eating grass freely, as well as molluscs and crustaceans.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 674,
+   "page": "422",
+   "lines": [
+    [
+     674,
+     38
+    ],
+    [
+     674,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 674,
+     "page": "422",
+     "text_layer": "Length 25 in.",
+     "text": "Length 25 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n673/mode/1up"
+   ],
+   "label": "Length",
+   "value": "25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "63.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "range3",
+     "nest1",
+     "name2",
+     "food1",
+     "nest2",
+     "voice1",
+     "habitat3",
+     "food2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 673,
+   "parts": [
+    [
+     "The Ruddy Sheld-Duck",
+     "of 1776."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 673,
+   "parts": [
+    [
+     "The species was",
+     "and Ireland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 673,
+   "parts": [
+    [
+     "These, however, need",
+     "genuine migration."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 673,
+   "parts": [
+    [
+     "According to the",
+     "and Norfolk."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 674,
+   "parts": [
+    [
+     "In South Africa",
+     "New Zealand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 674,
+   "parts": [
+    [
+     "It often breeds",
+     "the trachea."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 674,
+   "parts": [
+    "Length 25 in.; wing i4\"5 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "range3",
+  "nest1",
+  "name2",
+  "food1",
+  "nest2",
+  "voice1",
+  "habitat3",
+  "food2",
+  "number1"
+ ]
+}

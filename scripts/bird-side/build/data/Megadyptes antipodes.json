@@ -1,0 +1,810 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Megadyptes antipodes",
+ "common": "Yellow-Eyed Penguin",
+ "card": {
+  "id": 546,
+  "common": "Yellow-Eyed Penguin",
+  "set": "promoNZ",
+  "points": 3.0,
+  "wingspan_cm": "*",
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Hoiho can dive to depths of up to 120 meters when hunting for fish.",
+  "power": "Draw 5 [card] from the deck. You may play one of those birds for free; discard the rest. If it has [fish] in its food cost, cache 2 [fish] from the supply on this bird.",
+  "color": "yellow",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-2",
+   "leaf": 358,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     358,
+     1
+    ],
+    [
+     358,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "EUDYPTES ANTIPODEM. (YELLOW-CKOWNED PENGUIN.)",
+     "text": "EUDYPTES ANTIPODUM. (YELLOW-CROWNED PENGUIN.)",
+     "differences": [
+      {
+       "text_layer": "ANTIPODEM.",
+       "scan": "ANTIPODUM."
+      },
+      {
+       "text_layer": "YELLOW-CKOWNED",
+       "scan": "YELLOW-CROWNED"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Eudyptes antipodum”, “Yellow-crowned Penguin”: the card’s bird under its older genus and an older English name",
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 358,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     358,
+     16
+    ],
+    [
+     358,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "Bill dull brownish orange; legs and feet dark brown.",
+     "text": "Bill dull brownish orange; legs and feet dark brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 358,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     358,
+     16
+    ],
+    [
+     358,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "Total length 32 inches; length of flipper 7'5; tail 3; bill, along the ridge 2'5, along the edge of lower mandible 3; tarsus 1'5; middle toe and claw 3’5.",
+     "text": "Total length 32 inches; length of flipper 7·5; tail 3; bill, along the ridge 2·5, along the edge of lower mandible 3; tarsus 1·5; middle toe and claw 3·5.",
+     "differences": [
+      {
+       "text_layer": "flipper 7'5",
+       "scan": "flipper 7·5"
+      },
+      {
+       "text_layer": "ridge 2'5",
+       "scan": "ridge 2·5"
+      },
+      {
+       "text_layer": "tarsus 1'5",
+       "scan": "tarsus 1·5"
+      },
+      {
+       "text_layer": "claw 3’5",
+       "scan": "claw 3·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1888-2",
+   "leaf": 358,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     358,
+     16
+    ],
+    [
+     358,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "Total length 32 inches",
+     "text": "Total length 32 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up"
+   ],
+   "label": "Total length, adult male",
+   "value": "32",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "81.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 358,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     358,
+     24
+    ],
+    [
+     358,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "Obs.",
+     "text": "Obs.",
+     "differences": []
+    },
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "A specimen of the male bird in my collection from Campbell Island, and now figured, has the black shaftlines on the vertex broader, the dark colour predominating, with an outer and well-defined band of pale yellow, which is continued, although in a narrower form, through the eyes to the angles of the mouth, forming a sort of coronal hood, the feathers composing which are glossy and of a silky texture.",
+     "text": "A specimen of the male bird in my collection from Campbell Island, and now figured, has the black shaft-lines on the vertex broader, the dark colour predominating, with an outer and well-defined band of pale yellow, which is continued, although in a narrower form, through the eyes to the angles of the mouth, forming a sort of coronal hood, the feathers composing which are glossy and of a silky texture.",
+     "differences": [
+      {
+       "text_layer": "shaftlines",
+       "scan": "shaft-lines"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 361,
+   "page": "295",
+   "lines": [
+    [
+     361,
+     14
+    ],
+    [
+     361,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "295",
+     "text_layer": "At that period there was only a single example known in the Colony — an immature specimen obtained at Oamaru on the east coast of the South Island.",
+     "text": "At that period there was only a single example known in the Colony—an immature specimen obtained at Oamaru on the east coast of the South Island.",
+     "differences": [
+      {
+       "text_layer": "Colony — an",
+       "scan": "Colony—an"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 361,
+   "page": "295",
+   "lines": [
+    [
+     361,
+     15
+    ],
+    [
+     361,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "295",
+     "text_layer": "Nume* rous individuals have since been taken, but in every instance further south.",
+     "text": "Numerous individuals have since been taken, but in every instance further south.",
+     "differences": [
+      {
+       "text_layer": "Nume* rous",
+       "scan": "Numerous"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 361,
+   "page": "295",
+   "lines": [
+    [
+     361,
+     21
+    ],
+    [
+     361,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "295",
+     "text_layer": "The egg is broadly ovoido-conical, measuring 2'85 inches in length",
+     "text": "The egg is broadly ovoido-conical, measuring 2·85 inches in length",
+     "differences": [
+      {
+       "text_layer": "2'85",
+       "scan": "2·85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 361,
+   "page": "295",
+   "lines": [
+    [
+     361,
+     23
+    ],
+    [
+     361,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "295",
+     "text_layer": "Both specimens were collected on Campbell Island.",
+     "text": "Both specimens were collected on Campbell Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "fem1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 358,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     358,
+     39
+    ],
+    [
+     358,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "unnumbered page",
+     "text_layer": "Adult female. As large as the male, but with the entire plumage less conspicuous.",
+     "text": "Adult female. As large as the male, but with the entire plumage less conspicuous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 361,
+   "page": "295",
+   "lines": [
+    [
+     361,
+     10
+    ],
+    [
+     361,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "295",
+     "text_layer": "Young. The white of the fore neck extends right up to the bill and spreads on to the face; there is a broad mark of brown behind the eyes and on the sides of the upper neck; the coronal band is absent, but there is a tinge of yellow on the vertex, with some indistinct pencilled markings of brown.",
+     "text": "Young. The white of the fore neck extends right up to the bill and spreads on to the face; there is a broad mark of brown behind the eyes and on the sides of the upper neck; the coronal band is absent, but there is a tinge of yellow on the vertex, with some indistinct pencilled markings of brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "rec1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 361,
+   "page": "295",
+   "lines": [
+    [
+     361,
+     16
+    ],
+    [
+     361,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "295",
+     "text_layer": "The description of the female is from one obtained at Cape Campbell and presented to me by Mr. Eobson, who also forwarded a pair to the Colonial Museum. There is an example from Akaroa in the Canterbury Museum; and the young bird described above was captured near Dunedin in December 1873, and is now preserved in the Otago Museum.",
+     "text": "The description of the female is from one obtained at Cape Campbell and presented to me by Mr. Robson, who also forwarded a pair to the Colonial Museum. There is an example from Akaroa in the Canterbury Museum; and the young bird described above was captured near Dunedin in December 1873, and is now preserved in the Otago Museum.",
+     "differences": [
+      {
+       "text_layer": "Eobson",
+       "scan": "Robson"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egg2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 361,
+   "page": "295",
+   "lines": [
+    [
+     361,
+     21
+    ],
+    [
+     361,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "295",
+     "text_layer": "creamywhite and having a roughish surface with a thin chalky covering.",
+     "text": "creamy-white and having a roughish surface with a thin chalky covering.",
+     "differences": [
+      {
+       "text_layer": "creamywhite",
+       "scan": "creamy-white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "number1",
+     "range1",
+     "voice1",
+     "range3",
+     "size6",
+     "range4",
+     "fem1",
+     "young1",
+     "rec1",
+     "egg2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 358,
+   "parts": [
+    "Pole Sud, Zool. iii. p. 156, pi. 33. fig. 2 (1853)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 358,
+   "parts": [
+    [
+     "The yellow on",
+     "lower mandible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 358,
+   "parts": [
+    [
+     "Another adult male",
+     "satiny white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 358,
+   "parts": [
+    [
+     "The white of",
+     "rounded outline."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 361,
+   "parts": [
+    [
+     "The bird from",
+     "the breeding-season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 361,
+   "parts": [
+    [
+     "Mr. Percy Seymour,",
+     "was sitting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 361,
+   "parts": [
+    [
+     "The eggs were",
+     "inches by 2T6."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 361,
+   "parts": [
+    [
+     "The nest consisted",
+     "sandy beach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 361,
+   "parts": [
+    [
+     "The birds in",
+     "soft clay."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 361,
+   "parts": [
+    [
+     "Two other nests,",
+     "measure them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 361,
+   "parts": [
+    [
+     "The nests were",
+     "under a log."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 361,
+   "parts": [
+    [
+     "It contained two",
+     "both males."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "number1",
+  "range1",
+  "voice1",
+  "range3",
+  "size6",
+  "range4",
+  "fem1",
+  "young1",
+  "rec1",
+  "egg2"
+ ]
+}

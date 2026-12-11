@@ -1,0 +1,23 @@
+{
+ "bird": "Nannopterum brasilianum",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of the head, wide body, folded hind legs at the sides, front legs in the middle, webbed feet with toes (could also be: a toad)",
+   "verdict": "fits",
+   "note": "The picture shows a sitting frog from the front with bulging eyes, folded hind legs and webbed feet, which is the animal the word names.",
+   "round": "icons-7a-1"
+  },
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimp",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: head with a round eye and a pointed snout, long feelers bent back over the head, segmented back, small legs under the body, tail fan at the bottom (could also be: a crayfish or small lobster, though it has no big pincers, so shrimp is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a curled shrimp from the side with long feelers, a segmented back, small legs and a tail fan and no big pincers, which is the animal the word names.",
+   "round": "icons-7a-1"
+  }
+ ]
+}

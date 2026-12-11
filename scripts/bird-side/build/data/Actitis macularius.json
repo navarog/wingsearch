@@ -1,0 +1,583 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Actitis macularius",
+ "common": "Spotted Sandpiper",
+ "card": {
+  "id": 227,
+  "common": "Spotted Sandpiper",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 38,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These sandpipers consistently bob their tails; people call them teeter-peeps and tip-tails.",
+  "power": "All players draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 315,
+   "page": "835",
+   "lines": [
+    [
+     315,
+     4
+    ],
+    [
+     315,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "835",
+     "text_layer": "A. macula' ria. (Lat. maculana, spotted. Figs. 584, 585.) Spotted Sandpiper. Saxd- LARK. Peet-weet. Teeter-tail. Tip-up. TiLT-UP.",
+     "text": "A. macula'ria. (Lat. macularia, spotted. Figs. 584, 585.) Spotted Sandpiper. Sand-lark. Peet-weet. Teeter-tail. Tip-up. Tilt-up.",
+     "differences": [
+      {
+       "text_layer": "macula' ria.",
+       "scan": "macula'ria."
+      },
+      {
+       "text_layer": "maculana",
+       "scan": "macularia"
+      },
+      {
+       "text_layer": "Saxd- LARK.",
+       "scan": "Sand-lark."
+      },
+      {
+       "text_layer": "TiLT-UP.",
+       "scan": "Tilt-up."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Spotted Sandpiper”, A. macularia (the genus Actitis)",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the point after “PEET-WEET” is the same round point as after “LARK”, “TEETER-TAIL” and “TIP-UP” in the same line, printed a little above the foot of the line; it closes a name as theirs do, it is a full stop, and the first reading stands. Two readers have now named this place, and it was looked at enlarged both times",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Peet-weet. Teeter-tail.",
+        "picture_has": "Peet-weet· Teeter-tail.",
+        "class": "punctuation"
+       }
+      ],
+      "note": "After PEET-WEET the point stands above the foot of the line (a raised point), unlike the full stops after the other names of the row, which sit on the line; it may be a full stop that printed high, but as printed it is raised. Seen and not counted as differences: the stress mark after macula is printed as a slanted prime-like stroke where the words give a straight apostrophe (the mark is present in both); the italic i of macularia shows no dot (worn, looks like a dotless i); SAND- ends the first line and LARK. begins the second, so the hyphen of Sand-lark cannot be told from a line-end division in this picture. The names are set in small capitals with larger initials, which agree with the capitals of the words.",
+      "words": "A. macula'ria. (Lat. macularia, spotted. Figs. 584, 585.) Spotted Sandpiper. Sand-lark. Peet-weet. Teeter-tail. Tip-up. Tilt-up.",
+      "then": "kept: enlarged to 300 %, the point after “PEET-WEET” is the same round point as after “LARK”, “TEETER-TAIL” and “TIP-UP” in the same line, printed a little above the foot of the line; it closes a name as theirs do, it is a full stop, and the first reading stands. Two readers have now named this place, and it was looked at enlarged both times"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 315,
+   "page": "835",
+   "lines": [
+    [
+     315,
+     20
+    ],
+    [
+     315,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "835",
+     "text_layer": "^: Length 7.25-7.G0; extent 13.00-13.50; wing 3.80-4.00; bill, tarsus, and middle toe with claw, each 0.95-1.00. 9: Length 7.60-7.90; extent 13.50-14.00; wing 3.90-4.10.",
+     "text": "♂: Length 7.25–7.60; extent 13.00–13.50; wing 3.80–4.00; bill, tarsus, and middle toe with claw, each 0.95–1.00. ♀: Length 7.60–7.90; extent 13.50–14.00; wing 3.90–4.10.",
+     "differences": [
+      {
+       "text_layer": "^: Length",
+       "scan": "♂: Length"
+      },
+      {
+       "text_layer": "7.G0",
+       "scan": "7.60"
+      },
+      {
+       "text_layer": "9: Length",
+       "scan": "♀: Length"
+      },
+      {
+       "text_layer": "7.25-7.60",
+       "scan": "7.25–7.60"
+      },
+      {
+       "text_layer": "13.00-13.50",
+       "scan": "13.00–13.50"
+      },
+      {
+       "text_layer": "3.80-4.00",
+       "scan": "3.80–4.00"
+      },
+      {
+       "text_layer": "0.95-1.00.",
+       "scan": "0.95–1.00."
+      },
+      {
+       "text_layer": "7.60-7.90",
+       "scan": "7.60–7.90"
+      },
+      {
+       "text_layer": "13.50-14.00",
+       "scan": "13.50–14.00"
+      },
+      {
+       "text_layer": "3.90-4.10.",
+       "scan": "3.90–4.10."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 10 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 315,
+   "page": "835",
+   "lines": [
+    [
+     315,
+     44
+    ],
+    [
+     315,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "835",
+     "text_layer": "Nest a slight aft'air of dried grasses, on the ground, often in field or orchard, but generally near water; eggs normally 4, exceptionally 2, 3. or 5, pointed, creamy, huffy, or clay-colored, bh>tched with blackish and neutral tint; about 1.30 X l.(X) or rather less.",
+     "text": "Nest a slight affair of dried grasses, on the ground, often in field or orchard, but generally near water; eggs normally 4, exceptionally 2, 3, or 5, pointed, creamy, buffy, or clay-colored, blotched with blackish and neutral tint; about 1.30 × 1.00 or rather less.",
+     "differences": [
+      {
+       "text_layer": "aft'air",
+       "scan": "affair"
+      },
+      {
+       "text_layer": "2, 3. or 5",
+       "scan": "2, 3, or 5"
+      },
+      {
+       "text_layer": "huffy",
+       "scan": "buffy"
+      },
+      {
+       "text_layer": "bh>tched",
+       "scan": "blotched"
+      },
+      {
+       "text_layer": "1.30 X l.(X)",
+       "scan": "1.30 × 1.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 315,
+   "page": "835",
+   "lines": [
+    [
+     315,
+     47
+    ],
+    [
+     315,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "835",
+     "text_layer": "These and Kildeer's etrgs are the ones oftenest found iu amateur cabinets, doing duty fortho.se of most small waders; and the bird itself is the best known of its tribe, under the familiar names above given, and others equally ]ucturesque, alluding to its habit of balancing on its legs with a see-saw movement of the hind parts of the body.",
+     "text": "These and Kildeer’s eggs are the ones oftenest found in amateur cabinets, doing duty for those of most small waders; and the bird itself is the best known of its tribe, under the familiar names above given, and others equally picturesque, alluding to its habit of balancing on its legs with a see-saw movement of the hind parts of the body.",
+     "differences": [
+      {
+       "text_layer": "etrgs",
+       "scan": "eggs"
+      },
+      {
+       "text_layer": "found iu amateur",
+       "scan": "found in amateur"
+      },
+      {
+       "text_layer": "fortho.se",
+       "scan": "for those"
+      },
+      {
+       "text_layer": "]ucturesque",
+       "scan": "picturesque"
+      },
+      {
+       "text_layer": "Kildeer's",
+       "scan": "Kildeer’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 316,
+   "page": "836",
+   "lines": [
+    [
+     316,
+     4
+    ],
+    [
+     316,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 316,
+     "page": "836",
+     "text_layer": "It is amusing to see the male perform during the mating season, swelling with amorousness and self-sulficiency, puffing up his plumage till he looks twice as big as usual, facing about this way and that, saluting all points of the compass with his hinder parts — for such is the original way the Tip-up has of conducting his courtships.",
+     "text": "It is amusing to see the male perform during the mating season, swelling with amorousness and self-sufficiency, puffing up his plumage till he looks twice as big as usual, facing about this way and that, saluting all points of the compass with his hinder parts — for such is the original way the Tip-up has of conducting his courtships.",
+     "differences": [
+      {
+       "text_layer": "self-sulficiency",
+       "scan": "self-sufficiency"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 315,
+   "page": "835",
+   "lines": [
+    [
+     315,
+     41
+    ],
+    [
+     315,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "835",
+     "text_layer": "North America at",
+     "text": "North America at",
+     "differences": []
+    },
+    {
+     "leaf": 315,
+     "page": "835",
+     "text_layer": "large, extremely common everywliere near water, and breeding throughout the country; winters iu the Soutliern States and beyond to Brazil; casual in Europe.",
+     "text": "large, extremely common everywhere near water, and breeding throughout the country; winters in the Southern States and beyond to Brazil; casual in Europe.",
+     "differences": [
+      {
+       "text_layer": "everywliere",
+       "scan": "everywhere"
+      },
+      {
+       "text_layer": "winters iu the",
+       "scan": "winters in the"
+      },
+      {
+       "text_layer": "Soutliern",
+       "scan": "Southern"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 315,
+   "page": "835",
+   "lines": [
+    [
+     315,
+     50
+    ],
+    [
+     316,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "835",
+     "text_layer": ".\\s often as the Teetcr-tail stops runniuir. the fore ])arts are lowered a little, tlie head is drawn in, the legs are slightly bent, while tlie tail b,,Iis up with a jerk anil is drawn down airain witli the remilaritv of clock work — as if the tail were si)riug-hiMi:«'d. always liable to tly up. and",
+     "text": "As often as the Teeter-tail stops running, the fore parts are lowered a little, the head is drawn in, the legs are slightly bent, while the tail bobs up with a jerk and is drawn down again with the regularity of clock work — as if the tail were spring-hinged, always liable to fly up, and",
+     "differences": [
+      {
+       "text_layer": ".\\s often",
+       "scan": "As often"
+      },
+      {
+       "text_layer": "Teetcr-tail",
+       "scan": "Teeter-tail"
+      },
+      {
+       "text_layer": "runniuir. the fore ])arts",
+       "scan": "running, the fore parts"
+      },
+      {
+       "text_layer": "little, tlie head",
+       "scan": "little, the head"
+      },
+      {
+       "text_layer": "while tlie tail b,,Iis up",
+       "scan": "while the tail bobs up"
+      },
+      {
+       "text_layer": "jerk anil is",
+       "scan": "jerk and is"
+      },
+      {
+       "text_layer": "airain witli",
+       "scan": "again with"
+      },
+      {
+       "text_layer": "remilaritv",
+       "scan": "regularity"
+      },
+      {
+       "text_layer": "si)riug-hiMi:«'d. always",
+       "scan": "spring-hinged, always"
+      },
+      {
+       "text_layer": "tly up. and",
+       "scan": "fly up, and"
+      }
+     ]
+    },
+    {
+     "leaf": 316,
+     "page": "836",
+     "text_layer": "requiring constant presence of mind to keep it down decently.",
+     "text": "requiring constant presence of mind to keep it down decently.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n314/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 10 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "nest2",
+     "habits2",
+     "habits3",
+     "range2",
+     "habits4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 315,
+   "parts": [
+    "Feet pinkish-white, drying yellowish."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 315,
+   "parts": [
+    [
+     "In winter: Above,",
+     "upper parts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 315,
+   "parts": [
+    [
+     "Young: Nearly as",
+     "white below."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 315,
+   "parts": [
+    [
+     "North America at",
+     "in Europe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 315,
+   "parts": [
+    [
+     "These and Kildeer's",
+     "tly up. and"
+    ],
+    {
+     "leaf": 316,
+     "p": "S YS TEMA TI C S YNOPSIS. — LIMICOLjE.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "nest2",
+  "habits2",
+  "habits3",
+  "range2",
+  "habits4"
+ ]
+}

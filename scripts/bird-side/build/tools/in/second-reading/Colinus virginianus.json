@@ -1,0 +1,83 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The printed letters and points agree ('ORTIX VIRGINIANA' in capitals and small capitals, 'Linn.' in italics). A thin grey cross '+' stands directly before 'ORTIX' and is not in the words; it is thinner and paler than the type, and the line is centred without it, so I take it for a reader's pencil mark and not print, but I cannot be certain.",
+   "words": "THE COMMON AMERICAN PARTRIDGE. ORTIX VIRGINIANA, Linn."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The common name given to this bird in the Eastern and Middle Districts of our Union is that of Quail, but in the Western and Southern States, the more appropriate appellation of Partridge is bestowed upon it."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'abun-dantly' is divided at the line end.",
+   "words": "It is abundantly met with in all parts of the United States, but more especially towards the interior."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "The usual cry of this species is a clear whistle, composed of three notes; the first and last nearly equal in length, the latter less loud than the first, but more so than the intermediate one."
+  },
+  "voice8-1": {
+   "same": true,
+   "words": "A fancied similarity to the words Bob White renders this call familiar to the sportsman and farmer; but these notes are always preceded by another, easily heard at a distance of thirty or forty yards."
+  },
+  "voice9-1": {
+   "same": true,
+   "words": "The three together resemble the words Ah Bob White. The first note is a kind of aspiration, and the last is very loud and clear."
+  },
+  "voice11-1": {
+   "same": true,
+   "words": "The male is seen perched on a fence-stake, or on the low branch of a tree, standing nearly in the same position for hours together, and calling Ah Bob White at every interval of a few minutes."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The female prepares a nest composed of grasses, arranged in a circular form, leaving an entrance not unlike that of a common oven."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The eggs are from ten to eighteen, rather sharp at the smaller end, and of a pure white."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "This species raises only one brood in the year, unless the eggs or the young when yet small have been destroyed."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "The Partridge rests at night on the ground, either amongst the grass or under a bent log."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "A small dark tick stands high after 'flock' (looks like a stray grave or apostrophe: flock` form). It is irregular and looks like a blemish of the paper or press, not a mark of punctuation, but I cannot be certain.",
+   "words": "The individuals which compose the flock form a ring, and moving backwards, approach each other until their bodies are nearly in contact."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The ordinary food of the species consists of seeds of various kinds, and such berries as grow near the surface of the ground, along with which they pick up a quantity of sand or gravel. Towards autumn, when the young have nearly attained their full size, their flesh becomes fat, juicy and tender, and being moreover white and extremely agreeable to the palate, is in much request."
+  },
+  "habits5-1": {
+   "same": true,
+   "note": "A speck sits over the first 'e' of 'been' (looks like 'bèen'); it looks like a blemish, not an accent.",
+   "words": "This bird has been introduced into various parts of Europe, but is not much liked there, being of such pugnacious habits as to drive off the common Grey Partridge, which is considered a better bird for the table."
+  },
+  "habitat9-1": {
+   "same": true,
+   "note": "A small speck stands above the 'u' of 'up'; a blemish, not a mark.",
+   "words": "This species occurs far up the Missouri; and is extremely abundant in Texas, where it principally keeps on the prairies."
+  },
+  "habitat10-1": {
+   "same": true,
+   "words": "In the Floridas I found it all over the pine barrens; but none were seen on any of the Keys."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The fractions are set as small upright (stacked) fractions: 1 over 2 after 'back', and 7 over 12 after 'gap', followed by a semicolon. The figures are small but readable and agree with the words.",
+   "words": "Length 10 inches, extent of wings 15; bill along the back ½, along the gap 7⁄12;"
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 10 inches"
+  }
+ }
+}

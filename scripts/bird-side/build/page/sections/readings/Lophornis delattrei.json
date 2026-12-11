@@ -1,0 +1,788 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is easy to tell by his striking crest of spiky rufous feathers.",
+   "key_sha256": "0f6db857ff38672f953d790be1b130e7b76b67df5e71723398f61f15f68c47b9",
+   "note": "The grounds say males 'can be easily […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a grown male these feathers are thin and stiff, and their tips are black.",
+   "key_sha256": "0f3b6d5b2e91e4d7af70e1a82d712cf7f55228294f20e88117b5ea204bc977ad",
+   "note": "The grounds say the adult male […]'. Thin, stiff and black-tipped match this.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship a male swings from side to side in a series of flights, before a female who sits perched. All the while he shows off his crest.",
+   "key_sha256": "33d44b19464dd8d83254a5e9c80b023ef350467e51118ab87f78db18425a30f7",
+   "note": "The grounds say 'a series of […]'. The line keeps all of this.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other coquettes court in a similar way.",
+   "key_sha256": "a97ae0d350ba8b571cdbbf238612710174f7863f944c541a21beafcab1823a8b",
+   "note": "The grounds say 'they do present […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female has no crest and is less obvious. She can be known by her small size and by her rufous forehead.",
+   "key_sha256": "d264ca0fbaa47733be5fde5202521c3b80fbaea4b9179812351664a005c0cf14",
+   "note": "The grounds say 'Females display no […]', 'while less obvious', and 'can be identified […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On her forehead the rufous fades into shimmering green, the colour that runs on down her back.",
+   "key_sha256": "4d7b6453ef22f21e9835036420960e8d4c19c064b8b7ec843b834a644b3f8ba2",
+   "note": "The grounds say 'their rufous coloured […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 6.4–7.0 cm",
+   "key_sha256": "dc76fd429634ac22aacc27b7fa78884bdff2421bbf1698a3e23c79af42cc5f31",
+   "note": "The grounds give '6.4 cm to […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: 2.8 g",
+   "key_sha256": "ad76e3e7957b37b9aa1518084b992ff23e06c79678314c40a09c8880248d58c9",
+   "note": "The grounds say 'weigh an average […]'. The figure and the 'on average' hedge are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back and its belly are a light, shimmering green.",
+   "key_sha256": "0b12a786f5990634f69ccefd9a54c7873a1e407ffe22495a63cfb53c0f328c8e",
+   "note": "The grounds say 'Its back and […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the rump runs a band of white. Behind it come tail feathers of green, orange and brown.",
+   "key_sha256": "cc58f207081272b081265a6e0733a9a24cd78b157c2ce602ab848cdef00a8e77",
+   "note": "The grounds say 'A band of […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is short and orange, and its sharp tip is blackened.",
+   "key_sha256": "5a214d1b788a0ef43e3468f6428011d0df8bcd3ef91bd4764759df03df8b3a63",
+   "note": "Matches \"a short orange […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s throat is a darker shimmering green. Where it ends, the feathers are small, pointed and white.",
+   "key_sha256": "83be4052e711298cb812215375badd01c1be021e631bb093fb15ef9f17e0087b",
+   "note": "The \"It\" of the second sentence is \"The adult male\". \"darker iridescent green […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s throat is not green all over: it is mostly white, and the green feathers on it sit in small clusters.",
+   "key_sha256": "81de36622a044b62b82c2eba3d3c3b5e95b05cca2df4ba21fd40650ec0d99d6c",
+   "note": "Matches \"not uniformly green […].\"",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The end of a male’s tail is double-rounded in shape; a female’s is singly rounded. Her tail feathers are mainly green, with small light-orange patches at their ends.",
+   "key_sha256": "4c184906796e76602a8d87f4bece6a01a43859e90a01c2b7a2632edbcd7730fc",
+   "note": "Matches \"the tail ends […]\" for males, and \"singly rounded… while primarily green […]\" for the female.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is on tropical slopes.",
+   "key_sha256": "ca4fb73f9ae6086e9d9a4a6252734a6afe95aba8d8705324b6d2631f4b7eb446",
+   "note": "\"native to the […]\". The line leaves out the region, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It favours humid forests: evergreen ones, and ones that are semi-deciduous.",
+   "key_sha256": "ebab46f68c30e201db8744e6df44a1c2f1bbfb9d3122dbd717e28f4cbbc95e1d",
+   "note": "Matches \"favour humid forests […].\"",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food mainly in thinly wooded places where low plants flower.",
+   "key_sha256": "9ce0cc98f22614541ddb6eff9f25453c4cc3020190f4d2798bfc6e1d8e1f09f7",
+   "note": "\"forage primarily in […]\". The hedge \"primarily\" is kept as \"mainly\".",
+   "rests_on": [
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Clearings, openings in the forest and roadsides are the spots it favours.",
+   "key_sha256": "093799f84bf2a8cb660b72f4d37f6ad6e2400ad320268adeca5ec0f3e51e83a5",
+   "note": "The grounds favour \"clearings, forest openings […]\" only while feeding on nectar in humid evergreen forests. The line drops that context and can be read as a general habitat preference.",
+   "rests_on": [
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it mostly lives: 500–1,900 m",
+   "key_sha256": "4f9626c12144d5458757380fc706b6ab7b755bb6e4782fa707c43c6500c0f008",
+   "note": "\"primarily found in […]\". The figure, the unit and the hedge (\"mostly\") all match.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It probably lives higher up when it is breeding, and lower down when it is not.",
+   "key_sha256": "546a0909df98ab08ca91b77db3d04d5b8890e994ea5fc0566b7c5207ed05a565",
+   "note": "\"likely inhabiting higher […]\". The hedge is kept as \"probably\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar, which it takes from flowering plants.",
+   "key_sha256": "90116154b75a0a82d2e8c26648c80777e47b2ca58c5558d59a33f393747908f1",
+   "note": "The grounds say \"They feed on […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen foraging around Inga trees and shrubs, whose flowers are small and white, and around the flowers of Verbenaceae plants and of Myrtaceae.",
+   "key_sha256": "0ae7e8218b44b77060e881c4d240031f2ea1ae37c5eeb8809e2dec5861049aca",
+   "note": "The grounds say \"observed foraging around […]\". The line keeps \"observed\" as \"has been seen\" and gives the same plants.",
+   "rests_on": [
+    "wp:Foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been seen catching small insects, by a way of hunting called hawking.",
+   "key_sha256": "03441cd70d58b0052b785f6b477832aad4de0e74c885f2ea3929cb6fe46fcc7c",
+   "note": "The grounds say \"Small insects have […]\", and the line matches that, keeping \"observed\".",
+   "rests_on": [
+    "wp:Foraging/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight, coquettes pump their tails up and down in a way that marks them out.",
+   "key_sha256": "4e1d9ca670e73c0c4f82047e32322e36b83060576aa80920fad31d36befe454b",
+   "note": "The grounds say \"Coquette hummingbirds exhibit […]\". The line rightly speaks of coquettes in general, not this bird alone.",
+   "rests_on": [
+    "wp:Flight/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes them look like insects. People often mistake them for sphinx moths, which are of a similar size and live in similar places.",
+   "key_sha256": "8bce0fb1a982d00f2992b55adeb5dcde5365817eeb7b539075633f98988939b3",
+   "note": "The grounds say \"gives the birds […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Flight/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coquettes are too small to compete with other hummingbirds for food and win. So they forage over greater distances than most.",
+   "key_sha256": "42289da7e4a94d1869bf70c6a4ef56534649c5107efbd53ab817ec19c254d842",
+   "note": "The grounds say \"impossible for them […]\". The line says the same of coquettes in plainer words.",
+   "rests_on": [
+    "wp:Foraging/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird travels long distances within its forests in search of food that suits it.",
+   "key_sha256": "80ef633178f45c3c6ab6030c2600ce50f89d2b1111d6f54d75cf32a66d736b67",
+   "note": "The grounds say \"travel large distances […]\", where the ecosystems are humid evergreen or semi-deciduous forests. The line matches.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rica, Panama, Colombia, Ecuador, Peru and Bolivia are each filled whole, though the sentence places the bird only on mountainsides there, on the Pacific and the Caribbean side. Brazil is not filled: the sentence gives its west only as a place where the bird has been reported, at least once.",
+   "key_sha256": "ff999d919e3702e9dd4f24f0e38952ba67facb7abf04737e1730618632ef38b4",
+   "note": "The legend shows Lives for the six countries the sentence names as \"Pacific and Caribbean […]\". Western Brazil has only \"at least one observation ... reported\" and is not filled, and the line describes all of this rightly.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on mountainsides in six countries: Costa Rica, Panama, Colombia, Ecuador, Peru and Bolivia. These are slopes of the Pacific side and of the Caribbean side.",
+   "key_sha256": "43f92085bf434104135c5e6615a7367ba1a47993af8efbc0f10fc701c1b33e24",
+   "note": "The grounds say \"inhabits the Pacific […]\", which are the same six countries. Brazil is only a reported sighting, so the line's \"six countries\" holds.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From western Brazil, too, at least one sighting of it has been reported.",
+   "key_sha256": "5ffd7b4ba6ad8f12060719bd05bc7cb803a65a634032c4ff214944ca055312b9",
+   "note": "The grounds say \"at least one […]\", and the line keeps both the hedge and the place.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico, in one small part of Guerrero and nowhere else, lives a coquette extremely like this one.",
+   "key_sha256": "97928de8f39e511b5e21cc9b01f8396af3a6014af43d72c100540877a4217b1b",
+   "note": "\"An extremely similar […]\" carries \"in one small part of Guerrero and nowhere else\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What to call it is debated: some bird experts list it as a species of its own, Lophornis brachylophus, but it has also been counted as a subspecies of this bird.",
+   "key_sha256": "fbd5dc66cb5f34e7a9bc62973a4d403407dca903b81b781734a50a9a15325ae4",
+   "note": "\"taxonomic classification is […]\" matches the line.",
+   "rests_on": [
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is rare, yet its numbers seem to be holding steady.",
+   "key_sha256": "dab82f226fac7aa4763d8cbccd64d81c2888b89727c3059b7a1f0727f011654a",
+   "note": "\"is rare yet […]\" keeps the hedge as \"seem to be holding steady\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because it is so small and there are so few, it is seldom seen even in its home region.",
+   "key_sha256": "a76774ff2e439cb2c75aa146be2ab434ce74b544da56ac1ace81f9281a7c676b",
+   "note": "\"Due to its […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For South America’s birds, losing their homes as forest is cut down is a big problem.",
+   "key_sha256": "45351dc8d6c9bf6b2206b90b5c85436ac4293d0830be5e4f64eb5d1f27b1269b",
+   "note": "\"habitat loss due […]\" matches the line.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is hurt less by it, because it feeds in open places and in forest clearings.",
+   "key_sha256": "4f9be2974363c14558ea348f0cde8c7784e70042e0e2bb852908d8791ca7ca69",
+   "note": "\"since the rufous […]\" matches the line.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has yet seen this bird mate or lay an egg.",
+   "key_sha256": "7952f3c703fe6034ff395d4cbc9d3aba1fa62aaf7f635fd8d38530d8d215b506",
+   "note": "\"no mating or […]\" matches \"Nobody has yet seen\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it flies, its fast-beating wings make a quiet hum.",
+   "key_sha256": "7453ffb812aed6791571f5d323fc4ae838da991d2b51252ca512be71e42e61b4",
+   "note": "\"Their rapid wingbeats […]\" matches the line.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird itself is mostly silent.",
+   "key_sha256": "a0d625b8e8c8008be0e84930c092bf5600273b7b023c770a6a80f3f21b57246c",
+   "note": "\"primarily silent\" is kept as \"mostly silent\"; the line leaves out the recorded calls, which is allowed.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "René Lesson, a French naturalist and surgeon, identified this bird in 1839.",
+   "key_sha256": "0908c8b0d21d4267a0596fb36b8394a65fba7907cc7aed7c7647ce6310ef7ff3",
+   "note": "\"identified by Lesson […]\" gives the year and the act. The full name and \"French naturalist and surgeon\" come from the article's other sentence on the genus, where the same Lesson is named as René Lesson.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1829 he had been the first to identify its genus, Lophornis.",
+   "key_sha256": "de04c43eb84cfd46027cd8f5a774f104138f93803f5336059a388578afb9ea75",
+   "note": "The ground says the genus Lophornis \"was identified first […]\", which the line carries, taking \"he\" to be Lesson.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several hummingbirds belong to this genus. They are extremely small and are spread over Central and South America.",
+   "key_sha256": "32da83f7e15a189a33152e7e4e8b3d1dac54b7a921652345985a99be2ab1e9a7",
+   "note": "\"includes a number […]\": \"several\" is a fair plain word for \"a number of\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "People think its close relative is the tufted coquette.",
+   "key_sha256": "127cc5e997c2f9a3f95773a9c103c597dbbc3d3d6ae859cd4e9a54c13832291e",
+   "note": "The ground says it \"is thought to […]\". \"Its close relative is\" can be read as naming the one close relative, which the ground does not say.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hummingbird. Its family, the Trochilidae, takes in every kind of hummingbird alive today.",
+   "key_sha256": "b27a81ef52aaa3ef7125259b4b83a0ec76c88e5aa25cba333c303ab04dd5fab6",
+   "note": "\"a bird in […]\" and \"a species of hummingbird\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives one span for it, which is smaller than the bird’s length. Read for it: Wikipedia, “Rufous-crested coquette”, the revision of 29 March 2026: one wingspan, 4.0 to 4.5 cm, less than the length that the same sentence gives (6.4 to 7.0 cm); this page does not show it. Wikidata, item Q199087, as it stood on 13 November 2026: no wingspan.",
+   "key_sha256": "7fb1ab25bff3ef2268399eb2e73ab0743bb3be6f083a7e07f627beba34614272",
+   "note": "Description/p1/s1 gives \"6.4 cm to […]\": one span, smaller than the length, as the line says. Wikidata has no P2050."
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Rufous-crested coquette”, the revision of 29 March 2026: nothing in it gives a number of eggs; one sentence says that no egg laying has been seen in this species so far. Wikidata, item Q199087, as it stood on 13 November 2026: no clutch size.",
+   "key_sha256": "c10b0e6d0f8e13aeec574762264ca2913a210efa2e41cd9f666873b31dcd354b",
+   "note": "No number of eggs stands anywhere in the article, its box or its captions. Reproduction/p1/s1 says \"no mating or […]\". Wikidata has no P7725."
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which names the six countries of the first line below. Each is filled whole, though the bird lives only on mountainsides there. Brazil, with the report from its west, is not filled. Nor is Mexico: the look-alike of Guerrero, in the second line below, may be a species of its own.",
+   "key_sha256": "91070cc6dde05d4494f521f92c2dcb68f903e0e84c95f36615778242ea249dd8",
+   "note": "\"inhabits the Pacific […]\" carries the six countries filled whole and the mountainside limit. \"at least one observation ... in western Brazil\" carries the Brazil report. The Guerrero sentences carry the look-alike that \"some ornithologists list\" as its own species.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "34f2d5e8c86b6b76cea9656f296892bbbe4f7e83ad51f4d822ad2711356382d1",
+   "note": "\"The species inhabits the ... mountainsides of ... Costa Rica\": the sentence names a part of the land where it lives, and by the rule the part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8859fbe1763dfd86087262f9c152c78d230c531e51e3e731b5e6cf922b314d8a",
+   "note": "\"The species inhabits the ... mountainsides of ... Panama\": the sentence names a part of the land where it lives, and by the rule the part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "88e2e1a1343ebb6309a9e6a13e191dac8f591b13775740aa83aae65d0e8c0118",
+   "note": "\"The species inhabits the ... mountainsides of ... Colombia\": the sentence names a part of the land where it lives, and by the rule the part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "602cd94db23ed003b8db3391b61abf4e6919a6f07c9513959755d8b9eee87a22",
+   "note": "\"The species inhabits […] ... Ecuador\" says the bird lives in Ecuador. It names only a part of the land (its mountainsides), which the page's rule lets fill the whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "59efd271ddbc295ff6694c117ccf4919850211776cbd96d43893dfaeeb60fa9f",
+   "note": "\"inhabits the Pacific […]\" says the bird lives in a part of Peru. The rule lets that part fill the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c98b20e3ece8e0049ae8cf1eb4565987e15a984251f8a0f41424b307e5eebaff",
+   "note": "\"inhabits the Pacific […] ... Bolivia\" says the bird lives in a part of Bolivia. The rule lets that part fill the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d05d441e39885e9dde6a5c24c5265948d13623faf534a061400bde5c978211a8",
+   "note": "\"the IUCN red […]\" states the same status as Wikidata's and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s spiky crest",
+   "key_sha256": "13512ae79085ac446daa198b68f1574cfd90a1270d5b445d6f5645cba8eb9979",
+   "note": "The grounds carry the male's crest: \"striking rufous coloured […]\". The title claims nothing more; the part also speaks of the female, which a title may leave out.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7450547edad283a765450ac76c114eecea9a3487d2db612dae520d1cb342ddb3",
+   "note": "Under the title stand the length (\"6.4 cm to […]\"), the weight (\"an average of […]\") and the plumage and bill of both sexes. \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "When it feeds on nectar in humid evergreen forest, it favours clearings, roadsides and openings in the forest.",
+   "key_sha256": "569d37f5946a57319139f9644739f8de3db7163696a3a8cf115b1d8b10433896",
+   "note": "The grounds say \"They feed on […].\" The line says the same in other words and adds nothing.",
+   "rests_on": [
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophornis delattrei",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "People think it is a close relative of the tufted coquette.",
+   "key_sha256": "78fae28f361ffb754cfe0326029740e1367dbff9540547cdee6e0471e5212ce1",
+   "note": "The grounds say it \"is thought to […].\" The line keeps the hedge with \"People think\", and \"a close relative\" matches \"closely related\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  }
+ ]
+}

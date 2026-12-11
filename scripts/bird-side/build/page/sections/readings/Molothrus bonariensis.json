@@ -1,0 +1,764 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds no nest of its own. Its eggs are laid in nests that belong to other kinds of bird, and its young depend wholly on those birds for care.",
+   "key_sha256": "47a85cb1fa41f7773d210e5e1cce729347dacdb943e1fd4b9e0d0a15e7fd7567",
+   "note": "The grounds say \"Female shiny cowbirds […]\", that it lays \"in the nests […] that \"their offspring rely […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Brood_parasitism/p1/s1",
+    "wp:Brood_parasitism/p2/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "hosts",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its hosts: about 250 species",
+   "key_sha256": "adc0aac9399d0cb5a87d996e678838ce7ead0f247cc1a5e1cd07165de1e975e6",
+   "note": "The grounds say \"have about 250 […]\"; the line keeps the number and the hedge \"about\".",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One December, one of the writers of a book of 1888–89 collected ten nests of the Scissor-tail from his trees. They held 47 eggs: 12 of the Scissor-tails and 35 of the Cow-birds.",
+   "key_sha256": "257284d672c22c7716eb3792de7d70948900f126b664a8360fc3b6c1b6c02d6b",
+   "note": "The book of 1888–89 by Sclater and Hudson has \"One December I collected ten nests of the Scissor-tail … from my trees; they contained a total of 47 eggs, 12 of the Scissor-tails and 35 of the Cow-birds\". The \"I\" is one of its two writers.",
+   "rests_on": [
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several females often lay in one nest, the book says, so that the number of eggs frequently makes incubation impossible.",
+   "key_sha256": "894b4ad89b67055c0608027dd32236c2351d919e944382750d58e60af4260806",
+   "note": "The line follows \"Several females often lay in one nest, so that the number of eggs in it frequently makes incubation impossible\" and keeps both \"often\" and \"frequently\".",
+   "rests_on": [
+    "nest13"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "len-min",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, smallest subspecies (minimus): 18 cm",
+   "key_sha256": "fd01bbe122e0e148d13bab9f2ac57bd0424a2fff5930307659b685aa3b78db87",
+   "note": "The grounds say \"Sizes range from … 18 cm (7.1 […])\". As the low end of the range, minimus is the smallest subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "len-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, largest subspecies (cabanisii): 22 cm",
+   "key_sha256": "cd6df7f15188ae717ad147d022ab66c7c6da99e7476657c47282a9e5f65afe6e",
+   "note": "The grounds say the range runs \"to 55–65 grams … and 22 cm […])\". As the high end of the range, cabanisii is the largest subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "w-min",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, smallest subspecies (minimus): 31–40 g",
+   "key_sha256": "e8fa3cc27e4cd1f18a3608b7e0f25c9f00e72dba61a6127f224ccdd1d967d572",
+   "note": "The grounds give \"31–40 grams […] … (M. b. minimus)\" at the low end of the size range.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, largest subspecies (cabanisii): 55–65 g",
+   "key_sha256": "9fafa31982a3466f8e578fe61a8360199757f2a78dc1e218d828cb25ff540793",
+   "note": "The grounds give \"55–65 grams […] … (M. b. cabanisii)\" at the high end of the size range.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is black all over, with a purple-blue shine. The female is smaller and dull brown, sometimes paler underneath.",
+   "key_sha256": "9122ae67c524244927bcf88239a3f474a3265f7f1855cfa995a9acbcf9cda607",
+   "note": "The grounds say \"Males are all […]\" and \"The female is […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1888–89 on the birds of Argentina gives a total length of 7·5 inches.",
+   "key_sha256": "b94815d14697dfc720943f36cc3cecb234bf947e19b5ee9b45dc1ae3780636b5",
+   "note": "The book gives \"total length 7·5 inches\", but in a description of a bird that is \"Uniform shining purplish black\", which seems to be one plumage only, likely the male. The line gives the figure as if it held for the bird in general.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes with open country: open forests, cultivated land, and land that farming or the felling of forest has disturbed.",
+   "key_sha256": "59418f59ed1b324ce9dabcd3fc4810a019184ffc7c16e8d908f81def7fb3e326",
+   "note": "The grounds say 'associated with open […]' and 'open areas such […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not breed in dense forests, or high up, as in mountains.",
+   "key_sha256": "53b430638f894aa969527f72b785f1f68ddd442dcb3c4697a5f3ef3ac58bf37b",
+   "note": "The grounds say 'breeds in most […]'. The line restates the exceptions only.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats seeds, insects and other arthropods. It has also been recorded looking for grain in cattle troughs.",
+   "key_sha256": "51eb60d589415cfb3c0c0dea20307e73d4bddaa8f791c465082229ae05b79248",
+   "note": "'Mostly' keeps the source's 'mainly' for 'insects, other arthropods […]'. The line also keeps 'recorded foraging for […]'.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says they follow the domestic cattle about the pastures, eager to snatch up the small insects exposed where the grass is cropped close.",
+   "key_sha256": "c0f9759a34ea3d2e97e6680d16dbaeeeec0963befe20f9381d8d5c7e4fcc29ab",
+   "note": "Both sentences are from Argentine Ornithology, 1888–89, which the line correctly calls a book of 1888–89. The line joins 'follow the domestic cattle about the pastures' with 'eager to snatch up the small insects exposed where the grass is cropped close'. This drops the detail of grouping near the mouth while the animal grazes, but adds nothing.",
+   "rests_on": [
+    "habits1",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Frequently, it says, a dozen or more may be seen perched along the back of a cow or horse.",
+   "key_sha256": "dc13b00c9c4958a52b37aab09da36b88c4991eff07e4eaa88c324326215a3bec",
+   "note": "The line keeps 'frequently a dozen or more birds may be seen perched along the back of a cow or horse' with its hedges intact.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Incubation of its eggs: about 10–11 days",
+   "key_sha256": "d4c909748b2e0b48d2a0936952a086b30bf6e7f8adff535fd040c8d78c2fd233",
+   "note": "The source says 'a short incubation […]'. The hedge, number, unit and span all match.",
+   "rests_on": [
+    "wp:Host_response/p2/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "incub-host",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Incubation, rufous-collared sparrow (a main host): 12–13 days",
+   "key_sha256": "65021419e67f258dd4f7dd9651fac6334e5302101db23d120711af665f86d6db",
+   "note": "The source says 'One of their […]'. 'A main host' matches 'one of their […]', and the figure matches.",
+   "rests_on": [
+    "wp:Host_response/p2/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are ovate, and either spotted or plain. Usually they are white, though sometimes tinged buff, light gray or light blue.",
+   "key_sha256": "3b767ac2551678a6c0286c53ed8cb69a12e32119d790aab14ceaedb3ee48820d",
+   "note": "The grounds say 'ovate', 'spotted morph or […]', and 'usually white ... sometimes ... light blue, light […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds no nest. She prefers hosts whose nests are enclosed, such as nests in holes.",
+   "key_sha256": "12b750f964082d953d6f14b340cab5c05021578e4cf50f60ef59299c74ecdebc",
+   "note": "The source says 'do not build nests' and 'preferentially select hosts […]'. 'Prefers' and 'holes' are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Brood_parasitism/p2/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females find nests by active search, and by silently watching the hosts. Then they fly noisily around to flush the host off the nest.",
+   "key_sha256": "8b8f008720b94db099b9a2d3ee461a28da4ee6f9863aaf0926d419a03e571b28",
+   "note": "The grounds say 'look for host […]' and 'flush the host […]'.",
+   "rests_on": [
+    "wp:Brood_parasitism/p2/s1",
+    "wp:Brood_parasitism/p2/s2",
+    "wp:Brood_parasitism/p2/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it lays before the host begins. That, and its shorter incubation, lets its chick hatch before the host’s eggs do.",
+   "key_sha256": "ad7dcb8c4f011d2040b6e5f1d6862b95039fb71e7310382545c8f8106adbc27a",
+   "note": "Matches \"will sometimes also […]\" and \"as well as […].\"",
+   "rests_on": [
+    "wp:Host_response/p2/s6",
+    "wp:Host_response/p2/s7"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They do not form pairs of one male and one female. Each bird mates with many different partners.",
+   "key_sha256": "f912b07559d52316327b00b0bccbbb771c63abc84d3d8df19b86d71ec5098fcf",
+   "note": "\"Do not form […]\" and \"individuals will copulate […]\" carry both sentences. \"Each bird\" is a fair plain rendering of the general statement.",
+   "rests_on": [
+    "wp:Sexual_behaviour_and_courtship/p1/s1",
+    "wp:Sexual_behaviour_and_courtship/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A courting male sings as he circles a female. When the song ends he bows to her: he ruffles his feathers, arches his wings and lowers his tail.",
+   "key_sha256": "b4af12e4d610a4a7196a18fc4944a7b82ce32dcbf7466e205cc3fb5d17155cda",
+   "note": "Matches \"perform a song […]\" and \"ruffling his feathers […].\"",
+   "rests_on": [
+    "wp:Sexual_behaviour_and_courtship/p2/s1",
+    "wp:Sexual_behaviour_and_courtship/p2/s2",
+    "wp:Sexual_behaviour_and_courtship/p2/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole, though the book says only “widely distributed”; Argentina, Paraguay, Bolivia and Brazil are each filled whole for its “Hab.” line. Patagonia and Chupat are not drawn by themselves.",
+   "key_sha256": "39bbd5d6fea40b7bcf1640ffb6cd9004f1c4a1c6651a6f14a1864ae8bde1d7d4",
+   "note": "The legend and map grounds show South America filled for \"widely distributed in South America\" and the four countries filled for the \"Hab.\" line. Patagonia and Chupat are listed as \"Named in the book, not drawn\", and the line openly states that the book means only part of South America.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of South America it is a resident, there all year round.",
+   "key_sha256": "b3328c31c299c2cb7738750937beb0ec74de278707918fa512bc1dee49ac5257",
+   "note": "\"A year-round […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 1900 its range has moved north. In 1955 it spread to mainland Puerto Rico from South America; in 1973 it reached the Dominican Republic, and in 1982 Cuba. It breeds in the south of Florida too.",
+   "key_sha256": "38198c4cea944bf1ab2a72b90ce2af6d7628cc1490cef8ffb245346d72835d42",
+   "note": "Matches \"Since 1900 ... range has shifted northward\", \"breeds in southern Florida\" and \"spread from South […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Effect_of_deforestation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can harm the breeding success of its hosts: grown females can peck and kill the hosts’ eggs, and take them out of the nest.",
+   "key_sha256": "189226796c67f60a601566a15a7cf2fd6a929bd2dfb52284a7fa74ab28f4f0da",
+   "note": "Matches \"can have a […]\" and \"Adult females can […].\"",
+   "rests_on": [
+    "wp:Host_response/p2/s1",
+    "wp:Host_response/p2/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can do great harm to critically endangered species: pale-headed brush finches, for one. Its use of their nests is believed to be one important reason for their decline.",
+   "key_sha256": "7605362dc7f78927cf7f3dd933a48f4decf4ee1a49267357bd3b3acbb5651c15",
+   "note": "Matches \"can have a […]\" and \"thought to be […].\"",
+   "rests_on": [
+    "wp:Host_response/p3/s1",
+    "wp:Host_response/p3/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On rainy days, says a book of 1888–89, they are driven to the shelter of trees and will often sing together for hours, the innumerable voices making a rushing sound as of a high wind.",
+   "key_sha256": "71528757a3a4671001ef642f63eb7c5312c3c23c34283934fa02e0375bd59a30",
+   "note": "Matches the 1888–89 Argentine Ornithology passage: \"On rainy days, when they are driven to the shelter of trees, they will often sing together for hours ... a rushing sound as of a high wind.\" Dropping \"without intermission\" is only an omission.",
+   "rests_on": [
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of the writers of a book of 1888–89 believed that every female lays from sixty to a hundred eggs every season.",
+   "key_sha256": "c7adc690136bf5d120e1548a22cec75749217a3a06e9d534c485b079526e378b",
+   "note": "\"My belief is that every female lays from sixty to a hundred eggs every season\" is first-person in a two-author 1888–89 book, so \"one of the writers believed\" is correct. \"Believed\" keeps the hedge.",
+   "rests_on": [
+    "nest43"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, formally described it in 1789. He put it with the tanagers and named it Tanagra bonariensis.",
+   "key_sha256": "65b59e108f0e9b4456169eaa2470e044c1677c1a22d4e131f7cc77c391cda4ac",
+   "note": "The grounds say \"formally described in […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word, bonariensis, is Modern Latin and stands for Buenos Aires.",
+   "key_sha256": "20d18b8a432e0c036ff67b2fa35c4cf5fca04eeacc7ccef83ae81710e943c749",
+   "note": "The grounds say \"The specific epithet […]\", and the binomial is Tanagra bonariensis, so bonariensis is the second word.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Argentine Cow-bird”. It says the bird is usually called “Tordo” or “Pajaro Negro” by the Spanish, and “Blackbird” by the English-speaking Argentines.",
+   "key_sha256": "fa32bc6f422b98d9d6eee06fa1c636c02d5e661726ff05d81c69a26e9a6b98c3",
+   "note": "The 1888–89 book heads its account \"(ARGENTINE COW-BIRD.)\". It says the bird \"is usually called “Tordo” or “Pajaro Negro” by the Spanish, and “Blackbird” by the English-speaking Argentines\", and the line keeps \"usually\".",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the number of eggs in a clutch. Wikipedia has the word “clutch” only in the caption of one picture, where it is the clutch of another bird; it gives no number. Read for it: Wikipedia, “Shiny cowbird”, the revision of 30 November 2026: one caption in its section Brood parasitism names this bird in a clutch of another bird, which it gives by its scientific name; no sentence, list or caption gives a number of eggs, so there is nothing to show. Wikidata, item Q1586890, as it stood on 3 December 2026: no clutch size. Sclater and Hudson, 1888–89, pp. 72–78: none in the passages held; one of the writers gives only his belief of how many eggs a female lays in a whole season, in other birds’ nests.",
+   "key_sha256": "c75f3ee49549dda20151f1bcc9cbf177e535da3c81a22b8df551f7769c5bd07e",
+   "note": "In the article, \"clutch\" stands only in the caption \"Molothrus bonariensis in a clutch of Curaeus curaeus - MHNT\", and no part gives a number of eggs. Wikidata has no litter size. The book gives only a total for ten Scissor-tail nests and the writer's \"belief\" of \"sixty to a hundred eggs every season\", neither of which is a clutch size."
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Shiny cowbird”, the revision of 30 November 2026: no sentence, list or caption gives one. Wikidata, item Q1586890, as it stood on 3 December 2026: no wingspan. Sclater and Hudson, 1888–89, p. 72: the folded wing only (“wing 4·5”).",
+   "key_sha256": "7a909b709dac8412bacc1243cf32877a65eddc77ac08e8da96f5a952a3ae1f93",
+   "note": "No sentence, list, caption or box of the article gives a wingspan, and Wikidata has no P2050. The book gives only \"wing 4·5\"."
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "7cc61de0b54510cdfa92af8a93f49700d420d6bb18da532e8c5c11f265482ec3",
+   "note": "The page word is \"insects\", from \"diet consists mainly […]\". The picture is a scarab beetle, held as a stand-in, which the line rightly says it is.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “including Patagonia”, and the map does not draw it: named as a part of the Argentine country (“including”), not as a land of its own.",
+   "key_sha256": "9ba372509cbcfc6b732aaebee8a3000340fd5aa7b2bc45c1e5a1c7909f20e235",
+   "note": "The book says \"common throughout the Argentine country, including Patagonia\". Patagonia is named only as part of Argentina, so leaving it undrawn is correctly explained.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Chupat”, and the map does not draw it: the southern end of the range (“as far south as”), not a place of its own.",
+   "key_sha256": "adc62cf98774b3a2cd48129eda7306d9108f3c1572ca24956b9a54d2cbb2dbef",
+   "note": "The book says \"as far south as Chupat\". That is a limit of the range, not a place of its own.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America, Argentina, Paraguay, Bolivia and Brazil are filled from a book of 1888–89; Puerto Rico, the Dominican Republic, Cuba and Florida from sentences of Wikipedia’s. South America is filled whole, though the first line below has the bird in most of it, not all; Puerto Rico and Florida whole, though the sentences name Puerto Rico’s mainland and Florida’s south. The United States outside Florida, and the Caribbean as a whole, are not filled: the article has the bird there only as recorded. Patagonia, Chupat and Buenos Aires are not drawn by themselves.",
+   "key_sha256": "17ea9ed499c545a0460f8c86fc089c330c02b6c705d01920c045cac1671f5f0e",
+   "note": "The note matches the map's rule text: Lives for South America, Argentina, Paraguay, Bolivia, Brazil, Puerto Rico, Dominican Republic and Cuba, and Breeds for Florida. It matches the sentences \"mainland Puerto Rico\", \"breeds in southern Florida\", \"recorded in the […]\" and \"year-round resident […]\"; Patagonia and Chupat are listed as not drawn.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range1",
+    "range1",
+    "wp:Effect_of_deforestation/p1/s4",
+    "wp:Effect_of_deforestation/p1/s4",
+    "wp:Effect_of_deforestation/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Effect_of_deforestation/p1/s4",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “widely distributed in South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "176d9a0ab58b7d7fba9ee2228944d8d8512df2b36a1acc92f68f17ea4dfacf8e",
+   "note": "The book's words \"widely distributed in South America\" name the area and say the bird is found there, which fits Lives. Under the rule, filling the whole continent is no fault, though \"widely distributed\" means only much of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hab. Argentina, Paraguay, Bolivia, and Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ecc80414415ec9460a9a87803faebcb2a0574cd2258e47bc0a9677ce828c7605",
+   "note": "The book's words \"Hab. Argentina, Paraguay, Bolivia, and Brazil\" name Argentina as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hab. Argentina, Paraguay, Bolivia, and Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "87edf1393495534582dc8441dc84a0e2383a99356374584de42f7d055ce5f5e4",
+   "note": "The book's words \"Hab. Argentina, Paraguay, Bolivia, and Brazil\" name Paraguay as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hab. Argentina, Paraguay, Bolivia, and Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9fa783df5d7f06d0116ed9c3586827f698d02686be5895f2c99dafc088ed6e1d",
+   "note": "The book's words \"Hab. Argentina, Paraguay, Bolivia, and Brazil\" name Bolivia as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hab. Argentina, Paraguay, Bolivia, and Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a083c4c5a736edebdcedc0a23360dd2b47ca5203b96a49ef03b8da2329d658cc",
+   "note": "The book's words \"Hab. Argentina, Paraguay, Bolivia, and Brazil\" name Brazil as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Puerto Rico” is filled and listed under “Lives”, for these words of Wikipedia’s: “mainland Puerto Rico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2fb0f81758958593162e2101e1431e084e1a0c31a9e8625fe6c3f010ef553ebf",
+   "note": "\"The species spread […]\" says the bird spread there. Mainland Puerto Rico is a part of the land, and under the rule a part fills it whole.",
+   "rests_on": [
+    "wp:Effect_of_deforestation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Dominican Republic” is filled and listed under “Lives”, for these words of Wikipedia’s: “Dominican Republic”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c83b5c9c5f7f2f814488b84aef6eb009da049695bda5a5b6599b558be9176eb5",
+   "note": "\"subsequently reached the […]\" stands within the account of the species' spread, so it names the land as a place of the bird, with no hedge and no stray bird meant.",
+   "rests_on": [
+    "wp:Effect_of_deforestation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e38c41c9890a32bbf6069586efaad09fefc38eb5780acc17ce091046b1ed79cd",
+   "note": "\"and Cuba in 1982\" stands in the same account of the species' spread, so it names Cuba as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Effect_of_deforestation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Florida”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f47205cec513c1d4b1159fabe19c16a7ecca4475cf3f6746630e566a8b884613",
+   "note": "\"the United States […]\" says the bird breeds in a part of Florida. Under the rule a part fills the land whole under \"Breeds\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8e4a1f285159a43a8d3c772fe7eec33ee8be91acddafdff3ee251b52289c06e9",
+   "note": "\"critically endangered species […]\" is the status of another bird, not this one. The sentence states no other Red List status of the shiny cowbird and no newer year.",
+   "rests_on": [
+    "wp:Host_response/p3/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in other birds’ nests",
+   "key_sha256": "e31a88478a104de0433c4f0ea197ab477ab7c375feb63fc7917e2dfc53551aa2",
+   "note": "The grounds say it is \"an […]\", which the title fairly names and does not go beyond.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Brood_parasitism/p1/s1",
+    "wp:Brood_parasitism/p2/s1",
+    "wp:Brood_parasitism/p1/s2",
+    "nest14",
+    "nest13"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6c0ea18745ddb8e23295956a7c07d6cbba868706d7d1d4cbf5002f96820f57fb",
+   "note": "The title 'Size and look' stands over lengths and masses ('Sizes range from […] ... 18 cm ... to 55–65 grams ... 22 cm') and plumage ('Males are all […]'), which are size and look; it claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words only introduce what the card prints, and the card prints 'nest: none'; the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina describes a bird that is uniform shining purplish black, and gives it a total length of 7·5 inches.",
+   "key_sha256": "5a2f7f52d2eba96170dda3dd29d2c2777b3ee699af3e2082210fed6cd92e66f8",
+   "note": "The 1888–89 Argentine Ornithology says \"Uniform shining purplish black … total length 7·5 inches\". The line keeps the colour, the figure and the unit, and names the right kind of book and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f531f2dc5cd4b7fb9f5122a287978fb83435627aaddc3081b80d88d2c2cc6a0c",
+   "note": "The title \"Size and look\" stands over lengths and masses (18 cm, 22 cm, 31–40 g, 55–65 g), the colours of male and female, and the book's description. It claims nothing those grounds do not hold; that the figures are of subspecies is a matter for the lines under it, not the title.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Molothrus bonariensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789. He put it with the tanagers and named it Tanagra bonariensis.",
+   "key_sha256": "214367811e25df2ca961669aa936caf1ab3c19bf65099e303de1bc8d61398ff2",
+   "note": "The grounds say \"formally described in […]\" and \"placed it with […]\"; the line adds nothing beyond these words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "bird": "Turdus philomelos",
+ "fills": [
+  {
+   "area": "su-PMD",
+   "kind": "winters",
+   "words": "in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "winters",
+   "words": "in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "winters",
+   "words": "in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia",
+   "fact": "map2"
+  },
+  {
+   "area": "TUR",
+   "kind": "winters",
+   "words": "in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia",
+   "fact": "map2"
+  },
+  {
+   "area": "IRN",
+   "kind": "winters",
+   "words": "in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia",
+   "fact": "map2"
+  },
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "most of Europe",
+   "fact": "mapw0",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "Siberia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "From Norway it breeds (chiefly in the forest region) across Europe and Asia to Lake Baikal",
+   "why": "a span with limits: it begins at Norway, Asia is named only “to Lake Baikal”, and in the south of Europe the book ends it at the Pyrenean chain and the north of Italy; a continent filled whole would hold lands beyond those limits",
+   "fact": "nd1"
+  },
+  {
+   "words": "down to the Pyrenean chain, the north of Italy, and the Caucasus",
+   "why": "limits after “down to”: two ranges of mountains and a part of a land, which say how far south in Europe it breeds",
+   "fact": "nd2"
+  },
+  {
+   "words": "Nubia",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the Outer Hebrides",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

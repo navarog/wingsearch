@@ -1,0 +1,877 @@
+{
+ "bird": "Strix varia",
+ "slug": "barred-owl",
+ "name": "Barred Owl",
+ "sources": {
+  "wikipedia": "Barred_owl",
+  "wikidata": "Q630457"
+ },
+ "why": [
+  "The lead is the call: the article has a run of eight hoots as the usual call and gives the words people remember it by, and the 1903 book knows the bird as the commonest hooting owl. A child can try the call at once.",
+  "Where the sources give numbers they are drawn: the weights of male and female, the shares of its prey, and how many spotted owls vanished with and without barred owls close by. The map is the 1903 book’s, of an owl of the east; the lines under it tell how the owl has spread west since."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf108",
+  "alt": "An old black-and-white engraving of an owl’s head, turned to the left. The head is rounded, dark on top and without ear tufts; rings of fine lines circle a large round eye, and a short hooked bill points downward.",
+  "credit": "From Coues, 1903, p. 628, in the lower part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The eight hoots",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Eight hoots in a row, or a hoot in two phrases that falls in pitch at the end: that is this owl’s usual call.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalization/p1/s4",
+      "from": "Who cooks for you",
+      "to": "you all"
+     },
+     "lead_in": "The words most used to remember the call"
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far a call probably carries",
+       "stat": {
+        "id": "carry",
+        "fig": "0.8",
+        "unit": "km",
+        "as": "well over 0.8 km",
+        "on": [
+         "wp:Vocalization/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book calls it the commonest “hooting” owl. The strange bursts of noise heard at midnight near a farm-house or a camp-fire, it says, come from this owl more often than from the Great Horned Owl.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40–63",
+        "unit": "cm",
+        "as": "from 40 to 63 cm",
+        "on": [
+         "wp:Description/p4/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "96–125",
+        "unit": "cm",
+        "as": "from 96 to 125 cm",
+        "on": [
+         "wp:Description/p4/s2"
+        ],
+        "others": [
+         {
+          "id": "ext-book",
+          "number": "ext"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "468–812",
+         "unit": "g",
+         "as": "from 468 to 812 g",
+         "on": [
+          "wp:Description/p5/s5"
+         ]
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "610–1,150",
+         "unit": "g",
+         "as": "from 610 to 1,150 g",
+         "on": [
+          "wp:Description/p5/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is brown to grey all over, and its rounded head has no ear tufts. Bars run across its throat and upper chest; on the belly bold streaks run up and down.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "quote": "look1"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes mature forest best: mostly old woods of trees that shed their leaves, or mixed woods, and now and then conifer forest.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1b",
+      "say": "A 1903 book calls it common in the woodland of the United States, especially in the south.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s5",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s5",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a frog for “amphibians” and a beetle for “insects”. “Insects” is a 1903 book’s word; the other two are Wikipedia’s."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mammals",
+        "stat": {
+         "id": "eat-m",
+         "fig": "71.9",
+         "unit": "%",
+         "as": "71.9%",
+         "on": [
+          "wp:Diet/p3/s7"
+         ]
+        }
+       },
+       {
+        "label": "Birds",
+        "other": true,
+        "stat": {
+         "id": "eat-b",
+         "fig": "9.5",
+         "unit": "%",
+         "as": "9.5%",
+         "on": [
+          "wp:Diet/p3/s7"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of 7,077 prey animals, counted in one study that put many counts together."
+     }
+    },
+    {
+     "line": {
+      "id": "eats1",
+      "say": "It lives mainly on small mammals, most often rodents. The rodents it likes best are voles, some mice and rats of several kinds.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Mammals/p1/s1",
+       "wp:Mammals/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eats2",
+      "say": "A 1903 book says it is strong enough to prey on poultry, quail, rabbits and squirrels, as well as on humbler game, mostly mice.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction/p4/s12",
+        "from": "two or three eggs",
+        "to": "five are possible"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 2, 3, or 4",
+         "to": "eggs 2, 3, or 4"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28",
+        "unit": "days",
+        "as": "about 28 days",
+        "on": [
+         "wp:Reproduction/p4/s18"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually likes to nest in a big tree with a hollow trunk, or in the stub left where a large branch broke off. Like every owl, it never builds a nest of its own.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p3/s12"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "quote": "nest1",
+      "from": "Nest usually in a hollow tree",
+      "to": "Crow’s nest"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An egg is oval and pure white, with a slightly rough shell that is not glossy.",
+      "on": [
+       "wp:Reproduction/p4/s15"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book has the eggs laid from February to April.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Only the mother sits on the eggs, while the father gathers food for her. Once the chicks hatch she tends to sit closely over them for three weeks, and all that time he alone brings the prey.",
+      "on": [
+       "wp:Reproduction/p4/s18",
+       "wp:Reproduction/p5/s1",
+       "wp:Reproduction/p5/s4"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "Young owls exploring round the nest tree often fall to the ground. They usually manage to climb the tree again, using feet and bill and flapping all the time.",
+      "on": [
+       "wp:Reproduction/p6/s9",
+       "wp:Reproduction/p6/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Like most owls it is made mostly for the night, yet it is less strictly a night bird than many owls. When it is active by day, that is often in the early morning or near dusk, and it prefers cloudy days.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s4",
+       "wp:Behavior/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book calls it thoroughly nocturnal and says it is very seldom seen out by day, even in the thickest woods.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt",
+      "say": "It usually hunts from a perch, gliding a short way from one perch to the next until it notices prey.",
+      "on": [
+       "wp:Diet/p1/s2",
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hunt-b",
+      "say": "Its wing feathers are soft and shaped like combs, so its flight is as good as silent when it hunts.",
+      "on": [
+       "wp:Description/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eyes",
+      "say": "Its eyes are very large and take in as much light as they can, so it sees better at night.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "occurring in some parts of the Dominion of Canada",
+       "to": "occurring in some parts of the Dominion of Canada"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "eastern North America",
+       "to": "eastern North America"
+      },
+      "why": "a part of a continent, told by a direction; of the lands the book goes on to name in it, Canada is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "common in woodland of the U. S.",
+       "to": "west to Colorado"
+      },
+      "why": "the book sets the west of this land apart, where another owl takes its place; filled whole, the land would hold that west. “West to Colorado” is a limit"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "replaced in Western U. S.",
+       "to": "to the Pacific"
+      },
+      "why": "the book says the bird is missing there: another owl takes its place"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Eastern United States"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Canada is filled whole, though the book has the owl only in some parts of it. The United States is not filled for the book, which has another owl take its place in the west of that land, from the Rocky Mountains to the Pacific; it is filled for a sentence of Wikipedia’s.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "Canada is filled from a book of 1903, the main part of the United States for a sentence of Wikipedia’s that names its east; each is filled whole. Alaska is not filled: a line below names only its south-east.",
+    "of": [
+     "map2",
+     "mapw1",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It belongs largely to the east of North America: it is found across most of the United States’ east and in much of Canada’s south.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the last hundred years or so it has spread west by itself, across southern Canada, and has reached North America’s West Coast.",
+      "on": [
+       "wp:Range_expansions/p1/s1",
+       "wp:Range_expansions/p1/s4",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In the west it has also pushed north, as far as the south-east of Alaska and the far south-west of Yukon.",
+      "on": [
+       "wp:Range_expansions/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The Great Plains once had too few trees, which presumably held it back. Then settlers put out wildfires and planted trees, and the forests that grew let the owl move west.",
+      "on": [
+       "wp:Range_expansions/p1/s2",
+       "wp:Range_expansions/p1/s4",
+       "wp:Range_expansions/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Among North America’s owls it ranks with the commonest. By one estimate there may be up to 3 million of them in the world.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the west it counts as an invader. It is thought to share the blame that the northern spotted owl, a native owl there, has lately declined.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Barred_owl_and_northern_spotted_owl/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A draft plan of December 2023, from the Fish and Wildlife Service of the United States, would encourage Pacific Northwest hunters to shoot over half a million of these owls. The aim: to help native animals, the spotted owl above all.",
+      "on": [
+       "wp:Barred_owl_and_northern_spotted_owl/p2/s7",
+       "wp:Barred_owl_and_northern_spotted_owl/p2/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Spotted owls that went missing and were not seen afterwards, where barred owls had moved to within 0.8 km of their nest area",
+        "stat": {
+         "id": "gone-with",
+         "fig": "39",
+         "unit": "%",
+         "as": "39%",
+         "on": [
+          "wp:Barred_owl_and_northern_spotted_owl/p1/s9"
+         ]
+        }
+       },
+       {
+        "label": "Spotted owls that went missing and were not found afterwards, where there were still no barred owls",
+        "other": true,
+        "stat": {
+         "id": "gone-without",
+         "fig": "11",
+         "unit": "%",
+         "as": "11%",
+         "on": [
+          "wp:Barred_owl_and_northern_spotted_owl/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Once, in New England, the stomach of a shot barred owl held a long-eared owl, and inside that owl was an eastern screech owl.",
+      "on": [
+       "wp:Interspecies_predatory_relationships/p5/s8"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A 1903 book already says that it occasionally turns cannibal and devours small owls.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To catch fish it may walk into shallow water. Older accounts tell of these owls visiting the holes that people fishing had made in the ice.",
+      "on": [
+       "wp:Diet/p1/s13",
+       "wp:Other_prey/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "By several accounts it defends its nest fiercely against people, and is even reported to have knocked some out of trees.",
+      "on": [
+       "wp:Reproduction/p5/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word “barred” is for the dusky marks on its underside, which look like bars. Its scientific name, Strix varia, comes from the varied directions those marks take.",
+      "on": [
+       "wp:Basics/p1/s2",
+       "wp:Basics/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book lists it under the scientific name S. nebulosa, from the Latin for “clouded”, and gives it four English names: Barred Owl, Hoot Owl, Rain Owl and American Wood Owl.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its best-known call has earned it the nickname “old eight-hooter”.",
+   "on": [
+    "wp:Vocalization/p1/s5"
+   ],
+   "why": "the page ran long; Its names gives “eight hooter”"
+  },
+  {
+   "say": "The female is the bigger bird, as with most birds of prey; males of one population sometimes weigh a third less.",
+   "on": [
+    "wp:Description/p4/s6",
+    "wp:Description/p5/s3"
+   ],
+   "why": "the page ran long; the two rows of the weight ruler show it"
+  },
+  {
+   "say": "Whatever the region, water of some kind is frequently near: the banks of a stream, or swampy ground.",
+   "on": [
+    "wp:Habitat/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Suburbs can be ideal for it, recent studies show; to breed and to roost it must have a few big trees at the least.",
+   "on": [
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p2/s5"
+   ],
+   "why": "the page ran long; Habitat keeps the forest and the book’s woodland"
+  },
+  {
+   "say": "In winter it may eat almost nothing but rodents.",
+   "on": [
+    "wp:Mammals/p1/s3"
+   ],
+   "why": "the page ran long; the line above it names the rodents"
+  },
+  {
+   "say": "Insects were 6.5% and amphibians 6.0% of the 7,077 prey animals of the same study.",
+   "on": [
+    "wp:Diet/p3/s7"
+   ],
+   "why": "the ruler keeps the two largest shares; both foods stand under pictures"
+  },
+  {
+   "say": "A 1903 book adds frogs and other reptiles, insects, and sometimes crustaceans and fish to its food.",
+   "on": [
+    "food1"
+   ],
+   "why": "a list; “insects” stands under a picture, and the fishing is a fun fact from the article"
+  },
+  {
+   "say": "It tends to guard a territory at every time of year and does not normally migrate.",
+   "on": [
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p4/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its eyes are dark brown, but outdoors they may look deep black; a 1903 book has the iris black and the bill yellow.",
+   "on": [
+    "wp:Description/p1/s9",
+    "look0"
+   ],
+   "why": "the page ran long; the difference is told in the doubts"
+  },
+  {
+   "say": "By day it often sits hidden in the thick leaves of a tree, often 5 m or more above the ground.",
+   "on": [
+    "wp:Behavior/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Today a large part of British Columbia is its home, and it is widespread in Washington, in the west of Oregon and in the north of California.",
+   "on": [
+    "wp:Range_expansions/p2/s4",
+    "wp:Range_expansions/p2/s9"
+   ],
+   "why": "a list of lands, all inside the two filled countries; the line on the West Coast says it shorter"
+  },
+  {
+   "say": "It may range into Mexico’s middle and south, but those owls are now often counted as another species.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "hedged twice in its sentence; not a line for a child, and no fill for the map"
+  },
+  {
+   "say": "The oldest wild barred owl on record lived just over 24 years; one in captivity reached just over 34.",
+   "on": [
+    "wp:Longevity_and_parasitism/p1/s2",
+    "wp:Longevity_and_parasitism/p1/s4"
+   ],
+   "why": "a record alone is no fun fact, and Conservation is full"
+  },
+  {
+   "say": "It has been seen to plunge into snow after voles in their tunnels underneath.",
+   "on": [
+    "wp:Diet/p1/s10"
+   ],
+   "why": "three fun facts were chosen before it; this one needs more explaining"
+  },
+  {
+   "say": "One ate a newt whose poison is often deadly, and apparently lived.",
+   "on": [
+    "wp:Other_prey/p2/s4",
+    "wp:Other_prey/p2/s5"
+   ],
+   "why": "one bird, once; three fun facts were chosen before it"
+  },
+  {
+   "say": "A hollow may be used again for years: one saw barred owls for as long as 25 years.",
+   "on": [
+    "wp:Reproduction/p3/s9"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "The young leave the nest when around 36 to 39 days old.",
+   "on": [
+    "wp:Reproduction/p7/s1"
+   ],
+   "why": "the sentence says “fledging”, which would need explaining; Nesting is full"
+  },
+  {
+   "say": "Benjamin Smith Barton, a naturalist of Philadelphia, was the first to describe it, in 1799.",
+   "on": [
+    "wp:Basics/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean"
+  },
+  {
+   "say": "A 1903 book: toes feathered nearly or quite to the claws; wing 12.50–13.50, tail 9.00–10.00.",
+   "on": [
+    "look0",
+    "size1"
+   ],
+   "why": "bare figures without a unit, and details not for a child of ten"
+  },
+  {
+   "say": "A 1903 book gives the eggs as subspherical, about 2.00 × 1.75.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a bare figure without a unit; the article’s line tells shape and colour"
+  },
+  {
+   "say": "Barred and spotted owls now and then breed with each other.",
+   "on": [
+    "wp:Barred_owl_and_northern_spotted_owl/p4/s1"
+   ],
+   "why": "Conservation is full; the article itself counts it a small matter beside the rivalry"
+  },
+  {
+   "say": "Among its natural enemies the worst is likely the great horned owl.",
+   "on": [
+    "wp:Interspecies_predatory_relationships/p4/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Audubon painted it for his Birds of America (Plate 46), with a grey squirrel that it threatens.",
+   "on": [
+    "wp:In_art/p1/s1"
+   ],
+   "why": "about a picture this page cannot show"
+  },
+  {
+   "say": "Other names for it are northern barred owl and striped owl and, less formally, eight hooter or hoot owl.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long; the 1903 book’s line gives “Hoot Owl”"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The call: the article gives the usual call as eight hoots and then, after an “or”, a two-phrase hoot that falls in pitch at its end. A second reader would not have the eight hoots alone, so the lead says both. The words people remember the call by are shown as Wikipedia’s, in a block: nine words.",
+  "Night or day: the 1903 book calls the owl thoroughly nocturnal and very seldom seen by day; the article has it less strictly a bird of the night than many owls. Both are shown under Behaviour, the book’s as the smaller line.",
+  "The clutch: the article has two or three as normal and up to five as possible, the 1903 book 2, 3, or 4. Both are shown; the article’s stands in its own words, since a bare “2–3” lost the “normally” and a second reader doubted it. Wikidata’s “litter size” is 3.2, a number with a fraction, and is not shown.",
+  "The length and the wings: the book’s 18.00–20.00 and about 44.00 (inches; 45.7–50.8 cm and about 111.8 cm) lie inside the article’s spans and stand behind the “i”. Wikidata’s wingspan of 109 cm rests on a work this site links and never copies; it is not shown. The card prints 107.",
+  "The eyes: the article has them dark brown, looking black out of doors; the book says “iris black”. Neither is on the page; the candidates keep both.",
+  "When the eggs are laid: the book says February to April; the article has laying typically begin in March and run through April, earlier in Florida. The book’s months stand as the book’s.",
+  "The range then and now: the 1903 book knows an owl of the east that another owl replaces from the Rocky Mountains to the Pacific. The article tells of the spread west since. The page shows both: the book’s words under the map, the article’s in the lines.",
+  "The map, the United States: a first fill of the whole land for the book’s “U. S.” was read true by one second reader; redrawn as the main part (without Alaska and Hawaii, as the other pages that rest on this book draw it), it was read false by the next: the book sets the west apart, where another owl takes its place. So the book’s words are listed as not drawn, and the main part of the United States is filled for the article’s sentence on the east of the country (a part the map’s set does not have: the land is filled whole). The article also has the owl in the north-west of the country today. The states the article names lie inside the fill and are not marked by themselves. Alaska: the article has the owl in its south-east only; it is not filled, a small part of a large land, and the line under the map says so. Hawaii is not filled.",
+  "The map, Canada: filled whole for “some parts of the Dominion of Canada”.",
+  "The map, “eastern North America”: listed as not drawn (a direction). The map as drawn, Canada and the main part of the United States, is what the build draws for “Eastern N. Am.” on its other pages. Colorado is a limit in the book (“west to”).",
+  "Mexico: the article says the owl may reach the middle and the south of Mexico, and that those birds are now often counted apart. It is not filled and not on the page; the card names Central America among its continents, which no page shows.",
+  "The book’s scientific name, S. nebulosa, is an older one; the page tells it as the book’s and adds only what the heading itself says of the word.",
+  "The plan to shoot barred owls is told plainly under Conservation, as a draft of December 2023; the article also has the first culling begin in Oregon in October 2026, which the page leaves out.",
+  "The figure 0.8 km stands twice: as how far a call carries, and as the distance in the count of spotted owls. They are two sentences of the article.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: cut to 58 statements; what was cut for length is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Barred_owl_and_northern_spotted_owl/p2/s8",
+   "why": "the status it names is the spotted owl’s, another bird’s, and under a law of the United States: no Red List status of this bird, and no year"
+  },
+  {
+   "on": "wp:lead/p2/s3",
+   "why": "it calls the spotted owl threatened, another bird: no Red List status of this bird, and no year"
+  }
+ ]
+}

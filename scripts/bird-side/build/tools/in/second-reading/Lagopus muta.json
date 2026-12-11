@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "rupes'tris",
+     "picture_has": "rupes′tris",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after 'rupes' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, points and brackets otherwise agree. The English name is set in capitals and small capitals as type style (ROCK PTARMIGAN.), read as 'Rock Ptarmigan.'.",
+   "words": "L. rupes'tris. (Lat. rupestris, relating to rupis, a rock; rupestrine.) Rock Ptarmigan.",
+   "then": "kept: the mark after “rupes” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Both sex signs (male then female) stand before ', in winter:' and before ', in summer:' as in the words; 'excepting' is divided at the line end.",
+   "words": "♂ ♀, in winter: As in L. lagopus, but a black transocular or loral stripe. ♂ ♀, in summer: Plumage, excepting much of wings, and tail, barred with blackish-brown and brownish-yellow, mostly in rather coarse zigzags, but also blotched on the back."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Length 13.00–14.75; wing 7.00–7.50; tail 4.50."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 13.00–14.75"
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The female sign and the full stop after it are both present.",
+   "words": "The black stripe on the head is usually evident at all seasons, but may be lacking in the ♀."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Ptarmigan' is divided at the line end.",
+   "words": "Arctic America, including some parts of Greenland; not S. to the U. S.; supposed not to occur from N. Labrador northward, that region being prudently reserved for L. r. reinhardti; allowed on those Aleutian islands which are not reserved by the classifiers for some other Rock Ptarmigan; N. Asia; Iceland."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The bird has never been found S. of the Gulf of St. Lawrence, or anywhere in the U. S. except Alaska."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "It is a near relative of the European L. mutus or alpinus, indistinguishable in winter plumage, separable in summer."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In North America its breeding range is practically coincident with its general distribution."
+  },
+  "eggs1-1": {
+   "same": true,
+   "words": "In the Barren Grounds, of which the Rocker is so characteristic, the eggs are laid in June and July; they resemble those of lagopus, but average fewer, usually 6–10, rarely more; they are also darker and rather smaller; size about 1.70 × 1.18."
+  }
+ }
+}

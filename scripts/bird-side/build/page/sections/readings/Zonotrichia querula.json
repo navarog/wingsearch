@@ -1,0 +1,1160 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird breeds in Canada and nowhere else. It is the only bird of which that is true.",
+   "key_sha256": "98c3076695531a26cc0977e5d658d6459b18c54202245649bb9a7b54634bf0a4",
+   "note": "Grounds: \"making it Canada's […]\". That carries both that it breeds only in Canada and that no other bird does so.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "leadn",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it Harris’s sparrow. An 1840s book calls it “Harris’ Finch”.",
+   "key_sha256": "40f2ad7e4064d4e2bfa6f380655a96c3678e39a113443c036ca64fa83568f2e1",
+   "note": "The article says \"Harris's sparrow (Zonotrichia querula)\". Audubon's Birds of America vol. 7, 1840–44, heads it \"HARRIS' FINCH\", so \"an 1840s book\" is right.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of that book and his party searched for its nest in vain. He ended by thinking that the bird goes further north to breed.",
+   "key_sha256": "85272a8bfbbf96bf480ff34c8af7f1ea7d65482135af350e2ff246bfefcd546e",
+   "note": "Grounds: \"All our exertions to discover the nest of this species were fruitless, and I concluded by thinking that it proceeds further northward to breed.\" \"Our\" carries the party.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "gap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From its first description to the first nest found: 91 years",
+   "key_sha256": "ae7d1cf2fdfcb7f2b7076b05ab2c24a1b52785a7f6077ce7bbd13c51c955b5d0",
+   "note": "Grounds: \"The first nest […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s14"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody found a nest until 1931, when the ornithologist George M. Sutton discovered one at Churchill, in Manitoba.",
+   "key_sha256": "849115d1397c8129720ea0b9ee59d5cf854dd5b7c8c6c48f5718b05e0cfe446b",
+   "note": "Grounds: \"The first nest […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s14"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because it nests in so isolated a region, it is, arguably, the sparrow of North America that has been studied least.",
+   "key_sha256": "c05e882ae1d4feb5ae8aa69a983477acc909755ddf83116deefeb46c456e6ae4",
+   "note": "Grounds: \"arguably the least […]\". The hedge \"arguably\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s13"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 17–20 cm",
+   "key_sha256": "0ace7b83901a6e52089116981e7145220a6afdd19eb87a82874f25038e8af38a",
+   "note": "Grounds: \"range in total […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 27 cm",
+   "key_sha256": "970dcdb3ecabdb08754d802e1e29f3fc886844ed0147ad37f502457dd7e75487",
+   "note": "Grounds: \"with a 27 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 26–49 g",
+   "key_sha256": "486f89d3bfd36e4f496f8413ba15e66ac4c552cccd5fb8ee41d96ae1a5c66cef",
+   "note": "Grounds: \"weigh from 26 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 1.1–1.4 cm",
+   "key_sha256": "fb3d45115f6e9b54be3669e2786f6fc0e4c32f7013af1095deb1234964eef51a",
+   "note": "Grounds: \"the bill is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the sparrows in its family, the Passerellidae, it is the largest. Other birds of that family, which do not look much like it, may be slightly larger.",
+   "key_sha256": "7fa6fd7871611cf877b866491d13d9cffb60de171fc8bb33ac1dbf0ea10b2488",
+   "note": "Matches 'the largest of […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding plumage its bill is a showy pink. Throat, face, crown and upper breast are black, against the grey sides of its neck and head. Outside the breeding season a grown bird looks buffier, with less black or none.",
+   "key_sha256": "7c2edfbf12d059a4935959da4adb8250ff13aaf778d42c9fd0652f538a811a0a",
+   "note": "Matches 'conspicuous pink bills […]' and 'more buffy… with reduced or […]'. Leaving out the scalloping is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "lookb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book describes an adult male with a dusky bill and a black head and throat, the black running down in streaks onto the breast.",
+   "key_sha256": "aea5c00bfb7820e3ff4157f840405f817f3c8119f869e38c0d6d67d8c7a3a377",
+   "note": "Audubon's Birds of America, vol. 7, 1840–44, says 'Bill dusky; head and throat black, descending by streaks of the same colour on the breast'. The source is rightly called an 1840s book.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it picks stunted forests of conifers and the scrub beside them, above all places in the great boreal forests where spruce stands meet mossy bogs.",
+   "key_sha256": "e2a6fadefbbc0de650c7c1be632ea8a53e5dbd63a3c79abb6ef68b09f8af2a15",
+   "note": "Follows 'breeds in stunted […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it nests close to where trees stop growing in the north, between forest and tundra.",
+   "key_sha256": "96830e7a43f9b8f7562e9e3941853a3409305e0a332a177c491ba4d1867bf459",
+   "note": "Follows 'often nest near […]', and the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration it passes mainly through tallgrass prairies. Its winter homes are hedgerows, open woodlands with their clearings and edges, dense riverside thickets and the surroundings of brush piles.",
+   "key_sha256": "b168029db1ea2b920a3a76052410d6e1fb271171074f8a757289f7f2fb732d4e",
+   "note": "Follows 'migrates mainly through […]'. The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In wintertime it is a regular guest at feeders, in gardens of suburbs and of the countryside.",
+   "key_sha256": "9d781af5d5cc21c9a7dfe7b33566d534f218f1a201003e78d368bbe7d24d6bb2",
+   "note": "Follows 'regularly occurs at […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "seedshare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds, in the stomachs of breeding birds: 66%",
+   "key_sha256": "f14cbedb5beaacb61e088cbae81817c8774c7d3bcc9deb13438bb3af2d8848ad",
+   "note": "Follows '66% of stomach […]'.",
+   "rests_on": [
+    "wp:Feeding_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "ground",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Foraging seen in nesting time: gleaning from the ground: 85%",
+   "key_sha256": "9d7cc10c7354c19bfe8873c6c67ec640c8b3059f42d909b8458ab7983fa2cf6c",
+   "note": "Follows 'Observed foraging during […]'.",
+   "rests_on": [
+    "wp:Feeding_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The seeds that breeding birds eat come largely from sedges, grasses and bulrushes. Fruits matter too while it breeds: mountain bearberry, black crowberry and several kinds of Vaccinium, for the most part.",
+   "key_sha256": "83f6f3b634f537e47fe6f34b3f2e20412a2d4aaca75a5c6222833759da90ff46",
+   "note": "Follows 'seeds, largely of […]' and 'fruits, largely black crowberry…, mountain bearberry… and various Vaccinium species'. 'For the most part' renders 'largely'.",
+   "rests_on": [
+    "wp:Feeding_ecology/p1/s4",
+    "wp:Feeding_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between June and September the larvae of invertebrates are important food. The animal prey it mainly prefers includes spiders, cicadas, aphids, leafhoppers, moths, butterflies, bees, ants, flies and beetles.",
+   "key_sha256": "8ff8671c49c31facb0ff395aab32d2ccad093dc6650d0eafae68f055135d3e02",
+   "note": "The line matches \"Larval invertebrates are […]\" and \"The principal preferred […]\". Dropping the reason is no fault.",
+   "rests_on": [
+    "wp:Feeding_ecology/p1/s7",
+    "wp:Feeding_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its winter range it eats seeds for the most part, especially of ragweed and of Polygonum plants. It also takes grain left on farm fields: corn above all, wheat and oats too.",
+   "key_sha256": "d6829991e0bed74dfb42822f93978fbba1d6553808a902c332fca433075f4349",
+   "note": "The line matches \"eats primarily seeds […]\" and \"waste grains from […]\".",
+   "rests_on": [
+    "wp:Feeding_ecology/p1/s9",
+    "wp:Feeding_ecology/p1/s10"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "6b11b6ab720b0f5f52f5957ff723aac739c9e6e12f1d4bf2b1509e4c0ed0bd36",
+   "note": "The figure matches \"From three to […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 13.5 days",
+   "key_sha256": "b7d09c3777c637b000deb85ce458371428a6b62f43c20f65f2392e21a32d4f6e",
+   "note": "The figure and its hedge match \"The incubation stage […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: about 8–10 days",
+   "key_sha256": "17d0a4f240560c0ea119a5ace369d931e969211652d9f2317da3c09898710e27",
+   "note": "The figure and its hedge match \"The young will […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s10"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "eggw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An egg, on average: about 3.3 g",
+   "key_sha256": "bc3653b2549e727eb668a12b24fbea44debdefb52b298921ca4ba3bcb4acb105",
+   "note": "In the sentence, \"Eggs average ... in size and […]\", \"average\" is said of the size. The weight is only \"approximately\", so the name \"on average\" may claim more than the sentence says of the weight.",
+   "rests_on": [
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "chickw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick at hatching: about 3.1 g",
+   "key_sha256": "87720c9fbc458bfa2212248d5a1f0fe1ce9ab86c70b6f1c91294f6c273d4afc6",
+   "note": "The figure matches \"The chicks weigh […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s9"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "nestl",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hides its nest on the ground: in a mossy hollow among thick tufts of grass, or beneath a small conifer or a thick bush.",
+   "key_sha256": "5d15093bca221c1af38164a53e283d46278a68b780006a22cf8aa7827f2a3c92",
+   "note": "The line matches \"a well-hidden […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "nestlb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents build it: a cup of moss, lichens, grass and twigs, with a lining of fine grasses.",
+   "key_sha256": "a1a726855c92eeaabe964129bf158d882b0f271c47ff1e329dfcf06057df6ba5",
+   "note": "The line matches \"Both parents build […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "eggsl",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs vary from greenish to greyish, with more or fewer small reddish-brown spots. On average one measures 22.2 mm by 16.5 mm.",
+   "key_sha256": "218ce12e7d5d0c4504a6d5b208a5d308a2096442ca85f8e2de12a69457e3b10c",
+   "note": "The line matches \"variably greenish or […]\" and \"Eggs average 22.2 […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "eggslb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest building usually falls in the early or middle part of June. Laying usually follows by late June or in July: it hangs on when the snow of the place has melted away entirely.",
+   "key_sha256": "853005e7d7d4f53a927a6c9cedff7b108d356ce318ec8db64b00dc85606abf53",
+   "note": "The grounds say 'usually constructed in […]' and 'usually laid by […]'. The line keeps both hedges and the dependence on snowmelt.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "behg",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it looks for food on the ground, where it scratches about with vigour among leaves and soil.",
+   "key_sha256": "5b7318edeb2d7403e3a5cf1fc8abe05577a2b51cd9fef11a5de059163a2e1058",
+   "note": "'generally feeds on […]' becomes 'As a rule', which keeps the hedge.",
+   "rests_on": [
+    "wp:Feeding_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter flocks the birds keep a pecking order, one bird above the next, which decides who gets to food and to roosting places.",
+   "key_sha256": "fcb3d3965d1f0924e0d4e4f3741737e3840cf988bf42d8e533f51c6ed35b4413",
+   "note": "'maintain linear dominance […]' is plainly rendered as a pecking order, one bird above the next.",
+   "rests_on": [
+    "wp:Sociality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in rank are the oldest males, and theirs, usually, are also the largest bibs.",
+   "key_sha256": "9237a0050fde4974a5dc8b3dd0a13cc527b5db86afe2fc362888ca48c3c415e7",
+   "note": "'The most dominant […]'. The 'usually' is kept.",
+   "rests_on": [
+    "wp:Sociality/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then males have “jump fights”: the birds face off, then leap at each other, and peck, claw and beat one another with their wings.",
+   "key_sha256": "09d830b7e07af61ea07cc80e2d8625c34f7e69e969176d89d18ea6b891be41da",
+   "note": "'Jump fights between […] … facing off, then leaping … pecking, clawing and […]'. 'Now and then' keeps 'occasionally'.",
+   "rests_on": [
+    "wp:Sociality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually sings from a high perch: one whistle or several, clear, high and wavering, then a second series pitched higher or lower.",
+   "key_sha256": "553d448bd8e6ff01cfc79b3738989279628fc1ff9e0efcb21ff992b1622a9b5b",
+   "note": "'usually delivered from […]' and 'a series of […]' are both matched.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole as the winter land, though the sentence names only its Great Plains states, between the south of South Dakota and the middle of Texas. Nunavut and the Northwest Territories are filled whole as well.",
+   "key_sha256": "2d8298451e62b7627276d032ce5a17feaa15cefca765fc3da6a48de041383708",
+   "note": "The legend fills 'United States (main part)' for winters and 'Northwest Territories, Nunavut' for breeds. The line says this, and rightly notes that the sentence names only the Great Plains states from southern […].",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the north of central Canada, mainly in Nunavut and the Northwest Territories. The range reaches slightly into the north of Saskatchewan and Manitoba.",
+   "key_sha256": "a7db6cc94709c8443078be9ac2fdc2035c5a8adf6e565b2387a856af6e5ee96d",
+   "note": "'north part of […])'. 'mainly' keeps 'primarily'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it migrates to the United States: to the states of the Great Plains, between the south of South Dakota and the middle of Texas.",
+   "key_sha256": "4ee4a8826e136fbb1abbd8a6809ec5297e704848d06e92016abfb966755ab634",
+   "note": "'migrate to the […]' is matched.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sets off in spring around late February, and by May the birds reach their breeding grounds. The earliest reach the winter grounds in late October, but most come in November and early December.",
+   "key_sha256": "b1877ba73bcada3ed4a644f7cba72d6b97bc113f31c49208c3fd8255d962539f",
+   "note": "'commences around late February … arriving on breeding […]' and 'as early as […]' are matched with their hedges.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Apparently the autumn journey is the looser one: birds regularly roam Canada’s prairie provinces until hard weather drives them south.",
+   "key_sha256": "2976f61e8427cfcc6a73baafb2a4aa4016e6ab2fd8ec0224aab37458372a9a07",
+   "note": "Matches 'Apparently, fall migration […]', with the hedge kept.",
+   "rests_on": [
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says it was found on the Upper Missouri, a river, and was not abundant. The first one seen was obtained on May 4th, 1843, a little below the Black Snake Hills.",
+   "key_sha256": "5101016e8680bc0e35f2b513f002905c67e19a8c75b4b7b8ef568c7186b6bc5f",
+   "note": "Audubon's Birds of America vol. 7 (1840–44) says 'Found on the Upper Missouri. Not abundant.' and 'Upper Missouri river'. It also says 'The first specimen seen, was procured May 4th, 1843, a short distance below the Black Snake Hills.' The line calls it an 1840s book, which fits the dates shown.",
+   "rests_on": [
+    "range2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate puts all its breeding birds together at 2 million.",
+   "key_sha256": "f64eda0402ac75647321868202c47379a79fad95c4f6f2f8f81285579c16e0c5",
+   "note": "'The total breeding […].' The line keeps the hedge 'estimated'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so it was put on the “Audubon Watchlist”: the Christmas Bird Counts held each year all over North America seem to show a decline in the birds seen.",
+   "key_sha256": "23f24e804f1ffdebe130f18ef4b4587513c49883f98386f697790e31f20067b4",
+   "note": "'However … included on the […].' The line keeps the hedge with 'seem to show'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Why it has lately declined is something of a mystery. In winter it is fairly adaptable in where it lives and what it eats, and the places where it lives are isolated enough to lie beyond the reach of heavy human development.",
+   "key_sha256": "423a83e0b389c0109a9486c074720b59d6de7483fa6ea3721a02e43b1888fe28",
+   "note": "'fairly adaptable in […].' Putting 'In winter' over feeding as well is a fair reading.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range is the boreal forests’ northern edge; possibly a change of habitat there is affecting the sparrow.",
+   "key_sha256": "e773242356e90fe758df55636c93471baa30a12c9330c11fe431a96a5b61f56c",
+   "note": "'breeds on the […].' The hedge is kept as 'possibly'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1983 a banding station caught again a bird that had lived eleven years and eight months at the least: the oldest one known.",
+   "key_sha256": "8ca886481825aa2a6aa91c538a175c9564bfa6e0929359056c44013f35119a22",
+   "note": "'The oldest known […].'",
+   "rests_on": [
+    "wp:Longevity_and_mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When birds in their first winter have feathers dyed black, so that the bib is made larger than it grew, they climb in rank above other young males and above females.",
+   "key_sha256": "56a9520687f99816aaa1653bd9a2444fcb4aca2ea7d9fc48fad7cbb2786b565f",
+   "note": "'If first winter […].'",
+   "rests_on": [
+    "wp:Sociality/p1/s6"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Startled by another animal, it flies up into a tree, usually calling in alarm; the article writes the call “weenk”. Threatened by another bird, it ducks down to the ground instead.",
+   "key_sha256": "3d7cd1f1a46f9b813e2c1f5c7f37d74b75f93711b3359727d94eb7deea3faa3c",
+   "note": "'fly up into […])' and 'They duck down […].'",
+   "rests_on": [
+    "wp:Longevity_and_mortality/p1/s6",
+    "wp:Longevity_and_mortality/p1/s7"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males often gather at dusk and sing together.",
+   "key_sha256": "414c4a23a071324c6c678b4d1360ca2774985c3f415162f74ac710127a175382",
+   "note": "'Males of this […].' The line keeps 'often'.",
+   "rests_on": [
+    "wp:Sociality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name Harris’s sparrow honours Edward Harris, an American who studied birds as an amateur. He lived from 1799 to 1863.",
+   "key_sha256": "b5274219d552a30a85fd349572aee5d427fb82f7bd026f1e1c4d6d00d5f94ba7",
+   "note": "The ground reads \"commemorates the American […])\". The line restates this in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says the bird’s discovery was due to Edward Harris, a friend who had travelled with the writer to the Upper Missouri river. The writer named the bird after him, in gratitude.",
+   "key_sha256": "df3bc61de77612f3a30d49e84ebc8e38ce1476588b09f2f5956bf0630bef25ac",
+   "note": "The book says \"discovery… is due to my excellent and constant friend Edward Harris… who accompanied me on my late journey to the Upper Missouri river… after whom I have named it, as a memento of the grateful feelings\". The volume is dated 1840–44, so \"1840s book\" fits.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book’s scientific name for it is Fringilla Harrisii. The article’s is Zonotrichia querula.",
+   "key_sha256": "8f5ac30886803dc59fcd41f5467afbfb9b31ca978e27872792b98ca3526ce9a3",
+   "note": "The book has \"FRINGILLA HARRISII, Aud.\" and the article has \"Harris's sparrow (Zonotrichia querula)\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "0c6cd457034a50c8677b2747cbb551694dec8f188ce1891d5322767cacd082fb",
+   "note": "The picture under \"fruits\" is three cherries, judged a \"stand-in\". The line says only that a cherry stands for fruits.",
+   "rests_on": [
+    "wp:Feeding_ecology/p1/s4",
+    "wp:Feeding_ecology/p1/s5",
+    "wp:Feeding_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of Canada the map fills two parts alone. Manitoba and Saskatchewan are left plain: the breeding range reaches only slightly into their north; the first nest was found in Manitoba, at Churchill. The prairie provinces of the autumn wanderings are not marked, nor is North America as a whole. The Upper Missouri river and the Black Snake Hills of the 1840s book are not drawn.",
+   "key_sha256": "bcffe520e908e309c8e5c3463dd291e08de14ff0c57dd1f1cd84988abc95c8e6",
+   "note": "The map lists \"Breeds: Northwest Territories, Nunavut\". The sentence says the range is \"ranging slightly into […]\" and the first nest was \"in Churchill, Manitoba\". The prairie provinces and the book's Upper Missouri and Black Snake Hills appear only in the text, not on the map.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s4",
+    "range2",
+    "name1",
+    "wp:Reproduction/p1/s14",
+    "wp:Reproduction/p1/s13",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Northwest Territories” and “Nunavut” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Northwest Territories and Nunavut”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "93dc246ba55d2d331ff3bf604308fd216fa46df9c66d1476e6ae8b51fcb84566",
+   "note": "The sentence reads \"Their breeding habitat is… primarily the Northwest […]\". \"Primarily\" says where most of the range lies, not that the bird may be absent, so both areas are named as breeding places.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1b38869876fb8a43d3fb9a460a918aac8adea28616edfbc692acf5ceece1cb70",
+   "note": "The sentence reads \"In the winter […]\". This names a part of the land as a wintering place, which the rule lets fill the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "865331f3d8ca6ed75e2f7162795612438827f62adbc5ed929b8d2b5dfc06f8a7",
+   "note": "The sentence reads \"classified as being […]\". It gives the same status as Wikidata and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c13be0d02ccc154963016651b1b32d4a874216f482501ce59875417c4b84fedb",
+   "note": "The sentence speaks only of the \"Audubon Watchlist\", which is not a Red List status. It states no other IUCN status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird that nests only in Canada",
+   "key_sha256": "bc01f3fcc68a3a6fa2dc8503832bdc2b8a690f081c92184f721ac30cbbbd9812",
+   "note": "The ground reads \"making it Canada's […]\". That carries a bird nesting only in Canada and the only such bird.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "H:s",
+    "nest1",
+    "wp:Reproduction/p1/s14",
+    "wp:Reproduction/p1/s14",
+    "wp:Reproduction/p1/s13"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "947259d9aca999c96922a90a5a5ae81b04807f51e2d70113b5403f9cf0c0a5f4",
+   "note": "The row stands over 17–20 cm, which the sentence gives as \"total length from […]\"; \"Its length\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "20e3e5cac989f6d804ba2eb93e822469753f1d5101b91e6541c9f72fe4adcd7e",
+   "note": "The row stands over 27 cm, which the sentence gives as \"a 27 cm […]\"; \"Its wings, spread\" is a plain word for wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "342811217ad236db9ba3ca57069324e2578058e625a8e9253dbd8489c3c06e8b",
+   "note": "Everything under the title is size (length, wingspan, weight, bill, \"largest of the sparrows\") or look (breeding and non-breeding plumage, and Audubon's 1840–44 description), so \"Size and look\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s6",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The bird itself",
+   "key_sha256": "82f729d07fc40015ad7ec55cd2ef6d63bb6b2292881ba53f023dae51bce938fd",
+   "note": "The row stands over 26–49 g, which the sentence gives as weight (\"weigh from 26 […]\"). \"The bird itself\" does not say that the figure is a weight and could be read as something else, so the name is unclear.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the words simply introduce what it prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "51d81bb1f3257904b35b3c4bc802b6a8be5613b9456a7957c267fc47c8c70bd1",
+   "note": "Under the title stand the Red List status Near Threatened, the population estimate, the Audubon Watchlist and the decline, and the oldest known bird (\"at least 11 […]\"). These are conservation and life span, and the title claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4",
+    "wp:Conservation_status/p1/s5",
+    "wp:Longevity_and_mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "eggw",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "An egg: about 3.3 g",
+   "key_sha256": "dff311e456e285ff20701b28babe16ef95f61aa94d9481207faaeb394854c9a0",
+   "note": "The grounds say eggs \"weigh approximately 3.3 g\"; the line keeps the figure, the unit and the hedge (\"about\" for \"approximately\").",
+   "rests_on": [
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bird’s own weight",
+   "key_sha256": "426fca6046ca26a38043c9df35fcf80cf4530a11f4b992c11b9402cc3480a440",
+   "note": "The sentence says \"They ... weigh from 26 […]\", which is the weight of the birds themselves, as the label claims. The figure on the page, 26–49 g, matches it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The writer of that book and his party looked for its nest. “All our exertions to discover the nest of this species were fruitless”, he wrote, and he ended by thinking that the bird goes further north to breed.",
+   "key_sha256": "c3fd7afdaeb582a942efd1f63dde8d7f37e166a04c62dfe25d72eb8431cdb361",
+   "note": "Matches \"All our exertions to discover the nest of this species were fruitless, and I concluded by thinking that it proceeds further northward to breed\". The word \"our\" carries the party.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "lookb",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1840s book describes an adult male so: “Bill dusky; head and throat black, descending by streaks of the same colour on the breast.”",
+   "key_sha256": "c49e2cb87c60bbd7d0bf19bb89756ca3a69647808026c463f755614ea52dc2f2",
+   "note": "The quotation matches the \"Adult Male\" passage word for word, and the book is dated 1840–44.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Between June and September the larvae of invertebrates are important food. Among the animal prey it mainly prefers are spiders, moths, butterflies, bees, ants, flies and beetles.",
+   "key_sha256": "0c27393a9f0eca633e13e11339e72a7dc4610c69f0d42fca0c1ba1a23fb45117",
+   "note": "\"Larval invertebrates are […]\" and \"principal preferred animal […]…\" carry the line. The line names a subset of the source's list, which is allowed.",
+   "rests_on": [
+    "wp:Feeding_ecology/p1/s7",
+    "wp:Feeding_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Now and then males have what the article calls jump fights: the birds face off, then leap at each other, and peck, claw and beat one another with their wings.",
+   "key_sha256": "22e708529a0f7bacd6462663cea91bd09cc9ae00c1b68085a0a5dd3d88515928",
+   "note": "\"Jump fights\" between […]\", and the line keeps this as \"now and then\". The sequence of facing off, leaping, pecking, clawing and wing-beating matches.",
+   "rests_on": [
+    "wp:Sociality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole as the winter land, though the sentence names only its Great Plains states, between the south of South Dakota and the middle of Texas.",
+   "key_sha256": "e0bfe8e73d03c23d18770779d47d15a2b317960fdc9e920ac5b4aa85d5845fb8",
+   "note": "The legend fills \"United States (main part)\" as Winters. The sentence names only \"the Great Plains states… from southern […]\", which is just what the line says.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1840s book says: “Found on the Upper Missouri. Not abundant.” The Upper Missouri is a river. The first one seen was obtained on May 4th, 1843, a little below the Black Snake Hills.",
+   "key_sha256": "b0498251b92db7411b9d484db7f80859da861ac8ab1f90e338be4ccb1b92c6d4",
+   "note": "The line rests on \"Found on the Upper Missouri. Not abundant.\" and \"Upper Missouri river\". It also rests on \"procured May 4th, 1843, a short distance below the Black Snake Hills\", with the 1840–44 book date.",
+   "rests_on": [
+    "range2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Even so it was put on a list called the Audubon Watchlist: the Christmas Bird Counts held each year all over North America seem to show a decline in the birds seen.",
+   "key_sha256": "9cc3793131d8330f9047d762dc04e516474aae1f09bc3bce2cbafafcf70c61ea",
+   "note": "\"However, the species […]…\". The line keeps the hedge as \"seem to show\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1840s book says the bird’s discovery was due to Edward Harris, a friend who had travelled with the writer to the Upper Missouri river. The writer named the bird after him, “as a memento of the grateful feelings” he would always have for a friend so kind and generous.",
+   "key_sha256": "fa015a45348bb55f2ea207e6214ec1b5232bc8bcad21d3075d02a25bd0d04cda",
+   "note": "\"due to my excellent and constant friend Edward Harris… who accompanied me on my late journey to the Upper Missouri river… named it, as a memento of the grateful feelings\" carries the line.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of Canada the map fills two parts alone. Manitoba and Saskatchewan are left plain: the breeding range reaches only slightly into their north; the first nest was found in Manitoba, at Churchill. The prairie provinces of the autumn wanderings are not marked, nor is North America as a whole. The Upper Missouri river and the Black Snake Hills of the 1840s book are not drawn.",
+   "key_sha256": "6c9017ca75624eb4838e9d0ccd6d8bd6984e6f4dbfd7f3dc21b24da130c343cb",
+   "note": "The map fills only Northwest Territories and Nunavut in Canada, and Manitoba and Saskatchewan get only \"ranging slightly into\". The first nest is at \"Churchill, Manitoba\", and the prairie provinces and the book's places are unmapped as the note says.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s4",
+    "range2",
+    "name1",
+    "wp:Reproduction/p1/s14",
+    "wp:Reproduction/p1/s13",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "The bird that nests only in Canada",
+   "key_sha256": "5167da6e16886b7f674056ef05cd58768ccce33102d17afaec2cc5cf76533e20",
+   "note": "\"making it Canada's […]\" carries a title saying the bird nests only in Canada.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "H:s",
+    "nest1",
+    "wp:Reproduction/p1/s14",
+    "wp:Reproduction/p1/s14",
+    "wp:Reproduction/p1/s13"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1909c573b6fdce33656ea63f52f568450c783e99e29bc24bbfd92d5974b1db17",
+   "note": "Everything under the title is about size or look: length 17–20 cm, wingspan 27 cm, weight 26–49 g, bill 1.1–1.4 cm, the size within Passerellidae, and the breeding and non-breeding plumage. The title claims nothing more than this.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s6",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "2528144cd89684b7bb39e83d3682f1caef7a39ed9f5ae6a9d75bc58d7e5527f9",
+   "note": "Under the title stand the Near Threatened status, the population estimate, the Audubon Watchlist, the declines and their possible causes, which are conservation. The \"oldest known […]\" is a longevity record and carries \"life span\".",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4",
+    "wp:Conservation_status/p1/s5",
+    "wp:Longevity_and_mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "An 1840s book says: “Found on the Upper Missouri. Not abundant.” The Upper Missouri is a river. By the book’s own account, the first one seen was obtained on May 4th, 1843, a little below the Black Snake Hills.",
+   "key_sha256": "61f1fd2324feef3b5f531803888fd454ebc4bae9f5345ae8026db89216232586",
+   "note": "The book says \"Found on the Upper Missouri. Not abundant.\" It also speaks of \"my late journey to the Upper Missouri river\" and says \"The first specimen seen, was procured May 4th, 1843, a short distance below the Black Snake Hills\". Vol. 7 dated 1840–44 carries \"An 1840s book\".",
+   "rests_on": [
+    "range2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia querula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of Canada the map fills two parts alone. Manitoba and Saskatchewan are left plain: the breeding range reaches only slightly into their north; the first nest was found in Manitoba, at Churchill. The prairie provinces of the autumn wanderings are not marked, nor is North America as a whole. The Upper Missouri river and the Black Snake Hills of the 1840s book are not drawn.",
+   "key_sha256": "b8008abe59a0dfc735e62a7e2a0baed3b6faed3e26d86fa41f96f23104752569",
+   "note": "The map fills only Northwest Territories and Nunavut in Canada, which matches \"primarily the Northwest […]\". The first nest was \"discovered 1931 […]\". Neither the prairie provinces nor the book's river and hills appear among the filled areas.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s4",
+    "range2",
+    "name1",
+    "wp:Reproduction/p1/s14",
+    "wp:Reproduction/p1/s13",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  }
+ ]
+}

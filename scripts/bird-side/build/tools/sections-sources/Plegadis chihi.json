@@ -1,0 +1,26 @@
+{
+ "bird": "Plegadis chihi",
+ "files": {
+  "sections/wikipedia/White-faced_ibis.html": {
+   "url": "https://en.wikipedia.org/wiki/White-faced_ibis",
+   "fetched": "2026-12-07T14:43:01Z",
+   "bytes": 181073,
+   "sha256": "fa720f214ffa396f092ead635668358960ed1c95377012ab25a3fa15736ab908",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q746696.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q746696.json",
+   "fetched": "2026-12-05T02:48:31Z",
+   "bytes": 139752,
+   "sha256": "631bec7e9f6a843ceab09ca4a80e2747527a6ae4d18c7adf6926444f2eccb30c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q746696.html": {
+   "url": "https://www.wikidata.org/wiki/Q746696",
+   "fetched": "2026-12-07T14:43:07Z",
+   "bytes": 513741,
+   "sha256": "1959cecfa0230bb18188ac8e9355e55885e69520c06e63728dce4dd0723a6314",
+   "licence": "CC0 1.0"
+  }
+ }
+}

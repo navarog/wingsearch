@@ -1,0 +1,26 @@
+{
+ "bird": "Gavia immer",
+ "files": {
+  "sections/wikipedia/Common_loon.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_loon",
+   "fetched": "2026-12-07T14:41:48Z",
+   "bytes": 775817,
+   "sha256": "ea28f1b1a29f4d1368e478daba4d6c83cde542b773789ef7a31448076b676f59",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q190342.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q190342.json",
+   "fetched": "2026-12-05T02:40:21Z",
+   "bytes": 190736,
+   "sha256": "cec421c005bcafe4e4a61d06fbe98350fadb36a7704587e692c37fc4c68f671d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q190342.html": {
+   "url": "https://www.wikidata.org/wiki/Q190342",
+   "fetched": "2026-12-07T14:41:53Z",
+   "bytes": 696779,
+   "sha256": "6c59fb31d6a4f3c0aee0c2f7405747a0bdc7bd1ab5c7d713e54fcab4503d1aa9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

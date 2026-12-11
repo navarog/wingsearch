@@ -1,0 +1,925 @@
+{
+ "bird": "Grus grus",
+ "slug": "common-crane",
+ "name": "Common Crane",
+ "sources": {
+  "wikipedia": "Common_crane",
+  "wikidata": "Q4764"
+ },
+ "why": [
+  "The lead is the journey: the 1873 book is at its best on the crane as a traveller and on its moving flocks, and Wikipedia gives the figures (how many fly together, how high). The book gives no measure, no food and no nest, so Size, Food and Nesting are the article’s alone.",
+  "The book is a British one and writes of a bird its country had lost; the article tells of the return. Conservation sets the book’s line beside the article’s, with a ruler of then and now for Germany, the one land whose two counts stand in one sentence. The map is the book’s (North Africa, India, China, Spain) with four places from sentences."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The travelling flocks",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The crane is a traveller: it moves north and south with the seasons, and on its journeys it gathers in flocks.",
+      "on": [
+       "range6",
+       "habits1",
+       "wp:Distribution/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A flock on migration may hold",
+       "stat": {
+        "id": "flock",
+        "fig": "400",
+        "unit": "birds",
+        "as": "up to 400 birds",
+        "on": [
+         "wp:Sociality/p1/s2"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "How high they are known to fly",
+       "stat": {
+        "id": "height",
+        "fig": "10,000",
+        "unit": "m",
+        "as": "up to 10,000 m",
+        "on": [
+         "wp:Sociality/p1/s6"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Flocks on migration fly in the shape of a V.",
+      "on": [
+       "wp:Distribution/p2/s14"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1873 book calls the moving flocks a wonderful sight for the people they pass over in spring and autumn.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "100–130",
+        "unit": "cm",
+        "as": "100–130 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "180–240",
+        "unit": "cm",
+        "as": "180–240 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "3–6.1",
+        "unit": "kg",
+        "as": "3 to 6.1 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is slate-grey, darkest on the back. The top of the head is bare and red, and a white stripe runs from behind each eye to the upper back.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The largest number of cranes breed in bogs, wooded swamps and wetlands. They seem to need quiet, peaceful places, with people hardly disturbing them.",
+      "on": [
+       "wp:Habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In winter it moves to flooded ground, sheltered shallow bays and swampy meadows; later it regularly winters in open country, often farmland.",
+      "on": [
+       "wp:Habitat/p2/s1",
+       "wp:Habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p2/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like every crane it eats both plants and animals, but mostly plants: seeds, fruits, leaves, stems, roots and tubers.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the summer breeding season animal food matters more, and may then be its main food: insects, above all dragonflies, and also small birds, fish, spiders, earthworms and snails.",
+      "on": [
+       "wp:Diet/p2/s1",
+       "wp:Diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In winter it mostly eats grain left behind on harvested fields.",
+      "on": [
+       "wp:Diet/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "usually contains two eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "around 30 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in shallow water or very close to it, often with thick plants on the shore nearby. One nest may serve for several years.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are usually laid in May. Mostly the female sits on them, now and then both parents.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "At 24 hours old a chick can run along with its parents; by 9 weeks it can fly a short way.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Cranes dance, leaping with wings lifted. A dance may include bobs, bows, spins and stops, and may come at nearly any time of year.",
+      "on": [
+       "wp:Description/p4/s3",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its call is a loud, piercing trumpeting that can be heard far off. It calls in flight and in display.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Cranes attack mammals at the nest, such as wild boar, wolverines and red foxes, and have been known to fight back against eagles.",
+      "on": [
+       "wp:Interspecies_interactions/p1/s3",
+       "wp:Interspecies_interactions/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "sub-northern-africa",
+       "IND",
+       "CHN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "throughout North Africa",
+       "to": "China"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "it breeds in Spain",
+       "to": "it breeds in Spain"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "probably in most other countries",
+       "to": "Arctic circle"
+      },
+      "why": "a guess of the book’s (“probably”) that names no land, with a direction and a limit"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range10",
+       "from": "it nested in Britain",
+       "to": "at uncertain intervals"
+      },
+      "why": "the book says the bird nests there no longer and is only caught there now and then: a straggler"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "the Crane in Ireland",
+       "to": "as uncertain as in Britain"
+      },
+      "why": "the book says the bird bred there once and now only visits at uncertain times: a straggler"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range7",
+       "from": "Africa",
+       "to": "Africa",
+       "also": [
+        "range3"
+       ]
+      },
+      "why": "the book’s fuller name for the place, in another passage, is North Africa; the continent is not filled whole for the shorter word"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North Africa, India and China are each filled whole for an 1873 book’s words. Britain and Ireland, where the book knew only uncertain visits, are not filled for it; the United Kingdom is filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range3",
+     "range10",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "RUS",
+      "FIN",
+      "SWE"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Russia, Finland and Sweden"
+     }
+    },
+    {
+     "area": "DEU",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat/p1/s3",
+      "from": "Germany"
+     }
+    },
+    {
+     "area": "GBR",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Population_and_conservation/p3/s1",
+      "from": "United Kingdom"
+     }
+    },
+    {
+     "area": "su-PRX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p2/s1",
+      "from": "Portugal"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1873 or, where marked “Wikipedia”, from the article. For the book Spain is “Breeds” and North Africa, India and China are “Lives”; the lines below know Spain, the north of Africa, the north of the Indian subcontinent and eastern China as winter lands. The United Kingdom is filled whole for a sentence that names the Norfolk Broads and the Somerset Levels. Of Europe, only the lands in the legend are filled.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds from Europe east to Siberia, in Russia as far as the Chukchi Peninsula. The biggest breeding populations are in Sweden, Finland and Russia.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s5",
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Europe’s breeding cranes mostly winter in Spain, Portugal and the north of Africa. Others winter in the Indian subcontinent’s northern half or in eastern China.",
+      "on": [
+       "wp:Distribution/p2/s1",
+       "wp:Distribution/p2/s11",
+       "wp:Distribution/p2/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1873 book says it bred in Spain, and probably in most other countries of Europe northwards to the Arctic Circle and even inside it.",
+      "on": [
+       "range4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In Spain cranes had not bred since 1954. Then, in 2017, a pair bred there after it had been cared for and set free.",
+      "on": [
+       "wp:Population_and_conservation/p2/s11",
+       "wp:Population_and_conservation/p2/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "About 500,000 common cranes were estimated in the world in 2025. At the edges of its range the bird has often grown rare or even vanished, but Europe’s numbers are rising overall.",
+      "on": [
+       "wp:Population_and_conservation/p1/s1",
+       "wp:Population_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its main threat is the loss and spoiling of its habitat by dams, growing towns, spreading farms and drained wetlands.",
+      "on": [
+       "wp:Population_and_conservation/p4/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Pairs in Germany, 1978",
+        "stat": {
+         "id": "ger1978",
+         "fig": "700",
+         "unit": "pairs",
+         "as": "700 pairs",
+         "on": [
+          "wp:Population_and_conservation/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Pairs in Germany, 2017",
+        "other": true,
+        "stat": {
+         "id": "ger2017",
+         "fig": "10,000",
+         "unit": "pairs",
+         "as": "more than 10,000 pairs",
+         "on": [
+          "wp:Population_and_conservation/p2/s4"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Even so, Germany once had many more."
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1873 book says earlier writers tell of cranes nesting in Britain, but no longer: the country had plainly become unfit for such fine birds.",
+      "on": [
+       "range10"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The United Kingdom lost its cranes during the 17th century. Now a small, growing population nests in the Norfolk Broads again, cranes have been brought back to the Somerset Levels since 2010, and in 2021 Britain had 72 pairs.",
+      "on": [
+       "wp:Population_and_conservation/p3/s1",
+       "wp:Population_and_conservation/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Cranes “paint” themselves with mud or rotting plants, apparently to blend in with the place where they nest. Among cranes, only the sandhill crane does the same.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The cranberry, one of the berries it eats, was possibly named after the crane.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Every second year, before migrating, an adult crane sheds and regrows all its feathers. It cannot fly for the six weeks the new ones take to grow.",
+      "on": [
+       "wp:Description/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the Eurasian crane. In Latin, “grus” means crane.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus first described it formally, in 1758, as Ardea grus. An 1873 book heads its account Grus cinerea and cites Linnaeus’s name under that.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "When it can get them it also commonly eats potatoes, peas, olives, acorns and heath berries.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the page ran long; the plant food has its line, and “acorns” stands under a picture"
+  },
+  {
+   "say": "A pair may stay together for many years, and still goes through its courtship every spring.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; the dance is the more telling thing"
+  },
+  {
+   "say": "While it cannot fly it needs shallow water or tall reeds to hide in.",
+   "on": [
+    "wp:Habitat/p2/s2"
+   ],
+   "why": "the page ran long; the fun fact stops at the six weeks"
+  },
+  {
+   "say": "In the north its breeding place is a moor without trees, a bog or dwarf heather, usually with small lakes or pools close by.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "the page ran long; Habitat keeps the line on where the largest number breed"
+  },
+  {
+   "say": "Breeding cranes of Sweden are usually in small swampy clearings among pines; those of Germany use marshy wetlands.",
+   "on": [
+    "wp:Habitat/p1/s3"
+   ],
+   "why": "a detail of two lands; the sentence carries Germany’s place on the map"
+  },
+  {
+   "say": "A young crane’s body feathers are tipped yellowish-brown and its crown is feathered; the adult’s neck pattern and drooping wing feathers are missing.",
+   "on": [
+    "wp:Description/p3/s6"
+   ],
+   "why": "the page ran long; Size and look keeps the adult"
+  },
+  {
+   "say": "The male is a little heavier and bigger than the female.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a small difference, and the article gives no figure for it"
+  },
+  {
+   "say": "It can live 30 or 40 years; the oldest on record, 43 years, was a captive bird, and wild cranes generally have shorter lives.",
+   "on": [
+    "wp:Longevity/p1/s1",
+    "wp:Longevity/p1/s2"
+   ],
+   "why": "the figures are of captive birds, and the article says those of wild ones are expected to be revised"
+  },
+  {
+   "say": "Bird flu killed over 18,000 cranes in Germany in autumn 2025, and 15,000 to 20,000 in France.",
+   "on": [
+    "wp:Longevity/p2/s1"
+   ],
+   "why": "one season’s deaths; Conservation has its four tiles, and France is no land of the page’s map"
+  },
+  {
+   "say": "A wild crane hatched in Wales in 2016, the first for more than 400 years.",
+   "on": [
+    "wp:Population_and_conservation/p3/s3"
+   ],
+   "why": "Conservation tells Britain’s return with the pairs of 2021; the page ran long"
+  },
+  {
+   "say": "A pair bred in Ireland in 2021, the first on that island for 300 years.",
+   "on": [
+    "wp:Population_and_conservation/p3/s5"
+   ],
+   "why": "one pair; the map does not fill Ireland for it"
+  },
+  {
+   "say": "Thousands may gather at once at the resting places of the journey.",
+   "on": [
+    "wp:Sociality/p1/s3"
+   ],
+   "why": "the lead has its two figures"
+  },
+  {
+   "say": "Only one bird, a vulture, is known to fly higher.",
+   "on": [
+    "wp:Sociality/p1/s6"
+   ],
+   "why": "the lead shows the height itself; the comparison needs another bird explained"
+  },
+  {
+   "say": "In winter it helps farmers by clearing the fields of waste grain, though crops may be harmed in places.",
+   "on": [
+    "wp:Diet/p3/s2"
+   ],
+   "why": "the page ran long; the winter food has its line"
+  },
+  {
+   "say": "It may look for food in shallow water or on land, poking about with its bill.",
+   "on": [
+    "wp:Diet/p3/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In the pair’s call the female’s high note is answered by a longer scream from the male.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the page ran long; the voice has one line"
+  },
+  {
+   "say": "Carrion crows in some places steal the eggs by drawing the parents off.",
+   "on": [
+    "wp:Interspecies_interactions/p1/s6"
+   ],
+   "why": "about the crow more than the crane"
+  },
+  {
+   "say": "A nest in Sweden is about 90 cm across on average.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "one land’s figure; Nesting has its four tiles"
+  },
+  {
+   "say": "A nesting territory may be anything from 2 to 500 hectares.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "a wide span that tells a child little"
+  },
+  {
+   "say": "Finland had 30,000 to 40,000 pairs in 2009, Sweden about 30,000 in 2012, Poland 20,000 to 22,000 in 2010–2012.",
+   "on": [
+    "wp:Population_and_conservation/p1/s2",
+    "wp:Population_and_conservation/p2/s2"
+   ],
+   "why": "the article writes two of the spans in a short form that a ruler cannot draw; Poland is no land of the page’s map"
+  },
+  {
+   "say": "Cranes of far eastern Europe winter in river valleys of Eritrea, Tunisia, Ethiopia and Sudan, and fewer in Iraq, Turkey, northern Israel and parts of Iran.",
+   "on": [
+    "wp:Distribution/p2/s10"
+   ],
+   "why": "a list of eight lands; the map keeps its places from sentences to the lands that the lines name"
+  },
+  {
+   "say": "In winter flocks, dominant cranes pick feeding grounds with more cranes and more food, and leave the roost later.",
+   "on": [
+    "wp:Sociality/p3/s1",
+    "wp:Sociality/p3/s4"
+   ],
+   "why": "hard for a child of ten, and the page ran long"
+  },
+  {
+   "say": "The god Hephaestus has it as his sacred bird, and a folk song of Rajasthan and Gujarat is named after it.",
+   "on": [
+    "wp:Culture/p4/s1",
+    "wp:Culture/p4/s2"
+   ],
+   "why": "about people’s stories, not about the bird"
+  },
+  {
+   "say": "An 1873 book: scarcely a year passed without a crane being observed in Britain; the last the writer knew of stood in a field of barley in Norfolk in June 1859.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "one bird of 1859; Conservation tells the book’s Britain in one line"
+  },
+  {
+   "say": "An 1873 book reports that it once bred in Ireland too, and that its visits there had become as uncertain as in Britain.",
+   "on": [
+    "range5"
+   ],
+   "why": "the map’s box names Ireland; the page’s lines keep to Britain"
+  },
+  {
+   "say": "An 1873 book says it is more abundant in Africa and India in winter and goes much further north in summer.",
+   "on": [
+    "range7"
+   ],
+   "why": "the Range tells the winter lands from the article; the book’s “Africa” is told in the map’s box"
+  },
+  {
+   "say": "An 1873 book says earlier writers put the cranes with the storks and herons.",
+   "on": [
+    "range10"
+   ],
+   "why": "the page ran long; Its names keeps the book’s heading"
+  },
+  {
+   "say": "A chick only a few hours old can already crawl out of danger’s way, and it can swim soon after it hatches.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "the page ran long; the line keeps the two ages that are figures"
+  },
+  {
+   "say": "In several countries of Europe the falling trend has been turned round.",
+   "on": [
+    "wp:Population_and_conservation/p1/s3"
+   ],
+   "why": "a second reader doubted a first wording that tied the return to the lands where the bird had vanished; the line keeps the edges of the range and Europe’s rise"
+  },
+  {
+   "say": "From 2010 to 2014, 93 cranes were set free in the United Kingdom, which now has 180 that stay all year.",
+   "on": [
+    "wp:Population_and_conservation/p3/s2"
+   ],
+   "why": "Conservation gives the pairs of 2021; the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the journey and the flocks are taken as what the bird is known for. The book’s kept passages are all on where the bird is found and on its passage, and the article has the figures. The dance stands under Behaviour.",
+  "The weight: the article gives one span for the bird and two averages for two subspecies, and in another section says that no subspecies are recognised. The page shows the span alone.",
+  "The wingspan: Wikipedia’s 180–240 cm stands on the face. Wikidata’s 2.22 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 230.",
+  "The clutch and the days on the eggs: Wikidata’s 2 and 30 days (its sources: a paper on clutch sizes, the British Trust for Ornithology) agree with the article’s figures and are not shown.",
+  "The weeks without flight: one sentence has six weeks in every second year, ahead of the migration; another has five to six weeks or so after breeding, while the young are raised. The fun fact rests on the first alone.",
+  "How long Britain was without cranes: the article has the bird lost from the United Kingdom during the 17th century, a first wild chick in Wales after more than 400 years, and Ireland without it for 300 years in one place and over 200 in another. The page gives the 17th century and no span of years.",
+  "Spain: the 1873 book has the crane breeding there; the article says the last breeding had been in 1954 and that large numbers winter there, and then tells of one pair, set free from care, that bred in 2017. The map keeps the book’s “Breeds” (a sentence may not paint over the whole of a book’s fill); the small line on Spain and the line under the map say what the article says.",
+  "The map, the book’s fills: North Africa, India and China are “Lives” for the book’s “found … throughout”. A later passage of the book says the bird is more abundant in Africa and India in winter; the kind was not changed to “Winters” for it, since the book says more abundant, not that the bird is there in winter only. The article knows all three as winter lands (China in its east; northern China as the southern end of the breeding range).",
+  "The map, “Africa”: the book’s later passage says Africa where the earlier one says North Africa. The continent is not filled; the word stands in the map’s box with the reason. The case lies between the rule of names (a continent is filled where the book names it) and the ruling on a far land that only an old book names: no sentence of the article names a land of Africa south of Sudan, Ethiopia and Eritrea.",
+  "The map, Europe: the book’s “probably in most other countries” is a guess and names no land. The article’s sentence that the bird breeds in Europe names the continent, which is not filled as a whole: the next sentences call it a rare breeder in the south and west, and others tell of lands it was lost from. Filled are the lands that lines of the page name: Russia, Finland and Sweden (the largest numbers), Germany (the ruler), the United Kingdom (the return), Portugal (winter).",
+  "The map, Russia: filled whole for the sentence that names it with Finland and Sweden. Other sentences name European Russia, central Russia, Siberia, and the Chukchi Peninsula as the eastern end; together they span the land, so it is not cut into parts.",
+  "The map, the United Kingdom: filled whole by the clause “part” for the sentence that names the Norfolk Broads and the Somerset Levels, two small places of England. The 1873 book knew Britain only as a place of stray visits; those words are in the map’s box. Ireland is not filled: the book has uncertain visits, the article one pair in 2021.",
+  "The map, Britain in the book: the book says the crane is now rarely seen there and that scarcely a year passes without one being observed: single birds, at uncertain intervals. That is read as a straggler (not filled for the book), not as a land where the bird is rare or a visitor of a season; the United Kingdom is filled all the same, for the article’s sentence.",
+  "The map, lands of sentences that are not filled: the winter lands of Africa and Asia beyond the book’s fills (Sudan, Ethiopia, Tunisia, Eritrea, Turkey, Israel, Iraq, Iran, Pakistan, Burma, Vietnam, Thailand), France as a winter land, and the lands of Europe with counts of pairs (Poland, Norway, Estonia, France, Denmark, the Netherlands, the Czech Republic, Slovakia, Austria). No line of the page names them, and the guide keeps the places from sentences to about six. Japan, Korea and western North America are named with a hedge (a rare visitor, a rare vagrant); Italy, Hungary and the Balkans as lands it was lost from.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no status and no year; its opening says only that the bird is not classed as threatened.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s); the food statement “omnivore” (its only source is the Wikimedia project it was imported from; the article says the same); eleven statements “endemic to” that name bird sanctuaries and wetlands of India, which a bird that breeds from Europe to Siberia cannot be, and whose sources are web pages, several of them eBird’s.",
+  "The density of breeding pairs: the article’s sentence gives 1 to 5 pairs for an area whose unit reads as a length; not shown.",
+  "The book’s name: Grus cinerea in 1873, Grus grus today; the card’s name Common Crane is also the book’s.",
+  "The world’s numbers and the return: a first wording said the bird is coming back in several countries of Europe where it had grown rare or vanished. A second reader doubted that the sentence ties the two together; the line now keeps to the edges of the range and to Europe’s rise.",
+  "Length: 53 statements and 1013 words on the face (997 before the small line on Spain took in the pair of 2017); the map with its legend and the two lines under it takes about 265 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s3",
+   "why": "says the bird is not classed as threatened, which agrees with Wikidata’s status; it names no category of the Red List and no year"
+  },
+  {
+   "on": "wp:Distribution/p1/s4",
+   "why": "tells where the bird had gone as a breeder and has come back; no Red List status, no year of one"
+  },
+  {
+   "on": "wp:Population_and_conservation/p1/s3",
+   "why": "tells of lands at the edge of the range where it grew rare or was lost; no Red List status, no year of one"
+  },
+  {
+   "on": "wp:Population_and_conservation/p2/s13",
+   "why": "tells when Italy and Hungary lost it as a breeding bird; a country’s loss, not a Red List status"
+  },
+  {
+   "on": "wp:Population_and_conservation/p3/s1",
+   "why": "tells when it was lost from the United Kingdom and that it breeds there again; not a Red List status"
+  }
+ ]
+}
