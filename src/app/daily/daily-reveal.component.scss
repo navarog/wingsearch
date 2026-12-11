@@ -11,7 +11,7 @@
     grid-template-areas: 'result' 'card' 'about';
     gap: 12px;
     padding: 16px;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     color: daily.$ink;
 }
 
@@ -37,7 +37,7 @@
     // colour, and the size that the room between its parts is counted in.
     position: relative;
     color: #000;
-    font: 400 14px/20px Roboto, 'Helvetica Neue', sans-serif;
+    font: 400 14px/20px Roboto, 'Helvetica Neue', var(--script-face, sans-serif), sans-serif;
     letter-spacing: normal;
 
     // Inside the card, as on a card of the list: the box clips what is outside it.
@@ -67,7 +67,7 @@ p {
 .result {
     grid-area: result;
     margin: 0;
-    font: normal 40px/42px CardenioModernBold, AmaticSCBold, sans-serif;
+    font: normal 40px/42px CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     letter-spacing: 0;
     text-align: center;
     color: #256b29;
@@ -85,7 +85,7 @@ p {
 }
 
 .name {
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
     font-size: 34px;
     line-height: 36px;
 }

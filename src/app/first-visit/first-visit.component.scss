@@ -14,10 +14,19 @@
     border-radius: 0 0 4px 4px;
     background-color: #ffffff;
     box-shadow: 0 3px 1px -2px rgba(0, 0, 0, .2), 0 2px 2px 0 rgba(0, 0, 0, .14), 0 1px 5px 0 rgba(0, 0, 0, .12);
-    font-family: Pangolin, sans-serif;
+    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     font-size: 15px;
     line-height: 1.35;
     color: #555555;
+}
+
+// The line that offers a language says so in that language, on an English page, and its button
+// carries the language's own name: both are marked with the language (`lang`). What of them is in
+// another script is drawn by the font of the languages' names and never by the font of that
+// script, which only a page in the language asks for (src/_fonts.scss, the second part).
+.first-visit[lang],
+.way[lang] {
+    font-family: Pangolin, 'Site Language Names', sans-serif;
 }
 
 @media screen and (min-width: 850px) {

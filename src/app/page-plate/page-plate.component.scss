@@ -54,7 +54,7 @@ figcaption {
     gap: 2px;
     min-height: var(--caption-room, 0);
     margin-top: 8px;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 13px;
     font-weight: 400;
     line-height: 1.45;
