@@ -2460,8 +2460,9 @@ round the picture: the edit cuts just inside it and fades the mound the bird sta
 leaf's tip, where the frame cut them. The plant's two upper twigs run into the frame's top as
 well. The box ends 18 scan pixels under that edge, to leave out a line that is ruled there, and
 each twig ends at the box in a cut one or two card pixels wide. No fade is set for them: the
-rules' measure of a straight cut is a run of more than 34 card pixels, and a fade over the upper
-28 pixels of the card would thin the twigs down to where the berries' stalk leaves them.
+rules' measure of a straight cut is a run of more than 34 card pixels, and the rules' own fade,
+over 28 pixels of the card (63 of the scan), would thin both twigs to below the place where the
+berries' stalk leaves the first, about 23 scan pixels under the box's top.
 
 **The Wood Stork's (card 256)** is plate 216 of Audubon's *The Birds of America* in the
 University of Pittsburgh's scan, which the page's Source field names. The page's Author field
