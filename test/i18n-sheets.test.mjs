@@ -147,7 +147,10 @@ const KIND = Object.fromEntries([...BIRD_FIELDS.map(([mine, kind]) => [`Birds\u0
  * The line of `memory` that a row's text is built from. A card's text can have two lines, the
  * card's own and the plain one (which counts where it was typed in for the card, or for all): the
  * printed one is taken before a person's and a person's before a machine's, and of two of one kind
- * the card's own. A machine's line of a text that stays English is not built.
+ * the card's own. A machine's line of a text that stays English is not built. A memory that a
+ * translation run made names the English it was made against in its first line: there a printed
+ * text that was typed in for another card with the same English counts too, after a person's line
+ * and before a machine's.
  */
 const lineOf = (memory, row, stays = new Set()) => {
   const kind = KIND[`${row.sheet}\u0000${row.Text}`]
@@ -157,9 +160,12 @@ const lineOf = (memory, row, stays = new Set()) => {
   const english = row.English ?? ''
   const own = memory.get(kind, english, row.Card)
   const plain = english ? memory.get(kind, english) : undefined
-  return [own, plain && (!plain.on || plain.on.includes(row.Card)) ? plain : undefined]
+  const typedFor = plain && (!plain.on || plain.on.includes(row.Card))
+  const shared = typeof memory.header.english === 'string'
+  const rank = line => line === plain && !typedFor ? (RANK.community + RANK.machine) / 2 : RANK[line.from]
+  return [own, plain && (typedFor || shared) ? plain : undefined]
     .filter(line => line && !line.orphan && !(line.from === 'machine' && stays.has(`${kind}\u0000${english}`)))
-    .sort((one, other) => RANK[one.from] - RANK[other.from])[0]
+    .sort((one, other) => rank(one) - rank(other))[0]
 }
 
 const SAYS = { machine: [WRITTEN.machine], community: [WRITTEN.people], official: [WRITTEN.typed, WRITTEN.printed] }
@@ -621,6 +627,34 @@ test('a made-up language: a flag that a bird has from the English card is in the
     [['Common name', WRITTEN.machine], [flags[0], WRITTEN.typed]].sort())
   // Without the bird's line nothing of it is in the file, as before.
   assert.equal(JSON.parse(dump(build(site, memoryOf(LINES), { stays: STAYS }).file)).birds[outside.id], undefined)
+})
+
+test('a made-up language that a translation run has gone through: a printed text typed in for one card is a row of every card that prints its English, and says so', () => {
+  // The printed power, typed in for the first of the cards that print it, and no line of anybody else for it.
+  const lines = [...LINES.filter(line => line.kind !== 'power'), { kind: 'power', en: sharedPower, t: 'Gedruckter Text', ...typed('Birds'), on: [first] }]
+  const powers = memory => rowsOf(workbookBytes(sheetsOf(ZZ, textsOf(site, memory, { stays: STAYS, rulings: rulingsOf(RULINGS), aligned: ALIGNED }))))
+    .filter(row => row.sheet === 'Birds' && row.Text === 'Power text')
+  // A memory that is its workbook's: the card the text was typed in for, and no other.
+  assert.deepEqual(powers(memoryOf(lines)).map(row => [row.Card, row.Translation, row.Note]), [[first, 'Gedruckter Text', null]])
+  // A run's memory names the English it was made against, and the builder then gives the text to every card that prints it.
+  const run = { english: 'the commit of the English the run was made against', parameters: { 'Show bonus cards match symbols': { Value: false } } }
+  const memory = memoryOf(lines, run)
+  assert.equal(memory.header.english, run.english)
+  const rows = powers(memory)
+  assert.deepEqual(rows.map(row => row.Card).sort(), [...sharing].sort())
+  for (const row of rows) {
+    assert.equal(row.Translation, 'Gedruckter Text', row.Card)
+    assert.equal(row['Written by'], WRITTEN.typed, row.Card)
+    assert.equal(row.Note, row.Card === first ? null : 'Typed in for another card that prints the same English text.', row.Card)
+    holdsTo(row, lineOf(memory, row, STAYS), ZZ.code, row.Card)
+  }
+  // A person's line for one of those cards stands before the shared text, and a machine's after it.
+  const more = memoryOf([...lines, { kind: 'power', en: sharedPower, ctx: second, t: 'Von Leuten', ...people('a reader') },
+    { kind: 'power', en: sharedPower, ctx: third, t: 'Maschinentext', ...machine }], run)
+  const by = Object.fromEntries(powers(more).map(row => [row.Card, row]))
+  assert.deepEqual([by[second].Translation, by[second]['Written by']], ['Von Leuten', WRITTEN.people])
+  assert.deepEqual([by[third].Translation, by[third]['Written by'], by[third].Note], ['Gedruckter Text', WRITTEN.typed, 'Typed in for another card that prints the same English text.'])
+  for (const row of Object.values(by)) holdsTo(row, lineOf(more, row, STAYS), ZZ.code, row.Card)
 })
 
 test('a mark that is not its line\'s is refused: the maker stops where the file and the memory say two things', () => {
