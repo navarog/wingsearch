@@ -2320,7 +2320,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Otsitud, kuid ei leitud:","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Madalaim toiduhind","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Suur tänu ette!","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May Google Analytics count your visit too?","t":"Kas Google Analytics võib sinu külastust samuti lugeda?","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"May we count your visit?","t":"Kas võime sinu külastuse arvestada?","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"More about language support","t":"Lisateave keeletoe kohta","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Kõige rohkem mune","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}

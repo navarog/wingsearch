@@ -132,8 +132,14 @@ export function taps(page: Page, selector: string, scroll = false): Promise<{ lo
 /** What the browser keeps for the puzzle, as text. */
 export const stored = (page: Page) => page.evaluate(() => localStorage.getItem('wingsearch.daily'))
 
-/** Presses Tab until `selector` has the focus. */
-export async function tabTo(page: Page, selector: string, most = 15) {
+/**
+ * Presses Tab until `selector` has the focus.
+ *
+ * From the closed how-to-play sheet the keyboard goes through the footer first, whose links and
+ * buttons each take a press, and then round to the page's top: sixteen presses to the guess box
+ * with the footer's eleven links and buttons of today. The limit only ends a walk that never arrives.
+ */
+export async function tabTo(page: Page, selector: string, most = 24) {
   for (let presses = 0; presses < most; presses++) {
     if (await page.evaluate(wanted => document.activeElement?.matches(wanted), selector)) return
     await page.keyboard.press('Tab')

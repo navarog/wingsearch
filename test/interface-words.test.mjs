@@ -90,6 +90,12 @@ const NOT_WORDS = {
   'it is not one piece of a page': 'why a map of recorded sightings is not drawn, said in the console to whoever keeps the site',
   'it holds a link, a button or a picture': 'why a map of recorded sightings is not drawn, said in the console, as above',
   'an id of it is an id of the part about the bird': 'why a map of recorded sightings is not drawn, said in the console, as above',
+  // The three lines below are said to a screen reader and are English in every language, on
+  // elements that say so, until they are rows of the sheets: src/app/search/three-states.ts.
+  'Not used as a filter. Press to keep only the birds that match.': 'a line that describes a filter button of three states to a '
+    + 'screen reader: no row of the sheets yet, so it is English in every language and its element says so',
+  'Keeps only the birds that match. Press to leave those birds out instead.': 'a line of a button of three states, as above',
+  'Leaves out the birds that match. Press to stop filtering by it.': 'a line of a button of three states, as above',
 };
 
 // Files of src/app that hold no text of the interface, each with its reason. They are not read.
