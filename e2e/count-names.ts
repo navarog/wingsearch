@@ -109,6 +109,8 @@ export interface Drawn {
   plate: boolean, fanArt: boolean, maps: 'both' | 'range' | 'sightings' | 'none'
 }
 const withPart: Record<string, string> = json('src/assets/data/bird-side/index.json').birds
+/** The name of the files of the part about the bird with this scientific name, or nothing for a bird the list in the bundle does not name. */
+export const partFilesOf = (scientific: string): string | undefined => Object.hasOwn(withPart, scientific) ? withPart[scientific] : undefined
 /** The packs' index: for each pack the cards it has a picture of, by number (src/app/store/asset-packs.ts reads it the same way). */
 const packs: Record<string, Record<string, boolean>> = json('src/assets/data/extra-assets.json')
 const players = Object.keys(json('src/assets/data/community-art.json').pictures).map(Number)

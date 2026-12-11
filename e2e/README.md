@@ -540,11 +540,19 @@ and no line for a browser set to English,
 for a language that is only listed and on the build as it is;
 the note on a card's texts that are not printed and "English original",
 with a German of the test's own (translated-cards.ts);
+the mark at the head of a part about the bird that shows a machine's texts,
+"Show the English text" and the button to the form in its box,
+with a made-up language's texts of the part (made-up-bird-texts.ts),
+which say the names the same controls of a card's texts have,
+each once and with nothing of the bird;
+the same three pressed in a guessed bird's card over Birdle,
+which say nothing;
 a result of Birdle that goes out by the device's sheet,
 by the clipboard and by neither,
 and a sheet that the visitor closes;
 a bird's two maps,
-with made-up maps (made-up-sightings.ts);
+with made-up maps (made-up-sightings.ts),
+where the card the made-up counts name for the sightings alone is shown as a card without the part about the bird is;
 a page that was never in sight,
 which says nothing;
 the build under another host's name and inside a frame of another site,
@@ -555,6 +563,12 @@ a question by what it came to and an example by its own name.
 The last test holds the names of this file and of the walks to the service's lists.
 [count-more.ts](count-more.ts) lists the names this file sends,
 for that test and for the two tests of count-controls.spec.ts and count-usage.spec.ts that hold every name of the lists to being sent by some test.
+**A test of this file that answers the request for the site's script asks the tests' own server by its local address.**
+The pages of this file are shown under the published name,
+so the address of a page's own request is the published site's,
+and a handler that asked for it as it stands (`fromOwnServer(route)`, or `withoutItsPart()` of made-up-sightings.ts) would ask the published site wherever the machine lets a request out.
+The test of a bird's two maps takes one card's entry out of the list of the cards that have the part about the bird, which is in the site's script.
+Its handler hands `fromOwnServer` the local address of the same file, as count-stand-in.ts does for every file of the site, and the test fails if the stand-in saw a request to any other host.
 **The stand-in for the installed app answers one media query.**
 A test's browser is no installed app,
 and the browser's debugging interface was not found to make it one,

@@ -596,9 +596,9 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * "About this map", which opens a box as an "i" does), and a link that leaves the site: one of
    * the row to the bird's pages elsewhere, or a source, a scan or a licence. A box's "Close" and
    * the texts are nothing, and so is the line the page puts after the part (`after`): its link
-   * leads to a form, which is no source, and has no name in the count's list. So is the mark of a
-   * part that shows a machine's texts, with its box: it stands inside the part and is the site's,
-   * and none of the controls that came with a language's own texts has a name in that list.
+   * leads to a form, which is no source, and says its own name by its own element. So is the mark
+   * of a part that shows a machine's texts, with its box: it stands inside the part and is the
+   * site's, and the mark and the buttons of its box each say their own name by their own element.
    */
   private pressed(on: Element) {
     // What the page puts after the part is the site's and no control of the part: a press in it tells nothing.

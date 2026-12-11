@@ -7069,10 +7069,13 @@ On the English site nothing is different: the part's files are the same byte for
 - **The page written at build time for a card is English**, like everything in it.
 - **Analytics hears nothing of it.**
   No event is sent for the mark, its box or its buttons, and no page asks another host for anything because of the texts.
-- **The count without cookies is told nothing of the mark** (see "The count without cookies").
-  The mark, its box and the two buttons in the box are controls that came with a language's own texts, and none of those has a name in the count's list.
+- **The count without cookies is told that the mark was pressed, by the name the mark on a card's texts has** (`translation-note`; see "The count without cookies").
+  "Show the English text" in its box says `translation-english` and the button to the form `correction-link`, each once for a page load.
+  A name says the kind of control and not where it stands, so the count's list has no name more for the part's mark.
+  None of the three says anything of the bird, of the language or of a text, and in a card that is open over Birdle none says anything at all.
   The mark stands inside the part's element, where the frame tells the count of a press on a control of the part from its one click listener.
   That listener leaves a press on the mark or in its box alone (`pressed()` in `BirdSideComponent`), whatever the box holds: a link in it would otherwise be told as a source.
+  The mark and the two buttons say their names by their own elements, as the controls of a template do.
   A press on a control of the part itself is told as it is without the mark.
 
 ### The map of recorded sightings
@@ -8729,6 +8732,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   by which of the three buttons it was;
   the mark "About this translation" on a card's texts that are not printed,
   "Show the English text",
+  the same mark at the head of a part about the bird that shows a machine's texts,
+  with the same button in its box,
+  each by the name the card's mark and button have,
   "English original" under a ruling that is shown in translation,
   and every "Suggest a better translation",
   none of which the site as it is shows to a visitor;
@@ -8749,6 +8755,11 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   where the part's one listener would take it for a link that leaves the site and count it as a source,
   so that listener leaves alone what the page puts after the part,
   and the link is counted by its own element.
+  **The mark of a part that shows a machine's texts stands inside the part's element too**,
+  and the part's one listener leaves the mark and its box alone,
+  as it leaves the line the page puts after the part:
+  the mark and the two buttons of its box are counted by their own elements (`translation-note`, `translation-english`, `correction-link`).
+  A name says the kind of control and not where it stands, so the list has no name more for them.
   **`birdle-share` says after the press how the result went out**: by the device's share sheet (`sheet`), copied (`copied`), or neither (`failed`).
   The press itself is counted by the button, as it was, so a share sheet that the visitor closes is the press alone.
   **`birdle-sheet` says after the press which of the three buttons it was** (`how-to-play`, `results`, `your-results`).
@@ -9116,7 +9127,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the list's watcher,
   the first visit's line and its buttons,
   the picker's field,
-  the rules question page's field and the "Fan art" part to what each tells the count,
+  the rules question page's field,
+  the "Fan art" part and the mark of a part about the bird that shows a machine's texts to what each tells the count,
   on a stand-in of each.
   `src/app/count.service.spec.ts` holds what the service sends for each and when,
   with the limit of four,
@@ -9144,13 +9156,22 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   one of them only once the list is on the screen,
   and with the links under the plate and "Plate credits" pressed,
   which say nothing of the card that a press did not say before,
+  the mark of a part about the bird that shows a machine's texts and the two buttons of its box,
+  each by its own press,
+  which say nothing in a guessed bird's card over Birdle,
   and Birdle played to its end with both cards opened and the result shared in each way,
   where no card,
   no bird and no word of the result is in any request.
   It brings a list of languages of its own for the first visit's line,
   a German of its own for the texts that are not printed,
+  a made-up language's texts of the part about the bird,
   and made-up maps of sightings,
-  because the site as it is shows none of the three.
+  because the site as it is shows none of the four.
+  The made-up counts name one card for the sightings alone, and that card has the part about the bird on the site.
+  So the test of the maps shows it as a card without the part is shown:
+  the site's script is answered without that card's entry of the list of the cards that have the part,
+  and is asked of the tests' own server by its local address,
+  because the page is shown under the published name.
   `e2e/count-more.ts` lists the names that file sends, for the two tests that hold every name of the service's lists to being sent by some test.
 - **What a number of the counter is.**
   The counter counts a name once for one browser name behind one internet address in eight hours ("Sessions").
@@ -9329,10 +9350,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `cookie-settings` | "Cookie settings", which asks the cookie question again | The footer | `src/app/app.component.html` |
 | `rulings-asked` | A question typed into the rules question page's field, once the typing has rested (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The rules question page | `src/app/ruling-finder/ruling-finder.component.ts` |
 | `rulings-example` | One of the example questions pressed (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The rules question page | `src/app/ruling-finder/ruling-finder.component.html` |
-| `translation-note` | The mark "About this translation" on a card's texts that are not printed, which no language of the site has today | A card's page and a bonus card's dialog | `src/app/translation-note/translation-note.component.html` |
-| `translation-english` | "Show the English text" or "Hide the English text" in that note | A card's page and a bonus card's dialog | `src/app/translation-note/translation-note.component.html` |
+| `translation-note` | The mark "About this translation": on a card's texts that are not printed, and at the head of a part about the bird that shows a machine's texts, neither of which a language of the site has today | A card's page and a bonus card's dialog | `src/app/bird-side/bird-texts-note.component.html`, `src/app/translation-note/translation-note.component.html` |
+| `translation-english` | "Show the English text" or "Hide the English text" in the box of either mark | A card's page and a bonus card's dialog | `src/app/bird-side/bird-texts-note.component.html`, `src/app/translation-note/translation-note.component.html` |
 | `ruling-original` | "English original" under a ruling that is shown in translation, which no language of the site has today | Wherever a ruling is shown | `src/app/ruling-original/ruling-original.component.html` |
-| `correction-link` | "Suggest a better translation", which opens the form | The note on a card's texts, the note beside a translated ruling and the footer's sentence about such texts, none of which the site as it is shows | `src/app/correction/correction.component.html` |
+| `correction-link` | "Suggest a better translation", which opens the form | The note on a card's texts, the box of the mark of a part about the bird that shows a machine's texts, the note beside a translated ruling and the footer's sentence about such texts, none of which the site as it is shows | `src/app/correction/correction.component.html` |
 | `plate-credits` | The button "Plate credits", which opens the list of every plate's credit | Under the plate of a bird's page, in the footer, and in the note of the plates, which nothing shows today | `src/app/app.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/search/asset-pack-dialog/asset-pack-dialog.component.html` |
 | `bird-page-form` | The link to the form that proposes the part about the bird, or to the form that corrects it | A bird's page | `src/app/bird-page-forms/correct-page.component.html`, `src/app/bird-page-forms/propose-page.component.html` |
 | `link-footer` | A link of the footer: the author, the card data, a font, or "What is counted" | The footer | `src/app/app.component.html` |

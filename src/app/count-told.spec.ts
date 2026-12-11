@@ -9,6 +9,9 @@ import { RouterModule, provideRouter } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { of } from 'rxjs'
 import { ApplinkDirective } from './applink.directive'
+import { BirdTextsNoteComponent } from './bird-side/bird-texts-note.component'
+import { PART_NAME } from './bird-side/bird-texts-words'
+import { CorrectionComponent, NEW_TAB } from './correction/correction.component'
 import { COUNTED_ERRORS, COUNTED_FILES, countedElsewhere } from './count-errors'
 import { FILE_KINDS } from './count-families'
 import { CountList, LIST_RESTS } from './count-list'
@@ -560,5 +563,92 @@ describe('a picture of fan art, to the count without cookies', () => {
 
     expect(fixture.nativeElement.querySelectorAll('.frame').length).toBe(0)
     expect(heard.told).toEqual([])
+  })
+})
+
+// The mark at the head of a part about the bird that is shown in a machine's translation is the
+// site's own and stands inside the part, whose one listener leaves it alone. So the mark and the
+// buttons of its box say their own names by their own elements: the names the mark on a card's
+// texts and the buttons of its box have, because a name says the kind of control and not where
+// it stands. The note is drawn for real here, with the directive a template counts a control with.
+describe('the mark of a part about the bird that shows a machine\'s texts, to the count without cookies', () => {
+  let heard: ReturnType<typeof listener>
+  let fixture: ComponentFixture<BirdTextsNoteComponent>
+  let opened: jasmine.Spy
+  let el: HTMLElement
+
+  const show = () => {
+    heard = listener()
+    opened = jasmine.createSpy('new tab')
+    TestBed.configureTestingModule({
+      declarations: [BirdTextsNoteComponent, CorrectionComponent, ...WORDS],
+      imports: [CountDirective],
+      providers: [
+        provideMockStore({ initialState: { app: { language: 'de', translatedContent: {} } } }),
+        TranslatePipe,
+        { provide: NEW_TAB, useValue: opened },
+        { provide: CountService, useValue: heard.count },
+      ],
+      // mat-icon is left unrendered, as in the note's own spec.
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    fixture = TestBed.createComponent(BirdTextsNoteComponent)
+    fixture.componentRef.setInput('language', 'de')
+    fixture.componentRef.setInput('rest', true)
+    fixture.componentRef.setInput('form', { language: 'de', title: `Trumpeter Swan ${WORD}`, card: 208, field: PART_NAME })
+    fixture.detectChanges()
+    el = fixture.nativeElement
+    // At the top of the window, so that the box has room under its mark.
+    el.style.cssText = 'position: fixed; top: 0; left: 0; width: 600px'
+    document.body.appendChild(el)
+  }
+  const press = (selector: string) => {
+    const control = el.querySelector<HTMLElement>(selector)
+    expect(control).withContext(selector).not.toBeNull()
+    control.click()
+    fixture.detectChanges()
+  }
+
+  afterEach(() => {
+    fixture?.destroy()
+    el?.remove()
+  })
+
+  it('says of the mark, of "Show the English text" and of the button to the form the name each has '
+    + 'on a card\'s texts, and no word beside it', () => {
+    show()
+    press('.texts-mark')
+    expect(heard.told).toEqual([['used', 'translation-note']])
+    press('.texts-swap')
+    expect(heard.told.slice(1)).toEqual([['used', 'translation-english']])
+    press('app-correction button')
+    expect(heard.told.slice(2)).toEqual([['used', 'correction-link']])
+
+    // The form was opened once, with the card's name in its address, and nothing of that address was handed to the count.
+    expect(opened).toHaveBeenCalledTimes(1)
+    expect(String(opened.calls.mostRecent().args[0])).toContain(WORD)
+    expect(JSON.stringify(heard.told)).not.toContain(WORD)
+    expect(JSON.stringify(heard.told)).not.toMatch(/Swan|208|"de"|bird/i)
+  })
+
+  it('says the mark\'s name for a press on the icon inside the mark, and nothing for a press on the box\'s words', () => {
+    show()
+    press('.texts-mark mat-icon')
+    expect(heard.told).toEqual([['used', 'translation-note']])
+    for (const words of ['.texts-title', '.texts-says p', '.texts-rest', '.texts-checked', '.texts-actions', '.texts-box'])
+      press(words)
+    expect(heard.told).toEqual([['used', 'translation-note']])
+  })
+
+  it('names nothing in its template but those two controls and the button to the form, each once', () => {
+    show()
+    const named = Array.from(el.querySelectorAll('[appCount]'))
+      .map(control => [control.getAttribute('appCount'), control.localName, control.className])
+    expect(named).toEqual([
+      ['translation-note', 'button', 'texts-mark'],
+      ['translation-english', 'button', 'texts-swap'],
+      ['correction-link', 'button', 'correction'],
+    ])
+    expect(el.querySelectorAll('a, [href]').length).toBe(0)
   })
 })

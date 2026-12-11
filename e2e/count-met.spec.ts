@@ -7,12 +7,15 @@ import { FORM_ADDRESS, noTabs, tabs } from './correction-form'
 import { FAMILIES_NOT_ON_THE_SITE, MORE_CONTROLS, MORE_FAMILIES, NOT_ON_THE_SITE } from './count-more'
 import {
   CONTROL_NAMES, FAMILIES, MET_FAMILIES, STATE_NAMES, cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, member, membersOf, metBy,
+  partFilesOf,
 } from './count-names'
 import { Counted, LIVE, VIEWS, VISITS, counted, leave } from './count-stand-in'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuessThat, wrongGuesses } from './daily'
 import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { IN_PLACE_OF, MadeUp, madeUp as madeUpTexts, reads } from './made-up-bird-texts'
 import { languageFile, manyLanguages, withLanguages } from './made-up-languages'
-import { madeUp, serveMadeUp } from './made-up-sightings'
+import { madeUp, madeUpBird, serveMadeUp } from './made-up-sightings'
+import { fromOwnServer } from './own-server'
 import { LIST as GERMAN_SHIPPED, OWL, change } from './translated-cards'
 
 // What the count without cookies is told beyond the controls of the walks and the screens
@@ -980,23 +983,153 @@ test('Share says how the result went out: by the share sheet, copied, or not at 
 // answered with made-up maps (made-up-sightings.ts), each under the words "Made-up counts, not
 // data". A bird with the part and such a map has both maps, and one without the part the map of
 // sightings alone.
+/**
+ * Shows a card that has the part "The bird" as a card without it is shown. Which cards have the part is a list in
+ * the site's script, and the build has no door for it, so the request for that script is answered with the script
+ * as the build made it but for this card's entry of the list, as made-up-sightings.ts does for the tests of the
+ * frame (`withoutItsPart`). The pages of this file are shown under the published name, so the script is asked of
+ * the tests' own server by that server's local address, as count-stand-in.ts asks for every file of the site: by
+ * the request's own address it would be asked of the published site. `times` says how often the entry was taken
+ * out, and `needed` how often a page load needs it: not at all for a card the list does not name.
+ */
+async function shownWithoutItsPart(told: Counted, local: string, scientific: string) {
+  let times = 0
+  const files = partFilesOf(scientific)
+  if (files !== undefined) {
+    const entry = `${JSON.stringify(scientific)}:${JSON.stringify(files)}`
+    await told.context.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, async route => {
+      const asked = new URL(route.request().url())
+      const response = await fromOwnServer(route, { url: new URL(local).origin + asked.pathname + asked.search, maxRedirects: 0 })
+      if (!response) return
+      const script = await response.text()
+      const start = script.indexOf(entry)
+      if (start < 0) return route.fulfill({ response, body: script })
+      if (script.indexOf(entry, start + 1) >= 0) throw new Error(`${asked.pathname} holds the entry ${entry} twice`)
+      times++
+      // The entry with the comma after it, or with the one before it where it is the last of the list.
+      const end = start + entry.length
+      const [from, to] = script[end] === ',' ? [start, end + 1] : script[start - 1] === ',' ? [start - 1, end] : [start, end]
+      await route.fulfill({ response, body: script.slice(0, from) + script.slice(to) })
+    })
+  }
+  return { times: () => times, needed: files === undefined ? 0 : 1 }
+}
+
+// The made-up counts name one card for the sightings alone, the American Robin, and the part "The bird" comes to
+// more cards batch by batch: it has come to that card too. So its page is shown as the page of a card without the
+// part is, and says so by its screen's name. The bird with both maps is one whose part has a range map.
 test('the maps a bird\'s page has, with made-up maps of sightings: both for a bird with the part, the sightings alone for one without', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL)
   const { page, context } = told
   await serveMadeUp(context)
-  const birds = madeUp().birds.filter(bird => bird.view)
-  const [both, alone] = [birds.find(bird => bird.part), birds.find(bird => !bird.part)]
-  expect(both && alone, 'a made-up bird of each kind').toBeTruthy()
-  for (const [bird, maps] of [[both, 'both'], [alone, 'sightings']] as const) {
+  const alone = madeUpBird('American Robin')
+  const both = madeUp().birds.find(bird => bird.view && bird !== alone && cardOf(bird.card).maps === 'range')
+  expect(alone?.view && both, 'a made-up bird of each kind').toBeTruthy()
+  const partless = await shownWithoutItsPart(told, baseURL, alone.scientific)
+  let loads = 0
+  for (const [bird, maps, part] of [[both, 'both', 'view-bird-part'], [alone, 'sightings', 'view-no-bird-part']] as const) {
     await page.goto(`./card/${bird.card}`)
+    loads++
     await expect(sheet(page).locator('.sheet')).toBeVisible()
     await expect.poll(() => met(told).filter(name => name.startsWith('view-bird-maps-')), { message: bird.bird, ...soon }).toEqual([member('view-bird-maps', maps)])
     await page.waitForTimeout(1500)
     expect(sorted(met(told)), bird.bird).toEqual(sorted(metBy({ ...cardOf(bird.card), maps })))
+    expect(sinceLoad(told).filter(name => /^view-(no-)?bird-part$/.test(name)), bird.bird).toEqual([part])
   }
+  expect(partless.times(), 'the entry of the card that is shown without its part, taken out of the site\'s script once for each page load')
+    .toBe(partless.needed * loads)
+  expect(told.others, 'no other host was asked for anything').toEqual([])
   expect(told.controls()).toEqual([])
   await expectOnlyNames(told)
   await leave(told)
+})
+
+// The part about the bird can be shown in a language's own texts, and has then one mark at its head, the site's
+// own, with a box that holds "Show the English text" and the button to the form for a better wording. No language
+// of the site has such texts, so the language is made up (made-up-bird-texts.ts) and answered in German's place.
+// The mark stands inside the part's element, whose one listener leaves it alone: the mark and the two buttons say
+// the names the same controls of a card's texts have, by their own elements, because a name says the kind of
+// control and not where it stands.
+test.describe('the mark of a part about the bird that shows a machine\'s texts', () => {
+  const FILES = 'trumpeter-swan'
+  const SWAN: number = json('src/assets/data/master.json').find((card: { 'Scientific name': string }) => partFilesOf(card['Scientific name']) === FILES).id
+  const NAMES = ['translation-note', 'translation-english', 'correction-link']
+  let texts: MadeUp
+  const made = () => texts ??= madeUpTexts([FILES])
+  const part = (page: Page) => cardPage(page).locator('app-bird-side')
+  const note = (page: Page) => part(page).locator('app-bird-texts-note')
+  /** No request to the counter holds a word of the bird, of a text of the made-up language or of the form's address. */
+  const nothingOfTheBird = (told: Counted) => {
+    for (const count of told.counts)
+      expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(/swan|trumpeter|cygnus|buccinator|issues|github|größer|птах|πουλί/i)
+  }
+
+  test('the mark, "Show the English text" and "Suggest a better translation" in its box each say the name the same control of a card\'s texts '
+    + 'has, once, and nothing of the bird, of a text or of the form', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL, { consent: 'denied' })
+    const { page, context } = told
+    await noTabs(page)
+    await reads(context, LIVE, made(), undefined, false)
+    await page.goto(`./card/${SWAN}?lang=${IN_PLACE_OF}`)
+    await expect(part(page).locator('#sources')).toBeAttached()
+    await expect(note(page).locator('.texts-mark')).toHaveCount(1)
+    // The card's own texts are printed ones in the made-up language, so the page has no other mark of the kind: every name below is the part's.
+    await expect(cardPage(page).locator('app-translation-note')).toHaveCount(0)
+    await expect.poll(() => sinceLoad(told), soon).toContain(member('language-shown', IN_PLACE_OF))
+    expect(pressed(told)).toEqual([])
+
+    await note(page).locator('.texts-mark').click()
+    await expect(note(page).locator('.texts-box')).toBeVisible()
+    await expect.poll(() => pressed(told), soon).toEqual(NAMES.slice(0, 1))
+    await note(page).locator('.texts-swap').click()
+    await expect.poll(() => pressed(told), soon).toEqual(NAMES.slice(0, 2))
+    // A press on the box's words says nothing, and neither does a second press of the button: a name leaves once for a page load.
+    await note(page).locator('.texts-says p').first().click()
+    await note(page).locator('.texts-swap').click()
+    await note(page).locator('app-correction button').click()
+    await expect.poll(() => pressed(told), soon).toEqual(NAMES)
+    await page.waitForTimeout(1500)
+    expect(pressed(told)).toEqual(NAMES)
+    expect(which(told)).toEqual([])
+    // The form was asked for once, by the page's own way of opening a tab, and nothing of its address is in any request to the counter.
+    const asked = await tabs(page)
+    expect(asked.length).toBe(1)
+    expect(asked[0][0].startsWith(FORM_ADDRESS)).toBe(true)
+    nothingOfTheBird(told)
+    expect(told.others, 'no other host was asked for anything').toEqual([])
+    await expectOnlyNames(told)
+    await leave(told)
+  })
+
+  // Over Birdle the three say nothing: a card's own number is not sent there, and a mark that only some birds' pages
+  // have would say something of the guessed bird. The game is played in the made-up language, which the visitor keeps.
+  test('over Birdle the mark and the buttons of its box say nothing: a guessed bird\'s card says that a card was opened and no more', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL, { consent: 'denied', more: ZONE })
+    const { page, context } = told
+    await noTabs(page)
+    await reads(context, LIVE, made())
+    await openDaily(page)
+    await expect(page.locator('html')).toHaveAttribute('lang', IN_PLACE_OF)
+    const guessed = wrongGuessThat(bird => bird.id === SWAN)
+    await guess(page, guessed)
+    await rows(page).getByRole('button', { name: `Open the card of ${guessed}`, exact: true }).click()
+    await expect(cardPage(page).locator('h1')).toHaveText(guessed)
+    await expect(part(page).locator('#sources')).toBeAttached()
+    await expect(note(page).locator('.texts-mark')).toHaveCount(1)
+
+    await note(page).locator('.texts-mark').click()
+    await expect(note(page).locator('.texts-box')).toBeVisible()
+    await note(page).locator('.texts-swap').click()
+    await note(page).locator('app-correction button').click()
+    await expect.poll(async () => (await tabs(page)).length).toBe(1)
+    await page.waitForTimeout(2500)
+    expect(pressed(told)).toEqual(['birdle-card'])
+    expect(which(told)).toEqual([])
+    expect(told.cards()).toEqual([])
+    nothingOfTheBird(told)
+    await expectOnlyNames(told)
+    await leave(told)
+  })
 })
 
 // Nothing of what a page meets is told before the page was in sight, and what it met until then
