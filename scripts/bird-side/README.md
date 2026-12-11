@@ -56,7 +56,10 @@ again, and take the new hand-over in.
 
 **A newer hand-over** is taken in by the same command. The repository is then as that hand-over gives
 it, and a second run changes nothing. Read what the command says changed; where it says that the fixed
-words of the pages changed, run `add-labels.py` (below); then `npm run test:data`, and `npm run
+words of the pages changed, run `add-labels.py` (below); once a language has a pages memory
+(`i18n/tm/<code>.pages.jsonl`), run `npm run i18n` as well, because each such language's file names
+the birds whose page has a text of the memory, and a batch changes which those are; then
+`npm run test:data`, and `npm run
 build-pages && npm run test:e2e`. A file of a hand-over that the tool neither takes nor knows to leave
 stops it before it writes anything: somebody has to say which it is (`TAKE` and `LEFT` in the tool).
 A `*` in a name of those two lists stands for one name and never reaches into a folder below
@@ -155,7 +158,11 @@ python scripts/bird-side/add-labels.py --check   # writes nothing; says what is 
 It needs the transform group of `scripts/requirements.txt`. It only adds, so it can be run again: the
 workbooks are binary and do not merge, so after a merge that brings other rows, take the other side's
 workbooks and language files and run it once more. A page's own texts, its titles among them, are
-English in every language and are no rows.
+no rows, and are English in every language that has no translation of them. A translation is no
+sentence of the site's own: the site shows one only in the place of a text that the take-in wrote,
+finds it by that text, and it is changed in the language's pages memory (`i18n/tm/<code>.pages.jsonl`,
+built by `scripts/i18n/pages.mjs`) and never in a file of this folder. No language has such a memory
+today.
 
 ## What never comes into the repository
 

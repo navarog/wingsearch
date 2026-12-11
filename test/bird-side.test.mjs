@@ -16,6 +16,10 @@
 //
 // What needs the pinned sources is test/bird-side-sources.test.mjs, which is skipped without them.
 // The scripts are plain Python, with no package to install, and make no request.
+//
+// A language can have translations of a part's texts, built into a file a bird by scripts/i18n/pages.mjs.
+// The last tests of this file hold where those meet the part: every text a translation can stand for is
+// a line of its bird's record, and nothing of the translations is the take-in's or the worker's to list.
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
@@ -23,6 +27,10 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import test from 'node:test'
+import { dump } from '../scripts/i18n/build.mjs'
+import { Memory } from '../scripts/i18n/memory.mjs'
+import { KIND, MARKS, NEVER, buildPages, inWords, plain, readPages } from '../scripts/i18n/pages.mjs'
+import { places } from '../scripts/i18n/site.mjs'
 
 const root = new URL('..', import.meta.url).pathname
 const HERE = 'scripts/bird-side'
@@ -368,7 +376,9 @@ test('the service worker lists no file of the bird pages and fetches none ahead 
   // Nothing of it is named by the page every visit begins with.
   assert.doesNotMatch(read('src/index.html'), /bird-side/)
   // And the app asks for a bird's own file, the style sheet and the lands by these addresses and no other.
-  const service = (read('src/app/bird-side/bird-side.service.ts') + read('src/app/bird-side/bird-side.component.ts'))
+  // The texts of a part in a language are no file of the part's: they are asked for by a service of their own (below).
+  const service = fs.readdirSync(new URL('../src/app/bird-side', import.meta.url)).filter(name => name.endsWith('.ts') && !name.endsWith('.spec.ts')).sort()
+    .map(name => read(`src/app/bird-side/${name}`)).join('\n')
     .replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
   const asked = [...service.matchAll(/[`']((?:assets|media)\/[^`']+)[`']/g)].map(([, address]) => address).sort()
   assert.deepEqual(asked, [
@@ -376,7 +386,196 @@ test('the service worker lists no file of the bird pages and fetches none ahead 
     'assets/bird-side/map-base.svg',
     'assets/bird-side/part.css',
     'assets/data/bird-side/${this.birds[scientificName]}.json',
+    'assets/data/bird-texts/${language}/${slug}.json',
   ])
+})
+
+// ---- the part's texts in a language ----
+//
+// A language can have translations of a part's texts: a memory, i18n/tm/<code>.pages.jsonl, which
+// scripts/i18n/pages.mjs builds into a file a bird (test/i18n-files.test.mjs holds the builder). The part
+// itself stays what the take-in wrote, in English, and the site shows a translation only in the place of
+// the English text it was made from. What is held here is where the two meet: that a text a translation
+// can stand for is a line of the bird's record, that nothing of the translations is the take-in's or the
+// worker's to list, and that an English part asks for the fonts it asked for.
+
+const table = file => {
+  const [head, ...rows] = read(file).split('\n').filter(row => row)
+  const columns = head.split('\t')
+  return rows.map(row => Object.fromEntries(row.split('\t').map((cell, k) => [columns[k], cell])))
+}
+const squeezed = text => text.replace(/\s+/g, ' ').trim()
+
+/**
+ * The English texts of a bird's built file that are no line of the bird's record: a statement is the
+ * `shown` of a line of its statements, a title of the page's own a line of its texts under `name`, and any
+ * other text a line of its texts under its mark.
+ */
+const notOfTheRecord = (slug, file) => {
+  const shown = new Set(table(`${HERE}/record/facts/${slug}.tsv`).map(row => squeezed(row.shown)))
+  const lines = new Set(table(`${HERE}/record/texts/${slug}.tsv`).map(row => `${row.mark}\u0000${squeezed(row.text)}`))
+  return Object.entries(file.texts).flatMap(([mark, texts]) => Object.keys(texts).filter(en => {
+    const said = squeezed(plain(en))
+    return !(mark === 'fact' ? shown.has(said) : lines.has(`${mark === 'label' ? 'name' : `data-${mark}`}\u0000${said}`))
+  }).map(en => `${mark}: ${en}`))
+}
+
+/** A bird's part and its boxes as its file has them. */
+const markupOf = slug => {
+  const file = JSON.parse(read(`src/assets/data/bird-side/${slug}.json`))
+  return file.part + file.boxes
+}
+
+/** The texts of a bird's built file that the bird's page sets between quotation marks. */
+const quotedIn = (bird, file) => bird.texts.filter(text => text.quoted && file.texts[text.mark]?.[text.en]).map(text => `${text.mark}: ${text.en}`)
+
+test('every English text that a bird’s file of texts in a language can hold is a text of that bird’s record', t => {
+  const birds = readPages()
+  // A made-up memory with a line for every text the builder lists, each its bird's own: what it builds
+  // is every text a real memory can build.
+  const memory = new Memory({ site: 'wingsearch', language: 'zz', part: 'pages' })
+  let listed = 0
+  for (const bird of birds) {
+    // A text that stands twice on a page is one text, and is the source's own where one of its places is: a
+    // statement that the record calls so, or a text that the page sets between quotation marks.
+    const sourcesOwn = new Set(bird.texts.filter(text => text.quoted || (text.mark === 'fact' && NEVER.facts.includes(bird.kinds.get(text.id))))
+      .map(text => `${text.mark}\u0000${text.en}`))
+    for (const { mark, en } of bird.texts) {
+      if (!MARKS.includes(mark) || !inWords(en) || sourcesOwn.has(`${mark}\u0000${en}`) || (mark === 'label' && bird.labels.has(plain(en)))) continue
+      const line = { kind: `${KIND}${mark}`, en, ctx: bird.cards[0], t: `Zzz ${en}`, from: 'machine', by: 'a model' }
+      memory.lines.set(`${line.kind}\u0000${line.en}\u0000${line.ctx}`, line)
+      listed++
+    }
+  }
+  const { files, problems, counted } = buildPages(birds, memory)
+  assert.deepEqual(problems, [])
+  assert.deepEqual([...files.keys()].sort(), birds.map(bird => bird.slug).sort(), 'every bird that has the part has texts a line can be written for')
+  assert.deepEqual([counted.rest, counted.unused], [0, 0])
+  const built = slug => JSON.parse(dump(files.get(slug)))
+  let texts = 0
+  let betweenMarks = 0
+  for (const bird of birds) {
+    const file = built(bird.slug)
+    // No text of a file stands between quotation marks on the bird's page: quoted words are the source's own.
+    // The page's markup is read here once more, in the form it writes them in a map's legend and under a
+    // book's words (`“<span … data-fact="…">…</span>”`), apart from the builder's reader.
+    assert.deepEqual(quotedIn(bird, file), [], `${bird.slug}: a text that the page sets between quotation marks`)
+    const written = [...markupOf(bird.slug).matchAll(/“<([a-z]+)\b[^<>]*\sdata-fact="([^"]*)"[^<>]*>[^<>]*<\/\1>”/g)].map(([, , id]) => id)
+    const called = new Set(bird.texts.filter(text => text.mark === 'fact' && text.quoted).map(text => text.id))
+    assert.deepEqual(written.filter(id => !called.has(id)), [], `${bird.slug}: a statement between quotation marks that the builder's reader does not call quoted`)
+    betweenMarks += written.length
+    assert.deepEqual(notOfTheRecord(bird.slug, file), [], `${bird.slug}: a text that is no line of the bird’s record`)
+    texts += Object.values(file.texts).reduce((sum, of) => sum + Object.keys(of).length, 0)
+    // The source's own words are in no file: a passage, a licence's name, and a statement that the record says is one.
+    assert.deepEqual(Object.keys(file.texts).filter(mark => NEVER.marks.includes(mark)), [], bird.slug)
+    const own = new Set(table(`${HERE}/record/facts/${bird.slug}.tsv`).filter(row => NEVER.facts.includes(row.kind)).map(row => squeezed(row.shown)))
+    const quoted = new Set(bird.texts.filter(text => text.mark === 'fact' && NEVER.facts.includes(bird.kinds.get(text.id))).map(text => text.en))
+    assert.deepEqual(Object.keys(file.texts.fact ?? {}).filter(en => quoted.has(en)), [], `${bird.slug}: a statement that is a source’s own words`)
+    assert.ok([...quoted].every(en => own.has(squeezed(plain(en)))), `${bird.slug}: what the record calls a source’s own words`)
+    // And none of the site's fixed words, which are rows of the Other sheet.
+    assert.deepEqual(Object.keys(file.texts.label ?? {}).filter(en => bird.labels.has(plain(en))), [], bird.slug)
+  }
+  assert.equal(texts, counted.machine)
+  assert.ok(betweenMarks > 0, 'no page sets a statement between quotation marks: the look above has nothing to read')
+  t.diagnostic(`${texts} texts of ${birds.length} birds can have a line (${listed} listed; a text that stands twice on a page is one)`)
+  t.diagnostic(`${betweenMarks} statements stand between quotation marks, and none of them is in a file`)
+  // The look finds a planted text: a file with a statement and a title that the record does not have.
+  const some = birds[0]
+  const planted = built(some.slug)
+  planted.texts.fact = { ...planted.texts.fact, 'A statement the record does not have.': { t: 'Zzz', m: true } }
+  planted.texts.label = { ...planted.texts.label, 'A title of no page': { t: 'Zzz', m: true } }
+  assert.deepEqual(notOfTheRecord(some.slug, planted), ['fact: A statement the record does not have.', 'label: A title of no page'])
+  // And a text under another mark than its line's.
+  const [mark, of] = Object.entries(built(some.slug).texts).find(([name]) => name !== 'fact' && name !== 'label')
+  assert.deepEqual(notOfTheRecord(some.slug, { texts: { fact: { [Object.keys(of)[0]]: { t: 'Zzz' } } } }), [`fact: ${Object.keys(of)[0]}`], mark)
+  // And a quoted place planted in a file: a bird whose map's legend quotes a place that Wikipedia names.
+  const legend = birds.find(bird => bird.texts.some(text => text.quoted && bird.kinds.get(text.id) === 'wpw'))
+  const place = legend.texts.find(text => text.quoted && legend.kinds.get(text.id) === 'wpw').en
+  const withPlace = built(legend.slug)
+  withPlace.texts.fact = { ...withPlace.texts.fact, [place]: { t: 'Zzz', m: true } }
+  assert.deepEqual(quotedIn(legend, withPlace), [`fact: ${place}`])
+})
+
+test('the guide of the take-in names the step that makes the language files again', () => {
+  // A language's file names the birds whose page has a text of its pages memory (the builder of the
+  // language files writes the list from the memory and the birds' files), so a take-in can change it.
+  const guide = squeezed(read(`${HERE}/README.md`))
+  const newer = guide.slice(guide.indexOf('**A newer hand-over**'))
+  assert.match(newer.slice(0, newer.indexOf('A file of a hand-over')),
+    /once a language has a pages memory \(`i18n\/tm\/<code>\.pages\.jsonl`\), run `npm run i18n` as well/)
+  // And that is the command that writes the list.
+  assert.match(JSON.parse(read('package.json')).scripts.i18n, /scripts\/i18n\/build\.mjs/)
+  assert.match(read('scripts/i18n/build.mjs'), /HAS_PAGES/)
+})
+
+test('the part’s texts in a language are none of the take-in’s files', () => {
+  const TEXTS = 'src/assets/data/bird-texts'
+  assert.equal(path.relative(root, places(root).pagesFiles).split(path.sep).join('/'), TEXTS)
+  // The take-in owns its folders whole, and takes out of them what a hand-over does not give. Which they
+  // are is written in pieces.py, as names that stand for a place: read here as it is written there.
+  const pieces = read(`${HERE}/pieces.py`)
+  const named = {}
+  for (const [, name, from, more] of pieces.matchAll(/^([A-Z_]+) = (?:([A-Z_]+) \+ )?'([^']*)'$/gm)) named[name] = (from ? named[from] : '') + more
+  const listOf = name => pieces.match(new RegExp(`^${name} = \\(([^)]*)\\)$`, 'm'))[1].split(',').map(item => item.trim())
+    .map(item => /^[A-Z_]+$/.test(item) ? named[item] : item.replace(/^([A-Z_]+) \+ '([^']*)'$/, (whole, from, more) => named[from] + more))
+  const [folders, single] = [listOf('OWNED'), listOf('OWNED_FILES')]
+  assert.ok(folders.length >= 5 && folders.every(folder => /^(scripts|src)\/[a-z/-]+$/.test(folder)), folders.join(' '))
+  assert.ok(single.length >= 3 && single.every(file => /^scripts\/bird-side\/[\w.-]+$/.test(file)), single.join(' '))
+  for (const ours of [TEXTS, 'scripts/i18n', 'i18n/tm']) {
+    assert.deepEqual(folders.filter(folder => ours === folder || ours.startsWith(folder + '/') || folder.startsWith(ours + '/')), [], ours)
+    assert.deepEqual(single.filter(file => file.startsWith(ours + '/')), [], ours)
+  }
+  const takenIn = JSON.parse(read(`${HERE}/taken-in.json`))
+  assert.deepEqual(Object.keys(takenIn.files).filter(file => /bird-texts|^scripts\/i18n\/|^i18n\//.test(file)), [])
+  // What the builder of the texts reads of the part is the take-in's, and it writes into none of it.
+  const builder = read('scripts/i18n/pages.mjs')
+  // It writes a bird's file into the folder of its language and takes a stale one away, and nothing else:
+  // each of those lines names the folder it was handed to write to, and none a place of the part.
+  const WRITES = /fs\.(writeFileSync|mkdirSync|unlinkSync|rmdirSync|rmSync|renameSync|copyFileSync|appendFileSync|cpSync)\((folder|file|path\.join\(folder, name\))?/g
+  const writes = [...builder.matchAll(WRITES)]
+  assert.deepEqual(writes.map(([, how]) => how), ['mkdirSync', 'writeFileSync', 'unlinkSync', 'unlinkSync', 'rmdirSync'])
+  assert.deepEqual(writes.filter(([, , where]) => !where), [], 'a write that does not name the folder it was handed')
+  assert.match(builder, /const folder = path\.join\(out, code\)/)
+})
+
+test('the service worker lists no file of the part’s texts in a language and fetches none ahead of time', () => {
+  const { assetGroups, dataGroups } = JSON.parse(read('ngsw-config.json'))
+  const ours = '/assets/data/bird-texts/**'
+  for (const group of assetGroups) {
+    const named = group.resources.files.filter(pattern => /bird-texts/.test(pattern))
+    // A file a bird and a language: listed by hash, each would be a line of the list every visitor's worker downloads.
+    if (group.resources.files.includes('/assets/**')) assert.deepEqual(named, ['!' + ours], `${group.name}: the files under assets, without the texts`)
+    else assert.deepEqual(named, [], group.name)
+    assert.ok(group.installMode !== 'prefetch' || !group.resources.files.some(pattern => pattern === '/assets/**' || pattern.startsWith('/assets/data')),
+      `${group.name} fetches by itself and reaches the data`)
+  }
+  const group = dataGroups.filter(data => data.urls.some(url => /bird-texts/.test(url)))
+  assert.equal(group.length, 1)
+  assert.deepEqual(group[0].urls, [ours])
+  assert.equal(group[0].cacheConfig.strategy, 'freshness')
+  // Room for the file of every bird in a visitor's language.
+  const cards = ['master.json', 'hummingbirds.json'].reduce((sum, file) => sum + JSON.parse(read(`src/assets/data/${file}`)).length, 0)
+  assert.ok(group[0].cacheConfig.maxSize >= cards, `${group[0].cacheConfig.maxSize} entries for ${cards} cards`)
+  assert.doesNotMatch(read('src/index.html'), /bird-texts/)
+})
+
+// The headings of a part are set in the part's own list of faces. The site's first face for headings has
+// the Latin letters alone, and its second, which has Cyrillic letters, is declared for every character. So
+// the second stands in the list after the part's space: before it, it took the space, and every visitor's
+// English page asked for its file. e2e/bird-texts.spec.ts reads which face draws what.
+test('the part’s headings take the site’s second face after the part’s own space', () => {
+  const sheet = read('src/app/bird-side/bird-side.component.scss').replace(/\/\/.*$/gm, '')
+  const [, head] = sheet.match(/--head: ([^;]+);/)
+  assert.deepEqual(head.split(',').map(face => face.trim()), ['CardenioModernBold', '\'Bird Side Head Space\'', 'AmaticSCBold', 'sans-serif'])
+  assert.equal([...sheet.matchAll(/--head:/g)].length, 1)
+  // The two faces are the site's own, by the names its style sheet gives them, and the second has no range of its own.
+  const faces = read('src/styles.scss')
+  for (const face of ['CardenioModernBold', 'AmaticSCBold'])
+    assert.match(faces, new RegExp(`font-family: ${face};`), face)
+  const amatic = faces.match(/@font-face \{[^}]*font-family: AmaticSCBold;[^}]*\}/)[0]
+  assert.doesNotMatch(amatic, /unicode-range/, 'the second face has a range now: the order of the list can be thought over')
+  // The part's own style sheet, which the take-in writes, is not where this is said.
+  assert.doesNotMatch(read('src/assets/bird-side/part.css'), /AmaticSCBold/)
 })
 
 // The browser tests of the part go over every bird in a test a bird. A hook for all the tests of a file
