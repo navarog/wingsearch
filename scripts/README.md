@@ -234,6 +234,27 @@ game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 `logo-before.json` lists, by SHA-256, the files of the logo the site had before; the tests fail
 on one of them under `src` or in a build.
 
+`share-picture.mjs` makes the picture that a shared link to the site shows,
+`src/assets/ogimage.jpg` (1200 by 630 pixels): the logo's mark, the site's name, the line "Search
+every Wingspan card" and, small, "An unofficial fan site", on the logo's own ground. The mark is
+the drawing's shapes, drawn by the functions of `pwa-icons.mjs` at the drawing's own size, with
+no square and no outline about them. The words are type in two of the site's own faces
+(`src/assets/fonts`). Type has to be set by something, so this script starts the browser of the
+tests (`@playwright/test`), hands it one page that holds the mark and the fonts as data, and fails
+if the page asked for an address: nothing comes from outside the repository.
+
+```bash
+node scripts/images/share-picture.mjs           # writes src/assets/ogimage.jpg
+node scripts/images/share-picture.mjs --check   # writes nothing; says what is wrong with the file that is there
+```
+
+Run it after a change of the drawing, of a face it sets or of the tables at its top, and commit
+the file. The mark's pixels are the same on every machine and the letters are the browser's, so
+a file is held to a new run by bounds and not by its bytes: the script's comments say what was
+measured for them and what they do not see. `test/share-picture.test.mjs` holds what the file's
+bytes and the script's page show without a browser, and `tools/card-pages/share-picture.test.mjs`
+(in `npm run test:pages`) has the script draw the picture anew and holds the build's file to it.
+
 ## [flags/](flags/) — flag pictures, and where each is from
 
 `src/assets/icons/i18n/` holds a flag for a language, two files a code. The language picker
@@ -390,10 +411,25 @@ while it waits for its pictures and fonts) to the `Other` sheet of `i18n/templat
 row `Back to {name}` out of the template and of every language's workbook (the bar of a card's
 page has one control, its cross, and nothing reads that row any more), has
 `transform/sync-i18n-sheets.py` copy the new row into every workbook and regenerates the language
-JSON. It is the one script here that takes a row out: the others only add, and the sync never
+JSON. It was the first script here that takes a row out (`bird-display/strings.py` is the
+second, by this one's function): the others only add, and the sync never
 removes, so a row the site no longer shows would otherwise be asked of every translator for good.
 It stops at a row somebody has translated. `--check` writes nothing.
 `test/card-page.test.mjs` fails while the page's words lack a row or the row that went is back.
+
+## [bird-display/](bird-display/) — the words of the bird display
+
+`strings.py` is the one change that the display a visitor starts with, the historical plates,
+makes to the translation workbooks, as a script that can be run again on a newer `master`: it
+adds the row `The painted birds are plates from old bird books, not the game's art.` (the line
+at the foot of every page, before the footer's "Plate credits" button) to the `Other` sheet of
+`i18n/template.xlsx`, takes the row `You just selected a hidden asset pack! 🥚` out of the
+template and of every language's workbook (the note about a picture pack is headed by the
+pack's name, and nothing reads that row any more), has `transform/sync-i18n-sheets.py` copy the
+new row into every workbook and regenerates the language JSON. It works by the functions of
+`card-page/strings.py` and `daily/add-strings.py`, stops at a row somebody has translated, and
+writes no translation. `--check` writes nothing.
+`test/bird-display.test.mjs` fails while the footer's line lacks a row or the row that went is back.
 
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 
