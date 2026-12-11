@@ -9932,17 +9932,18 @@ If you change it, re-verify that way before committing regenerated data: `git sh
 Beware chained assignment — pandas 3 copy-on-write makes `df['col'].loc[mask] = x` a silent no-op, which previously would have blanked `Nest type` on the 8 brood parasites.
 Use `df.loc[mask, 'col'] = x`.
 
-**The notes sheet is taken by position.**
-The notebook gives the bird with id N the `Native name` and the `Note` of row N of `wingspan-note-list.xlsx`,
+**The notes sheet is taken by position**:
+the notebook gives the bird with id N the `Native name` and the `Note` of row N of `wingspan-note-list.xlsx`,
 sheet `Birds`,
-and nothing sorts that sheet:
-its rows have to stand in the order of the sorted birds (by set, then by name),
+and nothing sorts that sheet,
+so its rows have to stand in the order of the sorted birds (by set, then by name),
 each named as the card list names it,
 and a bird that is added to the card list needs its row put in at its place.
-A row that does not stand at its bird gives its note to another bird with nothing looking wrong anywhere:
+The notebook stops at a row that does not carry its bird's name,
+and `test/note-sheet.test.mjs` holds the committed sheet and `master.json` to each other,
+because such a row gives its note to another bird with nothing looking wrong anywhere:
 five rows stood in an older order until December 2026,
 and Kea's appendix entry was shown on Kelp Gull's page.
-The notebook stops at such a row before it takes the two columns, and `test/note-sheet.test.mjs` holds the committed sheet and `master.json` to each other.
 
 Note `scripts/transform/wingspan-bonuscard-list.xlsx` is *not* read by the notebook — bonus card data comes from `wingspan-note-list.xlsx`.
 Only `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `extra-assets.json`, and `parameters.json` are consumed by the app; `goals.json` is generated but currently unused at runtime.
