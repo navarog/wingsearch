@@ -952,9 +952,9 @@ what a first visit gets in each language,
 and whether a language's built files hold a machine's texts,
 which the built files are held to in both directions,
 with a rulings file for exactly those languages;
-that a language which says how many of its card texts are shown in English says the numbers of its built file,
-which are then more than 2 in 100,
-with the count tried on made-up cards;
+that a language with a machine's texts says how many of its card texts are shown in English exactly where they are more than 2 in 100,
+with the numbers of its built file,
+and the count tried on made-up cards;
 that the footer's sentence that the site is no official app of the publisher's has a text in no language file,
 so that it is said in English in every language;
 and that every language has its flag,
@@ -5592,6 +5592,7 @@ Where its cards hold it back as well, its line keeps its `heldBack`.
 when the texts have a translation again and at most 2 in 100 are left,
 it fails and says that `englishTexts` can go,
 and the language's state then follows its count.
+It also fails on a language with a machine's texts that is past the line and does not say so: that is how a change of English card texts that takes a shipped language past the line is noticed.
 `test/languages.test.mjs` holds the list of languages and the built files to the file, `test/fonts.test.mjs` the letters, and the Karma specs and the browser tests of today's state are made from it.
 **A language that changes its state changes its line of the list, its line of that file and its row below, and no line of a test.**
 What a language's own commit changes beside them is its place in the tests:
