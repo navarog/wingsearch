@@ -2846,14 +2846,15 @@
       "Common name": "Da\u011f B\u00fclb\u00fcl\u00fc",
       "Power text": "Stoktan bu ku\u015fa 1 [seed] depola.",
       "Flavor text": "Da\u011f b\u00fclb\u00fclleri genellikle Amerika'n\u0131n bat\u0131s\u0131ndaki i\u011fne yaprakl\u0131 ormanlarda bulunur.",
-      "Note": null,
+      "Note": "Bu g\u00fc\u00e7lere sahip ku\u015flar, fazla yiyece\u011fi depolay\u0131p sonraya saklamas\u0131yla bilinir. Bu kartlarda belirtildi\u011fi gibi, g\u00fcc\u00fc etkinle\u015ftirildi\u011finde bir ku\u015fun \u00fczerine koyarak tam olarak 1 yiyecek jetonu depolayabilirsin. Bir yiyecek jetonu bir ku\u015fta depoland\u0131ktan sonra onu harcayamazs\u0131n. Oyun sonunda karttaki her jeton 1 puan de\u011ferindedir. Yemlikte ayn\u0131 zarlar g\u00f6r\u00fcn\u00fcyorsa, ku\u015fun ko\u015fulunu sa\u011flay\u0131p sa\u011flamad\u0131\u011f\u0131n\u0131 g\u00f6rmek i\u00e7in yeniden atabilirsin. Yiyecek jetonlar\u0131n t\u00fckenirse, bunun yerine kart depolayabilirsin.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -2861,15 +2862,14 @@
       "Common name": "Matemli Kumru",
       "Power text": "Bu ku\u015fa 1 [egg] koy.",
       "Flavor text": "Bir \u00e7ift kumru, bir y\u0131lda 5 ya da 6 k\u00fc\u00e7\u00fck kulu\u00e7ka yeti\u015ftirebilir.",
-      "Note": "Bu g\u00fc\u00e7lere sahip ku\u015flar, fazla yiyece\u011fi depolay\u0131p sonraya saklamas\u0131yla bilinir. Bu kartlarda belirtildi\u011fi gibi, g\u00fcc\u00fc etkinle\u015ftirildi\u011finde bir ku\u015fun \u00fczerine koyarak tam olarak 1 yiyecek jetonu depolayabilirsin. Bir yiyecek jetonu bir ku\u015fta depoland\u0131ktan sonra onu harcayamazs\u0131n. Oyun sonunda karttaki her jeton 1 puan de\u011ferindedir. Yemlikte ayn\u0131 zarlar g\u00f6r\u00fcn\u00fcyorsa, ku\u015fun ko\u015fulunu sa\u011flay\u0131p sa\u011flamad\u0131\u011f\u0131n\u0131 g\u00f6rmek i\u00e7in yeniden atabilirsin. Yiyecek jetonlar\u0131n t\u00fckenirse, bunun yerine kart depolayabilirsin.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

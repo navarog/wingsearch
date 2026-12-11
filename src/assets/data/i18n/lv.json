@@ -3164,7 +3164,7 @@
       "Common name": "Kalnu z\u012bl\u012bte",
       "Power text": "Uzkr\u0101j 1 [seed] no kr\u0101juma uz \u0161\u012b putna.",
       "Flavor text": "Kalnu z\u012bl\u012btes parasti sastopamas Amerikas Rietumu skujkoku me\u017eos.",
-      "Note": null,
+      "Note": "Putni ar \u0161\u012bm sp\u0113j\u0101m ir paz\u012bstami ar to, ka uzkr\u0101j papildu bar\u012bbu un taupa to v\u0113l\u0101kai lieto\u0161anai. K\u0101 nor\u0101d\u012bts \u0161aj\u0101s k\u0101rt\u012bs, tu vari uzkr\u0101t tie\u0161i 1 bar\u012bbas \u017eetonu, kad to sp\u0113ja tiek aktiviz\u0113ta, novietojot to uz putna k\u0101rts. Kad bar\u012bbas \u017eetons ir uzkr\u0101ts uz putna k\u0101rts, to nevar izt\u0113r\u0113t. Katrs uz k\u0101rts eso\u0161ais \u017eetons sp\u0113les beig\u0101s ir 1 punkta v\u0113rts. Ja putnu barotav\u0101 redzamas vien\u0101das skaldnes, tu vari p\u0101rmest, lai p\u0101rbaud\u012btu, vai ir izpild\u012bts putna nosac\u012bjums. Ja tev beidzas bar\u012bbas \u017eetoni, t\u0101 viet\u0101 vari uzkr\u0101t k\u0101rtis.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3174,7 +3174,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3182,7 +3183,7 @@
       "Common name": "S\u0113ru \u016bbele",
       "Power text": "Izd\u0113j 1 [egg] uz \u0161\u012b putna.",
       "Flavor text": "Viens balo\u017eu p\u0101ris gad\u0101 var audzin\u0101t 5 vai 6 nelielus per\u0113jumus.",
-      "Note": "Putni ar \u0161\u012bm sp\u0113j\u0101m ir paz\u012bstami ar to, ka uzkr\u0101j papildu bar\u012bbu un taupa to v\u0113l\u0101kai lieto\u0161anai. K\u0101 nor\u0101d\u012bts \u0161aj\u0101s k\u0101rt\u012bs, tu vari uzkr\u0101t tie\u0161i 1 bar\u012bbas \u017eetonu, kad to sp\u0113ja tiek aktiviz\u0113ta, novietojot to uz putna k\u0101rts. Kad bar\u012bbas \u017eetons ir uzkr\u0101ts uz putna k\u0101rts, to nevar izt\u0113r\u0113t. Katrs uz k\u0101rts eso\u0161ais \u017eetons sp\u0113les beig\u0101s ir 1 punkta v\u0113rts. Ja putnu barotav\u0101 redzamas vien\u0101das skaldnes, tu vari p\u0101rmest, lai p\u0101rbaud\u012btu, vai ir izpild\u012bts putna nosac\u012bjums. Ja tev beidzas bar\u012bbas \u017eetoni, t\u0101 viet\u0101 vari uzkr\u0101t k\u0101rtis.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3192,8 +3193,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

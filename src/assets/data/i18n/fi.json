@@ -3167,7 +3167,7 @@
       "Common name": "Vuoritiainen",
       "Power text": "K\u00e4tke t\u00e4h\u00e4n lintuun 1 [seed] varastosta.",
       "Flavor text": "Vuoritiaisia tavataan yleens\u00e4 Amerikan l\u00e4nsiosan havumetsiss\u00e4.",
-      "Note": null,
+      "Note": "N\u00e4iden kykyjen linnut ovat tunnettuja ylim\u00e4\u00e4r\u00e4isen ruoan k\u00e4tkemisest\u00e4 ja s\u00e4\u00e4st\u00e4misest\u00e4 my\u00f6hemp\u00e4\u00e4 k\u00e4ytt\u00f6\u00e4 varten. Kuten n\u00e4iss\u00e4 korteissa mainitaan, voit k\u00e4tke\u00e4 tasan 1 ruokamerkin, kun niiden kyky aktivoidaan, asettamalla sen lintukortille. Kun ruokamerkki on k\u00e4tketty lintukortille, et voi k\u00e4ytt\u00e4\u00e4 sit\u00e4. Jokainen kortilla oleva merkki on pelin lopussa 1 pisteen arvoinen. Jos lintulaudassa n\u00e4kyv\u00e4t samat nopat, voit heitt\u00e4\u00e4 uudelleen selvitt\u00e4\u00e4ksesi, t\u00e4yttyyk\u00f6 linnun ehto. Jos ruokamerkit loppuvat, voit sen sijaan k\u00e4tke\u00e4 kortteja.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3177,7 +3177,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3185,7 +3186,7 @@
       "Common name": "Vaikertajakyyhky",
       "Power text": "Muni t\u00e4lle linnulle 1 [egg].",
       "Flavor text": "Yksi kyyhkyspari voi kasvattaa vuoden aikana 5 tai 6 pient\u00e4 poikuetta.",
-      "Note": "N\u00e4iden kykyjen linnut ovat tunnettuja ylim\u00e4\u00e4r\u00e4isen ruoan k\u00e4tkemisest\u00e4 ja s\u00e4\u00e4st\u00e4misest\u00e4 my\u00f6hemp\u00e4\u00e4 k\u00e4ytt\u00f6\u00e4 varten. Kuten n\u00e4iss\u00e4 korteissa mainitaan, voit k\u00e4tke\u00e4 tasan 1 ruokamerkin, kun niiden kyky aktivoidaan, asettamalla sen lintukortille. Kun ruokamerkki on k\u00e4tketty lintukortille, et voi k\u00e4ytt\u00e4\u00e4 sit\u00e4. Jokainen kortilla oleva merkki on pelin lopussa 1 pisteen arvoinen. Jos lintulaudassa n\u00e4kyv\u00e4t samat nopat, voit heitt\u00e4\u00e4 uudelleen selvitt\u00e4\u00e4ksesi, t\u00e4yttyyk\u00f6 linnun ehto. Jos ruokamerkit loppuvat, voit sen sijaan k\u00e4tke\u00e4 kortteja.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3195,8 +3196,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

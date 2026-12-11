@@ -2726,14 +2726,15 @@
       "Common name": null,
       "Power text": "Sakrij 1 [seed] iz zalihe na ovoj ptici.",
       "Flavor text": "Planinske sjenice se uglavnom nalaze u \u010detinarskim \u0161umama ameri\u010dkog Zapada.",
-      "Note": null,
+      "Note": "Ptice sa ovim mo\u0107ima poznate su po tome \u0161to sakrivaju dodatnu hranu i \u010duvaju je za kasnije. Kao \u0161to je navedeno na ovim kartama, mo\u017ee\u0161 ta\u010dno 1 \u017eeton hrane da sakrije\u0161 kada se njihova mo\u0107 aktivira, tako \u0161to ga stavlja\u0161 na kartu ptice. Kada je \u017eeton hrane sakriven na karti ptice, ne mo\u017ee\u0161 ga potro\u0161iti. Svaki \u017eeton na karti na kraju igre vredi 1 poen. Ako su u hranilici prikazane iste kockice, mo\u017ee\u0161 ponovo da baci\u0161 kako bi video da li ispunjava\u0161 uslov ptice. Ako ti ponestane \u017eetona hrane, umesto toga mo\u017ee\u0161 da sakrije\u0161 karte.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -2741,15 +2742,14 @@
       "Common name": null,
       "Power text": "Polo\u017ei 1 [egg] na ovu pticu.",
       "Flavor text": "Jedan par grlica mo\u017ee tokom jedne godine da podigne 5 ili 6 malih legala.",
-      "Note": "Ptice sa ovim mo\u0107ima poznate su po tome \u0161to sakrivaju dodatnu hranu i \u010duvaju je za kasnije. Kao \u0161to je navedeno na ovim kartama, mo\u017ee\u0161 ta\u010dno 1 \u017eeton hrane da sakrije\u0161 kada se njihova mo\u0107 aktivira, tako \u0161to ga stavlja\u0161 na kartu ptice. Kada je \u017eeton hrane sakriven na karti ptice, ne mo\u017ee\u0161 ga potro\u0161iti. Svaki \u017eeton na karti na kraju igre vredi 1 poen. Ako su u hranilici prikazane iste kockice, mo\u017ee\u0161 ponovo da baci\u0161 kako bi video da li ispunjava\u0161 uslov ptice. Ako ti ponestane \u017eetona hrane, umesto toga mo\u017ee\u0161 da sakrije\u0161 karte.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
       "Photographer": null,
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {

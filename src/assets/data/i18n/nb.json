@@ -3172,7 +3172,7 @@
       "Common name": "Bergmeis",
       "Power text": "Lagre 1 [seed] fra forr\u00e5det p\u00e5 denne fuglen.",
       "Flavor text": "Bergmeiser finnes vanligvis i barskogene i det amerikanske vesten.",
-      "Note": null,
+      "Note": "Fuglene med disse evnene er kjent for \u00e5 lagre ekstra mat og spare den til senere. Som det st\u00e5r p\u00e5 disse kortene, kan du lagre n\u00f8yaktig 1 matbrikke n\u00e5r evnen deres aktiveres, ved \u00e5 legge den p\u00e5 et fuglekort. N\u00e5r en matbrikke er lagret p\u00e5 et fuglekort, kan du ikke bruke den. Hver brikke p\u00e5 kortet ved spillslutt er verdt 1 poeng. Hvis de samme terningene vises i fuglemateren, kan du kaste p\u00e5 nytt for \u00e5 se om du oppfyller fuglens betingelse. Hvis du g\u00e5r tom for matbrikker, kan du i stedet lagre kort.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -3182,7 +3182,8 @@
       },
       "m": [
         "Power text",
-        "Flavor text"
+        "Flavor text",
+        "Note"
       ]
     },
     "172": {
@@ -3190,7 +3191,7 @@
       "Common name": "S\u00f8rgedue",
       "Power text": "Legg 1 [egg] p\u00e5 denne fuglen.",
       "Flavor text": "Ett par duer kan oppdra 5 eller 6 sm\u00e5 kull i l\u00f8pet av et \u00e5r.",
-      "Note": "Fuglene med disse evnene er kjent for \u00e5 lagre ekstra mat og spare den til senere. Som det st\u00e5r p\u00e5 disse kortene, kan du lagre n\u00f8yaktig 1 matbrikke n\u00e5r evnen deres aktiveres, ved \u00e5 legge den p\u00e5 et fuglekort. N\u00e5r en matbrikke er lagret p\u00e5 et fuglekort, kan du ikke bruke den. Hver brikke p\u00e5 kortet ved spillslutt er verdt 1 poeng. Hvis de samme terningene vises i fuglemateren, kan du kaste p\u00e5 nytt for \u00e5 se om du oppfyller fuglens betingelse. Hvis du g\u00e5r tom for matbrikker, kan du i stedet lagre kort.",
+      "Note": null,
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3200,8 +3201,7 @@
       },
       "m": [
         "Power text",
-        "Flavor text",
-        "Note"
+        "Flavor text"
       ]
     },
     "173": {
