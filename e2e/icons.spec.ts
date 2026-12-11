@@ -107,6 +107,8 @@ test('the icons of the search form, of a bonus card and of a bird\'s page are ea
   // The open language picker: the mark of the way to the page about helping with a language.
   await languageButton(page).click()
   await expect(languagePanel(page)).toBeVisible()
+  // The panel is in sight before its rows and its foot are drawn in it.
+  await expect(languagePanel(page).locator('mat-icon.material-icons').filter({ hasText: 'help_outline' })).toBeVisible()
   const inPicker = await shown()
   expect(inPicker).toContain('help_outline')
   await page.keyboard.press('Escape')
