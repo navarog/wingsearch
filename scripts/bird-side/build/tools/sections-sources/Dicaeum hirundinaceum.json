@@ -1,0 +1,26 @@
+{
+ "bird": "Dicaeum hirundinaceum",
+ "files": {
+  "sections/wikipedia/Mistletoebird.html": {
+   "url": "https://en.wikipedia.org/wiki/Mistletoebird",
+   "fetched": "2026-12-08T00:10:19Z",
+   "bytes": 232856,
+   "sha256": "a2f07c1fec3c73053f2506aaeac088ab95d3762f232aa416e09d60f174d534af",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q538383.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q538383.json",
+   "fetched": "2026-12-05T03:04:10Z",
+   "bytes": 118804,
+   "sha256": "0ffac00241bc9920399733d03dc6ff66fcf78049ab98e4f355fe136d4d0ce396",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q538383.html": {
+   "url": "https://www.wikidata.org/wiki/Q538383",
+   "fetched": "2026-12-08T00:10:29Z",
+   "bytes": 427465,
+   "sha256": "722535e487c714d339ff84c1d5feef1173cdb83d7201937f58bb97965b10bcc2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

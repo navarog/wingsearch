@@ -1,0 +1,751 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Oriolus oriolus",
+ "common": "Eurasian Golden Oriole",
+ "card": {
+  "id": 109,
+  "common": "Eurasian Golden Oriole",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 46,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This bird builds a cup-shaped nest suspended under a branch high in a tree.",
+  "power": "When another player takes the “gain food” action, gain 1 [invertebrate] or [fruit] from the birdfeeder at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 301,
+   "page": "145",
+   "lines": [
+    [
+     301,
+     2
+    ],
+    [
+     301,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "145",
+     "text_layer": "THE GOLDEN ORIOLE. Oriolus galbula, Linnffius.",
+     "text": "THE GOLDEN ORIOLE. Oriolus gálbula, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Oriolus galbula, Linnffius",
+       "scan": "Oriolus gálbula, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Golden Oriole”, Oriolus galbula, Linnæus: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n300/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 301,
+   "page": "145",
+   "lines": [
+    [
+     301,
+     4
+    ],
+    [
+     301,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "145",
+     "text_layer": "This handsome bird is an annual spring-migrant to Cornwall and the Scilly Islands, where as many as forty have been seen in a single April, and it is an irregular but not infrequent visitor to the southern and eastern counties of England; while nests have been found— or the birds seen under circumstances which left little doubt that they were breeding — in Norfolk, Essex, Hertfordshire, Northamptonshire, Surrey, and especially in Kent.",
+     "text": "This handsome bird is an annual spring-migrant to Cornwall and the Scilly Islands, where as many as forty have been seen in a single April, and it is an irregular but not infrequent visitor to the southern and eastern counties of England; while nests have been found—or the birds seen under circumstances which left little doubt that they were breeding—in Norfolk, Essex, Hertfordshire, Northamptonshire, Surrey, and especially in Kent.",
+     "differences": [
+      {
+       "text_layer": "found— or",
+       "scan": "found—or"
+      },
+      {
+       "text_layer": "breeding — in",
+       "scan": "breeding—in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     6
+    ],
+    [
+     302,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "The Golden Oriole is a mere wanderer to the south of Sweden, and is only known to have visited Heligoland once in the last fifty years; but it breeds in South Finland, and in Russia rather further north than St. Petersburg.",
+     "text": "The Golden Oriole is a mere wanderer to the south of Sweden, and is only known to have visited Heligoland once in the last fifty years; but it breeds in South Finland, and in Russia rather further north than St. Petersburg.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     9
+    ],
+    [
+     302,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "In the rest of Europe it is a common species during the summer, except in the eastern half of the Mediterranean basin, where it is better known as a migrant.",
+     "text": "In the rest of Europe it is a common species during the summer, except in the eastern half of the Mediterranean basin, where it is better known as a migrant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     11
+    ],
+    [
+     302,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "Eastward it is found in Asia — north of the great mountain ranges — as far as Irkutsk; but in the Indian region it is represented by O. kuadoo, in the adult male of which the black loral streak extends behind the eye, and the outer tail-feathers are entirely yellow.",
+     "text": "Eastward it is found in Asia—north of the great mountain ranges—as far as Irkutsk; but in the Indian region it is represented by O. kundoo, in the adult male of which the black loral streak extends behind the eye, and the outer tail-feathers are entirely yellow.",
+     "differences": [
+      {
+       "text_layer": "Asia — north of the great mountain ranges — as",
+       "scan": "Asia—north of the great mountain ranges—as"
+      },
+      {
+       "text_layer": "kuadoo",
+       "scan": "kundoo"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     15
+    ],
+    [
+     302,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "In North Africa the Golden Oriole breeds sparingly, but winters regularly; its migrations extending to South Africa.",
+     "text": "In North Africa the Golden Oriole breeds sparingly, but winters regularly; its migrations extending to South Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     21
+    ],
+    [
+     302,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "The nest is placed in, and suspended from, the horizontal fork of a small branch of some tree — frequently an oak or fir — in a shady grove or thick wood, and is made of strips of pliable bark, wool, slender grass stems &c., carefully woven together; the 4-5 eggs are glossy white, blotched with reddish-purple: measurements 1-2 by \"84 in.",
+     "text": "The nest is placed in, and suspended from, the horizontal fork of a small branch of some tree—frequently an oak or fir—in a shady grove or thick wood, and is made of strips of pliable bark, wool, slender grass stems &c., carefully woven together; the 4–5 eggs are glossy white, blotched with reddish-purple: measurements 1·2 by ·84 in.",
+     "differences": [
+      {
+       "text_layer": "tree — frequently an oak or fir — in",
+       "scan": "tree—frequently an oak or fir—in"
+      },
+      {
+       "text_layer": "1-2 by \"84 in",
+       "scan": "1·2 by ·84 in"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     26
+    ],
+    [
+     302,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "Although fond of shade, the Oriole is not a shy bird, and often breeds in the gardens of large towns.",
+     "text": "Although fond of shade, the Oriole is not a shy bird, and often breeds in the gardens of large towns.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     27
+    ],
+    [
+     302,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "Its food consists of insects and their larvae, the young birds being principally fed on caterpillars; but fruits, especially cherries, are also eaten.",
+     "text": "Its food consists of insects and their larvæ, the young birds being principally fed on caterpillars; but fruits, especially cherries, are also eaten.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     29
+    ],
+    [
+     302,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "The French name ' Loriot ' indicates the flute-like call of the male; the alarm-note being a harsh khrr.",
+     "text": "The French name ‘Loriot’ indicates the flute-like call of the male; the alarm-note being a harsh khrr.",
+     "differences": [
+      {
+       "text_layer": "' Loriot '",
+       "scan": "‘Loriot’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     32
+    ],
+    [
+     302,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "Adult male: most of the plumage golden-yellow; lores black; quills and wing-coverts black, tipped and margined with yellowishwhite; tail-feathers yellow at the tips and black at the bases, except the central pair which are mostly black; bill dull red; iris bright red; legs lead-grey.",
+     "text": "Adult male: most of the plumage golden-yellow; lores black; quills and wing-coverts black, tipped and margined with yellowish-white; tail-feathers yellow at the tips and black at the bases, except the central pair which are mostly black; bill dull red; iris bright red; legs lead-grey.",
+     "differences": [
+      {
+       "text_layer": "yellowishwhite",
+       "scan": "yellowish-white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     36
+    ],
+    [
+     302,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "Length 9*5 in.; wing 6 in.",
+     "text": "Length 9·5 in.; wing 6 in.",
+     "differences": [
+      {
+       "text_layer": "9*5 in.",
+       "scan": "9·5 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     36
+    ],
+    [
+     302,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "Length 9*5 in.",
+     "text": "Length 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9*5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "label": "Length",
+   "value": "9·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 302,
+   "page": "146",
+   "lines": [
+    [
+     302,
+     36
+    ],
+    [
+     302,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "146",
+     "text_layer": "wing 6 in.",
+     "text": "wing 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n301/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "range3",
+     "name1",
+     "habitat1",
+     "range4",
+     "nest3",
+     "habits1",
+     "food1",
+     "voice1",
+     "look1",
+     "size1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 301,
+   "parts": [
+    [
+     "The most authentic",
+     "they were N"
+    ],
+    {
+     "leaf": 302,
+     "p": "hatched.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 302,
+   "parts": [
+    [
+     "In Scotland its",
+     "]\\Iay 1893."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 302,
+   "parts": [
+    "Waterford and Cork, but several from the north and west."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 302,
+   "parts": [
+    [
+     "As a straggler",
+     "is incredible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "range3",
+  "name1",
+  "habitat1",
+  "range4",
+  "nest3",
+  "habits1",
+  "food1",
+  "voice1",
+  "look1",
+  "size1",
+  "number1",
+  "number2"
+ ]
+}

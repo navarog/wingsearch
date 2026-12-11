@@ -1,0 +1,26 @@
+{
+ "bird": "Taeniopygia castanotis",
+ "files": {
+  "sections/wikipedia/Australian_zebra_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Australian_zebra_finch",
+   "fetched": "2026-12-07T16:33:24Z",
+   "bytes": 459520,
+   "sha256": "175511875106f2ef4f36eeda9832c7c6f0876e82f3e07d645f7c3853c9bae12d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q55111699.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q55111699.json",
+   "fetched": "2026-12-05T03:00:13Z",
+   "bytes": 26476,
+   "sha256": "8097d391966297f984c70c4a61aa5819da6efa31e0bb209f567606363ae84b5c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q55111699.html": {
+   "url": "https://www.wikidata.org/wiki/Q55111699",
+   "fetched": "2026-12-07T16:33:34Z",
+   "bytes": 142368,
+   "sha256": "8efa7175346d58a015de48f50a227b2fa87aab0f00e0be3eeee4c51559170de1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

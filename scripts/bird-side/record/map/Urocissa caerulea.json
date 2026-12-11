@@ -1,0 +1,12 @@
+{
+ "bird": "Urocissa caerulea",
+ "fills": [
+  {
+   "area": "TWN",
+   "kind": "lives",
+   "words": "the Island of Formosa",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": []
+}

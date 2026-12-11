@@ -1,0 +1,546 @@
+{
+ "bird": "Dicrurus bracteatus",
+ "slug": "spangled-drongo",
+ "name": "Spangled Drongo",
+ "sources": {
+  "wikipedia": "Spangled_drongo",
+  "wikidata": "Q1002070"
+ },
+ "why": [
+  "The article says twice that no other drongo is found in Australia, and tells the bird by its glossy black feathers and its forked tail. So the lead is that, with the tail and with the 1848 book’s spots of green on the feathers; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (21 sentences) and gives no measure but the clutch and the young of a year, so the page has two figures of Wikipedia’s, one weight of Wikidata’s, and one ruler with a single row, the clutch. The 1848 book’s writer did not meet the bird himself; what the book tells stands as the book’s: the look, where the bird was found, and how it got its name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Australia’s only drongo",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other drongo lives in Australia. There you can tell it by its black, shimmering feathers and by the fork in its tail.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Behaviour/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The tail is what stands out most in its look. Morcombe describes it as long, forked and curving outwards; at first sight its feathers seem to cross, the way you cross your fingers.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In an 1848 book the head and body are deep black. The feathers of the head each have a crescent, and those of the body a spot, most of all on the breast, of deep metallic green at the tip.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A grown bird’s weight, on Wikidata",
+       "stat": {
+        "id": "w-wd",
+        "wd": "P2067"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Blue and purple glints play over the black feathers. Its red eyes are striking.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A young bird has neither the glints nor the spots, and its eyes are dark brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The 1848 book gives the wings and tail as deep glossy green, the iris of the eye as brownish red, and the bill and feet as blackish brown.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Birds got at Port Essington are somewhat smaller than those killed on the north-western and eastern coasts, the writer of the 1848 book remarks.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects and small vertebrates too. Small birds are among its prey and, occasionally, small skinks.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts from a perch: a branch or, in towns, a telephone wire. When prey appears, down it swoops.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It catches the prey in the air and flies back to the perch before it eats.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Away from the nest, drongos may set upon other birds and chase them, so as to steal their food.",
+      "on": [
+       "wp:Behaviour/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Behaviour/p5/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Young in a year",
+       "stat": {
+        "id": "young",
+        "fig": "3–5",
+        "unit": "young",
+        "as": "three to five young",
+        "on": [
+         "wp:lead/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "clutch",
+        "label": "Eggs in one clutch"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "There is only one clutch of eggs in a season. Both parents care for them.",
+      "on": [
+       "wp:Behaviour/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female build the nest together: a cup of twigs, grass and vine tendrils, held together with spider web.",
+      "on": [
+       "wp:Behaviour/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It hangs in a level fork of a tree’s outer branches. The bird breeds high up, in a tree that stands by itself.",
+      "on": [
+       "wp:Behaviour/p5/s3",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This bird is commonly silent. But it mimics skilfully: it may copy sounds it hears, such as other birds’ calls and things around it.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the breeding season the birds turn particularly aggressive. A predator or another bird that comes near the nest is swooped at and attacked.",
+      "on": [
+       "wp:Behaviour/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "People do not frighten them much.",
+      "on": [
+       "wp:Behaviour/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "equally abundant in all parts of the northern and eastern portions of Australia",
+       "to": "equally abundant in all parts of the northern and eastern portions of Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "the north-west coast",
+       "to": "the north-west coast"
+      },
+      "why": "a stretch of coast named by its direction, not a land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "Port Essington",
+       "to": "Port Essington"
+      },
+      "why": "a single place where one man found the bird, not a land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "the neighbourhood of Moreton Bay on the east coast",
+       "to": "the neighbourhood of Moreton Bay on the east coast"
+      },
+      "why": "the country round a bay, not a land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "Africa, the continent of India and the Indian islands",
+       "to": "Africa, the continent of India and the Indian islands"
+      },
+      "why": "the homes of the other species of the genus, with which the writer compared this bird; the book does not place this bird there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of Australia is filled whole, though the book speaks of its northern and eastern portions. The book also names a coast and two single places where the bird was found or seen; they are not drawn, and “About this map” lists them.",
+    "on": [
+     "range2",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Queensland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of Australia is filled from a book of 1848, which speaks of “the northern and eastern portions of Australia”. Queensland is marked “Breeds” for a sentence of Wikipedia’s. Port Essington, Moreton Bay and “the north-west coast” are not drawn: two single places and a coast, not lands. Africa, India and “the Indian islands” are not filled: the book names them for other species.",
+    "of": [
+     "map1",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It migrates, between high and low ground and between north and south. To the high country around Brisbane, in Queensland, the birds come in late spring; in midsummer they leave again, with that year’s young.",
+      "on": [
+       "wp:Behaviour/p3/s2",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1848 book calls its range very extensive. It says Captain Grey found the bird on the north-west coast and Mr. Gilbert at Port Essington, and that it had also been seen near Moreton Bay, on the east coast.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A book of 1848 calls the bird equally abundant in all parts of the north and the east of Australia.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Australian slang, “drongo” is an insult that means “idiot”. The word goes back to an unsuccessful racehorse called Drongo, which got its name from this bird.",
+      "on": [
+       "wp:Trivia/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then it gives calls that are astonishingly loud and complex. A sneeze is what they may sound like.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The writer of an 1848 book gave this bird the name bracteatus, yet he did not meet it himself on his rambles in Australia.",
+      "on": [
+       "range1",
+       "habits21"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "He owed all that was known of its history, he says, to Mr. Gilbert’s notes.",
+      "on": [
+       "habits21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its family is the Dicruridae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The writer of an 1848 book compared it carefully with the other species of the genus, which live in Africa, India and the Indian islands. He found it quite distinct from all of them, and so gave it a species name of its own.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "He chose bracteatus, he writes, “as expressive of its beautifully spangled appearance”.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The account in that 1848 book is headed with the scientific name Dicrurus bracteatus, with “Gould” after it, and the English name “Spangled Drongo”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata has a litter size of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; the article’s span of eggs stands as the clutch"
+  },
+  {
+   "say": "Wikidata has 19 days for the time on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its only source is a handbook that this site links and never copies; the article gives no such time"
+  },
+  {
+   "say": "The 1848 book gives the feathers under the wing as black tipped with white.",
+   "on": [
+    "size2"
+   ],
+   "why": "left out for length; the lead and Size already hold the rest of the book’s description"
+  },
+  {
+   "say": "The 1848 book says its plate shows a specimen from Port Essington at natural size.",
+   "on": [
+    "range3"
+   ],
+   "why": "the page shows no plate, so it does not speak of one; the rest of the passage (the smaller birds of that place) stands under Size"
+  },
+  {
+   "say": "A pair has one clutch in a season.",
+   "on": [
+    "wp:Behaviour/p5/s1"
+   ],
+   "why": "weighed as a third figure of Nesting; it stands in the line on the eggs instead, with the sentence’s “only”"
+  },
+  {
+   "say": "The game card prints a wingspan of 27 cm, forest as the habitat, and invertebrates and nectar as food.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card a page shows the nest alone; the article and the book speak neither of nectar nor of a wingspan"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Spangled drongo”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one. John Gould, The Birds of Australia, vol. 2, 1848: none in the heading and the five passages held. Wikidata, item Q1002070, as it stood on 2 November 2026: none."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Spangled drongo”, the revision of 15 November 2026: no sentence speaks of either. Wikidata, item Q1002070, as it stood on 2 November 2026: the status alone. John Gould, The Birds of Australia, vol. 2, 1848: that the bird was abundant, and nothing on either, in the heading and the five passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture was opened. The book’s passage on its plate (range3) is used only for what it says of the birds’ size.",
+  "The ruler: the checker asks for a bar where a page shows figures, and no two figures of one unit are in any source in hand (eggs, young and grams). So Nesting has a ruler with one row, the clutch, which also stands above it as a figure; the landed page of the Roadside Hawk does the same with its length.",
+  "The map, the book’s fill: “equally abundant in all parts of the northern and eastern portions of Australia” (range2) fills the area “Australia (main part)”, as the landed page of the Wedge-tailed Eagle does for the same writer’s “southern portion of Australia”. By the guide’s letter the whole land would be taken, since the book names no far part of Australia by itself; the main part was taken because the book gives the bird the north and the east, and names no Tasmania for it. The line under the map says which portions the book names.",
+  "The map, the sentence’s fill: the opening’s last sentence names Queensland as the land the bird comes to late in spring, and has it breed after that. Queensland is marked “Breeds” for it (clause: named), inside the book’s fill of another kind. The sentence of Behaviour that tells the same of the high country around Brisbane names a district and fills nothing.",
+  "Not drawn: the north-west coast, Port Essington and the neighbourhood of Moreton Bay (range2) are a coast and two single places; Africa, India and the Indian islands (range1) are named for the other species of the genus. Rulings 1 and 2 are not met: no land of Europe, and no far land that the book gives this bird.",
+  "The eyes: the article calls them a striking red; the 1848 book gives the irides as brownish red. Both stand under Size, each as its source’s.",
+  "Where it lives: Wikidata’s “endemic to Australia” names no source and is not shown; the game card prints Asia and Oceania as continents. The article names Australia and Queensland only, and the page says no more than that.",
+  "The clutch: the article gives three to five eggs in the one clutch of a season, and in its opening three to five young a year; each stands as a figure of its own. Wikidata’s 3.9 is a count with a fraction and is not shown.",
+  "The weight is Wikidata’s alone (96.5 g, marked as an adult weight, with a source of its own); the article gives none. A wingspan was not found: the card’s 27 cm is the game’s and is not shown.",
+  "The 1848 book’s writer says he did not meet the bird himself and owed what was known of it to Mr. Gilbert’s notes (habits21). The page tells this as a fun fact, and tells every statement of the book as the book’s.",
+  "S3: no sentence of the article speaks of a status; the article’s box names one, and a box is no sentence. status_read is empty and the status tile has no second line.",
+  "Food pictures: “insects” under the beetle is a pair read before, as a stand-in; the line under the picture says so. No picture in hand shows a small bird or a skink plainly, so those stand in a line.",
+  "Habitat is left out: the article has no sentence on it, only that the bird perches on telephone wires in towns (told under Food) and breeds in a tree that stands alone (told under Nesting)."
+ ]
+}

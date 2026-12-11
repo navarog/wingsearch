@@ -1,0 +1,498 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phasianus colchicus versicolor",
+ "common": "Green Pheasant",
+ "card": {
+  "id": 399,
+  "common": "Green Pheasant",
+  "set": "asia",
+  "points": 7.0,
+  "wingspan_cm": 80,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This bird was designated the national bird of Japan in 1947.",
+  "power": "All players lay 1 [egg].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-7",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     0
+    ],
+    [
+     169,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "PHASIANUS VERSICOLOR, Fieu. Japanese Pheasant.",
+     "text": "PHASIANUS VERSICOLOR, Vieill. Japanese Pheasant.",
+     "differences": [
+      {
+       "text_layer": "Fieu.",
+       "scan": "Vieill."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Phasianus versicolor, “Japanese Pheasant”: the card's bird, which Gould counts as a species of its own",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     8
+    ],
+    [
+     169,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "Up to the present time then, 1857, we have no positive evidence that the bird is found elsewhere than in the Island of Japan; yet, from the information I have received from two different sources, it would seem that it also occurs in China.",
+     "text": "Up to the present time then, 1857, we have no positive evidence that the bird is found elsewhere than in the Island of Japan; yet, from the information I have received from two different sources, it would seem that it also occurs in China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     30
+    ],
+    [
+     169,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "No other example having been brought to England, it is from this single male and a female of the common species that all the green Pheasants, now becoming so numerous in the British Islands, have sprung.",
+     "text": "No other example having been brought to England, it is from this single male and a female of the common species that all the green Pheasants, now becoming so numerous in the British Islands, have sprung.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     52
+    ],
+    [
+     170,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "In form, habits, and disposition, the P. versicolor assimilates more nearly to the Common Pheasant of our",
+     "text": "In form, habits, and disposition, the P. versicolor assimilates more nearly to the Common Pheasant of our",
+     "differences": []
+    },
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "woods than the P. torguatus, and moreover does not exhibit that inclination to wander, so characteristic of the Ring-necks, a circumstance much in its favour.",
+     "text": "woods than the P. torquatus, and moreover does not exhibit that inclination to wander, so characteristic of the Ring-necks, a circumstance much in its favour.",
+     "differences": [
+      {
+       "text_layer": "torguatus",
+       "scan": "torquatus"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up",
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     28
+    ],
+    [
+     169,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "About the year 1840 living examples were brought from Japan to Amsterdam, and of these a male and a female were purchased by the late Earl of Derby at a very high price; unfortunately the female died before reaching the menagerie at Knowsley, leaving the Noble Earl in possession of the male only.",
+     "text": "About the year 1840 living examples were brought from Japan to Amsterdam, and of these a male and a female were purchased by the late Earl of Derby at a very high price; unfortunately the female died before reaching the menagerie at Knowsley, leaving the Noble Earl in possession of the male only.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 169,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     169,
+     46
+    ],
+    [
+     169,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 169,
+     "page": "unnumbered page",
+     "text_layer": "The P. Colchicus, the P. torquatus, and the P. versicolor readily breed with each other, and, contrary to the usual course of nature, the progeny of either two are capable of reproduction.",
+     "text": "The P. Colchicus, the P. torquatus, and the P. versicolor readily breed with each other, and, contrary to the usual course of nature, the progeny of either two are capable of reproduction.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n168/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 170,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     170,
+     24
+    ],
+    [
+     170,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "Compared with the female of the Common Pheasant, the hen of the present bird has all the markings much stronger, and is altogether of a darker colour.",
+     "text": "Compared with the female of the Common Pheasant, the hen of the present bird has all the markings much stronger, and is altogether of a darker colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n169/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 170,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     170,
+     9
+    ],
+    [
+     170,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 170,
+     "page": "unnumbered page",
+     "text_layer": "The male has the forehead, crown and occiput purplish oil-green; ear-tufts glossy-green; chin, throat, sides and back of the neck glossy changeable bluish-green; back of the neck, breast, and under surface deep shining grass-green, with shades of purple on the back of the neck and upper part of the breast",
+     "text": "The male has the forehead, crown and occiput purplish oil-green; ear-tufts glossy-green; chin, throat, sides and back of the neck glossy changeable bluish-green; back of the neck, breast, and under surface deep shining grass-green, with shades of purple on the back of the neck and upper part of the breast",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n169/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n169/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "voice1",
+     "habitat1",
+     "range4",
+     "nest4",
+     "size2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 169,
+   "parts": [
+    "Gal. des Ois., tom. ii. p. 23. pl. 205.—Temm."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 169,
+   "parts": [
+    "Gen. of Birds, vol. i. p. 497, Phasianus, sp. 3."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 169,
+   "parts": [
+    [
+     "Iv writing the",
+     "its discovery."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 169,
+   "parts": [
+    [
+     "It would seem",
+     "fine bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 169,
+   "parts": [
+    [
+     "The produce of",
+     "as possible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 169,
+   "parts": [
+    [
+     "Some of Mr. Gurney’s",
+     "Norfolk varieties."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 169,
+   "parts": [
+    [
+     "Mr. Thompson’s birds",
+     "and abroad."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 170,
+   "parts": [
+    [
+     "Nothing, however, can",
+     "in Japan."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 170,
+   "parts": [
+    [
+     "The male has",
+     "greenish horn-colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "voice1",
+  "habitat1",
+  "range4",
+  "nest4",
+  "size2",
+  "size3"
+ ]
+}

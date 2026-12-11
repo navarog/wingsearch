@@ -1,0 +1,483 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Petroica goodenovii",
+ "common": "Red-Capped Robin",
+ "card": {
+  "id": 331,
+  "common": "Red-Capped Robin",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 17,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These robins get their red pigment from food; red plumage shows that they are healthy and well-fed.",
+  "power": "If the player to your left has an [invertebrate] in their personal supply, gain 1 [invertebrate] from the general supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     0
+    ],
+    [
+     29,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "PETROICA GOODENO VII, Jard. and Selb. Red-capped Robin.",
+     "text": "PETROICA GOODENOVII, Jard. and Selb. Red-capped Robin.",
+     "differences": [
+      {
+       "text_layer": "PETROICA GOODENO VII",
+       "scan": "PETROICA GOODENOVII"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Petroica Goodenovii, “Red-capped Robin”: the card's bird",
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     8
+    ],
+    [
+     29,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "Although not plentiful in any part I have visited, it is very generally distributed over the whole of the southern portion of Australia.",
+     "text": "Although not plentiful in any part I have visited, it is very generally distributed over the whole of the southern portion of Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     9
+    ],
+    [
+     29,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "I have observed it myself in South Australia and in New South Wales, and Mr. Gilbert killed it in Western Australia, where, however, it is very local, for he only met with it in two spots, one in the York district and the other at Kojenup, about one hundred miles towards the interior from King George’s Sound.",
+     "text": "I have observed it myself in South Australia and in New South Wales, and Mr. Gilbert killed it in Western Australia, where, however, it is very local, for he only met with it in two spots, one in the York district and the other at Kojenup, about one hundred miles towards the interior from King George’s Sound.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     12
+    ],
+    [
+     29,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "I have not yet heard of its being an inhabitant of the northern portion of the country.",
+     "text": "I have not yet heard of its being an inhabitant of the northern portion of the country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     14
+    ],
+    [
+     29,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "I generally observed it either singly or in pairs, and it appeared to give a decided preference to the beds of dry rivulets, and to thinly timbered plains, the dense brushes near the coast never being visited by it; it would seem therefore to be a species peculiar to the interior of the country.",
+     "text": "I generally observed it either singly or in pairs, and it appeared to give a decided preference to the beds of dry rivulets, and to thinly timbered plains, the dense brushes near the coast never being visited by it; it would seem therefore to be a species peculiar to the interior of the country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     20
+    ],
+    [
+     29,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "It possesses a peculiarly sweet and plaintive song, very much like that of the European Robin, but more weak and not so continuous.",
+     "text": "It possesses a peculiarly sweet and plaintive song, very much like that of the European Robin, but more weak and not so continuous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     22
+    ],
+    [
+     29,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "Its food consists of insects of various kinds.",
+     "text": "Its food consists of insects of various kinds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     23
+    ],
+    [
+     29,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "The male has the upper surface, neck, upper part of the breast and wings brownish black; wing-coverts and secondaries edged with white, forming a broad stripe along the wings; middle of the outer web of the quills with a narrow white margin; forehead, crown, and lower part of the breast bright scarlet, passing into white on the vent; irides, bill and feet blackish brown; soles of the feet yellow.",
+     "text": "The male has the upper surface, neck, upper part of the breast and wings brownish black; wing-coverts and secondaries edged with white, forming a broad stripe along the wings; middle of the outer web of the quills with a narrow white margin; forehead, crown, and lower part of the breast bright scarlet, passing into white on the vent; irides, bill and feet blackish brown; soles of the feet yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name21",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     6
+    ],
+    [
+     29,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "Red-capped Robin of the Colonists.",
+     "text": "Red-capped Robin of the Colonists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 29,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     29,
+     7
+    ],
+    [
+     29,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "unnumbered page",
+     "text_layer": "The red crown and much smaller size of this beautiful Robin at once distinguishes it from every other species of the genus yet discovered.",
+     "text": "The red crown and much smaller size of this beautiful Robin at once distinguishes it from every other species of the genus yet discovered.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range1",
+     "range2",
+     "range3",
+     "voice1",
+     "voice2",
+     "food1",
+     "size1",
+     "name21",
+     "size21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 29,
+   "parts": [
+    "Ti'ans., vol. xv. p. 245. — Jard. and Selb. 111."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "range3",
+  "voice1",
+  "voice2",
+  "food1",
+  "size1",
+  "name21",
+  "size21"
+ ]
+}

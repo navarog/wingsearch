@@ -1,0 +1,862 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anas gracilis",
+ "common": "Grey Teal",
+ "card": {
+  "id": 293,
+  "common": "Grey Teal",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 64,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "During drought, these birds may travel great distances to find water.",
+  "power": "Look at 3 [card] from the deck. Keep 1 [wetland] bird, if there is one. You may add it to your hand or tuck it behind this bird. Discard the other cards.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-2",
+   "leaf": 319,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     319,
+     2
+    ],
+    [
+     319,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "ANAS GIBBEEIFRONS. (WOOD-TEAL.)",
+     "text": "ANAS GIBBERIFRONS. (WOOD-TEAL.)",
+     "differences": [
+      {
+       "text_layer": "GIBBEEIFRONS",
+       "scan": "GIBBERIFRONS"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Anas gibberifrons”, “Wood-Teal”: the card’s bird; the list of names under the heading has “Anas gracilis, Buller, Ibis, 1869”, the name the bird has today",
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 319,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     319,
+     22
+    ],
+    [
+     319,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Irides dark brown; bill pale brown, yellowish white towards the base of lower mandible; feet pale brown.",
+     "text": "Irides dark brown; bill pale brown, yellowish white towards the base of lower mandible; feet pale brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 319,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     319,
+     22
+    ],
+    [
+     319,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Length 17 inches; extent of wings 25-5; wing, from flexure, 8; tail 4; bill, along the ridge I'S, along the edge of lower mandible 1'75; tarsus 1'25; middle toe and claw 1'25.",
+     "text": "Length 17 inches; extent of wings 25·5; wing, from flexure, 8; tail 4; bill, along the ridge 1·5, along the edge of lower mandible 1·75; tarsus 1·25; middle toe and claw 1·25.",
+     "differences": [
+      {
+       "text_layer": "wings 25-5",
+       "scan": "wings 25·5"
+      },
+      {
+       "text_layer": "ridge I'S",
+       "scan": "ridge 1·5"
+      },
+      {
+       "text_layer": "mandible 1'75",
+       "scan": "mandible 1·75"
+      },
+      {
+       "text_layer": "tarsus 1'25",
+       "scan": "tarsus 1·25"
+      },
+      {
+       "text_layer": "claw 1'25",
+       "scan": "claw 1·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1888-2",
+   "leaf": 319,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     319,
+     22
+    ],
+    [
+     319,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Length 17 inches",
+     "text": "Length 17 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up"
+   ],
+   "label": "Length, adult male",
+   "value": "17",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "buller1888-2",
+   "leaf": 319,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     319,
+     33
+    ],
+    [
+     319,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Female.",
+     "text": "Female.",
+     "differences": []
+    },
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Length 15-5 inches",
+     "text": "Length 15·5 inches",
+     "differences": [
+      {
+       "text_layer": "Length 15-5",
+       "scan": "Length 15·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "15·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "39.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 320,
+   "page": "262",
+   "lines": [
+    [
+     320,
+     2
+    ],
+    [
+     320,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "262",
+     "text_layer": "I observed that on being disturbed from the marsh where they were apparently feeding they rose high in the air, and came down suddenly into the creek with a rapid, oblique, and rather awkward flight.",
+     "text": "I observed that on being disturbed from the marsh where they were apparently feeding they rose high in the air, and came down suddenly into the creek with a rapid, oblique, and rather awkward flight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 320,
+   "page": "262",
+   "lines": [
+    [
+     320,
+     9
+    ],
+    [
+     320,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "262",
+     "text_layer": "It is comparatively plentiful in some of the sulphur-springs at Ohinemutu, and was so formerly at Eotomahana, where, as Captain Mair informs me, he once killed as many as eleven at a single shot on the water.",
+     "text": "It is comparatively plentiful in some of the sulphur-springs at Ohinemutu, and was so formerly at Rotomahana, where, as Captain Mair informs me, he once killed as many as eleven at a single shot on the water.",
+     "differences": [
+      {
+       "text_layer": "Eotomahana",
+       "scan": "Rotomahana"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 320,
+   "page": "262",
+   "lines": [
+    [
+     320,
+     11
+    ],
+    [
+     320,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "262",
+     "text_layer": "It sometimes swims in pairs, but usually associates in small flocks of a dozen or more.",
+     "text": "It sometimes swims in pairs, but usually associates in small flocks of a dozen or more.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 320,
+   "page": "262",
+   "lines": [
+    [
+     320,
+     14
+    ],
+    [
+     320,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "262",
+     "text_layer": "The stomach of one I dissected contained numerous particles of gravel and comminuted vegetable matter.",
+     "text": "The stomach of one I dissected contained numerous particles of gravel and comminuted vegetable matter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 320,
+   "page": "262",
+   "lines": [
+    [
+     320,
+     16
+    ],
+    [
+     320,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "262",
+     "text_layer": "Although of rare occurrence in most parts of New Zealand, the species has a wide geographical distribution, examples having been recorded from Timor, Flores, Celebes, Northern Australia, South Australia, and New Caledonia.",
+     "text": "Although of rare occurrence in most parts of New Zealand, the species has a wide geographical distribution, examples having been recorded from Timor, Flores, Celebes, Northern Australia, South Australia, and New Caledonia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "fem1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 319,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     319,
+     33
+    ],
+    [
+     319,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Female. Somewhat smaller than the male, and with the tints of the plumage paler. In other respects the sexes are precisely alike. Length 15-5 inches; extent of wings 23-5; wing, from flexure, 7-5; tail 3'5.",
+     "text": "Female. Somewhat smaller than the male, and with the tints of the plumage paler. In other respects the sexes are precisely alike. Length 15·5 inches; extent of wings 23·5; wing, from flexure, 7·5; tail 3·5.",
+     "differences": [
+      {
+       "text_layer": "Length 15-5",
+       "scan": "Length 15·5"
+      },
+      {
+       "text_layer": "wings 23-5",
+       "scan": "wings 23·5"
+      },
+      {
+       "text_layer": "flexure, 7-5",
+       "scan": "flexure, 7·5"
+      },
+      {
+       "text_layer": "tail 3'5",
+       "scan": "tail 3·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "mark1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 320,
+   "page": "262",
+   "lines": [
+    [
+     320,
+     12
+    ],
+    [
+     320,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "262",
+     "text_layer": "It is easily distinguished from all the other species by the conspicuous white bar on the wings.",
+     "text": "It is easily distinguished from all the other species by the conspicuous white bar on the wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "form1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 320,
+   "page": "262",
+   "lines": [
+    [
+     320,
+     13
+    ],
+    [
+     320,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "262",
+     "text_layer": "Its form is remarkably slender and gi aceful, the contour of the body being almost as elongate as that of a Gannet.",
+     "text": "Its form is remarkably slender and graceful, the contour of the body being almost as elongate as that of a Gannet.",
+     "differences": [
+      {
+       "text_layer": "gi aceful",
+       "scan": "graceful"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "first1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 320,
+   "page": "262",
+   "lines": [
+    [
+     320,
+     1
+    ],
+    [
+     320,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "262",
+     "text_layer": "I OBTAINED my first specimens of this somewhat rare Duck (in 1866) on the Oroua stream, near its junction with the Manawatu, in the Province of Wellington.",
+     "text": "I obtained my first specimens of this somewhat rare Duck (in 1866) on the Oroua stream, near its junction with the Manawatu, in the Province of Wellington.",
+     "differences": [
+      {
+       "text_layer": "I OBTAINED my",
+       "scan": "I obtained my"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n319/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "native1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 319,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     319,
+     12
+    ],
+    [
+     319,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 319,
+     "page": "unnumbered page",
+     "text_layer": "Native names. — Tete, Tete-moroiti, and Pohoriki.",
+     "text": "Native names.—Tete, Tete-moroiti, and Pohoriki.",
+     "differences": [
+      {
+       "text_layer": "names. — Tete",
+       "scan": "names.—Tete"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n318/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "number1",
+     "number2",
+     "food1",
+     "voice1",
+     "habits1",
+     "food2",
+     "range1",
+     "fem1",
+     "mark1",
+     "form1",
+     "first1",
+     "native1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size3",
+   "leaf": 319,
+   "parts": [
+    [
+     "Length 15-5 inches;",
+     "tail 3'5."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 320,
+   "parts": [
+    [
+     "It bears a close",
+     "that species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 320,
+   "parts": [
+    [
+     "The smaller race",
+     "of Australia.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 320,
+   "parts": [
+    [
+     "These remarks, no",
+     "A. gihierifrons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 320,
+   "parts": [
+    [
+     "This circumstance was",
+     "Sydney Museum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 320,
+   "parts": [
+    [
+     "An excellent plate",
+     "birds *."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 320,
+   "parts": [
+    [
+     "In this figure,",
+     "in plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "number1",
+  "number2",
+  "food1",
+  "voice1",
+  "habits1",
+  "food2",
+  "range1",
+  "fem1",
+  "mark1",
+  "form1",
+  "first1",
+  "native1"
+ ]
+}

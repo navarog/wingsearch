@@ -1,0 +1,26 @@
+{
+ "bird": "Tyrannus melancholicus",
+ "files": {
+  "sections/wikipedia/Tropical_kingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Tropical_kingbird",
+   "fetched": "2026-12-07T15:09:00Z",
+   "bytes": 186878,
+   "sha256": "d746ba66c01898a90df16ef54d7116b251029ea4059e5115f9bddb9b691a2456",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1273578.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1273578.json",
+   "fetched": "2026-12-05T05:36:50Z",
+   "bytes": 141934,
+   "sha256": "103fa76e6e4dc7774f065ad0f8a728a0d388247ebe42aa242dfef912abb2abc0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1273578.html": {
+   "url": "https://www.wikidata.org/wiki/Q1273578",
+   "fetched": "2026-12-07T15:09:05Z",
+   "bytes": 511938,
+   "sha256": "712de5bf52efea126b3a9bbde1bb42eb79e4ea6c9a29182677375575392adf0f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

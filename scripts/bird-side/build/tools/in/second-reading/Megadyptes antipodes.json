@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines, both in capitals, each closed by a full stop; the second in round brackets with a hyphen in YELLOW-CROWNED.",
+   "words": "EUDYPTES ANTIPODUM. (YELLOW-CROWNED PENGUIN.)"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "size1-2": {
+   "same": true,
+   "words": "Bill dull brownish orange; legs and feet dark brown."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "size2-2": {
+   "same": true,
+   "note": "All four decimal points (7·5, 2·5, 1·5, 3·5) stand raised in the print, as in the words.",
+   "words": "Total length 32 inches; length of flipper 7·5; tail 3; bill, along the ridge 2·5, along the edge of lower mandible 3; tarsus 1·5; middle toe and claw 3·5."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "number1-2": {
+   "same": true,
+   "words": "Total length 32 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Obs."
+  },
+  "range1-2": {
+   "same": true,
+   "note": "The print divides 'shaft-' / 'lines' at a line end, so the hyphen of the compound cannot be told from a division hyphen at that place; the half-cut line at the foot of the same cut-out shows 'shaft-lines' with a hyphen in mid line.",
+   "words": "A specimen of the male bird in my collection from Campbell Island, and now figured, has the black shaft-lines on the vertex broader, the dark colour predominating, with an outer and well-defined band of pale yellow, which is continued, although in a narrower form, through the eyes to the angles of the mouth, forming a sort of coronal hood, the feathers composing which are glossy and of a silky texture."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Long dash after 'Colony' in the print, as in the words.",
+   "words": "At that period there was only a single example known in the Colony—an immature specimen obtained at Oamaru on the east coast of the South Island."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The print divides 'Nume-' / 'rous' at a line end.",
+   "words": "Numerous individuals have since been taken, but in every instance further south."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "Raised point in 2·85; the print goes on 'by 1·15 in breadth' after the words given.",
+   "words": "The egg is broadly ovoido-conical, measuring 2·85 inches in length"
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Both specimens were collected on Campbell Island."
+  },
+  "fem1-1": {
+   "same": true,
+   "words": "Adult female. As large as the male, but with the entire plumage less conspicuous."
+  },
+  "young1-1": {
+   "same": true,
+   "words": "Young. The white of the fore neck extends right up to the bill and spreads on to the face; there is a broad mark of brown behind the eyes and on the sides of the upper neck; the coronal band is absent, but there is a tinge of yellow on the vertex, with some indistinct pencilled markings of brown."
+  },
+  "rec1-1": {
+   "same": true,
+   "words": "The description of the female is from one obtained at Cape Campbell and presented to me by Mr. Robson, who also forwarded a pair to the Colonial Museum. There is an example from Akaroa in the Canterbury Museum; and the young bird described above was captured near Dunedin in December 1873, and is now preserved in the Otago Museum."
+  },
+  "egg2-1": {
+   "same": true,
+   "note": "The print divides 'creamy-' / 'white' at a line end, so it cannot be told from this cut-out alone whether the hyphen belongs to the compound; the words give 'creamy-white'. All other letters and marks agree.",
+   "words": "creamy-white and having a roughish surface with a thin chalky covering."
+  }
+ }
+}

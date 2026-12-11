@@ -1,0 +1,41 @@
+{
+ "bird": "Ithaginis cruentus",
+ "fills": [
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-SK",
+   "kind": "lives",
+   "words": "Sikkim",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-XZ",
+   "kind": "lives",
+   "words": "Tibet",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BTN",
+   "kind": "lives",
+   "words": "Bhutan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "northern Myanmar",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

@@ -1,0 +1,54 @@
+{
+ "bird": "Phalacrocorax auritus",
+ "files": {
+  "sections/wikipedia/Phalacrocorax_auritus.html": {
+   "url": "https://en.wikipedia.org/wiki/Phalacrocorax_auritus",
+   "fetched": "2026-12-07T20:31:09Z",
+   "bytes": 262005,
+   "sha256": "db757d65762345d6cc7536c61e22128d1b2cd5f6cc8f312a2d5d0d046c3a3f07",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q725289.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q725289.json",
+   "fetched": "2026-12-05T00:40:53Z",
+   "bytes": 136610,
+   "sha256": "0856f8496aa1cd7b737a9d573b29f09d94938dd62d037f83df41ae10134e9bb9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q725289.html": {
+   "url": "https://www.wikidata.org/wiki/Q725289",
+   "fetched": "2026-12-07T20:31:14Z",
+   "bytes": 494058,
+   "sha256": "fb3064203d4d0b354671389660885ae41496894ab350b35b16a00d2d0537eb8a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q82960923.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q82960923.json",
+   "fetched": "2026-12-05T00:55:02Z",
+   "bytes": 6299,
+   "sha256": "1586e8c8a183b43e07d0f873be6eafa2e33edb341baa097b7cc1964fcd2feb1d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q82960923.html": {
+   "url": "https://www.wikidata.org/wiki/Q82960923",
+   "fetched": "2026-12-07T20:31:25Z",
+   "bytes": 71433,
+   "sha256": "f5c0f0c5161e0a0b27ad96452117216c859e85cb7ed3dd6d61c4b53f935219a9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q82961164.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q82961164.json",
+   "fetched": "2026-12-06T13:17:11Z",
+   "bytes": 14527,
+   "sha256": "507271ca7c041a9f970dc6f4cc370b22e8e4ea99da3f2f0d27083e1b4ad15c49",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q82961164.html": {
+   "url": "https://www.wikidata.org/wiki/Q82961164",
+   "fetched": "2026-12-07T20:31:35Z",
+   "bytes": 99757,
+   "sha256": "985e2cbf96ec79c2c9187d5c765fc400117df44799afd8598bc2889900f86e9f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

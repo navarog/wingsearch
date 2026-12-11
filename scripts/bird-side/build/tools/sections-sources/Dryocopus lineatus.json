@@ -1,0 +1,40 @@
+{
+ "bird": "Dryocopus lineatus",
+ "files": {
+  "sections/wikipedia/Lineated_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Lineated_woodpecker",
+   "fetched": "2026-12-07T21:34:42Z",
+   "bytes": 179317,
+   "sha256": "6994fea6d329722beb7f9661261f39516d5648d4c506a5306d5a48f77e7659fa",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1269603.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1269603.json",
+   "fetched": "2026-12-05T05:33:03Z",
+   "bytes": 128959,
+   "sha256": "ff98fdc4531aead9769cc0bd9d17fc8fa15a4f41e891f8d02ae6db1dcc2addee",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1269603.html": {
+   "url": "https://www.wikidata.org/wiki/Q1269603",
+   "fetched": "2026-12-07T21:34:48Z",
+   "bytes": 471356,
+   "sha256": "0d6772713df1e2e23747ea1f7e5a90a68be8e755cee978513fed660ff7ffeae6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q55111959.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q55111959.json",
+   "fetched": "2026-12-06T13:17:59Z",
+   "bytes": 17090,
+   "sha256": "1d9ad767b391a11df0e229e255b318d72b9013ab38d72633411cec65c8b98fc3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q55111959.html": {
+   "url": "https://www.wikidata.org/wiki/Q55111959",
+   "fetched": "2026-12-07T21:34:53Z",
+   "bytes": 110544,
+   "sha256": "d26da1499909c44072c69647f2a99896bceaef44d98b34183fd26c2ec18678b1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

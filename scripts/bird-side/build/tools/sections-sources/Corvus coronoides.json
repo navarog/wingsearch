@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus coronoides",
+ "files": {
+  "sections/wikipedia/Australian_raven.html": {
+   "url": "https://en.wikipedia.org/wiki/Australian_raven",
+   "fetched": "2026-12-07T15:15:05Z",
+   "bytes": 456566,
+   "sha256": "c43e99edeefa9f6f31a0e361c5fc793c77485ab07d06ede1de3196b560a392fc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1584072.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1584072.json",
+   "fetched": "2026-12-05T02:59:42Z",
+   "bytes": 129102,
+   "sha256": "e09ae92ec7f48b34862e8e0d3d3f011fcdb7a2cb2e17095e00626bb99de06305",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1584072.html": {
+   "url": "https://www.wikidata.org/wiki/Q1584072",
+   "fetched": "2026-12-07T15:15:16Z",
+   "bytes": 462738,
+   "sha256": "ddc81141d012e6364986e873dc78c245f414f90241be8a83c8f8128c91deaf86",
+   "licence": "CC0 1.0"
+  }
+ }
+}

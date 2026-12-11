@@ -1,0 +1,802 @@
+{
+ "bird": "Egretta novaehollandiae",
+ "slug": "white-faced-heron",
+ "name": "White-Faced Heron",
+ "sources": {
+  "wikipedia": "White-faced_heron",
+  "wikidata": "Q392236"
+ },
+ "why": [
+  "The lead is the white face: it gives the bird its name, and the article opens with the bird’s look, with how common it is and with its boldness at fish ponds. The page has no picture, because the packet names no figure of the book.",
+  "The 1865 book (Gould, who calls the bird the White-fronted Heron) stands beside the article wherever it speaks of the living bird: the food, the restless hunting that the article tells otherwise, the nests, the eggs and the weight in the book’s own measures. The map takes four fills from the book and four places from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white face",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This heron is of medium size; most of it is pale blue-grey, and its legs are yellow. White marks its face: forehead, crown, chin and the top of the throat.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The patch between eye and bill is black. So is the bill, though its base is often pale grey.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a common bird across most of Australasia. It can be met almost anywhere close to shallow water, salty or fresh.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3",
+      "say": "Disturbed, it is quick to leave on long, slowly beating wings. Yet it will boldly raid fish ponds in the suburbs.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1865 book calls it by another of its names, White-fronted Heron. In all the lands it names, that book says, this is one of the commonest species of its genus, its group of close relatives.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1",
+       "habitat1",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall",
+       "stat": {
+        "id": "tall",
+        "fig": "60–70",
+        "unit": "cm",
+        "as": "from 60 to 70 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "550",
+        "unit": "g",
+        "as": "typically weighs 550 g",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "weight-book",
+         "word": "size2",
+         "from": "about one pound five ounces",
+         "to": "about one pound five ounces"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "A grown bird"
+       },
+       {
+        "label": "At birth, as Wikidata has it",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "At breeding time long plumes grow: bronze or pinkish-brown ones on breast and foreneck, blue-grey ones on the back.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A young bird is a paler grey and has white on the throat only; its underparts are often reddish.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It wanders locally and is found in wetlands fresh and salty, on beaches, tidal mudflats, saltmarsh and shores, and also on pastures, farm dams and golf courses, in orchards and at garden fish ponds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book finds it alike on low sandy ocean beaches, on arms of the sea and by rivers and lagoons, inland and near the coast. It may often be seen, the book says, “wading knee-deep” in the salt-marshes.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "crabs",
+        "to": "crabs"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Crabs” is an 1865 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats most small creatures of the water. Its menu is varied: fish, frogs, insects and small reptiles.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1865 book has it living mainly on insects and crabs, and names fish and marine insects as well.",
+      "on": [
+       "food2",
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It finds food in various ways: standing still until prey moves, walking slowly through the shallows, flicking its wings, raking with a foot, even chasing after prey, wings open.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "While it waits it often moves its neck in an odd rhythm, on land as in water.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1865 book saw it otherwise: always moving about when after food, a bird that “never stands motionless in the water as the true Herons do”.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, typically",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five pale blue eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "four in number",
+         "to": "four in number"
+        }
+       }
+      },
+      {
+       "kicker": "Chicks are guarded for",
+       "stat": {
+        "id": "guard",
+        "fig": "3–4",
+        "unit": "weeks",
+        "as": "3–4 weeks",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "25",
+         "unit": "days",
+         "as": "approximately 25 days",
+         "on": [
+          "wp:Breeding/p1/s7"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Days from hatching until the young can fly",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "40",
+         "unit": "days",
+         "as": "40 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest of sticks is a shallow, untidy bowl. Usually it sits 5 to 12 m up, on a branch with leaves.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book calls the nest moderate in size, made of sticks and leaves. Its writer saw some on the tops of the smaller gum-trees in October 1838, most with newly hatched young.",
+      "on": [
+       "nest2",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue and measure 48.5 by 35 mm on average.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The 1865 book has them pale bluish green, one inch and seven-eighths long by one inch and a quarter broad.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It flies slowly, with a bouncing motion. An 1865 book calls its flight heavy and flapping, like that of the other herons.",
+      "on": [
+       "wp:Behaviour/p1/s2",
+       "food2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Call/p1/s1",
+      "from": "a gravelly croak or gobble",
+      "to": "graaw"
+     },
+     "lead_in": "Its commonest call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Male and female share the work: both build the nest, sit on the eggs and look after the young. Normally they raise just one brood a year.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "every part of Tasmania",
+       "to": "every part of Tasmania"
+      }
+     },
+     {
+      "area": [
+       "AU-NSW",
+       "AU-SA",
+       "AU-WA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "the colonies of New South Wales",
+       "to": "Swan River"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "I have never seen it from the north coast",
+       "to": "not found there"
+      },
+      "why": "a coast, which is no area of the map’s set, and one where the writer infers that the bird is missing"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Tasmania, New South Wales, South Australia and Western Australia are each filled whole; Western Australia is filled for the colony that the book calls “Swan River”. The book’s writer infers that the bird is missing from the north coast: no coast is drawn for that.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Guinea"
+     }
+    },
+    {
+     "area": "NCL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Caledonia"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": [
+      "ID-NB",
+      "ID-NT"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Lombok",
+      "to": "Sumbawa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1865 and from sentences of Wikipedia’s. Of Australia only the four parts the book names are filled: Queensland, Victoria, the Northern Territory and the small Australian Capital Territory stay plain, though the lines below have the bird in all but the driest parts of that land, and in the Northern Territory mostly as a winter visitor. Indonesia is filled only in the four provinces the legend names: two on New Guinea, two for Lombok, Sumbawa and Flores. No fill is made for the Torres Strait islands or for subantarctic islands as such.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found through most of Australasia: in all but the driest parts of Australia, in New Zealand, on New Caledonia and New Guinea, in Indonesia, and on the Torres Strait islands and subantarctic islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Lombok, Sumbawa and Flores are further places where it is commonly found.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "To the Northern Territory it comes mostly as a visitor for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The writer of an 1865 book had never seen one from the north coast, and so inferred that it is not found there.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It generally breeds in the south of Australia; for the rest of the year birds scatter over long distances.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Australia the law protects it, under an Act of 1974 on national parks and wildlife.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Typical enemies of the young in the nest include hawks, owls, kookaburras and Australian magpies.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It settled New Zealand by itself, late in the 1940s. Nobody took it there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The white on the crown varies from bird to bird, and now and then runs down the neck. So one bird can be told from another.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Tasmania has just one heron on record as a breeder: this one.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an English ornithologist, formally described it in 1790. He put it among the herons of the genus Ardea and named it Ardea novaehollandiae.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The 1865 book still heads its account Ardea Novæ-Hollandiæ. Two researchers, Payne and Risley, put the bird in the genus Egretta instead, because its skeleton is more like an egret’s than like an Ardea heron’s.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Another name for it is the white-fronted heron. Calling it a grey heron or a blue crane is incorrect, though it is known by those names too.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Krawli is what the bird was called by the Ngarrindjeri, a people of South Australia’s Lower Murray region.",
+      "on": [
+       "wp:Taxonomy/p5/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Its usual perches are trees, house roofs, telephone poles and fence posts.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "left out for length: with it the page stood at 61 statements"
+  },
+  {
+   "say": "It generally feeds alone, or in small groups in which each bird fends for itself. In the breeding season it generally holds a territory; outside it, birds may feed in groups, above all after rain or floods.",
+   "on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "left out for length; Behaviour keeps the flight, the call and the shared work of the pair"
+  },
+  {
+   "say": "Latham’s account rested on a “white-fronted heron” in a book of 1789, described and pictured there by Arthur Phillip, who was New South Wales’s first Governor.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names has four tiles; the older name itself is told in the lead and again in the third line of the part"
+  },
+  {
+   "say": "The coloured ring of its eye may be cinnamon, dull yellow, green or grey.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a detail of its look; the lead has its four tiles"
+  },
+  {
+   "say": "A chick’s first coat is typically grey down.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The commonest call typically sounds in flight, when birds meet or in a quarrel. Another typically greets the return to a nest, and high-pitched ones raise the alarm.",
+   "on": [
+    "wp:Call/p1/s1",
+    "wp:Call/p1/s2",
+    "wp:Call/p1/s3"
+   ],
+   "why": "the commonest call stands in Wikipedia’s own words; the other calls are written out as sounds, which only a second block could show, and a page has one"
+  },
+  {
+   "say": "It generally breeds in the southern spring, though rain may set it off at other times.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "left out for length; Range tells where it breeds"
+  },
+  {
+   "say": "Strays have turned up in China, on the Cocos Islands and on the Solomon Islands.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the sentence calls the bird a vagrant there, so none of the three is filled; a line that named them would only add three more lands to tell of under the map"
+  },
+  {
+   "say": "It now stays on Christmas Island all year, though no breeding has been recorded there so far.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "a small island far to the west, newly settled and without a breeding record; the map does not fill it, and no line names it"
+  },
+  {
+   "say": "Nests stand at any height above the sea, up to more than 1,000 m.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "left out for length; the line on the nest gives how high in a tree it sits"
+  },
+  {
+   "say": "For a time it had a genus to itself, Notophoyx, because it lacks the plumes typical of Ardea. A study of 1987 that compared DNA confirmed that it belongs with the egrets.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s6"
+   ],
+   "why": "more of the history of its genus than a child of ten needs; the part tells the move from Ardea to Egretta once"
+  },
+  {
+   "say": "Four subspecies were described in the past, from Australia, New Caledonia and Irian Jaya; none is recognised now.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A Mr. Kermode told the writer of the 1865 book that it bred every year near his estate, close to the centre of Tasmania.",
+   "on": [
+    "nest1"
+   ],
+   "why": "another man’s words inside the book; the fun fact on Tasmania rests on the article, and the nests the writer saw himself stand under Nesting"
+  },
+  {
+   "say": "The 1865 book calls its stomach very capacious.",
+   "on": [
+    "size2"
+   ],
+   "why": "no fact for a child; the weight from the same passage is shown"
+  },
+  {
+   "say": "Wikidata has a litter size of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; a page may not show it as a clutch"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-faced heron”, the revision of 12 October 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q392236, as it stood on 14 November 2026: one wingspan, 106 centimetres, and the only source it names for it is a printed handbook of the world’s birds, a work that this site links and never copies; so this page does not show it. Gould, 1865, vol. 2, pp. 299–300: none in the passages in hand."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The old name: the 1865 book (Gould) heads its account Ardea Novæ-Hollandiæ, White-fronted Heron. The lead says so where the page first tells from the book, as “another of its names”: the article gives white-fronted heron as a second name of today, and a second reader would not have it called an older name on the book’s words alone. Its names says it again with the genus.",
+  "The map, the book’s fills: Tasmania, New South Wales and South Australia by their names. “Swan River” stands in the book’s row of colonies, and the Swan River colony is the older name of Western Australia, so Western Australia is filled whole by the rule of names (an older name of the same land). The writer of the Wedge-Tailed Eagle’s page left “from Swan River … to Moreton Bay” undrawn as the two ends of a stretch; here the words are a colony in a list of colonies, not an end. No row of the rulings of 7 Dec 2026 names such words: drawn as the guide says, and put to the builder as a question.",
+  "The map, the north coast and the Northern Territory: the book’s writer never saw the bird from the north coast and infers that it is missing there. Not drawn (a coast, no area of the set, and a place where the book says the bird is missing); the inference stands as a small line of Range. By the article the bird comes to the Northern Territory mostly in winter, as a visitor. The first map filled that state as “Winters” for the sentence (the ruled row on a visitor of a season gives the legend’s word); the second reader doubted the place, reading “mostly” as a hedge, and a land named with a hedge is not filled. The fill was taken out and the line under the map says that the Northern Territory stays plain. Two clauses met: a question for the builder.",
+  "The map, Australia: two clauses met. The article names the land with all but its driest areas (a part the set does not have, which would fill the land whole by the clause “part”), and it names two parts that the set has, the Northern Territory and Tasmania; the book names three colonies and Tasmania. A land of which parts are named is filled in those parts and not whole, and the generator refuses a fill of the mainland that would paint over the book’s states. So Queensland, Victoria, the Northern Territory and the Australian Capital Territory stay plain, and the line under the map says so. A question for the builder.",
+  "The map, Indonesia: the article names Indonesia as a land in one sentence, and in others names New Guinea and three islands (Lombok, Flores, Sumbawa). The set has Indonesia’s provinces: Papua and Papua Barat are filled for “New Guinea” (with Papua New Guinea’s main part), Nusa Tenggara Barat and Nusa Tenggara Timur for the three islands, by the clause “part” (Lombok and Sumbawa make up the first, Flores is one island of the second). Indonesia is not filled whole; the line under the map says so. Whether three islands named by themselves are “parts that the set has” is not sure: a question for the builder.",
+  "The map, New Zealand: filled whole for the sentence that lists it among the lands of the range. Another sentence says the bird introduced itself there late in the 1940s: it came by its own wings, so this is no land that people brought the bird to, and it is no cut-off remnant. The set has no main part for New Zealand, so its far islands are filled with it.",
+  "The map, left out: the Torres Strait islands and the subantarctic islands (no area of the set has those names; the first lie in Queensland, which is not filled for them); Christmas Island (resident, no breeding recorded: left out as a small, newly settled island far from the other fills, and not named in a line); the Solomon Islands, China and the Cocos Islands (vagrant only; not named in a line). South Australia is also named in the sentence on the name krawli, in passing; it is filled for the book.",
+  "How it hunts: the article has it stand still until prey moves, among other ways; the 1865 book says it never stands motionless in the water and is always moving. Both are shown, the book’s as the book’s, in its own words.",
+  "Its flight: slow and bouncing in the article, heavy and flapping in the book. Both stand in one line.",
+  "The clutch: the article’s typical clutch is three to five eggs; the book says four; Wikidata’s litter size of 3.9 is not shown (a count with a fraction). The article’s word “typical” stands before the figure, too far off to be part of the figure’s own words, so the name over the figure carries it (“Eggs in a clutch, typically”).",
+  "The eggs: pale blue and 48.5 by 35 mm on average in the article; pale bluish green, one inch and seven-eighths by one inch and a quarter, in the book (about 48 by 32 mm, not shown: the book’s measure stands in its own units).",
+  "The weight: typically 550 g in the article; about one pound five ounces in the book (about 595 g, not shown as a figure); Wikidata’s 32 g is marked as a birth weight and stands on the ruler under that name. For a bird, “birth” is hatching; the row keeps Wikidata’s word.",
+  "The wingspan: the article gives none; Wikidata’s 106 cm cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown; the card prints 106. Wikidata’s 25 days on the eggs has the same source and is not shown; the article’s figure of about 25 days is.",
+  "The article’s sentences: the one on the clutch is broken by a stray full stop before the egg’s size, and the one on the nest runs on into a sentence on the plumes; the reader of the article takes each as one sentence, and the page cites them so.",
+  "The young “can fly” at 40 days: the article’s word is fledging. The row of the ruler says it in plain words.",
+  "S3: no sentence of the article speaks of a Red List status. That an Australian Act of 1974 protects the bird is told as a line of Conservation.",
+  "Food pictures: “frogs” under the frog and “crabs” under the crab are new pairs for this bird, to be read by the reader of pictures; “insects” under the beetle is a stand-in read before, named under the pictures. Fish, which both sources name, has no picture in the build and is said in the lines.",
+  "Length: 58 statements and 1,184 words on the face, above the length aimed at. The Range part alone has some 350 of them: the legend of six places, the line on the book’s fills and the line under the map, which has to tell of Australia and Indonesia filled in parts and of four lands left plain. Fifteen further facts were weighed and stand under candidates; a reader may rule that more should go."
+ ]
+}

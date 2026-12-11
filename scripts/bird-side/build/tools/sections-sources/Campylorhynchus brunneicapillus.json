@@ -1,0 +1,26 @@
+{
+ "bird": "Campylorhynchus brunneicapillus",
+ "files": {
+  "sections/wikipedia/Cactus_wren.html": {
+   "url": "https://en.wikipedia.org/wiki/Cactus_wren",
+   "fetched": "2026-12-08T00:08:30Z",
+   "bytes": 419866,
+   "sha256": "815fae414cabe48ad8d59e05153ed926396d837a3d84f521f369e9d97d9e0126",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q969006.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q969006.json",
+   "fetched": "2026-12-05T05:43:16Z",
+   "bytes": 129250,
+   "sha256": "5864f8bc898b969e20706a8464da8d024f2247874fddf5c0b9cf6e44d2fe914a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q969006.html": {
+   "url": "https://www.wikidata.org/wiki/Q969006",
+   "fetched": "2026-12-08T00:08:41Z",
+   "bytes": 467648,
+   "sha256": "df5aedb9509d4fbe0bba687da9b141891de808f305a75ce196a16e401a02e030",
+   "licence": "CC0 1.0"
+  }
+ }
+}

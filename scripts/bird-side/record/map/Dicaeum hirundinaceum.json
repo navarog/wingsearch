@@ -1,0 +1,23 @@
+{
+ "bird": "Dicaeum hirundinaceum",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "all parts of the Australian continent",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Lower Namoi",
+   "why": "a single place in the interior of the country, where the writer found the bird breeding; the book’s words name no land with it",
+   "fact": "nd1"
+  },
+  {
+   "words": "either of the colonies",
+   "why": "the book’s words here do not say which colonies are meant",
+   "fact": "nd2"
+  }
+ ]
+}

@@ -1,0 +1,766 @@
+{
+ "bird": "Recurvirostra novaehollandiae",
+ "slug": "red-necked-avocet",
+ "name": "Red-Necked Avocet",
+ "sources": {
+  "wikipedia": "Red-necked_avocet",
+  "wikidata": "Q691946"
+ },
+ "why": [
+  "The article names the bill that curves upward as the mark of every avocet and tells how this bird feeds with it, and the 1848 book praises the same bill: so the lead is the bill, with the bird measured against it on one ruler. The packet names no figure of the book, so the page has no picture.",
+  "The book of 1848 is told beside the article wherever its writer saw something for himself (the mud, the webbed feet, the lakes near Perth). Where he took birds from India for the same species, the page tells it as his, right under the article’s line that the bird is Australia’s alone, and the map leaves India plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The upturned bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its slender bill curves upward. Every kind of avocet has such a bill, and it is what marks them out: they skim the top of the water with it to catch small invertebrates, animals without a backbone.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "From head to tail",
+        "stat": {
+         "id": "len",
+         "fig": "43–45",
+         "unit": "cm",
+         "as": "43–45 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "8.2–9.5",
+         "unit": "cm",
+         "as": "8.2–9.5 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "To feed, it stands in the shallows and swings the bill left and right, through the top of the water and the mud just beneath.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1848 book says it gathers its food “from the surface of the mud with its delicately organized bill”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Young birds peck up their food where adults skim. Often they get no more than seeds and small insects until the bill has developed further.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "75",
+        "unit": "cm",
+        "as": "around 75 cm",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "310",
+        "unit": "g",
+        "as": "around 310 g",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata has, for an adult:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a head and neck of rich chestnut brown, with a narrow white ring round the eye. The bill is black, the legs pale grey-blue. Some of its wing feathers are black; everywhere else its plumage is white.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female are much the same in colour and in size, and the bird does not change its look with the seasons.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is generally found where the water is shallow: in wetlands, whether salt or fresh, or on the mudflats of an estuary. It prefers water that is brackish or salt.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1848 book has it on “the shallow parts of lakes, inlets of the sea, and the muddy banks of rivers, often wading knee-deep in the water”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is a great wanderer, as many water birds of Australia are. Mainly because rainfall varies so much, it roams the continent looking for suitable habitat.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Where conditions suit it, it can stay fairly settled; but in dry weather it soon moves towards the coast.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book says its partly webbed feet carry it over soft ground far more easily than any sandpiper, whose toes are divided to their base.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "size1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s3",
+        "from": "brine shrimp"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_feeding/p1/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is an 1848 book’s word, and a shrimp of another kind for “brine shrimp”. “Brine shrimp” and “seeds” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is small invertebrates. Its food is mainly insects that live in water, and their larvae; it takes crustaceans too, and seeds as well.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1",
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is a ready swimmer, which other shore birds are not. That lets it tip up where the water is deeper, as a duck does, and go on feeding.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "3–4 eggs",
+        "on": [
+         "wp:Breeding_and_reproduction/p1/s5"
+        ]
+       },
+       "whose": "Usually 4.",
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a shallow scrape. The birds line it with samphire or with other water plants of that kind.",
+      "on": [
+       "wp:Breeding_and_reproduction/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pear-shaped and pale brown, with some sepia speckles. They lie in a ring, their pointed ends towards the middle.",
+      "on": [
+       "wp:Breeding_and_reproduction/p1/s5",
+       "wp:Breeding_and_reproduction/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An egg measures 36 mm by 50 mm.",
+      "on": [
+       "wp:Breeding_and_reproduction/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It nests in loose colonies, which are rarely large. Most nesting is from August to November, but the time often shifts a great deal with the rain and with how much water there is.",
+      "on": [
+       "wp:Breeding_and_reproduction/p1/s1",
+       "wp:Breeding_and_reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "While breeding it is mostly found in loose colonies. At other times of the year it scatters in small flocks.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It is sociable in everything it does, whatever the season, and is known to get on happily with stilts.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Courtship before mating includes crossing bills and bowing dances. The female shows that she is ready by crouching low, her wings spread. Usually this happens where the water is shallow.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A pair guards its nesting territory: it postures and displays in a range of ways, and will swoop at intruders again and again.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Its warning calls are yelping notes, shorter and sharper than the usual call.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Ecology_and_behaviour/p1/s5",
+      "from": "a fluty clear",
+      "to": "'kluut'"
+     },
+     "lead_in": "A common call, generally used to keep in contact, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-WA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "In Western Australia the favourite localities of this bird",
+       "to": "In Western Australia the favourite localities of this bird"
+      }
+     },
+     {
+      "area": "AU-SA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat3",
+       "from": "In South Australia",
+       "to": "In South Australia"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "range2",
+       "from": "The western and southern portions of Australia appear to be inhabited by this beautiful Avocet",
+       "to": "The western and southern portions of Australia appear to be inhabited by this beautiful Avocet"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "The western and southern portions of Australia",
+       "to": "The western and southern portions of Australia"
+      },
+      "why": "parts of the land told by a direction, which no area of the map’s set names; Western Australia and South Australia, which the book goes on to name, are drawn"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "the lakes in the neighbourhood of Perth and on Rottnest Island",
+       "to": "the lakes in the neighbourhood of Perth and on Rottnest Island"
+      },
+      "why": "lakes near a town and on an island; no area of the map’s set has either name, and Western Australia, where the book puts them, is drawn"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat3",
+       "from": "the River Murray and the shores of Lake Alexandrina",
+       "to": "the River Murray and the shores of Lake Alexandrina"
+      },
+      "why": "a river and the shores of a lake, not lands; South Australia, where the book puts them, is drawn"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "my rambles in New South Wales",
+       "to": "in collections from those parts"
+      },
+      "why": "the writer did not meet the bird there himself; he saw it now and then in collections from those parts, which is too little for this page to fill the land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "india1",
+       "from": "the provinces of India",
+       "to": "the provinces of India"
+      },
+      "why": "the book speaks of specimens from India that its writer could not tell from the Australian bird: a judgement on specimens, which this page does not draw"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Western Australia and South Australia are each filled whole, though the 1848 book names lakes near Perth and on Rottnest Island, the River Murray and the shores of Lake Alexandrina. New South Wales is not drawn: the writer did not meet the bird there, and saw it only now and then in collections from those parts. India, from whose provinces he had seen specimens, is not drawn either.",
+    "on": [
+     "habitat2",
+     "habitat3",
+     "range3",
+     "india1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-TAS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "rare in Tasmania"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Western Australia and South Australia are filled from a book of 1848. Tasmania, where the bird is rare, is filled for a sentence of Wikipedia’s. Of Australia only these three lands are filled, each of them whole, though the first line below has the bird over most of the country. Victoria, New South Wales, Queensland and the Northern Territory are left plain; Victoria is named below for small colonies recorded nesting on one bay, which is too little to fill the land. No land is marked as a breeding ground: the usual one, an inland south-west, is no area of the map. New Zealand, which only a stray bird reaches now and then, is not filled. Nor is India: the 1848 book alone claims it for the bird.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Australia is its only home. Over most of the country it is widespread and fairly common; on the coasts of the north-east and the north it is comparatively rare.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1848 book has its range reach across the equator: its writer had seen many specimens from India and could find not the slightest difference from the Australian bird.",
+      "on": [
+       "habits1",
+       "india1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Tasmania it is rare, and now and then a stray one turns up in New Zealand.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Its usual breeding grounds lie inland in the south-west: mudflats and swamps where rain has fallen. On Port Phillip Bay, close to Melbourne in Victoria, small colonies have been recorded nesting too.",
+      "on": [
+       "wp:Breeding_and_reproduction/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a relatively large bird, and so it has few predators.",
+      "on": [
+       "wp:Predators_and_threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Animals that people brought in, or that have gone wild, do take its eggs and chicks: red foxes and feral cats among them.",
+      "on": [
+       "wp:Predators_and_threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Climate change may leave it fewer inland places to breed, by making droughts last longer.",
+      "on": [
+       "wp:Predators_and_threats/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To lure a predator away from its chicks, it has been seen pretending that one of its limbs is broken or hurt.",
+      "on": [
+       "wp:Predators_and_threats/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A flock in flight makes a noise that reminds people of barking dogs.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1966 it was pictured on a postage stamp worth 13 cents.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it the painted lady, the cobbler, the cobbler’s awl or the Australian avocet.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Louis Pierre Vieillot, a French naturalist, described it in 1816. The name he gave it then is the one it still has.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1848 book heads its account Recurvirostra rubricollis, with the English name Red-necked Avocet.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Stilts are its close relatives, and it has their slender, fragile elegance. Its head and neck, a deep red, tell it apart from them.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its folded wing measures 22.4–23 cm and its tail 7.9–8.8 cm.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "two more measures of the same sentence; the rulers keep the length, the bill and the spread wings, which a child can picture"
+  },
+  {
+   "say": "A young bird looks much like a grown one, and is hard to tell once it has begun its first moult; its head can be browner and paler.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "Size and look has its four tiles, and the sentence is hard to put plainly"
+  },
+  {
+   "say": "An 1848 book saw it near Perth in small flocks, in company with a bird it calls Himantopus leucocephalus.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the book does not say what that bird is, and the page cannot explain the name from its sources; the article’s line on stilts stands instead"
+  },
+  {
+   "say": "An 1848 book calls its flight easy, and able to be kept up for long.",
+   "on": [
+    "habits2"
+   ],
+   "why": "the page ran long; the article’s line on its wandering says more"
+  },
+  {
+   "say": "An 1848 book gives the eye as bright red, the legs as greyish blue, and the feet as tinged with olive.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s colours stand on the face; where the two differ is told in the doubts"
+  },
+  {
+   "say": "An 1848 book found it in far greater numbers in the west and south of Australia than anywhere else.",
+   "on": [
+    "range2"
+   ],
+   "why": "the map and its line carry the book’s places; the article says where it is common today"
+  },
+  {
+   "say": "In South Australia the 1848 book names the Murray and the shores of Lake Alexandrina as places that suit it.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "the line under the map’s legend names them; Range has its three lines"
+  },
+  {
+   "say": "An 1848 book says the sexes “are alike in plumage and differ but little in size”.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "the article’s line just above says the same of today’s bird"
+  },
+  {
+   "say": "An 1848 book gives its food as “minute marine mollusca and insects”.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s word for insects stands under the first food picture; the page ran long"
+  },
+  {
+   "say": "There are four species of avocet in the genus Recurvirostra, and this is one of them. A study of 2004, which put genes and body form together, showed it to be the sister of a line from which the American and the Andean avocet came.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "hard for a child of ten (a genus, a sister line), and the page ran long"
+  },
+  {
+   "say": "An 1848 book names its favourite places in Western Australia: the lakes near Perth and on Rottnest Island.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the legend of the map and the line under it carry these places already; the page ran long"
+  },
+  {
+   "say": "People have described its call as yapping.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the barking of a flock is the better half of the same sentence; the page ran long"
+  },
+  {
+   "say": "The name red-necked comes from the colour of the grown bird’s head and neck.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the name says as much by itself, and Size and look gives the colour; the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Where it lives: the article says the bird is Australia’s alone. The 1848 book has its range on both sides of the equator, because its writer could not tell specimens from India from the Australian bird. The page tells the book’s belief as the book’s, right under the article’s line, and the map does not fill India (ruling 2 of 7 Dec 2026: a far land that only an old book names).",
+  "The map, Australia in parts: the book names three states (Western Australia, South Australia, New South Wales), and sentences of the article name Victoria and Tasmania. By the rule of parts the land is filled in its named parts and not whole, though the article has the bird over the whole country but for two stretches of coast. Three lands are filled now: Western Australia, South Australia, Tasmania. The line under the map says which lands stay plain.",
+  "The map, New South Wales: the book’s writer did not meet the bird there himself and saw it only now and then in collections from there. It was first filled as a land where the book has the bird, though scarce (ruling 3: a land a book calls rare is filled). Second readers doubted the fill twice (rounds 601 and 602: skins in collections do not plainly say the bird is found there), so it is not filled, and its words stand among the places not drawn.",
+  "The map, Tasmania: the article calls the bird rare there, in the sentence that makes it a vagrant in New Zealand. By ruling 3 a land called rare is filled. A second reader in round 601 took “rare” for a hedge and would not pass the fill under the land’s bare name; the legend now shows the article’s word with the name (“rare in Tasmania”), and that fill was read true in round 605. New Zealand, a vagrant’s land, is not filled.",
+  "The map, Victoria: not filled since the page was read whole by a second reader of the batch. It was marked “Breeds” for small colonies recorded nesting on one bay near Melbourne, and so was the only land marked “Breeds”, while the place the article gives as the usual breeding ground, an inland south-west, is no area of the map’s set. The guide leaves out a land named for a cut-off population, and a writer may leave a land unfilled where the part named is small beside it; the line under the map names Victoria and says why.",
+  "The book’s words on the west and south of Australia name no area of the set; they are listed among the places not drawn, and the two states the book names next are filled. The same sentence stands in the legend as the ground for “Lives” in South Australia, of which the book itself says only that two waters there suit the bird as well.",
+  "The weight: the article has about 310 g, Wikidata 324 g for an adult, from a paper on body sizes. Both are shown.",
+  "The clutch: the article has three to four eggs, usually four; Wikidata has 4, from a paper on clutch sizes. Both are shown.",
+  "The eye: the article calls the iris red-brown, the 1848 book bright red. The page says neither; the book’s colours are among the candidates.",
+  "The name: the article says the bird still has the name it was first given, in 1816; the 1848 book heads its account with another scientific name. Both are told under Its names, each as its source’s.",
+  "The food: one sentence of the article lists brine shrimp as if they were insects’ larvae. The page puts the two words under a picture as the article’s and says in its own line only insects, larvae, crustaceans and seeds.",
+  "“Pear-shaped” stands for the article’s learned word for the eggs’ shape, and “animals without a backbone” explains invertebrates; neither gloss has a source of its own.",
+  "Not used from Wikidata: nothing that the item gives with a reference is left out; the status, the adult weight and the clutch are shown.",
+  "No sentence of the article is set in quotation marks as a quotation of a work of the Cornell Lab; the reference list names a 1990 book by Sibley and Monroe whose title ends in the same four words as one of the Lab’s sites, which is another work."
+ ],
+ "status_read": []
+}

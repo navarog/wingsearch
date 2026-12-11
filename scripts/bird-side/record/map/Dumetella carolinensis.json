@@ -1,0 +1,85 @@
+{
+ "bird": "Dumetella carolinensis",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "winters",
+   "words": "spend the winter in the southern portions of East Florida",
+   "fact": "map1"
+  },
+  {
+   "area": "US-GA",
+   "kind": "lives",
+   "words": "pass in abundance through Georgia and the Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-NC",
+   "kind": "lives",
+   "words": "pass in abundance through Georgia and the Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-SC",
+   "kind": "lives",
+   "words": "pass in abundance through Georgia and the Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-PA",
+   "kind": "lives",
+   "words": "Pennsylvania is particularly favoured by them",
+   "fact": "map3"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "Mexico, Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "Mexico, Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "the Caribbean",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BMU",
+   "kind": "lives",
+   "words": "Bermuda",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the greater number retire beyond the limits of the United States",
+   "why": "the book says here that most of the birds leave this land for the winter, and names no land they go to",
+   "fact": "nd1"
+  },
+  {
+   "words": "the whole of the western country, and are plentifully dispersed from Virginia to the middle portions of Massachusetts",
+   "why": "“the western country” is a region and names no single land; “from Virginia to the middle portions of Massachusetts” gives the two ends of a stretch: limits, with no land named between them",
+   "fact": "nd2"
+  },
+  {
+   "words": "unknown in the State of Maine, as well as in the British provinces",
+   "why": "the book says the bird is missing from these lands: “unknown”",
+   "fact": "nd3"
+  },
+  {
+   "words": "very rarely seen in the State of Louisiana",
+   "why": "the book’s hedge: the bird is “very rarely seen” there, and its writer has known none to breed there",
+   "fact": "nd4"
+  }
+ ]
+}

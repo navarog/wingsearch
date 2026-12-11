@@ -1,0 +1,25 @@
+{
+ "bird": "Geococcyx californianus",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf86",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird standing on open ground with tall grass behind it, seen from the side and facing right. It has a crest on its head, a long bill, streaked feathers, strong legs and a very long tail held up behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white line engraving of a crested ground bird in side view, head to the right, both feet on bare ground, with tall arching grass behind it; the crest, the long stout bill, the streaking on neck, breast and wing, the sturdy legs and the very long tail raised slantwise toward the upper left corner are all there. Nothing the line says is missing from the picture. It leaves out that the bill is slightly hooked at the tip, that the body is held low and level with one foot ahead of the other, that the bird casts a shadow on the ground, that the feet have long clawed toes pointing both forward and backward, and that a leafy plant stands at the upper right and a grass tuft in the left foreground.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-2-leaf86",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 2, p. 606, in the middle of the page. The caption says “From Brehm”. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page is 606, the figure sits in the middle of the page with text above and below it, and the caption under it reads 'Fig. 417. - Ground Cuckoo, [a small fraction I could not read with certainty] nat. size. (From Brehm.)', so the quoted words are there. I searched the four quarters and found only grass, leaf, ground and shadow strokes: no name, initials, monogram or title. The cut trims a thin strip of hatched grass along the figure's lower edge that shows only on the whole page, and no lettering is legible there either. The author (Coues), the year (1903) and the volume (2) cannot be seen on these pictures; the running head says only 'SYSTEMATIC SYNOPSIS. - PICARIAE - COCCYGES.'",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

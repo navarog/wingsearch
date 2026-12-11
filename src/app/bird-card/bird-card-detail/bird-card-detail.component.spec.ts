@@ -16,7 +16,7 @@ import { TranslatePipe } from '../../translate.pipe'
 import { WayBackService } from '../../way-back.service'
 import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
-import { PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
+import { BIRD_SIDES, PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
 import { ANSWER_WITHIN as MAP_WITHIN, BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
 import { fakeCommunityArt } from '../../fan-art/community-art.fake'
 import { ANSWER_WITHIN, CommunityArtService } from '../../fan-art/community-art.service'
@@ -64,6 +64,8 @@ describe('BirdCardDetailComponent', () => {
 
   // Whether the style sheet of the part about the bird can be had.
   let sheetArrives = true
+  // Which birds have the part about the bird: the list the site ships, unless a spec hands the page a list of its own.
+  let sides: Record<string, string> | null = null
   // What is known of a bird's map of recorded sightings: no bird has one, unless a spec says otherwise.
   let seenOf: (bird: string) => Observable<BirdSightings | null> = () => of(null)
   let seenAsked: string[] = []
@@ -96,6 +98,7 @@ describe('BirdCardDetailComponent', () => {
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
         // The style sheet of the part about the bird is a file of the site, which the spec's page does not have.
         { provide: PART_SHEET_LOADER, useValue: () => of(sheetArrives) },
+        ...(sides ? [{ provide: BIRD_SIDES, useValue: sides }] : []),
         // The maps of recorded sightings are files of the site too; bird-sightings.spec.ts holds the service.
         { provide: BirdSightingsService, useValue: { seenOf: (bird: string) => {
           seenAsked.push(bird)
@@ -110,6 +113,7 @@ describe('BirdCardDetailComponent', () => {
 
   beforeEach(() => {
     sheetArrives = true
+    sides = null
     seenOf = () => of(null)
     seenAsked = []
     configure()
@@ -1441,6 +1445,21 @@ describe('BirdCardDetailComponent', () => {
     }
     const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
       .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
+
+    // Which birds the site has the part for changes with every batch of pages, so these specs go by a list of their
+    // own: the Acorn Woodpecker has the part there and no other bird has. None of them changes when a bird gets its page.
+    beforeEach(() => {
+      TestBed.resetTestingModule()
+      sides = { [SIDE.bird]: SIDE.slug }
+      configure()
+    })
+
+    it('goes by a list of its own, of the kind the site ships', () => {
+      expect(TestBed.inject(BIRD_SIDES)).toEqual({ 'Melanerpes formicivorus': 'acorn-woodpecker' })
+      expect(byName('Acorn Woodpecker')['Scientific name']).toBe('Melanerpes formicivorus')
+      for (const without of ['American Robin', 'American Crow'])
+        expect(byName(without)['Scientific name'] in TestBed.inject(BIRD_SIDES)).withContext(without).toBe(false)
+    })
 
     it('is left out for a bird the site has none for, and nothing is asked for', () => {
       const el = open(byName('American Robin'))

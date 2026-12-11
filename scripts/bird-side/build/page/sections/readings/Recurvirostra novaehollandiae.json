@@ -1,0 +1,1190 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its slender bill curves upward. Every kind of avocet has such a bill, and it is what marks them out: they skim the top of the water with it to catch small invertebrates, animals without a backbone.",
+   "key_sha256": "1f51be5621272fb672dc77c5cfe220b7952b8e8680041537927a536623eb23cf",
+   "note": "The grounds say \"distinguishing feature of […]\". \"Slender\" comes from the second ground.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From head to tail: 43–45 cm",
+   "key_sha256": "e2f6ab4d651ebe91ab50d5d004c08871b2929c5fe6cd642740da2bfe810559ae",
+   "note": "\"An average adult ... measures 43–45 cm ... from head to tail\": the number, unit, span and name all match the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 8.2–9.5 cm",
+   "key_sha256": "3e568399968774009d6c5ac413dc35a1cb0dee510fa5f15444a4d19a117da72b",
+   "note": "\"bill length of […]\" matches the line's figure and name.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To feed, it stands in the shallows and swings the bill left and right, through the top of the water and the mud just beneath.",
+   "key_sha256": "19bcf7f8e790fbd4d0b232f3c5ab1196df33ea89751ff154d912af8dc9385d6d",
+   "note": "\"catches in the […]\" carries the line.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says it gathers its food “from the surface of the mud with its delicately organized bill”.",
+   "key_sha256": "af1e492aee7b0298986248f8cd40e792b127e9f168781a2732701a9fc10bcb60",
+   "note": "The grounds are Gould's The Birds of Australia, vol. 6, 1848, and the quoted words \"from the surface of the mud with its delicately organized bill\" stand there verbatim.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds peck up their food where adults skim. Often they get no more than seeds and small insects until the bill has developed further.",
+   "key_sha256": "a986206c42e0ebb469f938b9e3c886700f20e6e807e2c596e3f17948dfea8a54",
+   "note": "\"Juveniles are often […]\": the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: about 75 cm",
+   "key_sha256": "a37dac011d17efb04a0cfd93a72129c5fec44e1bf3467a9dee6848e1e4e707da",
+   "note": "\"a total wingspan […]\": the line gives the wingspan, not the wing length, and keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 310 g",
+   "key_sha256": "cbabd4d1ffee34c3799f1ea3a387731705023e9d7ef211ed318df72b9e0e7b21",
+   "note": "\"weighs around 310 g\" matches the line, and \"about\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has a head and neck of rich chestnut brown, with a narrow white ring round the eye. The bill is black, the legs pale grey-blue. Some of its wing feathers are black; everywhere else its plumage is white.",
+   "key_sha256": "50c19cdce5ce93237858817a02c033cce4bd5f5481391e09387653cd09194ec4",
+   "note": "The line rests on \"head and neck […]\" and \"The bill is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are much the same in colour and in size, and the bird does not change its look with the seasons.",
+   "key_sha256": "d66d0ab757b1ed5fe1a8d9385ce113c5dcd9e313dab89e58b5c36279b434dc91",
+   "note": "\"Both male and […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally found where the water is shallow: in wetlands, whether salt or fresh, or on the mudflats of an estuary. It prefers water that is brackish or salt.",
+   "key_sha256": "cfa9d6b5b124377bbce2a131f98c9d07f1edb7792c06ec11057f856a62b50417",
+   "note": "Grounds: \"generally found in […]\" and \"a preference for […]\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has it on “the shallow parts of lakes, inlets of the sea, and the muddy banks of rivers, often wading knee-deep in the water”.",
+   "key_sha256": "4e5989a9d8f44c65a78ceae380fde4beb546cf8b07def1185a0516cf3ab2f3f8",
+   "note": "The quotation matches Gould's words exactly. The grounds show The Birds of Australia, 1848, so \"an 1848 book\" is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a great wanderer, as many water birds of Australia are. Mainly because rainfall varies so much, it roams the continent looking for suitable habitat.",
+   "key_sha256": "5205c8ccf3c600284a0723ea7f6ad570e3f886a30d8fc2fd253c5fc5151850a2",
+   "note": "Grounds: \"Like many waterbirds […].\" The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where conditions suit it, it can stay fairly settled; but in dry weather it soon moves towards the coast.",
+   "key_sha256": "b61a3100d2463538bd6319d78fdbf727329c39b3abf892842542b00b4328b2de",
+   "note": "Grounds: \"can be fairly […].\"",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says its partly webbed feet carry it over soft ground far more easily than any sandpiper, whose toes are divided to their base.",
+   "key_sha256": "f7ae7b6900693404215596229bde5798fd063cdc1433be370d1496a3bb06f239",
+   "note": "Grounds: \"partially webbed, enable the bird to pass over the soft surface of the ground with far greater ease than could be effected by any of the Sandpipers, whose toes are divided to their base\" (Gould, 1848).",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is small invertebrates. Its food is mainly insects that live in water, and their larvae; it takes crustaceans too, and seeds as well.",
+   "key_sha256": "28121dc0cad169fad19dfa561aa881934d45d624b67dadc1a1f987437836a783",
+   "note": "Grounds: \"The diet mainly […]\" and \"mainly aquatic insects […]\". Both uses of \"mainly\" are kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a ready swimmer, which other shore birds are not. That lets it tip up where the water is deeper, as a duck does, and go on feeding.",
+   "key_sha256": "6310f39bb4641723a400c8646237b808f41ba53e7498266114316316fe054b12",
+   "note": "Grounds: \"unlike other shore […].\"",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "cbaf990faad70be5bff00b867a2261344f44ed542fcc5cce22452ef1d09c0ab8",
+   "note": "Grounds: \"Clutch size consists […]\". Leaving out \"usually 4\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a shallow scrape. The birds line it with samphire or with other water plants of that kind.",
+   "key_sha256": "fc1bf650347659d9d5909c78ea61ab9058ea01ad3dfa207e0a7e3d906a61034b",
+   "note": "Grounds: \"a shallow scrape […].\"",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pear-shaped and pale brown, with some sepia speckles. They lie in a ring, their pointed ends towards the middle.",
+   "key_sha256": "d489ca2e432dd39128295a89dc3c7814fb20cf4e30f3ac425264d06e7c718590",
+   "note": "Grounds: \"pyriform and a […]\" and \"arranged in a […]\".",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s5",
+    "wp:Breeding_and_reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg measures 36 mm by 50 mm.",
+   "key_sha256": "96c37f6f8d7d6037af3145aa3206e3dd6e75508052d762ab9afd628be4ed1ef4",
+   "note": "The grounds say 'Eggs measure 36 […].' The line gives the same figure and unit.",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in loose colonies, which are rarely large. Most nesting is from August to November, but the time often shifts a great deal with the rain and with how much water there is.",
+   "key_sha256": "9eb62a7e04e9de15dfd91770b1b0d8d3a173e40721d9881f7628682ad69889e8",
+   "note": "'mainly during August–November' becomes 'Most nesting is from August to November', and 'often highly variable […]' is kept with its hedge 'often'.",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s1",
+    "wp:Breeding_and_reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding it is mostly found in loose colonies. At other times of the year it scatters in small flocks.",
+   "key_sha256": "24f5397b17f89e255ef0d521330ba3401b74744ed88bb95ba812cb05c93f68e3",
+   "note": "'Mainly found in […]' becomes 'mostly found', and 'disperses in small […]' is matched.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sociable in everything it does, whatever the season, and is known to get on happily with stilts.",
+   "key_sha256": "05430db91068181504ab1e4880778c559b9f1ac7d5e39071e890096ce74b3b93",
+   "note": "'Social in all […]' is matched in plainer words.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courtship before mating includes crossing bills and bowing dances. The female shows that she is ready by crouching low, her wings spread. Usually this happens where the water is shallow.",
+   "key_sha256": "06903efebe399647d97b58e8bbfc9a15fe83159e50bbac537213601ba2324186",
+   "note": "Bill crossing, bowing dances, the female crouching low with […], and 'usually occurs in […]' are all kept, with the hedge 'usually'.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair guards its nesting territory: it postures and displays in a range of ways, and will swoop at intruders again and again.",
+   "key_sha256": "270286becc06e992116b2c8f09793ed69a298d8c8739bfb558f237fb02acb32a",
+   "note": "'defends their nesting […]' is matched.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its warning calls are yelping notes, shorter and sharper than the usual call.",
+   "key_sha256": "a9d47e349a87c549682c7bd36724e37cb669d4205bb12c0bdf81dbfb9c8e3c60",
+   "note": "'a shorter and […]' is set against the common contact call 'tuut', so 'shorter and sharper than the usual call' is carried.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Australia, South Australia and New South Wales are each filled whole. In the first two the 1848 book names lakes near Perth and on Rottnest Island, the River Murray and the shores of Lake Alexandrina; of New South Wales its writer says only that he now and then saw the bird in collections from there. India, from whose provinces he had seen specimens, is not drawn.",
+   "key_sha256": "a9abe9a4cdffcd8266f7e247387e25346d66e31085eeb45ef120927d0c8a2424",
+   "note": "The line rightly says the 1848 book names lakes near Perth and Rottnest Island, and the River Murray and Lake Alexandrina; that these are only parts of the areas is no fault under the rule. It also rightly says that for New South Wales the writer only 'now and then' saw the bird 'in collections from those parts', and that India is not drawn, which the legend confirms.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "range3",
+    "india1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found only in Australia. Over most of the country it is widespread and fairly common; on the coasts of the north-east and the north it is comparatively rare.",
+   "key_sha256": "de1daec5a6c4dfb45b3f2aa95d32b94f11f26c2ac4a5ac305ba322f755748b4c",
+   "note": "'endemic to Australia […]' and 'comparatively rare on […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has its range reach across the equator: its writer had seen many specimens from India and could find not the slightest difference from the Australian bird.",
+   "key_sha256": "7d12824159debd97b9c12b7890f64f8a469ea222508265f947a8088de0f7e447",
+   "note": "Gould 1848 says 'the range of which extends on both sides of the equator' and 'numerous specimens from the provinces of India ... could not discover the slightest difference'. The line matches both.",
+   "rests_on": [
+    "habits1",
+    "india1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Tasmania it is rare, and now and then a stray one turns up in New Zealand.",
+   "key_sha256": "3eabe8f08f1ad80f057cbbe70795d00da9706fa7e7ac5398eed68944e59b250f",
+   "note": "The source says \"rare in Tasmania […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual breeding grounds lie inland in the south-west: mudflats and swamps where rain has fallen. On Port Phillip Bay, close to Melbourne in Victoria, small colonies have been recorded nesting too.",
+   "key_sha256": "a0d4229c66a5a82e6e7526f8ed62a1983bf85188c88ad033bd2a9c8cbab6db9b",
+   "note": "The source says \"Breeding usually takes […]\" and \"small colonies have […]\". The line keeps the hedge \"usually\" as \"usual\".",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book names its favourite places in Western Australia: the lakes near Perth and on Rottnest Island.",
+   "key_sha256": "a865c87783d8e198cb9a994ebf70528831c159dcdb3656b69205758cdfddee94",
+   "note": "The ground is Gould, The Birds of Australia, vol. 6, 1848, so the source is a book of 1848. It says \"the favourite localities of this bird are the lakes in the neighbourhood of Perth and on Rottnest Island\", which the line follows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a relatively large bird, and so it has few predators.",
+   "key_sha256": "c4536e4347aaeed4669fdf1e4682571128c0eb47e0e522b060ea840bb5755e86",
+   "note": "The source says \"Due to their […]\", which the line restates.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animals that people brought in, or that have gone wild, do take its eggs and chicks: red foxes and feral cats among them.",
+   "key_sha256": "f336ded2a019fa9e06add71c6f1ddfcc96c9452a1df9c8f2c8e4ad715ced85b2",
+   "note": "The source says \"Introduced or feral […]\". The line's \"among them\" keeps the \"including\".",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Climate change may leave it fewer inland places to breed, by making droughts last longer.",
+   "key_sha256": "694376aee4ec966fb1ab330edaddc634d88d0ef5b6a873651dda5af42f6b7b99",
+   "note": "The source says \"Climate change may […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To lure a predator away from its chicks, it has been seen pretending that one of its limbs is broken or hurt.",
+   "key_sha256": "554a9a9cde327b017f82586273f93d8afcf06ca926f2149acfec1a87aa630824",
+   "note": "The source says the bird has \"been observed to […]\". The line keeps \"has been seen\" for \"observed\".",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock in flight makes a noise that reminds people of barking dogs.",
+   "key_sha256": "49a946f45b5e8b195e10fcb42f018c727968ef7fadb60ff7c365a2e8d602f549",
+   "note": "The source says \"flocks in flight […]\". The line's \"reminds people of\" keeps the sense that this is a description.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have described its call as yapping.",
+   "key_sha256": "21c16ee5e85836bdd615c2bf7bc6ed4d43ddb1ec62c1be26ed4c29ed08f9b22e",
+   "note": "The source says \"The call has […]\", which the line restates.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1966 it was pictured on a postage stamp worth 13 cents.",
+   "key_sha256": "2bea1ae60e32970c43364f70761d4760e6edc1b6357588b0d025917922b4fdf9",
+   "note": "The source says \"It appeared on […]\". The line adds no country.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the painted lady, the cobbler, the cobbler’s awl or the Australian avocet.",
+   "key_sha256": "b7719754647864cb963ea774c58e368dab0dede899026aeb4a8f8e62d17f845a",
+   "note": "The line gives the same four names as the grounds: \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name red-necked comes from the colour of the grown bird’s head and neck.",
+   "key_sha256": "47f1894fef1172703584110116e3fa474b253715493e9bab69c1ed5934edaa78",
+   "note": "The grounds say \"The adult's head […])\". \"Grown bird\" is a plain word for adult.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot, a French naturalist, described it in 1816. The name he gave it then is the one it still has.",
+   "key_sha256": "2ed129c99c249ae3c718c5dd433b562349b5ec7bc04000893d68aae4538d2e16",
+   "note": "The grounds say \"The French naturalist […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book heads its account Recurvirostra rubricollis, with the English name Red-necked Avocet.",
+   "key_sha256": "93a8778507c173f4d41a6a34abc04b26b71bcef129a1e3f6c2391ffa0dd10b5a",
+   "note": "Gould's 1848 book heads its account \"RECURVIROSTRA RUBRICOLLIS, Temm. Red-necked Avocet.\" The line matches that heading.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stilts are its close relatives, and it has their slender, fragile elegance. Its head and neck, a deep red, tell it apart from them.",
+   "key_sha256": "a8bfbdc4da0af4fa8574652f8aa1bd06311013f7b76f2537bae3b2f3a4051784",
+   "note": "The line follows \"Closely related to […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1848 book’s word. “Brine shrimp” and “seeds” are Wikipedia’s words.",
+   "key_sha256": "99bbfb2e585b2d3d9484244490b3e12a450e94ba50e10d855485ebd2f80299f4",
+   "note": "Gould's 1848 text has \"insects\", and the picture is a beetle held as a stand-in. Wikipedia's sentence has \"brine shrimp\" and \"seeds\".",
+   "rests_on": [
+    "size1",
+    "wp:Diet_and_feeding/p1/s3",
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “The western and southern portions of Australia”, and the map does not draw it: parts of the land told by a direction, which no area of the map’s set names; Western Australia and South Australia, which the book goes on to name, are drawn.",
+   "key_sha256": "c9ddf3c5d4a054a460d2bf8909df3d72b31c69100539f36f2776b97fd19f8c25",
+   "note": "\"The western and southern portions of Australia\" is a direction, not an area of the map's set. That Western Australia and South Australia are named and drawn is shown by the book's lines and the map line in note-4's grounds, not by this item's own grounds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the provinces of India”, and the map does not draw it: the writer speaks of specimens from India that he could not tell from the Australian bird; by a ruling of this site, a far land that only an old book names for the bird is not filled.",
+   "key_sha256": "8628b5988fc37c52c2f4f520b01c13bcbc8acc879725e2532fa465ab55fb83f4",
+   "note": "The description matches \"specimens from the provinces of India, which so closely accorded with the Australian bird\". But the claimed site ruling, that a far land named only by an old book is not filled, appears in no ground given.",
+   "rests_on": [
+    "india1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Australia, South Australia and New South Wales are filled from a book of 1848. Tasmania, where the bird is rare, and Victoria, where small colonies have nested on one bay, are filled for sentences of Wikipedia’s. Of Australia only these five lands are filled, each of them whole, though the first line below has the bird over most of the country. Queensland and the Northern Territory are left plain. New Zealand, which only a stray bird reaches now and then, is not filled. Nor is India: the 1848 book alone claims it for the bird.",
+   "key_sha256": "a1fb9b1fe14c50c41658f19c78973cf71a702ea8e1e7973237dc363ea0843b77",
+   "note": "The map line reads \"Lives: Western Australia, South Australia, New South Wales, Tasmania. Breeds: Victoria\", with India only named and not drawn. The grounds also say \"rare in Tasmania […]\" and \"small colonies ... nesting on Port […] ... in Victoria\".",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habits1",
+    "india1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Western Australia the favourite localities of this bird”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "59ee6e1f146b9df8e974f6536abe5513a255eafb9caaaed7e057b85db98561a6",
+   "note": "The book says \"In Western Australia the favourite localities of this bird are the lakes in the neighbourhood of Perth and on Rottnest Island, where it is seen\", so the bird is found there. The book means only part of the state, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "de5e8aed36aac42734815e44d95bc5620ec094ee8af8e3d65b6c87abf9f7cc59",
+   "note": "The book says only that the River Murray and Lake Alexandrina in South Australia \"afford situations equally adapted for its existence\". That speaks of suitable places, and it is unclear that it says the bird is actually found there.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “my rambles in New South Wales, but I have now and then seen it in collections from those parts”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c66946dc0cee114a0b4e06093e736db0a0056932ea42c14b8c9693a170f784e8",
+   "note": "Gould says \"I did not myself meet with it\" in New South Wales, only that he has \"now and then seen it in collections from those parts\". Specimens in collections hint that the bird occurs there but do not plainly say it lives there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "40c28da3b1edf33fd2b70fe7a142c4bf3ca08ca2a8ac292bdfd2a9062620c287",
+   "note": "The sentence says \"The species is […]\". \"Rare\" is a hedge, and the page's clause claims no hedge is meant of the land, so a plain fill under \"Lives\" says more than the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2d1531be6f5051d3840118fe45fc56c77209af8eddb8fddfab2218fc56ce66cb",
+   "note": "\"small colonies have […]\" says the bird breeds in a part of Victoria, which fills the land under \"Breeds\" by the page's stated rule.",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upturned bill",
+   "key_sha256": "b7eea8af0abb718aee0ecfa18dfffe7f59de46ced510eff7d60bf08308d2677d",
+   "note": "\"The distinguishing feature ... is the distinctive […]\" carries the title, and what stands under it is about the bill and feeding with it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Diet_and_feeding/p1/s1",
+    "size1",
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, for an adult:",
+   "key_sha256": "8041448ada68e01d8dcd1ffcd62e5fbb11772fc629cf8a6901f1b6cd8159c178",
+   "note": "Wikidata gives \"mass: 324 gram\" with the role \"adult weight\", which matches \"Wikidata has, for an adult\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "521bac99e517e0a7884133ccfa00d4f1a9f3f8af3744a37263338ac803a01a0f",
+   "note": "\"measures 43–45 […]\" is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "80fc052a448022b62441d8a1dcf2ad17beb4ca3c9babde793190a1d2186f5d76",
+   "note": "\"a total wingspan […]\" is the span of the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "696b1ecf38fb32312d79837f22d2ea34f0d16ad1dc51d17d29a4ec72ebc4283f",
+   "note": "What stands under the title is the bird's size (wingspan, weight) and its colouring and appearance, which \"Size and look\" fairly names.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually 4.",
+   "key_sha256": "204f00b917e4772d5c1086bc6ad80da2cdb8108263f01c57b9e8097d3da08528",
+   "note": "\"Clutch size consists […]\" carries the line, hedge included.",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "827d4bfc297afb336033487f586ecdca18d4c92f19095b17bdcb77571de55cb1",
+   "note": "The page shows 4, and Wikidata's item gives 'litter size: 4' with a named source, so 'Wikidata has:' is accurate.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A common call, generally used to keep in contact, in Wikipedia’s words",
+   "key_sha256": "7ca581f3b5ec0694c1828996e925482313e6112f0213d2eac4c0311f815c436f",
+   "note": "Wikipedia says 'common calls include […]'. The label keeps 'common' and 'generally'.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "29d0d236f0ff14e060115421941aea92c5e7d2116363d59dd3bd98327e2bc4d1",
+   "note": "Everything under the title is about behaviour (colonies, flocks, sociability, courtship, territory defence) or voice (contact and warning calls). The title claims nothing more.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wp:Ecology_and_behaviour/p1/s2",
+    "wp:Ecology_and_behaviour/p1/s3",
+    "wp:Ecology_and_behaviour/p1/s4",
+    "wp:Ecology_and_behaviour/p1/s5",
+    "wp:Ecology_and_behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Western Australia, South Australia and New South Wales are each filled whole. In the first two the 1848 book names lakes near Perth and on Rottnest Island, the River Murray and the shores of Lake Alexandrina; of New South Wales its writer says only that he now and then saw the bird in collections from there. India, from whose provinces he had seen specimens, is not drawn.",
+   "key_sha256": "8408de4a6ffde8a3d9f73693d418749bb8eccc9ff97f8ca630da4496f1a3de94",
+   "note": "The map lists Lives: Western Australia, South Australia and New South Wales, and India under 'not drawn'. The book's sentences name 'the lakes in the neighbourhood of Perth and on Rottnest Island' and 'the River Murray and the shores of Lake Alexandrina', and of New South Wales say only that he did not meet it there but 'now and then seen it in collections from those parts'.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "range3",
+    "india1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the provinces of India”, and the map does not draw it: the book speaks of specimens from India that its writer could not tell from the Australian bird: a judgement on specimens, which this page does not draw.",
+   "key_sha256": "82cebfe7ec2c12e808325a2cb00fa36e948d288b4413d36eb885df6e1d3db1c0",
+   "note": "The book says 'I have seen numerous specimens from the provinces of India, which so closely accorded with the Australian bird, that I could not discover the slightest difference'. That is a judgement on specimens, and the map lists India as not drawn.",
+   "rests_on": [
+    "india1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Western Australia, South Australia and New South Wales are filled from a book of 1848. Victoria, where small colonies have nested on one bay, is filled for a sentence of Wikipedia’s. Of Australia only these four lands are filled, each of them whole, though the first line below has the bird over most of the country. Queensland and the Northern Territory are left plain. Tasmania, where the bird is rare, is not filled; nor is New Zealand, which only a stray bird reaches now and then. Nor is India: the 1848 book alone claims it for the bird.",
+   "key_sha256": "9e37722755cd96251dba958faa50a369c5f7aa7e8ab62c81f0c4140a7cc5f113",
+   "note": "Each part matches its grounds: 'small colonies have […]'; 'endemic to Australia' against the book's India specimens. The map's legend fills only Western Australia, South Australia, New South Wales and Victoria.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "range3",
+    "wp:Breeding_and_reproduction/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habits1",
+    "india1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In South Australia”. The legend’s word rests on: “The western and southern portions of Australia appear to be inhabited by this beautiful Avocet”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cebf99f60c34c7144934c7f2c3cace4ade0303e6c2a0cdfa16687e8a2f3d34fd",
+   "note": "'In South Australia, the River Murray and the shores of Lake Alexandrina afford situations equally adapted for its existence', together with 'The western and southern portions of Australia appear to be inhabited', says the bird lives there. The book means only part of the state, which the rule allows.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “my rambles in New South Wales, but I have now and then seen it in collections from those parts”. The legend’s word rests on: “inhabited by this beautiful Avocet in far greater numbers than any other”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8f4cbc8ee32616439b881ea93f0e1775d6905a3d031effa28d6f04ef08a6db1",
+   "note": "The book says only 'I did not myself meet with it during my rambles in New South Wales, but I have now and then seen it in collections from those parts', which is occasional specimens rather than a statement that the bird lives there. The legend's word rests on 'inhabited … in far greater numbers than any other', which is said of 'the western and southern portions of Australia', not of New South Wales.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are each filled whole, though the 1848 book names lakes near Perth and on Rottnest Island, the River Murray and the shores of Lake Alexandrina. New South Wales is not drawn: the writer did not meet the bird there, and saw it only now and then in collections from those parts. India, from whose provinces he had seen specimens, is not drawn either.",
+   "key_sha256": "4115478575d388917865014e25de32fdbd9d09cbd5c195ed4588299818314697",
+   "note": "The map lists Lives: Western Australia, South Australia. Gould names 'the lakes in the neighbourhood of Perth and on Rottnest Island' and 'the River Murray and the shores of Lake Alexandrina'. He writes 'I did not myself meet with it during my rambles in New South Wales, but I have now and then seen it in collections', and he saw 'numerous specimens from the provinces of India'; both are listed as not drawn.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "range3",
+    "india1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “my rambles in New South Wales, but I have now and then seen it in collections from those parts”, and the map does not draw it: the writer did not meet the bird there himself; he saw it now and then in collections from those parts, which is too little for this page to fill the land.",
+   "key_sha256": "c53eb0b628546e2bb0367bf8df9e549e59a9ead4f8b78f8556619b3465718624",
+   "note": "The quote matches Gould's words: 'I did not myself meet with it during my rambles in New South Wales, but I have now and then seen it in collections from those parts'. The line's reason for not filling the land is the page's own account of its map, and it does not go against the grounds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are filled from a book of 1848. Victoria, where small colonies have nested on one bay, is filled for a sentence of Wikipedia’s. Of Australia only these three lands are filled, each of them whole, though the first line below has the bird over most of the country. New South Wales, Queensland and the Northern Territory are left plain. Tasmania, where the bird is rare, is not filled; nor is New Zealand, which only a stray bird reaches now and then. Nor is India: the 1848 book alone claims it for the bird.",
+   "key_sha256": "8eaefc8d56b5f44930115e4cf6d5229346021d0444afd7bbf8128bb5548c8f1e",
+   "note": "The map fills only Western Australia, South Australia and Victoria. Victoria rests on 'small colonies have […]'. The other claims match the grounds: 'rare in Tasmania […]', 'endemic to Australia', and only Gould's 1848 book naming India ('range ... extends on both sides of the equator').",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "wp:Breeding_and_reproduction/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habits1",
+    "india1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are each filled whole, though the 1848 book names lakes near Perth and on Rottnest Island, the River Murray and the shores of Lake Alexandrina. New South Wales is not drawn: the writer did not meet the bird there, and saw it only now and then in collections from those parts. India, from whose provinces he had seen specimens, is not drawn either.",
+   "key_sha256": "73559ea5a3d520cbf5b3351ed11b0ec3f5a6e1ecb22d8fb48894839db06207ae",
+   "note": "The book names \"the lakes in the neighbourhood of Perth and on Rottnest Island\" and \"the River Murray and the shores of Lake Alexandrina\". It also says \"I did not myself meet with it during my rambles in New South Wales, but I have now and then seen it in collections from those parts\" and \"numerous specimens from the provinces of India\". The map lists WA and SA as filled and NSW and India as not drawn, as the line says.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "range3",
+    "india1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are filled from a book of 1848. Tasmania, where the bird is rare, and Victoria, where small colonies have nested on one bay, are filled for sentences of Wikipedia’s. Of Australia only these four lands are filled, each of them whole, though the first line below has the bird over most of the country. New South Wales, Queensland and the Northern Territory are left plain. New Zealand, which only a stray bird reaches now and then, is not filled. Nor is India: the 1848 book alone claims it for the bird.",
+   "key_sha256": "f7863c64ab911dc6b1fa75360f0cb9e8d5564bc711e6c4b0bce4154bb5e520bd",
+   "note": "Each part has its ground: the map fills only WA, SA, Tasmania and Victoria; \"rare in Tasmania\"; \"small colonies have […]\". India rests only on Gould's 1848 words \"range of which extends on both sides of the equator\" and \"specimens from the provinces of India\". NSW, Queensland and the NT stand nowhere among the filled areas.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habits1",
+    "india1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “rare in Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0ab2c61eb53137bc1fadfac7cc8aeabb84b37816b8bb7afad60ee78311ac6491",
+   "note": "\"The species is […]\" says the bird occurs there, though rarely. That carries \"Lives\", and \"rare\" is not a hedge on whether it is present.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "608",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are each filled whole, though the 1848 book names lakes near Perth and on Rottnest Island, the River Murray and the shores of Lake Alexandrina. New South Wales is not drawn: the writer did not meet the bird there, and saw it only now and then in collections from those parts. India, from whose provinces he had seen specimens, is not drawn either.",
+   "key_sha256": "4b5a4b4c51c7368a9ab11b53a0fd5cf3cd29547d8a45c9c62f600883befc226b",
+   "note": "The book names \"the lakes in the neighbourhood of Perth and on Rottnest Island\" and \"the River Murray and the shores of Lake Alexandrina\". It says \"I did not myself meet with it during my rambles in New South Wales, but I have now and then seen it in collections\" and \"numerous specimens from the provinces of India\", and the map's words list Western Australia and South Australia as lived in and New South Wales and India as not drawn.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "range3",
+    "india1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "The book names “the lakes in the neighbourhood of Perth and on Rottnest Island”, and the map does not draw it: lakes near a town and on an island; no area of the map’s set has either name, and Western Australia, where the book puts them, is drawn.",
+   "key_sha256": "ceb16cf5d10460936cfea6f520c78e0e18e7be2e740e71fa34fbf927637912c6",
+   "note": "The book's words are \"In Western Australia the favourite localities of this bird are the lakes in the neighbourhood of Perth and on Rottnest Island\". The map's set of names is not among this item's grounds, but a town's lakes and an island are not lands, and the map shown in the other items draws Western Australia.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "The book names “the River Murray and the shores of Lake Alexandrina”, and the map does not draw it: a river and the shores of a lake, not lands; South Australia, where the book puts them, is drawn.",
+   "key_sha256": "a14ce730abda42186ee359a4560c4c4ac7c3286e9908795f4a7d65318491a810",
+   "note": "The book's words are \"In South Australia, the River Murray and the shores of Lake Alexandrina\": a river and the shores of a lake. The map shown in the other items draws South Australia under Lives.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are filled from a book of 1848. Tasmania, where the bird is rare, and Victoria, where small colonies have nested on one bay, are filled for sentences of Wikipedia’s. Of Australia only these four lands are filled, each of them whole, though the first line below has the bird over most of the country. New South Wales, Queensland and the Northern Territory are left plain. New Zealand, which only a stray bird reaches now and then, is not filled. Nor is India: the 1848 book alone claims it for the bird.",
+   "key_sha256": "b3df9c7c4e4da8e24c2edfbf606eedf864dd406cfad14c10312aee229dee9464",
+   "note": "Wikipedia says \"rare in Tasmania […]\" and \"small colonies have […]\". The map lists only Western Australia, South Australia, Tasmania and Victoria, and India rests only on the 1848 book's \"numerous specimens from the provinces of India\", while Wikipedia says \"endemic to Australia\".",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habits1",
+    "india1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1848 book’s word, and a shrimp of another kind for “brine shrimp”. “Brine shrimp” and “seeds” are Wikipedia’s words.",
+   "key_sha256": "30a71ce967f7eeea8b26df92ddd6752aaf03af99d8e0bd028aa9099ff26c76b6",
+   "note": "Gould's 1848 book says \"minute marine mollusca and insects\", and Wikipedia says \"insects and their […]\". The beetle and the side-view shrimp are both marked stand-ins, so calling them \"a beetle\" and \"a shrimp of another kind\" is fair.",
+   "rests_on": [
+    "size1",
+    "wp:Diet_and_feeding/p1/s3",
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are each filled whole, though the 1848 book names lakes near Perth and on Rottnest Island, the River Murray and the shores of Lake Alexandrina. New South Wales is not drawn: the writer did not meet the bird there, and saw it only now and then in collections from those parts. India, from whose provinces he had seen specimens, is not drawn either.",
+   "key_sha256": "88e0c64475457e4a86fe15d5d0efc3d2171608946bbef31d503835d126f67e23",
+   "note": "The map grounds list Lives: Western Australia, South Australia, Tasmania, and put Perth/Rottnest, the River Murray and Lake Alexandrina, New South Wales and 'the provinces of India' under 'not drawn'. 'I did not myself meet with it… in New South Wales, but I have now and then seen it in collections' carries the NSW wording, and 'numerous specimens from the provinces of India' carries the India wording.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "range3",
+    "india1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Australia is its only home. Over most of the country it is widespread and fairly common; on the coasts of the north-east and the north it is comparatively rare.",
+   "key_sha256": "154053f9b745daeaf7daaaae86ccc3a417947fc6113b399b9e5ef0bc1c621897",
+   "note": "'endemic to Australia' carries 'its only home', and 'fairly common and […]' carries 'over most of the country'. 'comparatively rare on […]' carries the last clause.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra novaehollandiae",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are filled from a book of 1848. Tasmania, where the bird is rare, is filled for a sentence of Wikipedia’s. Of Australia only these three lands are filled, each of them whole, though the first line below has the bird over most of the country. Victoria, New South Wales, Queensland and the Northern Territory are left plain; Victoria is named below for small colonies recorded nesting on one bay, which is too little to fill the land. No land is marked as a breeding ground: the usual one, an inland south-west, is no area of the map. New Zealand, which only a stray bird reaches now and then, is not filled. Nor is India: the 1848 book alone claims it for the bird.",
+   "key_sha256": "70e6d79228c7091d86c0793673e5efbeb549dedfc1c1aa7d2bd30467adbf69e5",
+   "note": "The map lists only Western Australia, South Australia and Tasmania. 'rare in Tasmania […]' carries the Tasmania and New Zealand lines, and 'Breeding usually takes […]… small colonies… on Port Phillip […]' carries the breeding lines. India rests only on Gould's 1848 'numerous specimens from the provinces of India' and lies outside the map's 109° E–178° W picture.",
+   "rests_on": [
+    "habitat2",
+    "habitat3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habits1",
+    "india1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding_and_reproduction/p1/s3"
+   ]
+  }
+ ]
+}

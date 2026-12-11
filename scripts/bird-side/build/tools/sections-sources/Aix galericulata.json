@@ -1,0 +1,26 @@
+{
+ "bird": "Aix galericulata",
+ "files": {
+  "sections/wikipedia/Mandarin_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Mandarin_duck",
+   "fetched": "2026-12-07T15:15:31Z",
+   "bytes": 329373,
+   "sha256": "1b685fc799d5b2f609a4888c54e5b1bdaf516bde8978477496d8b2490c3c7c7a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q200339.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q200339.json",
+   "fetched": "2026-12-05T05:26:06Z",
+   "bytes": 205110,
+   "sha256": "faed23cd8c57e19aa110615e07a409f09a39f062ba85b6f13a38fa05af92b64a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q200339.html": {
+   "url": "https://www.wikidata.org/wiki/Q200339",
+   "fetched": "2026-12-07T15:15:42Z",
+   "bytes": 741789,
+   "sha256": "83a9defa8c9c6e7135ed1808b76ad1ea08bb0943df63a026f7502cf0d4759bc4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aeronautes saxatalis",
+ "common": "White-Throated Swift",
+ "card": {
+  "id": 249,
+  "common": "White-Throated Swift",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 38,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The white-throated swift is one of the fastest birds in North America.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, lay 1 [egg] on any bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 37,
+   "page": "557",
+   "lines": [
+    [
+     37,
+     22
+    ],
+    [
+     37,
+     23
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "557",
+     "text_layer": "A. saxa'tilis. {\\ji\\i. saxatilis, rock-inliabitiug; s«.n«n, a rock.) White-throated Rock Swift.",
+     "text": "A. saxa'tilis. (Lat. saxatilis, rock-inhabiting; saxum, a rock.) White-throated Rock Swift.",
+     "differences": [
+      {
+       "text_layer": "{\\ji\\i. saxatilis",
+       "scan": "(Lat. saxatilis"
+      },
+      {
+       "text_layer": "rock-inliabitiug",
+       "scan": "rock-inhabiting"
+      },
+      {
+       "text_layer": "s«.n«n",
+       "scan": "saxum"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. saxatilis, “White-throated Rock Swift”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 37,
+   "page": "557",
+   "lines": [
+    [
+     37,
+     28
+    ],
+    [
+     37,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "557",
+     "text_layer": "Length 6.50-7.00; extent about 14.00; wing about the same as length; tail about 2.()r), forked, soft.",
+     "text": "Length 6.50–7.00; extent about 14.00; wing about the same as length; tail about 2.66, forked, soft.",
+     "differences": [
+      {
+       "text_layer": "2.()r)",
+       "scan": "2.66"
+      },
+      {
+       "text_layer": "6.50-7.00",
+       "scan": "6.50–7.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 37,
+   "page": "557",
+   "lines": [
+    [
+     37,
+     30
+    ],
+    [
+     37,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "557",
+     "text_layer": "Western U. S., Rocky Mts. to the Pacific, and S. in winter to Guatemala; N. to Montana and Idaho; E. to W. Texas and eastern foothills of the mountains, as the Black Hills of S. Dakota, etc.; migratory in most of its U. S. range, but resident on and near our southern border; occurs in Lower California and on some of the islands; not yet known to occur in Gregon, Washington, or anywhere N. of the U. S.; breeds in suitable places throughout its U. S. range.",
+     "text": "Western U. S., Rocky Mts. to the Pacific, and S. in winter to Guatemala; N. to Montana and Idaho; E. to W. Texas and eastern foothills of the mountains, as the Black Hills of S. Dakota, etc.; migratory in most of its U. S. range, but resident on and near our southern border; occurs in Lower California and on some of the islands; not yet known to occur in Oregon, Washington, or anywhere N. of the U. S.; breeds in suitable places throughout its U. S. range.",
+     "differences": [
+      {
+       "text_layer": "Gregon",
+       "scan": "Oregon"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 37,
+   "page": "557",
+   "lines": [
+    [
+     37,
+     35
+    ],
+    [
+     37,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "557",
+     "text_layer": "Thi.s is a large and beautiful Swift — a high-fiior of almost incredible velocity, witli a loud shrill twitter, nesting in tlie most inaccessible cliffs, sometimes by thousands, in May, June, and July.",
+     "text": "This is a large and beautiful Swift — a high-flier of almost incredible velocity, with a loud shrill twitter, nesting in the most inaccessible cliffs, sometimes by thousands, in May, June, and July.",
+     "differences": [
+      {
+       "text_layer": "Thi.s",
+       "scan": "This"
+      },
+      {
+       "text_layer": "high-fiior",
+       "scan": "high-flier"
+      },
+      {
+       "text_layer": "witli",
+       "scan": "with"
+      },
+      {
+       "text_layer": "in tlie most",
+       "scan": "in the most"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 37,
+   "page": "557",
+   "lines": [
+    [
+     37,
+     37
+    ],
+    [
+     37,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "557",
+     "text_layer": "The nest is securely placed far in holes and crevices of rocks or indu- -rated earths, usually at a great height; it is a saucer-like structure, about 5X2 inches, with a shallow cavity, made of various vegetable materials well glued together with saliva, and lined with feathers.",
+     "text": "The nest is securely placed far in holes and crevices of rocks or indurated earths, usually at a great height; it is a saucer-like structure, about 5 × 2 inches, with a shallow cavity, made of various vegetable materials well glued together with saliva, and lined with feathers.",
+     "differences": [
+      {
+       "text_layer": "indu- -rated",
+       "scan": "indurated"
+      },
+      {
+       "text_layer": "5X2",
+       "scan": "5 × 2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 37,
+   "page": "557",
+   "lines": [
+    [
+     37,
+     40
+    ],
+    [
+     37,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "557",
+     "text_layer": "Eggs several, in one instance 5, narrowly subelliptical, 0.87 X 0.52, vhite.",
+     "text": "Eggs several, in one instance 5, narrowly subelliptical, 0.87 × 0.52, white.",
+     "differences": [
+      {
+       "text_layer": "0.87 X 0.52, vhite.",
+       "scan": "0.87 × 0.52, white."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "habitat1",
+     "nest1",
+     "size3",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 37,
+   "parts": [
+    "Bill black; feet drying yellowish."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 37,
+   "parts": [
+    [
+     "Tiie name of",
+     "and oggs!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 37,
+   "parts": [
+    [
+     "The species is",
+     "Sitgreave's Rep."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 37,
+   "parts": [
+    [
+     "Zufii and Col.",
+     "for particulars."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "habitat1",
+  "nest1",
+  "size3",
+  "nest2"
+ ]
+}

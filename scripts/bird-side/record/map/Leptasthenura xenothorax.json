@@ -1,0 +1,13 @@
+{
+ "bird": "Leptasthenura xenothorax",
+ "fills": [
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

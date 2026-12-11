@@ -1,0 +1,1071 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Picoides borealis",
+ "common": "Red-Cockaded Woodpecker",
+ "card": {
+  "id": 201,
+  "common": "Red-Cockaded Woodpecker",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 36,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "This bird is endangered due to habitat loss; there may be fewer than 10,000.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-4",
+   "leaf": 472,
+   "page": "254",
+   "lines": [
+    [
+     472,
+     13
+    ],
+    [
+     472,
+     15
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "254",
+     "text_layer": "RED-COCKADED WOODPECKER. +Picus quERuLus, Wils. PLATE CCLXIV.—Mates anp Femate.",
+     "text": "RED-COCKADED WOODPECKER. Picus querulus, Wils. PLATE CCLXIV.—Males and Female.",
+     "differences": [
+      {
+       "text_layer": "+Picus quERuLus",
+       "scan": "Picus querulus"
+      },
+      {
+       "text_layer": "Mates anp Femate",
+       "scan": "Males and Female"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Red-cockaded Woodpecker”, Picus querulus, Wils.: the card's bird under an older name",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n365/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name and the words “Males and Female” in capitals and small capitals; they are set here with small letters. The mark before the scientific name on the scan is a cross in pencil, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 472,
+   "page": "254",
+   "lines": [
+    [
+     472,
+     16
+    ],
+    [
+     472,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "254",
+     "text_layer": "This species, which was first described by Writson, is found abundantly from Texas to New Jersey, and inland as far as Tennessee. Pine-barrens suit it best, and it is nowhere more numerous than in those of the Floridas, Georgia, and South Carolina, where, at any time of the year, one is sure to be saluted by its peculiar note, or to see it busily and cheerfully engaged in searching for food, or flitting from one tree to another.",
+     "text": "This species, which was first described by Wilson, is found abundantly from Texas to New Jersey, and inland as far as Tennessee. Pine-barrens suit it best, and it is nowhere more numerous than in those of the Floridas, Georgia, and South Carolina, where, at any time of the year, one is sure to be saluted by its peculiar note, or to see it busily and cheerfully engaged in searching for food, or flitting from one tree to another.",
+     "differences": [
+      {
+       "text_layer": "Writson",
+       "scan": "Wilson"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n365/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n365/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 472,
+   "page": "254",
+   "lines": [
+    [
+     472,
+     23
+    ],
+    [
+     472,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "254",
+     "text_layer": "It glides upwards and sidewise along the trunks and branches, on the lower as well as the upper side of the latter, moving with astonishing alertness, and at every motion emitting a short, shrill and clear note, which can be heard at a considerable distance. While on wing it also emits this note at the commencement of each curve of its undulated flight. Often when alighted it issues a tremulous note, which is also short, sharp, and shrill, and during the loye-season its cries resound through the pine-woods.",
+     "text": "It glides upwards and sidewise along the trunks and branches, on the lower as well as the upper side of the latter, moving with astonishing alertness, and at every motion emitting a short, shrill and clear note, which can be heard at a considerable distance. While on wing it also emits this note at the commencement of each curve of its undulated flight. Often when alighted it issues a tremulous note, which is also short, sharp, and shrill, and during the love-season its cries resound through the pine-woods.",
+     "differences": [
+      {
+       "text_layer": "loye-season",
+       "scan": "love-season"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n365/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n365/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 477,
+   "page": "255",
+   "lines": [
+    [
+     477,
+     15
+    ],
+    [
+     477,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 477,
+     "page": "255",
+     "text_layer": "In a few minutes, it made its way out, and leaped upon the floor, uttering its common cluck, hopped to the wall, and ascended as if it had been on the bark of one of its favourite trees. The room being unfinished, the bricks were bare, and as it passed along, it peeped into the interstices, and seized the spiders and other insects which it found lurking in them.",
+     "text": "In a few minutes, it made its way out, and leaped upon the floor, uttering its common cluck, hopped to the wall, and ascended as if it had been on the bark of one of its favourite trees. The room being unfinished, the bricks were bare, and as it passed along, it peeped into the interstices, and seized the spiders and other insects which it found lurking in them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 477,
+   "page": "255",
+   "lines": [
+    [
+     477,
+     26
+    ],
+    [
+     477,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 477,
+     "page": "255",
+     "text_layer": "When on a high tree, it looks as if entirely black. Generally too, even when seen close at hand, the red line over the eye is covered by the adjacent feathers; at least this was the case with the two individuals mentioned above.",
+     "text": "When on a high tree, it looks as if entirely black. Generally too, even when seen close at hand, the red line over the eye is covered by the adjacent feathers; at least this was the case with the two individuals mentioned above.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 477,
+   "page": "255",
+   "lines": [
+    [
+     477,
+     29
+    ],
+    [
+     477,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 477,
+     "page": "255",
+     "text_layer": "The one which died had its gizzard crammed with the heads of small ants and a few minute coleopterous insects. It is fond of the company of our small Woodpeckers, as well as of Sylvia pinus and Parus carolinensis.",
+     "text": "The one which died had its gizzard crammed with the heads of small ants and a few minute coleopterous insects. It is fond of the company of our small Woodpeckers, as well as of Sylvia pinus and Parus carolinensis.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 477,
+   "page": "255",
+   "lines": [
+    [
+     477,
+     32
+    ],
+    [
+     477,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 477,
+     "page": "255",
+     "text_layer": "I have found this bird mated in January in the Floridas, and engaged in preparing a breeding place in February. The nest is not unfrequently bored in a decayed stump about thirty feet high, the wreck of a noble pine, destroyed by the irresistible fury of a hurricane.",
+     "text": "I have found this bird mated in January in the Floridas, and engaged in preparing a breeding place in February. The nest is not unfrequently bored in a decayed stump about thirty feet high, the wreck of a noble pine, destroyed by the irresistible fury of a hurricane.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 477,
+   "page": "255",
+   "lines": [
+    [
+     477,
+     35
+    ],
+    [
+     477,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 477,
+     "page": "255",
+     "text_layer": "The eggs, which are usually four, although I have found as many as six, are smooth and pure white. The young, like those of our other species, crawl out of their holes, and on the branches around wait for the food brought by their parents, until they are able to shift for themselves.",
+     "text": "The eggs, which are usually four, although I have found as many as six, are smooth and pure white. The young, like those of our other species, crawl out of their holes, and on the branches around wait for the food brought by their parents, until they are able to shift for themselves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food7",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 478,
+   "page": "256",
+   "lines": [
+    [
+     478,
+     7
+    ],
+    [
+     478,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 478,
+     "page": "256",
+     "text_layer": "It is generally believed that all Woodpeckers are strictly insectivorous; but this opinion is by no means correct, for many species feed on grain and fruits of various kinds. Some of them even come to the ground to search for those which have fallen from the trees, as I found to be the case with the present species, which I repeatedly observed so occupied in the Pine Barrens of the Floridas. On such occasions it is always silent.",
+     "text": "It is generally believed that all Woodpeckers are strictly insectivorous; but this opinion is by no means correct, for many species feed on grain and fruits of various kinds. Some of them even come to the ground to search for those which have fallen from the trees, as I found to be the case with the present species, which I repeatedly observed so occupied in the Pine Barrens of the Floridas. On such occasions it is always silent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n369/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n369/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 478,
+   "page": "256",
+   "lines": [
+    [
+     478,
+     12
+    ],
+    [
+     478,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 478,
+     "page": "256",
+     "text_layer": "It moves in pairs at all seasons, and is extremely pugnacious during the period of incubation, when each male is constantly giving chase to intruders of its own kind. During these encounters, its cries are incessant, and much louder and sharper than on more ordinary occasions.",
+     "text": "It moves in pairs at all seasons, and is extremely pugnacious during the period of incubation, when each male is constantly giving chase to intruders of its own kind. During these encounters, its cries are incessant, and much louder and sharper than on more ordinary occasions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n369/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n369/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size12",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 478,
+   "page": "256",
+   "lines": [
+    [
+     478,
+     21
+    ],
+    [
+     478,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 478,
+     "page": "256",
+     "text_layer": "Male, 83, 143. Female, 72, 133.",
+     "text": "Male, 8½, 14½. Female, 7⅜, 13¼.",
+     "differences": [
+      {
+       "text_layer": "83, 143. Female, 72, 133",
+       "scan": "8½, 14½. Female, 7⅜, 13¼"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n369/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n369/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 478,
+   "page": "256",
+   "lines": [
+    [
+     478,
+     22
+    ],
+    [
+     478,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 478,
+     "page": "256",
+     "text_layer": "From Texas to New Jersey, along the Atlantic districts. Common. In the interior to Lower Mississippi. Resident.",
+     "text": "From Texas to New Jersey, along the Atlantic districts. Common. In the interior to Lower Mississippi. Resident.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n369/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n369/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 479,
+   "page": "257",
+   "lines": [
+    [
+     479,
+     23
+    ],
+    [
+     479,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 479,
+     "page": "257",
+     "text_layer": "Length to end of tail 84 inches",
+     "text": "Length to end of tail 8½ inches",
+     "differences": [
+      {
+       "text_layer": "tail 84 inches",
+       "scan": "tail 8½ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n370/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n370/mode/1up"
+   ],
+   "label": "Length to end of tail, adult male",
+   "value": "8½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 479,
+   "page": "257",
+   "lines": [
+    [
+     479,
+     23
+    ],
+    [
+     479,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 479,
+     "page": "257",
+     "text_layer": "Length to end of tail 84 inches; extent of wings 144",
+     "text": "Length to end of tail 8½ inches; extent of wings 14½",
+     "differences": [
+      {
+       "text_layer": "tail 84 inches",
+       "scan": "tail 8½ inches"
+      },
+      {
+       "text_layer": "wings 144",
+       "scan": "wings 14½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n370/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n370/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "14½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number4",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 479,
+   "page": "257",
+   "lines": [
+    [
+     479,
+     27
+    ],
+    [
+     479,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 479,
+     "page": "257",
+     "text_layer": "Female.",
+     "text": "Female.",
+     "differences": []
+    },
+    {
+     "leaf": 479,
+     "page": "257",
+     "text_layer": "Length to end of tail 73 inches, to end of wings 63, to end of claws 63; extent of wings 131",
+     "text": "Length to end of tail 7⅜ inches, to end of wings 6⅜, to end of claws 6⅜; extent of wings 13¼",
+     "differences": [
+      {
+       "text_layer": "tail 73 inches",
+       "scan": "tail 7⅜ inches"
+      },
+      {
+       "text_layer": "wings 63",
+       "scan": "wings 6⅜"
+      },
+      {
+       "text_layer": "claws 63",
+       "scan": "claws 6⅜"
+      },
+      {
+       "text_layer": "wings 131",
+       "scan": "wings 13¼"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n370/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n370/mode/1up"
+   ],
+   "label": "Extent of wings, female",
+   "value": "13¼",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "33.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "voice1",
+     "food3",
+     "habits2",
+     "food5",
+     "nest1",
+     "nest2",
+     "food7",
+     "habits1",
+     "size12",
+     "range1",
+     "number1",
+     "number3",
+     "number4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 472,
+   "parts": [
+    [
+     "In quickness of",
+     "am acquainted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 472,
+   "parts": [
+    [
+     "While on wing",
+     "undulated flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 472,
+   "parts": [
+    [
+     "Often when alighted",
+     "the pine-woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 475,
+   "parts": [
+    "ey CALL oe, ee Hh Wales J female LDravsae torr Nature Ly TA."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 476,
+   "parts": [
+    [
+     "j Paki initon",
+     "agate aik."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 477,
+   "parts": [
+    [
+     "The first, on",
+     "if unhurt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 477,
+   "parts": [
+    [
+     "Whenever I chanced",
+     "at liberty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 477,
+   "parts": [
+    [
+     "I kept this bird",
+     "strongly imbued."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 477,
+   "parts": [
+    [
+     "It is fond of",
+     "Parus carolinensis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 477,
+   "parts": [
+    [
+     "The nest is not",
+     "a hurricane."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 477,
+   "parts": [
+    [
+     "The young, like",
+     "for themselves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 477,
+   "parts": [
+    [
+     "In the winter",
+     "a hole at"
+    ],
+    {
+     "leaf": 478,
+     "p": [
+      "_ dusk, where",
+      "the day."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 478,
+   "parts": [
+    [
+     "Some of them",
+     "the Floridas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 478,
+   "parts": [
+    [
+     "During these encounters,",
+     "ordinary occasions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 478,
+   "parts": [
+    [
+     "Feet short, rather",
+     "acute point."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 479,
+   "parts": [
+    [
+     "Feet greyish-blue, claws",
+     "the ridge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 479,
+   "parts": [
+    [
+     "Length to end",
+     "its claw 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 479,
+   "parts": [
+    [
+     "Length to end of tail 73",
+     "wings 131."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 479,
+   "parts": [
+    "Vor. lV. 35",
+    {
+     "leaf": 480,
+     "p": [
+      "The cesophagus, a",
+      "2 twelfths."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 480,
+   "parts": [
+    [
+     "The stomach, c",
+     "reddish colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 480,
+   "parts": [
+    [
+     "The intestine, e",
+     "cloaca, 7."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 480,
+   "parts": [
+    [
+     "The trachea, which",
+     "sterno-tracheal muscles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 480,
+   "parts": [
+    [
+     "The bronchi are",
+     "15 half-rings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 480,
+   "parts": [
+    [
+     "The contents of",
+     "brown seeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 480,
+   "parts": [
+    [
+     "During the autumnal",
+     "common poke-berries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 480,
+   "parts": [
+    [
+     "Iam also persuaded",
+     "of food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 479,
+   "parts": [
+    "Female.",
+    "Length to end of tail 73 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "voice1",
+  "food3",
+  "habits2",
+  "food5",
+  "nest1",
+  "nest2",
+  "food7",
+  "habits1",
+  "size12",
+  "range1",
+  "number1",
+  "number3",
+  "number4"
+ ]
+}

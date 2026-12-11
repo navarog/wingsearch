@@ -1,0 +1,383 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Columbina inca",
+ "common": "Inca Dove",
+ "card": {
+  "id": 154,
+  "common": "Inca Dove",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 28,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This bird likes human settlements and is expanding its range north.",
+  "power": "Lay 1 [egg] on each of your birds with a [platform] nest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "elliot1869-2",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "SCARDAFELLA INCA. LITTLE DOVE.",
+     "text": "SCARDAFELLA INCA. LITTLE DOVE.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Scardafella inca, “Little Dove”: the card’s bird under its older genus name",
+   "scan": "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "elliot1869-2",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     4
+    ],
+    [
+     40,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "This pretty little dove is a native of Mexico, Guatemala, and other parts of Central America, but has lately been procured at Laredo, Texas, by Dr. H. B. Butcher, who sent many specimens to the Smithsonian Institution, and it is from some of these that my plate was drawn.",
+     "text": "This pretty little dove is a native of Mexico, Guatemala, and other parts of Central America, but has lately been procured at Laredo, Texas, by Dr. H. B. Butcher, who sent many specimens to the Smithsonian Institution, and it is from some of these that my plate was drawn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "elliot1869-2",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     5
+    ],
+    [
+     40,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "This species is a diminutive representative of the Wild Pigeon",
+     "text": "This species is a diminutive representative of the Wild Pigeon",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "elliot1869-2",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     11
+    ],
+    [
+     40,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "I am happy to have been able to give the first figures of the S. Inca, from specimens obtained within our limits.",
+     "text": "I am happy to have been able to give the first figures of the S. Inca, from specimens obtained within our limits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "elliot1869-2",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     12
+    ],
+    [
+     40,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "No accounts of its economy or habits has been recorded by any of the naturalists who have obtained it in its native country.",
+     "text": "No accounts of its economy or habits has been recorded by any of the naturalists who have obtained it in its native country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "elliot1869-2",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     13
+    ],
+    [
+     40,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "The male has the head light gray, each feather edged with dark brown. Entire upper part, rufous brown, all the feathers edged with black.",
+     "text": "The male has the head light gray, each feather edged with dark brown. Entire upper part, rufous brown, all the feathers edged with black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "elliot1869-2",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     15
+    ],
+    [
+     40,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "Middle tail feathers like the back, the next three black, two following tipped with white, outer one white, black at the base. Bill, blackish brown. Feet, red.",
+     "text": "Middle tail feathers like the back, the next three black, two following tipped with white, outer one white, black at the base. Bill, blackish brown. Feet, red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look4",
+   "kind": "quotation",
+   "volume": "elliot1869-2",
+   "leaf": 40,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     40,
+     17
+    ],
+    [
+     40,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 40,
+     "page": "unnumbered page",
+     "text_layer": "Female like the male, wanting the red of the breast.",
+     "text": "Female like the male, wanting the red of the breast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/newheretoforeun2elli/page/n39/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "look1",
+     "range2",
+     "habits1",
+     "look2",
+     "look3",
+     "look4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "range1",
+  "look1",
+  "range2",
+  "habits1",
+  "look2",
+  "look3",
+  "look4"
+ ]
+}

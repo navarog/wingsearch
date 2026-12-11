@@ -1,0 +1,848 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Charadrius melodus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from its plaintive whistles, which sound like a bell. Often they are heard before the bird comes into view.",
+   "key_sha256": "7e6ce8ea239ce2431dd8ff0c29f5897397e0ed1ab7d67100c6f8f046d5209304",
+   "note": "Grounds: \"plaintive bell-like […]\". The line keeps \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "lead-look",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small and sand-coloured, it is hard to see on an open, sandy beach when it stands still.",
+   "key_sha256": "1883e3e64569015e52352b2786f585809875732f1415f559530d17ee22bffc31",
+   "note": "Grounds: \"small, sand-colored shorebird\" and \"difficult to see […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "lead-call",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its light call sounds like “peep peep”, whistled softly. Its alarm call, heard often, is like a soft “pee-werp”.",
+   "key_sha256": "9044752b06af768adb1500171fc3c2f6841659515a6c0e8ca0c88f676aececf8",
+   "note": "Grounds: \"light call is […]\" and \"frequently heard alarm […]\". The line keeps \"frequently\" as \"often\" and drops only the pitch detail.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "lead-notes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says its notes, “so soft and mellow”, reach the ear long before the bird is spied.",
+   "key_sha256": "c6cd42b31ee147d4c82f596212a99217ae3ffc90cfa53e4b50f84189cfb042bb",
+   "note": "The ground is Audubon's Birds of America, vol. 5, 1840–44: \"notes, which are so soft and mellow ... reach your ear long before you have espied the Piping Plover\". The kind of source and the year match.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 15–19 cm",
+   "key_sha256": "8949b3b7fa35f17ac536cbd4881541c1439e8233b031f1f49993fa326c669e0e",
+   "note": "Grounds: \"ranges from 15 […] ... in length\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 35–41 cm",
+   "key_sha256": "c9bbf261a289188da47cd175e9deac5c5cd0d4a144b2e5f5353cce603f22ee25",
+   "note": "Grounds: \"a wingspan of […]\". The line gives the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "mass",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 42–64 g",
+   "key_sha256": "1082cb7553adddb6d2acabb958756d4f3ff3d4998c012e5aa4ef6045462d1cca",
+   "note": "Grounds: \"a mass of […]\". The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "look",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A grown bird has yellow-orange legs, an orange bill tipped with black, a black band that crosses the forehead from one eye to the other, and a black stripe along the breast.",
+   "key_sha256": "892ef884d60792ed4e287a2d595bd0faaa7f3350f3c8267b94a40191fe237720",
+   "note": "One ground says the adult has \"a black band […]\", but another says only \"the male has […]\". The grounds also differ on leg colour (\"yellow-orange-red\" vs \"yellow-orange\"), so giving the band to every grown bird may claim more than they carry.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its life passes on rocky shores or open sandy beaches, often on high, dry parts away from the water.",
+   "key_sha256": "bc4d3fc6d491eff061afc329b201e9aede0540c4b30489de2784523d20801ea8",
+   "note": "Grounds: \"lives the majority […]\". The line keeps \"often\" and \"majority\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "hab-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says they never go any distance inland, and are not seen on very rocky shores or deep mud.",
+   "key_sha256": "0b835e926b6eb6cee4b7dd96221cd0a9a07d09838476559c086aad1069d5ef64",
+   "note": "Audubon 1840–44: \"They never proceed to any distance inland ... nor are they seen along very rocky shores or places covered with deep mud\". The line only leaves out the clause about river margins.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest site must stay dry yet be open sand: often only places that are thoroughly flooded once in a few years offer both.",
+   "key_sha256": "e437dd9715ebbe10c51d32c3d668dce92adc571c8ce1bdbb7ae3b34ca8fca2d7",
+   "note": "Grounds: sites must be 'dry for […] 'open sand', and 'Often, this combination […].' The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "eat-line",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods are insects, sea worms and crustaceans.",
+   "key_sha256": "1196d703c9f2a6fdedad45b54fda99c835ee013f98305110816581af3ddb441f",
+   "note": "Grounds: 'They eat mainly […].' The line's 'main foods' keeps 'mainly', and 'sea worms' is a plainer word for 'marine worms'.",
+   "rests_on": [
+    "wp:lead/p4/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "hunt",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually hunts by sight, in short bursts across the beach, generally near the wrack the high tide leaves and at the water’s edge.",
+   "key_sha256": "7113b6d84425a5823cc88baeaf2a901389036fa68e9967ee4ca0dfb4741b304c",
+   "note": "Grounds: 'usually by sight […]' and 'Generally... around the high […].' Both hedges are kept.",
+   "rests_on": [
+    "wp:lead/p4/s3",
+    "wp:lead/p4/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: usually 27 days",
+   "key_sha256": "6bdb3011fd0c46b18cc5bb622e69b37c8326a3a72ef38d18ed9a78eff6515962",
+   "note": "Grounds: 'Incubation is generally […].' The line's 'usually' matches 'generally', and the figure is incubation, so the name 'Days on the eggs' fits.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until chicks fly: about 30 days",
+   "key_sha256": "511af1fa58f563e3ea8d1e440b77335cfd900f97324a5f1a55cefbf86f59e58f",
+   "note": "Grounds: 'about 30 days […].' The number, the unit and the hedge 'about' match.",
+   "rests_on": [
+    "wp:Breeding/p4/s7"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "nest",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a scrape: a small hollow kicked into the sand. The male digs several; the female picks one and decorates it with shells and debris.",
+   "key_sha256": "5e0f4fe6176468f43dff08ebb98bffe18b6466a95204d386c68dfc4d1e9f7395",
+   "note": "Grounds: 'small depressions in […]', and the female will 'choose a good […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "eggs",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays one egg every second day. Both parents sit, and usually every egg hatches on the same day.",
+   "key_sha256": "b11121024b0062f92ae83b93dc063d26915984bc26f7866f49bf814527d274be",
+   "note": "Grounds: 'one egg every […]', incubation 'shared by both […].' The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "chicks",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks can walk within hours of hatching, and they match the sand.",
+   "key_sha256": "78014ccecb28e785320b99a9da3b8d3798225000055d379b7be143f79232abc8",
+   "note": "Grounds: 'able to walk […].'",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "chicks-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says that at a parent’s note of danger the young squat so closely on the sand that one may walk over them unseen.",
+   "key_sha256": "6bd14d4c3d9150ac645fcefdbc7f2536b945337c393fa0607494835f3601cfc4",
+   "note": "Grounds: Audubon, The Birds of America, vol. 5, 1840–44, which is a book of 1840–44. It says 'at the least note of the parent bird indicative of danger, squat so closely on the sand that you may walk over them without seeing them.' The line only leaves out 'least'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If a predator seems a danger to the chicks, an adult will often act as if its wing were broken, drawing the eye to itself and away from them.",
+   "key_sha256": "23dd0a6330ff7365676a99016123bdca4190e2565670f94501ae8d8d39a9cdb0",
+   "note": "Grounds: adults 'will often feign […].' The line keeps 'often', and 'seems a danger' keeps the hedge of 'may be threatening'.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courting males toss stones and make flights with dive after dive.",
+   "key_sha256": "9c6d0aca45c0fcca6c9ba533cfcc418c321d248c9a9d7fe317f7919ac0358212",
+   "note": "The source says courtship includes \"stone tossing and […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida is filled whole, as a winter land, for the book’s words on its coast; the same book has eggs found on the Keys of the Floridas.",
+   "key_sha256": "f5ddd544f83bda8ab3136fdf81ec50fc08516f6c8c77e768495d27d9cc4adf43",
+   "note": "Audubon writes \"I have found them abundantly on the coast of Florida, in the winter months\", which carries Winters. Under the rule, that the book means only Florida's coast is no fault. He also writes \"this bird was found with eggs on the Keys of the Floridas\".",
+   "rests_on": [
+    "habitat1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests beside the Great Lakes, on Atlantic beaches, and in the middle west of Canada as well as the United States.",
+   "key_sha256": "8787aaa92b662dfcad90aee122865e6a4675c6bdb452525b89c7982bd48b3193",
+   "note": "The source names \"beaches and sand […]\" as breeding habitat. The line matches this.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It winters on the Gulf of Mexico, in the Caribbean with the Bahamas, and on the southern Atlantic shore of the United States.",
+   "key_sha256": "62a89f55f30da7e6a0db65883a28e8f6d8fca1192f2e8352212556b7a86fe8ba",
+   "note": "The source says \"migrating to the […]\". The line adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies north from mid-March; by mid-September most have gone south.",
+   "key_sha256": "dd17a063edcf08a9fcb889179b4790e3946c0a6a3156f42f3b9308efc2e39a5d",
+   "note": "The sources say \"They begin migrating […]\". The line keeps the \"most\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Globally the bird is threatened and endangered. The United States listed it in 1986: endangered at the Great Lakes, threatened elsewhere. A committee in Canada declared it endangered in 1985.",
+   "key_sha256": "9e56b291f3abf17a77b30bfb5e31904aee7f460c4835c20565dcc8e29b28d30d",
+   "note": "The sources give \"globally threatened and endangered\" and the 1986 US listing, with the Great Lakes population endangered and the […] threatened. They also give the 1985 declaration of the Committee on […].",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:lead/p3/s1",
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated birds in all, 2020: 7,600–8,400 birds",
+   "key_sha256": "d915485f8aeedbd3217ab6f8283bbde15258a651a695e8b6353ed7be6ca451d9",
+   "note": "The source says \"estimated to be […]\". The number, span, year and hedge all match.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1800s and early 1900s its feathers decorated women’s hats; that practice led to its first decline.",
+   "key_sha256": "0a672109a6e0151655dc64ffd695c511365e248bb3a6f730967a01178e3012a5",
+   "note": "The sources say the bird was used \"in the 19 […]\" for feathers \"as decorations for […]\", and that \"This practice led […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Many conservationists put a round wire cage with a screened top around a nest: adults slip in and out, predators cannot reach the eggs.",
+   "key_sha256": "88df2265edd155132042d575f4ecebda810a263b9636df8851da2b6e13e8ce1f",
+   "note": "The source says \"use exclosures, such […]\". The line drops \"such as\" and gives the cage as the method itself rather than one example of an exclosure.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Intensive work has brought slow growth; it is expected to turn back if that work stopped.",
+   "key_sha256": "fd695813569faf15bfb432b9da3f2984cdc648db708e417ba168c3cf6df86544",
+   "note": "The sources say \"Intensive conservation efforts […]\" and \"The growth trend […]\". Leaving out the recovery goals is an omission, which is allowed.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2019 a pair nested on a Chicago beach, the first on record in the city. Locals named them Monty and Rose.",
+   "key_sha256": "572661bb900ee849122134e35a8dc0ceb350ee1309b73f8ff72f569d7150bc62",
+   "note": "The grounds say \"the first documented […]\" in 2019 and were \"named Monty and […]\". The line matches both.",
+   "rests_on": [
+    "wp:Status_and_conservation/p8/s1",
+    "wp:Status_and_conservation/p8/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks spend less time feeding at weekends, when beaches tend to be busiest.",
+   "key_sha256": "84f0f4d8b020af76c1119fa1965efab6cbe7f1847b7d75df90d6e02bd51dd4e3",
+   "note": "The grounds say \"chicks will spend […]\". The line keeps the hedge \"tend to be\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p6/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the sun-warmed sand largely hatches the eggs; the female sits on them always by night, and in rough weather.",
+   "key_sha256": "54896f8047905d5d64033d3b8890775dfd7ded7ea217817190064948413bd677",
+   "note": "The book of 1840–44 says the eggs \"are in a great measure hatched by the heat which the sand acquires\", which \"largely\" renders fairly. It also says \"in rough weather, and always by night, the female is careful to sit upon them\".",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George Ord, an American ornithologist, named it Charadrius melodus in 1824.",
+   "key_sha256": "1a81317b849796960a33553977b1bbedc96913f1d63d2937d883bf84c5515184",
+   "note": "The grounds say \"given the binomial […]\". The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are named: the eastern birds are melodus, those of the mid-west circumcinctus.",
+   "key_sha256": "055da03ee85b0fadc0c94eb482b53d18d185e222ea99198992140040e4121770",
+   "note": "The grounds say \"the eastern population […]\". The line says the same.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "ac9ffc03de4deb3ea312358911be7e6c60ec6c5dbebc47a24de37bb261f714b6",
+   "note": "The page shows \"insects\" and the picture is a beetle (\"a scarab beetle in the Egyptian style\"), held as a stand-in for the word. The note claims no more than that.",
+   "rests_on": [
+    "wp:lead/p4/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the southern point of the Floridas to the confines of Maine”, and the map does not draw it: the two ends of a stretch of coast (“from … to …”): limits, with no land named between them.",
+   "key_sha256": "5340f186ffb91f2277e8efdccd7d53e3e583b2cd3feb2b5cd8ac0f0810da292b",
+   "note": "In \"from the southern point of the Floridas to the confines of Maine\" both ends are boundary points of a stretch of coast, and no land is named between them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “towards Labrador, you find it in every suitable place, as far as the Magdeleine Islands”, and the map does not draw it: “towards Labrador” is a direction, and “as far as” gives the islands as the end of a stretch.",
+   "key_sha256": "30edead69dfb77051ab70e68c05e050c89c87c6ff0e4f29d24c619c4b2b74dd2",
+   "note": "\"Towards Labrador\" is a direction and \"as far as the Magdeleine Islands\" is the end of a stretch. But the book goes on to say that on the islands' sands \"I saw many that were paired and had eggs\", so they are more than a limit. They are a group of islands, though, so they would carry no fill.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It breeds on all parts of the eastern coast”, and the map does not draw it: the words speak of the United States’ eastern coast, and name no state of it.",
+   "key_sha256": "1b5c782a8c3a8590275f3f34d7e2d5623ff68efcf26af04bce8a1b3929de4d88",
+   "note": "\"It breeds on all parts of the eastern coast of the […]\" names no state, as the note says.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “From Texas, along the whole coast, to the Magdeleine Islands”, and the map does not draw it: the two ends of a stretch of coast (“From … to …”): limits, with no land named between them.",
+   "key_sha256": "a9c235dfd0f3617d3603d8c98a44b4038bb01d70d0aea1efa3408cad64127182",
+   "note": "\"From Texas, along the whole coast, to the Magdeleine Islands … breeding everywhere\" can be read to take in the Texas coast as a breeding place, not only as a limit. So calling Texas merely a limit is open to question.",
+   "rests_on": [
+    "nest10"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from South Carolina to the mouths of the Mississippi”, and the map does not draw it: the two ends of a stretch where the birds winter (“from … to …”), one of them the mouths of a river: limits.",
+   "key_sha256": "24b06209bec5f67c4da714d41b403da1e01e38297a8f9083f286afdf4950ec5f",
+   "note": "The book says \"Great numbers spend the winter from South Carolina to the mouths of the Mississippi\". That is a from-to stretch whose ends are limits, and one end is a river mouth, so leaving it undrawn matches the line.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44 and from sentences marked “Wikipedia”: Canada whole for its mid-west, the Dakotas for their prairie potholes. The United States is not filled as a whole, nor the Caribbean beyond the Bahamas: only their named parts. Maine, Texas, South Carolina, Labrador and the Magdeleine Islands are not filled for the book’s words: it names them as ends of a stretch or, “towards Labrador”, as a direction. The Atlantic coast, the Great Lakes, the Gulf of Mexico and the Mississippi’s mouths are not drawn as such: none is a single land.",
+   "key_sha256": "1b7e67700ef18fe8e84bf69a1a5be840a4567eaa48c4263cedc8c75ac6aa2b9d",
+   "note": "The map lists Lives: Maryland, New Jersey, New York, South Dakota, North Dakota; Breeds: Canada; Winters: Florida, The Bahamas. These match the grounds (\"mid-west of Canada\", \"Prairie Pothole Region […]\"). Maine, Texas, South Carolina, Labrador and the Magdeleine Islands appear only as ends of stretches or as a direction (\"towards Labrador\").",
+   "rests_on": [
+    "habitat1",
+    "nest2",
+    "wp:lead/p4/s1",
+    "wp:Inland_habitat_water_level_rise/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1",
+    "nest1",
+    "habits1",
+    "nest10",
+    "range5",
+    "wp:lead/p4/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “on the coast of Florida, in the winter months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1a00a545f119761e6327ff89e6d15690f5e0df7fac5b2a0bd044e4044c77113f",
+   "note": "The book says \"I have found them abundantly on the coast of Florida, in the winter months\", which carries Winters. The book means only the coast, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maryland” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Maryland, New Jersey, and New York”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ce77f1ca2f8a10ba5c9270d77a2bd4d6fd5d7922ea1e14ec7b5a2248058ad481",
+   "note": "The book says \"you may meet with it in the States of Maryland, New Jersey, and New York\". That says the bird is found in Maryland, which carries Lives.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Jersey” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Maryland, New Jersey, and New York”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "63bec80935c95b8def2af9222ce71372b863afd137d5c2a812561c01f526eb29",
+   "note": "The book says \"you may meet with it in the States of Maryland, New Jersey, and New York\". That says the bird is found in New Jersey, which carries Lives.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New York” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Maryland, New Jersey, and New York”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "43ca3cb23a3f89e6f42c459137856fa71df7c9e87215e8f1eb3847fe06571298",
+   "note": "The book says \"you may meet with it in the States of Maryland, New Jersey, and New York\". That says the bird is found in New York, which carries Lives.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7925b83d43dbc4f7100566117d0e7e86f5b7a8cc06f228895bb79917673d334c",
+   "note": "The sentence says \"Their breeding habitat includes … the mid-west […]\". That names a part of Canada as a breeding place, so Breeds holds.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “South Dakota” and “North Dakota” are filled and listed under “Lives”, for these words of Wikipedia’s: “South Dakota, North Dakota”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "17996da4fedc2b12e6b2e04269a328fd2506f1481d84a4fc58b0204a9dfb2700",
+   "note": "The sentence says \"A main part […]\". It names the range in a part of each state, so Lives holds.",
+   "rests_on": [
+    "wp:Inland_habitat_water_level_rise/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “The Bahamas” is filled and listed under “Winters”, for these words of Wikipedia’s: “The Bahamas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "33f1feceae4608141ceb4e643f1f589c471bc0195c7955a299de51022def4da1",
+   "note": "The sentence says the birds go \"to the south […]\". The Bahamas is named without a hedge as a winter place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a86b4ca797a508d9b7af8c9a0d1ae0ed2677462a4eb6b7b686b1ab948c5e241b",
+   "note": "The sentence gives only a federal status (\"federally threatened\") and state lists (\"state endangered in Illinois…\"). Neither is a Red List status, and it gives no Red List year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "477c0917b6d0e59889e6072a4e1124c2420503ac1df9a9491eacf02b7f5d46bb",
+   "note": "The sentence names a stamp in the USPS 'Endangered Species set'. That is the name of a stamp series, not a Red List status or a newer year for one.",
+   "rests_on": [
+    "wp:In_popular_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often heard before it is seen",
+   "key_sha256": "84879973b6efa3bc979402fe36d496da377720827cbb81879973ee5cbbce0282",
+   "note": "The title matches 'plaintive bell-like […]' and Audubon's 'reach your ear long before you have espied', and it keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ba7fa1384f6e676d064e15245a37c7ee591704534c37b8fdb787fc9f7d9677fa",
+   "note": "Under the title stand the length (15–19 cm), the wingspan (35–41 cm), the mass (42–64 g) and the adult's legs, bill and markings. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "8d3a31191468da1143db8576f2ca876d443fb2d82d57860759ceb3798fab9786",
+   "note": "The figure 'four-egg nests' rests on 'Most first-time […]'. With its small line limiting it to most first nests, the name 'Eggs in a clutch' claims no more than the sentence.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most first nests of a season.",
+   "key_sha256": "753abf1a22c1e5851fa984667edd83448df345ed1fd01296747662965f8de64b",
+   "note": "The line matches 'Most first-time […]' and keeps the hedge 'most'.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the line only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "look",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A grown bird has yellow-orange legs and an orange bill tipped with black. In the breeding season a bold black band crosses the male’s forehead; the female’s is much fainter.",
+   "key_sha256": "5c45d8b0217528290a4c9db95599cdc4896ca1220e8624f3cf8ddeb0a64fe5bd",
+   "note": "The line follows \"The adult has […] … during the breeding season\", \"The band on […]\" and \"Its bill is […].\" \"Bold\" is a plain word for \"prominent\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Many conservationists fence a nest in, for instance with a round wire cage with a screened top: adults slip in and out, predators cannot reach the eggs.",
+   "key_sha256": "297c1e6c257ab0a435bf3d384f04b0c2816d1af829c2557a41836f84b98f43eb",
+   "note": "It rests on \"many conservationists use […]\" and \"These allow the […].\" \"Wire\" plainly shortens \"turkey-wire\", and \"many\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “towards Labrador, you find it in every suitable place, as far as the Magdeleine Islands”, and the map does not draw it: “towards Labrador” is a direction; “as far as” makes the Magdeleine Islands the end of a stretch, and they are a group of islands, though the writer saw pairs with eggs on their sands.",
+   "key_sha256": "84a269919d5ea8707eab5c8ae330195daf42ec171474501b56aa464fd345bc12",
+   "note": "The book's \"As you proceed towards Labrador\" is a direction, and \"as far as the Magdeleine Islands\" marks the end of a stretch. The plural \"Islands\" makes them a group of islands, and the book says \"I saw many that were paired and had eggs\" on their sands, so the note describes its grounds rightly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “From Texas, along the whole coast, to the Magdeleine Islands”, and the map does not draw it: the two ends of a stretch of coast (“From … to …”); the book has the bird breeding everywhere along it, but it names Texas only as the place where the stretch begins, and no land between the ends.",
+   "key_sha256": "ea1c26011a1deb601ab010b15a5d933a3dfc31b662d0be930432aa9042485312",
+   "note": "\"From Texas, along the whole coast, to the Magdeleine Islands, Gulf of St. Lawrence, breeding everywhere\" is the two ends of a stretch with breeding along it. The note rightly says it names no land between the ends and gives Texas only as the starting point.",
+   "rests_on": [
+    "nest10"
+   ]
+  },
+  {
+   "bird": "Charadrius melodus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e1c4b3193b9af887a49721257d1551bc6b1eaafd14d91734b10f1f319a91dcb8",
+   "note": "The title stands over the length, wingspan and mass figures (\"15–19 cm\", \"35–41 cm\", \"42–64 g\") and the line on legs, bill and forehead bands. \"Size and look\" claims no more than these.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  }
+ ]
+}

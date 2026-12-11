@@ -1,0 +1,26 @@
+{
+ "bird": "Nannopterum brasilianum",
+ "files": {
+  "sections/wikipedia/Neotropic_cormorant.html": {
+   "url": "https://en.wikipedia.org/wiki/Neotropic_cormorant",
+   "fetched": "2026-12-07T14:44:54Z",
+   "bytes": 196493,
+   "sha256": "cde9566616de83ca4f8597a9501dd49301b1daa4f2510c7caa23e46651d6b92f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q117254632.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q117254632.json",
+   "fetched": "2026-12-05T00:46:26Z",
+   "bytes": 48715,
+   "sha256": "677b9438189146253395a76c5414fddb1efe45b42b6990ac9ab8c27bf5e83017",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q117254632.html": {
+   "url": "https://www.wikidata.org/wiki/Q117254632",
+   "fetched": "2026-12-07T14:44:59Z",
+   "bytes": 228182,
+   "sha256": "cd26ee6ce213270f62ac099e8b6ba3637c487fbb5a5521cce163f801fa4dc1c1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

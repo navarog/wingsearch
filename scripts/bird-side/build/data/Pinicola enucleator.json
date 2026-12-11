@@ -1,0 +1,804 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pinicola enucleator",
+ "common": "Pine Grosbeak",
+ "card": {
+  "id": 489,
+  "common": "Pine Grosbeak",
+  "set": "promoCA",
+  "points": 2.0,
+  "wingspan_cm": 33,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "When breeding, this songbird develops gular pouches for storing seeds for their young.",
+  "power": "If fewer than 2 [seed] are cached on this bird, cache 2 [seed] from the supply on this bird. At any time, you may spend [seed] cached on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 371,
+   "page": "199",
+   "lines": [
+    [
+     371,
+     2
+    ],
+    [
+     371,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 371,
+     "page": "199",
+     "text_layer": "THE PINE-GROSBEAK. PvRRHULA ENUCLEATOR (Linnaeus).",
+     "text": "THE PINE-GROSBEAK. Pyrrhula enucleátor (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "PvRRHULA ENUCLEATOR (Linnaeus)",
+       "scan": "Pyrrhula enucleátor (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Pine-Grosbeak”, Pyrrhula enucleator (Linnæus): the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n370/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 371,
+   "page": "199",
+   "lines": [
+    [
+     371,
+     4
+    ],
+    [
+     371,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 371,
+     "page": "199",
+     "text_layer": "The Pine Grosbeak is at the utmost a very rare visitor to the British Islands,",
+     "text": "The Pine Grosbeak is at the utmost a very rare visitor to the British Islands,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n370/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n370/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 200 %, the gap between “so” and “called” is narrower than a word space and the mark in it cannot be read for certain as a hyphen; the passage now ends before that word, at “the British Islands,”; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "about forty so-called ‘occurrences’",
+        "picture_has": "about forty so called ‘occurrences’ (no hyphen to be seen between 'so' and 'called')",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain: between 'so' and 'called' I can see no hyphen in the cut-out, only a gap that is narrower than the word spaces of that line, as if a hyphen had printed very faintly or not at all (other hyphens on this page are faint too). Everything else agrees: 'Pine Grosbeak' without a hyphen here, single curly quotation marks, range dashes in 242–250 and 125–129, no comma after 1890, curly apostrophe in Yarrell’s.",
+      "words": "The Pine Grosbeak is at the utmost a very rare visitor to the British Islands, and although about forty so-called ‘occurrences’ are on record, critical examination by Mr. J. H. Gurney (Zool. 1877, pp. 242–250 and 1890 pp. 125–129), and Professor Newton (4th Ed. Yarrell’s B. B.), has disposed of many as unworthy of belief, although the identification of the specimens still existing is correct.",
+      "then": "corrected: enlarged to 200 %, the gap between “so” and “called” is narrower than a word space and the mark in it cannot be read for certain as a hyphen; the passage now ends before that word, at “the British Islands,”; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads: 'The Pine Grosbeak is at the utmost a very rare visitor to the British Islands,' across two lines, then goes on 'and although about forty so-called ...' (not compared). All letters, capitals and the closing comma are clear and agree.",
+       "words": "The Pine Grosbeak is at the utmost a very rare visitor to the British Islands,"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     1
+    ],
+    [
+     372,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "To Denmark the Pine-Grosbeak is only a rare winter-visitor, and its occurrences, even in the suitable conifer woods of North-eastern Germany, Silesia, and Poland, are irregular.",
+     "text": "To Denmark the Pine-Grosbeak is only a rare winter-visitor, and its occurrences, even in the suitable conifer woods of North-eastern Germany, Silesia, and Poland, are irregular.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     8
+    ],
+    [
+     372,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "Its home is principally in the conifer region near the Arctic circle; but sometimes, as at Pulmak in Lapland, it extends to the birch woods as far as 70° N. lat.; while eastward, the bird is plentiful in Northern Russia, across Siberia to Kamchatka, and as far south as Lake Baikal; as a straggler it has also been obtained in the Kuril islands, to the north of Japan.",
+     "text": "Its home is principally in the conifer region near the Arctic circle; but sometimes, as at Pulmak in Lapland, it extends to the birch woods as far as 70° N. lat.; while eastward, the bird is plentiful in Northern Russia, across Siberia to Kamchatka, and as far south as Lake Baikal; as a straggler it has also been obtained in the Kuril islands, to the north of Japan.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     13
+    ],
+    [
+     372,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "In America it occurs throughout the Arctic and sub-Arctic forests, migrating southward in winter to California, Colorado and the northern portions of the Eastern States.",
+     "text": "In America it occurs throughout the Arctic and sub-Arctic forests, migrating southward in winter to California, Colorado and the northern portions of the Eastern States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     16
+    ],
+    [
+     372,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "For the first knowledge of the nesting and eggs of the Pine- Grosbeak, we are indebted — as in many other cases — to the researches of the late John Wolley, who discovered the breedinghaunts of this bird in Lapland.",
+     "text": "For the first knowledge of the nesting and eggs of the Pine-Grosbeak, we are indebted—as in many other cases—to the researches of the late John Wolley, who discovered the breeding-haunts of this bird in Lapland.",
+     "differences": [
+      {
+       "text_layer": "indebted — as in many other cases — to",
+       "scan": "indebted—as in many other cases—to"
+      },
+      {
+       "text_layer": "Pine- Grosbeak",
+       "scan": "Pine-Grosbeak"
+      },
+      {
+       "text_layer": "breedinghaunts",
+       "scan": "breeding-haunts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     19
+    ],
+    [
+     372,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "The nest, similar to that of the Bullfinch, consists externally of interlaced birch-twigs, with a lining of fine stiff grass, and is usually placed on the horizontal branches of a fir or a birch-tree, near the bole.",
+     "text": "The nest, similar to that of the Bullfinch, consists externally of interlaced birch-twigs, with a lining of fine stiff grass, and is usually placed on the horizontal branches of a fir or a birch-tree, near the bole.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     22
+    ],
+    [
+     372,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "The 4 eggs are deep greenishblue, spotted with brownish-purple: measurements i in. by 72 in.",
+     "text": "The 4 eggs are deep greenish-blue, spotted with brownish-purple: measurements 1 in. by ·72 in.",
+     "differences": [
+      {
+       "text_layer": "i in. by 72 in.",
+       "scan": "1 in. by ·72 in."
+      },
+      {
+       "text_layer": "greenishblue",
+       "scan": "greenish-blue"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     24
+    ],
+    [
+     372,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "The food consists partly of insects, but mainly of buds, birch-catkins, seeds and various berries.",
+     "text": "The food consists partly of insects, but mainly of buds, birch-catkins, seeds and various berries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     25
+    ],
+    [
+     372,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "The song has been described as loud and flute-like; the flight is undulating.",
+     "text": "The song has been described as loud and flute-like; the flight is undulating.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     33
+    ],
+    [
+     372,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "Length 8'25 in.; wing 4*25 in.",
+     "text": "Length 8·25 in.; wing 4·25 in.",
+     "differences": [
+      {
+       "text_layer": "8'25",
+       "scan": "8·25"
+      },
+      {
+       "text_layer": "4*25",
+       "scan": "4·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     33
+    ],
+    [
+     372,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "wing 4*25 in.",
+     "text": "wing 4·25 in.",
+     "differences": [
+      {
+       "text_layer": "4*25",
+       "scan": "4·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "4·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     33
+    ],
+    [
+     372,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "Length 8'25 in.",
+     "text": "Length 8·25 in.",
+     "differences": [
+      {
+       "text_layer": "8'25",
+       "scan": "8·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "label": "Length",
+   "value": "8·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plum1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     27
+    ],
+    [
+     372,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "The adult male has the feathers of the head, back and rump suffused with rich rose-red, upon a ground-colour of slate-grey; wings ash-brown, with broad pinkish-white tips to both sets of wingcoverts, and white margins to the secondaries; tail dusky-brown; under parts rose-red, turning to grey on the flanks and vent; bill dark brown, paler at the base of the lower mandible; legs blackishbrown.",
+     "text": "The adult male has the feathers of the head, back and rump suffused with rich rose-red, upon a ground-colour of slate-grey; wings ash-brown, with broad pinkish-white tips to both sets of wing-coverts, and white margins to the secondaries; tail dusky-brown; under parts rose-red, turning to grey on the flanks and vent; bill dark brown, paler at the base of the lower mandible; legs blackish-brown.",
+     "differences": [
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      },
+      {
+       "text_layer": "blackishbrown",
+       "scan": "blackish-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plum2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 372,
+   "page": "200",
+   "lines": [
+    [
+     372,
+     33
+    ],
+    [
+     372,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 372,
+     "page": "200",
+     "text_layer": "In the female the rose tint is replaced by a more or less golden-yellow, except on the back, which is slate-grey.",
+     "text": "In the female the rose tint is replaced by a more or less golden-yellow, except on the back, which is slate-grey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n371/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "habitat1",
+     "habitat3",
+     "habitat4",
+     "nest1",
+     "nest2",
+     "nest3",
+     "food1",
+     "voice1",
+     "plum1",
+     "size1",
+     "number2",
+     "number1",
+     "plum2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 371,
+   "parts": [
+    [
+     "Live birds have",
+     "March 18S9."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 371,
+   "parts": [
+    [
+     "Mr. J. Whitaker",
+     "24th 1893."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 372,
+   "parts": [
+    [
+     "Accepting the records",
+     "of 1876."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 372,
+   "parts": [
+    [
+     "The late Mr.",
+     "ash-grey female."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "habitat1",
+  "habitat3",
+  "habitat4",
+  "nest1",
+  "nest2",
+  "nest3",
+  "food1",
+  "voice1",
+  "plum1",
+  "size1",
+  "number2",
+  "number1",
+  "plum2"
+ ]
+}

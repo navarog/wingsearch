@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tachycineta bicolor",
+ "common": "Tree Swallow",
+ "card": {
+  "id": 234,
+  "common": "Tree Swallow",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 38,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Tree swallows can form flocks numbering in the hundreds of thousands.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Tachycineta bicolor.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 47,
+  "lines_to_read": 72,
+  "read_by_a_person": "Coues’s Key of 1903, volume 1, leaf 409 (p. 353), has a short entry under “T. (I.) bicolor … White-bellied Swallow”: plumage, measures, the dress of the young and the moult, and where the bird breeds and winters; it tells nothing of nest, eggs, food or habits, and is no account. Leaf 407 has the name in a key’s line, and volume 2, leaf 629, is another bird’s line (“Euetheia bicolor”). The headings with “bicolor” in Audubon’s volume 2 (leaf 371, the Tufted Titmouse) and in Cassin’s book (leaf 48, the crested Chickadee) are other birds’; Cassin’s leaf 471 has the word Swallow alone. An account of this bird, “The White-bellied Swallow, Hirundo bicolor”, stands in volume 1 of Audubon’s Birds of America (1840), leaves 359 to 361: a held text that is no volume of the build, so it is not this half’s to bring in."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

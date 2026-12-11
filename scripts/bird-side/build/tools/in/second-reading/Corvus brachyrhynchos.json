@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "All letters, capitals and both full stops agree (second line is set in capitals and small capitals). A thin cross '+' stands directly before CORVUS; its strokes are thinner and greyer than the type and the same kind of cross stands before the Latin name in the Red-headed Woodpecker heading of the same book, where it is plainly drawn by hand, so I take it for a reader's pencil mark and not print. I cannot rule out from the picture alone that it is printed; if it is, the words leave out a '+' before CORVUS.",
+   "words": "THE AMERICAN CROW. CORVUS AMERICANUS."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Crow is an extremely shy bird, having found familiarity with man no way to his advantage."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "'vege-tables' is divided at a line end; 'worms, grubs and insects' has no comma after grubs in print, as in the words.",
+   "words": "Omnivorous like the Raven, our Crow feeds on fruits, seeds, and vegetables of almost every kind; it is equally fond of snakes, frogs, lizards, and other small reptiles; it looks upon various species of worms, grubs and insects as dainties; and if hard pressed by hunger, it will alight upon and devour even putrid carrion."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "They breed in almost every portion of the Union, from the Southern Cape of the Floridas to the extremities of Maine, and probably as far westward as the Pacific Ocean."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "It is formed externally of dry sticks, interwoven with grasses, and is within thickly plastered with mud or clay, and lined with fibrous roots and feathers."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "The eggs are from four to six, of a pale greenish colour, spotted and clouded with purplish-grey and brownish-green."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "In the Southern States they raise two broods in the season, but to the eastward seldom more than one."
+  },
+  "food11-1": {
+   "same": true,
+   "words": "The most remarkable feat of the Crow, is the nicety with which it, like the Jay, pierces an egg with its bill, in order to carry it off, and eat it with security."
+  },
+  "voice6-1": {
+   "same": true,
+   "note": "The macron over the a is printed in all three 'cāw'.",
+   "words": "Its note or cry may be imitated by the syllables cāw, cāw, cāw, being different from the cry of the European Carrion Crow, and resembling the distant bark of a small dog."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The eggs measure one inch five-eighths in length, an inch and one-eighth in breadth."
+  },
+  "habitat7-1": {
+   "same": true,
+   "note": "'through-out' is divided at a line end; 'river' has a small r in print.",
+   "words": "Generally distributed from the Gulf of Mexico to Columbia river; throughout the interior, and along the coast, northward to lat. 55°."
+  },
+  "range10-1": {
+   "same": true,
+   "words": "Congregates in immense numbers in the Southern and Western States during winter."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The three fractions are small piece fractions. 18¼ is clear. The fractions after 16 and after 12 are set smaller and tighter; in both the upper figure reads as 1 and the lower as 4, so ¼, but they are very small in the picture and worth a closer look at higher magnification.",
+   "words": "A specimen preserved in spirits measures in length to end of tail 18¼ inches, to end of wings 17, to end of claws 16¼, extent of wings 35; wing from flexure 12¼"
+  }
+ }
+}

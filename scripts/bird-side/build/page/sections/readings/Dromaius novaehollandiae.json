@@ -1,0 +1,964 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The emu is a bird that cannot fly. It lives only in Australia, and no native bird there is taller.",
+   "key_sha256": "e88c2dd59cb53959c4a9593fe2bd7b97c2b20b11c08a533376e02ad0f8987ab0",
+   "note": "\"flightless bird endemic […]\" carries all three parts of the line.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among living birds only two kinds, both ostriches of Africa, are taller.",
+   "key_sha256": "d613c8cc0370b0724f7b93ee46b4320f48c111315998b0df79d9ce34b3c4f365",
+   "note": "\"third-tallest living […]\" gives exactly two taller living kinds, both African ostriches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height of the largest emus: up to 150–190 cm",
+   "key_sha256": "bf3db93e4726bc2936a0da3e173a77b1215be21b1ed057c727b27297905f1a3a",
+   "note": "\"the largest individuals […]\" matches the figure, the hedge \"up to\" and the name \"largest emus\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "sprint",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How fast it can sprint: 48 km/h",
+   "key_sha256": "08169b642e241b9f8b7e99f204c3af15f6a5aded1e93bf18e88508e4a1dc6788",
+   "note": "\"when necessary can […]\" carries the figure and the name; the line drops \"when necessary\", but \"can sprint\" keeps it as a capacity.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "stride-walk",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One stride, walking: about 100 cm",
+   "key_sha256": "041126270b9f91a911c6b6905f7acfa828c5ac0a59e6bbd27cd4cfa3725e4063",
+   "note": "\"When walking, the […]\" matches the figure and the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "stride-run",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One stride, galloping: up to 275 cm",
+   "key_sha256": "c541030f40b3ac4d8938f74a4c0431044b3e750fa952a69ca69c7571ec0b879a",
+   "note": "\"at full gallop […]\" is carried by \"galloping: up to 275 cm\".",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "wings1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It still has wings, vestigial leftovers, each tipped with a small claw.",
+   "key_sha256": "dbb29c57895722f9d96475ba152c03954bafb0dc28001b92ddea2a5279207bc9",
+   "note": "\"emus have vestigial wings ... each wing having […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From bill to tail: 139–164 cm",
+   "key_sha256": "45f98c68573b7c1956ff2e008fc82cab05850c16c10adcf10bbd7a932ae55ebf",
+   "note": "\"Measured from the […]\" matches the name and the span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown emu’s weight: 18–60 kg",
+   "key_sha256": "ffb8962478dd0974c234d7903e863f5da399a3a89238b9675c4ecf6e69e2d454",
+   "note": "\"Adult emus weigh […]\" matches the figure, said of grown emus.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length, on average: 148.5 cm",
+   "key_sha256": "6df07bf2b629d182a9e29a7364e959b927523790848c940985b4c68889865c9f",
+   "note": "\"males averaging 148.5 cm\" is said of bill-to-tail length and matches the figure and the name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length, on average: 156.8 cm",
+   "key_sha256": "bade352505a72daf5cf9a4c534fe72b5138dcbb0c3c08b19cf1b6a8411cfbca8",
+   "note": "The sentence gives \"females averaging 156.8 cm\", measured from the […]. The figure, unit and label all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are soft, shaggy and grey-brown. On the neck they are sparse, and the pale blue neck shows through.",
+   "key_sha256": "d7af41092d0d831ab25909a51a61ba8c46f0622e7639381c85f7229e1f065625",
+   "note": "The grounds say \"soft, brown feathers\", \"grey-brown plumage […]\" and \"The neck of […].\" The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls the plumage dull brown, mottled with dirty grey.",
+   "key_sha256": "749aa905d59b7455adee215d4e0feb3bdc29fb184b18e3f93ecb484684965045",
+   "note": "Gould's 1848 The Birds of Australia says \"The entire plumage is of a dull brown, mottled... with dirty grey\". Leaving out \"particularly on the under surface\" is an omission, not a fault.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A newly hatched chick stands about 12 cm tall. Its stripes of cream and brown are camouflage.",
+   "key_sha256": "1108e5ce3d466c3e91b1c5aaefac3814e13cbd05b18a10742a1ab827e5ac232e",
+   "note": "The grounds say \"They stand about […]\" and \"distinctive brown and […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p10/s1",
+    "wp:Breeding/p10/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book describes the newly hatched young as greyish white with broad black stripes.",
+   "key_sha256": "f09786f5d106eb6c9331573411dd6c5659645d88c970ac2b162008933c11893b",
+   "note": "Gould 1848 says of the young on first quitting the shell: \"the ground-colour being greyish white, with two longitudinal broad black stripes\". The line simplifies this without adding anything.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The emu eats both plants and insects. Which plants depends on the season; acacias, casuarinas and grasses are favourites.",
+   "key_sha256": "7de5be91dda887dfda2fc3c76e8381c498564e3d1cabb71bc8ffeb095bbe8afa",
+   "note": "The grounds say \"forages on a […].\"",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "stones1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It swallows small stones, which help to grind up the plants it eats. A bird may have up to 745 g of them in its gizzard at once.",
+   "key_sha256": "5041a3281007d982dfec775babffcd911e367619d612f1976bc63243b6dd30b3",
+   "note": "The grounds say stones \"assist in the […]\" and \"may have as […]\". \"Up to\" keeps the hedge.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "water1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks seldom, but a great deal when it gets the chance. It can go without food for weeks.",
+   "key_sha256": "f8d065982d9e7416dd8351257b20ddb7187e55bded6c039ee08c1b4752755ec0",
+   "note": "The grounds say \"drinks infrequently, but […].\"",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 56 days",
+   "key_sha256": "a36f15609ea174442190b5fdd4cd2178cac666edb2429786ebf86ce4a6fc28db",
+   "note": "The sentence says \"Incubation takes 56 days\". The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p9/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are very large, thick-shelled and green, on average 13 cm by 9 cm. Their pale green surface turns dark green during the sitting.",
+   "key_sha256": "d9cc0f973311e2ff3544f7474653af6ecb0c34706c9e3556b4f47a4ef8b814eb",
+   "note": "The grounds give \"very large, thick […]\" and \"on average 13 […]\". They also say \"pale green\" and that \"During the incubation […].\"",
+   "rests_on": [
+    "wp:Breeding/p6/s2",
+    "wp:Breeding/p6/s5",
+    "wp:Breeding/p6/s9",
+    "wp:Breeding/p6/s10"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book gives the eggs as five inches and three-quarters long by three inches and three-quarters broad.",
+   "key_sha256": "560a27e6cc32cc6774acc3c96073465cdb0aa5a17b199d104390c39d0b84aa49",
+   "note": "Gould 1848 gives 'five inches and three-quarters in length by three inches and three-quarters in breadth'.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male builds the nest: a rough one in a partly sheltered hollow in the ground, which he lines with leaves, sticks, grass and bark.",
+   "key_sha256": "114a5e4ab4b5a658f76fb089bfee9d99c29431446ad995b26c203aba3f2e8820",
+   "note": "The ground says 'Males construct a […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "dad1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male does the sitting, for eight weeks. In that time he neither eats nor drinks, and his weight drops by a third.",
+   "key_sha256": "90d951ba1251163cafb864f7798d893c640f04b536f641ef031e69d11141ae90",
+   "note": "The grounds say the male incubates; 'he does not […]'. The ground's own mention of morning dew is not something the line adds.",
+   "rests_on": [
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p7/s4"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "dad1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says the male appears to take a large share in the sitting.",
+   "key_sha256": "cb3d20e0d4edb2a3a3047e4db6bfbf0b25e3b32921018a3f0aaf76f324156e0e",
+   "note": "Gould 1848 says 'the male bird appears to take a large share in the task of incubation'; the hedge 'appears' is kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Emus are active by day. Outside the breeding season they are generally sociable: while some feed, others keep watch.",
+   "key_sha256": "886b9a7b6209c0f673c6a18eaefdf884b1fce26835ff3665ab5ca66040b4c3dc",
+   "note": "The grounds say 'Emus are diurnal […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book reports a traveller who saw at least a hundred within eight miles, in flocks of three, five, ten and more.",
+   "key_sha256": "f6aaca3eced7a3087f41e8565e9c328f712ed126cadad22b05bbe2e17867525a",
+   "note": "Gould 1848 reports that Leichhardt 'saw in the short space of eight miles at least a hundred, in flocks of three, five, ten, and even more'.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are mostly booms, made with an inflatable throat pouch, and grunts. Females do most of the booming, males most of the grunting.",
+   "key_sha256": "e78af1c6c4d54f9e0dd9b1c9ff6220172e9ca70ee3094dfe2def55e7073e3ba7",
+   "note": "The grounds say 'mostly consist of […]' and 'Most of the […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Behaviour_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book knew only one sound from the Emu: a low booming or pumping noise.",
+   "key_sha256": "1b06c59672b4d912bdab8ddb7d13129342897db1c35b9dfe41cf37bae7bb7d0b",
+   "note": "Gould 1848 says 'The only vocal sound the Emu has been heard to utter is a low booming or pumping noise'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "boom",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far a loud boom carries: 2 km",
+   "key_sha256": "38f8edc2ffaf84727b0b2dc247740093cab0a06a5aeac48b764d8bb4883101ee",
+   "note": "The ground says 'A high-intensity […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "dad2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For as long as seven months the father guards the growing chicks and teaches them to find food.",
+   "key_sha256": "bec6b5060f6665e9f15e00adf39d9c086fb9accb8bbd741e4c4dd717508539f2",
+   "note": "The ground says 'guards the growing […]'; the line's 'for as long as' keeps the 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p10/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland is filled whole, New South Wales too, where the book says the bird is almost extirpated. Van Diemen’s Land and the islands in Bass’s Straits are not drawn.",
+   "key_sha256": "0d46560606d05a87a2d50ded6e0c78d1529bed785e7f903526a456ef20448df6",
+   "note": "The book says the bird is \"universally dispersed over the whole of the Australian continent\" and \"from … the colony of New South Wales it is almost extirpated\". The map's rule lists Van Diemen's Land and the islands in Bass's Straits as \"named in the book, not drawn\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Emus range over most of mainland Australia, near the coast and inland. They are commonest in sclerophyll forest and savannah woodland.",
+   "key_sha256": "68bbc2ea1df70d96924c565ce44c0736aaf83274d93ec62054d38d926edb754d",
+   "note": "The grounds say \"cover most of […]\" and \"most common in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has the emu spread over the whole Australian continent, but almost wiped out in Van Diemen’s Land, on the islands in Bass’s Straits and in New South Wales.",
+   "key_sha256": "ae3a151f8fc8d6659b068b73402583d5e114c86fea2b98a2c7eed29c6932aba4",
+   "note": "The ground is Gould's 1848 book, which says \"universally dispersed over the whole of the Australian continent\" and \"from Van Diemen's Land, the islands in Bass's Straits and the colony of New South Wales it is almost extirpated\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania, King Island and Kangaroo Island each had an emu subspecies of its own. All three died out after Europeans settled Australia in 1788, Tasmania’s around 1865.",
+   "key_sha256": "7ef46e4ac044e3fe156d45b0016a1a24a6bb4aaf8a4b066d81bd3585a1daccd0",
+   "note": "The grounds say \"The Tasmanian, Kangaroo […]\" and that the Tasmanian form \"became extinct around 1865\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Emus, as estimated in 2009: 630,000–725,000 birds",
+   "key_sha256": "44a4a3c964b4f1f26e11b5bfe6d087e005f266d5921ba5e13e1ff2cd1dc171ba",
+   "note": "The sentence says \"in 2009, it […]\"; the line keeps the hedge, the span and the year.",
+   "rests_on": [
+    "wp:Systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More emus are thought to live on the mainland now than before Europeans settled, though some of the local populations are in danger of dying out.",
+   "key_sha256": "0a70338a6b3d118aeb1f7bdc4b0dcef5ed00accd7f7986b2571af054d1e9d3e0",
+   "note": "The line follows \"is thought to […]\", and the hedges are kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Threats: deliberate killing, collisions with vehicles, the clearing and breaking up of their land, and animals that eat the eggs and young.",
+   "key_sha256": "5cf5ef150483603063408407636d801558c9ca87c3fa496719ccdc65fffdc092",
+   "note": "The line matches \"clearing and fragmentation […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2",
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Emu War of 1932, in Western Australia, the army was called in with machine guns against emus that were wrecking crops. The emus largely kept clear of the hunters.",
+   "key_sha256": "8c1225ce859bfeca0b71a69345d2b7d4227b11bbd2460290fd9d44baca3f7b8f",
+   "note": "The grounds say \"Emu War in […]\", \"devastating crops\", \"army called in […]\" and \"the emus largely […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s3",
+    "wp:Relationship_with_humans/p2/s4",
+    "wp:Relationship_with_humans/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Emus kept by people have been known to swallow car keys, marbles, jewellery, bits of broken glass, and nuts and bolts.",
+   "key_sha256": "966c6bb68a0df0654d3ef8be9119c0d9e8e853bf8b1d599990d87230f72a7c2e",
+   "note": "\"Captive emus have […]\"; \"kept by people\" is a plainer word for captive.",
+   "rests_on": [
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A giant emu stands in the sky, in the traditions of many Aboriginal language groups across Australia: the dark lanes of dust in the Milky Way.",
+   "key_sha256": "e76a423024b89cc46b0b2dc42d824b6f518d44ab7a507f13293497208626e825",
+   "note": "The ground says \"Many Aboriginal language […]\".",
+   "rests_on": [
+    "wp:Cultural_references/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the word “emu” comes from is uncertain. It is thought to go back to an Arabic word for a large bird.",
+   "key_sha256": "14b450642e62e4e0c6fbd481e546c6af19c5acd345625dcb70920eafa6dbd9ad",
+   "note": "The grounds say the etymology \"is uncertain, but […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name can be put into English: “fast-footed New Hollander”. New Holland was what Australia was called when the bird was named, in 1790.",
+   "key_sha256": "14bf89d36c6b77153cef727b56775c07bae36a095f5c03514350a7e1933fcde7",
+   "note": "Latham named it \"in 1790\" when the country \"was known as […]\", and \"the name can […]'\".",
+   "rests_on": [
+    "wp:History/p3/s1",
+    "wp:History/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says it was first described and pictured in 1789, as the New Holland Cassowary, and that in size only the Ostrich of Africa exceeds it.",
+   "key_sha256": "9de79f6715a4f5ef30921ff5c4c0f5e76afd84a6f7bcf2e8442c24c552c13b5d",
+   "note": "Gould (1848) says it was \"first described and figured under the name […] a book \"published in 1789\", and is \"only exceeded in size by the Ostrich of Africa\".",
+   "rests_on": [
+    "name12"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Sydney basin, the Eora people and the Darug people called the bird murawung or birabayin.",
+   "key_sha256": "ca290a9159eacf30e7842ad0f0cde1be59406aa2093249535bd1078e80eaea57",
+   "note": "The grounds say \"known as murawung […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "be1a849e891d934f7d03670e0b6adbef7be67873e9a3ac88e488416f870a3111",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a \"stand-in\". The article names \"beetles\" among the insects the bird eats.",
+   "rests_on": [
+    "wp:Diet/p1/s5",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Van Diemen’s Land”, and the map does not draw it: the book says the bird is almost extirpated there, with a few left in the western part.",
+   "key_sha256": "e3f8df46692cb5daa57a24a0c9378b765ec5935415f2fea4dd628c81d3d308b0",
+   "note": "The book says that from Van Diemen's Land \"it is almost extirpated; a few still range over the western part of Van Diemen's Land\". The map summary lists it as named but not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the islands in Bass’s Straits”, and the map does not draw it: islands of a strait, where the book says the bird is almost extirpated; no area of the map’s set has that name.",
+   "key_sha256": "6dd5039864ae0b91048a69fc03f514f93d22658105c6f57bf01106ddf2b79cae",
+   "note": "The book says that from \"the islands in Bass's Straits\" it is \"almost extirpated\". These are islands of a strait, and the map lists them as not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Liverpool Plains, in New South Wales, and probably on some of the low islands at the mouth of the Hunter”, and the map does not draw it: plains, and islands of a river mouth with a “probably”: no area of the map’s set has either name; New South Wales, which the book names with them, lies inside the filled mainland.",
+   "key_sha256": "a526810fcf61ec16eb4846b0ab82f2c55118975ecb8fb9aec8f27653316e0b4d",
+   "note": "The book says \"may yet be met with on the Liverpool Plains, in New South Wales, and probably on some of the low islands at the mouth of the Hunter\". The map fills \"Australia (main part)\", which holds New South Wales; leaving out the \"may\" of the plains is an omission, not a fault.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Moreton Bay to Port Essington, in the course of which, but more particularly between the head of the Gulf of Carpentaria and Port Essington”, and the map does not draw it: the two ends of a traveller’s route and a stretch of it; no area of the map’s set has these names.",
+   "key_sha256": "c14860e2b152e5e4ea9023854dcac3b04523413a505e6afaaf29403dd7c30da2",
+   "note": "The words describe Leichhardt's \"overland route from Moreton Bay to Port Essington\" and the stretch \"between the head of the Gulf of Carpentaria and Port Essington\". These are route ends and a stretch, not map areas.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1848. Van Diemen’s Land, the book’s name for Tasmania, stays plain: Tasmania’s emu died out around 1865, the last line below says. King Island and Kangaroo Island, named there too, are no areas of this map.",
+   "key_sha256": "1ab21110372148b30baee5c0be2bd8e395a995a6a2a20c84e182dbd716452b20",
+   "note": "The map rests on the 1848 book, which says of Van Diemen's Land that it is \"almost extirpated\" and \"a few still range over the western part\". Giving the c.1865 extinction (\"became extinct around 1865\") as why the land stays plain adds a reason the map's rule does not use. The grounds also do not state that Van Diemen's Land is Tasmania, nor give the map's set of areas to show that King Island and Kangaroo Island are not in it.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "wp:lead/p1/s4",
+    "wp:Systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “universally dispersed over the whole of the Australian continent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "715a9f8e0e814714ebe855f84e2fa1aa16510b96989ee44988e087c685560582",
+   "note": "Gould says it is \"universally dispersed over the whole of the Australian continent\", which names the mainland as a place where the bird is found and fits \"Lives\". The same passage says it is \"almost extirpated\" from New South Wales, but the rule fills the whole area even where the book means only part of it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c382365c3afa9010d537817f9d7d1ad267f710c557e9621442c4122def1d3872",
+   "note": "The sentence states only \"least-concern\" by the IUCN, with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "76470bf065f292027c4769c030de07b45e41ec1ec54a8282c3317654d83a810f",
+   "note": "\"some local populations […]\" and \"insular subspecies going extinct\" speak of local populations and subspecies, not the bird's Red List status.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6bb2e11fa8fa8011d7b58fc1469e91576a9ffce9a916c94776d4b0165f30e0fb",
+   "note": "The IUCN \"assesses their conservation […]\", with no other status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6efa4fc5c17aee11f4f0498d2124ee42904b966e1d16845e099db128d8f31db0",
+   "note": "\"listed as endangered […]\" is a state listing of one population, not a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "45653ba61f0e9dcc5120701f716253abb51d60736a5585cf5fe6f485a3c63973",
+   "note": "\"some local populations […]\" states no Red List status at all.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest emus, in height",
+   "key_sha256": "a0d14b4fc957589cfd6b195aa07a0df5d2846a8a08295bb7909efc7c7fce826f",
+   "note": "\"the largest individuals […] ... in height\" matches the row name and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tall, fast and flightless",
+   "key_sha256": "33e3dd75fce325f9eb23b85d66658381f2d6e5a3787af9e3ad766af3f88c6da6",
+   "note": "\"flightless bird\", \"tallest native bird\" and \"can sprint at […]\" carry \"Tall, fast and flightless\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "18fa4d0dd7aebba908495eb6678362963b56380185a2304eb71e2a6317a1acb2",
+   "note": "The grounds give length, weight, plumage and chick appearance, which fit \"Size and look\" and claim nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "size4",
+    "wp:Breeding/p10/s1",
+    "wp:Breeding/p10/s2",
+    "size5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "b2be2cb18245b4abd061aa2fc0132c1b351126a7733e1e2ad4769ab99815281e",
+   "note": "\"a clutch of […] ... eggs\" matches \"Eggs in a clutch\".",
+   "rests_on": [
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "ce8c5b80b74a1125b2f83223ed03b04443da9157f3e6b45bf090976bf6e284c0",
+   "note": "The quotation is from John Gould, The Birds of Australia, vol. 6, 1848, a book of that year. It says \"The eggs are six or seven in number\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the line only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b7ca9bf507c3bfdfdf131e9838836055dcc7f265a74823b444b0dd64268b86e8",
+   "note": "Everything under the title is behaviour or voice: daily activity, gregariousness and vigilance, flocks seen by a traveller, booming and grunting, the 2 km boom, and the male guarding the chicks. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "habits3",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Behaviour_and_ecology/p3/s5",
+    "range5",
+    "wp:Behaviour_and_ecology/p3/s4",
+    "wp:Breeding/p10/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c395e16fad09ecf55d5957289f7f7320bdc9ffab1e729d65d43d711d93b24ac7",
+   "note": "Everything under the title is about range and habitat: \"universally dispersed over the whole of the Australian continent\", \"native ranges cover […]\", where it was almost extirpated, and the extinct island subspecies. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habits3",
+    "habitat2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat2",
+    "wp:lead/p1/s4",
+    "wp:Systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It changes from decade to decade, mostly with the rainfall.",
+   "key_sha256": "283f5814cb6124efcb43defe889ee8945d4902d73011fb22ad1ffbe2186653c9",
+   "note": "The sentence says the population \"varies from decade […]\". \"Mostly with the rainfall\" keeps the hedge of \"largely\".",
+   "rests_on": [
+    "wp:Systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1848. Tasmania, whose emu died out around 1865 by the last line below, is not filled; King Island and Kangaroo Island, named in that line too, are not on the map by name.",
+   "key_sha256": "2472e43498b6dd0d640a9c311dc411524dd8aa59e344f1452c872fc4ebc55930",
+   "note": "The map is from Gould's 1848 book and fills only 'Australia (main part)'; Van Diemen's Land is listed as 'named in the book, not drawn'. The page line 'All three died out … Tasmania's around 1865' names Tasmania, King Island and Kangaroo Island, and neither island is named on the map.",
+   "rests_on": [
+    "habitat2",
+    "wp:lead/p1/s4",
+    "wp:Systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "The emu is a tall bird of Australia that cannot fly.",
+   "key_sha256": "894463cddaa6b6ea6c8d3d99a61406a20771cca95b2fcea277cc1c5f8badba5f",
+   "note": "'second tallest bird […]' carries 'tall', 'Although flightless' carries 'cannot fly', and 'native ranges cover […]' carries 'of Australia'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dromaius novaehollandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Tall, fast and flightless",
+   "key_sha256": "0955008c81359cf511bf5406b2f5e63e7da82ed74b3333488f4f5684416cd058",
+   "note": "Each word of the title is carried by what stands under it: 'Tall' by 'third-tallest living bird' and '150 to 190 cm', 'fast' by 'can sprint at […]', and 'flightless' by 'Although flightless'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s1"
+   ]
+  }
+ ]
+}

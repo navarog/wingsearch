@@ -1,0 +1,91 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The printed letters and points agree ('EMBERIZA SAVANNA' in capitals and small capitals, 'Wils.' in italics). A faint grey cross '+' stands before 'EMBERIZA' and is not in the words; it is pale, uneven and hand-drawn in look (a reader's pencil mark), not print.",
+   "words": "SAVANNAH BUNTING. EMBERIZA SAVANNA, Wils."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This species is one of the most abundant of our Finches."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It is also one of the hardiest, standing the winter of our Middle Districts, ranging as far north as Labrador, and crowding our old fields and open woods of the south from October to April."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "During winter it associates with the Field Sparrow and Bay-winged Sparrow, and with these it is often seen in open plains of great extent, scantily covered with tall grasses or low clumps of trees and briars."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'al-though' is divided at the line end.",
+   "words": "Its flight, although rather irregular, is considerably protracted, for it crosses, I believe, without resting, the broad expanse of the Gulf of St. Lawrence."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest of the Savannah Finch is placed on the ground at the foot of a tuft of rank grass, or of a low bush."
+  },
+  "habitat5-1": {
+   "same": true,
+   "note": "'im-bedded' is divided at the line end; the print has 'imbedded' with i.",
+   "words": "It is formed of dry grasses, and is imbedded in the soil, or among the grass, the inner part being finished with straw and blades of a finer texture."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The eggs, from four to six in number, are of a pale bluish colour, softly mottled with purplish-brown."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'Massachu-setts' is divided at the line end.",
+   "words": "It generally breeds twice every season in the Middle States, but never more than once to the eastward of Massachusetts."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'continu-ally' is divided at the line end.",
+   "words": "Although this little Finch cannot be said to have a song, it is yet continually pouring out its notes."
+  },
+  "habitat6-1": {
+   "same": true,
+   "note": "'com-mon' is divided at the line end. A tiny pale speck stands low after 'on' before 'a fence rail'; a blemish, not a mark.",
+   "words": "You see it perched on a fence rail, the top of a stone, or a tall grass or bush, mimicking as it were the sounds of the common cricket."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'re-alights' is printed with a hyphen within the line, as in the words.",
+   "words": "In spring, when disturbed and forced from its perch, it flies quite low over the ground in a whirring manner, and re-alights as soon as an opportunity offers."
+  },
+  "habitat7-1": {
+   "same": true,
+   "note": "'TOWNSEND' is set in capitals and small capitals (type style); 'Moun-tains' is divided at the line end; 'river' has a small r.",
+   "words": "The Savannah Finch was found by Mr. Townsend on the Rocky Mountains and about the Columbia river, where it was common."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The print does read 'to within the Texas'.",
+   "words": "It extends along the coast of the Gulf of Mexico to within the Texas."
+  },
+  "habitat9-1": {
+   "same": true,
+   "words": "From Texas to the Columbia river, and along the whole Atlantic coast to Nova Scotia."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "Extremely abundant during winter in all the Southern States."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Breeds from Maryland eastward."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Fractions are set as small upright (stacked) fractions: 5 1/2, 8 1/2, 5 over 12, 6 over 12, 10 over 12. The numerators 5 and 6 are very small but read as 5 and 6; all figures and points agree with the words.",
+   "words": "Length 5½ inches; extent of wings 8½; bill along the ridge 5⁄12, along the gap 6⁄12; tarsus 10⁄12."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 5½ inches"
+  }
+ }
+}

@@ -1,0 +1,1297 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “turtle” in this dove’s name is no reptile. It goes back to the Latin word turtur, a word that copies the bird’s song.",
+   "key_sha256": "820c7f7a77d4a80d300426414efe92d4c39eef685deecc1a1b7acc2f787ea627",
+   "note": "Grounds: \"no connection with […]\" and \"ultimately from Latin […]\". 'Goes back to' keeps 'ultimately'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring this song is the sign that the doves have arrived: a purring or cooing sound.",
+   "key_sha256": "def543d94df60a96716a3f0ac35092590a03016466bbcf5d5dd98816fd963009",
+   "note": "Grounds: \"The arrival in […]\". The line keeps both words and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the note a low, plaintive coo, heard above all from the male.",
+   "key_sha256": "b0c74186e2f77f78a38a733396b06527f7125f17513fe094474af42297385473",
+   "note": "Saunders 1899: \"the note is a low plaintive coo, uttered more especially by the cock bird\". 'Above all from the male' keeps 'more especially'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 26–28 cm",
+   "key_sha256": "cb0c13691ee5b107477fd98c3d7dc2c463128c40f9491d1cd1ce569945cb69ce",
+   "note": "Grounds: \"measures 26–28 […]\". Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 47–53 cm",
+   "key_sha256": "0cf3c5b46159f17bde8fbe8bd526dff2f7d8f5c5f9d25d86164a03aebee5f57b",
+   "note": "Grounds: \"has a wingspan […]\". The figure is the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 100–156 g",
+   "key_sha256": "19db75eb23239023eefa3c9961d924ac965b7ff4c7f8ed29c1459e5f268d9040",
+   "note": "Grounds: \"weighs 100–156 g\". Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a smaller, slimmer bird than many other doves. Look for brown colouring and a neck patch striped black and white.",
+   "key_sha256": "bbcdf5eb701f8e0e0a56ff741440bb128ce925c8c9b216ab5818a33ebe68db58",
+   "note": "Grounds: \"smaller and more […]\" and \"brown colouring and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the male’s patch: black feathers tipped with white, on each side of the neck.",
+   "key_sha256": "fb9b162c05521bfb8f744d6d91bd137f4f16974ac1333de7581451a84a3ba9b4",
+   "note": "Saunders 1899 on \"The adult male\": \"a conspicuous patch of black feathers tipped with white on each side of the neck\". The source kind and year match.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Head, neck, rump and flanks of a grown bird are blue-grey. Its wings are cinnamon with black mottling. The bill is black; the legs, and the rings round its eyes, are red.",
+   "key_sha256": "f93d2beba71420c9e511ceba92fcd376e65e96cab7b481038a2e9917014699ac",
+   "note": "Grounds: \"mature bird has […]\" and \"bill is black […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes open woodland better than dense woodland.",
+   "key_sha256": "b834ced6e49353ee3aed231bf237dae288723f98e69d80035b27bbd9c3b6ff9c",
+   "note": "Grounds: \"This bird prefers […]\". The line leaves out the feeding clause, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it nests in a large garden. Usually, though, it is extremely timid, probably because it is hunted so heavily on migration.",
+   "key_sha256": "98f43e1517ad0e775a53764a0d0ac43bb81586dea0d82389dd03d48e059c5995",
+   "note": "The ground says \"occasionally nests in […]\" and \"usually extremely timid […]\". The line keeps every hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it is partial to grain, pulse and seeds, the seeds of many weeds among them.",
+   "key_sha256": "6b7fdcd98a7361381ee3787fd9946f77e48b77f827d398c5c3ded1aa8f3837ef",
+   "note": "Saunders 1899: \"partial to grain, pulse, and seeds, including those of numerous weeds\". The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It feeds on the seeds and shoots of weeds, fumitory above all.",
+   "key_sha256": "602880c67836bf1a9ca7bab4e2586d7f78ce9bb55c2b78fcebbb65c532bc3728",
+   "note": "In the ground, \"especially fumitory\" belongs to the fall in weed seeds and shoots that environmentalist groups blame for the decline. It is unclear that it carries \"fumitory above all\" as a general statement of the diet.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often on the ground when it feeds.",
+   "key_sha256": "dd6807f2bf09db91f3458e34f6fd8ba676bdbc522d83d0dfbb789fb44aa6cf01",
+   "note": "The ground says \"often feeds on […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that it drinks regularly, as others of its family do.",
+   "key_sha256": "40e1b8a963fbf9bbdeff659744ee95adeca0e3eb00610f02a274431a84fb3e1b",
+   "note": "Saunders 1899: \"like other members of the family, it drinks regularly\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest a very slight thing of slender twigs. It is usually not far above the ground, on the branches of a tree or in a thick bush.",
+   "key_sha256": "870463c02ad00d98a86ce87bd8583178a4e5c34d46baab107b48c1c03ea80051",
+   "note": "Saunders 1899: \"very slightly constructed of slender twigs, is usually at no great height from the ground, on the branches of a tree or a thick bush\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes, the book says, an old nest of a Rook is used.",
+   "key_sha256": "9fb45154dae6a22f65d5a4ae708ac5fa352c3eddb1a5753f625f971936770353",
+   "note": "Saunders 1899: \"sometimes an old nest of a Rook is utilized\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the eggs are laid late in May or early in June. They are of a somewhat creamy white and rather pointed at one end.",
+   "key_sha256": "fb8b4bdd1ca89a032eb524dc747555315494f9c654222c21959b24fa80fa6b83",
+   "note": "Saunders 1899: \"laid late in May or early in June, are of a somewhat creamy-white and rather pointed at one end\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "nest5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the parents take turns at sitting on the eggs, which lasts about a fortnight, and that two broods are sometimes raised in a season.",
+   "key_sha256": "0887ab701f3ae62edc68142b9bae658654d869799630dcd00c141c6c399c91e1",
+   "note": "Saunders 1899: \"take turns in the task of incubation, which lasts about a fortnight, and two broods are sometimes reared\". Both hedges are kept.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often say it flies like an arrow, but a specially fast flier it is not.",
+   "key_sha256": "d06ef0f9522b5f84b602966fac23551ba375488ac9caabe62c7ae2ab710c64b5",
+   "note": "The ground says \"often described as […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls its flight rapid, and remarkably twisting when the bird is among trees.",
+   "key_sha256": "10745c7b7d085ce991b81c94270bfba8321d5bb1f2d480ad16caf01f46023925",
+   "note": "\"Its flight is rapid, and, when amongst trees, remarkably tortuous\" (Saunders, 1899): \"twisting\" is a plainer word for \"tortuous\", and the source and year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "fly2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its courtship flight it circles high up, and its wings, flicked downward, crack like a whip.",
+   "key_sha256": "bcdd22fec103889f646632b08849572484fbd01688f922a5f90306764420bc53",
+   "note": "\"The nuptial flight […]\". The line drops the wood pigeon comparison, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole: also north of the Baltic, where the book calls the bird rare, and with Iceland, the Faroe Islands, Svalbard and Jan Mayen, which the book does not name. Turkey and Iran are filled for the book’s “Asia Minor” and “Persia”; Northern Africa reaches south to Sudan. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "8285a8730feb9f05f7f33e1b24f73b856321642acd89bf0d72a4e6cb90d6815f",
+   "note": "The grounds show Europe, Turkey, Iran and Northern Africa filled and the list \"Named in the book, not drawn\". They do not show that the map's Europe takes in Iceland, the Faroes, Svalbard and Jan Mayen, or that Northern Africa reaches south to Sudan, so those claims about the map are not carried.",
+   "rests_on": [
+    "range5",
+    "range6",
+    "nest2",
+    "range1",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range covers the Middle East and the greater part of Europe, with Turkey and the north of Africa. Northern Scandinavia and Russia are lands where it is rare.",
+   "key_sha256": "e48efce5b429d1383836dae7be61132e943f27b7cbe1ce5350cc40c15d6801e8",
+   "note": "\"range covering most […]\". The line keeps \"most\" as \"greater part\" and keeps the same reading of \"northern\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The area where it breeds is wide and takes in north Africa. It migrates: winter is spent south of the Sahara, in the northern part of sub-Saharan Africa.",
+   "key_sha256": "780ee54c52e730962c480b14d4f170b93bfef40ce59ef97ffdea1ac1dd687392",
+   "note": "\"breeds over a […]\" and \"It winters south […].\" Leaving out \"south western Palearctic\" is an omission only.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has its migrations reach about 12° north in the Red Sea, and the highlands of Abyssinia.",
+   "key_sha256": "5b058889a8223c9e1596adbf649eede34c73fff7d2d6320150ae9bcd519928d0",
+   "note": "\"Its migrations extend to about lat. 12° N. in the Red Sea, and to the highlands of Abyssinia\" (Saunders, 1899). The hedge \"about\" is kept.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few migrants come later. It is rarely seen in Northern Europe until April is ending, and in September it heads back south.",
+   "key_sha256": "d0ec2b86e1765b897a1e8b393750491dd0d4d6fba971e99ea5fd4b87fc63b65e",
+   "note": "\"one of the […]\". \"Few migrants come later\" restates \"one of the latest\", and \"rarely\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it only a summer visitor to the British Islands, reaching the southern districts about the end of April or early in May.",
+   "key_sha256": "69ca89ffb16ccdf265ab0429fd7f96aa3115c45671f113ffc7abbae93d076bc0",
+   "note": "\"only a summer-visitor to the British Islands, arriving in the southern districts about the end of April or early in May\" (Saunders, 1899, p. 485). Dropping \"according to the nature of the season\" is an omission only.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "fall-uk",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "United Kingdom, from 1994 on: 93%",
+   "key_sha256": "1f173953e7e520ff8147ce763a566c481e5a5c3ae4ef74d31f9cdc42eefc248b",
+   "note": "\"In the United […]\": the number, place and start year match. The line itself does not say \"decline\", which presumably comes from the page's heading.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "fall-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across Europe, 1980 to 2013: 78%",
+   "key_sha256": "fb87ae2efa9e79d0b20be752aca1231701534c054a2a5f5f861ef3398a3d8613",
+   "note": "\"across Europe numbers […]\": the number, place and span match.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Groups that work for nature name two main causes of the fall in Europe: farming has changed, leaving fewer weed seeds and shoots to eat, and the doves are shot in countries round the Mediterranean.",
+   "key_sha256": "520ad74afd5d2f177efc75ca5494b4d469441c1a6a920175aae942897a532045",
+   "note": "Matches 'Environmentalist groups have […] ... to two main factors': changed farming practices with fewer weed seeds and shoots, and 'the shooting […]'. Leaving out fumitory is allowed.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of 2001, which the European Commission cites, has two to four million turtle doves shot each year in six countries, among them France, Italy, Spain and Malta.",
+   "key_sha256": "0c1c31227056d82a4d08340a63e90214c8c58979b7b0342e8381bcf0ec54e949",
+   "note": "Matches 'a 2001 study […] ... shot annually' in six named countries, four of which the line lists with 'among them'.",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2021 a temporary stop to hunting was advised by the European Commission; it was enforced in France, Spain and Portugal. From 2021 to 2025 the doves breeding in western Europe grew in number by about 47%.",
+   "key_sha256": "f1cf1b0c3e46e8fbcf0bf95e251845b4cddc51b41c9583670ce711424f54feff",
+   "note": "'recommended a temporary […] ... France, Spain and Portugal' and 'the western European […]'. The hedge is kept as 'about'.",
+   "rests_on": [
+    "wp:Status/p4/s1",
+    "wp:Status/p4/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song of the twelve Christmas days has turtle doves in it: they are the gift on the second day, and on the days after it.",
+   "key_sha256": "6b81b2cd85111a7fad7e3198027e08fc7dd240bcdeb8ec874e2dea674f6eb955",
+   "note": "Matches the gift 'on the second […]' in 'The Twelve Days […]'.",
+   "rests_on": [
+    "wp:In_culture/p4/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For people the turtle dove stands for devoted love.",
+   "key_sha256": "75a7cce07ab4fab78f1100fe853da8670028fad694c06a08bf003096393c63ca",
+   "note": "'European turtle doves […]'. The line states only this outcome, not the hedged reasons.",
+   "rests_on": [
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perhaps that comes from the Bible, from its mournful voice, and from the strong bonds that pairs form.",
+   "key_sha256": "5911edb34b8993f67357c0c56b27a24cfeb25cae1433cacdefbd6c749992baa5",
+   "note": "Keeps the 'Perhaps' hedge over the three reasons: 'Biblical references', 'its mournful voice', and 'it forms strong […]'.",
+   "rests_on": [
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, who formally described this dove in 1758, gave “India” as its place. That was an error, and England has been named instead.",
+   "key_sha256": "62b75001cc919270842cdf922d762ec86eaa896c152c8d87d10b6b61e7752250",
+   "note": "'formally described ... Carl Linnaeus in 1758', 'gave the locality […]\"', and 'This was an […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus coined the name Columba turtur for it: he put it in the genus Columba, alongside every other pigeon.",
+   "key_sha256": "ede762b4ae3ef3ed00be570c75b3dc913838a9840dc37f192d2c25a9fff17822",
+   "note": "'He placed it […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it stands in the genus Streptopelia, set up in 1855 by Charles Lucien Bonaparte, an ornithologist from France. The name is put together from old Greek words for “collar” and “dove”.",
+   "key_sha256": "f2fb978461f7d409a95bebe6ae597099c6c620f4f16f4c6c2cfcd8fcebd8976b",
+   "note": "'genus Streptopelia that […]'. The name is from Ancient […] 'collar' and peleia 'dove'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old English took the word from Latin: turtla for a male turtle dove, turtle for a female.",
+   "key_sha256": "c4698531652df3753ae0ad664ed790e617ba5c8b6f60c98cfc9df340bb8a4f3e",
+   "note": "'From Latin the […])'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Turtle-Dove” and gives the scientific name Túrtur commúnis.",
+   "key_sha256": "2acd8d26972f595fce186906bf6c0fc7086d4374394fdc42612261e951475a46",
+   "note": "The grounds read \"THE TURTLE-DOVE. Túrtur commúnis, Selby.\" from Saunders' manual of 1899, p. 485. Heading, name and year all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Grain” and “seeds” are an 1899 book’s words.",
+   "key_sha256": "86cdc8ad41ecd4eda834a50f873887c1525204091cd97b06b185922a7b0857b5",
+   "note": "Both words stand in the 1899 sentence: \"partial to grain, pulse, and seeds\".",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been obtained at Quickiock in Lapland”, and the map does not draw it: one place where a bird was once got, and no area of the map’s set has the name Lapland.",
+   "key_sha256": "0827c541b114deb908e228b5d261edeefbb659f03352e9432e7513edbef1078d",
+   "note": "The book says only \"has been obtained at Quickiock in Lapland\", a single place where a bird was got. No area of the map's set is named Lapland.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: by a ruling of 7 Dec 2026 for these maps, the Palestine of an old book is not drawn: the old name fits no one area of the map’s set.",
+   "key_sha256": "ac940ce5703e5589f8a6e3a33ccc39ee0830ba62e78dddfa9e9ceb4e7cee1484",
+   "note": "The book does name \"Palestine\", and the map leaves it undrawn. The line rests on the named ruling of 7 Dec 2026, by which I judge.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been obtained as far east as Yarkand”, and the map does not draw it: a limit (“as far east as”), and no area of the map’s set has that name.",
+   "key_sha256": "fe8bb8c9ebd021aa71ca0de8601d3c58ac0a1556a8c38ea178f72f5fb4790464",
+   "note": "\"has been obtained as far east as Yarkand\" is a limit, and Yarkand is no area of the map's set.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Its migrations extend to about lat. 12° N. in the Red Sea, and to the highlands of Abyssinia”, and the map does not draw it: limits (“extend to”): a line of latitude in a sea and the high ground of a land tell how far the book has its migrations go.",
+   "key_sha256": "f12c71e85e6a7d921d6329cec68f5cdafb13922a9d0f25b6930f57a290668e88",
+   "note": "\"Its migrations extend to about lat. 12° N. in the Red Sea, and to the highlands of Abyssinia\" gives how far they reach, not a land. The line quotes the hedge \"about\" intact.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899 alone. The British Islands stand under “Lives” with the book’s word for the bird there, a summer visitor. Only Egypt is marked “Breeds”, though the second line below has the bird breeding in north Africa. Of the Middle East only Turkey and Iran are filled, and of Russia the European part. The winter lands south of the Sahara are not filled: the article names no land there, the book only how far the migrations reach.",
+   "key_sha256": "e085bad1810fbb9be46aa9f35de5921732489558613d9f0c8da282622954530e",
+   "note": "The map record bears out each point: Lives has United Kingdom, Ireland, Turkey, Iran and Europe (which holds Russia in Europe); Breeds has only Egypt; and the line \"breeds over a […] ... including north Africa\" is shown. The given sentences name the winter range only as \"northern sub-Saharan Africa\" and \"south of the Sahara\", with no land of the set.",
+   "rests_on": [
+    "range5",
+    "range1",
+    "range6",
+    "nest2",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far the numbers of turtle doves fell.",
+   "key_sha256": "30a2d5dd9b6f11e4b39ddd03232321cef3bbc6f43cbee1dcf3cfd3fc3b1d878e",
+   "note": "Both figures are falls in numbers: \"declined by 93 […]\" in the UK and \"fell by 78 […]\" across Europe.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “rare to the north of the Baltic, though generally distributed throughout the rest of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e70f365513ce9107791587644ca344bf5462a9a658975a20ef25a065cc283be5",
+   "note": "The book says \"generally distributed throughout the rest of Europe\" but sets apart the north of the Baltic as \"rare\". Filling Europe whole takes in Finland, Sweden, Norway and Åland, the very lands it sets apart. \"Rare\" is not missing or a straggler, so whether those lands may be filled is unclear.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “only a summer-visitor to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "44ebf59c5967a12ccd4ad3cd96c40cdce7cb2cee4970f13a6ab2e2a3f18d9e70",
+   "note": "\"only a summer-visitor to the British Islands\" says the bird is found there, and the United Kingdom lies wholly within the British Islands. A summer visitor fits \"Lives\" (found there).",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “only a summer-visitor to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d0d2d94e144fb500acea3c9ac7bb8c030fc83e3e7ecd7fcfefa17f7695eee8ff",
+   "note": "The book says \"British Islands\", which names a group of islands and not Ireland by its own or an older name. Under the rule, a group of islands does not carry the fill of the country Ireland.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “plentiful in Asia Minor, Palestine and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4cf00a05c8c46978d6511a938347a44351a12cca4eddd0f593486e51a5c80a12",
+   "note": "\"Plentiful in Asia Minor\": Asia Minor is an older name for Anatolia, which lies in Turkey, and the book says the bird is found there. The book means only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “plentiful in Asia Minor, Palestine and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bb04273e17be2a18f2849671e14669d61ffd20a28b34f7ad5f8ca9038ac4c73c",
+   "note": "\"Plentiful in ... Persia\": Persia is the older name of Iran, and the book says the bird is found there.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “occurs in Madeira and its islets, the Canaries, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c244a4b7747a2df1be2d061b0b957bd8ed596bd3eac9f226bbd50f1e7a57a7bd",
+   "note": "\"Our bird occurs in Madeira and its islets\" names the area and says the bird is found there.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “occurs in Madeira and its islets, the Canaries, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "278ee824f3605bbf8859add80a6e8e43aed4e8dada852583cf90262eb84006fe",
+   "note": "\"the Canaries\" is a shorter name for the Canary Islands, and the book says the bird occurs there.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “occurs in Madeira and its islets, the Canaries, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c0eb213f5ff851c4e43fa62f354052e6cf2505b65bfab531a1f5cc8453b0e284",
+   "note": "The book says only \"Northern Africa\". It is unclear that its words cover every land the area holds, such as Sudan and Western Sahara.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “even breeding in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d978b510d903aadf14fc92e4652b72d6f04ea0246fccae043fca5838f84dadcd",
+   "note": "\"even breeding in Egypt\" names Egypt and says the bird nests there, which matches \"Breeds\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "52fdd88cd9c81396bc811ba75c965dc4b4aee2bf1eb675df3653e24cac4a2681",
+   "note": "\"has a red […]\" names no Red List category and no year, so it states no other status and no newer year than Wikidata's \"vulnerable\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b2e0ee0c3a021cdd8ca2c2dabf16b435b0702ac8644457d0eae40c035507cdcc",
+   "note": "\"a threatened or […]\" gives no Red List category other than vulnerable and no year; \"threatened\" is the group that vulnerable belongs to.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song, as the article writes it",
+   "key_sha256": "4dadc20620add1dffe9227061c0537baaac0c47f55edb55683560456b34c688c",
+   "note": "The block quotes the article's \"a rather deep […]'\", which the article calls its song.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song in its name",
+   "key_sha256": "4602f8d21e293364a6fcfd5599aeab260b7cb0df247330f236c617d73d52d71e",
+   "note": "The grounds say the name is \"from Latin turtur […]\", so the song does stand in its name. The lines under the title also speak of the song.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "a7f119a8ad7d0e441cd8e584ff718a31b1d337b62ad276b311e627dd08d3a1b9",
+   "note": "\"It measures 26 […] ... in length\" is the length the row names.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing tip to wing tip",
+   "key_sha256": "62ea6a9f4462094f53da6faaa1425f049efb7040d512ce80e836fbf93375bb5c",
+   "note": "\"has a wingspan […]\" is wing tip to wing tip.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "46a7ef346a5cc5fd9d3972f502a5b8a312d8de9b066e57b75dd1749702c2f1b6",
+   "note": "The lines under the title give length, wingspan and weight (size) and colouring, the neck patch and the bill and legs (look).",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "look1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "e2c0db30851aff7dd07be92eb05ddbdf09ff0eb23f48bdade69bf10226247185",
+   "note": "Saunders 1899 says \"The 2 eggs, laid late in May or early in June\", which reads as the number laid in a clutch.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "6d5262c58ba7482f733ce78ca949e07073c9e8562c6f66aac5a67d5930bf49f6",
+   "note": "The figure rests on Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 486, so it is an 1899 book.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days of sitting on the eggs",
+   "key_sha256": "2390b3b1e9ee8e4a3d7f55f1f254639d1e4024bb32f2b93bf30c959c4af63679",
+   "note": "Wikidata says \"egg incubation period: 15 day\", and incubation is the days of sitting on the eggs.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "e9d54e29909e213f691b823a9a761c7ac0779c531218ac6daf65ae3be519e22d",
+   "note": "The figure comes from Wikidata's item Q168514, which gives the British Trust […] as its source.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it flies",
+   "key_sha256": "49afd504d1d11df5f04b5c24bfcaabb9fb19448e0f55d1345557a5eace4bf4e0",
+   "note": "The lines under the title are all about flight: \"arrow-like\" but not fast, \"rapid ... remarkably tortuous\" among trees, and the high circling nuptial flight with the whip-crack […] wings.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "voice1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The doves feed on the seeds and shoots of weeds; fumitory is the weed the article names.",
+   "key_sha256": "b019dee20a9638d9812be6d72f754919e1c656472542bc37975de2979c116e57",
+   "note": "The grounds say \"weed seeds and […]\". The line keeps the weeds, the seeds and shoots, and fumitory as the one weed named.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book calls the bird rare north of the Baltic and generally distributed in the rest of Europe. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land where the book calls the bird rare is filled like any other, so Europe is filled whole",
+   "key_sha256": "0a8d743366d56ce0a9330971205fa659d93fa4e7b46e2210c4e53b88428948cb",
+   "note": "The book says \"rare to the north of the Baltic, though generally distributed throughout the rest of Europe\", and the line repeats this faithfully. Filling Europe whole rests on the named ruling of 7 Dec 2026, which I judge by as told.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, also north of the Baltic, where the book calls the bird rare. For the British Islands the United Kingdom is listed; Ireland keeps the fill of Europe. Turkey and Iran are filled for the book’s “Asia Minor” and “Persia”. The book’s Northern Africa and Egypt lie in the Northern Africa that is filled for Wikipedia’s words. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "6a0e8de65db35e391eb6c47c16ead6df9a82f102b4a4fdc29d6dee9325fdcd86",
+   "note": "Each claim matches the grounds: the legend lists Europe, United Kingdom (\"British Islands\"), Turkey and Iran (\"Asia Minor\", \"Persia\"), and Breeds: Northern Africa for Wikipedia's \"north Africa\". The not-drawn list holds Quickiock, Palestine, Yarkand and the migration limits, so the book's Northern Africa and Egypt are rightly left to the filled Northern Africa.",
+   "rests_on": [
+    "range5",
+    "range6",
+    "nest2",
+    "range1",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1899, but for Northern Africa, marked “Breeds” for words of Wikipedia’s. Europe is filled whole: with Iceland, the Faroe Islands, Svalbard and Jan Mayen, which no source names. Of the Middle East only Turkey and Iran are filled, and of Russia the European part. The winter lands south of the Sahara are not filled: the article names no land there, the book only how far the migrations reach.",
+   "key_sha256": "37f316e7c0a42693dc42cfeb601303f7fc571872cc917c5431e12536766fb6fd",
+   "note": "Most of the note matches the map's words: Northern Africa as Breeds from Wikipedia, only Turkey and Iran of the Middle East, and no sub-Saharan land filled since the article says only \"northern sub-Saharan Africa\" and the book gives only how far the migrations reach. But the note says Europe is filled \"with ... Svalbard and Jan Mayen\", while the list of what the area Europe holds (given in map-1) names Iceland and the Faroe Islands but not Svalbard and Jan Mayen; the note's own grounds do not show that these are filled.",
+   "rests_on": [
+    "range5",
+    "range1",
+    "range6",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “rare to the north of the Baltic, though generally distributed throughout the rest of Europe”. The legend’s word rests on: The book calls the bird rare north of the Baltic and generally distributed in the rest of Europe. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land where the book calls the bird rare is filled like any other, so Europe is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8a4b703ecba9e1098fe7a4e4832bdd54596ed9d1059aab685e804609783d631d",
+   "note": "The book names Europe and says the bird is \"generally distributed throughout the rest of Europe\". The part where it is \"rare to the north of the Baltic\" is filled by the named ruling of 7 Dec 2026, which I judge by, so filling the whole area is allowed.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “occurs in Madeira and its islets, the Canaries”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a06ee00e66ab830c0d6b10461a1c202ef45ddd8ffa0518661c255f197cf81b5",
+   "note": "The book's words \"Our bird occurs in Madeira and its islets\" name this area and say the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “occurs in Madeira and its islets, the Canaries”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0abee9645ef59bf8930071d6cde0c2396d557ef7c7a83ea5c8d56faf646ad1bc",
+   "note": "The book's \"occurs in ... the Canaries\" uses a shorter name for the Canary Islands and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Breeds”, for these words of Wikipedia’s: “north Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9100dbc0467c753a2f3b61645cbe0be171d99683e3500901f8e1930f63122f8a",
+   "note": "The sentence says \"It breeds over […]\", with no hedge, which carries \"Breeds\" for Northern Africa.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1899, but for Northern Africa, marked “Breeds” for words of Wikipedia’s. Europe is filled whole: with Iceland and the Faroe Islands, which no source names. Of the Middle East only Turkey and Iran are filled, and of Russia the European part. The winter lands south of the Sahara are not filled: the article names no land there, the book only how far the migrations reach.",
+   "key_sha256": "c70a0cca3684001b5de0a7b30f1d7a4bf8dfdeb9cf36b678521275573079ca9b",
+   "note": "The map's own wording (Lives: Europe, United Kingdom, Turkey, Iran, Madeira, Canary Islands; Breeds: Northern Africa, from Wikipedia's 'including north Africa'; Palestine and Yarkand named but not drawn; migrations only 'to about lat. 12° N. … highlands of Abyssinia') bears out the 1899 book, the Breeds mark, Turkey and Iran only, and the unfilled winter lands. But nothing in the grounds shows that the filled 'Europe' takes in Iceland and the Faroe Islands or that European Russia is filled, so those parts of the note go beyond what is given.",
+   "rests_on": [
+    "range5",
+    "range1",
+    "range6",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for Northern Africa, marked “Breeds” for words of Wikipedia’s. Europe is filled whole, as a continent; no source of this page names Iceland or the Faroe Islands for the bird. Of the Middle East, named in the first line below, only Turkey and Iran are filled, and Russia has no fill of its own. The winter lands south of the Sahara are not filled: the article names no land there, the book only how far the migrations reach.",
+   "key_sha256": "6d96fda1d78b7a6e5e8ec8eb2093f5049f1373b03c93c93381fa60511d6c027c",
+   "note": "The map's own lines match the note. Turkey (Asia Minor), Iran (Persia), Europe, the United Kingdom, Madeira and the Canaries are filled as Lives from Saunders 1899, and Northern Africa is marked Breeds from Wikipedia's \"breeds over a […] ... including north Africa\". No ground names Iceland, the Faroes or a filled Russia, and Palestine stands as not drawn; the book's \"highlands of Abyssinia\" is given only as how far the migrations extend, so \"only how far the migrations reach\" holds.",
+   "rests_on": [
+    "range5",
+    "range1",
+    "range6",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “the British Islands” the United Kingdom is listed",
+   "key_sha256": "f8c5c1f015bc5816f6362bf1f706acb7fb2228617937a96e91d2d3426116a4c8",
+   "note": "The line states the page's ruling of 7 Dec 2026, and the book's words \"only a summer-visitor to the British Islands\" are what that ruling applies to. The United Kingdom lies within the British Islands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "Europe is filled whole, also north of the Baltic, where the book calls the bird rare. For the British Islands the United Kingdom is listed, under “Breeds”: the book calls the bird only a summer visitor there. Ireland keeps the fill of Europe. Turkey and Iran are filled for the book’s “Asia Minor” and “Persia”. The book’s Northern Africa and Egypt lie in the Northern Africa that is filled for Wikipedia’s words. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "4aa23fe2ef582888ac102e1eea4e20a83f4632941a034c9ee754536139b45304",
+   "note": "Each claim matches the grounds. The book says \"rare to the north of the Baltic, though generally distributed throughout the rest of Europe\", \"only a summer-visitor to the British Islands\" and \"plentiful in Asia Minor, Palestine and Persia\". The legend fills Northern Africa for Wikipedia's \"north Africa\", and the not-drawn list holds Lapland, Palestine, Yarkand and the Red Sea/Abyssinia limit.",
+   "rests_on": [
+    "range5",
+    "range6",
+    "nest2",
+    "range1",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for Northern Africa, marked “Breeds” for words of Wikipedia’s. Europe is filled whole, as a continent; no source of this page names Iceland or the Faroe Islands for the bird. The United Kingdom is marked “Breeds” apart from it: the book calls the bird only a summer visitor to the British Islands. Of the Middle East, named in the first line below, only Turkey and Iran are filled, and Russia has no fill of its own. The winter lands south of the Sahara are not filled: the article names no land there, the book only how far the migrations reach.",
+   "key_sha256": "7546c9513f3a7fdf09a43b945b1fb4914a2982e6466bb88a325b971925ec6892",
+   "note": "The legend fills from the 1899 book except Northern Africa, which rests on Wikipedia's \"including north Africa\". The book gives the winter range only as \"Its migrations extend to about lat. 12° N. ... and to the highlands of Abyssinia\", and the article gives only \"northern sub-Saharan Africa\" and \"south of the Sahara\". No ground names Iceland or the Faroes.",
+   "rests_on": [
+    "range5",
+    "range1",
+    "range6",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “only a summer-visitor to the British Islands”. The legend’s word rests on: This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: a land that a book has the bird visit in summer is filled, with the season as the legend’s word; for the summer that word is “Breeds”. For “the British Islands” the United Kingdom is listed. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed5c5cdf7eb070a5c5aec7786f665cf1c90371dcd98427ed2fecc14c3d5b850a",
+   "note": "The book says \"only a summer-visitor to the British Islands\", and the stated ruling makes a summer visit \"Breeds\". The United Kingdom is part of the British Islands, though the book's \"arriving in the southern districts\" may mean only part of it, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "The book calls the bird rare north of the Baltic and generally distributed in the rest of Europe. Rare is not missing, so the north is filled with the rest: Europe is filled whole",
+   "key_sha256": "19a593843a76a0d6385d834838519d13e1928c26644bba1121c2ac73676882c2",
+   "note": "The book says \"rare to the north of the Baltic, though generally distributed throughout the rest of Europe\", and it follows a single record \"obtained at Quickiock in Lapland\". So \"rare\" may mean only stray birds, which the page's rule does not fill, and it is unclear whether the words carry filling the north as well.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "false",
+   "line": "The book has the bird in the British Islands only as a summer visitor. The legend has no word for that; the land is listed under “Breeds”, its word for the summer. For “the British Islands” the United Kingdom is listed",
+   "key_sha256": "50f2428dcad5a7abf2bdcfdd084ac2a9adc6c027da2597e384a1ee25d475acc3",
+   "note": "The book says only \"a summer-visitor to the British Islands\" and says nothing of nesting, so \"Breeds\" claims more than the book. \"British Islands\" is a group of islands that also holds Ireland, so it is not a name of the United Kingdom.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "The book names “Palestine”, and the map does not draw it: an old name of a region, wider than the one land of that name in the map’s set; no one area of the set is the book’s Palestine, so it is not drawn.",
+   "key_sha256": "0eb4778da923898b37c42e33807f946dc99a4f3d30f8456a7b53581712ef91ee",
+   "note": "The book names \"Palestine\" among the places where the bird is \"plentiful\" at migration. The grounds do not show the map's set, so it cannot be checked that the set has one land of that name narrower than the book's region.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “rare to the north of the Baltic, though generally distributed throughout the rest of Europe”. The legend’s word rests on: The book calls the bird rare north of the Baltic and generally distributed in the rest of Europe. Rare is not missing, so the north is filled with the rest: Europe is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c2fb7057b9b1b730ca7416f7154ab5e82bf42e3c820df0d35b82931385d51b70",
+   "note": "\"Europe\" is named, and \"generally distributed throughout the rest of Europe\" carries \"Lives\" for most of it. But the north is set apart as \"rare\" after a single record at Quickiock, which may be only stray birds, so it is unclear whether filling Europe whole is carried.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "false",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “only a summer-visitor to the British Islands”. The legend’s word rests on: The book has the bird in the British Islands only as a summer visitor. The legend has no word for that; the land is listed under “Breeds”, its word for the summer. For “the British Islands” the United Kingdom is listed. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2d22ab2c29c76c7c31983b86615eafbf4ac7c46b949c7fcf45ee211ba473c13c",
+   "note": "\"only a summer-visitor to the British Islands\" does not say the bird nests there, so it does not carry \"Breeds\". \"British Islands\" also names a group of islands that holds Ireland, not the United Kingdom.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book calls the bird rare north of the Baltic and generally distributed in the rest of Europe. On this page a land where a book calls the bird rare is filled like any other: rare is not missing. So Europe is filled whole",
+   "key_sha256": "468e753628437abae23a6b1bdbc174d6cdf8095e2e3c03cbb1755b121239f270",
+   "note": "The book says \"rare to the north of the Baltic, though generally distributed throughout the rest of Europe\", which the line renders faithfully. The rest of the line states the page's rule that rare counts as present, which the book does not contradict.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "On this page a land that a book has the bird visit only in summer is listed under “Breeds”: the legend has no word of its own for a summer visitor, and “Breeds” is its word for the summer. For “the British Islands” the United Kingdom is listed",
+   "key_sha256": "42bb2d9db502342225ff539d988ad0f0b7ed3574eebed966b499ea9b1d8b7469",
+   "note": "The book says only that it is \"only a summer-visitor to the British Islands\" and says nothing of nesting. Listing it under \"Breeds\" can be read as saying it nests there, which the grounds do not carry.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: an old name of a region, not of one land with today’s borders; the map draws lands of today, so the book’s Palestine is not drawn.",
+   "key_sha256": "2f92edb7fe768d614b3e582c40740cdbed2805b95962a318ccbbdeb6f80d5889",
+   "note": "The book names \"Asia Minor, Palestine and Persia\" as old region names. The note claims only that the page does not draw the book's Palestine and why, and says nothing against the grounds.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “rare to the north of the Baltic, though generally distributed throughout the rest of Europe”. The legend’s word rests on: The book calls the bird rare north of the Baltic and generally distributed in the rest of Europe. On this page a land where a book calls the bird rare is filled like any other: rare is not missing. So Europe is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d6e9a30f903babb80891d151c358b5ac62fc774ad82578364d13e1c6bd7f71e0",
+   "note": "\"Generally distributed throughout the rest of Europe\" and \"rare to the north of the Baltic\" together have the bird found across Europe, so \"Lives\" fits. Under the rule, filling the whole area is no fault even where the book's words are thin, as for Iceland and the Faroes.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Streptopelia turtur",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "621",
+   "verdict": "false",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “only a summer-visitor to the British Islands”. The legend’s word rests on: On this page a land that a book has the bird visit only in summer is listed under “Breeds”: the legend has no word of its own for a summer visitor, and “Breeds” is its word for the summer. For “the British Islands” the United Kingdom is listed. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c9c6a53623cd6be33d1c01938feb0e4f51fdba6243a65b65a42387812c09cc47",
+   "note": "The book says \"only a summer-visitor to the British Islands\", not that the bird nests there. \"Breeds\" means it nests, so the book says something other than the legend's word. That the United Kingdom is only part of the British Islands is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

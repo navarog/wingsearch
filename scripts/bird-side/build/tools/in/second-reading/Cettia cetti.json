@@ -1,0 +1,39 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'CETTI WARBLER.', then 'Salicaria? Cetti.' and 'La Bec-fin bouscarle, ou Cetti.'",
+   "words": "CETTI WARBLER. Salicaria? Cetti. La Bec-fin bouscarle, ou Cetti."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The opening word is set 'WE' with a small-capital E (type style at the start of the text); the words give 'We'. 'Salicariæ' has the ligature in the print.",
+   "words": "We have not been able satisfactorily to determine the true situation of this curious little Warbler: in its general contour and also in its actions, it strongly resembles the species of the genus Troglodytes, or true Wrens, while at the same time it possesses many characters that ally it to the Reedlings, Salicariæ, among which we have provisionally placed it."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "M. Temminck states in his Manuel that it has been killed in England; but on this point we fear that this eminent naturalist must have been misinformed, as we ourselves have never been able to ascertain the existence of any authenticated British-killed specimen."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "We are inclined to consider this bird as strictly a native of the southern and eastern portions of the European continent and the northern regions of Africa."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "M. Cantraine informs us that he has found it in the marshes of Ostia, on the borders of the Lake Castiglione, and in the neighbourhood of Rome generally."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It is abundant in Sicily, and Professor Savi states that it is a common species in Tuscany, where it breeds, building in large thickets near the ground: the nest is composed of the leaves and stems of dried grasses, and the eggs are of a reddish brown without spots."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "All the upper surface of a deep rich brown, passing into blackish brown on the quills and tail-feathers; an obscure line of greyish white over each eye; throat and under surface greyish white, with a tinge of brown on the flanks; beak and feet brown."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The sexes appear to be perfectly similar in the colouring of their plumage, which may be briefly described."
+  }
+ }
+}

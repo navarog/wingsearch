@@ -1,0 +1,40 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines: PETROCOSSYPHUS CYANUS. in spaced capitals with a full stop, then Blue Rock-Thrush. in bold with capitals B, R, T, a hyphen and a full stop. Clear print.",
+   "words": "PETROCOSSYPHUS CYANUS. Blue Rock-Thrush."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "The words begin at the last word of the first line shown (That) and run to the end of the paragraph (denizen.). Commas, both pairs of brackets and the full stop agree. Clear print.",
+   "words": "That sooner or later the bird would be included in the list of our accidental visitors there can be but little doubt, since it is dispersed over countries close at hand (France, Portugal, and Spain), while in those lying further to the south and east (even in India) the bird is a common denizen."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "The words begin after the first sentence of the paragraph and end at the closing quotation mark after house-top; the print goes on with: of the Holy Sciptures ; and (not compared). The print has double turned commas to open and double apostrophes to close, each set off by a space from the quoted words, and a space before the semicolon after unusual; spacing is not counted. The quotation marks are small at this size of picture: they read as double and curved, but their exact shape cannot be seen in fine detail.",
+   "words": "Its habits are peculiar, its colouring is unusual; and the associations connected with it are of a pleasing character, inasmuch as by most recent writers it is supposed to be the “sparrow which sitteth alone on the house-top”"
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "The words begin at During in the first line shown and end at habits. Passer hispaniolensis and solitarius are in italics in the print (type style, not counted); brackets, semicolon after abundant, commas and full stop agree. Clear print.",
+   "words": "During my visit to the islands composing the Maltese group I never saw two together on the same wall, while sparrows (Passer hispaniolensis) were abundant; and it must be borne in mind that one of the earliest specific designations assigned to it, that of solitarius, had reference to this peculiarity in its habits."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "The words run from the start of the paragraph to Palestine.; the print goes on with: Mr. Moggeridge states that (not compared). Semicolon after Spain (with a space before it in the print), commas and full stop agree. Clear print.",
+   "words": "I have stated that the Blue Rock-Thrush is found in France, Portugal, and Spain; it also occurs in the south of Germany, in Savoy, Egypt, Algeria, Northern Africa, and Palestine."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The whole sentence is in the picture over two lines; both commas and the full stop agree. Clear print.",
+   "words": "The figures represent what I consider to be male and female, drawn from Mentone specimens, of the size of life."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "The words begin at the last word of the first line shown (and) and end at correct. in the third line. Hyphen in flat-roofed and both commas agree. Clear print.",
+   "words": "and from what I saw of it in Malta, where it was frequently to be seen perched solitary on the front walls of the flat-roofed houses, I think the supposition is probably correct."
+  }
+ }
+}

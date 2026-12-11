@@ -1,0 +1,37 @@
+{
+ "bird": "Petroica macrocephala",
+ "fills": [
+  {
+   "area": "su-NZS",
+   "kind": "lives",
+   "words": "This Tomtit is the South-Island representative",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NZC",
+   "kind": "lives",
+   "words": "I obtained specimens at the Chatham Islands",
+   "fact": "map2"
+  },
+  {
+   "area": "NZ-X06",
+   "kind": "lives",
+   "words": "brought some from the Auckland Islands",
+   "fact": "map3"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "only found north of Cook’s Strait",
+   "why": "the book says this of the species before this one in its pages, not of this Tomtit; and it is a direction from a strait, not the name of a land",
+   "fact": "nd1"
+  }
+ ]
+}

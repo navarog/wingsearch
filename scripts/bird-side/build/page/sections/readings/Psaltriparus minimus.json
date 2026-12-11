@@ -1,0 +1,833 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a whole bushtit family sleeps together inside its large hanging nest. Among most birds that breed, typically a single adult at a time sleeps on a nest.",
+   "key_sha256": "6ba45ad11f7893a9f8be6eaa85dfddb511382b089768cb52596f1e83a8338453",
+   "note": "Both sentences are carried by the grounds: 'the entire bushtit […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Height of nest sites: 1.25–7.5 m",
+   "key_sha256": "921b3c317c9e2a30bc1ab6e6058fbd34c7f4d6559ae34bcc479ae17a7bdd79c8",
+   "note": "The sentence gives 1.25–7.5 m as the usual span ('typically found… ranging… rarely to 15 m'). The name 'Height of nest sites' with no hedge can be read as the whole range of nest heights.",
+   "rests_on": [
+    "wp:Nesting/p1/s9"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nest-hmax",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rarely, as high as: 15 m",
+   "key_sha256": "c75f846cdb4cc10fb5bd2e639fcbbc7681357f34c232a7acb1cf792c4a3a31ec",
+   "note": "The ground says 'rarely to 15 m', and the line keeps both the hedge 'rarely' and the figure.",
+   "rests_on": [
+    "wp:Nesting/p1/s9"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nest-shape",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near the top of the nest is a hole that leads down into the bowl. The nest hangs as much as a foot beneath the point that holds it.",
+   "key_sha256": "8d2ee0e5b6769292083de0469253a988f598f9a5f315fc0311cb3d1e1759d0a7",
+   "note": "The ground says 'a hole near […]'. 'As much as a foot' keeps the hedge 'up to'.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "sleepers",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While a nest is in use, every adult that belongs to it sleeps there: the pair that breeds, and the helpers.",
+   "key_sha256": "afb2f3cc3082262a3ac3002f8f29a683791c6d6a8b4ebcf72d475c519a0b9041",
+   "note": "The ground says 'All the adults […].'",
+   "rests_on": [
+    "wp:Nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "sleepers-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds move out as soon as their wings are strong enough for flight. After that they sleep on branches.",
+   "key_sha256": "3d5a80af97733b509b6408fac52146cd7c3d42376a282a71ac15c7417e2190d2",
+   "note": "The ground says 'Once the offspring […]'. 'As soon as' is a plain rewording of 'once'.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the smallest passerines of North America: a tiny bird with a plump, large head and a long tail.",
+   "key_sha256": "944c858c91e49bafbcad2e70098b50035cd71f79304ea9c041f38b392ec83072",
+   "note": "The grounds say 'one of the […] the distinguishing marks are 'its tiny […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of it is grey-brown. The neck is short, and the beak is small and stubby.",
+   "key_sha256": "cfce17ed53ce3d813e3deb3352c98222954c5ea4babfbb20cff9482acbeb53c7",
+   "note": "The ground says 'mostly gray-brown, with… short neck… and small, stubby beak'. 'Most of it' keeps the hedge 'mostly'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length: 100–110 mm",
+   "key_sha256": "f08d5db4681a9ffca7a3259064e66533b684b99e5d65a7a8d40ddc9417c6707d",
+   "note": "The ground says 'a length of […]', the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 4.5–6 g",
+   "key_sha256": "b5b5b82b8932f0d25ff62da1d35c6230e5e352256071ba291186b6caa17c29f4",
+   "note": "The ground says 'a weight of […]', the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female differ in the eyes: his are dark brown to black, and an adult female’s are yellow.",
+   "key_sha256": "3250aafb9e1c2c5a11cd8d4240432c1f55315749775459553bd35a82ca9f4c65",
+   "note": "The source says \"The male has […]\", and the line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the female is rather smaller, and somewhat paler in her colours.",
+   "key_sha256": "a3f6dcbf505e794ae122b652127653aac2d7ee5727fd6ffb48d05fe051f28ce6",
+   "note": "Audubon, The Birds of America, vol. 2, 1840–44 says \"The female is rather smaller, and its colours are somewhat paler.\" The source kind and the years are right.",
+   "rests_on": [
+    "size22"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual home is open, mixed woodland that has oaks, with scrubby chaparral growing under the trees.",
+   "key_sha256": "e3c7fb7e0011d198055992d303358babea7947f5c222ae764daf2800bd2411db",
+   "note": "The source says \"usually inhabit mixed […].\" The line keeps the hedge as \"usual home\", and \"understory\" is fairly put as growing under the trees.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be found living in parks and gardens as well.",
+   "key_sha256": "8162690c8e283eab65f3324eeefe6053f38bf84449f24795119d0031b8c6cfd2",
+   "note": "The source says \"can also be […].\"",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on small insects, primarily, and on spiders.",
+   "key_sha256": "0c1e3f365dfef7ba919164c9f115e1143b305afadea63217a1fe3ec7e2617cee",
+   "note": "The source says \"small insects, primarily […]\", and the line keeps \"primarily\".",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for them in flocks that hold other species too, chickadees and warblers among them.",
+   "key_sha256": "d4992cb10c587407a72049a0079bc7e71ad9bacb6b22333f139dd3f23835e350",
+   "note": "The source says \"flocks of 10 […]\" and speaks of \"mixed-species feeding flocks\".",
+   "rests_on": [
+    "wp:Behavior/p2/s2",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–10 eggs",
+   "key_sha256": "69a308b831cc9d05f4c6ed2ce5b60956d294551133602ece3d064aa165c98907",
+   "note": "The source says \"lay plain white […]\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 11–13 days",
+   "key_sha256": "fcece16673ff5f344fd4b0fc98e2e7ac8989c6e11374e4be20e199cbafb6c6c8",
+   "note": "The source says \"incubation for 11 […]\"; the name and the figure match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female build the hanging nest together, which can take as long as a month. They make a stretchy sac out of plant material and spider webs.",
+   "key_sha256": "a0f4f39ed841c4041aca6fe6690fcdb5b1cfc6a4d70aa0833df32ab8c869318b",
+   "note": "The source says \"Both the males […]\" and \"Using spider webs […].\" \"As long as a month\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The outside gets a cover of bits of nearby plants. Fur, feathers and downy scraps of plants are added as insulation.",
+   "key_sha256": "630069bfb687dbd196dfc0ba6642648a52521f57c0e4673ae148da4f31b056c5",
+   "note": "The source says \"cover the outside […].\" Leaving out the nest tree is an allowed omission.",
+   "rests_on": [
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval and plain white; one is 13.7 mm in length and 10 mm in width. Both parents share the sitting, and then both feed and tend the chicks for 14–18 days.",
+   "key_sha256": "a2cbdd9dafaa8039bbcb35a6d5b8676ab4c84031ab85081305273de6555caee3",
+   "note": "The grounds give \"plain white oval eggs\", \"13.7 mm long […]\" and \"both the male […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of a nest that a Mr. Nuttall gave its writer: a cylinder nine inches long and three and a half in diameter, hung from the fork of a small twig.",
+   "key_sha256": "7c1a58f50e85b5b0ebbcd6bd1f9511b6dc8933f08673fd9260e810a22cb62a1d",
+   "note": "The grounds name the right book of 1840–44 and say \"A nest presented to me by Mr. Nuttall is of a cylindrical form, nine inches long and three and a half in diameter\" and \"suspended from the fork of a small twig\".",
+   "rests_on": [
+    "size6",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nest-book-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book gives its opening, at the top, as no more than seven-eighths of an inch across.",
+   "key_sha256": "fb7ebbe9c91465865e9a2530b963995045158106374dc3f091de792d74359ad7",
+   "note": "The grounds say \"The aperture, which is at the top, does not exceed seven-eighths of an inch in diameter\".",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a flock: 10–40 birds",
+   "key_sha256": "e7d7c6eff605efdd35bc9875ad1c7cfe71e3726b9c9babcb7d4204a5b08e0e58",
+   "note": "The grounds say \"live in flocks […]\"; the number, the span and the name all match.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active and social. The members of a group often keep in touch through brief calls.",
+   "key_sha256": "7f50007a4f7c4609939121e30d564f571cb712945deaf827a16e863bff904e3e",
+   "note": "The grounds say \"active and social demeanor\" and \"Group members frequently […]\"; \"often\" keeps the hedge of \"frequently\".",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "help1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nesting pair gets help: other adult males bring food to its nest. Wikipedia’s article calls it a unique behaviour that the helpers are typically adult males.",
+   "key_sha256": "12389459ebf5744b56ff12abb5a8c167489bc1429dbf004be6e1e10dde368286",
+   "note": "The grounds say \"aided by other […]\" and \"display a unique […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "help1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Older young of a first brood may help to feed the next one.",
+   "key_sha256": "7bc2d36ea39b88ed78f228e4c9c442f83c790298676e2122779ec0c2cc934282",
+   "note": "The grounds say \"older siblings from […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico and the main part of the United States are each filled whole, though the sentence speaks only of the highlands of the one and of the west of the other.",
+   "key_sha256": "664b64531a1e2f30078730a51c6d70fb4cf156f1f7d90d18b52d183636f3a598",
+   "note": "The legend fills \"United States (main part)\" for \"Western United States\" and \"Mexico\" for \"highlands of Mexico\", as the line states.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins at Vancouver in Canada and runs southward across the western United States, as far as Guatemala. On the way lie California’s foothills and lowlands and Mexico’s highlands.",
+   "key_sha256": "4edba635184c9c5cc56bff09539b5d9d766e1859a1d47574c0b0b919009df7a5",
+   "note": "The grounds say \"from Vancouver in […]\". The line leaves out the Great Basin, which is no fault.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black cheek marks the bushtits of Mexico and Central America. Birds living farther inland show a brown mask across the face, and coastal birds tend to be brown on the cap, or crown.",
+   "key_sha256": "515241eb960a57baa9d5eb2851cc8466a7a1bffe963fdc9d9b41b1137a0c5090",
+   "note": "The grounds say coastal birds \"tend to have […]\". The hedge \"tend to\" is kept where the source puts it.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of prey hunt bushtits, the sharp-shinned hawk among them.",
+   "key_sha256": "1067d7e90a45712b461381c39e9601316066dde612e85aa1ef01406cd8712ef2",
+   "note": "\"The sharp-shinned […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bushtits can be sensitive while they breed. Disturbed early in nesting, they may give up the attempt, and potentially look for a different mate.",
+   "key_sha256": "86c59998bca9fcdd48227528984eb28f0474e247863cc71e2dd60172d2b5f522",
+   "note": "The line keeps the source's hedges: \"can be sensitive\", \"may abandon\" and \"potentially seek […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then the builders sit inside a nest that is not finished yet, and that stretches it downward.",
+   "key_sha256": "64a95ca759249a73106d8bc0fe562389fc264829216b19220e195be535656d37",
+   "note": "\"Occasionally, they sit […]\"; \"now and then\" keeps the hedge, and \"the builders\" are the adults the article's \"they\" refers to.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To try out a place for a nest, the male and the female hang spider webs from mistletoe or other leaves.",
+   "key_sha256": "ca685939c642249da81bd6b8fbc3d1f51e91ea64dff3efa661fb7ad44462fc80",
+   "note": "\"the male and […]\"; \"leaves\" is a plain word for foliage.",
+   "rests_on": [
+    "wp:Nesting/p1/s8"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of a nest lined in one part with the cottony down of willows, which held “a vast quantity of soft feathers, chiefly of Steller’s Jay”.",
+   "key_sha256": "93391064a2e0bc153f367ec7b407b0f0f72825384a4f14776bee732de0c7fab0",
+   "note": "Audubon, Birds of America vol. 2, 1840–44, p. 161 has \"This part is lined with the cottony down of willows ... and contains a vast quantity of soft feathers, chiefly of Steller’s Jay\". The book and the years are right.",
+   "rests_on": [
+    "nest21",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1837 John Kirk Townsend, an American ornithologist and naturalist, first described it, and it was given Parus minimus as its scientific name.",
+   "key_sha256": "58ec13ae9942b883f9030f824b349cbbbe03c4f6ad2d5aab8eebfdd3547c2c95",
+   "note": "\"Parus minimus was […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has it as “Parus minimus, Towns.”, under the heading “Chestnut-crowned Titmouse”.",
+   "key_sha256": "f724cf8bee369d2efdfb513d472c1fb33763b559793b1abd996a9ba1c0a8d036",
+   "note": "Audubon 1840–44, p. 160 has the heading \"CHESTNUT-CROWNED TITMOUSE. Parus minimus, Towns.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now it is the one species of the genus Psaltriparus, which Charles Lucien Bonaparte, a French naturalist, introduced in 1850.",
+   "key_sha256": "d716625e1365d54fc42a685c3688f50c4a7405f94d98c3c1217cd97e9a11efc0",
+   "note": "\"It is now […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ten subspecies are recognised. One of them, melanotis, used to be considered a species of its own because of its black ears.",
+   "key_sha256": "689e6be811430ee1738cf60f0fe3fc91acccc7f7c95f41a09d49117f0c66243a",
+   "note": "\"Ten subspecies recognized\" and \"P. m. melanotis […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “American bushtit”, the revision of 9 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q2746307, as it stood on 21 August 2026: none. Audubon, The Birds of America, vol. 2, 1840–44, pp. 160–161: none in the heading and the nine passages held.",
+   "key_sha256": "d568c80a3c3098e682df782ece36544c5fb989923fdfcff1becc8d0147fcf5ec",
+   "note": "No wingspan stands in any sentence, the subspecies table, the identification table, the captions or the box, nor in the Wikidata statements (no P2050). The ten listed Audubon passages (heading plus nine) give no wingspan either."
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nf-trend",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether its numbers rise or fall. Read for it: Wikipedia, “American bushtit”, the revision of 9 October 2026: no sentence says whether its numbers rise or fall. Wikidata, item Q2746307, as it stood on 21 August 2026: the status, and nothing on its numbers. Audubon, The Birds of America, vol. 2, 1840–44, pp. 160–161: nothing on it in the heading and the nine passages held.",
+   "key_sha256": "7b6b90a803c2f7a8e9fe2931e42032c94a90ee357704456dc7668f9baaadffc5",
+   "note": "No sentence, list, table or box entry of the article says whether numbers rise or fall; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata gives only the status, and the Audubon heading and nine passages (pp. 160–161) say nothing of numbers."
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests are typically on the trunks or the branches of trees.",
+   "key_sha256": "04ea7b1a2c2d7a364ac0a75921f3590eef74d59cc9e0ca11f6f79f738fe3636d",
+   "note": "The source says \"Nest locations are […]\"; the line keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Nesting/p1/s9",
+    "wp:Nesting/p1/s9"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "f7f4b49161f853125c7d0fda64238fbbd8579da4f1d1afc97c7a1713d357d37d",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a stand-in for the word, and the food sentence names \"small insects\".",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s. Canada is not filled: the sentence names only one city there, Vancouver, where the range begins. Central America, named in the second line below, is not filled beyond Guatemala, where the sentence ends the range. North America, named on this page only to say how small the bird is, is not filled as a whole.",
+   "key_sha256": "3e7482743945526618edaa5f6e9bcb4db86d5b9c2dd9020a4ccc168fdfccb61c",
+   "note": "The range sentence names only Vancouver in Canada, as the start of the range, and ends at \"to Guatemala\". Central America and North America appear on the page only in the black-cheek line and the size line, and the map fills only the United States (main part), Mexico and Guatemala.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Western United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "76ef160b98955fa7d6c1e03f574ae6855f7d486a73d3cd08e215908f1d147b50",
+   "note": "\"Its range stretches ... south through the […]\" says the bird lives there. Under the rule, a part (the western US) fills the land whole.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “highlands of Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "30daa9f7171abdee6d349431f1a952c42fc610670619f176f793df40cb7e1106",
+   "note": "\"the highlands of Mexico\" is named as part of the range. Under the rule, a part fills Mexico whole.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "a55a1da48990eaa5bfae378d18c7bda6a4f97a4af1403f16dc203ef4c9376d1f",
+   "note": "Guatemala is named only as the end point (\"... to Guatemala\") of the range. It is unclear whether this end is inside the range or only a limit, though the most natural reading includes it.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hanging nest for the whole family",
+   "key_sha256": "93b40f3f6785c51d92b114dd1009f0eac8781d33b2d4e3dda4c52873bd60d81c",
+   "note": "The grounds say \"the entire bushtit […] the breeding season, which is what the title says.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:lead/p3/s2",
+    "wp:Nesting/p1/s9",
+    "wp:Nesting/p1/s9",
+    "wp:Nesting/p1/s2",
+    "wp:Nesting/p1/s6",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has:",
+   "key_sha256": "e84f6281353e6ad8ca6b27c1d472b1567fcc6e2ac83c95b1a3a653f56908a48c",
+   "note": "The quotation is from Audubon, The Birds of America, vol. 2, 1840–44, p. 161: a book, with the years 1840–44 as the label gives them.",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birth weight, on Wikidata",
+   "key_sha256": "1dc21fd02da3d9662f0bccede0c3b34de5e104f7e5fb9296ac9f63afae5bcf1b",
+   "note": "Wikidata says \"mass: 0.72 gram; ... has role: birth weight\", which matches the row name and its value.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3006f218d79473e42e7a381ee8336550c8ecc155b63dcc2e37d95606449c3fb7",
+   "note": "Everything under the title is about size or appearance: length, weight, the Wikidata birth weight of 0.72 g, colour and shape, and the difference between the sexes. The title claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "size21",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s4",
+    "size22"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of 1840–44:",
+   "key_sha256": "49373e435d5b0f0c3622863770192441d657e8270bd2242e6604dbaf4dcfe5d0",
+   "note": "The quotation 'nine in number' is from Audubon, The Birds of America, vol. 2, 1840–44, p. 161, so 'a book of 1840–44' names the right kind of source and the right years.",
+   "rests_on": [
+    "size8"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the words before it claim no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Usual height of nest sites: 1.25–7.5 m",
+   "key_sha256": "908eb8b7811b186749fdf305c029f803e51500097411b9c3bd270ecd13abd8e1",
+   "note": "The source gives \"ranging in height […]\". Calling 1.25–7.5 m the usual height matches the source, which sets it against the rare 15 m.",
+   "rests_on": [
+    "wp:Nesting/p1/s9"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Nests are typically on the trunks or the branches of trees.",
+   "key_sha256": "00ff7e3e5b08642da08721e2478e140d74c390b91e1f3884ea6327959bb9e040",
+   "note": "The note restates \"Nest locations are […]\" and keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Nesting/p1/s9",
+    "wp:Nesting/p1/s9"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s. Canada is not filled: the sentences name only one city there, Vancouver, where the range begins. Central America, named in the second line below, is not filled beyond Guatemala, the one land of it that the sentences name. North America, named on this page only to say how small the bird is, is not filled as a whole.",
+   "key_sha256": "b8209747dc350c9990c5c2a64de960479ff93e74fba476e3c41498559d624ccf",
+   "note": "In Canada the sentences name only Vancouver (\"from Vancouver in Canada\"), and in Central America they name only Guatemala. North America appears only in \"one of the […]\". The map's legend does not fill Canada or the rest of Central America.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Behavior/p1/s3",
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "25f98a20208fc65deedb9177a01553de6163ee1c0812a850a0554e1799b5bf4f",
+   "note": "The sentence \"It lives under […] ... southern Mexico, and Guatemala\" names Guatemala without a hedge as part of where the bird lives.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "91431bee4246721d2d85d1fa868131cc33c1cdf319f883e96698dd181276ec5f",
+   "note": "Everything under the title is about size or appearance: length 100–110 mm, weight 4.5–6 g, Audubon's 'Length to end of tail 4½ inches', 'mostly gray-brown […]', and the eye colours of male and female. The 0.72 g Wikidata mass, marked as birth weight, is also a size figure, so 'Size and look' claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "size21",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Mexico and the main part of the United States are each filled whole, though the sentence names only a part of each.",
+   "key_sha256": "a50c2bbd9c2c3dd0c435869a2ddd9c665328ec094d7c44401c029686cf2b02aa",
+   "note": "The legend maps \"Western United States\" to United States (main part) and \"highlands of Mexico\" to Mexico, so both are filled whole from words that name only a part of each, as the line says.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psaltriparus minimus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s. Mexico is filled whole for its highlands, and the main part of the United States for its west. Canada is not filled: the sentences name only one city there, Vancouver, where the range begins. Central America, named in the second line below, is not filled beyond Guatemala, the one land of it that the sentences name. North America, named on this page only to say how small the bird is, is not filled as a whole.",
+   "key_sha256": "8ce9e969b1cf85e79a8f3b101ca572fe77005df1369910308fa1e64e8cfb68fb",
+   "note": "The fills rest on two sentences (\"Its range stretches […]…\" and \"It lives under […] Canada is named only by the city of Vancouver. Central America appears only in the black-cheek line, which plausibly is the second line below; North America appears only in \"one of the […]\"; the map fills just the United States (main part), Mexico and Guatemala.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Behavior/p1/s3",
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  }
+ ]
+}

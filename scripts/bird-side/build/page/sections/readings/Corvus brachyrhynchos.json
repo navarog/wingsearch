@@ -1,0 +1,988 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American crow is highly intelligent, as the other birds of its family are, and it can adapt to the places where people live.",
+   "key_sha256": "855b190b9614f17a4940fe08157888f84e3db6730308f1599f9351d5a256d747",
+   "note": "Grounds: 'highly intelligent, similar […]'; the line restates this, and Corvidae is its family.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls the crow an extremely shy bird: it had found that being familiar with man was in no way to its advantage.",
+   "key_sha256": "29b8af57974d4eb00a6532101749d4fb5ad0a6c6e23d17a5dd33a60711487672",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44: 'an extremely shy bird, having found familiarity with man no way to his advantage'. The line matches the words and the years.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crows can remember people and know them again by their looks.",
+   "key_sha256": "6bdf9ed575c4c4e56c46d7b91eae7ff61cd463d9f73daf38baad01947fa00005",
+   "note": "Grounds: 'They can remember […].'",
+   "rests_on": [
+    "wp:Description/p5/s5",
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brain weight set against body weight comes out the same for crows as for humans.",
+   "key_sha256": "76a41f93906ff3b99041bb04176bed948b75f777616f4cc3c740e6cc2b44f832",
+   "note": "Grounds: 'They have the […].'",
+   "rests_on": [
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only a few kinds of bird have been seen to use tools, and to alter them, to get at food. This crow belongs among them.",
+   "key_sha256": "f8cbaead2edc4a5c1b06a04ec7972734bdfed11a240cf545aa7514ee484289d2",
+   "note": "Grounds: 'one of only […]'. The 'only a few' is the source's own.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not born with the skill, unlike the Hawaiian crow and the New Caledonian crow. According to a study of 2023, female crows have been seen to be the better tool users.",
+   "key_sha256": "9f7e2964afb50414aef4974d9c0a4f3668c403caec8854522d1566e51abe8cd8",
+   "note": "Grounds: 'unlike the Hawaiian […]' and 'Female crows have […].'",
+   "rests_on": [
+    "wp:Intelligence/p1/s4",
+    "wp:Intelligence/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 40–53 cm",
+   "key_sha256": "c4ded9acca79d9f4e3cec9dcecc3196a911a27ed6a7a321b1e328d1207b0b02a",
+   "note": "Grounds: 'They measure 40 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 85–100 cm",
+   "key_sha256": "da8c093cb8ed0632fe97d4473e0ab9b9466f5f5d669cb606ca6cca02ebcd0962",
+   "note": "Grounds: 'the wingspan ranging […]'. The page names the wingspan, not the wing chord.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 316–620 g",
+   "key_sha256": "0f9bb7ad73acad42194c323452a1a4076ec1d11a5ed58597c72f13d7e642f728",
+   "note": "Grounds: 'The body mass […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 3–5.5 cm",
+   "key_sha256": "8e672473c107ecb0014f47f41565d030c8d12f38a7d96d2bbdb2e64cf01cff76",
+   "note": "Grounds: 'The bill length […]'. Leaving out 'varying strongly according […]' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are black all over, with a shimmer: the article calls them iridescent. Its bill, feet and legs are black too.",
+   "key_sha256": "b77d8cf9f56e0fa960fd3d99b90c65a3ca88e4fec82a8a73389fb122eade7aac",
+   "note": "The grounds say \"iridescent black feathers […]\" and \"Its legs, feet […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "tell1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Common ravens are distinctly larger. When one flies too far off for its size to be judged, its tail, shaped almost like a lozenge, and its larger-looking head give it away. Ravens also soar for long spells; a crow seldom keeps its wings still for longer than a few seconds.",
+   "key_sha256": "5c9de1bf39b3bcaf3c468b2a7da321478c4aaaee81b84adb070bf82e157ca2fb",
+   "note": "The grounds say \"distinctly larger common ravens\", \"almost lozenge-shaped tail\", \"larger-looking heads\" and that they are seen \"at a distance […]\". They also say \"rarely fly more […]\", which the line keeps, including its hedges.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in almost every kind of country: towns and big cities, parks, farmland, open woods and wilderness. Only the tundra is without it.",
+   "key_sha256": "5858b03bd2d810ed1924116b72ca659086350cc927fd6a6194435d4d6aec5358",
+   "note": "The grounds say \"virtually all types […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the past hundred years more trees have grown across the Great Plains, because fires were kept down and trees were planted. That helped the crow to widen its range, as it helped other kinds of bird, the barred owl among them.",
+   "key_sha256": "ca0c88a181476990fc6e2211ce95bbf6f99c9533948d897ef3c13005175b6f0c",
+   "note": "The grounds say \"increase in trees […]\", including that of the barred owl.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore. It will feed on fruit, seeds, grain of various kinds, nuts such as almonds and walnuts, eggs and nestlings, fish stranded on the shore, carrion, people’s food scraps, and every type of invertebrate.",
+   "key_sha256": "c7ef9d8dbe0fc7f96542f4cb259ab72ea428fd4f6c550381a4b32d6f89bfc162",
+   "note": "The grounds say \"omnivorous\", and every food the line names is in the source's list, including \"invertebrates of all types\". Leaving things out is no fault.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an active hunter as well: it catches frogs, mice, young rabbits and other small animals. In autumn and winter it depends more on acorns and nuts.",
+   "key_sha256": "6ae4ea5a207fa817ce3526a5d756b36b56267ccd4e2d9466013462ad7e3317bd",
+   "note": "The grounds say \"active hunters and […]\" and \"In the winter […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it is as fond of snakes, frogs, lizards and other small reptiles as of fruits and seeds, and treats worms, grubs and insects as dainties; if hard pressed by hunger, it will even eat rotten carrion.",
+   "key_sha256": "a5da1cb0705f85dfc4afddb03cf5a4d97202a33f62d3acde1c34b518f3455b46",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44, says \"equally fond of snakes, frogs, lizards, and other small reptiles\", calls worms, grubs and insects \"dainties\", and says \"if hard pressed by hunger ... even putrid carrion\". The kind of source and the year match.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "6b872b372fadc126777d25852ecf07f6a21dbab77b93f4e0e6a7995eadbf8f7e",
+   "note": "The grounds say \"Three to six […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 18 days",
+   "key_sha256": "063e21b11adb3b8c785da8d77aee5f94ef1fbea695e99645f4447f7ff1c9ccbb",
+   "note": "The grounds say \"incubated for 18 days\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "After hatching, the young have usually fledged by […]",
+   "key_sha256": "fac24c60138d6ef83ff8dbbe065d31cd2d392bed07e4c1b723c9352c9af4ae44",
+   "note": "The grounds say \"usually fledged by […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds a bulky nest of sticks. Nearly always the nest is in a tree: many kinds are used, large conifers too, but most often an oak. Sometimes it is in a big bush; a nest on the ground is very rare.",
+   "key_sha256": "f204f8426014c1de6770e09e6fa0f5f27e43f8b34e73aff61a224c009fb1323c",
+   "note": "The grounds say \"bulky stick nests […]\" and \"a wide variety […]\". The line keeps every hedge.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 describes the nest: dry sticks woven with grasses on the outside, a thick plaster of mud or clay inside, and a lining of fibrous roots and feathers.",
+   "key_sha256": "4390ad3f01a3e2ebd42715e12ecf3b1e02f2b359f0cc6765327c2cbb72e3a2bc",
+   "note": "The line matches \"formed externally of dry sticks, interwoven with grasses ... within thickly plastered with mud or clay, and lined with fibrous roots and feathers\" (Audubon, 1840–44).",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls the eggs pale greenish, spotted and clouded with purplish-grey and brownish-green.",
+   "key_sha256": "6bca9b995802289c656aa6c3d478674f27f9e186fb5df57b5f8d216f26f0cd1e",
+   "note": "The line matches \"of a pale greenish colour, spotted and clouded with purplish-grey and brownish-green\". Leaving out the clutch size is no fault.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "fam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mated pair and its young of several breeding seasons form a big family, of up to 15 birds, that stays together for many years. Young of an earlier nesting season usually stay to help raise the new nestlings.",
+   "key_sha256": "e295d76c236084edb4dcef9e0552915ed4c3b503cac28514ad1b1706a71b7a10",
+   "note": "The line matches \"large families of […]\" and \"will usually remain ... to assist in […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "fam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A crow is at least two years old before it can breed. Most wait four to five years before leaving the nest to breed.",
+   "key_sha256": "daf8114905fcb79556dad716fe71ca84d9adcf6bf87522a4118f8aaff20c927c",
+   "note": "The line matches \"do not reach […]\" and \"Most do not […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4",
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild crow’s average life: 7–8 years",
+   "key_sha256": "96918d2bfaa747432efe509b671511c844f00c593bcf9fc818de550ab633048b",
+   "note": "The figure and its name match \"The average lifespan […].\"",
+   "rests_on": [
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "life-captive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Captive birds have reached: up to 30 years",
+   "key_sha256": "03a1d3ad2439b301d6021003619c0b5db2ff9318fdce0e7a4a63e32828a21e12",
+   "note": "The figure and its name match \"Captive birds are […].\"",
+   "rests_on": [
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 writes the cry as “cāw, cāw, cāw”. It says the cry is like the distant bark of a small dog, and different from the European Carrion Crow’s.",
+   "key_sha256": "1da0386934bdcd02cd15819cc7fdc4d6f7396f0d76944f7dd5ead372d4484c6a",
+   "note": "The line matches \"may be imitated by the syllables cāw, cāw, cāw, being different from the cry of the European Carrion Crow, and resembling the distant bark of a small dog\".",
+   "rests_on": [
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While giving its usual call, a crow usually thrusts its head up and down. It can make a wide range of other sounds, and sometimes copies noises of other animals: other birds too, such as barred owls.",
+   "key_sha256": "240e61cf22860e210bfce904a58ff11518d71bac7f012b6182092a07d00036c8",
+   "note": "The line matches \"Usually, the birds […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "For the book’s “almost every portion of the Union” the map fills the United States whole, without Alaska and Hawaii. The book’s other words are limits and directions and fill nothing of their own: “About this map” lists them.",
+   "key_sha256": "618b9c6c84296d473be7ba9a92b93d5b06359c5cd6898281124abee68cfaee26",
+   "note": "\"The Union\" of 1840–44 did not hold the whole of today's main United States, and the book goes west only \"probably as far westward as the Pacific Ocean\". So filling the whole main part takes in lands its words do not cover. Also, \"Congregates ... in the Southern and Western States during winter\" says where the bird winters; it is not only a limit or a direction, as the line claims.",
+   "rests_on": [
+    "range6",
+    "habitat7",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found across much of North America: in Canada from the Atlantic Ocean across to the Pacific, on Saint-Pierre and Miquelon (French islands), southward across the United States, and on into the north of Mexico. It has been recorded in Bermuda too, since 1876.",
+   "key_sha256": "14f372f75c1f7fc1b5cfc978a748067a13909111f882a8575315f58460b22070",
+   "note": "Every part matches: \"throughout much of […]\", and \"recorded in Bermuda […]\". Leaving out the tundra exception is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most of the United States it stays the whole year. Most of Canada’s crows move some way south for the winter.",
+   "key_sha256": "3a938e85f2a252145739b2174d4f0f66ed07720f07de93264524e751e41ad6a7",
+   "note": "Matches \"a permanent resident […]\"; both hedges (\"most\", \"some distance\") are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they are not nesting, these crows often gather for the night in big shared roosts: thousands of birds, or even millions.",
+   "key_sha256": "da19f963469cd7c2c469c5815a7c508545ebd8bc524bed0d0e80ae2b06685df8",
+   "note": "Matches \"Outside the nesting […]\"; the \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44: in winter it gathers in immense numbers in the Southern and Western States.",
+   "key_sha256": "df2d86f37e48f365311724d2e9cb8e7a84edda459a3217e97500bc9b9522d5d8",
+   "note": "The ground is Audubon's The Birds of America, vol. 4, 1840–44, so \"a book of 1840–44\" is right. It says \"Congregates in immense numbers in the Southern and Western States during winter.\"",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an estimate of BirdLife International there were around 31 million American crows in 2012. Being intelligent and adaptable has shielded the bird from threats; it is counted as a pest of farming instead.",
+   "key_sha256": "5dfce080cf2710ab775df016ec7a951dfbcb5bedd86d6124b6c9a9e55fcf34e7",
+   "note": "Matches \"In 2012, BirdLife […] ... around 31 million\" and \"intelligence and adaptability ... have insulated it […].\"",
+   "rests_on": [
+    "wp:Status_and_management/p1/s2",
+    "wp:Status_and_management/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have killed crows in large numbers, for sport and in organised campaigns to wipe them out. One in Oklahoma dynamited 3.8 million birds between 1934 and 1945; it hardly changed crow numbers, did not lessen the damage to crops, and was stopped as useless.",
+   "key_sha256": "1bc5219840662843a4faf2b51de6b798a745740c890c4c841e5eb8fb34dca149",
+   "note": "Matches \"both for recreation […]\", and \"effect on populations […].\"",
+   "rests_on": [
+    "wp:Status_and_management/p2/s1",
+    "wp:Status_and_management/p2/s7",
+    "wp:Status_and_management/p2/s8"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "American crows die easily of the West Nile virus, a major killer of crows. The virus was brought to North America by accident in 1999.",
+   "key_sha256": "699800fa2181b722683de3602e526d8fc390dede43d4ef6141b82a3c9fc8153d",
+   "note": "Matches \"succumb easily to […]\", and \"accidentally introduced to […]\".",
+   "rests_on": [
+    "wp:West_Nile_virus/p1/s1",
+    "wp:Description/p6/s3",
+    "wp:West_Nile_virus/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A crow cannot pass the virus directly to a person.",
+   "key_sha256": "924478b27246e66e7397d8ebed31a0052f1ea059a7f9c224121c34ca19f22236",
+   "note": "Matches \"Crows cannot transmit […].\"",
+   "rests_on": [
+    "wp:West_Nile_virus/p1/s9"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "wnv45",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated fall in crow numbers since 1999: up to 45%",
+   "key_sha256": "a0209722b8c5151b150a8a8a9c8e39e43562639752b6a4e3b0c1a04d4df9eb6d",
+   "note": "Matches \"It is estimated […]\"; both \"estimated\" and \"up to\" are kept.",
+   "rests_on": [
+    "wp:West_Nile_virus/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "wnv72",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Local losses in one season: up to 72%",
+   "key_sha256": "132d62d1c449582aea7c703f1f7f3c648baf6057c84f5febc4ad16fe087b703c",
+   "note": "Matches \"local population losses […]\". The \"appear\" hedge in the source applies to mortality being higher than in other birds, which the line does not claim.",
+   "rests_on": [
+    "wp:West_Nile_virus/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one example, a group of crows robbed a northern river otter of a fish: one bird drew the otter’s attention by pecking its tail, and others swooped down and made off with the fish.",
+   "key_sha256": "909e817b15a17f5750b643dc29061d91ebc67480f3ac9d837b60be9c1f561bff",
+   "note": "The ground says one crow \"pecked the otter's […]\". The line rewords this and adds nothing.",
+   "rests_on": [
+    "wp:Intelligence/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Play is another thing these crows are noted for. One example: snowboarding, with tree bark.",
+   "key_sha256": "175ce24b4538f0400cf6322881daa5722a9c8cedeb60fb7de2760938f88c3d37",
+   "note": "The ground says crows \"have also […]\", which matches the line.",
+   "rests_on": [
+    "wp:Intelligence/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls this the crow’s most remarkable feat: like the Jay, it pierces an egg neatly with its bill, so as to carry it off and eat it in safety.",
+   "key_sha256": "e298335a45b5689e2a611e74be03794662cb07f6e6f4335a11d550f418a679bf",
+   "note": "Audubon, Birds of America vol. 4, 1840–44: \"most remarkable feat… the nicety with which it, like the Jay, pierces an egg… to carry it off, and eat it with security\". The line keeps the meaning, and the source kind and year are right.",
+   "rests_on": [
+    "food11"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name means “short-billed crow”. It comes from Ancient Greek: brachy- is “short” and rhynchos is “billed”. Christian Ludwig Brehm, a German ornithologist, described the bird in 1822.",
+   "key_sha256": "f65fd3fdaada3d68a9dfb59cc117bcca0e7a34e0cab7d330c7e2a8e3c3da7106",
+   "note": "The grounds give \"literally 'short-billed […]'), and \"described by German […]\". The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “The American Crow” and gives the scientific name Corvus americanus. The article’s is Corvus brachyrhynchos.",
+   "key_sha256": "7da8e791785b34fdc5bd5b690a4bcfcc4ed8f23575b7423448cbd53b15f46c6d",
+   "note": "The book's heading reads \"THE AMERICAN CROW. CORVUS AMERICANUS.\" (1840–44), and the article gives \"Corvus brachyrhynchos\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the bill is varies strongly with the place.",
+   "key_sha256": "5c8b7e9736a3f04311140eb5866eeee155b8fcd1aad0f5f40b647fc3d3ab4118",
+   "note": "The ground says of the bill length: \"varying strongly according […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All four words are Wikipedia’s.",
+   "key_sha256": "5f766d36ce85223438ccc8bddb87094dc9796ea8bf8b1616b54927ee9b2bc7f7",
+   "note": "The picture is a scarab beetle, judged a stand-in for \"insects\". The words insects, seeds, acorns and frogs all stand in the cited Wikipedia sentences.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:lead/p3/s3",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Southern Cape of the Floridas to the extremities of Maine, and probably as far westward as the Pacific Ocean”, and the map does not draw it: limits (“from … to”, “as far … as”), not lands of their own; the last is an ocean, and comes with a “probably”.",
+   "key_sha256": "0c2a843c60412d1dca2b62bc22851b97659aec4f5bd57b78fe586ab78bae5fdd",
+   "note": "Under the stated rule, \"from the Southern Cape of the Floridas to the extremities of Maine\" are limits of \"almost every portion of the Union\", not places named on their own. \"probably as far westward as the Pacific Ocean\" is hedged and names an ocean.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Generally distributed from the Gulf of Mexico to Columbia river; throughout the interior, and along the coast, northward to lat. 55°”, and the map does not draw it: limits and directions, with no land’s name: a gulf, a river, the interior, the coast and a line of latitude.",
+   "key_sha256": "1945081354e7f0b1aea9d73eb45ecb5534dcd73f70b241af44810cdec3791ab6",
+   "note": "The quoted words name only the Gulf of Mexico, the Columbia river, \"the interior\", \"the coast\" and \"lat. 55°\". These are limits and directions, with no land of the map named.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Southern and Western States during winter”, and the map does not draw it: parts of the Union told by directions (“Southern”, “Western”), not the names of lands.",
+   "key_sha256": "803b9ef144a87d83132666ad3ca33571a293642492d32e04a39b5dfea9195ea8",
+   "note": "\"in the Southern and Western States during winter\" gives regions only by direction and names no state.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, are filled from a book of 1840–44, which has the bird breeding in almost every part of “the Union”. Canada, Mexico and Saint-Pierre and Miquelon are filled for one sentence of Wikipedia’s, each whole, though that sentence names only the north of Mexico and the article has no crows on the tundra. North America as a whole is not filled: the article says “much of” it. Bermuda, where the first line below says only that the bird has been recorded, is not filled either. The winter gatherings of the last line have no fill of their own.",
+   "key_sha256": "38662a040c8e0f192b22c226b189f8335485ec36916bdf235a1e86411556e551",
+   "note": "The note matches the map line (Lives: Canada, Saint Pierre and Miquelon, Mexico; Breeds: United States (main part)) and the grounds. It rightly says the sentence names only \"northern Mexico\", that the article says \"much of North […]\", and that Bermuda is only \"recorded … from 1876 onwards\".",
+   "rests_on": [
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “They breed in almost every portion of the Union”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "37a77121e44217d3906eb33a003907ce62ea0bb1529cfcd22faecdac32d5eea3",
+   "note": "The book says \"They breed in almost every portion of the Union\", and \"the Union\" is an older name for the United States, so Breeds fits. The Union of 1840–44 was smaller than today's main part and the westward reach is only \"probably\", but under the rule a part filling the whole is no fault.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2c483de5f1dedc1940e79c2383052135c29ec54ffc0f1617d06c0278b059b8e",
+   "note": "The range extends \"from the Pacific […]\" with no hedge, so Lives fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Saint Pierre and Miquelon” is filled and listed under “Lives”, for these words of Wikipedia’s: “Saint-Pierre and Miquelon”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "048e7d7e5ac59b46be890ccdaf562e077bb6459a6984da1972ce99c2df4d2a0c",
+   "note": "The range extends \"on the French […]\", which names the land as a place of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5043814fde4283d04f249cf8e3463317d2df75ea50b7f15a6e6bb9e3a3f491e3",
+   "note": "The range extends \"into northern Mexico\", which is a part of the land, and under the stated clause a part fills Mexico whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3cc3f00d9dd490886424779a54527be4f6547f2e2c6cb98b58653d81f10ea2e7",
+   "note": "\"considered a species […]\" states no other Red List status and no year.",
+   "rests_on": [
+    "wp:West_Nile_virus/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1905d47155e02da59070e0e71fe825ee1fe6c2ac126e877250826c8bf40b2a84",
+   "note": "\"the least concern […]\" states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_management/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The clever crow",
+   "key_sha256": "01eaa6c26b653bbfe174c96a6ad663de2e2564765a32fee9ca927a3fe3664d15",
+   "note": "The part rests on \"highly intelligent\", \"Crows have been […]\", the tool use and the memory of faces. \"The clever crow\" claims no more than these say.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:Description/p5/s5",
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s1",
+    "wp:Diet/p1/s6",
+    "wp:Intelligence/p1/s4",
+    "wp:Intelligence/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1539d68c49b618cad9e0475aba92ef43e4a99eaa070f6fc4e748bfd61267bf6a",
+   "note": "\"They measure 40 […] … in length\" is what the row named \"Its length\" shows.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "40675ebd0a5ff3feda3e429b4e107f3acc8924210f06cafaa06eec235d4d7993",
+   "note": "\"wingspan ranging from […]\" is the spread wings, not the wing chord.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "798ca420bdf803a36a244c56d6f213d547f77ae221970d8e64d7bd6c50507d0b",
+   "note": "The title stands over the length, wingspan, mass and bill figures, the black plumage, legs, feet and bill, and the way to tell it from ravens. All of these are size or look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says:",
+   "key_sha256": "b5052e37f03f3b4dac02b1de03aa5c087b425d4bedadcf5c221332f4f464aba6",
+   "note": "The quotation is from Audubon's 'The Birds of America', vol. 4, 1840–44, a book of those years. The title says only that a book of 1840–44 says this.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most usual call, in Wikipedia’s words",
+   "key_sha256": "df3753b60aab5e2e898fae4a052fd4d05be6bb39034e25a91f1a63d3ed42da5e",
+   "note": "The words under it are Wikipedia's own sentence: 'The most usual […].'",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Family life and voice",
+   "key_sha256": "9fedba0232fef220f9ec284eb96778e382fc36ce2e25d7bf5567c04c523b0d8c",
+   "note": "The title stands over the family groups, breeding age, lifespan, the usual call and other sounds, including Audubon's cry. That is family life and voice, with lifespan loosely under it, and the title claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4",
+    "wp:Reproduction/p1/s5",
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s2",
+    "wp:Description/p2/s1",
+    "voice6",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "For the book’s “almost every portion of the Union” the map fills the United States whole, without Alaska and Hawaii. That is more land than the book is sure of: toward the west it says only “probably as far westward as the Pacific Ocean”. The Southern and Western States, where the book has the crow gathering in winter, get no fill of their own. “About this map” lists the book’s words that are not drawn.",
+   "key_sha256": "5a873a376b411552e4da9162f7bc28d715b814a6783709684a4e7b973031936d",
+   "note": "Most of the line matches its grounds. The legend fills only \"United States (main part)\" under Breeds, the quotes of \"almost every portion of the Union\" and \"probably as far westward as the Pacific Ocean\" are exact, the winter words get no fill, and the map's text lists them as \"Named in the book, not drawn\". But the grounds do not show a part of the page named \"About this map\", and they do not say that \"main part\" means without Alaska and Hawaii.",
+   "rests_on": [
+    "range6",
+    "habitat7",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "For the book’s “almost every portion of the Union” the map fills the main part of the United States whole. That is more land than the book is sure of: toward the west it says only “probably as far westward as the Pacific Ocean”. The Southern and Western States, where the book has the bird gathering in winter, get no fill of their own.",
+   "key_sha256": "411a966f163eff8f0117c7bed9ca3d583ac953ba3ed502542bbd5426322ff7e7",
+   "note": "The legend does fill 'United States (main part)' as Breeds for 'almost every portion of the Union', and the Southern and Western States ('Congregates … during winter') get no winter fill. But the claim that toward the west the book 'says only' the hedged 'probably as far westward as the Pacific Ocean' is not fully carried: p. 92 says without a hedge 'Generally distributed from the Gulf of Mexico to Columbia river', though that speaks of range, not breeding.",
+   "rests_on": [
+    "range6",
+    "habitat7",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map fills the main part of the United States whole, though the book says “almost every portion of the Union”. The Southern and Western States, where the book has the bird gathering in winter, get no fill of their own.",
+   "key_sha256": "a3c8be327885a34e8c58a8eeef7309e65640ec3e8ba88c701b5d2d87fac752d1",
+   "note": "The legend fills “United States (main part)” under Breeds for “They breed in almost every portion of the Union”. The map text lists “in the Southern and Western States during winter” as “Named in the book, not drawn”, and the book’s “Congregates in immense numbers … during winter” carries “gathering in winter”.",
+   "rests_on": [
+    "range6",
+    "habitat7",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "It is an omnivore. It will feed on fruit, seeds, grain of various kinds, nuts such as almonds and walnuts, eggs and nestlings, fish stranded on the shore, carrion (animals found dead), people’s food scraps, and animals without a backbone, of every type.",
+   "key_sha256": "7794768ff97642bfb95a98b6a797b41517ef0bddb18049a7df436fff639de559",
+   "note": "Every item matches the grounds: \"omnivorous\", \"invertebrates of all […]\". The glosses (\"animals found dead\", \"animals without a backbone\") are plainer words only.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus brachyrhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All four words are Wikipedia’s.",
+   "key_sha256": "258e4f4d9152b37ca1b3e02cc9cbd99a85f39328600947dde77689f210bd2dce",
+   "note": "The words insects, seeds, acorns and frogs each stand in Wikipedia's sentences (\"feeding on insects […]\"). The insects picture was judged a stand-in (a scarab beetle), which the note honestly says: \"A beetle stands for insects\".",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:lead/p3/s3",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s3"
+   ]
+  }
+ ]
+}

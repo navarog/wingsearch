@@ -1,0 +1,51 @@
+{
+ "id": "coues1903-2-leaf237",
+ "volume": "coues1903-2",
+ "leaf": 237,
+ "page": "757",
+ "page_from": "the scan data",
+ "source": "keytonorthameric02coue/n236_w1200.jpg",
+ "source_sha256": "61ff4d1560f93c9cf653861c736fa0997dcf7740f747e3ab375d5554a6d9ae23",
+ "source_size": [
+  2230,
+  3657
+ ],
+ "box_set_by_eye": [
+  1351,
+  1046,
+  2141,
+  1982
+ ],
+ "cut": [
+  1356,
+  1090,
+  2107,
+  1969
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0003
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-2-leaf237.webp",
+ "size": [
+  480,
+  562
+ ],
+ "bytes": 27276,
+ "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+ "lettering": "From Tenney, after Audubon (in the caption)",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; the maker is not named (the caption says “From Tenney, after Audubon”: the cut is taken from Tenney's book and copies a picture of Audubon's; who drew or cut the copy is not named, and no name was read on the cut)",
+  "makers": [],
+  "published": 1903
+ }
+}

@@ -1,0 +1,734 @@
+{
+ "bird": "Egretta thula",
+ "slug": "snowy-egret",
+ "name": "Snowy Egret",
+ "sources": {
+  "wikipedia": "Snowy_egret",
+  "wikidata": "Q59785"
+ },
+ "why": [
+  "The lead is the plume hunt: the article’s opening and its part on the status both tell that the bird was hunted for the plumes worn on hats, how low that brought it, and that it came back. The praise of its white plumage in the book of 1888–89 stands beside that.",
+  "The article gives the clutch and the two stretches of days in sentences, so Nesting carries figures and a ruler. Its length, weight and wingspan stand only in a list, so Size and look is told in lines, with the book’s measures in the book’s own words. The book gives the bird few words; each kept passage is used. The map is the book’s two continents, with three places from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hunted for its plumes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small white heron was once hunted for its plumes, which were much wanted for decorating women’s hats.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The hunting brought the species down to dangerously low numbers.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The trade in plumes stopped in North America in 1910. In Central America and South America it lasted some time longer.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Since then the bird’s numbers have recovered.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A book of 1888–89 calls it “a very pretty bird in its dazzling white plumage”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is white all over, but for the yellow lores (the patch between bill and eye), its long black bill, its black legs and its bright yellow feet.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Young birds have duller legs, of a greenish colour.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its nape, the back of the neck, and its neck carry shaggy long plumes. These are called aigrettes.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A book of 1888–89 describes it as white above and beneath; the adult has a long crest at the back of its head and lengthened plumes on its back.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "The book of 1888–89 also gives it a black bill that is yellow at the base, yellow toes, and these measures:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "meas-book",
+      "quote": "size1",
+      "from": "whole length 24·0 inches",
+      "to": "tail 4·0"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wetlands of many kinds: marshes and salt marshes, pools, estuaries, and the banks of rivers and lakes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is missing from high altitudes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "snakes"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats fish, frogs, toads, snails, insects and worms, earthworms especially. Crustaceans such as crayfish, shrimp and crabs are on its menu too, and so are small reptiles such as snakes and lizards.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "In shallow water it stalks its prey. It often runs or shuffles its feet; it sways its head, flicks its wings or makes its bill vibrate, and that brings the prey into view.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hunt1b",
+      "say": "It may also wait without moving and ambush its prey, or go after insects that domestic animals have stirred up in open fields.",
+      "on": [
+       "wp:Diet/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6",
+        "unit": "eggs",
+        "as": "Up to six pale bluish-green eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "How wide a nest may be",
+       "stat": {
+        "id": "width",
+        "fig": "38",
+        "unit": "cm",
+        "as": "38 cm",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The eggs hatch after",
+        "stat": {
+         "id": "hatch",
+         "fig": "24",
+         "unit": "days",
+         "as": "about 24 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Leaving the nest, after",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "22",
+         "unit": "days",
+         "as": "about 22 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The male takes a territory and starts on the nest, which is built in a tree, among vines or in thick undergrowth.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The female finishes the building, with materials that the male brings her.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The nest is made of twigs, grasses, sedges and rushes, of Spanish moss and of similar things.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "The eggs are pale bluish-green. At hatching the young wear a coat of white down.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1888–89 calls it more active and more social than most herons: it was usually seen in small flocks, and often in the company of ibises and other aquatic species.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It breeds in mixed colonies. Among its neighbours there may be roseate spoonbills, glossy ibises, night herons, great egrets, cattle egrets, and herons of two more kinds, the little blue and the tricolored.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "To win a mate the male puts on an elaborate display. In it he calls, tumbles and dives, displays in the air, raises his bill and dips up and down.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-north-america",
+       "con-south-america"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "North and South America",
+       "to": "North and South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "common on the pampas",
+       "to": "common on the pampas"
+      },
+      "why": "plains, which the map cannot fill by themselves: no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "does not range so far south as Ardea egretta",
+       "to": "does not range so far south as Ardea egretta"
+      },
+      "why": "a limit, told by how far south another bird ranges; the words name no land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Both continents are filled whole for the book’s line “North and South America”, though its account speaks of “all the warm portions” of the two. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range2",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-caribbean",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "West Indies"
+     }
+    },
+    {
+     "area": "US-FL",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Florida"
+     }
+    },
+    {
+     "area": [
+      "US-AZ",
+      "US-CA",
+      "US-CO",
+      "US-LA",
+      "US-MS",
+      "US-NV",
+      "US-NM",
+      "US-TX",
+      "US-UT"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "California",
+      "to": "Mississippi"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The two continents are filled from a book of 1888–89 and painted whole, the parts that are not warm included; the book’s account speaks only of “all the warm portions” of them, and the pampas it names are no area of the map. Florida, the West Indies and nine more states are marked for sentences of Wikipedia’s. Iceland, Scotland, the Azores and South Africa, which another line of this page names, are not filled: the bird was a vagrant there, or only recorded.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd1",
+     "rngb",
+     "rng1",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the Americas: North, Central and South. In South America it stays all year, and its range reaches south to Argentina and Chile.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "All year round it is also found in Florida, in the West Indies and in regions on the coasts of Central and North America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Elsewhere in the southern United States the bird is a migrant: it breeds in nine states there, Texas, California and Louisiana among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngb",
+      "say": "A book of 1888–89 calls it common on the pampas and through all the warm parts of North and South America.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nothing in particular is known to threaten it, and its numbers seem to be going up.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The birds are many in all, and they are spread over a very wide range.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A law now protects it in the United States: that country’s Migratory Bird Treaty Act.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Florida, invasive snakes may eat snowy egrets at some stage of the snakes’ growth. Burmese pythons, boa constrictors and green anacondas are among them.",
+      "on": [
+       "wp:Predation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It may “dip-fish”: it flies with its feet just over the surface of the water. It may hover, too.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its species name, thula, was given by mistake: in the Mapudungun language the word means the black-necked swan.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Juan Ignacio Molina, a naturalist from Chile, put it on this bird in 1782.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It has reached Europe as a vagrant: Scotland, Iceland and the Azores. South Africa has a record of it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1888–89 heads its account “Snowy Egret” and gives the scientific name “Ardea candidissima”.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Wikipedia’s article gives the scientific name as Egretta thula.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus name, Egretta, goes back to aigrette, which is what the little egret is called in Provençal French. That word is a diminutive form of aigron, “heron”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is the American counterpart of the Old World’s little egret, a very similar bird. The little egret has settled in the Bahamas.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Fossil snowy egrets have been reported from tar seeps at Talara in Peru and from two places in Florida; they are of the Late Pleistocene.",
+   "on": [
+    "wp:Fossil_record/p1/s1"
+   ],
+   "why": "the age needs explaining to a child of ten, and the three fun facts are things the living bird does or is called"
+  },
+  {
+   "say": "The article also says the bird is generally not found on the coast.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "at odds with the sentence three before it, which has the bird all year in regions on the coasts; Habitat keeps the half on high altitudes, and the doubts say so"
+  },
+  {
+   "say": "A book of 1888–89 says it does not range so far south as “Ardea egretta”.",
+   "on": [
+    "range1"
+   ],
+   "why": "a limit told by another bird’s older name, which no ground in hand explains; it stands in “About this map”"
+  },
+  {
+   "say": "Early in the 1900s fashionable ladies wore the long breeding plumes on their hats, and the hunting was extensive.",
+   "on": [
+    "wp:Status/p1/s1"
+   ],
+   "why": "the lead says the same from the article’s opening; the page ran long"
+  },
+  {
+   "say": "Sometimes it looks for food in groups of mixed species.",
+   "on": [
+    "wp:Diet/p2/s4"
+   ],
+   "why": "the page ran long; Behaviour has the mixed colonies and the book’s line on the company it keeps"
+  },
+  {
+   "say": "The spot right around the nest is defended against other birds.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; the line on the nest keeps who builds it"
+  },
+  {
+   "say": "The newly hatched young are altricial.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "a hard word that the sentence does not explain; the page keeps the white down"
+  },
+  {
+   "say": "Among crustaceans and reptiles the article also names shrimp, crayfish and lizards; among worms, annelids other than earthworms.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "the Food line names all but the other annelids; no picture of the build shows a fish, a snail, a lizard or a worm"
+  },
+  {
+   "say": "The snakes of Florida that may eat it include reticulated pythons, two kinds of rock python, and yellow, Bolivian and dark-spotted anacondas.",
+   "on": [
+    "wp:Predation/p1/s1"
+   ],
+   "why": "a long list; the line names three of the nine"
+  },
+  {
+   "say": "A book of 1888–89 gives the lores as yellow and the legs as black, yellowish behind at the lower part.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s line has the yellow lores and the black legs; the book’s bill and toes are shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the bird’s weight. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Snowy egret”, the revision of 17 October 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Sclater & Hudson, 1888–89, vol. 2, p. 99: none. Wikidata, item Q59785, as it stood on 15 November 2026: no mass.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Snowy egret”, the revision of 17 October 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Sclater & Hudson, 1888–89, vol. 2, p. 99: the length of one wing only (“wing 9·5”); no spread of the wings. Wikidata, item Q59785, as it stood on 15 November 2026: one wingspan, whose only source is a work that this site links and never copies; it is not shown.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: the article has one only in its list of measurements (56–66 cm), which the page does not cite. The 1888–89 book’s “whole length 24·0 inches” is shown in the book’s own words; the packet gives it as a quotation and not as a number, so it is not turned into centimetres.",
+  "The weight and the wingspan stand in the same list of the article and nowhere in a sentence: two notes say “Not shown”. Wikidata’s wingspan rests on a work this site only links; the game card prints another figure. None of the three is shown.",
+  "The clutch: the article says up to six. Wikidata’s “litter size” is 3.2, a number with a fraction and by its look a mean; it is not shown.",
+  "The coast: one sentence of the article has the bird all year in regions on the coasts of the northern and the middle Americas; three sentences on, the article says it is generally not found on the coast. The page shows the first under Range and takes from the second only the high altitudes.",
+  "Bill and legs: the article calls the bill and the legs black; the 1888–89 book adds a yellow base to the bill and a yellowish back to the lower leg. Both are told as what they are; the book’s leg is among the candidates.",
+  "The book’s “occipital crest of decomposed feathers” is told as a crest at the back of the head; what the book means by decomposed feathers is not explained on the page, for no ground in hand explains it.",
+  "The nape is glossed as the back of the neck, and the lores as the patch between bill and eye; the second is the sentence’s own wording, the first is the plain meaning of the word.",
+  "The map, the continents: the book’s line of where the bird is found names North and South America, and the article calls the bird native to both, so both are filled for the book (rule of names: the book names the continent). In the map’s set North America runs from Greenland to Panama and holds the Caribbean; South America holds the Falkland Islands. The book’s account says only the warm portions, and no sentence of the article names Canada, Alaska or Greenland; the line under the map says that the parts that are not warm are painted too. It does not name those lands: a first wording did, and a second reader could not find in its grounds that they lie inside the fill.",
+  "The map’s legend lists the areas of the nine states in the order of the alphabet. In the order of the article’s sentence, the map’s own words for a screen reader would have repeated a row of nine words of the article.",
+  "The map, Wikipedia’s places: the West Indies (the set’s Caribbean) and Florida are marked “All year”, and the nine states where the migrant birds breed are marked “Breeds”, each by the clause “named”. South America is not turned into “All year”, though a sentence says so of it: a sentence does not paint over a land that the book fills. Chile and Argentina, named as the southern end, lie inside the filled continent and are not marked by themselves. The regions on the coasts of two continents are no area of the set.",
+  "The map, not filled: Scotland, Iceland and the Azores (a vagrant there) and South Africa (only recorded), which a fun fact names. The pampas of the book are no area of the set.",
+  "The book’s “Ardea egretta” is another bird under an older name; the packet does not say which bird, so the page does not name it outside the map’s box, where the limit is listed as not drawn.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same and names no year.",
+  "The years of the hunt: the article’s opening says only “at one time”; its part on the status says the early twentieth century and that the trade ended in North America in 1910. The book of 1888–89 calls the bird common and says nothing of hunting.",
+  "The food pictures: “insects” under a beetle is a pair a reader has held (a stand-in). Crabs, frogs and snakes under a crab, a frog and a snake are new pairs for this page and wait for a reader of pictures. Fish, the first food the article names, has no picture in the build and is said in the line.",
+  "The ruler of days: the sentence on leaving the nest says “they”; the sentence before it speaks of the young. The row’s name does not say who leaves.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 58 statements and about 1,070 words on the face, above the guide’s aim; the map with its legend, its two lines and the lines of the range takes about 290 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s5",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

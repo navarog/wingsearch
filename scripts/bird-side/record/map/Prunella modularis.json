@@ -1,0 +1,74 @@
+{
+ "bird": "Prunella modularis",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Throughout Europe, south of the Baltic, it is generally distributed in summer",
+   "fact": "map1",
+   "why": "The book names Europe and narrows it at once: south of the Baltic, and down to the north of Spain. Europe is one area of the map’s set and is filled whole, the Faroe Islands too. That is more land than the book means.",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "In Norway the Hedge-Sparrow breeds as far north as the limit of forest growth",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "Asian Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LBN",
+   "kind": "lives",
+   "words": "Lebanon",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "northern Iran",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "eastward it occurs sparingly up to 60° N. lat. in the Ural Mountains; but from the greater part of these northern regions it migrates southwards in autumn; large numbers passing by Heligoland",
+   "why": "“eastward … up to” gives a direction and a limit, a line of latitude in a range of mountains; by Heligoland the birds are only passing",
+   "fact": "nd2"
+  },
+  {
+   "words": "down to the northern districts of Spain, and Mr. Tait found it nesting in the valley of the Douro, in Portugal; but in Southern Spain its familiar eggs have not yet been seen",
+   "why": "“down to” marks a limit of the summer lands; Portugal is named for one valley only; of Southern Spain the book says that no eggs had been seen",
+   "fact": "nd4"
+  },
+  {
+   "words": "along the northern shores of the Mediterranean, it is a winter-visitor; wandering to the islands and to Algeria",
+   "why": "a coast, and islands that the book does not name; of Algeria the book says no more than that the bird wanders there",
+   "fact": "nd5"
+  },
+  {
+   "words": "in winter in Arabia Petræa",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd6"
+  },
+  {
+   "words": "Its south-eastern breeding limit appears to be the Caucasus",
+   "why": "a limit, and a range of mountains",
+   "fact": "nd7"
+  }
+ ]
+}

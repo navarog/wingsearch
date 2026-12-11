@@ -1,0 +1,1222 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Circus pygargus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Montagu’s harrier is a bird of prey that will nest in a farmer’s field. It does so where it finds no other place that suits it, and then picks grassland and cereal crops above all, such as oats, barley and wheat.",
+   "key_sha256": "a238ba3785100e40f6af7faa17700fc675d66ff59df819a289c3923c43872b61",
+   "note": "Matches \"When no other […]\" and \"chooses especially grasslands […]\". Leaving out colza is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "farm70",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in western Europe nesting on farmland, by an estimate: 70%",
+   "key_sha256": "fb4ff723aa9b7e90ef3822f17526860dd64b1da37ab0d9ccef2599deab5461ff",
+   "note": "\"In western Europe […]\": the place, the hedge and the figure are all kept.",
+   "rests_on": [
+    "wp:Conservation_issues/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A field is a risky home. Crops now grow faster, and the harvesting machines can destroy the clutches of eggs before the birds have finished nesting.",
+   "key_sha256": "60e1e035728c387176bff3f9a78ea733d27e891137bbc695622acd9d51d678df",
+   "note": "Rests on \"faster growing crops […]\". The word \"now\" follows from \"evolution towards more […]\".",
+   "rests_on": [
+    "wp:Habitat/p2/s1",
+    "wp:Population_trends/p2/s5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A grown male is pale grey all over, with black wingtips. Black bands on the wing, above and below, and rust-coloured streaks on the flanks and belly mark it out from other harriers.",
+   "key_sha256": "19dc7ed7ab409d9aa4082b90e1cb06f81751ac402099880ea43dc66cadf2f0cb",
+   "note": "The grounds say \"Compared with other […]. That is said of the species, not of the adult male, yet the line makes these marks the male's.",
+   "rests_on": [
+    "wp:Plumage/p1/s2",
+    "wp:Plumage/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female is dark brown above with a white rump, and mostly pale yellow-brown below, with stripes along her belly.",
+   "key_sha256": "25dfbb497b4a7a8d0146b9f6aa03d6bf15b2ab71ac20fa2dc939ae326df35b10",
+   "note": "Matches \"uniform dark brown […]\".",
+   "rests_on": [
+    "wp:Plumage/p1/s4",
+    "wp:Plumage/p1/s5",
+    "wp:Plumage/p1/s6"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its main foods are large insects, reptiles (snakes among them), birds’ eggs, small birds and small rodents. By number, insects are its most common prey.",
+   "key_sha256": "a9d92cbae08159a3453ae099957981d434467f34591930857802cf972849cf15",
+   "note": "The list of foods matches \"consists mainly of\". But \"large insects (mainly […])\" may mean Orthoptera are the most common insects, not that insects are the most common prey overall.",
+   "rests_on": [
+    "wp:Food_and_foraging_methods/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it eats small mammals and birds, but mainly reptiles such as grass-snakes, vipers and lizards, large insects such as grasshoppers and locusts and, in season, the eggs of birds that nest on the ground.",
+   "key_sha256": "9ec1e17960040a62bb87cd49315c799736e6ba05fa1858df319bbce3bf05c9c6",
+   "note": "Follows Saunders' 1899 Illustrated Manual: \"eats small mammals and birds, but its food consists principally of grass-snakes, vipers, lizards and other reptiles, large insects, such as grasshoppers and locusts, and, during the season, eggs of ground-nesting birds\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "800ef8d8a67c27bd0498e1a9cc65e882a48714dc7aabc7cf7490ee8bf18966dd",
+   "note": "\"The female lays […]\".",
+   "rests_on": [
+    "wp:Social_behaviour_and_breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 27–40 days",
+   "key_sha256": "be1abb22e1632d5b47454b9b16ed717eec963823a9e393df359ba73ad441a6a4",
+   "note": "\"which are incubated […]\".",
+   "rests_on": [
+    "wp:Social_behaviour_and_breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest: 28–42 days",
+   "key_sha256": "5a4c14261bd8a9e2aa39743d8c236a5191b28153df324571b43aec78436d2920",
+   "note": "\"The young leave […]\".",
+   "rests_on": [
+    "wp:Social_behaviour_and_breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, and always among tall plants. She makes it simply, out of grass, and it serves for one season only.",
+   "key_sha256": "4857cf87ba05216dad7063551ff4cd2552b4d7ffd85e5b7f683935eb8ebcd1d3",
+   "note": "The grounds say the nest is […]\" and is \"a simple […]\". The line keeps all of this.",
+   "rests_on": [
+    "wp:Social_behaviour_and_breeding/p2/s7",
+    "wp:Social_behaviour_and_breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the nest is often just a hollow, lined with dry grass and edged with twigs, in a small clearing among gorse or heather or, on the Continent, in a field of grain.",
+   "key_sha256": "ce0f719cf68dc231c9f26ef191e832a51fb40703d2499c63104686881a66e095",
+   "note": "Saunders 1899 says the nest \"is often a mere hollow lined with dry grass and bordered with twigs, in the middle of a small clearing in gorse or […], on the Continent, in a field of grain\". The line keeps the \"often\" and leaves out only the fens.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the eggs are usually pale bluish-white, sometimes with reddish-brown spots, and are laid two or three days apart, towards the end of May.",
+   "key_sha256": "c2a9094bec43f3bed6cc9faa4547eb033587cb339b3ff0be8683c99e245c905a",
+   "note": "The book says the eggs are \"laid at intervals of two or three days, towards the end of May, are usually pale bluish-white, but sometimes spotted with reddish-brown\". The line keeps both hedges, \"usually\" and \"sometimes\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is particularly smooth: strong, elegant wingbeats make it seem to float along with ease. An 1899 book calls the flight very light and elegant.",
+   "key_sha256": "a9c567191e12b0b9852120bef3b783a0b7e9f0f406e759d83142d7e810d8cf7f",
+   "note": "Wikipedia says \"particularly smooth flight […]\". The book says \"The flight is very light and elegant\" and names 1899.",
+   "rests_on": [
+    "wp:Flight/p1/s1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "far-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far from the nest a male hunts: up to 12 km",
+   "key_sha256": "cb5034b3c8c0a0115bc8c2ac78432ebdd4a28b96b61d7e5ff68cecaffd0ba784",
+   "note": "The sentence says \"The male hunts […]... away from the nest\". The figure, the unit, the \"up to\" and the male all match.",
+   "rests_on": [
+    "wp:Food_and_foraging_methods/p4/s4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "far-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "And a female: up to 1 km",
+   "key_sha256": "01aae94812a0c022354a3ce19f4ffd91d0fa5d1f13df87544b4a70b6366c7efc",
+   "note": "The sentence says the female hunts \"up to 1 […]\". Leaving out \"only after the […]\" is an omission, not an added claim.",
+   "rests_on": [
+    "wp:Food_and_foraging_methods/p4/s5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "soc1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times it lives alone and at times in company, whether breeding or in its winter lands. Pairs may join in a loose colony: up to 30 nests in one area, at times only 10 m from one another.",
+   "key_sha256": "687b5043cc464bdedd300b2b3a52cab73eaf6073005e0f1df321b941f4582d28",
+   "note": "The grounds say \"both solitary and […]\". They also say a pair \"may associate\" to form loose […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Social_behaviour_and_breeding/p1/s1",
+    "wp:Social_behaviour_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whole lands are filled where the book names a part: Germany, France and Russia in Europe. Africa is filled whole too: the book has the bird there “as far south as Cape Colony”. Spain and Portugal are filled for “the Spanish Peninsula”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "4121a1cf603850e827937ed70c6ac010665f93041aa952c8176a70e8675abe63",
+   "note": "The legend fills Germany, France (main part) and Russia (in Europe) from the book's partial names, Africa for \"as far south as Cape Colony\", and Spain and Portugal for \"the Spanish Peninsula\". The \"not drawn\" list holds the St. Petersburg district, Heligoland, other parts of the south of Europe, and Turkestan and south-west Siberia. The line describes this correctly.",
+   "rests_on": [
+    "nest2",
+    "habits1",
+    "range4",
+    "nest3",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most countries of Europe have a population, even if a small one; Norway has none. The breeding lands run from Portugal east to the Urals, and some birds breed in the north of Africa, in Morocco for the most part.",
+   "key_sha256": "f3153c8fddb5bd86ebd0fc23324d7fe01fbe90cd888d08ad9439d2f9ad34a48d",
+   "note": "The grounds say \"In most European […]\" and that the range runs \"as far east […]\" with \"the most western population... Portugal\". They also say breeding occurs \"in northern […]\".",
+   "rests_on": [
+    "wp:Status_and_distribution/p1/s2",
+    "wp:Status_and_distribution/p1/s3",
+    "wp:Status_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Britain has it as a breeding bird, but a rare one, in two areas: round the Wash, and on downland in the south of England.",
+   "key_sha256": "985d62b959e8a4d0680b238f5466e8ab168e03bc33cc6322d08234e3a2b12a49",
+   "note": "The grounds say it is \"a rare […]\" with \"two breeding areas […]\".",
+   "rests_on": [
+    "wp:Status_in_Britain/p1/s1",
+    "wp:Status_in_Britain/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates over long distances. Birds of Europe and Asia pass the winter south of the Sahara in Africa, and those of the east of the range go to the Indian subcontinent.",
+   "key_sha256": "5b4d1a29993e2ca04ddbd76b76b1b803e58200f9b31e3bdae66a0c520afd755c",
+   "note": "The grounds say \"a long distance migrant\" and that birds \"from Eurasia […]\". Reading Eurasia as Europe and Asia is a plain rewording.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Gulf of Guinea is as far south as birds of the west go. Some from the east get all the way to South Africa.",
+   "key_sha256": "26b52855170679364e6ff7fd2824e40e7dab99aa3361808864a9a42e39c13744",
+   "note": "The line matches \"Western birds do […]\", and it keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests have been found as high as 1,500 m, but it is above all a bird of low land: most nest in wide river valleys, on plains and on flat land beside lakes or the sea.",
+   "key_sha256": "0187545d2b30a4b946261b483b43c3e23b5fc4eb5a7f9eb6b20c7179f12708e5",
+   "note": "The line keeps \"found nesting up […]\", the last as \"most nest\", in \"broad river […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To breed, it needs a wide open space where the plants on the ground are tall enough to hide it, yet not overgrown.",
+   "key_sha256": "56408e34cae42ea069db1c50ad738198908d519e45af691e04d02443f14a3559",
+   "note": "The line matches \"requires a large […]\".",
+   "rests_on": [
+    "wp:Habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1940s its numbers have dropped fast. Pesticides used on farms, DDT among them, and other poisons did great harm to the harriers themselves and made their prey scarcer, the large insects most of all.",
+   "key_sha256": "02e2108de8fd0059ad1f902dc26fb057cb2f07398832ff72b3af604af4c1e281",
+   "note": "The line matches \"from the 1940 […]\" and \"agricultural pesticides such […]\".",
+   "rests_on": [
+    "wp:Population_trends/p2/s3",
+    "wp:Population_trends/p2/s4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird depends very much on people guarding its nests. Bird protection groups work with the landowners: a nest found in a field can be moved to a safer place, or a patch around it is left unharvested.",
+   "key_sha256": "fc7dc5d5786d7f74ca112dd2c80500b81cf65fbb9b8602d2ba61456a4ce8628e",
+   "note": "The line matches \"very dependent on […]\", the NGOs working \"in collaboration with […]\", and \"relocating it to […]\". Saying \"around it\" only makes plain where that protected space lies.",
+   "rests_on": [
+    "wp:Conservation_issues/p1/s2",
+    "wp:Conservation_issues/p1/s3",
+    "wp:Conservation_issues/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "saved",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nestlings saved this way in France and Iberia, on average: 60%",
+   "key_sha256": "558321b94aefe7c74ba7fac1ed1bb073a436df45283351cfca7b16b129a95f0c",
+   "note": "The figure, the places and the hedge match \"In France and […]\".",
+   "rests_on": [
+    "wp:Conservation_issues/p1/s5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male hands food to his mate in mid-air: she flies in below him, he lets the prey fall, and she catches it.",
+   "key_sha256": "c768607ae28b1b02c1590c845a7820eba3a782c0dffa3ed598bf764c444e7b86",
+   "note": "The line matches \"prey is passed […]\".",
+   "rests_on": [
+    "wp:Food_and_foraging_methods/p4/s3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a pair returns to its nesting place, both birds put on sky-dances and aerobatics, crying loudly. The figures differ from bird to bird, and the males’ shows are the more frequent and spectacular.",
+   "key_sha256": "fd248e8056f562075d3e6b4569b05aa3d4a7cc3a3a8686fbf130cd64d36aa122",
+   "note": "The line matches \"return of both […]\" and \"Both sexes will […]\".",
+   "rests_on": [
+    "wp:Social_behaviour_and_breeding/p2/s1",
+    "wp:Social_behaviour_and_breeding/p2/s2",
+    "wp:Social_behaviour_and_breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The author of an 1899 book once found two whole eggs of the Crested Lark in a male’s crop, with crushed bits of more.",
+   "key_sha256": "9a5024f6b691a0b814b4a394058808ca8fbe5d83eb430e97cd54a77a5b8ca8de",
+   "note": "The grounds give Saunders, An Illustrated Manual of British Birds, 1899: \"From the crop of a male I once took two unbroken eggs of the Crested Lark, and the crushed remains of others\". The line names the right kind of source and year.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its English name honours George Montagu, a British naturalist.",
+   "key_sha256": "ed2e3c62e5fbad58c1279d1fc8e2d75b7c7355c72f832e2d34c5e06c4e8c4d51",
+   "note": "The grounds say the common name \"commemorates […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says Montagu was the first to tell this bird apart from the hen harrier. The book lists it under another scientific name, Circus cineraceus.",
+   "key_sha256": "420fa291f651fd6d9d89a52ac991fd4928addc3c220d21ba410a5ce448f1c449",
+   "note": "Saunders 1899 says \"first distinguished from the Hen-Harrier by Montagu\" and heads the entry \"Circus cineráceus (Montagu)\".",
+   "rests_on": [
+    "name1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1758 Carl Linnaeus, a naturalist from Sweden, was the first to describe it formally. He named it Falco pygargus; pygargus is built from Greek words meaning “rump” and “shining white”.",
+   "key_sha256": "b5fd20eb8a2bbe05769ec8a511cb0faf809599c4be667aaaefbcc25d45f3f7c3",
+   "note": "The grounds give \"Swedish naturalist Carl […]\" and \"Falco pygargus\", from Greek puge \"rump\" and argos \"shining white\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are Wikidata’s weights of a grown bird.",
+   "key_sha256": "cba3617a762df5c03f19773a30bd5e148d2930c39f73d9e2c0c1f848cded31d1",
+   "note": "Both Wikidata statements (261 g male, 370 g female) carry the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are an 1899 book’s measures, turned from inches.",
+   "key_sha256": "d860401f3b94effa59915690a12a6e8dfd6ddf381648bd9d48dbbbc93eacf94a",
+   "note": "Saunders 1899 gives \"male about 18 in\" (about 45.7 cm) and \"female 19·25 in\" (48.9 cm). Both are book measures turned from inches, and the male's \"about\" is kept.",
+   "rests_on": [
+    "number3",
+    "number4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a snake for “reptiles” and a beetle for “large insects”. All three are an 1899 book’s words.",
+   "key_sha256": "dbe564e23c952c5f49d055c42b053579e21af8c41bb7d76fcb63e324fbd59527",
+   "note": "\"small mammals\", \"reptiles\" and \"large insects\" all stand in the 1899 sentence, and the pictures are rat, snake and beetle stand-ins. A reader thought the rodent might look like a mouse, but the picture is named rat.",
+   "rests_on": [
+    "food2",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two weeks after they have left the nest, the young can fend for themselves.",
+   "key_sha256": "4a10c84ef14d9d93cb19261101509089eff8946f0bc7f50ca9d7c93661d3e1ac",
+   "note": "The grounds say \"The young leave […].\"",
+   "rests_on": [
+    "wp:Social_behaviour_and_breeding/p2/s9",
+    "wp:Social_behaviour_and_breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "She goes hunting only after her chicks have come out of the egg.",
+   "key_sha256": "1e6de15846c1d1c78876d0a423a7896998ab9eb043e9a920218bea1128f58626",
+   "note": "The grounds say \"The female hunts […].\"",
+   "rests_on": [
+    "wp:Food_and_foraging_methods/p4/s4",
+    "wp:Food_and_foraging_methods/p4/s5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “The St. Petersburg district and the Gulf of Finland”, and the map does not draw it: the book names the two as the northern limits of breeding, and no area of the map’s set has either name.",
+   "key_sha256": "b57a0fbe1910599b3a8c5afc4c41f093fc8339d8915c84f38d2123696fe904fc",
+   "note": "The book says these two \"appear to mark\" the extreme northern breeding-limits, and the line drops that hedge. The map's set of areas is not given, so the claim that no area has either name cannot be checked.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It seldom visits Heligoland”, and the map does not draw it: the book says the bird seldom comes there, and no area of the map’s set has that name.",
+   "key_sha256": "1cf39b4a3f1b64f3a274e4c76e663c3425bc9eabda9d5087d420c6f6967ab99a",
+   "note": "The book says \"It seldom visits Heligoland\", which does not carry a fill. The map's set of areas is not given to check the claim about names.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “other parts of the south of Europe”, and the map does not draw it: the book does not say which lands of the south these parts are.",
+   "key_sha256": "273e71a7e17f7c0558e2fb569afc206b203d049214912644e55b4fa46ab15146",
+   "note": "The book says only \"other parts of the south of Europe\" and names no land, so the map has nothing named to fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Turkestan and the south-west of Siberia in summer”, and the map does not draw it: no area of the map’s set has the name Turkestan, and none is the south-west corner of Siberia; the book names the two as how far the summer range reaches in Asia.",
+   "key_sha256": "ef8e0f14330f7ed42e70ce392be12504283c606af9a9c8a4329a20a371cd87c6",
+   "note": "The book says \"In Asia its range extends to Turkestan and the south-west of Siberia in summer\", which is a summer limit. The map's list draws neither of them.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; England, Belarus and Poland are marked for words of Wikipedia’s. Only lands that a source names are filled: the other countries of Europe are not filled, though the first line below gives most of them a population, and Russia is filled in its European part only. Africa is filled whole, north of the Sahara too. Of the Indian subcontinent, India and Sri Lanka are filled, and Myanmar beside them; its other lands are not filled. Nor are the book’s summer lands in Asia, Turkestan and the south-west of Siberia.",
+   "key_sha256": "8cc1e9de8668859f795426d63956e97b7b958a32767563eaa63f456b5cc1fa34",
+   "note": "The map's own listing matches each claim: England is filled under Breeds and Belarus and Poland under Lives, from Wikipedia's words. Russia is filled \"in Europe\" only, Africa whole, and India, Sri Lanka and Myanmar under Winters, while Turkestan and Siberia are not drawn. The note does not mention Malta, but leaving it out is no fault.",
+   "rests_on": [
+    "nest2",
+    "habits1",
+    "habits1",
+    "range4",
+    "range4",
+    "nest3",
+    "nest3",
+    "range5",
+    "wp:Status_in_Britain/p1/s2",
+    "wp:Status_and_distribution/p1/s7",
+    "range5",
+    "wp:Status_and_distribution/p1/s2",
+    "wp:Status_and_distribution/p1/s3",
+    "wp:Status_and_distribution/p1/s4",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundant in summer in Central and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4fe7dac0703f3ec6b6f1c12250ee473625411205d6e9346f99efc0d75a502939",
+   "note": "\"abundant in summer in Central and Southern Russia\" says the bird is found in Russia. The book means only a part of European Russia, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “not numerous in Denmark or Northern Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "210ff9c9c813c9458897f52a9d00484626840577a027d67163ef6a0199b504ee",
+   "note": "\"not numerous in Denmark\" says the bird is present, though not many, rather than missing or a straggler. So \"Lives\" holds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “not numerous in Denmark or Northern Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b0d967172b13160ef8cc7cbc7bba22aef22f77d09526938dcd2f33c92e96fb01",
+   "note": "The book says \"not numerous in ... Northern Germany\" and that \"to the central and southern districts of the latter it is a regular visitor\". It is found in Germany.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Holland, Belgium, and many parts of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f2061ff432d0a98d9f25bd92155d596cbc03056f026581f6dad02bb62f3ae195",
+   "note": "\"in Holland ... it is more or less common\" uses \"Holland\", an older or shorter name for the Netherlands, and says the bird is found there.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belgium” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Holland, Belgium, and many parts of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d1f8929c1845871e1f10f14b78990d541a13ca3999f402d7251452dce3a79ca2",
+   "note": "\"in Holland, Belgium ... it is more or less common\" says the bird is found in Belgium.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Holland, Belgium, and many parts of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c6413c39fe697d37797bee225e0ac8e47ebb836192ddccc625ffd076c2e25a72",
+   "note": "\"many parts of France it is more or less common\" says the bird is found in France. The book means only parts of it, which is no fault under the rule.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “A considerable number breed in the Spanish Peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d7e4ff446a6f6b2cf8085377c23b899bdb3b3662acc8f10a626b248c123c1374",
+   "note": "\"A considerable number breed in the Spanish Peninsula\" covers Spain and says the bird nests there, which carries \"Breeds\". The peninsula is wider than Spain, but Spain lies within it.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “A considerable number breed in the Spanish Peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dea216c83c4d7d460dbb6cd11f35432c03be62ec435497c58633be1cec7fd86d",
+   "note": "The book says \"A considerable number breed in the Spanish Peninsula\". That names the whole Iberian peninsula, not Portugal, and is not an older or shorter name of Portugal, so it does not name this area.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malta” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “many are killed in Malta on their migrations”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ba8ced880b6e678e6b6be09e48a092f2cfbf458687ddd9834d82c032968e1195",
+   "note": "\"Many are killed in Malta on their migrations to and from Africa\" says the bird is found in Malta, which is what 'Lives' means. The book has it there only on passage, not as a straggler.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “also nests in Morocco and Algeria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec6a5b63877ec16c437e06a74ff9568b9db731697f70aeb78f6e1eba8ecc16ea",
+   "note": "\"Montagu’s Harrier also nests in Morocco and Algeria\" names Morocco as a place where it nests.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “also nests in Morocco and Algeria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a1171897f842483602d163f25ac4a5ca771d5718ff16d357c5027f14efbf89e",
+   "note": "\"Montagu’s Harrier also nests in Morocco and Algeria\" names Algeria as a place where it nests.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter it visits the Canaries and occurs in Africa as far south as Cape Colony”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3993a221a6d631c0e36b5d88a9271e5bdc18e98f3be81dd4f5c88cf338d9e50b",
+   "note": "\"In winter it visits the Canaries\": the Canaries is a shorter name for the Canary Islands, and the book says the bird is there in winter.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “in winter it visits the Canaries and occurs in Africa as far south as Cape Colony”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "94b95bb82740e453dbb332d3ba4f472fc0644fafd15e81e7d535c152314055a2",
+   "note": "\"In winter it ... occurs in Africa as far south as Cape Colony\" names Africa as a place where it winters; \"as far south as Cape Colony\" only limits it within Africa. Whether the book means the whole continent or a part of it, the rule fills the whole area.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “to India, Ceylon and Burma in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "86b8b12ba4d98dd41f0b5bb3999cb5e99eb316015bfdbe87abeb14253c1a4c3f",
+   "note": "\"To India, Ceylon and Burma in winter\" names India as a winter place. The India of 1899 may differ from the modern area, which the rule allows as meaning a part of it.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “to India, Ceylon and Burma in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "07f3488e578563d5110b3ca0bde6b9b9efa9323dd5e426c44dc68b6656b755a9",
+   "note": "\"To India, Ceylon and Burma in winter\": Ceylon is the older name of Sri Lanka, and the book has the bird there in winter.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “to India, Ceylon and Burma in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1e216fb4cfdeec15e4ec1bcceb7764142fae7538a3459d7787206c277375207e",
+   "note": "\"To India, Ceylon and Burma in winter\": Burma is the older name of Myanmar, and the book has the bird there in winter.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern England”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3b623d0c8c48f1e3a5c1350c69fe5fc5a304392bf9cf9c6c3fa55e399977c250",
+   "note": "\"There are two […]\" names a part of England as a breeding area, and the stated clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Status_in_Britain/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-18",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belarus” and “Poland” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belarus and Poland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ab3e71fca7093b81aaaa73301a43783e881e2d630aadc5d3360c5fa54f396d31",
+   "note": "The sentence says the bird has \"strong populations […]\". That names Belarus and Poland as lands where it lives, with no hedge.",
+   "rests_on": [
+    "wp:Status_and_distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "916ec4b075e6c3c83f16dc68746389eff44691a0a971d3d6d74779692d12f1ea",
+   "note": "\"A very vulnerable species\" describes how exposed the bird is at its nests. It does not state a Red List category or year, so no other Red List status is given.",
+   "rests_on": [
+    "wp:Conservation_issues/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest among the crops",
+   "key_sha256": "530a4a5c89eb313918dd26bb73f07d7d27935aa34035b8f588eafc6247aaf34d",
+   "note": "The grounds say the bird \"will nest in […]\", and that \"70% of breeding […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2",
+    "wp:Conservation_issues/p1/s1",
+    "wp:Habitat/p2/s1",
+    "wp:Population_trends/p2/s5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "f4e1f01abd3fac3b1a6dabfab7581a6661fca0cbeedfabcd7dee8ccea52b44b7",
+   "note": "The figure stands over Wikidata's \"wingspan: 1.09 metre\", and \"Wings spread\" names a wingspan rightly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "d99413ce584c24e808802392d9844426c066ffc36286cbecd3e2360bff0aa266",
+   "note": "The 1.09 m figure comes from Wikidata's item Q26574 (\"wingspan: 1.09 metre\"), so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male",
+   "key_sha256": "2a2d3c35b55e116f0b0a1baaead20e854c1f7f5ba5325360a1002b05de54bb1e",
+   "note": "Wikidata gives \"mass: 261 gram; sex or gender: male organism; adult weight\", which matches \"How heavy, a male\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female",
+   "key_sha256": "1d633a4fbae53f7be2d3d0ec18f8e1321f1b33e1d744261a3fd2be4af07b47d8",
+   "note": "Wikidata gives \"mass: 370 gram; sex or gender: female organism; adult weight\", which matches \"How heavy, a female\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a male",
+   "key_sha256": "0cf06d0c551ebc3ebcc2c68b04da5060cea2641ba51dcfcb265e39ab611faaff",
+   "note": "Saunders 1899 gives \"Length: male about 18 in.\", and the row keeps the male and the hedge \"about\".",
+   "rests_on": [
+    "number3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a female",
+   "key_sha256": "4e61ba309813d3b200098343735440f75ad90452665f746c63b74141818e5286",
+   "note": "Saunders 1899 gives \"female 19·25 in.\" (48.9 cm) as a length, so the row name fits.",
+   "rests_on": [
+    "number4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "439c39a65d241b6fac6cd1e14fe10ace549a4bab8c5c3994508e4ca946ba3401",
+   "note": "The part holds the wingspan, the masses and lengths, and the plumage of the adult male and female. \"Size and look\" covers these and claims nothing more.",
+   "rests_on": [
+    "wd:P2050",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "number3",
+    "number4",
+    "wp:Plumage/p1/s2",
+    "wp:Plumage/p1/s3",
+    "wp:Plumage/p1/s4",
+    "wp:Plumage/p1/s5",
+    "wp:Plumage/p1/s6"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "f034c514344ac45f273eca484bc439f457b34a35075361bb396a5b0f7f713a8b",
+   "note": "The figure '4–5 eggs' comes from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 320. That is a book of 1899, as the line says.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground' under this line.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flight and behaviour",
+   "key_sha256": "68e7c2cd6e1dc056e5d32afc04a82bf832313a44e527acefc7a731d6bbbcf667",
+   "note": "Everything under the title is about flight ('smooth flight pattern', 'very light and elegant') or behaviour (hunting up to 12 km and 1 km from the nest, solitary or gregarious, loose colonies). 'Flight and behaviour' claims no more than that.",
+   "rests_on": [
+    "wp:Flight/p1/s1",
+    "habits2",
+    "wp:Food_and_foraging_methods/p4/s4",
+    "wp:Food_and_foraging_methods/p4/s5",
+    "wp:Social_behaviour_and_breeding/p1/s1",
+    "wp:Social_behaviour_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "945d1ad17fb4dae2768fe06cfe7efff2655e35ec59e0ba7e53e745038bf44072",
+   "note": "Everything under the title is about range and habitat: breeding areas, winter quarters, migration routes, nesting altitude and the vegetation it needs. 'Where it lives' claims no more than that. Whether the map's fills (e.g. Malta 'Lives' for 'killed on their migrations', all of Africa for 'as far south as Cape Colony') are right is a matter for map items, not this title.",
+   "rests_on": [
+    "nest2",
+    "habits1",
+    "habits1",
+    "range4",
+    "wp:Status_and_distribution/p1/s7",
+    "range4",
+    "nest3",
+    "wp:Status_in_Britain/p1/s2",
+    "nest3",
+    "range5",
+    "nest2",
+    "habits1",
+    "range4",
+    "range5",
+    "nest2",
+    "habits1",
+    "range4",
+    "nest3",
+    "range5",
+    "wp:Status_and_distribution/p1/s2",
+    "wp:Status_and_distribution/p1/s3",
+    "wp:Status_and_distribution/p1/s4",
+    "wp:Status_in_Britain/p1/s1",
+    "wp:Status_in_Britain/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s5",
+    "wp:Habitat/p1/s2",
+    "wp:Habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A grown male is pale grey all over, with black wingtips. Compared with other harriers, the species has black bands on the wing, above and below, and rust-coloured streaks on the flanks and belly.",
+   "key_sha256": "6858e7e14545a7f643c2107192417ec72f11f3ecf26922ee2293310aec3f8c5f",
+   "note": "\"overall pale grey […]\" and \"black bands along […]\" are carried; \"on the wing\" is only a plainer word for the secondaries.",
+   "rests_on": [
+    "wp:Plumage/p1/s2",
+    "wp:Plumage/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its main foods are large insects, reptiles (snakes among them), birds’ eggs, small birds and small rodents.",
+   "key_sha256": "5b7c21aa591ac17af790df63e16cbb220ca92853128196502d9e5b10f5e9082c",
+   "note": "\"The diet consists […]\": the line keeps \"main\" and lists the same five foods, only in another order.",
+   "rests_on": [
+    "wp:Food_and_foraging_methods/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Whole lands are filled where the book names a part: Germany, France and Russia in Europe. Africa is filled whole too: the book has the bird there “as far south as Cape Colony”. Spain is filled for “the Spanish Peninsula”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "e3c4d1ec3d9b1da9e89e3a2be6cacdf9b9940c3eddead7bfa9fceb1ac6274662",
+   "note": "The line matches the map as its rule gives it. Germany, France and Russia are filled for parts (\"central and southern districts\", \"many parts of France\", \"Central and Southern Russia\"), and Africa is filled whole for \"occurs in Africa as far south as Cape Colony\". Spain is filled for \"the Spanish Peninsula\", and the not-drawn places are listed under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest2",
+    "habits1",
+    "range4",
+    "nest3",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “The St. Petersburg district and the Gulf of Finland”, and the map does not draw it: the book says the two appear to mark the northern limits of breeding, and a limit is not filled.",
+   "key_sha256": "d3b279472db7f05df136f8214ab565694fededbddddf48971f3093399c9ef291",
+   "note": "The book says they \"appear to mark the extreme northern breeding-limits\". The line keeps the hedge \"appear\" and only drops \"extreme\", and the map indeed lists the place as not drawn.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; England, Portugal, Belarus and Poland are marked for words of Wikipedia’s. Only lands that a source names are filled: the other countries of Europe are not filled, though the first line below gives most of them a population, and Russia is filled in its European part only. Africa is filled whole, north of the Sahara too. Of the Indian subcontinent, India and Sri Lanka are filled, and Myanmar beside them; its other lands are not filled. Nor are the book’s summer lands in Asia, Turkestan and the south-west of Siberia.",
+   "key_sha256": "5ab81c7f4ff14bb296760c378ad49929e927e88dcdd12bcbceefc5d5c9a23dcf",
+   "note": "This agrees with the map's list and the sources: the book is of 1899, and England, Portugal, Belarus and Poland come from Wikipedia's words. \"In most European […]\" carries \"most of them\". Africa is filled whole, India, Sri Lanka and Myanmar are filled, and Turkestan and south-west Siberia are listed as not drawn.",
+   "rests_on": [
+    "nest2",
+    "habits1",
+    "habits1",
+    "range4",
+    "range4",
+    "nest3",
+    "nest3",
+    "range5",
+    "wp:Status_in_Britain/p1/s2",
+    "wp:Status_and_distribution/p1/s7",
+    "wp:Status_and_distribution/p1/s3",
+    "range5",
+    "wp:Status_and_distribution/p1/s2",
+    "wp:Status_and_distribution/p1/s3",
+    "wp:Status_and_distribution/p1/s4",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "map-18",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Portugal”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1077677fd50eb65178c769a614cc1643208a3cacae6cfee03ac0d18d48d4f87a",
+   "note": "\"The breeding range […]\" names Portugal as the western end of the breeding range, which carries the fill under Breeds.",
+   "rests_on": [
+    "wp:Status_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "245ebf3dceddf82f0ca68d651cb21ac44e902c5e46ac44fa6158cdd73cc370c0",
+   "note": "Under the title stand the wingspan (1.09 m), the male and female masses, the lengths from the 1899 book and the plumage lines, all of which are size or look.",
+   "rests_on": [
+    "wd:P2050",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "number3",
+    "number4",
+    "wp:Plumage/p1/s2",
+    "wp:Plumage/p1/s3",
+    "wp:Plumage/p1/s4",
+    "wp:Plumage/p1/s5",
+    "wp:Plumage/p1/s6"
+   ]
+  },
+  {
+   "bird": "Circus pygargus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "367f6681d900388ad8d96f8624036ed86e61c59da1e6d54f2b26fd0ab3598d8c",
+   "note": "Under the title stand the range, breeding, wintering, migration and habitat (\"essentially a lowland species\", \"large open area […]\"), which is what the title claims.",
+   "rests_on": [
+    "nest2",
+    "habits1",
+    "habits1",
+    "range4",
+    "wp:Status_and_distribution/p1/s7",
+    "range4",
+    "nest3",
+    "wp:Status_in_Britain/p1/s2",
+    "wp:Status_and_distribution/p1/s3",
+    "nest3",
+    "range5",
+    "nest2",
+    "habits1",
+    "range4",
+    "range5",
+    "nest2",
+    "habits1",
+    "range4",
+    "nest3",
+    "range5",
+    "wp:Status_and_distribution/p1/s2",
+    "wp:Status_and_distribution/p1/s3",
+    "wp:Status_and_distribution/p1/s4",
+    "wp:Status_in_Britain/p1/s1",
+    "wp:Status_in_Britain/p1/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s5",
+    "wp:Habitat/p1/s2",
+    "wp:Habitat/p3/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "bird": "Bucanetes githagineus",
+ "fills": [
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "it ranges from the Canary Islands",
+   "fact": "map1"
+  },
+  {
+   "area": "EGY",
+   "kind": "lives",
+   "words": "Egypt",
+   "fact": "map2"
+  },
+  {
+   "area": "MAR",
+   "kind": "breeds",
+   "words": "North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DZA",
+   "kind": "breeds",
+   "words": "North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUN",
+   "kind": "breeds",
+   "words": "North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LBY",
+   "kind": "breeds",
+   "words": "North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SAH",
+   "kind": "breeds",
+   "words": "North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "southern Spain",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Mediterraneo-Persic Subregion",
+   "why": "a region as naturalists of the book’s day divided the world, not a land with borders of its own",
+   "fact": "nd1"
+  },
+  {
+   "words": "throughout the whole of North-western Africa",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Nubia, and Arabia",
+   "why": "no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "extending to Palestine",
+   "why": "a limit (“extending to”): the book says how far the range reaches",
+   "fact": "nd4"
+  },
+  {
+   "words": "eastwards as far as Scinde",
+   "why": "a direction and a limit (“as far as”): the book says how far east the range reaches",
+   "fact": "nd5"
+  }
+ ]
+}

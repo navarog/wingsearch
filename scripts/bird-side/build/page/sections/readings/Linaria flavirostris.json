@@ -1,0 +1,806 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The twite is a small brown finch. Its call is a nasal “twaa-it”, very distinctive, and the bird has its name from that call.",
+   "key_sha256": "d8e8706e99bef22c7b7959c8630368feeb596639a68e9f42bc45274a328438e6",
+   "note": "The grounds say \"small brown passerine […]\" and that the call is […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 13–13.5 cm",
+   "key_sha256": "44dc0f9abaf0c6157808a7c964e3b0469a5e9784a9e6a4f6be0623b056723c15",
+   "note": "The grounds say \"13 to 13.5 […]\", which matches the length figure, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In size and shape it is like a linnet. But it has none of the red that linnets and redpolls show on the head and breast.",
+   "key_sha256": "68469383cbaef337b9a908082f5e53df693c3e620d9ed1f49287dc258b79a9bf",
+   "note": "The grounds say \"similar in size […]\" and \"lacks the red […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is brown with black streaks. Below, it is buff to whitish, and the streaks are brown.",
+   "key_sha256": "37ce05288d75603783fd30402751a4bddda0f7e8d62cf661e3f1acd845998be4",
+   "note": "The grounds say \"brown streaked with […]\" and \"underparts are buff […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males have a pink rump too. In females and young birds the rump is brown.",
+   "key_sha256": "d48aa63a43723b551c516506f47c16b4a4f7b424482cf4417bdb1d6c7932759c",
+   "note": "The grounds say \"adult males also […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill, shaped like a cone, is grey in summer; in winter it is yellow.",
+   "key_sha256": "63d033b86677ed452ce159937921b256a4542f4f5368b678337d9867a373e503",
+   "note": "The grounds say \"The conical bill […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has the bill usually “of a mealy white”, turning wax-yellow in the breeding season.",
+   "key_sha256": "cf9f23d7e34de130bbd3770fdef4e785904fe50ef1b14e00206d635f88b67e1c",
+   "note": "The source is Gould, The Birds of Great Britain, 1873: \"in the breeding-season the bill, which is usually of a mealy white, becomes of a wax-yellow\". The line keeps the book, the year and the hedge \"usually\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it likes low shrubland and alpine grassland best.",
+   "key_sha256": "6dc060d9279f758dac33f20b55261bfc3739e371a09626b61eee49593779c2a1",
+   "note": "The grounds say \"Alpine grassland and […]\"; \"likes best\" is a plain rendering of \"favoured\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeds in Asia at: 3,600–4,900 m",
+   "key_sha256": "8dd78a4940b95efa77ca342b80d247289621a896adef671702855e9b5a6dbd7f",
+   "note": "The grounds say \"in the Asian […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where summers are much cooler, in an ocean climate, it breeds much lower: down to the sea’s level in the north-west of Ireland, the west and north of Scotland, and Norway.",
+   "key_sha256": "32e444abc9df599ee06119bc5566d06e0295c5f83a3ea742cae794e84a0dc260",
+   "note": "The grounds say \"in the much […]\"; leaving out \"northwestern Europe\" adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it very generally spread over the lowlands of the British Islands in winter, and on the mountain-tops in summer, where it “pours forth its mirthful little song”.",
+   "key_sha256": "6ae61c7beef7ffa62ddc1ba542fc12a4e7e3ca1cc2ae953c0e6c6aeab5eaa86a",
+   "note": "Gould 1873 quotes Selby: 'very generally dispersed over the lowlands of the British Islands in winter and the mountain-tops in summer; there … it pours forth its mirthful little song'. The kind of source and the year match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small seeds are its main food; now and then it eats insects too.",
+   "key_sha256": "3415f4cdb559214bbe766c8b129eda82e654d7eeabf54f19a709e229f52f7229",
+   "note": "'mainly feeds on […]'. The hedges are kept as 'main' and 'now and then'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of a pair, driven by a winter storm, that were feeding on the heads of the black knapweed.",
+   "key_sha256": "d7ffb71de1262d8f8b0c2b7b32d61f8afb0ffa2e2956a2c9261992201a800990",
+   "note": "Gould 1873: 'A pair … whither they had been driven by a winter storm, were feeding on the heads of the black knapweed'. Leaving out the place is no fault.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "42a89b514f754b75e2ffbcb8810341edb6ff85e6ab94debdfd3ac5e09bc2dd9f",
+   "note": "'laying 3–6 eggs'. The number and the span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 12–13 days",
+   "key_sha256": "458415c913c2cc9534daf16178738caf71b083d393f1b493f5317a0da0ce7b9a",
+   "note": "'incubated by the […]'. The figure matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the female’s work. She sets it on the ground, or in a bush, not far up.",
+   "key_sha256": "b24b6fd23e0a42f886809946283fd0d2e9091ceb7225c39be34d7ab4373b566b",
+   "note": "'The female builds […]'. 'Not far up' renders 'low down'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mr. Salmon’s party, an 1873 book tells, saw two nests, one on the ground among the young corn, one amidst some whins: small roots and dried grass outside, a little hair and a few feathers inside, six eggs in each.",
+   "key_sha256": "187bec343b78c9358b37329e87f48ffd8a9b01f621f196653c2595dc018d3eac",
+   "note": "Gould 1873: 'two nests … one … upon the ground, among the young corn, the other amidst some whins … small roots and dried grass … lined with a small quantity of hair and a few feathers; and each contained six eggs'. Every detail matches.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are blue, light or dark, with dark purplish-brown specks or blotches that vary; most of these lie round the broad end.",
+   "key_sha256": "43f645cb3bb0160814574fdcbf7b4994c6888d5ad0ec91b1600885c899a3c03a",
+   "note": "'light or dark blue … variable dark purplish […]'. 'Most' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. Both parents feed the young, which fledge at 11 to 12 days old and are fed for two more weeks once out of the nest.",
+   "key_sha256": "e2194de168aad5de19ebfb7cd232b5410f58ff74f11f3785d39eec098499245a",
+   "note": "'incubated by the female'; 'fed and cared […]'. All three parts are carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once breeding is over, twites often gather in large flocks, at times with other finches among them, on salt marshes and coasts.",
+   "key_sha256": "6ded921e1f1b4b9467cd0ec543c6512ae4d7c747303d4467456125243efdf8d5",
+   "note": "'often form large […]'. The hedges 'often' and 'sometimes' are kept as 'often' and 'at times'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it in large flocks in winter, frequently in company with Sparrows and Snow-Buntings; it then “infests the corn-yards”.",
+   "key_sha256": "965746d7ed4a3aa014f84145c78d87232c5b09a2f5c2f349c004e3d2d48d41a0",
+   "note": "Gould 1873: \"In winter it appears in large flocks, frequently in company with Sparrows and Snow-Buntings, and then infests the corn-yards.\" The quote and the book's year match.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fast trills and twitters are part of its song.",
+   "key_sha256": "ca456b5c18aaefb942141bb36a7004131b668f3a4b14a222deaa54bb6b657347",
+   "note": "The grounds say \"the song contains […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a partial migrant: some birds stay put, many others fly further south for the winter, or shift to the coasts.",
+   "key_sha256": "8b6a18306d63e2dfa55d6382435a102b20a89d223124693b305ed11f06d93476",
+   "note": "\"partially migratory\", \"partially resident and […]\". The hedges \"some\" and \"many\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland and Ireland are each filled whole, though the book names the Grampians of the one and the more northern parts of the other. Norway (its main part) and Sweden are filled for the book’s word “Scandinavia”. The other places the book names are not drawn.",
+   "key_sha256": "2aae03d3f599e21fb141b0159486d9a17b8b77c0b8b7074e8b26b452d071a02c",
+   "note": "The line matches the legend and map text. Scotland is filled for \"in the Grampians of Scotland the Twite may always be found\". Ireland is filled for \"the more northern parts of Ireland the Twite breeds annually\". Norway (main part) and Sweden are filled for \"from Scandinavia\". The places listed as not drawn are the book's other names.",
+   "rests_on": [
+    "nest2",
+    "range8",
+    "range2",
+    "voice2",
+    "food5"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is in pieces, strongly cut off from one another: the north of Europe, and mountains of Asia from the east of Turkey to Mongolia, the west of China and Nepal.",
+   "key_sha256": "f4ff66497123ef8502228412c758bd305b459c208e42b535a5fdc58c9a154d42",
+   "note": "\"strongly disjunct distribution […]\". The order is changed but nothing is added.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some parts of its range its numbers have dropped sharply; Ireland is a notable case.",
+   "key_sha256": "7b219d4eec711b33326d7bdc1c5dae3cdc1a408cc2b60696adae3953b4c842d9",
+   "note": "\"It has declined […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Twites differ in shade. The darkest subspecies lives in a very wet ocean climate; the Asian ones, from much drier mountains, are much paler.",
+   "key_sha256": "9ca6e8c1cca86c14a9fbb46e745585193f2c45d3c7c546d8099f3aecd1df41f4",
+   "note": "The grounds call L. f. pipilans […]\", \"the darkest\", and say \"The Asian subspecies […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Orkneys it was called the “Heather-Lintee”, an 1873 book has from Mr. Dunn: so far as he was aware, the only Linnet that bred there.",
+   "key_sha256": "b9fc1202400e0d89156a644087cd27be1b2ab9643868df586e836e24d1ff96c8",
+   "note": "Gould 1873, from Mr. Dunn: \"the 'Heather-Lintee,' as it is there called, is, so far as he was aware, the only Linnet that breeds there\" (in the Orkneys). The hedge is kept.",
+   "rests_on": [
+    "range7",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus named it Fringilla flavirostris in 1758, in his Systema Naturae.",
+   "key_sha256": "1399666caf0d265bfc0d46d17b71ab20c63c8fee0baf00e1cbbd2e4880a3c84e",
+   "note": "\"In 1758 ... Carl Linnaeus included […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its scientific name, flavirostris stands for “yellow-billed”.",
+   "key_sha256": "a4664780c7c6d4451d7b01e74929afcd368e684abe6925470d57e0549cb2076d",
+   "note": "\"The specific epithet […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould’s book of 1873 heads its account “Linota montium”, with the English names “Twite or Mountain-Linnet”.",
+   "key_sha256": "eafe359b8b4df3f36235df5e5a419345bf8a7ee5a00d21ea82266e790a267c70",
+   "note": "The grounds read \"LINOTA MONTIUM. Twite or Mountain-Linnet.\" from Gould, The Birds of Great Britain, vol. 3, 1873. The heading, the English names, the book and the year all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Twite”, the revision of 18 November 2026: no sentence, list, table or caption gives a weight.",
+   "key_sha256": "d90392bb2b30c8bbf83e97fba5b11f322a37801db5425b235a13dc53f681940a",
+   "note": "The article gives a length (13 to 13.5 cm) and egg measurements (17.4 mm × 13.2 mm) but no weight in any sentence, list, table, caption or the box. Wikidata's 1.37 g is a birth weight, not a grown bird's, and the line says it read only Wikipedia."
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "ec5754d245116ee489e75208299bf3b51be047b39167402ae96d52aad5e48514",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a \"stand-in\". Saying it stands for \"insects\" claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the lowlands of the British Islands”, and the map does not draw it: a name for a group of islands, not the name of one land.",
+   "key_sha256": "9486af6e275aee73aaa6f1c8bc324ace42cd60bd44a1cbde54839613a97978a2",
+   "note": "The book says the bird is \"dispersed over the lowlands of the British Islands in winter\". The words name a group of islands rather than one land, which the page's rule does not draw.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Prussia”, and the map does not draw it: the far end of a stretch (“from … to …”) in the northern parts of Europe.",
+   "key_sha256": "f2e80ad942e76a8a794a4a607f5c9d5353e9548381bfd9aa80568aca980da6d2",
+   "note": "The book says \"In the northern parts of Europe, from Scandinavia to Prussia\". Prussia is the far end of that from…to stretch.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the Peak district of Derbyshire, in the Cheviots of Northumberland”, and the map does not draw it: a district of Derbyshire and the Cheviots of Northumberland; neither is the name of a whole land.",
+   "key_sha256": "98c008ded4a51b1c42108a81514f973913991193a0cee452b6d9ec2eb95ae7fb",
+   "note": "The book says \"In the Peak district of Derbyshire, in the Cheviots of Northumberland\". These are a district and a range of hills, not whole lands of the map's set.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “northward of these localities, even to the Orkneys and the Outer Hebrides”, and the map does not draw it: a direction and a limit (“northward of … even to …”): the book says how far north the bird is found.",
+   "key_sha256": "bbf2d3a0117440fd849786cafd695cb3496d5d37c3d7f76538ead2452feb6831",
+   "note": "The book says \"northward of these localities, even to the Orkneys and the Outer Hebrides\". This is a direction with a limit, as the note says.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Jardine Hall in Dumfriesshire”, and the map does not draw it: the place near which one pair was shot, driven there by a winter storm.",
+   "key_sha256": "de658f2a80cf6b3e1db9f55e649438f56b41dff97783fef0d0bfe3a0026d0442",
+   "note": "The book says \"A pair shot within a few hundred yards of Jardine Hall in Dumfriesshire, whither they had been driven by a winter storm\". \"Near which\" fairly renders \"within a few hundred yards\".",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a book of 1873 the map fills Scotland and Ireland, and for its word “Scandinavia” Norway (its main part) and Sweden. From sentences of Wikipedia’s it fills Norway (its main part) too, Nepal, Mongolia, China (whole, though only western China is named) and, for the word “Siberia”, Russia in Asia. Turkey is not filled: the line below names its east as one end of the range in Asia’s mountains. No other land of Europe or Asia is filled, though that line gives the bird the north of Europe. Prussia, the “British Islands”, the Peak district, the Cheviots, the Orkneys, the Outer Hebrides and Dumfriesshire, which the book also names, are not drawn.",
+   "key_sha256": "926cca1e3afb9320787c116c326115099ceb416c21a6697728cd1a3be55616f7",
+   "note": "The note matches the map's own listing: Lives for Scotland, Norway (main part), Sweden, China, Nepal and Mongolia; Breeds for Ireland, Norway (main part) and Russia (in Asia). It is right that Turkey is filled for neither and that the book's other names are listed as not drawn. Each fill traces to the book's words (Grampians of Scotland, northern Ireland, \"from Scandinavia\") or to Wikipedia's sentences (Norway, Nepal, western China, Mongolia, Siberia).",
+   "rests_on": [
+    "nest2",
+    "range8",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "voice2",
+    "range2",
+    "nest2",
+    "nest2",
+    "food5",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the Grampians of Scotland the Twite may always be found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9432caa503c83318a24430f7542c94e9f756e4545ba17e114f0a35cbb1b4d53c",
+   "note": "The book says \"in the Grampians of Scotland the Twite may always be found\", which names Scotland and says the bird is found there, fitting \"Lives\". The book means only the Grampians, a part of Scotland, which the page's rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Mr. Thompson informs us that in the heath-clad mountains of the more northern parts of Ireland the Twite breeds annually”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "25c9f3e76d810ba58ff7c9d9d63ffad10e600185f091993dc42c0ac69c9f2c9d",
+   "note": "The book says \"in the heath-clad mountains of the more northern parts of Ireland the Twite breeds annually\", which names Ireland and says the bird nests there. That this means only the north of the island is no fault under the rule, though part of it may lie in today's Northern Ireland.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “from Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "57ed1e417662a5e60249b1f1e879c7d1c77c052584bef46b5c6d61839d745846",
+   "note": "The book says \"from Scandinavia to Prussia\", naming a region of several lands. Scandinavia is not an older or shorter name of Norway, so the words do not name this area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “from Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3767dbeade04ca4f8a98cd6e073b4f8bfc3fe6029fd3e94d9088ed2def5407a8",
+   "note": "\"From Scandinavia\" names a region that covers several lands. It is not a name of Sweden, and the book does not set Sweden apart.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Norway”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c13ab739e6842501f359ce1898517324bfd09e7f2ef3c35a0b34cc46bd9cce02",
+   "note": "The sentence says \"it breeds much […] ... Norway\", so it states that the bird breeds in Norway.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Lives”, for these words of Wikipedia’s: “western China”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "edf02c7fc65fc5b8b8c82643e6502cb771f1a4806bc2b34b256858cfd4bfaed0",
+   "note": "The sentence says it \"is found ... in Asian mountains […]\". This names part of China as a place where the bird lives, and by the rule a part fills the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "a80b083d418c4c6f1f7d83fffcdb8228c9471c5160897c6feb3aa4ee026d4871",
+   "note": "In \"found ... in Asian mountains […]\", Nepal stands in the list of places where the bird is found.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mongolia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "efd775fd22aa5b0281162c445213e3cbdadcd095e78f4e03b8e81a4238062bb3",
+   "note": "Mongolia is listed among the lands where the bird \"is found\" in Asian mountains.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Siberia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "86392b462a804711546ef48ac37b690836217425bfadab1e336dd531cb659d05",
+   "note": "The sentence says \"breeds in northern […]\", so the bird's breeding range reaches into Siberia, which lies within Russia in Asia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan, as Wikidata has it",
+   "key_sha256": "9de6f69e1b3e0b0bb5c2cd3f76e1e17bb49bbd1bccbc618d4d6dd8fbb8a98acf",
+   "note": "The row's 23 cm is Wikidata's \"wingspan: 23 centimetre\", for which Wikidata gives a BTO source.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A finch named for its call",
+   "key_sha256": "a9928ac4bec197397da87081bfd1b270579e00b732c247f4ca512568d42424df",
+   "note": "The article calls it \"a small brown […]\" and says its call is the \"twaa-it, from […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its look",
+   "key_sha256": "b8909ebea95860c6b15db6ab8599df1178ba3685e8d652425a942314bbe8a869",
+   "note": "The title stands over lines on plumage, rump and bill colour, all of which describe the bird's appearance ('brown streaked with […]'). It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "1f4a47d34436162b5b790f8970549cb30ed8b92dddf7d6bc072e34327dff534f",
+   "note": "Wikidata's item states 'egg incubation period: 13 day', so 'Wikidata has:' rightly names the source of '13 days'.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which matches the label and the page's 'bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland and Ireland are each filled whole, though the book names the Grampians of the one and the more northern parts of the other. Nothing else is drawn for the book’s words.",
+   "key_sha256": "b194c615792fdd3917dcbf66f4dd84157c0c76b853d50896de14a3ee85104983",
+   "note": "The map's own words list Scotland (Lives, for \"in the Grampians of Scotland\") and Ireland (Breeds, for \"the more northern parts of Ireland\") as its only fills from the book. Every other fill is drawn for Wikipedia's words, and the rest of the book's names are listed as not drawn.",
+   "rests_on": [
+    "nest2",
+    "range8",
+    "range2",
+    "voice2",
+    "food5"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “from Scandinavia to Prussia”, and the map does not draw it: the two ends of a stretch (“from … to …”) across the northern parts of Europe.",
+   "key_sha256": "cc2c0d861bfc732b491290be59b807e6d486082237baa380738ad7695e82c6b1",
+   "note": "The book says \"In the northern parts of Europe, from Scandinavia to Prussia\", which gives the two ends of a stretch. The map lists it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "From a book of 1873 the map fills Scotland and Ireland. From sentences of Wikipedia’s it fills Norway (its main part), Nepal, Mongolia, China (whole, though only western China is named) and, for the word “Siberia”, Russia in Asia. Turkey is not filled: the line below names its east as one end of the range in Asia’s mountains. No other land of Europe or Asia is filled, though that line gives the bird the north of Europe. Not drawn for the book are its “from Scandinavia to Prussia”, the two ends of a stretch; its “British Islands”, a group of islands; and the Peak district, the Cheviots, the Orkneys, the Outer Hebrides and Dumfriesshire, which it also names.",
+   "key_sha256": "f6c74cc37c6ee6a8e8852ae7b99bf068b2e712b5b54ede0a87f1dedf803a1cc2",
+   "note": "The fills match the map's words: Scotland and Ireland from the 1873 book; Norway (main part), Nepal, Mongolia, the whole of China for \"western China\", and Russia in Asia for \"Siberia\" from Wikipedia. Turkey is unfilled and the page's line names \"the east of Turkey\" as one end of the range, and the not-drawn names match the map's list.",
+   "rests_on": [
+    "nest2",
+    "range8",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "voice2",
+    "range2",
+    "nest2",
+    "nest2",
+    "food5",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Linaria flavirostris",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "From a book of 1873 the map fills Scotland and Ireland, each whole, though the book names the Grampians of Scotland and only “the more northern parts of Ireland”. From sentences of Wikipedia’s it fills Norway (its main part), Nepal, Mongolia, China (whole, though only western China is named) and, for the word “Siberia”, Russia in Asia. Turkey is not filled: the line below names its east as one end of the range in Asia’s mountains. No other land of Europe or Asia is filled, though that line gives the bird the north of Europe. Not drawn for the book are its “from Scandinavia to Prussia”, the two ends of a stretch; its “British Islands”, a group of islands; and the Peak district, the Cheviots, the Orkneys, the Outer Hebrides and Dumfriesshire, which it also names.",
+   "key_sha256": "191f79c694a40fcc18f86005fe45ae7ad1f7d6fea5347f9c5164b2ab40a04b66",
+   "note": "The note matches the map's words. It fills Scotland (Lives) and Ireland (Breeds) from Gould 1873's \"in the Grampians of Scotland the Twite may always be found\" and \"the more northern parts of Ireland the Twite breeds annually\". It fills Norway (main part), Nepal, Mongolia, China and Russia in Asia from the Wikipedia sentences. The places it calls not drawn are the same as the map's \"Named in the book, not drawn\" list, and Turkey and the rest of northern Europe are indeed left unfilled.",
+   "rests_on": [
+    "nest2",
+    "range8",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "voice2",
+    "range2",
+    "nest2",
+    "nest2",
+    "food5",
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

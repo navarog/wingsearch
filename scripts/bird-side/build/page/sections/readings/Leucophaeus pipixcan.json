@@ -1,0 +1,811 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Franklin’s gulls nest in colonies, close to prairie lakes. A nest is made on the ground, though now and then one floats.",
+   "key_sha256": "3962e93cf39e0b3fa6060eaffdef3b096b3b51dc6b635040ebeae82b27822226",
+   "note": "\"breed in colonies […]\": 'now and then' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 32–36 cm",
+   "key_sha256": "93be88fcf13676220432fdca05c403e22ab7d0e9afd0f3598f6fa7105ba5ad81",
+   "note": "\"length 12.6–14.2 […]\": the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it another name too, in quotation marks: “Prairie Pigeon”.",
+   "key_sha256": "270fe1ea9b36c3aa0ae82536a7d7ef84ffa0f1a2f91a9dedf48382a35dc8eb57",
+   "note": "Coues, Key to North American Birds, 1903, prints “Prairie Pigeon.” in quotation marks beside Franklin’s Rosy Gull.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The body of a summer adult is white. Its bill is red, and its legs are too.",
+   "key_sha256": "b67a5ffeca1fedabfe46d991b2fc9d1a5d41bf8d15e47108e095bf896db4daa2",
+   "note": "\"The summer adult's […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding adult wears a black hood, most of which is lost in winter.",
+   "key_sha256": "6aebe1acc2c9396138e4c5eaee7089424d62cf7cfe042b07a2b0cca2c6b30c4b",
+   "note": "\"The black hood […]\": 'most of which' keeps 'mostly'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The summer adult’s back and wings are grey, and much darker than those of every other gull of similar size but one: the laughing gull, which is larger.",
+   "key_sha256": "8e3a22e6ad1c5b20c6bbd7c5c7bc10704f5bd129b97d2090cc0f3a42c4d79a99",
+   "note": "\"back and wings […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing tips are black, and a white band lies next to them.",
+   "key_sha256": "1d33780d75672e5e16ac9c53cb9a3088a39a6f26163a269bd1416575dbe6305d",
+   "note": "\"The wings have […].\"",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look much like the adult. Their hoods are less developed, and the white band on the wing is missing.",
+   "key_sha256": "69e9c77f518e6989dee012a2fc211f7e8fe0b9d99c4b04972ad23dc2d448df50",
+   "note": "\"similar to the […]\" is matched.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "young-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They need three years to mature.",
+   "key_sha256": "f066b3d677e22bbf0ca0b595aa0f23485f5a72bccf70034f2e962e784164cbde",
+   "note": "\"They take three […].\"",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most gulls it eats food of many kinds: it is an omnivore. It will scavenge, and it also seeks out small prey that suits it.",
+   "key_sha256": "3a7e763f0ebaa297255065bf934b481c431c3f48e30fa14fb0685ebc0b2c25e3",
+   "note": "\"omnivores like most […]\": 'food of many kinds' is a plain gloss of omnivore.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it catches swarming insects in the air. It also searches for insects that live on land and in water.",
+   "key_sha256": "4e6a5f1f8e16972e63178290e9c422fc9a1e889bc6664660ca767b254f4f45ed",
+   "note": "The grounds say \"In the breeding […]\". The line keeps the season, the aerial feeding and the land and water insects.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it lives largely on insects and feeds much on grasshoppers.",
+   "key_sha256": "e1e4c7a975aea80a7c36a3331b14807fb6cbd573cb00defbd5a4c815f62b6218",
+   "note": "Coues 1903 says \"Diet largely insectivorous, feeding much on grasshoppers\". The line keeps both \"largely\" and \"much\", and the source and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "d5bfee40d6c524237b10949e9b0f0e93a287ce3cae092c24c7090e00e1057b70",
+   "note": "\"The two or […]\" matches 2–3 eggs.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: about 3 weeks",
+   "key_sha256": "a9e53daab08f92473022628196ccc9fbf2f8137b9581dda035bd002a215feeb2",
+   "note": "\"incubated for about […]\" matches the figure, with the hedge \"about\" kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it nests on the ground around lakes and along rivers, and also in marshes and sloughs.",
+   "key_sha256": "f0cab8fd03d40ca249b483f2967653579fd0e9a7c296cba4771e3cd6cae67758",
+   "note": "Coues 1903 says \"nests on the ground about lakes and along rivers, and in marshes and sloughs\". The line matches this.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In marshes and sloughs, a 1903 book says, it builds with rushes and grasses among rushes and grass standing in shallow water; the nest is often afloat.",
+   "key_sha256": "bc84b19b60bba27c68fcb8ab51796f2b2e1dc0a092a34a7cc21759031b91c973",
+   "note": "Coues 1903 says \"in marshes and sloughs where it builds of rushes and grasses among standing rushes and grass in shallow water; nest often afloat\". The line keeps \"often\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, says a 1903 book, vary greatly in size, shape and colouring.",
+   "key_sha256": "4c106bd68201fe369f40f5727852eed1fbe8c618ae2d01a336dbb217805dd83d",
+   "note": "Coues 1903 says \"with great variation in size, shape, and coloration\". Leaving out \"usually 3\" and the measurements is an omission, not a fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book finds them very like the eggs of the Eskimo Curlew.",
+   "key_sha256": "bcc5e17b0486ba0cd9954890e99866c974e2d579632bd7e3011571186dfb6dc3",
+   "note": "\"closely resembling those of the Eskimo Curlew\" is fairly rendered as \"very like\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “British America” the map fills Canada whole, as a breeding land. Nothing else is filled for the book’s words: not Minnesota, South and Central America, the interior of North America or the Atlantic States, which it also names. “About this map” says why.",
+   "key_sha256": "77d626922bcd42ee958632cc4f2c083a8839bee2e034ffcdf7c4c70f653b7ba5",
+   "note": "The legend shows Breeds: \"chiefly in British America\" (the book's words) filled as Canada, and that is the only fill taken from the book. The rule text lists southern Minnesota, South and Central America, the interior migration and the Atlantic States as named in the book but not drawn. The \"About this map\" text is not in the grounds, so I could not check what it says.",
+   "rests_on": [
+    "nest2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Canada’s central provinces, and in the states next to them in the north of the United States.",
+   "key_sha256": "b12cadef684c9460f423e7a83f42a30ebad05517d4723c1e0ef1a047c3489134",
+   "note": "The grounds say \"It breeds in […]\". The line restates this in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it breed from southern Minnesota northward, chiefly in British America.",
+   "key_sha256": "05530e540b2fefedea0d2bbd6485618642cfd0c8f1b0820a42acdc132e37fb9f",
+   "note": "Coues 1903 says \"Breeds from southern Minnesota northward, chiefly in British America\", and the line gives this with its hedge and the right year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant: for the winter it goes to Peru, Chile and Argentina, and to the Caribbean.",
+   "key_sha256": "5a728c366e1d89167f0f0bd3f6392d0a222db48023c78a36472701a0428eac21",
+   "note": "The ground says \"It is a […]\", the same four places as the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it go to South and Central America for the winter, and migrate through the interior of North America, chiefly west of the Mississippi and east of the Rocky Mountains.",
+   "key_sha256": "78954253f2b635e1903694801abd6fcbeccaa6187e878248c93ed5f02b902a64",
+   "note": "Coues 1903: \"Winters to South and Central America; in North America migrating through the interior, chiefly west of the Mississippi, and east of the Rocky Mts.\" The line keeps \"chiefly\" and only leaves out \"to the Arctic regions\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On North America’s coasts it is not a common bird.",
+   "key_sha256": "a0a6576f9a51a9cee8564d351d3facfe21619d0843de9e77750e3b83e6a1ef82",
+   "note": "The ground says \"the bird is […]\", and \"not a common bird\" means the same.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it abundant, and says it has never been observed in the Atlantic States.",
+   "key_sha256": "4ec8de00c0b40b23745d2c373bf06c4fbc23d8294a976d72ba7dffa199a42a05",
+   "note": "Coues 1903 says \"abundant; has never been observed in the Atlantic States\", as the line has it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is wide and its numbers are large, and at present they are going up.",
+   "key_sha256": "5cd856f63670829b0a174fb7fa78b54d9d75b4ea0439efcd92bd6100be3cadcd",
+   "note": "The ground says \"a wide distribution […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "World population, estimated in 2018: 1,000,000–1,490,000 birds",
+   "key_sha256": "07d1eb36d4bb713f2f5950b53daa7b2643eac1b11835409546338111dee6d781",
+   "note": "Wetlands International \"estimated […]\". The figure, the span, the year and the hedge \"estimated\" all match.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Bow River and rivers like it, large groups drift downstream in spring and sip up insects as they hatch.",
+   "key_sha256": "234242c526576c9d48e3ad67cf630d060baa43be0f708e8217162c12fcbbb155",
+   "note": "The ground says \"In the spring […]\". \"Drift downstream\" and \"as they hatch\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They float through one stretch, then come back to the same part again and again.",
+   "key_sha256": "2feddc8e0a4c32208d50337cf79c73c17af2bc891f4b800749ac6d66991a99ed",
+   "note": "The ground says \"floating through a […]\", which the line restates.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rare stray, this gull occurs in north-west Europe, in the south and west of Africa, in Australia and in Japan.",
+   "key_sha256": "821dae2253c9e21dd3bfa42707cb35f24451927dd4cf29cecc2c2f02321f8c64",
+   "note": "The ground says \"occurs as a […]\", the same places with the same hedge \"rare\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been recorded just once in Israel (at Eilat, in 2011) and once in Cyprus (at Larnaca, in July 2006).",
+   "key_sha256": "fae0114665b0e8326098224693f903f62214fd878ca29d04d5e09c536d10cc03",
+   "note": "The ground says \"a single record […]\"; \"just once\" matches \"a single record\" in each case.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it Franklin’s Rosy Gull.",
+   "key_sha256": "7626acee94feebc845b78a5cb6bff250e8db593199f98ceba9739b648eef8ee9",
+   "note": "Coues, Key to North American Birds, 1903, prints \"Franklin’s Rosy Gull.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says the white under parts of an adult in breeding plumage are rosy, and that the winter plumage has no rosy tint.",
+   "key_sha256": "b6c6dee1d5a3804095a4d76206443c65af6d9f87daccdb970b7988b7cc6c1e8f",
+   "note": "The book says \"whole under parts white, the latter rosy\" for the breeding adult, and gives \"no rosy tint\" for the winter plumage.",
+   "rests_on": [
+    "look2",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is named after Sir John Franklin, an explorer of the Arctic. The first specimen of this gull was taken on an expedition that he led.",
+   "key_sha256": "e8fc21bd6fc4d9ff628cb98e9bfd4aed53cb1a6506bdeb6a16954c9945a2388b",
+   "note": "Both grounds name \"the Arctic explorer […] the expedition \"in which […] ... was taken\" (also \"on which the […]\"). Leaving out the year is no fault.",
+   "rests_on": [
+    "wp:Naming/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article dates that expedition to 1825 in one sentence and to 1823 in another.",
+   "key_sha256": "b7047c63c3cbe02377133b2bb21baad1d922da3aa0306c90f76763d00398665f",
+   "note": "The lead sentence says \"an expedition in 1825\" and the Naming sentence says \"an 1823 expedition\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leucophaeus, the first word of its scientific name, is made from two Ancient Greek words: phaios, “dusky”, and leukos, “white”.",
+   "key_sha256": "bf90410894a346bd31b4eff9f46124e02bc608d39632ff8e9f45866fc05a2752",
+   "note": "The ground says \"from Ancient Greek […]'\"; giving the two words in the other order adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pipixcan, the second word, is what a kind of gull is called in Nahuatl.",
+   "key_sha256": "87f67eeda39d9ef0b534c8a8464720df08b3d12e03641606bff704d9c4b5fe46",
+   "note": "The ground says \"The specific pipixcan […]\"; \"what a kind of gull is called\" says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Franklin’s gull”, the revision of 17 October 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 996: an “extent” of 35.00, with no unit named. Wikidata, item Q756795, as it stood on 14 November 2026: one wingspan, whose source is a work that this site links and never copies; it is not shown.",
+   "key_sha256": "49660005b227b67115b262dcb0c788f27bc9f8c641a738b60da9f1c742d03bd6",
+   "note": "The article has \"Wingspan: 33.5–37.4 in (85–95 cm)\" only in the list under Description, and no sentence gives a wingspan. Coues gives \"extent 35.00\" with no unit, and Wikidata gives one wingspan sourced to the Handbook of the Birds of the World."
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s.",
+   "key_sha256": "2fa9d5a4bc7edf8ba7dea78ad186e97e7a6ca655f74209eb15fd64ff9f6ec0f6",
+   "note": "Both page weights, 280 g as \"adult weight\" and 35.8 g as \"birth weight\", are statements of Wikidata item Q756795.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Grasshoppers” is a 1903 book’s word; “insects” is Wikipedia’s word.",
+   "key_sha256": "8cbe7853114713f8e23e8d7b804c7a6883933fe32679aa389b38218fa16eb799",
+   "note": "The picture under \"insects\" is a flying beetle, held as a \"stand-in\". \"Grasshoppers\" comes from Coues 1903 (\"feeding much on grasshoppers\") and \"insects\" from Wikipedia's breeding-season sentence.",
+   "rests_on": [
+    "food1",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from southern Minnesota northward”, and the map does not draw it: a limit (“from … northward”): the book says from where northward it breeds, not that it breeds all through that state.",
+   "key_sha256": "9d12a32590c5e3972cf68db4efc0777dbd0368add4dc6ed5dd1f28d4e3ee3152",
+   "note": "The book says \"Breeds from southern Minnesota northward\". That is a limit with a direction, not breeding all through Minnesota, so leaving it undrawn is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Winters to South and Central America”, and the map does not draw it: a limit (“to”): the book says how far the bird goes for the winter, not that it winters all through South or Central America.",
+   "key_sha256": "e71e5035a4b357929a7e75a9665b67308408cb3d6653959aff7cb42db778d254",
+   "note": "\"Winters to South and Central America\" gives how far the bird goes for the winter. It does not say the bird winters all through those lands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in North America migrating through the interior, chiefly west of the Mississippi, and east of the Rocky Mts. to the Arctic regions”, and the map does not draw it: the way the bird takes when it migrates, not a land where it stays; the book tells it by a river, a range of mountains and a direction.",
+   "key_sha256": "544bf9580218e63c605293348f1623ae4400b98904bacb975950c624ebe64cbd",
+   "note": "\"migrating through the interior, chiefly west of the Mississippi, and east of the Rocky Mts. to the Arctic regions\" is a migration route. It is told by a river, a range of mountains and a direction, so it is no land where the bird stays.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has never been observed in the Atlantic States”, and the map does not draw it: the book says the bird is missing there, and no area of the map’s set has that name.",
+   "key_sha256": "d43618cc024b7ee9d0de8dfdaaf5903116d1defff9c714b9e9fa8cce783178bb",
+   "note": "\"has never been observed in the Atlantic States\" says the bird is missing there. The grounds do not list the map's set, but the map's own words show no area named \"Atlantic States\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada is filled for a 1903 book’s “British America”; the main part of the United States, Argentina, Chile, Peru and the Caribbean are filled for sentences of Wikipedia’s. Each is filled whole, though the first line below gives only Canada’s central provinces and the northern states next to them as breeding lands. The book’s Minnesota, its South and Central America and its way through the interior of North America, told in the small lines below, fill nothing.",
+   "key_sha256": "ddc888da1fb43c9d7bdbb47688706833a55caa1caf3089c8ff5af33d56577432",
+   "note": "The map's words agree: \"Breeds: Canada, United States (main part). Winters: Argentina, Caribbean, Chile, Peru\", with the Minnesota, South and Central America and interior route phrases named but not drawn. The note rightly says the Wikipedia sentence gives only \"central provinces of […]\".",
+   "rests_on": [
+    "nest2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "nest2",
+    "wp:Description/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “chiefly in British America”. The legend’s word rests on: “Breeds from southern Minnesota northward”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9eefb5cfe383f4c21d499aa95e1df83ff0c282b05193f445dacf18053be5ab0c",
+   "note": "\"British America\" is an older name for the land of Canada, and the book says the bird breeds there (\"Breeds ... chiefly in British America\"). The book means only part of it, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "230b1d9f9e2e2227962aa2bf5b88f5ef391139a1785efddf365da21b594f5ae7",
+   "note": "The sentence says \"It breeds in ... adjacent states of […]\". That names breeding in a part of the United States, and the page's rule fills a part whole.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Winters”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e9a5733e9b101cb50aabb409878474576549aec0d9ce8e33bcf4cbecb3bbdb83",
+   "note": "\"wintering in Argentina\" is said plainly and without a hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fad3cefafa23d617c559f6800f391cad4086a26c2776f1091c4b189cbe2663bc",
+   "note": "\"wintering in ... the Caribbean\" is said plainly and without a hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” is filled and listed under “Winters”, for these words of Wikipedia’s: “Chile”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7eb137648522cae6b3b387b8c41ae66e42f8ed4b63458a9cb529e2f198d46100",
+   "note": "\"wintering in ... Chile\" is said plainly and without a hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Winters”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "48ff25f58bcb0910456b2906612ba1e276137dd202458a97cde591d7032a479d",
+   "note": "The sentence says \"wintering in Argentina […]\". It names Peru as a wintering place, with no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3505cd0070576ad3b47c2c5dc10db40d9064ba17cbea12df16a82d091ebb3083",
+   "note": "The sentence states only \"Least Concern\" on […] and gives no year. So it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A gull of the prairie lakes",
+   "key_sha256": "13760ec6b500a106440f130a0bd3dd6fbc4355030ecb9e57fea48588939faf81",
+   "note": "The grounds say \"breed in colonies […]\" and give the name \"Prairie Pigeon\". The title only links the gull with prairie lakes, which the grounds carry.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of an adult",
+   "key_sha256": "cdd61400307ca60c1a310615282c9b831209b37a21d520f26879af8d9c2e5b52",
+   "note": "Wikidata gives \"mass: 280 gram\" with the role \"adult weight\", which matches the row name.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "b5ea978ad359fe270643fb33dad88c9e93a91938f1aec00d07c092c5159a8592",
+   "note": "Wikidata gives \"mass: 35.8 gram\" with the role \"birth weight\", which matches the row name.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fb92fb78666750920f37a0b8feead02a7f4e1d6d53e5ea429f0f946cb11a0db8",
+   "note": "Under the title stand the weights, the colours of body, bill, legs, hood and wing tips, the young birds' plumage and the three years to maturity. All of these are size and look.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "6fcae2722ac9c8dc59b61c3160a9e66a228d38ba2234fea2b2d58b63fd786f50",
+   "note": "The quotation is cited as Elliott Coues, Key to North American Birds, vol. 2, 1903, so \"a 1903 book\" is right. Its words \"Eggs usually 3\" match the figure.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate by Wetlands International.",
+   "key_sha256": "aa5e766dffb54409d1444b70494daadc2fb9137ddd4a4ff20413f0bd4e82e89f",
+   "note": "The sentence reads \"Wetlands International estimated […]\", so the line keeps both the source and the word estimate.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus pipixcan",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Grasshoppers” is a 1903 book’s word; “insects” is Wikipedia’s word.",
+   "key_sha256": "fc8ff305686a6896c7f7d3af884ea14e0904342c5f7cdf79ba643d8a191e6830",
+   "note": "The beetle picture is held to be a stand-in for “insects”, which matches “stands for”. “Grasshoppers” comes from Coues, Key to North American Birds, 1903 (“feeding much on grasshoppers”), and “insects” from the Wikipedia sentence “swarming insects … terrestrial and aquatic insects”.",
+   "rests_on": [
+    "food1",
+    "wp:Behaviour/p1/s4"
+   ]
+  }
+ ]
+}

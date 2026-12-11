@@ -1,0 +1,26 @@
+{
+ "bird": "Circus hudsonius",
+ "files": {
+  "sections/wikipedia/Northern_harrier.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_harrier",
+   "fetched": "2026-12-08T00:07:49Z",
+   "bytes": 214045,
+   "sha256": "ead055ada8228a9319c1f3baaf823548c291b94bb7a4afe3cf458500c9e31c80",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q2603050.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2603050.json",
+   "fetched": "2026-12-05T02:44:08Z",
+   "bytes": 128760,
+   "sha256": "ac02c22571fc1a71acb56c33c50b9455f9bdd2962b66dfda89e19581dc78c5a7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2603050.html": {
+   "url": "https://www.wikidata.org/wiki/Q2603050",
+   "fetched": "2026-12-08T00:07:59Z",
+   "bytes": 470207,
+   "sha256": "22a421e31435aa78a1b7b280a2eaa1be40f6c0bad2f7018a55ced8a945d40ff9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,835 @@
+{
+ "bird": "Cariama cristata",
+ "slug": "red-legged-seriema",
+ "name": "Red-Legged Seriema",
+ "sources": {
+  "wikipedia": "Red-legged_seriema",
+  "wikidata": "Q903662"
+ },
+ "why": [
+  "The article shows a bird of the ground: it usually walks, outruns a person with ease, runs from a car before it takes wing, and has very long legs. So the lead is the runner, with the one speed the article gives as a big figure; the page has no picture, because the packet names no figure of the book.",
+  "The article is of middle length (64 sentences) and has no part on threats or numbers, so Conservation holds the status and what the article tells of the bird among people. The book of 1888–89 stands beside the article where it adds something of its own (the cry heard in the Campos, the food, two eggs, the birds kept in London); the map takes Brazil and Paraguay from the book and three more lands from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A runner on long legs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It usually keeps to the ground and walks. Where it lives, it can easily outrun a person.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "On foot, fleeing a car",
+       "stat": {
+        "id": "speed",
+        "fig": "25",
+        "unit": "km/h",
+        "as": "up to 25 km/h",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s5"
+        ],
+        "q": "up to"
+       },
+       "whose": "Then it takes wing."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "legs1",
+      "say": "Its legs are very long and the colour of salmon; its beak is reddish.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "75–90",
+         "unit": "cm",
+         "as": "around 75 to 90 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Whole length, in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "wt",
+        "fig": "1.5–2.2",
+        "unit": "kg",
+        "as": "about 1.5 to 2.2 kilograms",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Males are a little larger than females.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lenbook",
+      "say": "A book of 1888–89 gives a whole length of 32·0 inches, with the wing 14·0 and the tail 14·0.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage is greyish brown, finely marked and barred in dark brown and black; the belly is white.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "crest",
+      "say": "Soft feathers rise where the bill begins and make a distinctive crest, shaped like a fan.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers grassland over every other kind of country.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It frequents fairly dry, semi-open country, such as savannas and ranchlands, thorny scrub, semi-arid woodland, and grassy hills close to woods.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "elev",
+      "say": "One can find it as high up as 2,000 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A frog stands for “amphibians”, a rat for “rodents”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mainly it eats arthropods (such as spiders, ants, beetles and grasshoppers), insect larvae, and small vertebrates: rodents, snakes, lizards, amphibians and others.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "throw",
+      "say": "It hunts animals with backbones in an unusual way: it picks the prey up in its beak and throws it down on the ground, over and over, till the prey is dead or stunned.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "foodbook",
+      "say": "A book of 1888–89 says it feeds principally upon insects and caterpillars, but also eats berries and fleshy fruits and, it is said, snakes and other reptiles.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "Typically, 2–3 white, softly spotted eggs",
+        "on": [
+         "wp:Reproduction/p3/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "24–30",
+        "unit": "days",
+        "as": "24–30 days",
+        "on": [
+         "wp:Reproduction/p3/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Chicks can leave the nest at",
+       "stat": {
+        "id": "leave",
+        "fig": "14",
+        "unit": "days",
+        "as": "around 14 days",
+        "on": [
+         "wp:Reproduction/p3/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It typically nests in a low tree or a bush. A grown bird can then reach its nest from the ground in short hops or flutters, without flying.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white with soft spots, and both parents sit on them.",
+      "on": [
+       "wp:Reproduction/p3/s1",
+       "wp:Reproduction/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "eggsbook",
+      "say": "A book of 1888–89 says it breeds in low bushes and lays two roundish, spotted eggs.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Seriemas are wary birds. They are active by day and hold territories.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song can be heard from several kilometres off. It sings in full mainly at dawn and, less, at dusk.",
+      "on": [
+       "wp:Voice/p2/s4",
+       "wp:Voice/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "songbook",
+      "say": "A book of 1888–89 says that in the Campos the traveller frequently hears its loud screaming cry.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Voice/p2/s1",
+      "from": "a cross between",
+      "to": "clucking of turkeys'"
+     },
+     "lead_in": "How the song has been described, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "fight1",
+      "say": "A bird may defend its territory in a fight. In one, two birds leapt at one another feet first, flapping to stay balanced.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "BRA",
+       "PRY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Campos of S.E. Brazil and Paraguay",
+       "to": "Campos of S.E. Brazil and Paraguay"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "it is said, into the adjoining parts of the Argentine Republic",
+       "to": "it is said, into the adjoining parts of the Argentine Republic"
+      },
+      "why": "not filled for these words: the book gives it only as hearsay (“it is said”), and its writers add that they can give no exact authority for it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "often brought alive to Europe",
+       "to": "Zoological Society of London"
+      },
+      "why": "birds that people brought there alive and showed in a zoological society’s gardens; the book does not give Europe as a home of the bird"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern and southeastern Bolivia"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Uruguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northeastern Argentina"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Brazil is filled whole, though the book speaks of the Campos of S.E. Brazil. Argentina is not filled for the book, which gives the Argentine Republic only as hearsay (“it is said”); it is filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range2",
+     "range3",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Brazil and Paraguay are filled from a book of 1888–89; Bolivia, Uruguay and Argentina for a sentence of Wikipedia’s. Brazil, Bolivia and Argentina are filled whole, though the sources name parts of them: the book the Campos of S.E. Brazil, the article the east and south-east of Bolivia and the north-east and centre of Argentina. Europe, where the book says the bird is often brought alive, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng3",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in South America: in most of Brazil’s centre and east, in the east and south-east of Bolivia, in Paraguay, in Uruguay, and in Argentina’s north-east and centre.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 calls it a native of the Campos of the interior of Brazil, and says it extends from there into the open districts of Paraguay.",
+      "on": [
+       "name1",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article says that it is spread widely over South America.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Farmers often use it as a guard animal: it keeps predators away from their poultry, and sometimes human intruders too.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When its song is at its loudest, its neck is bent so far that the head touches its back.",
+      "on": [
+       "wp:Voice/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Young ones only two weeks old already sing. Often one of a family begins a song just when another ends, or two sing at once.",
+      "on": [
+       "wp:Voice/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1888–89 says the bird was often brought alive to Europe, and that some could always be seen in the Gardens of the Zoological Society of London.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "There they had paired and nested more than once, the book says, but had not reared their young.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it in 1766 and named it Palamedea cristata.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word cristata means “crested”, “tufted” or “plumed” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The name goes back to the Portuguese seriema, and that to a Tupi word built of two words: am, “raised”, and çaria, “crest”.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1888–89 heads its account “Crested Cariama”, and says the bird is well known in the interior of Brazil as the “Seriema”.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "It likes lush meadows by rivers, yet it does not readily go into wetlands or fields of crops.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length; Habitat keeps what it prefers and where it is most often found"
+  },
+  {
+   "say": "Now and then it also eats wild fruits, tree gum, and crops such as grains of corn.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "left out for length; the book’s line names berries and fruits"
+  },
+  {
+   "say": "It is typically seen alone or as a pair; now and then up to four go together, apparently a family.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It is said, the book adds, to reach the adjoining parts of the Argentine Republic too; but its writers could give no exact authority for that.",
+   "on": [
+    "range3"
+   ],
+   "why": "the line under the legend already tells that the book gives the Argentine Republic only as hearsay; said a second time it only made the part longer"
+  },
+  {
+   "say": "As a rule it stays put all year, though there are reports of movements tied to temperature.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Both parents feed the chicks. These have long feathers of a light brown, and weigh about 40–60 g at first.",
+   "on": [
+    "wp:Reproduction/p3/s3"
+   ],
+   "why": "left out for length; Nesting keeps the three figures, the nest and the eggs"
+  },
+  {
+   "say": "A book of 1888–89 describes both bill and feet as reddish.",
+   "on": [
+    "size1"
+   ],
+   "why": "the lead already gives the colours of legs and beak from the article; left out for length"
+  },
+  {
+   "say": "A book of 1888–89 describes the plumage as yellowish grey with many narrow darker and lighter cross bands, the wings and tail blackish brown with broad white cross bands, and the front crested.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s colours stand under Size and look; the two do not quite agree (see doubts), and one account is enough for a child"
+  },
+  {
+   "say": "Its tail is long and broad; the outer part has a black band near the end and a white tip. The eyes are yellow.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; Size and look has its four tiles"
+  },
+  {
+   "say": "The article calls the bird very typical of three kinds of country that it names: Caatinga, Cerrado and Chaco.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "three names that the sentence does not explain, and that a child does not know; they are names of kinds of country, not lands the map fills"
+  },
+  {
+   "say": "It eats plants and animals alike, and probably takes whatever prey is plentiful.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "left out for length; the line on its diet shows as much"
+  },
+  {
+   "say": "Kept birds also eat other birds’ eggs and chicks, and wild ones probably do too.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It looks for food while walking steadily, in low plants or on the ground; as a rule alone or in pairs, in season in small family groups. Its colours can hide a feeding bird.",
+   "on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ],
+   "why": "left out for length; Food has its four tiles"
+  },
+  {
+   "say": "After beating a small animal on the ground it pulls it apart with beak and claws.",
+   "on": [
+    "wp:Diet/p2/s3"
+   ],
+   "why": "the line on its hunting tells the beating; the rest is left out for length"
+  },
+  {
+   "say": "In Brazil a camera at one nest filmed, in September 2018, a parent that killed one nestling of three, ate some of it and let the other two feed on it: the first such case documented in the wild.",
+   "on": [
+    "wp:Diet/p3/s1",
+    "wp:Diet/p3/s2",
+    "wp:Diet/p3/s3",
+    "wp:Diet/p3/s4"
+   ],
+   "why": "one event at one nest, with a guess of the researchers about its cause; too grim for a fun fact on a child’s page. The sentence names a municipality in Minas Gerais as the place of the study (see doubts, the map)"
+  },
+  {
+   "say": "Seriemas keep one mate. They breed in the rainy months, which fall at different times in the north-east of Brazil, in central Brazil and in Argentina.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "left out for length; Nesting has its four tiles"
+  },
+  {
+   "say": "A courting male spreads his wings sideways to show the pattern of the flight feathers, often struts before the female with his crest lifted, and gives her food.",
+   "on": [
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "weighed against the fight for the fourth tile of Behaviour; the first sentence it rests on is hard to read plainly, so the fight stands"
+  },
+  {
+   "say": "A chick that can leave the nest already calls somewhat like a grown bird, very faintly, to draw its parents. The plumage of a grown bird comes in 4–5 months.",
+   "on": [
+    "wp:Reproduction/p3/s5",
+    "wp:Reproduction/p3/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In one national park of Brazil, in 1981–1982, people often heard four birds or groups singing at one time.",
+   "on": [
+    "wp:Voice/p2/s4"
+   ],
+   "why": "left out for length; the line on the song keeps how far it carries"
+  },
+  {
+   "say": "It can also sing at other hours of the day, irregularly.",
+   "on": [
+    "wp:Voice/p1/s2"
+   ],
+   "why": "a small addition to “mainly at dawn”; left out for length"
+  },
+  {
+   "say": "A band used its song in a piece of music on a first album.",
+   "on": [
+    "wp:Voice/p4/s1"
+   ],
+   "why": "weighed as a fun fact; it tells of a record, not of the bird, and a child would not know the names"
+  },
+  {
+   "say": "A fight over a territory begins with full duets of song; short runs and flights at the intruders follow, with attacks by claw and beak in between.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ],
+   "why": "the line on the fight keeps the one fight that was seen; the stages are left out for length"
+  },
+  {
+   "say": "The black-legged seriema has many of the same traits; their family has no other living member. The two stand in an order of their own.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length; Its names keeps the first description, the meaning of the names and the book’s names"
+  },
+  {
+   "say": "Its genus, Cariama, now holds no other species; Brisson set it up in 1760, and Marcgrave had used the Latin word for the bird in a work of 1648.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The article also gives two more names for it, both beginning with “crested”.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the book’s heading shows the first of the two as the name of 1888–89; left out for length"
+  },
+  {
+   "say": "The article has the range reach south to La Pampa.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "an end of the range; the line of Range says “Argentina’s north-east and centre”, and one more name only made the line under the map longer"
+  },
+  {
+   "say": "Wikidata has a litter size of 2.4, and a diel cycle of diurnality.",
+   "on": [
+    "wd:P7725",
+    "wd:P9566"
+   ],
+   "why": "2.4 is no whole number, by its look a mean, and may not stand as a count; that the bird is active by day is said in a line from the article"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-legged seriema”, the revision of 23 November 2026: no sentence, list or caption gives one. Wikidata, item Q903662, as it stood on 14 November 2026: no wingspan. Sclater and Hudson, 1888–89, p. 161: the folded wing only (“wing 14·0”)."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Red-legged seriema”, the revision of 23 November 2026: no sentence speaks of either. Wikidata, item Q903662, as it stood on 14 November 2026: the status alone. Sclater and Hudson, 1888–89, pp. 161–162: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a big figure. The lead has no ruler: the article gives one speed and no second figure of that unit.",
+  "The map, the book’s part (Sclater and Hudson, 1888–89): “Hab. Campos of S.E. Brazil and Paraguay” fills Brazil and Paraguay, each whole. Brazil is filled whole although the book names its south-east (and, in another passage, the interior): the rule of names fills the land for a part, and the ruling of 7 Dec 2026 on a land of which only a part is named that the set does not have says the same. The line under the map says which parts the sources name.",
+  "The map, Argentina: the book gives the Argentine Republic only as hearsay (“it is said”) and its writers add that they know no exact authority. A land named with a hedge is not filled, so the book’s words stand under “named in the book, not drawn”. The article names the north-east of Argentina outright in one sentence and central Argentina in another, so Argentina is filled for the first of these, clause “part”. Argentina’s north-east and centre are a part and not the whole of a long land; it is filled whole as the rule says, and the line under the map names the part. A reader may rule otherwise.",
+  "The map, Bolivia and Uruguay: the book does not name them; one sentence of the article does. Uruguay is filled by the clause “named”, Bolivia by the clause “part” (its east and south-east).",
+  "The map, Europe: the book says the bird is often brought alive to Europe and shown in a zoological society’s gardens in London. These are kept birds, not a range, and Europe is far from every land the article names; it is not drawn, by the rule of names and by the ruling of 7 Dec 2026 on a far land that only an old book names alike. The book’s words stand under “named in the book, not drawn”, and the line under the map says so.",
+  "The map, Minas Gerais: one sentence of the article names a municipality in that state of Brazil as the place of a study of nests. The map’s set has the state. It is named for one district and in a sentence about a study, so it is no fill of its own and does not make Brazil a land “filled in its parts only”; Brazil stays whole for the book. The page does not name the state. I was not sure of this reading and say so in the hand-back.",
+  "Length: the article has around 75 to 90 cm; the book has a whole length of 32·0 inches, which lies inside that span. The article’s figure stands large; the book’s measures stand in a line in the book’s own inches, not turned into another unit (the packet’s number1 would show 81.3 cm and is not used).",
+  "Weight: the article has about 1.5 to 2.2 kg. Wikidata’s 1.86 kg cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The clutch: the article has typically 2–3 eggs; the book says it lays two; Wikidata has 2.4, which is no whole number and is not shown. The article’s span is the figure, and the book’s two stand in a line under the eggs.",
+  "Plumage: the article has greyish brown with fine dark markings, pale brown on head, neck and breast, and a white belly; the book has yellowish grey with narrow darker and lighter cross bands and a lower belly without bands. The article’s account stands on the page, the book’s under candidates.",
+  "Height above the sea: the article gives the figure in feet with the metres in brackets, and the words “up to” stand before the feet. The figure is therefore said in a line, not shown as a figure.",
+  "The nest: the game card prints “platform”; the article has low trees or bushes, the book low bushes. No source in hand describes the nest itself.",
+  "Two sentences of the article speak of seriemas in general, not of this species by name (wary, territorial and active by day; one mate). The line of Behaviour says “Seriemas”.",
+  "The name: the sentence on the Portuguese and the Tupi word says only “the name”, after a sentence on the word Cariama; the page says “the name” as well and does not decide which of the two names is meant.",
+  "S3: no sentence of the article speaks of a status; only the box of the species does, with the same status as Wikidata’s. So the status tile has no second line and status_read is empty.",
+  "Threats: the article has no part on threats, numbers or trend, and neither has the book; a note in the sources says so. Conservation therefore holds the status, the article’s word that the bird is widely spread, and its use by farmers as a guard.",
+  "Food pictures: the four pairs (ants, insect larvae, a frog for amphibians, a rat for rodents) were all read before this page; no new pair. Snakes and lizards are said in the line, and the book’s caterpillars in the book’s line.",
+  "Wingspan: the game card prints 90 cm; the article and the item give none, and the book has the folded wing only. A note in the sources says so.",
+  "Round 601 doubted two things. The line on its diet had put “mainly” on the arthropods alone, where the article sets it before the whole list; the line now begins with “Mainly” and gives the list after it. The small line under the speed said “Only then does it fly”, and “only” is more than the sentence carries; it now reads “Then it takes wing”. Both were read true in round 602.",
+  "Length of the page: 53 statements and 909 words on the face, a little over the 900 aimed at. Six lines that stood on the first build were moved under candidates before the first round (the meadows by rivers, the crops and fruits it takes now and then, how many go together, that it stays put all year, the book’s hearsay of Argentina said a second time, the chicks)."
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Oriolus chinensis",
+ "common": "Black-Naped Oriole",
+ "card": {
+  "id": 365,
+  "common": "Black-Naped Oriole",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 50,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Due to geographic variation, the Black-naped oriole has over a dozen subspecies.",
+  "power": "If you used all 4 actions this round, gain 1 [wild] from the supply, lay 1 [egg] on any bird, and draw 1 [card] from the deck.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-2",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     1
+    ],
+    [
+     297,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "ORIOLUS CHINENSIS, Linn. (Philippine Oriole.)",
+     "text": "ORIOLUS CHINENSIS, Linn. (Philippine Oriole.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Philippine Oriole”, Oriolus chinensis, Linn.: the card’s bird under the same scientific name; the account speaks of the birds of the Philippine islands",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1883-2",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     44
+    ],
+    [
+     297,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "Total length 11-5 inches",
+     "text": "Total length 11·5 inches",
+     "differences": [
+      {
+       "text_layer": "11-5",
+       "scan": "11·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "11·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "29.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "known1",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     15
+    ],
+    [
+     297,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "Turs is by no means a common species in collections; and yet it is one of the first Orioles known to science, having been described by Brisson more than one hundred years ago.",
+     "text": "This is by no means a common species in collections; and yet it is one of the first Orioles known to science, having been described by Brisson more than one hundred years ago.",
+     "differences": [
+      {
+       "text_layer": "Turs is",
+       "scan": "This is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     16
+    ],
+    [
+     297,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "From the account of the latter author, there can be no doubt that the species described by him as coming from China was in reality the Philippine bird; and although I follow in this instance the nomenclature adopted by Mr. Sharpe, I confess that I attach with regret the name chinensis to a bird which we now know positively never to occur in China.",
+     "text": "From the account of the latter author, there can be no doubt that the species described by him as coming from China was in reality the Philippine bird; and although I follow in this instance the nomenclature adopted by Mr. Sharpe, I confess that I attach with regret the name chinensis to a bird which we now know positively never to occur in China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     20
+    ],
+    [
+     297,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "This is the more to be deplored, as there actually exists in China an Oriole belonging to the same black-naped section of the genus as the present bird.",
+     "text": "This is the more to be deplored, as there actually exists in China an Oriole belonging to the same black-naped section of the genus as the present bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     22
+    ],
+    [
+     297,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "When the Marquis of Tweeddale published his paper on the birds of the Philippine archipelago, the species was known to occur in the islands of Luzon, Guimaras, Negros, and Zebu, from all of which Dr. Meyer had obtained specimens.",
+     "text": "When the Marquis of Tweeddale published his paper on the birds of the Philippine archipelago, the species was known to occur in the islands of Luzon, Guimaras, Negros, and Zebu, from all of which Dr. Meyer had obtained specimens.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     24
+    ],
+    [
+     297,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "Dr. Steere, further, procured it in Mindanao and Balabac.",
+     "text": "Dr. Steere, further, procured it in Mindanao and Balabac.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plate1",
+   "kind": "quotation",
+   "volume": "gould1883-2",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     52
+    ],
+    [
+     297,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "The figure in the Plate is drawn from a beautiful Manila skin in my own collection, of the size of life.",
+     "text": "The figure in the Plate is drawn from a beautiful Manila skin in my own collection, of the size of life.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoIIGoul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "number1",
+     "known1",
+     "name1",
+     "name2",
+     "range1",
+     "range2",
+     "plate1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 297,
+   "parts": [
+    [
+     "Le Loriot. de",
+     "1 (1760)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 297,
+   "parts": [
+    [
+     "East-India Co. i.",
+     "203 (1877).—Id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 297,
+   "parts": [
+    [
+     "Transactions of the",
+     "i. (1877)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 297,
+   "parts": [
+    "B. i. p. 232, pl. 58 (1845).— Bonaparte, Consp."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 297,
+   "parts": [
+    [
+     "Pays-Bas, Coraces, p.",
+     "1875, p. 132."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 297,
+   "parts": [
+    [
+     "In a Luzon female,",
+     "the culmen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 297,
+   "parts": [
+    [
+     "Ina perfectly adult",
+     "an inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 297,
+   "parts": [
+    [
+     "This example, in",
+     "frontalis (Wallace)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 297,
+   "parts": [
+    [
+     "In a Luzon male",
+     "in depth.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 297,
+   "parts": [
+    [
+     "Adult.—Above bright golden",
+     "blue-grey” (Meyer)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 297,
+   "parts": [
+    [
+     "Total length 11-5",
+     "(Sharpe’s Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 297,
+   "parts": [
+    [
+     "Total Jength 10-2",
+     "(Sharpe, Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "number1",
+  "known1",
+  "name1",
+  "name2",
+  "range1",
+  "range2",
+  "plate1"
+ ]
+}

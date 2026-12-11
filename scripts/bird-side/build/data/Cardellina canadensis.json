@@ -1,0 +1,280 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cardellina canadensis",
+ "common": "Canada Warbler",
+ "card": {
+  "id": 476,
+  "common": "Canada Warbler",
+  "set": "promoCA",
+  "points": 4.0,
+  "wingspan_cm": 19,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These energetic warblers build well-hidden nests from leaf litter- root masses, grass, and moss.",
+  "power": "Choose 1: All players lay 1 [egg] on any bird, or all players draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 397,
+   "page": "341",
+   "lines": [
+    [
+     397,
+     21
+    ],
+    [
+     397,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 397,
+     "page": "341",
+     "text_layer": "W, canaden'sis. (Lat., of Canada. Fig. 199.) Canadian Fly-catching Warbler. Bonaparte's Sylvan Flycatcher.",
+     "text": "W. canaden'sis. (Lat., of Canada. Fig. 199.) Canadian Fly-catching Warbler. Bonaparte’s Sylvan Flycatcher.",
+     "differences": [
+      {
+       "text_layer": "W, canaden'sis",
+       "scan": "W. canaden'sis"
+      },
+      {
+       "text_layer": "Bonaparte's",
+       "scan": "Bonaparte’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "W. canadensis, “Canadian Fly-catching Warbler”, “Bonaparte’s Sylvan Flycatcher”: the card's bird under the genus name the Key uses",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n394/mode/1up",
+   "note": "the English names stand in small capitals in the print and are set here with small letters",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 397,
+   "page": "341",
+   "lines": [
+    [
+     397,
+     32
+    ],
+    [
+     397,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 397,
+     "page": "341",
+     "text_layer": "Length 5.25-5.50; extent 7.75- 'iy 8.25; wing 2.50; tail 2.25.",
+     "text": "Length 5.25–5.50; extent 7.75–8.25; wing 2.50; tail 2.25.",
+     "differences": [
+      {
+       "text_layer": "7.75- 'iy 8.25",
+       "scan": "7.75–8.25"
+      },
+      {
+       "text_layer": "5.25-5.50",
+       "scan": "5.25–5.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 397,
+   "page": "341",
+   "lines": [
+    [
+     397,
+     37
+    ],
+    [
+     397,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 397,
+     "page": "341",
+     "text_layer": "Eastern X. Am.; an abundant and beautiful woodland species; migratory; breeding in the Alleghanies from as far S. at least as tlie mountains of western N. Carolina, where I have found fledglings, and at lower elevations from the Middle States occasionally, from New England regularly, northward to the limit of trees; in winter S. to Central and S Am.",
+     "text": "Eastern N. Am.; an abundant and beautiful woodland species; migratory; breeding in the Alleghanies from as far S. at least as the mountains of western N. Carolina, where I have found fledglings, and at lower elevations from the Middle States occasionally, from New England regularly, northward to the limit of trees; in winter S. to Central and S Am.",
+     "differences": [
+      {
+       "text_layer": "Eastern X. Am.",
+       "scan": "Eastern N. Am."
+      },
+      {
+       "text_layer": "tlie mountains",
+       "scan": "the mountains"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 397,
+   "page": "341",
+   "lines": [
+    [
+     397,
+     41
+    ],
+    [
+     397,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 397,
+     "page": "341",
+     "text_layer": "Nest on the ground or very close to it in the grass or weeds of wet woods; eggs 3-5 0.75 X 0.55, wliite, dtitted and blotched with reddish-brown and other shades, as usual.",
+     "text": "Nest on the ground or very close to it in the grass or weeds of wet woods; eggs 3–5 0.75 × 0.55, white, dotted and blotched with reddish-brown and other shades, as usual.",
+     "differences": [
+      {
+       "text_layer": "0.75 X 0.55",
+       "scan": "0.75 × 0.55"
+      },
+      {
+       "text_layer": "wliite, dtitted",
+       "scan": "white, dotted"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "nest1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 397,
+   "parts": [
+    [
+     "Adult ,$, in",
+     "black necklace."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 397,
+   "parts": [
+    [
+     "A- ^, . ,.• <^'f",
+     "' Warbler."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 397,
+   "parts": [
+    "Note on Wilsonia microcephnln."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "nest1",
+  "nest2"
+ ]
+}

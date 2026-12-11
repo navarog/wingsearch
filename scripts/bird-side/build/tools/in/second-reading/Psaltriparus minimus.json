@@ -1,0 +1,54 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines: CHESTNUT-CROWNED TITMOUSE. in capitals; Parus minimus in small capitals (only the P full height), Towns. in italics; PLATE CXXX. in capitals, then a long dash and Male and Female in small capitals.",
+   "words": "CHESTNUT-CROWNED TITMOUSE. Parus minimus, Towns. PLATE CXXX.—Male and Female."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "Nuttall is set in small capitals (type style). Two faint spots stand on the first line: one low after nest (like a faint comma) and one after of (like a faint colon). Both are paler than the printed commas and look like specks on the paper, not printed marks, but I cannot be certain.",
+   "words": "A nest presented to me by Mr. Nuttall is of a cylindrical form, nine inches long and three and a half in diameter."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "Garrulus Stelleri in italics, with a capital S.",
+   "words": "It is suspended from the fork of a small twig, and is composed externally of hypna, lichens, and fibrous roots, interwoven so as to present a smoothish surface, and with a few stems of grasses, and some feathers of Garrulus Stelleri intermixed."
+  },
+  "size7-1": {
+   "same": true,
+   "words": "The aperture, which is at the top, does not exceed seven-eighths of an inch in diameter; but for two-thirds of the length of the nest, the internal diameter is two inches."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "The print goes on after white with a comma and a measure.",
+   "words": "The eggs, nine in number, are pure white"
+  },
+  "size21-1": {
+   "same": true,
+   "note": "The half is printed as a small stacked fraction close after the 4; the print goes on after inches with a semicolon.",
+   "words": "Length to end of tail 4½ inches"
+  },
+  "size22-1": {
+   "same": true,
+   "note": "Adult Female. stands on a line of its own, the sentence on the next line.",
+   "words": "Adult Female. The female is rather smaller, and its colours are somewhat paler."
+  },
+  "size23-1": {
+   "same": true,
+   "note": "A small reddish dot stands at the top between the e and the d of arched. It has the colour of the paper stains, not of the ink, and looks like a speck, not an accent; I cannot be wholly certain.",
+   "words": "Tail very long, being half the entire length of the bird, slightly arched, much rounded, and a little emarginate."
+  },
+  "size24-1": {
+   "same": true,
+   "note": "tail-feathers is divided at a line end (tail- / feathers), so this cut-out alone cannot show whether the hyphen belongs to the word. A small reddish speck stands by the s of wings; it is not print.",
+   "words": "Upper part of the head and hind neck dull greyish-brown; upper parts brownish-grey; wings and tail dusky brown, tinged with grey, the margins of the quills and tail-feathers greyish-white. Cheeks of a paler tint than the head; all the lower parts brownish-white, the sides tinged with reddish."
+  },
+  "nest21-1": {
+   "same": true,
+   "note": "Steller's has a curved apostrophe in the print, as in the words. The three Latin names are in italics, each second word with a small first letter.",
+   "words": "This part is lined with the cottony down of willows, carefully thrust into the interstices, and contains a vast quantity of soft feathers, chiefly of Steller’s Jay, with some others, among which can be distinguished those of Tetrao urophasianus, Columba fasciata, and Tanagra ludoviciana."
+  }
+ }
+}

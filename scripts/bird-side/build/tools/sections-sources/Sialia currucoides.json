@@ -1,0 +1,26 @@
+{
+ "bird": "Sialia currucoides",
+ "files": {
+  "sections/wikipedia/Mountain_bluebird.html": {
+   "url": "https://en.wikipedia.org/wiki/Mountain_bluebird",
+   "fetched": "2026-12-05T19:31:55Z",
+   "bytes": 256306,
+   "sha256": "40162d6b4e5703141cc52764ef3ff40a7da140fec8ed50f82996fbf497ee8105",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q819825.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q819825.json",
+   "fetched": "2026-12-05T02:43:37Z",
+   "bytes": 135101,
+   "sha256": "75ae3875600dd1108c7bfd2da954efb681d55b30f9c31cdbc59e2161dd59af70",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q819825.html": {
+   "url": "https://www.wikidata.org/wiki/Q819825",
+   "fetched": "2026-12-07T16:34:32Z",
+   "bytes": 492433,
+   "sha256": "8b0282ae00c25fa1a620f791b169b68e5db5dd47983e73217898319859293ee8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

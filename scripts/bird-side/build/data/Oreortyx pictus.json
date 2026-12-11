@@ -1,0 +1,583 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Oreortyx pictus",
+ "common": "Mountain Quail",
+ "card": {
+  "id": 588,
+  "common": "Mountain Quail",
+  "set": "promoUS",
+  "points": 1.0,
+  "wingspan_cm": 38,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Mountain quail inhabit scrubland from British Columbia to Baja California.",
+  "power": "Reset the birdfeeder, then choose a [die]. Remove all [die] showing the chosen face. For each, lay 1 [egg] on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     7
+    ],
+    [
+     237,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "O. pic'tus. (Lat. incta, pictured, painted. Fig. 511.) Plumed Partridge. Mountain Quail of the Calit'urniaus.",
+     "text": "O. pic'tus. (Lat. picta, pictured, painted. Fig. 511.) Plumed Partridge. Mountain Quail of the Californians.",
+     "differences": [
+      {
+       "text_layer": "incta",
+       "scan": "picta"
+      },
+      {
+       "text_layer": "Calit'urniaus",
+       "scan": "Californians"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "O. pictus, “Plumed Partridge”, “Mountain Quail of the Californians”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “pic” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "pic'tus",
+        "picture_has": "pic′tus",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark after 'pic' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, figures, points and brackets otherwise agree. The English names are set in capitals and small capitals as type style (PLUMED PARTRIDGE. MOUNTAIN QUAIL of the Californians.), read as 'Plumed Partridge. Mountain Quail of the Californians.'; the line runs on with 'Adult' after the words given.",
+      "words": "O. pic'tus. (Lat. picta, pictured, painted. Fig. 511.) Plumed Partridge. Mountain Quail of the Californians.",
+      "then": "kept: the mark after “pic” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     8
+    ],
+    [
+     237,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "Adult (J 9 • Back, wings, and tail olive-browu; inner secondaries and tertials bordered with buff or tawny, forming a lengthwise border in single line when wings are folded; primaries fuscous; tail-feathers fuscous, minutely marbled with color of back.",
+     "text": "Adult ♂ ♀: Back, wings, and tail olive-brown; inner secondaries and tertials bordered with buff or tawny, forming a lengthwise border in single line when wings are folded; primaries fuscous; tail-feathers fuscous, minutely marbled with color of back.",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 •",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "olive-browu",
+       "scan": "olive-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the mark after “and” is a small pale speck at the height of an apostrophe, much smaller and lighter than the marks of the print; it is no point of the text, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "wings, and tail olive-brown",
+        "picture_has": "wings, and' tail olive-brown (a small raised tick close after 'and')",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. Close after the d of 'and', at the height of an apostrophe, the picture shows a small tick. It is most likely a speck or a risen space that took ink and not a point of the text (an apostrophe makes no sense there), but it cannot be read for certain, so it is reported and not passed. The male and female signs, the colon after them, and all other letters and points agree; 'marbled' is divided at the line end.",
+      "words": "Adult ♂ ♀: Back, wings, and tail olive-brown; inner secondaries and tertials bordered with buff or tawny, forming a lengthwise border in single line when wings are folded; primaries fuscous; tail-feathers fuscous, minutely marbled with color of back.",
+      "then": "kept: enlarged to 400 %, the mark after “and” is a small pale speck at the height of an apostrophe, much smaller and lighter than the marks of the print; it is no point of the text, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     32
+    ],
+    [
+     237,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "Bill dusky, paler below; feet brown.",
+     "text": "Bill dusky, paler below; feet brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     33
+    ],
+    [
+     237,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "Length 11.00-12.00; extent lG.00-17.00; wing 5.00-5.50; tail 3.00-3.50; tarsus l.(i0; middle toe and claw about the same.",
+     "text": "Length 11.00–12.00; extent 16.00–17.00; wing 5.00–5.50; tail 3.00–3.50; tarsus 1.60; middle toe and claw about the same.",
+     "differences": [
+      {
+       "text_layer": "lG.00-17.00",
+       "scan": "16.00–17.00"
+      },
+      {
+       "text_layer": "l.(i0",
+       "scan": "1.60"
+      },
+      {
+       "text_layer": "11.00-12.00",
+       "scan": "11.00–12.00"
+      },
+      {
+       "text_layer": "5.00-5.50",
+       "scan": "5.00–5.50"
+      },
+      {
+       "text_layer": "3.00-3.50",
+       "scan": "3.00–3.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     36
+    ],
+    [
+     237,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "An elegant species, much larger and more beautiful than B(d) White, inhabiting the mountainous parts of the Pacific coast region from California to Washington; extension in the latter State recent, partly natural, but artificially assisted; lately introduced also on ^'aucouver Island.",
+     "text": "An elegant species, much larger and more beautiful than Bob White, inhabiting the mountainous parts of the Pacific coast region from California to Washington; extension in the latter State recent, partly natural, but artificially assisted; lately introduced also on Vancouver Island.",
+     "differences": [
+      {
+       "text_layer": "B(d) White",
+       "scan": "Bob White"
+      },
+      {
+       "text_layer": "^'aucouver",
+       "scan": "Vancouver"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     40
+    ],
+    [
+     237,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "Egg a miniature of the Kuffed Grouse's, only distinguished by smaller size — 1.40 X l-K' t<i 1.30 X 1.00; the clutch is (J-IO, averaging about a dozen, mostly laid in May and June.",
+     "text": "Egg a miniature of the Ruffed Grouse’s, only distinguished by smaller size — 1.40 × 1.10 to 1.30 × 1.00; the clutch is 6–16, averaging about a dozen, mostly laid in May and June.",
+     "differences": [
+      {
+       "text_layer": "Kuffed",
+       "scan": "Ruffed"
+      },
+      {
+       "text_layer": "1.40 X l-K' t<i 1.30 X 1.00",
+       "scan": "1.40 × 1.10 to 1.30 × 1.00"
+      },
+      {
+       "text_layer": "(J-IO",
+       "scan": "6–16"
+      },
+      {
+       "text_layer": "Grouse's",
+       "scan": "Grouse’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     33
+    ],
+    [
+     237,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "Length 11.00-12.00",
+     "text": "Length 11.00–12.00",
+     "differences": [
+      {
+       "text_layer": "11.00-12.00",
+       "scan": "11.00–12.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "label": "Length",
+   "value": "11.00–12.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9–30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     33
+    ],
+    [
+     237,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "extent lG.00-17.00",
+     "text": "extent 16.00–17.00",
+     "differences": [
+      {
+       "text_layer": "lG.00-17.00",
+       "scan": "16.00–17.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "16.00–17.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6–43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "chicks1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     34
+    ],
+    [
+     237,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "Chicks in down very curiously striped and spotted with black, brown, and chestnut on the head, back, and tlanks, dull whitish on the breast and belly.",
+     "text": "Chicks in down very curiously striped and spotted with black, brown, and chestnut on the head, back, and flanks, dull whitish on the breast and belly.",
+     "differences": [
+      {
+       "text_layer": "tlanks",
+       "scan": "flanks"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "grouse1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 237,
+   "page": "757",
+   "lines": [
+    [
+     237,
+     40
+    ],
+    [
+     237,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "757",
+     "text_layer": "There is something of a Grouse in the composition of this Partridge.",
+     "text": "There is something of a Grouse in the composition of this Partridge.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "size1",
+     "size2",
+     "len",
+     "ext",
+     "chicks1",
+     "habitat1",
+     "grouse1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "voice1",
+  "size1",
+  "size2",
+  "len",
+  "ext",
+  "chicks1",
+  "habitat1",
+  "grouse1",
+  "nest1"
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Urocissa caerulea",
+ "common": "Taiwan Blue-Magpie",
+ "card": {
+  "id": 471,
+  "common": "Taiwan Blue-Magpie",
+  "set": "promoAsia",
+  "points": 2.0,
+  "wingspan_cm": 98,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This memorably plumaged corvid’s Hokkien name translates as “long-tailed mountain-nymph.”",
+  "power": "Discard 1 [wild], [egg], or [card] to gain 2 [die] from the birdfeeder. Cache 1 of them on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-5",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     0
+    ],
+    [
+     193,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "UROCISSA CARULBEA, Gowa. Formosan Blue Pie,",
+     "text": "UROCISSA CÆRULEA, Gould. Formosan Blue Pie,",
+     "differences": [
+      {
+       "text_layer": "CARULBEA, Gowa.",
+       "scan": "CÆRULEA, Gould."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Urocissa cærulea, Gould, “Formosan Blue Pie”: the name the book gives the card's bird, the Taiwan Blue-Magpie",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     4
+    ],
+    [
+     193,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "The Urocissa erythrorhyncha of Nepaul and the U. sinensis of China are the oldest-known members of this lovely form, to which modern research has added the U. magmrostris from Siam, the U. flavirostris from Sikim, the U. cucullatus from Kulu, and the U. cerulea from the Island of Formosa.",
+     "text": "The Urocissa erythrorhyncha of Nepaul and the U. sinensis of China are the oldest-known members of this lovely form, to which modern research has added the U. magnirostris from Siam, the U. flavirostris from Sikim, the U. cucullatus from Kulu, and the U. cærulea from the Island of Formosa.",
+     "differences": [
+      {
+       "text_layer": "magmrostris",
+       "scan": "magnirostris"
+      },
+      {
+       "text_layer": "U. cerulea",
+       "scan": "U. cærulea"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     7
+    ],
+    [
+     193,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "The last-mentioned new and beautiful species is nearly equal in size to the U. mag nirostris, but differs from that and all the other members of its genus In its remarkably intense blue colouring.",
+     "text": "The last-mentioned new and beautiful species is nearly equal in size to the U. magnirostris, but differs from that and all the other members of its genus in its remarkably intense blue colouring.",
+     "differences": [
+      {
+       "text_layer": "mag nirostris",
+       "scan": "magnirostris"
+      },
+      {
+       "text_layer": "genus In its",
+       "scan": "genus in its"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     45
+    ],
+    [
+     193,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "The Plate represents this bird, nearly of the size of life.",
+     "text": "The Plate represents this bird, nearly of the size of life.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "size2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 193,
+   "parts": [
+    "Soc., 1862, p. 282.—Swinh. in Ibis, 1863, p. 384."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 193,
+   "parts": [
+    [
+     "The following is",
+     "getting tainted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 193,
+   "parts": [
+    [
+     "They called it",
+     "Mountain Nymph."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 193,
+   "parts": [
+    [
+     "I was much excited,",
+     "the mountain-range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 193,
+   "parts": [
+    [
+     "It is there to",
+     "the woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 193,
+   "parts": [
+    [
+     "They are shy",
+     "nearly horizontal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 193,
+   "parts": [
+    [
+     "They feed on",
+     "Melolonthine Coleoptera."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 193,
+   "parts": [
+    [
+     "I had no opportunities",
+     "iméer se."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 193,
+   "parts": [
+    [
+     "In the older",
+     "orange-red colour.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "size2",
+  "size3"
+ ]
+}

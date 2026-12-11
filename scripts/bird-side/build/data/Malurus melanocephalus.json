@@ -1,0 +1,621 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Malurus melanocephalus",
+ "common": "Red-Backed Fairywren",
+ "card": {
+  "id": 330,
+  "common": "Red-Backed Fairywren",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 15,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These birds have been used to study the role that testosterone plays in breeding plumage.",
+  "power": "Lay 1 [egg] on each of your birds with a [star] nest, including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     0
+    ],
+    [
+     113,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "MALURUS MELANOCEPHALUS, n g . and Hors/. Black-headed Wren.",
+     "text": "MALURUS MELANOCEPHALUS, Vig. and Horsf. Black-headed Wren.",
+     "differences": [
+      {
+       "text_layer": "n g . and Hors/.",
+       "scan": "Vig. and Horsf."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Malurus melanocephalus, “Black-headed Wren”: the card's bird, of which the book knows the birds of New South Wales alone; it counts its Malurus Brownii as another species",
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     2
+    ],
+    [
+     113,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "Scarlet-lacked Warbler, Lewin, Birds of New Holl., pi. xiv.",
+     "text": "Scarlet-backed Warbler, Lewin, Birds of New Holl., pl. xiv.",
+     "differences": [
+      {
+       "text_layer": "Scarlet-lacked",
+       "scan": "Scarlet-backed"
+      },
+      {
+       "text_layer": "pi. xiv.",
+       "scan": "pl. xiv."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     9
+    ],
+    [
+     113,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "I have never seen the Black-headed Wren from any other locality than New South Wales, and I am consequently led to believe that the south-eastern portion of Australia is its peculiar and limited habitat.",
+     "text": "I have never seen the Black-headed Wren from any other locality than New South Wales, and I am consequently led to believe that the south-eastern portion of Australia is its peculiar and limited habitat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     11
+    ],
+    [
+     113,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "It is a local species, not being generally diffused over the face of the country, like several other members of the group, but confined to grassy ravines and gullies, particularly those that lead down from the mountain ranges.",
+     "text": "It is a local species, not being generally diffused over the face of the country, like several other members of the group, but confined to grassy ravines and gullies, particularly those that lead down from the mountain ranges.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     13
+    ],
+    [
+     113,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "I obtained several pairs of adult birds in very fine plumage in the valleys under the Liverpool range, all of which I discovered among the high grasses which there abound; hut as the period of my visit was that of their breeding-season, I never observed more than a pair together, each pair being always stationed at some distance from the other, and in such parts of the gullies as were studded with small clumps of scrubby trees.",
+     "text": "I obtained several pairs of adult birds in very fine plumage in the valleys under the Liverpool range, all of which I discovered among the high grasses which there abound; but as the period of my visit was that of their breeding-season, I never observed more than a pair together, each pair being always stationed at some distance from the other, and in such parts of the gullies as were studded with small clumps of scrubby trees.",
+     "differences": [
+      {
+       "text_layer": "hut as",
+       "scan": "but as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     18
+    ],
+    [
+     113,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "The Black-headed Wren has many actions in common with the M. cyaneus, and like that species carries its tail erect: it also frequently perches on a stem of the most prominent grasses, where it displays its richly-coloured hack, and pours forth its simple song.",
+     "text": "The Black-headed Wren has many actions in common with the M. cyaneus, and like that species carries its tail erect: it also frequently perches on a stem of the most prominent grasses, where it displays its richly-coloured back, and pours forth its simple song.",
+     "differences": [
+      {
+       "text_layer": "hack, and",
+       "scan": "back, and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     20
+    ],
+    [
+     113,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "I did not succeed in finding the nest, although I knew they were breeding around me: it was probably placed among the grasses, but was so artfully concealed that it completely baffled my efforts at finding it.",
+     "text": "I did not succeed in finding the nest, although I knew they were breeding around me: it was probably placed among the grasses, but was so artfully concealed that it completely baffled my efforts at finding it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     26
+    ],
+    [
+     113,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "In their winter dress the sexes very nearly resemble each other; but the males may always be distinguished by the black colouring of the hill and tailfeathers.",
+     "text": "In their winter dress the sexes very nearly resemble each other; but the males may always be distinguished by the black colouring of the bill and tail-feathers.",
+     "differences": [
+      {
+       "text_layer": "the hill and",
+       "scan": "the bill and"
+      },
+      {
+       "text_layer": "tailfeathers",
+       "scan": "tail-feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     30
+    ],
+    [
+     113,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "The flight of this species is feeble and not protracted; but, on the contrary, its powers of running and creeping are very considerable.",
+     "text": "The flight of this species is feeble and not protracted; but, on the contrary, its powers of running and creeping are very considerable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     32
+    ],
+    [
+     113,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "The breeding-season probably commences in September and continues until January; its food is insects of various kinds.",
+     "text": "The breeding-season probably commences in September and continues until January; its food is insects of various kinds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     34
+    ],
+    [
+     113,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "The male has the head, all the under surface, wing-coverts, upper tail-coverts and tail deep velvety black; hack of the neck, scapularies and remainder of the upper surface rich orange-scarlet; bill black; eyes blackish brown; feet fleshy brown.",
+     "text": "The male has the head, all the under surface, wing-coverts, upper tail-coverts and tail deep velvety black; back of the neck, scapularies and remainder of the upper surface rich orange-scarlet; bill black; eyes blackish brown; feet fleshy brown.",
+     "differences": [
+      {
+       "text_layer": "hack of",
+       "scan": "back of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 113,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     113,
+     37
+    ],
+    [
+     113,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "unnumbered page",
+     "text_layer": "Female brown above, paler beneath; hill brown; base of the under mandible reddish brown",
+     "text": "Female brown above, paler beneath; bill brown; base of the under mandible reddish brown",
+     "differences": [
+      {
+       "text_layer": "hill brown",
+       "scan": "bill brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habits1",
+     "habitat1",
+     "nest1",
+     "voice2",
+     "nest2",
+     "range1",
+     "habits2",
+     "food1",
+     "size1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat2",
+   "leaf": 113,
+   "parts": [
+    [
+     "One might suppose",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 113,
+   "parts": [
+    [
+     "The Plate represents",
+     "South Wales."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habits1",
+  "habitat1",
+  "nest1",
+  "voice2",
+  "nest2",
+  "range1",
+  "habits2",
+  "food1",
+  "size1",
+  "size2"
+ ]
+}

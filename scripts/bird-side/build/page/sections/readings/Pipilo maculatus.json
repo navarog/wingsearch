@@ -1,0 +1,905 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird looks for its food down on the ground or among low plants. It is noisy about it: it has a habit of rummaging in the dry leaves.",
+   "key_sha256": "f153df5477a25ede849bd131ac0205384a0d972585c42d2a0e232b1a1b503f12",
+   "note": "The grounds say \"forage on the […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of one form of this bird, its “Arctic Ground-Finch”: found mostly on the ground or on bushes near it, and rarely going up into trees.",
+   "key_sha256": "168e1cd18cd1e1987a6f2094b5e3ec1d12beda1d88ca6ad0d4b23d1b83a372ba",
+   "note": "Audubon's Birds of America, vol. 3, 1840–44, under \"ARCTIC GROUND-FINCH. Pipilo arcticus\", says \"found mostly on the ground, or on bushes near the ground, rarely ascending trees\". The line leaves out the Columbia banks, and omission is allowed.",
+   "rests_on": [
+    "H:s",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even its nest is on the ground, or else low in a bush.",
+   "key_sha256": "e7ff12be7293fd1813fe96bc117e3acd1e0318ca2500e35fccbd25f6fba66158",
+   "note": "The grounds say \"They nest either […]\"; \"Even\" adds no claim.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "len-lo",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, from: 17 cm",
+   "key_sha256": "1556e4451663af8f55c6e44b2e93e9c959c0114f1e368940df57bca0638852fd",
+   "note": "The grounds say \"between 17 cm […]\"; the lower bound is 17 cm.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "len-hi",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, up to: 21 cm",
+   "key_sha256": "7653bd51f0344b2458be6dd858a3b8ba9a701668a22fbbf4c12173fe9c8fd26c",
+   "note": "The grounds say \"between 17 cm […]\"; the upper bound is 21 cm.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 28 cm",
+   "key_sha256": "135c46348f61d6d33ab28ce9532999db75ad902458a0e8d991d9e68d2ab4531a",
+   "note": "The grounds say \"It has a […])\", which matches the line's wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "w-lo",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, from: 33 g",
+   "key_sha256": "8cbdf2b8ceebdf6ff5796792f252884c76826bfd5cf03551ef6bd04ce53f79e9",
+   "note": "The grounds say \"weighs in at […]\"; the lower bound is 33 g.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "w-hi",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, up to: 49 g",
+   "key_sha256": "bd2efa4feeb6b83efcc88cf199f427214802193f7b677c54ba757f7282d21f77",
+   "note": "The grounds say \"between 33 g […])\"; the upper bound is 49 g.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is round and its tail long, dark and fan-shaped, with white corners at the tip. The eyes are bright red, the legs a dull pink.",
+   "key_sha256": "13114b1c09801630d2bdcb21b2b799466b9268f5ae84ade728b7a238dbda7cfe",
+   "note": "The grounds say \"long, dark, fan […]\" and \"round body ... bright red eyes […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males are generally darker on the head, the upper body and the tail. Their sides are rufous and the belly white, with white spots on the back and white bars on the wings.",
+   "key_sha256": "7497cbe6acf96653b5adedcb26333a8c802ec2a0d45605e6573cac557d560325",
+   "note": "The grounds say \"Adult males have […]\", and the line keeps \"generally\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females look much like males, with dark brown and grey where a male has black.",
+   "key_sha256": "64f9a9cdbd485dd0a17461ec5aef0ed12250a7b1e2c0cf80c1b61256f6cb1dc8",
+   "note": "\"Females look similar […]\" carries the line; \"much like\" is a plain rewording of \"similar\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its homes are chaparral, brushy fields, open forests and dry forests of the uplands.",
+   "key_sha256": "caa704de2c02b4e769f1e0f412f81f5cc23c2e1e63b76998f1d2cd3ace591f2b",
+   "note": "\"lives in dry […]\" names the same four habitats.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Arid climates are not for it, so it does not live in the Sonoran Desert.",
+   "key_sha256": "24f030e3d3260c127e45e20f04c10e9456dd4e12ef5e018a1ab52e719ee49cf7",
+   "note": "\"not found in […]\" carries both the cause and the absence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to keep to chaparral that has not burned. Burned chaparral and forest lack cover on the ground and give it little chance to forage.",
+   "key_sha256": "2c4d3a062c80493c85bb7ea4dd59c073d89fe8e88116ad67a9625ef0feec9fbc",
+   "note": "\"tends to be […]\" keeps the hedge \"tends\" and gives the same reason.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A burn that is growing back, under 15 years old, has it again: the new undergrowth gives excellent cover.",
+   "key_sha256": "93a3138782e3bdeae18ae979202e83dc5ecb515ee16587225896d3ca05c01226",
+   "note": "\"will be present […]\" carries the line. Leaving out the fall in numbers after the fire is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1840–44 has its form in shady and moist clumps of wood.",
+   "key_sha256": "0c2d99ad121493035c98da10baa515f9bd0ef3312754098a2ae39e43ae6eda45",
+   "note": "Audubon, The Birds of America vol. 3, 1840–44, of the form arcticus: \"frequents shady and moist clumps of wood\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Spring and summer are its breeding season. Then it eats mainly insects, beetles of the ground, spiders and other arthropods, all living in the leaf litter.",
+   "key_sha256": "5c85536b327364f1f6516715641da3cfddd7b3066a8a664c0ea67e7b1d675fbf",
+   "note": "The source says \"other arthropods that […]\". The words \"all living in the leaf litter\" may extend that place to the insects and beetles too, which the grounds do not clearly say.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1840–44 says its form feeds on grubs.",
+   "key_sha256": "e7915a5143969c269cce3af3b9cbadc0312f7cde4ea3799765a58ec93e0045b5",
+   "note": "Audubon 1840–44, of the form arcticus: \"It feeds on grubs\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn and winter it turns to berries, oats, seeds and acorns.",
+   "key_sha256": "16582a3392fe04821b281bd163befc7ba74f5b8d2ff39668b44f080f0fba17c3",
+   "note": "\"in the fall […]\" carries the line; \"turns to\" fits \"focus on\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where its woodland has bird feeders, it will come to them often.",
+   "key_sha256": "15ffcaa062dd9df0946907e99885366e2c5a188f69f9f0a3e4687387593c1538",
+   "note": "\"They will frequent […]\": to frequent is to come often.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "6e87a1e57ff5d00283b5ac922d3a2c48e0d32e70d026e818cc7bc859df0dfc5c",
+   "note": "\"broods, consisting of […]\" matches 3–5 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods a season, at least: 2 broods",
+   "key_sha256": "55b160b86bbcea1dc240928b35e5934454506ad854b2e5439ca14d57a8e0b513",
+   "note": "\"At least two broods ... are laid per season\" matches the line, and it keeps \"at least\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "build",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building the nest: about 5 days",
+   "key_sha256": "fa19ea8e7653282ea1438d7e599b0d8a637de24544357d1a3b74e177453eff3a",
+   "note": "\"builds the nest […]\": the line keeps the number and the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 12–14 days",
+   "key_sha256": "baa5be330c89765002123689c3a643f33c3bcb70efd02f3e2c469f51e0176ebb",
+   "note": "\"incubates the eggs […]\" matches 12–14 days.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in the nest: 10–12 days",
+   "key_sha256": "9f8672e9967b6dbb148ef7a99463f50b48e9d259db728aea4b9a4b60a0b1a38b",
+   "note": "\"the young leave […]\" supports 10–12 days in the nest.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most nests sit about 40 cm up, and seldom is one higher than 1.5 m.",
+   "key_sha256": "0952ce7b6171cd61eb19ff428b5e6e21eab9100c217b91dc2ea9ff7d48c1f72b",
+   "note": "\"seldom more than […]\": the line keeps both \"seldom\" and \"around\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is sturdy and bulky, built of twigs, leaves, grasses, stalks and strips of bark. Its lining is grass, pine needles, shredded bark and sometimes hair.",
+   "key_sha256": "34989d01cf6f18b7d805315ef674d3afa0d7dda8490447da4154a6bf89d746db",
+   "note": "\"bulky and sturdily […]\": the line lists the same things and keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: greyish or creamy white, now and then with a green tinge. The spots are reddish brown and can make a wreath or a cap.",
+   "key_sha256": "0628f71559faf33130760d808c80d294d7629b49b5d093649b0c124caa86bdcc",
+   "note": "\"grayish or creamy […]\": \"now and then\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the book of 1840–44 had eggs of its form: pure white, with spots and markings of vermilion among larger spots of a neutral tint.",
+   "key_sha256": "a931bf301acf98cd415297d9956056cd1c71cc12df7e61a4c54deaa6128f27e0",
+   "note": "Audubon's Birds of America of 1840–44, on the form arcticus, says \"The eggs of this bird in my possession\" and \"spots and markings are vermilion, intermixed with larger spots of neutral tint, on a pure white ground\".",
+   "rests_on": [
+    "size1",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call may be harsher than the eastern towhee’s, and more varied.",
+   "key_sha256": "726be060cd6edfd2941a8f63fea2036f6ca4379a3ab7ccfb92b6cbb954583dbe",
+   "note": "\"The call may […]\": the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1840–44 calls its form solitary and retired.",
+   "key_sha256": "77ec90bd686e58c93bda93f3423db3e724adc7bb6562b545c6e86850e666a9c4",
+   "note": "The book (Audubon, 1840–44, of the form arcticus) says \"is solitary and retired\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each state is filled whole, and so is British Columbia, though the sentence names only its south. Of Arizona, the next sentence names the north.",
+   "key_sha256": "03471e9b95a46d40ac591e6d62ee7e6bbfa1412fb2adf67536cb68c3ebd4fd9d",
+   "note": "The legend fills the seven states and all of British Columbia, while the sentence says only \"southern British Columbia\". The other sentence says it \"resides in northern Arizona\". The grounds do not show that this sentence directly follows the first.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across the north-west of North America. Seven states of the United States and the south of British Columbia have it all year round.",
+   "key_sha256": "96f894ba9047e5cd5c040f6f2cc158faafb99ef361d8cbbd68b6720613c64e02",
+   "note": "The sentence says \"breeds across north […] lists seven states \"and southern British Columbia\" as \"present year-round\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South-western Minnesota and western Iowa are as far east as it has been known to spread.",
+   "key_sha256": "1356a0c43c3d080c36cdb013bdb049985b8a95d339ebb7b06773de5d2acd06f2",
+   "note": "The sentence says \"has also been […]\"; the line keeps \"known to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates to the north and north-west of the United States and to south-western Canada to breed. North-western birds migrate east, to the plains in the middle of the United States.",
+   "key_sha256": "03af1686e5b08095cc9a62c968f3ba650b78e0e21abf3c8facd3ddf32f1e2561",
+   "note": "The sources say \"migrates to northern […] birds migrate […]\". The line leaves out \"mostly the northwestern […]\", which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1840–44 places its form on the Columbia river and northward to the Fur Countries, and calls it abundant and migratory.",
+   "key_sha256": "6fabc0a9157a671b24c82c99465ba23823ce442f1bda445b39627443e824d91c",
+   "note": "The book (1840–44, of the form arcticus) says \"Columbia river, and northward to the Fur Countries. Abundant. Migratory.\"",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the land is less built up, its main predators are snakes that live on the ground, because the nests lie on the ground.",
+   "key_sha256": "30b15a5b73275301420fdc4fcd559a0b76b8689346ca97dca92aad53229fa173",
+   "note": "The sentence says \"main predators in […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The more snakes come upon a nest, the smaller the chance that its chicks fledge.",
+   "key_sha256": "e7816f9f54f0b6199c4e9ff5700c09cde18d03feff23b4c6c8137711ad6e3af4",
+   "note": "The sentence says \"strong relationship between […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In built-up places, and in habitat close to them, house cats are its main predators.",
+   "key_sha256": "355835865d19a029f89dd3ff3f7ae0d9bd9483c2d0feaf603b49dba8ee62cbe6",
+   "note": "The sentence says \"In developed areas […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cowbirds parasitize its nests.",
+   "key_sha256": "483b6146f759407bbc3d5dd587a87bd9cdb17a9e48fb99821921d95c395eee56",
+   "note": "The sentence says \"Nests are parasitized […]\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rim of its nest is level with the ground; the nest itself is 6.4 cm deep.",
+   "key_sha256": "6074a1475634e8a21fb6674c9dedb3aa57c38f84561151bd46d1b05705f70989",
+   "note": "The ground says \"the rim is […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up to 1995 the eastern towhee and this bird were counted as one species, with one name: the rufous-sided towhee.",
+   "key_sha256": "ae99bcaaa39d7c887a6910d0f731b2e029ab62899da6192b079d8c0073a638ee",
+   "note": "The ground says \"until 1995 this […]\"; \"up to\" matches \"until\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hybridizes with two other towhees, the eastern and the collared, where its range overlaps theirs.",
+   "key_sha256": "db4f3e032a0df96e90c178041e9f1dc805244cc15bb05250ac7047f53dc0f998",
+   "note": "The ground names hybridizing \"with eastern towhee […]\". The line leaves out the places, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An older name, now outdated, is the Oregon towhee. It was used most of all for one subspecies, oregonus.",
+   "key_sha256": "36196525d724ca0ee7d86ced66c57ef7667f10345b660790e460cfd42e3c5c73",
+   "note": "The ground says \"Another outdated name ... is the Oregon […])\"; \"most of all\" keeps the sense of \"particularly\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is divided into 21 recognised subspecies.",
+   "key_sha256": "fb7129e7b720b5cc1b1be67ae888d0dc8f583bb70349c1468e79a1f58ccb426f",
+   "note": "The ground says \"A total of […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account of one form “Arctic Ground-Finch”, with the scientific name Pipilo arcticus.",
+   "key_sha256": "8fd636795e7440744e6db272cd957d90b9e73034e4d78973465c2de15fb64745",
+   "note": "Audubon's The Birds of America, vol. 3, 1840–44, heads the account of the form arcticus \"ARCTIC GROUND-FINCH. Pipilo arcticus\". The kind of source and the years match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It says the Chinook Indians call the bird “Chlawa-th’l”.",
+   "key_sha256": "69039616d86199bd28bc6bece1c88b5953aa1ee7db0ab19ec1d50c645f12a99f",
+   "note": "The book says \"Mr. Townsend informs me, that it is called 'Chlawa-th’l' by the Chinook Indians\". The book does say this, though on Townsend's word.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The four words are Wikipedia’s.",
+   "key_sha256": "c5d7e65cb28a558181764a6dfa25bbd079322831f854c1765ff93d27ffef1ed2",
+   "note": "\"Insects\", \"acorns\", \"seeds\" and \"berries\" all stand in the Wikipedia sentences given. The picture under \"insects\" is a beetle, judged a stand-in, so \"stands for\" is fair.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the female’s work, and she alone sits on the eggs.",
+   "key_sha256": "8e46c95fafa028a0914bb94c0425f28f414eda8af947d82e6c10b172d1baabdb",
+   "note": "The grounds say \"The female builds […]\" and \"The female incubates […]\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s3",
+    "wp:Breeding_and_nesting/p2/s4",
+    "wp:Breeding_and_nesting/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Columbia river”, and the map does not draw it: a river, not a land.",
+   "key_sha256": "a639182ea001f9d1d1ed7a592a3772465872d69d6e0482bc59f786f69e0da240",
+   "note": "The book's words begin \"Columbia river, and northward to the Fur Countries\". A river is not a land the map fills.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “northward to the Fur Countries”, and the map does not draw it: a direction and a limit (“northward to”), and no area of the map’s set has that name.",
+   "key_sha256": "b39fd0534d760a3bc9eedc574da37bd0cfafa40c1adbb42d134abdba6edc27a1",
+   "note": "The book says \"Columbia river, and northward to the Fur Countries\". \"Northward to\" is a direction and a limit, and the Fur Countries are not an area in the map's set.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the plains of the Saskatchewan”, and the map does not draw it: the plains of a river, the Saskatchewan, and not a land; the book’s witness only supposes that the bird breeds there.",
+   "key_sha256": "0022c3fed02a3b1df860e86b8fa20ae4f176bee9236df68800e1c691bfa2a04d",
+   "note": "The book says the bird \"was observed only on the plains of the Saskatchewan, where he supposes it breeds\". The line keeps that hedge, and the plains of a river are not an area in the set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled from one sentence of Wikipedia’s: seven states and British Columbia, where the bird stays all year. The United States and Canada are filled in these parts only; the breeding range across the north-west of North America is not drawn. Iowa and Minnesota, which the bird has only been known to reach, are not filled. The Columbia river and the Fur Countries are no areas of the map’s set.",
+   "key_sha256": "11a85ad5a36dbe36c209b15abbf4f13305c790beca26d5624cb13813574e99f6",
+   "note": "The sentence says \"southern British Columbia\", but the line says the bird stays all year in \"British Columbia\" without the \"southern\". The rest holds: \"present year-round […] … Idaho\", \"known to expand […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “California”, “Nevada”, “Arizona”, “Utah”, “Oregon”, “Washington” and “Idaho” are filled and listed under “All year”, for these words of Wikipedia’s: “California, Nevada, Arizona, Utah, Oregon, Washington, Idaho”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a52aca4fc3d8ece912dc4277318a91872f29fa1c950e78c6df21778b20f68ae5",
+   "note": "The sentence names all seven states without a hedge: \"is present year […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “British Columbia” is filled and listed under “All year”, for these words of Wikipedia’s: “southern British Columbia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2691f1f639fb623d8425496f32ffeee69724a86c24544128260284870c801a4a",
+   "note": "The sentence says \"present year-round in … southern British Columbia\", only part of the land. Filling all of British Columbia under \"All year\" can be read as more than the sentence says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Noisy among the dry leaves",
+   "key_sha256": "66b322ba159b9904b60f8afe3a994de7e831667846eea49b2560df6de85db796",
+   "note": "The grounds say \"with a habit […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "H:s",
+    "nest4",
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3359c02258b9045e196d3b6999f4324fd1aaf7e79b50c801d0083e06716a02b0",
+   "note": "Everything under the title is length, wingspan, weight and appearance: \"between 17 cm … and 21 cm long\", \"wingspan of 28 cm\", \"33 g … 49 g\", tail, eyes, legs and plumage.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3757f8bb0b5572278a774867fb6a74e7ff8d12dfbf27a13ea221fcc0f6f5d2cb",
+   "note": "Under the title stand a voice line, \"The call may […]\", and a behaviour line, \"solitary and retired\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Spring and summer are its breeding season. Then it eats mainly insects, beetles of the ground, spiders, and other arthropods of the leaf litter.",
+   "key_sha256": "852aea394c4e60306e4bfedba7ca997bba6b7c369f2f4e53219bc26e6fe69e46",
+   "note": "The ground reads \"During the breeding […]\". The line keeps \"mainly\" and adds nothing.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each state is filled whole, and so is British Columbia, though the sentence names only its south. Of Arizona, the next sentence names the north.",
+   "key_sha256": "fe4c109f63eba10d7b43eab1379d82af79c29916d6d064db4b663597990d9647",
+   "note": "The legend fills the seven states and British Columbia whole under All year. The first sentence names \"southern British Columbia\", and the next sentence says it \"resides in northern Arizona\", as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from one sentence of Wikipedia’s on where the bird stays all year: seven states, and British Columbia, of which it names the south. The United States and Canada are filled in these parts only; the breeding range across the north-west of North America is not drawn. Iowa and Minnesota, which the bird has only been known to reach, are not filled. The Columbia river and the Fur Countries are no areas of the map’s set.",
+   "key_sha256": "880c6da9ee8582225a494407b92b27064c10eb131d42a6729925361726e4c24c",
+   "note": "The seven states and \"southern British Columbia\" are year-round in the sentence, and the map draws only All year. The bird \"has also been […]\". The map's words list the Columbia river and the Fur Countries as \"Named in the book, not drawn\", though the item does not give the map's set itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “All year”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9e7f690a39fcb6c59008bdfa26e34ea66830808a91291394c49f3bd7f8c1ce4a",
+   "note": "The sentence says the bird \"is present year […] ... southern British Columbia\", so it stays all year in a part of the land. The line says openly that the sentence names only a part and that the page's rule fills the land whole for it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Each state is filled whole, and so is British Columbia, though the sentence names only its south. Of Arizona, the next sentence names the north.",
+   "key_sha256": "1574c37f34b32a2dcf8fe6e44f8f31358829dcafafd3e70e84f640826a4b408f",
+   "note": "The sentence names the seven states whole and only \"southern British Columbia\", yet the map fills all of British Columbia, as the line says. The other sentence says it \"resides in northern Arizona\"; I took \"the next sentence\" to be that one, since the grounds do not show the article's order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Filled from one sentence of Wikipedia’s on where the bird stays all year: seven states, and British Columbia, of which it names the south. The United States and Canada are filled in these parts only; the breeding range across the north-west of North America is not drawn. Iowa and Minnesota, which the bird has only been known to reach, are not filled. The Columbia river and the Fur Countries are no areas of the map’s set.",
+   "key_sha256": "7eb05c0062a35df327b01ee3bbd38e20299fea1aee335e54e296ce4f1cd1dc61",
+   "note": "The map fills only the seven states and British Columbia, all under All year, from \"present year-round in … southern British Columbia\". The breeding range, the spread to \"western Iowa and […]\", and Audubon's \"Columbia river … Fur Countries\" are not filled, as the note says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pipilo maculatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Washington”, “Oregon”, “California”, “Idaho”, “Nevada”, “Utah” and “Arizona” are filled and listed under “All year”, for these words of Wikipedia’s: “California, Nevada, Arizona, Utah, Oregon, Washington, Idaho”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "48cb84499fdd7ce820795f7222eb9ae07d9c7bc7107ae520d1fd4ff00c618ccb",
+   "note": "\"is present year […]\" names each state without a hedge, which carries the All year fill. That another sentence limits Arizona to its north does not touch what this sentence states.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

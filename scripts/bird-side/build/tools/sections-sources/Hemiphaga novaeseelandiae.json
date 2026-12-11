@@ -1,0 +1,26 @@
+{
+ "bird": "Hemiphaga novaeseelandiae",
+ "files": {
+  "sections/wikipedia/Kerer%C5%AB.html": {
+   "url": "https://en.wikipedia.org/wiki/Kerer%C5%AB",
+   "fetched": "2026-12-07T15:09:14Z",
+   "bytes": 537142,
+   "sha256": "234b99bde374430bd492526bfade976aa1b3b04b2d085ba144e18a8fe78ca89e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1145127.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1145127.json",
+   "fetched": "2026-12-07T15:09:35Z",
+   "bytes": 143044,
+   "sha256": "2ae1b3b8c38052204d823e43372256bb60dc53091620af71ea19b741bfb96e3f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1145127.html": {
+   "url": "https://www.wikidata.org/wiki/Q1145127",
+   "fetched": "2026-12-07T15:09:24Z",
+   "bytes": 501796,
+   "sha256": "e732a07746af5e024addee3a3e92b90f92512716f5e718afaed5a5b85ae52523",
+   "licence": "CC0 1.0"
+  }
+ }
+}

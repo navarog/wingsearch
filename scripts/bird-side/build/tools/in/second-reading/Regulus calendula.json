@@ -1,0 +1,53 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading name in small capitals with larger initials R, C and K: Ruby-Crowned Kinglet. The print divides 'head-' / 'dress' at a line end, so it cannot be told from the picture whether the book means 'head-dress' or 'headdress'; the words have 'head-dress'. 'ca-lender' is likewise divided at a line end and is one word. The stress mark after 'calen' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe. The mark is there in both; not counted as a difference.",
+   "words": "R. (P.) calen'dula. (New Lat. calendula, dimin. of Ital. calandra, Fr. calandre, Eng. calender, a kind of Lark, Melanocorypha calandra; so called from Lat. caliendrum, a head-dress of false hair, chignon, wig. In botany, calendula, a word of identical form but different derivation, is the name of the genus of marigolds.) Ruby-Crowned Kinglet."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "♂, adult: Bill and feet black. Upper parts greenish-olive, becoming more yellowish on the rump; wings and tail dusky, strongly edged with yellowish; whole under parts dull yellowish-white, or yellowish- or greenish-gray (very variable in tone); wings crossed with two whitish bars, and inner secondaries edged with the same."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "♂, adult:"
+  },
+  "look2-2": {
+   "same": true,
+   "words": "A rich scarlet patch, partially concealed, on the crown."
+  },
+  "look3-1": {
+   "same": true,
+   "note": "'2d' as given; the male sign stands doubled in both places.",
+   "words": "This beautiful ornament is apparently not gained until the 2d year, in some cases, as it is absent from some adult ♂ ♂ in the spring, or of a yellow instead of flaming color; but as a rule it is present in young ♂ ♂ the first autumn."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "It is never present in the ♀, as a normal character, though possibly to be found in some individuals of that sex which have taken on the ♂ dress in consequence of age or sterility."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures and dashes agree; the point in 0.25 is a little faint.",
+   "words": "Length 4.10–4.50; extent 6.66–7.33; wing 2.00–2.33; tail 1.75; bill 0.25; tarsus 0.75."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The point after N in 'far N.' sits a little above the line in the print; it looks like an ill-set full stop, not certain. 'west' has a small w in the print, as in the words.",
+   "words": "N. Am. at large, breeding far N. and in mountains of the west to S. California and Arizona, wintering in the Southern States and beyond to Guatemala."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "An exquisite little creature, famous for vocal power, abundant in wooded regions."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Nest a large mass of matted hair, feathers, moss, straws, etc., placed at or near the end of a"
+  },
+  "nest2-2": {
+   "same": true,
+   "words": "bough, usually of a coniferous tree; eggs numerous, 0.54 × 0.42, creamy white, sparsely speckled with brown, chiefly about the larger end."
+  }
+ }
+}

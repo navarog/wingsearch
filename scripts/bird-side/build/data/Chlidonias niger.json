@@ -1,0 +1,713 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chlidonias niger",
+ "common": "Black Tern",
+ "card": {
+  "id": 31,
+  "common": "Black Tern",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 61,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These terns build floating nests out of marsh plants.",
+  "power": "Draw 1 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 953,
+   "page": "633",
+   "lines": [
+    [
+     953,
+     2
+    ],
+    [
+     953,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 953,
+     "page": "633",
+     "text_layer": "THE BLACK TERN. HVDROCHELIDON NIGRA (LinnSBUs).",
+     "text": "THE BLACK TERN. Hydrochelídon nigra (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "HVDROCHELIDON NIGRA (LinnSBUs)",
+       "scan": "Hydrochelídon nigra (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Black Tern”, Hydrochelidon nigra (Linnæus): the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n952/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 953,
+   "page": "633",
+   "lines": [
+    [
+     953,
+     4
+    ],
+    [
+     953,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 953,
+     "page": "633",
+     "text_layer": "The Black Tern was a regular spring-visitor to England before drainage had done away with most of the fens and morasses to which it used to resort for breeding-purposes; but even in Norfolk the last eggs on record were taken as long ago as 1858, though early in this century the nests of the \" Blue Darr,\" as the bird was called, might have been found by hundreds on the alder-swamps.",
+     "text": "The Black Tern was a regular spring-visitor to England before drainage had done away with most of the fens and morasses to which it used to resort for breeding-purposes; but even in Norfolk the last eggs on record were taken as long ago as 1858, though early in this century the nests of the “Blue Darr,” as the bird was called, might have been found by hundreds on the alder-swamps.",
+     "differences": [
+      {
+       "text_layer": "\" Blue Darr,\"",
+       "scan": "“Blue Darr,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n952/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n952/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 953,
+   "page": "633",
+   "lines": [
+    [
+     953,
+     9
+    ],
+    [
+     953,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 953,
+     "page": "633",
+     "text_layer": "In Lincolnshire a pair or two of the \" Car-Swallow,\" may occasionally be seen in summer; but otherwise this species chiefly frequents our eastern and southern coasts, rivers, and inland waters in April and early May, rarely reaching to the north of the Aire and the Humber; while in August the young begin to make their appearance, and a few birds remain in the south-west as late as November.",
+     "text": "In Lincolnshire a pair or two of the “Car-Swallow,” may occasionally be seen in summer; but otherwise this species chiefly frequents our eastern and southern coasts, rivers, and inland waters in April and early May, rarely reaching to the north of the Aire and the Humber; while in August the young begin to make their appearance, and a few birds remain in the south-west as late as November.",
+     "differences": [
+      {
+       "text_layer": "\" Car-Swallow,\"",
+       "scan": "“Car-Swallow,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n952/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n952/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     1
+    ],
+    [
+     954,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "Although it occasionally wanders to the south of Norway, it is not known to breed north of about lat. 60° in the Baltic, the Gulf of Finland or Russia; but over the rest of the Continent it is abundant in suitable localities down to the Mediterranean; and it also nests in the marshes of North Africa.",
+     "text": "Although it occasionally wanders to the south of Norway, it is not known to breed north of about lat. 60° in the Baltic, the Gulf of Finland or Russia; but over the rest of the Continent it is abundant in suitable localities down to the Mediterranean; and it also nests in the marshes of North Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     9
+    ],
+    [
+     954,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "In Asia, the Black Tern cannot be traced beyond Western Turkestan, and there is no authentic record from India or China.",
+     "text": "In Asia, the Black Tern cannot be traced beyond Western Turkestan, and there is no authentic record from India or China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     11
+    ],
+    [
+     954,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "In America, from Canada in summer to Chile in winter, its representative is H. siirinamensis, the adults of which have the upper and under-parts deep black, and much white on the carpal joints, while even the young are darker than those of the Old World species.",
+     "text": "In America, from Canada in summer to Chile in winter, its representative is H. surinamensis, the adults of which have the upper and under-parts deep black, and much white on the carpal joints, while even the young are darker than those of the Old World species.",
+     "differences": [
+      {
+       "text_layer": "siirinamensis",
+       "scan": "surinamensis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     16
+    ],
+    [
+     954,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "From about the third week in May this bird may be found in colonies on wet marshes or by shallow pools, making its nest of decayed plants on heaps of wrack which rise and fall with the water, or on the firmer hummocks of the bog.",
+     "text": "From about the third week in May this bird may be found in colonies on wet marshes or by shallow pools, making its nest of decayed plants on heaps of wrack which rise and fall with the water, or on the firmer hummocks of the bog.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     19
+    ],
+    [
+     954,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "The eggs, 3 in number, are ochreous or olive-green in ground-colour, boldly blotched with dark brown: measurements i'45 by i in.",
+     "text": "The eggs, 3 in number, are ochreous or olive-green in ground-colour, boldly blotched with dark brown: measurements 1·45 by 1 in.",
+     "differences": [
+      {
+       "text_layer": "i'45 by i in.",
+       "scan": "1·45 by 1 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     21
+    ],
+    [
+     954,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "The Black Tern feeds chiefly on aquatic insects, many of which — such as dragon-flies — it takes on the wing, and Mr. F. S. Mitchell has watched it swooping down upon the field-crickets {Achefa campestris) during their momentary appearance at the entrances of their burrows; it is also very partial to leeches, and will take small fish &c.",
+     "text": "The Black Tern feeds chiefly on aquatic insects, many of which—such as dragon-flies—it takes on the wing, and Mr. F. S. Mitchell has watched it swooping down upon the field-crickets (Acheta campestris) during their momentary appearance at the entrances of their burrows; it is also very partial to leeches, and will take small fish &c.",
+     "differences": [
+      {
+       "text_layer": "which — such as dragon-flies — it",
+       "scan": "which—such as dragon-flies—it"
+      },
+      {
+       "text_layer": "{Achefa campestris)",
+       "scan": "(Acheta campestris)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     26
+    ],
+    [
+     954,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "The note is a shrill crick, crick.",
+     "text": "The note is a shrill crick, crick.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     28
+    ],
+    [
+     954,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "The adult in nuptial dress (figured in the foreground) has the head and neck dark lead-grey, nearly black on the crown and nape; back, wings and tail slate-grey (the last slightly forked); throat, breast and belly dark lead-grey; under wing-coverts pale grey; vent white; bill black; legs and feet short, and reddish-brown in colour.",
+     "text": "The adult in nuptial dress (figured in the foreground) has the head and neck dark lead-grey, nearly black on the crown and nape; back, wings and tail slate-grey (the last slightly forked); throat, breast and belly dark lead-grey; under wing-coverts pale grey; vent white; bill black; legs and feet short, and reddish-brown in colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     33
+    ],
+    [
+     954,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "Length 9'6 in. (bill i\"25), wing 8 \"5 in.",
+     "text": "Length 9·6 in. (bill 1·25), wing 8·5 in.",
+     "differences": [
+      {
+       "text_layer": "9'6",
+       "scan": "9·6"
+      },
+      {
+       "text_layer": "i\"25",
+       "scan": "1·25"
+      },
+      {
+       "text_layer": "8 \"5",
+       "scan": "8·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     39
+    ],
+    [
+     954,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "The full dress is not acquired till the second spring, when breeding takes place.",
+     "text": "The full dress is not acquired till the second spring, when breeding takes place.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 954,
+   "page": "634",
+   "lines": [
+    [
+     954,
+     33
+    ],
+    [
+     954,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 954,
+     "page": "634",
+     "text_layer": "Length 9'6 in.",
+     "text": "Length 9·6 in.",
+     "differences": [
+      {
+       "text_layer": "9'6",
+       "scan": "9·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n953/mode/1up"
+   ],
+   "label": "Length",
+   "value": "9·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "habitat1",
+     "nest3",
+     "range1",
+     "range2",
+     "nest4",
+     "nest5",
+     "food1",
+     "voice1",
+     "size1",
+     "size2",
+     "nest6",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 953,
+   "parts": [
+    [
+     "In the west of",
+     "the Orkneys."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 954,
+   "parts": [
+    [
+     "In winter it",
+     "next species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "habitat1",
+  "nest3",
+  "range1",
+  "range2",
+  "nest4",
+  "nest5",
+  "food1",
+  "voice1",
+  "size1",
+  "size2",
+  "nest6",
+  "number1"
+ ]
+}

@@ -1,0 +1,723 @@
+{
+ "bird": "Columbina talpacoti",
+ "slug": "ruddy-ground-dove",
+ "name": "Ruddy Ground Dove",
+ "sources": {
+  "wikipedia": "Ruddy_ground_dove",
+  "wikidata": "Q1386698"
+ },
+ "why": [
+  "The sources name no single feat of this bird. What the article keeps coming back to is a small dove that is very common around people, on farmland and in towns; so the lead is that, with the bird’s length on a ruler where a picture would stand (the packet names no figure of the book).",
+  "The book gives the bird a description, a length and one line of lands, so nearly every line rests on the article, which is short. Where the article gives numbers they are drawn: the length, and the days on the eggs, each given twice. The map is the three lands of the 1888–89 book, with Peru and Trinidad and Tobago added for one sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A small dove of farm and town",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small tropical dove is a very common bird of scrub and of open land of other kinds, farmland, towns and cities among them.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, as a span",
+        "stat": {
+         "id": "len",
+         "fig": "12–18",
+         "unit": "cm",
+         "as": "12–18 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its length, as one figure",
+        "stat": {
+         "id": "len17",
+         "fig": "17",
+         "unit": "cm",
+         "as": "17 cm",
+         "on": [
+          "wp:lead/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "Wikipedia’s article gives the length twice: once as a span, once as one figure. The book’s 16.5 cm is its 6·5 inches, said in centimetres."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In towns it can be seen eating grain next to feral pigeons.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It can be quite easy to get near.",
+      "on": [
+       "wp:lead/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Wikipedia’s article calls it a friendly and even naive bird.",
+      "on": [
+       "wp:Habitat/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "35–56",
+        "unit": "g",
+        "as": "about 35–56 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "normally",
+        "stat": {
+         "id": "weight47",
+         "fig": "47",
+         "unit": "g",
+         "as": "normally about 47 g",
+         "on": [
+          "wp:lead/p4/s1"
+         ],
+         "q": "about",
+         "others": [
+          {
+           "id": "weight-wd",
+           "wd": "P2067:2"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male is reddish brown, a rich rufous above, with black spots on the wing. His head is grey: one sentence of the article says pale grey, another bluish grey.",
+      "on": [
+       "wp:lead/p4/s2",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Females are grey-brown where males are rufous, and a female’s head stands out less from her body than a male’s does.",
+      "on": [
+       "wp:lead/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A book of 1888–89 gives the bird a black bill and yellow feet, and these measures:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "meas-book",
+      "quote": "size1",
+      "from": "whole length 6·5 inches",
+      "to": "tail 2·5"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open areas, and it gets used to surroundings that people have made.",
+      "on": [
+       "wp:Habitat/p1/s2",
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "The clearing of forest helped it to spread, above all where the land became pasture or grain fields.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Brazil it has moved into the big cities of two regions, the southeast and the midwest.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p5/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s1",
+        "from": "grain"
+       }
+      }
+     ],
+     "tiles_note": "“Seeds” and “grain” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds are its main food. Sometimes it also eats snails and small insects.",
+      "on": [
+       "wp:lead/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "2 eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12–13 days",
+        "on": [
+         "wp:lead/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:lead/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "The pair hatching the eggs",
+        "other": true,
+        "stat": {
+         "id": "incub2",
+         "fig": "11–13",
+         "unit": "days",
+         "as": "between 11 and 13 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "of": "fledge",
+        "label": "From hatching to fledging"
+       }
+      ],
+      "note": "Wikipedia’s article gives the days on the eggs in two places, and the two spans are not the same."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small, solid bowl of sticks with little lining. It is built in a tree, between vines or branches.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The tree may be a low one or a tall one.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The two eggs are white. The pair hatch them together.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "chicks1",
+      "say": "Chicks are at most two weeks old when they leave the nest.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These doves are very aggressive with one another, though they can gather in groups. They defend territories and compete for food, and they strike a rival hard with one wing.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The males are the more warlike.",
+      "on": [
+       "wp:Habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Males often threaten each other: one jumps and lifts a wing. Short clashes may follow.",
+      "on": [
+       "wp:lead/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls with a soft coo that the article writes “cur-WOO”.",
+      "on": [
+       "wp:lead/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "voice2",
+      "say": "The male’s song is monotonous: a pair of low, quick calls that he repeats without a break for several seconds.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flight1",
+      "say": "It flies fast and straight, with even wingbeats, and now and then the wings give a sharp flick. Pigeons in general fly like this.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "BRA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Brazil",
+       "to": "Brazil"
+      }
+     },
+     {
+      "area": "PRY",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Paraguay",
+       "to": "Paraguay"
+      }
+     },
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "Northern Argentina",
+       "to": "Northern Argentina"
+      }
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina is filled whole, though the book names only its north. Brazil and Paraguay are filled as the book names them.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "all-year",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Trinidad and Tobago"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Brazil, Paraguay and Argentina are filled from a book of 1888–89; the book names only the north of Argentina, and the land is filled whole. Peru and Trinidad and Tobago are filled for a sentence of Wikipedia’s. Mexico is not filled: that sentence names it as the northern end of the range and names no land between it and the fills, so on the map it would stand apart. The United States, with Texas and California, is not filled: the article says of it that single birds are sometimes seen there, mostly in winter.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year and breeds from Mexico southward to Peru, Brazil, Paraguay and the north of Argentina. It does so on Trinidad and Tobago too.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Single birds are sometimes seen in the south-west of the United States, between southern Texas and the far south of California, mostly in winter.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Of its 4 subspecies, just one is found in Brazil.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article says the bird is far from vanishing from back yards, city squares and gardens.",
+      "on": [
+       "wp:Habitat/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Another pigeon, Zenaida auriculata, has been taking over towns more and more, and it seems to be competing with this dove.",
+      "on": [
+       "wp:Habitat/p3/s1",
+       "wp:Habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Many chicks die. Some are taken by predators, others fall out of the nest.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes a nest is built in a bunch of bananas, in the gutter of a house or on a roof.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When it sunbathes, lying on its side on the ground with a wing stretched up, it shows a large black patch of feathers under the wing.",
+      "on": [
+       "wp:Habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It shows the patch in quarrels too.",
+      "on": [
+       "wp:Habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Sometimes, two days after its chicks have left the nest, a pair is already starting a new brood, when conditions allow.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A second brood may follow, or a third.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1888–89 heads its account “Talpacoti Dove” and gives the scientific name “Chamæpelia talpacoti”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Wikipedia’s article the scientific name is Columbina talpacoti: its first word differs from the old book’s, its second is the same.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a second mass, 3.6 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the item does not say whether an egg or a hatched chick was weighed; a page cannot explain the figure"
+  },
+  {
+   "say": "A book of 1888–89 gives the colours in its own terms: “deep reddish vinaceous” above, the head “plumbeous”.",
+   "on": [
+    "size1"
+   ],
+   "why": "hard words that no source in hand explains; the article’s colours stand on the face"
+  },
+  {
+   "say": "A pair holds a territory around its nest.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the second half of that sentence is unclear about what the pair does with other doves"
+  },
+  {
+   "say": "The belly is a paler brown, the tail has a black edge, and under the wings there is cinnamon with black.",
+   "on": [
+    "wp:lead/p4/s3"
+   ],
+   "why": "the look has two lines already; the black under the wing is told among the fun facts"
+  },
+  {
+   "say": "Chicks hatch with traces of the colours of their sex.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the sentence does not make clear what the traces are"
+  },
+  {
+   "say": "In most towns of inland São Paulo it is already seen less often than a bird the article calls the flock pigeon.",
+   "on": [
+    "wp:Habitat/p3/s2"
+   ],
+   "why": "the article does not say which bird the flock pigeon is"
+  },
+  {
+   "say": "Bird watchers have seen another pigeon take this dove’s place.",
+   "on": [
+    "wp:Habitat/p3/s1"
+   ],
+   "why": "the sentence sets this in the United States, where the article’s opening has only single birds; the page tells of the rival pigeon without the place"
+  },
+  {
+   "say": "The branches around a nest close it in tightly.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the nest has two lines already"
+  },
+  {
+   "say": "The book’s line of lands, quoted whole.",
+   "on": [
+    "range1"
+   ],
+   "why": "its three names stand in the map’s legend, each in the book’s words"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Ruddy ground dove”, the revision of 15 November 2025: no sentence gives one, and neither do its lists, captions or box. Wikidata, item Q1386698, as it stood on 21 August 2026: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 144: the length of one wing only (“wing 3·5”); no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The length: the article gives it twice, as a span of 12–18 cm in its part on the description and as 17 cm in its opening; the 1888–89 book has 6·5 inches, which is 16.5 cm. All three stand on one ruler in the lead, each named for what it is.",
+  "The weight: the article has about 35–56 g and, in its opening, normally about 47 g; both are shown. Wikidata’s 46.5 gram, marked “adult weight”, agrees and stands in the box behind the 47 g. Wikidata’s other mass, 3.6 gram marked “birth weight”, is not shown.",
+  "Days on the eggs: 12–13 in the opening, between 11 and 13 in the part on breeding. Both are drawn on one ruler, and the note under it says that they differ.",
+  "The clutch: the article says two eggs in two places; Wikidata’s “litter size” is 2, a whole number, and stands in the box as another source.",
+  "The nest: the card prints “platform”; the article describes a cup-shaped nest of sticks, and small bowls. The page tells the article’s and shows the card’s word as the card’s.",
+  "The colours: the opening calls the female grey-brown and the male’s head pale grey; the part on the description calls the female all brown and the male’s head bluish grey; the book says “plumbeous” of the head. The page tells both greys of the male’s head and keeps the opening’s grey-brown for the female.",
+  "The book’s year: the build cites the work as 1888–89 (its second volume, which holds this bird, has 1889 on its title page), so the page says “a book of 1888–89”.",
+  "The book’s names, “Talpacoti Dove” and “Chamæpelia talpacoti”, are told as the book’s, in quotation marks, and not explained: no source in hand explains them.",
+  "The map, the book’s fills: Brazil and Paraguay are filled as named. For “Northern Argentina” the whole of Argentina is filled: the map’s set has no area for its north, the part is no small one, and the article’s sentence names the same part. The line under the map and the line under the legend both say so.",
+  "The map, Peru: filled as “All year” for the article’s sentence, which calls the bird a resident breeder as far south as Brazil, Peru and Paraguay (clause “end”); Peru touches the filled Brazil. Brazil, Paraguay and Argentina keep the book’s “Lives”: a sentence does not paint over a book’s fill.",
+  "The map, Trinidad and Tobago: filled as “All year”, clause “named”; the sentence names the land outright as a place of the resident bird.",
+  "The map, Mexico: not filled. The sentence names it as the northern end of the range, and no sentence names a land between Mexico and Peru or Brazil, so on the map it would stand apart from the other fills. The map therefore shows less than the range the sentence describes; the line under the map says so.",
+  "The map, the United States: not filled. Texas and California are named only for single birds that are sometimes seen, mostly in winter (a hedge).",
+  "The article’s list of subspecies names more lands (Colombia, Venezuela, Ecuador, Guyana, Bolivia and Uruguay among them, and Chile for an occasional visitor). It is a list, not a sentence; this page cites sentences alone, so none of them is filled.",
+  "The article’s paragraph on a rival pigeon reads like a translation: it sets bird watchers in the United States and then speaks of towns of São Paulo, and it gives the rival several names. The page takes from it only the scientific name of the rival and that it seems to compete with this dove.",
+  "“Cur-WOO” is the article’s way of writing the call, quoted as a word. In the pinned text the sentence on the call and the one on how near the bird lets people come run together as one; two lines cite it.",
+  "The opening calls the bird a dove of the New World. The lead leaves that out: a first wording said “of the Americas”, which names a region the map does not fill; the Range says where the bird lives.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same status.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The card’s wingspan (28 cm) is the game’s and is not shown; no source in hand gives a wingspan, and the sources say so once."
+ ]
+}

@@ -1,0 +1,871 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Carduelis carduelis",
+ "common": "European Goldfinch",
+ "card": {
+  "id": 119,
+  "common": "European Goldfinch",
+  "set": "european",
+  "points": 6.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 2,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "This goldfinch is depicted in hundreds of Italian Renaissance paintings.",
+  "power": "When another player tucks a [card] for any reason, tuck 1 [card] from the deck behind this bird.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-3",
+   "leaf": 151,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     151,
+     0
+    ],
+    [
+     151,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "unnumbered page",
+     "text_layer": "CARDUELIS ELEGANS. Goldfinch.",
+     "text": "CARDUELIS ELEGANS. Goldfinch.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Goldfinch”, Carduelis elegans: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 151,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     151,
+     33
+    ],
+    [
+     151,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "unnumbered page",
+     "text_layer": "How vast must be the numbers annually captured of this bird may be inferred from a passage in Mayhew’s ‘London Labour and London Poor,’ which states that 200 persons gain a livelihood by capturing Goldfinches, Linnets, and other birds, which in nearly every instance are sold to the metropolitan poor.",
+     "text": "How vast must be the numbers annually captured of this bird may be inferred from a passage in Mayhew’s ‘London Labour and London Poor,’ which states that 200 persons gain a livelihood by capturing Goldfinches, Linnets, and other birds, which in nearly every instance are sold to the metropolitan poor.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 151,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     151,
+     47
+    ],
+    [
+     151,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "unnumbered page",
+     "text_layer": "With us the Goldfinch is a stationary bird; still great accessions to the numbers of those always resident in this country arrive from the Continent.",
+     "text": "With us the Goldfinch is a stationary bird; still great accessions to the numbers of those always resident in this country arrive from the Continent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 151,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     151,
+     48
+    ],
+    [
+     151,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "unnumbered page",
+     "text_layer": "Every observer of nature who resides on the Sussex coast will tell you that Goldfinches arrive in considerable numbers from the south during their vernal flights in March or April, and that these foreign birds are larger and finer than those bred in the neighbourhood of London.",
+     "text": "Every observer of nature who resides on the Sussex coast will tell you that Goldfinches arrive in considerable numbers from the south during their vernal flights in March or April, and that these foreign birds are larger and finer than those bred in the neighbourhood of London.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 151,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     151,
+     53
+    ],
+    [
+     152,
+     0
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "unnumbered page",
+     "text_layer": "After the breeding-season is over, the Goldfinches roam about in companies of from eight to ten in",
+     "text": "After the breeding-season is over, the Goldfinches roam about in companies of from eight to ten in",
+     "differences": []
+    },
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "number, and sometimes assemble in small flocks.",
+     "text": "number, and sometimes assemble in small flocks.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n150/mode/1up",
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     4
+    ],
+    [
+     152,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "Independently of the British Islands, over which the bird is generally distributed, the Goldfinch inhabits all parts of the Continent, from Norway, Sweden, and Russia to the Mediterranean and Black Seas; it is also found in Northern Africa, Asia Minor, and Persia, but not in India, its place there, or rather in the Himalayas, being supplied by another and equally interesting species, the Carduelis caniceps.",
+     "text": "Independently of the British Islands, over which the bird is generally distributed, the Goldfinch inhabits all parts of the Continent, from Norway, Sweden, and Russia to the Mediterranean and Black Seas; it is also found in Northern Africa, Asia Minor, and Persia, but not in India, its place there, or rather in the Himalayas, being supplied by another and equally interesting species, the Carduelis caniceps.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     8
+    ],
+    [
+     152,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "The history of the Goldfinch would be incomplete without an allusion to its capacity for receiving instruction, and the consequent readiness with which it may be taught many amusing tricks, such as drawing up water for itself, raising the lid of a small box to obtain the seeds within, feigning death, &c.",
+     "text": "The history of the Goldfinch would be incomplete without an allusion to its capacity for receiving instruction, and the consequent readiness with which it may be taught many amusing tricks, such as drawing up water for itself, raising the lid of a small box to obtain the seeds within, feigning death, &c.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     24
+    ],
+    [
+     152,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "The nest of the Goldfinch is placed indifferently among the trees of orchards, gardens, and plantations, at various heights, according to the suitability of the sites that occur, sometimes among the very topmost branches.",
+     "text": "The nest of the Goldfinch is placed indifferently among the trees of orchards, gardens, and plantations, at various heights, according to the suitability of the sites that occur, sometimes among the very topmost branches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     26
+    ],
+    [
+     152,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "A very beautiful nest, taken at Formosa, near Cookham, in Berkshire, in J uly 1860, was placed on one of the loftiest branches of a tall sycamore, and was curiously interwoven between the slender forks of the extremity of the branch; the interior was deep, the walls somewhat thick, and the whole presented a round and compact appearance.",
+     "text": "A very beautiful nest, taken at Formosa, near Cookham, in Berkshire, in July 1860, was placed on one of the loftiest branches of a tall sycamore, and was curiously interwoven between the slender forks of the extremity of the branch; the interior was deep, the walls somewhat thick, and the whole presented a round and compact appearance.",
+     "differences": [
+      {
+       "text_layer": "in J uly 1860",
+       "scan": "in July 1860"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     32
+    ],
+    [
+     152,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "The eggs, four in number, were of a pale greenish stone-colour, somewhat faintly blotched with light reddish purple, the blotches becoming more numerous towards the larger end, and having among them a few very distinct patches of rich umber.",
+     "text": "The eggs, four in number, were of a pale greenish stone-colour, somewhat faintly blotched with light reddish purple, the blotches becoming more numerous towards the larger end, and having among them a few very distinct patches of rich umber.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     39
+    ],
+    [
+     152,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Macgillivray describes the nest as resembling that of the Chaffinch in form, but as being more elaborately interwoven with wool and hair,—the exterior being composed of moss and lichens, and occasionally thread, twigs, and other substances; the interior, of the down of various plants, cotton, and such other delicate filaments as the bird meets with.",
+     "text": "Mr. Macgillivray describes the nest as resembling that of the Chaffinch in form, but as being more elaborately interwoven with wool and hair,—the exterior being composed of moss and lichens, and occasionally thread, twigs, and other substances; the interior, of the down of various plants, cotton, and such other delicate filaments as the bird meets with.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     42
+    ],
+    [
+     152,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Salvin mentions that at Djendeli, in the Eastern Atlas, the Goldfinch builds a neat nest, composed almost entirely of the flowers of the tamarisk.",
+     "text": "Mr. Salvin mentions that at Djendeli, in the Eastern Atlas, the Goldfinch builds a neat nest, composed almost entirely of the flowers of the tamarisk.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     0
+    ],
+    [
+     152,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "They now affect open upland districts, commons, sterile wastes, and all situations suited to the growth of their favourite thistle, groundsel, and plantain. This food, however, is not suitable for the young, and they are accordingly fed with caterpillars and other insects; hence considerable good must be effected by these birds during the breeding-season.",
+     "text": "They now affect open upland districts, commons, sterile wastes, and all situations suited to the growth of their favourite thistle, groundsel, and plantain. This food, however, is not suitable for the young, and they are accordingly fed with caterpillars and other insects; hence considerable good must be effected by these birds during the breeding-season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     10
+    ],
+    [
+     152,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "I have already spoken of its prettiness, and I may add that its colouring is both harmonious and beautiful; its form also is graceful, elegant, and well-proportioned; the Goldfinch is, in fact, the gay gentleman of our smaller birds. In most instances where much decoration is given, it is usually confined to the male; but in the present case the two sexes are nearly alike.",
+     "text": "I have already spoken of its prettiness, and I may add that its colouring is both harmonious and beautiful; its form also is graceful, elegant, and well-proportioned; the Goldfinch is, in fact, the gay gentleman of our smaller birds. In most instances where much decoration is given, it is usually confined to the male; but in the present case the two sexes are nearly alike.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 152,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     152,
+     45
+    ],
+    [
+     152,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "unnumbered page",
+     "text_layer": "The young birds of the year have the whole of the head, neck, back, and sides of the chest of a nearly uniform greyish brown; in other respects they resemble the female; the black of the head begins to appear about the middle of September, and the red towards the end of that month.",
+     "text": "The young birds of the year have the whole of the head, neck, back, and sides of the chest of a nearly uniform greyish brown; in other respects they resemble the female; the black of the head begins to appear about the middle of September, and the red towards the end of that month.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "habits2",
+     "nest2",
+     "food4",
+     "range3",
+     "food3",
+     "size1",
+     "nest3",
+     "nest4",
+     "nest5",
+     "nest7",
+     "nest8",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 151,
+   "parts": [
+    "Nat., tom. i. p. 118. albo-ochracea, Jacq."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 151,
+   "parts": [
+    [
+     "That man, who",
+     "daily calling."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 151,
+   "parts": [
+    [
+     "He must have",
+     "the Goldfinch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 151,
+   "parts": [
+    [
+     "If the passing",
+     "the nets."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 151,
+   "parts": [
+    [
+     "Hitherto yon have",
+     "your feeding-grounds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 151,
+   "parts": [
+    [
+     "You will now",
+     "your song."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 151,
+   "parts": [
+    [
+     "Still you will",
+     "in request."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 151,
+   "parts": [
+    [
+     "Besides the numbers",
+     "have flown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 151,
+   "parts": [
+    [
+     "These bald pates",
+     "the case."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 152,
+   "parts": [
+    [
+     "This food, however,",
+     "the breeding-season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 152,
+   "parts": [
+    [
+     "Speaking of the",
+     "equally favourable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 152,
+   "parts": [
+    [
+     "Thus, although not",
+     "single flock.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 152,
+   "parts": [
+    [
+     "This statement is",
+     "uncertain intervals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 152,
+   "parts": [
+    [
+     "In Argyleshire it",
+     "western shores."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 152,
+   "parts": [
+    "The materials of the nest appear to vary considerably."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 152,
+   "parts": [
+    [
+     "One of two, formerly",
+     "and hair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "habits2",
+  "nest2",
+  "food4",
+  "range3",
+  "food3",
+  "size1",
+  "nest3",
+  "nest4",
+  "nest5",
+  "nest7",
+  "nest8",
+  "size2"
+ ]
+}

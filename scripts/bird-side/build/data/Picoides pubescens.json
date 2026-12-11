@@ -1,0 +1,1316 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Picoides pubescens",
+ "common": "Downy Woodpecker",
+ "card": {
+  "id": 100,
+  "common": "Downy Woodpecker",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 30,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "This little woodpecker frequently joins mixed flocks.",
+  "power": "Play an additional bird in your [forest]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "beal1911",
+   "leaf": 25,
+   "page": "17",
+   "lines": [
+    [
+     25,
+     26
+    ],
+    [
+     25,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "17",
+     "text_layer": "DOWNY WOODPECKER. (Dryobates pubescens subspp.)",
+     "text": "DOWNY WOODPECKER. (Dryobates pubescens subspp.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Downy Woodpecker”, Dryobates pubescens with its subspecies (“subspp.”): the card's bird under an older name of its genus",
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 25,
+   "page": "17",
+   "lines": [
+    [
+     25,
+     28
+    ],
+    [
+     25,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "17",
+     "text_layer": "The downy woodpecker (frontispiece) is the smallest member of the family in the United States.",
+     "text": "The downy woodpecker (frontispiece) is the smallest member of the family in the United States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 25,
+   "page": "17",
+   "lines": [
+    [
+     25,
+     29
+    ],
+    [
+     25,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "17",
+     "text_layer": "With its various forms it occupies practically the whole country and extends north into British America and as far as Alaska.",
+     "text": "With its various forms it occupies practically the whole country and extends north into British America and as far as Alaska.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 25,
+   "page": "17",
+   "lines": [
+    [
+     25,
+     31
+    ],
+    [
+     25,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "17",
+     "text_layer": "To the ordinary observer it is but a miniature edition of the hairy, as the plumage is practically the same. It is also a quieter bird and probably the least wary and suspicious member of the family.",
+     "text": "To the ordinary observer it is but a miniature edition of the hairy, as the plumage is practically the same. It is also a quieter bird and probably the least wary and suspicious member of the family.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 25,
+   "page": "17",
+   "lines": [
+    [
+     25,
+     34
+    ],
+    [
+     25,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "17",
+     "text_layer": "When busy in search of food, it pays little attention to human intruders, and often the first intimation of its presence is a gentle tapping on a dead branch or knot only a few yards away, where a colon}r of ants or some wood-boring larvse have established themselves.",
+     "text": "When busy in search of food, it pays little attention to human intruders, and often the first intimation of its presence is a gentle tapping on a dead branch or knot only a few yards away, where a colony of ants or some wood-boring larvæ have established themselves.",
+     "differences": [
+      {
+       "text_layer": "colon}r",
+       "scan": "colony"
+      },
+      {
+       "text_layer": "larvse",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 25,
+   "page": "17",
+   "lines": [
+    [
+     25,
+     39
+    ],
+    [
+     25,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "17",
+     "text_layer": "Like the hairy, it does not migrate, and may be found on its range at any time during the year.",
+     "text": "Like the hairy, it does not migrate, and may be found on its range at any time during the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 25,
+   "page": "17",
+   "lines": [
+    [
+     25,
+     42
+    ],
+    [
+     25,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "17",
+     "text_layer": "After the summer visitors have gone southward, the downy has a habit of associating with a mixed company of titmice, creepers, nuthatches, and sometimes a few kinglets",
+     "text": "After the summer visitors have gone southward, the downy has a habit of associating with a mixed company of titmice, creepers, nuthatches, and sometimes a few kinglets",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 26,
+   "page": "18",
+   "lines": [
+    [
+     26,
+     25
+    ],
+    [
+     26,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 26,
+     "page": "18",
+     "text_layer": "In the laboratory investigation of the food of the downy woodpecker 723 stomachs were examined. They were collected in 33 States, the District of Columbia, and Canada. They are quite regularly distributed over the 12 months of the year, and probably represent fairly the average annual food. This is made up of 76.05 per cent of animal matter to 23.95 per cent of vegetable.",
+     "text": "In the laboratory investigation of the food of the downy woodpecker 723 stomachs were examined. They were collected in 33 States, the District of Columbia, and Canada. They are quite regularly distributed over the 12 months of the year, and probably represent fairly the average annual food. This is made up of 76.05 per cent of animal matter to 23.95 per cent of vegetable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n25/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n25/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 26,
+   "page": "18",
+   "lines": [
+    [
+     26,
+     31
+    ],
+    [
+     26,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 26,
+     "page": "18",
+     "text_layer": "Animal food. — Beetles taken collectively amount to 21.55 per cent, and are the largest item of the food. Of these, a httle less than 14 per cent are wood-boring larvae, principally cerambycids, with some buprestids. They were found in 289 stomachs, or about 40 per cent of all, and 10 contained no other food. This is only about half the amount found in the stomachs of the hairy woodpecker, and shows that the downy pecks wood much less than the hairy.",
+     "text": "Animal food.—Beetles taken collectively amount to 21.55 per cent, and are the largest item of the food. Of these, a little less than 14 per cent are wood-boring larvæ, principally cerambycids, with some buprestids. They were found in 289 stomachs, or about 40 per cent of all, and 10 contained no other food. This is only about half the amount found in the stomachs of the hairy woodpecker, and shows that the downy pecks wood much less than the hairy.",
+     "differences": [
+      {
+       "text_layer": "Animal food. — Beetles",
+       "scan": "Animal food.—Beetles"
+      },
+      {
+       "text_layer": "httle",
+       "scan": "little"
+      },
+      {
+       "text_layer": "wood-boring larvae",
+       "scan": "wood-boring larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n25/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n25/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 27,
+   "page": "19",
+   "lines": [
+    [
+     27,
+     8
+    ],
+    [
+     27,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "19",
+     "text_layer": "Ants are eaten by the downy to the extent of 21.36 per cent of its diet, and are taken more regularly than any other element of the food.",
+     "text": "Ants are eaten by the downy to the extent of 21.36 per cent of its diet, and are taken more regularly than any other element of the food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n26/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food24",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 27,
+   "page": "19",
+   "lines": [
+    [
+     27,
+     27
+    ],
+    [
+     27,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "19",
+     "text_layer": "Caterpillars appear to be a very acceptable food for the downy woodpecker, as they constitute 16.50 per cent of the yearly diet. A large proportion of them are of the wood-boring species, and were evidently dug out of the wood, the same as the beetle larvae. Others are surface feeders taken from leaves and bark. In this connection the greatest interest attaches to the pupae and larvae of the codling moth, generally recognized as the worst pest of the apple orchard.",
+     "text": "Caterpillars appear to be a very acceptable food for the downy woodpecker, as they constitute 16.50 per cent of the yearly diet. A large proportion of them are of the wood-boring species, and were evidently dug out of the wood, the same as the beetle larvæ. Others are surface feeders taken from leaves and bark. In this connection the greatest interest attaches to the pupæ and larvæ of the codling moth, generally recognized as the worst pest of the apple orchard.",
+     "differences": [
+      {
+       "text_layer": "beetle larvae",
+       "scan": "beetle larvæ"
+      },
+      {
+       "text_layer": "pupae and larvae",
+       "scan": "pupæ and larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n26/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food35",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 28,
+   "page": "20",
+   "lines": [
+    [
+     28,
+     12
+    ],
+    [
+     28,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "20",
+     "text_layer": "Miscellaneous insects amount to but 2.80 per cent, but among them is one that deserves particular notice. This is the immature form of the dobson",
+     "text": "Miscellaneous insects amount to but 2.80 per cent, but among them is one that deserves particular notice. This is the immature form of the dobson",
+     "differences": []
+    },
+    {
+     "leaf": 28,
+     "page": "20",
+     "text_layer": "a large aquatic insect of nocturnal habits, seldom seen except when it approaches a bright light. The larvae are corainomV known as hellgramites, and are usually found under stones in the beds of streams, though sometimes seen among wet rubbish near water. How a woodpecker could obtain these creatures is a mystery, but 1 stomach of the downy contained the remains of at least 4 of the larvae, and in another was 1 in the pupal stage.",
+     "text": "a large aquatic insect of nocturnal habits, seldom seen except when it approaches a bright light. The larvæ are commonly known as hellgramites, and are usually found under stones in the beds of streams, though sometimes seen among wet rubbish near water. How a woodpecker could obtain these creatures is a mystery, but 1 stomach of the downy contained the remains of at least 4 of the larvæ, and in another was 1 in the pupal stage.",
+     "differences": [
+      {
+       "text_layer": "The larvae are corainomV",
+       "scan": "The larvæ are commonly"
+      },
+      {
+       "text_layer": "4 of the larvae",
+       "scan": "4 of the larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food38",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 28,
+   "page": "20",
+   "lines": [
+    [
+     28,
+     21
+    ],
+    [
+     28,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "20",
+     "text_layer": "Spiders, rnillepeds, pseudoscorpions, sowbugs, and a few snails aggregate 4.09 per cent, and complete the quota of the animal food.",
+     "text": "Spiders, millepeds, pseudoscorpions, sowbugs, and a few snails aggregate 4.09 per cent, and complete the quota of the animal food.",
+     "differences": [
+      {
+       "text_layer": "rnillepeds",
+       "scan": "millepeds"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food40",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 29,
+   "page": "21",
+   "lines": [
+    [
+     29,
+     10
+    ],
+    [
+     29,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "21",
+     "text_layer": "Vegetable food. — Fruit was eaten to the extent of 5.85 per cent of the whole",
+     "text": "Vegetable food.—Fruit was eaten to the extent of 5.85 per cent of the whole",
+     "differences": [
+      {
+       "text_layer": "Vegetable food. — Fruit",
+       "scan": "Vegetable food.—Fruit"
+      }
+     ]
+    },
+    {
+     "leaf": 29,
+     "page": "21",
+     "text_layer": "Most of it is of useless wild varieties.",
+     "text": "Most of it is of useless wild varieties.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n28/mode/1up"
+   ],
+   "heading_note": "the lines in capitals that stand between the heading and these words (“COLEOPTERA.”, “HYMENOPTERA.” and “LEPIDOPTERA.” on p. 20, “HEMIPTERA.”, “ORTHOPTERA.” and “NEUROPTERA.” on p. 21) are the titles of the lists of insects found in this bird’s food, inside its own section, and no heading of another account; the section goes on to the next bird’s heading, “RED-COCKADED WOODPECKER.”, on p. 22",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food41",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 29,
+   "page": "21",
+   "lines": [
+    [
+     29,
+     23
+    ],
+    [
+     29,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "21",
+     "text_layer": "The poison Rhuses (Rhus radicans, R. vernix, R. diversiloba, and R. toxicodendron) seem to afford a favorite winter food for many birds. While the seeds themselves are so thoroughly protected by a hard, horny coating that they are seldom broken in the stomachs, they are overlaid by a white waxy pulp, which easily comes off, and is probably very nutritious. These seeds were found in 86 stomachs of the downy woodpecker, and they amount to 5.93 per cent of the food. Unfortunately they germinate freely after they have been voided, and probably these birds are the most efficient agents in distributing these noxious plants.",
+     "text": "The poison Rhuses (Rhus radicans, R. vernix, R. diversiloba, and R. toxicodendron) seem to afford a favorite winter food for many birds. While the seeds themselves are so thoroughly protected by a hard, horny coating that they are seldom broken in the stomachs, they are overlaid by a white waxy pulp, which easily comes off, and is probably very nutritious. These seeds were found in 86 stomachs of the downy woodpecker, and they amount to 5.93 per cent of the food. Unfortunately they germinate freely after they have been voided, and probably these birds are the most efficient agents in distributing these noxious plants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n28/mode/1up"
+   ],
+   "heading_note": "the lines in capitals that stand between the heading and these words (“COLEOPTERA.”, “HYMENOPTERA.” and “LEPIDOPTERA.” on p. 20, “HEMIPTERA.”, “ORTHOPTERA.” and “NEUROPTERA.” on p. 21) are the titles of the lists of insects found in this bird’s food, inside its own section, and no heading of another account; the section goes on to the next bird’s heading, “RED-COCKADED WOODPECKER.”, on p. 22",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food42",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 29,
+   "page": "21",
+   "lines": [
+    [
+     29,
+     32
+    ],
+    [
+     29,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "21",
+     "text_layer": "Mast, i. e., acorns, beechnuts, chestnuts, hazelnuts, chinquapins, with a few other smaller seeds, amounts to 8.20 per cent of the food.",
+     "text": "Mast, i. e., acorns, beechnuts, chestnuts, hazelnuts, chinquapins, with a few other smaller seeds, amounts to 8.20 per cent of the food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n28/mode/1up"
+   ],
+   "heading_note": "the lines in capitals that stand between the heading and these words (“COLEOPTERA.”, “HYMENOPTERA.” and “LEPIDOPTERA.” on p. 20, “HEMIPTERA.”, “ORTHOPTERA.” and “NEUROPTERA.” on p. 21) are the titles of the lists of insects found in this bird’s food, inside its own section, and no heading of another account; the section goes on to the next bird’s heading, “RED-COCKADED WOODPECKER.”, on p. 22",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food44",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 29,
+   "page": "21",
+   "lines": [
+    [
+     29,
+     35
+    ],
+    [
+     29,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "21",
+     "text_layer": "A little cambium and some rubbish make up the remainder of the vegetable food, 2.31 per cent. The charge sometimes made that the downy injures trees by eating the inner bark is disproved. It eats cambium rarely and in small quantities.",
+     "text": "A little cambium and some rubbish make up the remainder of the vegetable food, 2.31 per cent. The charge sometimes made that the downy injures trees by eating the inner bark is disproved. It eats cambium rarely and in small quantities.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n28/mode/1up"
+   ],
+   "heading_note": "the lines in capitals that stand between the heading and these words (“COLEOPTERA.”, “HYMENOPTERA.” and “LEPIDOPTERA.” on p. 20, “HEMIPTERA.”, “ORTHOPTERA.” and “NEUROPTERA.” on p. 21) are the titles of the lists of insects found in this bird’s food, inside its own section, and no heading of another account; the section goes on to the next bird’s heading, “RED-COCKADED WOODPECKER.”, on p. 22",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food43",
+   "kind": "quotation",
+   "volume": "beal1911",
+   "leaf": 30,
+   "page": "22",
+   "lines": [
+    [
+     30,
+     9
+    ],
+    [
+     30,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "22",
+     "text_layer": "Summary. — -The foregoing discussion of the food of the downy woodpecker shows it to be one of our most useful species. The only complaint against the bird is on the score of disseminating the poisonous species of Rhus. However, it is fortunate that the bird can live on this food when it is difficult to procure anything else.",
+     "text": "Summary.—The foregoing discussion of the food of the downy woodpecker shows it to be one of our most useful species. The only complaint against the bird is on the score of disseminating the poisonous species of Rhus. However, it is fortunate that the bird can live on this food when it is difficult to procure anything else.",
+     "differences": [
+      {
+       "text_layer": "Summary. — -The",
+       "scan": "Summary.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/foodofwoodpecker37beal/page/n29/mode/1up"
+   ],
+   "heading_note": "the lines in capitals that stand between the heading and these words (“COLEOPTERA.”, “HYMENOPTERA.” and “LEPIDOPTERA.” on p. 20, “HEMIPTERA.”, “ORTHOPTERA.” and “NEUROPTERA.” on p. 21) are the titles of the lists of insects found in this bird’s food, inside its own section, and no heading of another account; the section goes on to the next bird’s heading, “RED-COCKADED WOODPECKER.”, on p. 22",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range1",
+     "habits2",
+     "food1",
+     "range2",
+     "food2",
+     "food6",
+     "food8",
+     "size1",
+     "food24",
+     "food35",
+     "food38",
+     "food40",
+     "food41",
+     "food42",
+     "food44",
+     "food43"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range3",
+   "leaf": 25,
+   "parts": [
+    [
+     "Owing, perhaps, to",
+     "in winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 26,
+   "parts": [
+    [
+     "The following are",
+     "fruit-grower's friend."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 26,
+   "parts": [
+    [
+     "In the older",
+     "failure.2 Prof."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 26,
+   "parts": [
+    [
+     "Samuel Aughey examined",
+     "contained grasshoppers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 26,
+   "parts": [
+    [
+     "The late Dr.",
+     "black ants.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 26,
+   "parts": [
+    [
+     "They were collected",
+     "and Canada."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 26,
+   "parts": [
+    [
+     "They are quite",
+     "annual food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 26,
+   "parts": [
+    [
+     "Of these, a httle",
+     "some buprestids."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 26,
+   "parts": [
+    [
+     "They were found",
+     "other food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 26,
+   "parts": [
+    [
+     "This is only",
+     "the hairy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 26,
+   "parts": [
+    [
+     "These larvae are",
+     "cooler months."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 26,
+   "parts": [
+    [
+     "In Xovember they",
+     "far below."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 26,
+   "parts": [
+    "In June the minimum of 4.5 per cent was eaten."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 26,
+   "parts": [
+    [
+     "Sta, p. 18, 1907.",
+     "37-38, 1866."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 27,
+   "parts": [
+    [
+     "Weevils amount to",
+     "pupal stage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 27,
+   "parts": [
+    "The engravers (Scolytidse) were identified in 12 stomachs."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 27,
+   "parts": [
+    [
+     "Other beetles aggregate",
+     "the year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food17",
+   "leaf": 27,
+   "parts": [
+    [
+     "Hymenoptera other than",
+     "the downy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food18",
+   "leaf": 27,
+   "parts": [
+    [
+     "They aggregate only",
+     "taken in May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food19",
+   "leaf": 27,
+   "parts": [
+    [
+     "Hemiptera, or bugs,",
+     "the food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food20",
+   "leaf": 27,
+   "parts": [
+    [
+     "Scales, or bark",
+     "lice, in 20."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food21",
+   "leaf": 27,
+   "parts": [
+    [
+     "A collection of",
+     "per cent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food22",
+   "leaf": 27,
+   "parts": [
+    [
+     "This would seem",
+     "ahnost exclusively."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food23",
+   "leaf": 27,
+   "parts": [
+    [
+     "Scales and plant",
+     "yearly food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 27,
+   "parts": [
+    [
+     "A large proportion",
+     "beetle larvae."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food25",
+   "leaf": 27,
+   "parts": [
+    [
+     "These insects, in",
+     "8 stomachs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food26",
+   "leaf": 27,
+   "parts": [
+    [
+     "The eggs are",
+     "them out."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food27",
+   "leaf": 27,
+   "parts": [
+    [
+     "One stomach of",
+     "these grubs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 27,
+   "parts": [
+    [
+     "As the adult",
+     "by birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food28",
+   "leaf": 27,
+   "parts": [
+    "In any case, it would be hard to identify in the stomachs."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food29",
+   "leaf": 27,
+   "parts": [
+    "Various insects, including grasshoppers and flies,",
+    {
+     "leaf": 28,
+     "p": [
+      "20 FOOD OF WOODPECKERS",
+      "the food."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food30",
+   "leaf": 28,
+   "parts": [
+    [
+     "Grasshoppers, though so",
+     "the downy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food31",
+   "leaf": 28,
+   "parts": [
+    [
+     "On the other",
+     "and winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food32",
+   "leaf": 28,
+   "parts": [
+    [
+     "Eleven stomachs from",
+     "special notice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 28,
+   "parts": [
+    [
+     "Eight of them",
+     "the contents."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food33",
+   "leaf": 28,
+   "parts": [
+    [
+     "Seven stomachs taken",
+     "whole food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food34",
+   "leaf": 28,
+   "parts": [
+    [
+     "This is evidence",
+     "of necessity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food36",
+   "leaf": 28,
+   "parts": [
+    [
+     "This is the immature",
+     "bright light."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 28,
+   "parts": [
+    [
+     "The larvae are",
+     "near water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food37",
+   "leaf": 28,
+   "parts": [
+    [
+     "How a woodpecker",
+     "pupal stage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food39",
+   "leaf": 28,
+   "parts": [
+    "The following is a list of insects identified in the food:"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range1",
+  "habits2",
+  "food1",
+  "range2",
+  "food2",
+  "food6",
+  "food8",
+  "size1",
+  "food24",
+  "food35",
+  "food38",
+  "food40",
+  "food41",
+  "food42",
+  "food44",
+  "food43"
+ ]
+}

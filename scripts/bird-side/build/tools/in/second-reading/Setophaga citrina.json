@@ -1,0 +1,89 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "One line in capitals, with the hyphen and the full stop.",
+   "words": "THE HOODED FLYCATCHING-WARBLER."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The Southern and Western States are those to which this beautiful bird gives a preference."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "It is equally plentiful in the northern parts of the Floridas, Georgia, and the two Carolinas, after which it becomes rare."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "None, I believe, are ever seen east of the State of New York."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "It arrives in South Carolina in April, immediately constructs its nest, and has young quite as soon as in Louisiana."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "cane brakes and low lands are each printed as two words, as given.",
+   "words": "Fond of secluded places, it is equally to be met with in the thick cane brakes of the high or low lands, or amid the rank weeds and tangled bushes of the lowest and most impenetrable swamps."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "recognise is divided at a line end (re- / cognise). A tiny raised dot stands after your; it looks like a speck on the paper, not an apostrophe.",
+   "words": "You recognise it instantly on seeing it, for the peculiar graceful opening and closing of its broad tail distinguishes it at once, as it goes on gambolling from bush to bush, now in sight, now hid from your eye, but constantly within hearing."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Its common call-note so resembles that of the Painted Finch or Nonpareil, that it requires a practised ear to distinguish them."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "weet, weet, weeteē in italics. The last e carries a short straight bar (a macron), small but clear; I read it as standing over the final e only.",
+   "words": "It is rather loud, lively, yet mellow, and consists of three notes, resembling the syllables weet, weet, weeteē, a marked emphasis being laid on the last."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Although extremely loquacious during the early part of spring, it becomes almost silent the moment it has a brood; after which its notes are heard only while the female is sitting on her eggs; for they raise two, sometimes three, broods in a season."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Full of activity and spirit, it flies swiftly after its insect prey, securing the greater part of it on wing."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "A tiny faint stroke stands above the a of placed; it looks like a speck on the paper, not print.",
+   "words": "The nest of this gay bird is always placed low, and is generally attached to the forks of small twigs."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "unfrequently is divided at a line end (un- / frequently).",
+   "words": "It is neatly and compactly formed of mosses, dried grasses, and fibrous roots, and is carefully lined with hair, and not unfrequently a few large feathers."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The eggs are from four to six, of a dull white, spotted with reddish-brown towards the larger end."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "This species, like many of its delicate tribe, appears to suffer so much from occasional cold, that, although at all other times a shy and wary bird, when chilly weather surprises it, it becomes at once careless of its safety."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "By the middle of September they all retire farther south."
+  },
+  "range21-1": {
+   "same": true,
+   "words": "It abounds in Louisiana, along the Mississippi, and by the Ohio nearly to Cincinnati."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "The print has tail coverts without a hyphen in the first place and tail-coverts with a hyphen at the end, as given. A stain lies over wing and; the letters under it are clear.",
+   "words": "Male with the forehead, sides of the head, breast, sides, abdomen, lower wing and tail coverts rich pure yellow; hind head and neck all round black; upper parts yellowish-olive; wings and tail dusky brown, margined with yellowish-olive, an oblique patch of white on the inner webs of the three outer tail-coverts."
+  },
+  "range22-1": {
+   "same": true,
+   "note": "Mississippi is divided at a line end (Mis- / sissippi).",
+   "words": "From Texas to Virginia. In the interior, as far as Memphis on the Mississippi. Rather common. Migratory."
+  }
+ }
+}

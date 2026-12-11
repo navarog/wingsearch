@@ -1,0 +1,614 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Strix varia",
+ "common": "Barred Owl",
+ "card": {
+  "id": 24,
+  "common": "Barred Owl",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 107,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The barred owl's haunting call sounds like “Who cooks for you?”",
+  "power": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     23
+    ],
+    [
+     108,
+     24
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "S. nebulo'sa. (Lat. nebulosa, clouded. Figs. 431, 432.) Barred Ow^l. Hoot Owl. Rain Owl. American Wood Owl.",
+     "text": "S. nebulo'sa. (Lat. nebulosa, clouded. Figs. 431, 432.) Barred Owl. Hoot Owl. Rain Owl. American Wood Owl.",
+     "differences": [
+      {
+       "text_layer": "Ow^l",
+       "scan": "Owl"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. nebulosa, “Barred Owl”, “Hoot Owl”: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “nebulo” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "nebulo'sa",
+        "picture_has": "nebulo′sa",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark after 'nebulo' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, figures, points and brackets otherwise agree. The English names are set in capitals and small capitals as type style (BARRED OWL. HOOT OWL. RAIN OWL. AMERICAN WOOD OWL.), read as 'Barred Owl. Hoot Owl. Rain Owl. American Wood Owl.'; the small-capital E of AMERICAN has a weak lower arm and looks a little like F, read as E. The line runs on with 'Toes' after the words given.",
+      "words": "S. nebulo'sa. (Lat. nebulosa, clouded. Figs. 431, 432.) Barred Owl. Hoot Owl. Rain Owl. American Wood Owl.",
+      "then": "kept: the mark after “nebulo” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look0",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     24
+    ],
+    [
+     108,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "Toes fully feathered, nearly or (juite t<t claws, which are blackish; bill yellow; iris black.",
+     "text": "Toes fully feathered, nearly or quite to claws, which are blackish; bill yellow; iris black.",
+     "differences": [
+      {
+       "text_layer": "(juite t<t",
+       "scan": "quite to"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     25
+    ],
+    [
+     108,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "Of medium size in the genus: length 18.00-20.00; extent about 44.00; wing 12.50-13.50, rouuded; tail 9.00-10.00, rounded.",
+     "text": "Of medium size in the genus: length 18.00–20.00; extent about 44.00; wing 12.50–13.50, rounded; tail 9.00–10.00, rounded.",
+     "differences": [
+      {
+       "text_layer": "rouuded",
+       "scan": "rounded"
+      },
+      {
+       "text_layer": "18.00-20.00",
+       "scan": "18.00–20.00"
+      },
+      {
+       "text_layer": "12.50-13.50",
+       "scan": "12.50–13.50"
+      },
+      {
+       "text_layer": "9.00-10.00",
+       "scan": "9.00–10.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     25
+    ],
+    [
+     108,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "length 18.00-20.00",
+     "text": "length 18.00–20.00",
+     "differences": [
+      {
+       "text_layer": "18.00-20.00",
+       "scan": "18.00–20.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up"
+   ],
+   "label": "Length",
+   "value": "18.00–20.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "45.7–50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     25
+    ],
+    [
+     108,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "length 18.00-20.00; extent about 44.00",
+     "text": "length 18.00–20.00; extent about 44.00",
+     "differences": [
+      {
+       "text_layer": "18.00-20.00",
+       "scan": "18.00–20.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "44.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "111.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     26
+    ],
+    [
+     108,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "Markings of back and breast in cross-bars, of belly in lengthwise stripes.",
+     "text": "Markings of back and breast in cross-bars, of belly in lengthwise stripes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     39
+    ],
+    [
+     108,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "A notably large and somewhat impressive Owl of eastern North America, common in woodland of the U. S., especially southerly (except the range of its subspecies alleni), west to Colorado; not ranging much north of the U. S., though occurring in some parts of the Dominion of Canada; replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific.",
+     "text": "A notably large and somewhat impressive Owl of eastern North America, common in woodland of the U. S., especially southerly (except the range of its subspecies alleni), west to Colorado; not ranging much north of the U. S., though occurring in some parts of the Dominion of Canada; replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     43
+    ],
+    [
+     108,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "It is the commonest \"hooting\" Owl, the strange outbursts of midnight discord which one may hear about the farm-house or camp-fire proceeding oftener from this species than from the Great Horned Owl.",
+     "text": "It is the commonest “hooting” Owl, the strange outbursts of midnight discord which one may hear about the farm-house or camp-fire proceeding oftener from this species than from the Great Horned Owl.",
+     "differences": [
+      {
+       "text_layer": "\"hooting\"",
+       "scan": "“hooting”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     46
+    ],
+    [
+     108,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "It is strong enough to prey upon poultry, quail, rabbits and squirrels, as well as humbler game, mostly mice, also frogs and other reptiles, insects, sometimes crustaceans and fish; occasionally it turns cannibal, and devours small Owls.",
+     "text": "It is strong enough to prey upon poultry, quail, rabbits and squirrels, as well as humbler game, mostly mice, also frogs and other reptiles, insects, sometimes crustaceans and fish; occasionally it turns cannibal, and devours small Owls.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 108,
+   "page": "628",
+   "lines": [
+    [
+     108,
+     48
+    ],
+    [
+     109,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 108,
+     "page": "628",
+     "text_layer": "It is thoroughly nocturnal, and very seldom seen abroad by day, even in the thickest woods, whose umbrage is so congenial",
+     "text": "It is thoroughly nocturnal, and very seldom seen abroad by day, even in the thickest woods, whose umbrage is so congenial",
+     "differences": []
+    },
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "to this solitary and stubborn reeluse.",
+     "text": "to this solitary and stubborn recluse.",
+     "differences": [
+      {
+       "text_layer": "reeluse",
+       "scan": "recluse"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n107/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     1
+    ],
+    [
+     109,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "Nest usually in a hollow tree, sometimes a desei-ted Hawk's or Crow's nest; eggs 2, 3, or 4, white, subspherical, about 2.00 X l-7o, laid from February to April.",
+     "text": "Nest usually in a hollow tree, sometimes a deserted Hawk’s or Crow’s nest; eggs 2, 3, or 4, white, subspherical, about 2.00 × 1.75, laid from February to April.",
+     "differences": [
+      {
+       "text_layer": "desei-ted",
+       "scan": "deserted"
+      },
+      {
+       "text_layer": "2.00 X l-7o",
+       "scan": "2.00 × 1.75"
+      },
+      {
+       "text_layer": "Hawk's",
+       "scan": "Hawk’s"
+      },
+      {
+       "text_layer": "Crow's",
+       "scan": "Crow’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look0",
+     "size1",
+     "len",
+     "ext",
+     "look1",
+     "habitat1",
+     "voice1",
+     "food1",
+     "habitat2",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 108,
+   "parts": [
+    [
+     "Above, umber-brown or",
+     "than bars."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look0",
+  "size1",
+  "len",
+  "ext",
+  "look1",
+  "habitat1",
+  "voice1",
+  "food1",
+  "habitat2",
+  "nest1"
+ ]
+}

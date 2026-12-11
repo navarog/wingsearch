@@ -1,0 +1,677 @@
+{
+ "bird": "Lophophorus impejanus",
+ "slug": "himalayan-monal",
+ "name": "Himalayan Monal",
+ "sources": {
+  "wikipedia": "Himalayan_monal",
+  "wikidata": "Q742818"
+ },
+ "why": [
+  "The article’s opening gives it as Nepal’s national bird, and its description begins with the male’s colours. So the lead opens with the national bird and goes on to the male, in the article’s words and in the old book’s; the packet names no figure of the book, so the page has no picture.",
+  "The article is short (25 sentences) and has no sentence on nest or eggs, so there is no Nesting part. What the book of 1850–83 tells of living birds carried to England, of broods reared there and of one egg stands under Fun facts. The heights stand on a ruler; the map is India from the book’s words, and the lands around it from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Nepal’s national bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In Nepal, whose national bird it is, people call it the danphe, or danfe.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "In India it is the state bird of Uttarakhand, and goes by the name monal there.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The grown male is many-coloured all over: coppery feathers on his neck and back, a white rump, and a long crest of metallic green.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The white rump shows best when he is flying.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1850–83 gives the male’s crest, head and throat as “metallic bronzy green” and the middle of his neck as purple with a coppery gloss: “all exceedingly brilliant and iridescent”.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "61–76",
+        "unit": "cm",
+        "as": "61–76 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "wt",
+        "fig": "1.4–2.3",
+        "unit": "kg",
+        "as": "1.4–2.3 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "The male’s tail is an even rufous, with feathers that darken towards their tips.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fem1",
+      "say": "The female is plainer in colour, as the hens of other landfowl are. On her throat is a prominent patch of white, and on her tail a white stripe.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "fem1b",
+      "say": "The book of 1850–83 describes her as buffy brown, each feather striped and spotted with deep brown, and her chin as white.",
+      "on": [
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A male in his first year and a juvenile both look like the female. The young male, though, is larger, and a juvenile’s markings are less distinct.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high it lives",
+        "stat": {
+         "id": "elev",
+         "fig": "2,100–4,500",
+         "unit": "m",
+         "as": "2,100–4,500 m",
+         "on": [
+          "wp:lead/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its commonest heights",
+        "other": true,
+        "stat": {
+         "id": "elev-most",
+         "fig": "2,700–3,700",
+         "unit": "m",
+         "as": "2,700 and 3,700 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is native to the forests and shrublands of the Himalayas. Its home there is upper temperate forest of oak and conifer, broken by cliffs, alpine meadows and open slopes of grass.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it comes down to 2,000 m. It can stand snow.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The book of 1850–83 places it chiefly in those parts of the Himalayas that lie “between seven and ten thousand feet above the level of the sea”.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly tubers, nuts, shoots and tender leaves, and with them insects and other invertebrates.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "For shoots, plant roots and invertebrates it digs down through snow.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "size1",
+       "from": "The native habitat of this fine bird is the hilly regions of Upper India generally",
+       "to": "The native habitat of this fine bird is the hilly regions of Upper India generally"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "size1",
+       "from": "chiefly in those portions of the Himalayas",
+       "to": "above the level of the sea"
+      },
+      "why": "a range of mountains and a span of heights, not the name of a land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice7",
+       "from": "should not, like the Common Pheasant, have long since been naturalized in Europe",
+       "to": "should not, like the Common Pheasant, have long since been naturalized in Europe"
+      },
+      "why": "the book says here that the bird has not been naturalized in Europe"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice7",
+       "from": "brought many living examples of both sexes to England",
+       "to": "brought many living examples of both sexes to England"
+      },
+      "why": "living birds were carried there and kept in a collection of birds and in an aviary; the book does not give England as a home of the bird in the wild"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AFG",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Afghanistan"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "CN-XZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Tibet"
+     }
+    },
+    {
+     "area": "BTN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bhutan"
+     }
+    },
+    {
+     "area": "IN-JK",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Jammu and Kashmir"
+     }
+    },
+    {
+     "area": "IN-AR",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Arunachal Pradesh"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "India is filled whole, though the book speaks of “the hilly regions of Upper India”. The Himalayas, Europe and England, which the book also names, are not drawn.",
+    "on": [
+     "size1",
+     "voice7"
+    ]
+   },
+   "map_note": {
+    "text": "India is filled whole for a book of 1850–83, which speaks of “the hilly regions of Upper India”. Afghanistan, Pakistan, Nepal, Tibet (Xizang on the map) and Bhutan are filled for one sentence of Wikipedia’s on the native range; of Tibet it names only the south. Jammu and Kashmir and Arunachal Pradesh are filled for another, which names them as the two ends of the stretch where the bird is recorded in India. The Himalayas, a range of mountains, are not drawn by themselves. Europe, where the book says the bird has not been naturalized, is not filled; nor is England, to which it says living birds were brought.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "nd1",
+     "nd2",
+     "nd3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native range begins in Afghanistan and Pakistan and runs along the Himalayas through India, Nepal, Bhutan and the south of Tibet.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Pakistan’s Khyber Pakhtunkhwa province it is common. In India, records of it reach from Jammu and Kashmir right across to Arunachal Pradesh: the whole Indian Himalayan Region.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In some areas it is under threat from poaching and from other things people do.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Poaching is the main threat, for its crest is valuable. The crest, it is thought, lends status to whoever wears it, and stands as a symbol of authority.",
+      "on": [
+       "wp:Conservation/p1/s5",
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Where hydroelectric power was developed in the western Himalayas and people disturbed the birds, the population there reacted badly.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Pakistan it is not held to be endangered, and can be found easily.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Some areas hold as many as five pairs to the square mile.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Lady Impey, whose name the bird carries, tried to bring living monals to England late in the 1700s. A book of 1850–83 says the attempt failed.",
+      "on": [
+       "voice7",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Later, the book goes on, Lord Hardinge, a former Governor-General of India, brought many living birds of both sexes to England.",
+      "on": [
+       "voice7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In June 1850, that book says, monals bred in England could be seen in the Earl of Derby’s aviary at Knowsley.",
+      "on": [
+       "voice7"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "As the account went to press, its writer heard that young from seven eggs were expected any day.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A broken egg was sent to the book’s writer at the Earl of Derby’s direction: pale buff with small spots of reddish brown or chestnut, and about two inches and three-quarters long.",
+      "on": [
+       "size2",
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name, Lophophorus impejanus, honours Lady Mary Impey. Her husband, Sir Elijah Impey, was the British chief justice in Bengal.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Wikipedia’s article gives Impeyan monal as another name for it.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1850–83 heads its account Lophophorus impeyanus, spelt with a y, and calls the bird the Monaul.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s2",
+   "why": "the same status as Wikidata’s, and no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "it tells of a threat in some areas, in the plain sense of the word: no Red List status and no year; the first line of the part tells it"
+  },
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "it speaks of one country, Pakistan, and says the bird is not held to be endangered there: no Red List status and no year; a line of the part tells it as Pakistan’s"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On the female, the feathers under the base of the tail are white with bars of black and red.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "Size and look has its four tiles; the throat patch and the tail stripe are the marks a child can see"
+  },
+  {
+   "say": "The book of 1850–83 gives the male black primaries, a dull black under surface glossed with green, brown irides, blue orbits, a bill of dark horn-colour, and legs and feet of greenish ash.",
+   "on": [
+    "size3"
+   ],
+   "why": "left out for length; the lead has the book’s words for the head and neck, and Size and look its tail and the white band"
+  },
+  {
+   "say": "Records from Pakistan also name Azad Kashmir, Kaghan and the Palas Valley.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "three places given only as records, none of them a land the map fills by that name; left out for length"
+  },
+  {
+   "say": "One sentence of the article starts the bird’s span of heights at 2,400 m, not at 2,100 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the ruler shows the opening’s span, which starts lower, at 2,100 m; two spans for one thing on one ruler would only puzzle, and the difference is told in doubts"
+  },
+  {
+   "say": "Some of the birds Lord Hardinge brought were in the possession of Prince Albert, and a pair was at the Zoological Gardens in the Regent’s Park.",
+   "on": [
+    "voice7"
+   ],
+   "why": "Fun facts has its three; the Earl of Derby’s aviary, where birds were bred, is the livelier end of the story"
+  },
+  {
+   "say": "The book’s writer took the birds bred at Knowsley as a sign that bringing the bird in on a large scale would succeed.",
+   "on": [
+    "voice7"
+   ],
+   "why": "a guess of 1850, and a third thing under a fun fact that already has its smaller line"
+  },
+  {
+   "say": "The book’s plate shows the two sexes at about two-thirds of the natural size, from an oil sketch that Mr. Wolf took from the living birds in the Gardens of the Zoological Society.",
+   "on": [
+    "size5"
+   ],
+   "why": "the packet sets no figure, so the page shows no plate to speak of"
+  },
+  {
+   "say": "The book of 1850–83 gives the bird’s native habitat as the hilly regions of Upper India generally.",
+   "on": [
+    "size1"
+   ],
+   "why": "the map’s legend shows these very words, and the line under the map tells of them; a third time would only make the part longer"
+  },
+  {
+   "say": "On the game card the nest is “ground”.",
+   "on": [
+    "card:nest"
+   ],
+   "why": "the card’s nest stands in the Nesting part, and this page has none: no source in hand tells of a nest"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page shows no such count"
+  },
+  {
+   "say": "The book of 1850–83 calls the male’s tail cinnamon-brown, and tells of a broad band of pure white across the lower part of his back.",
+   "on": [
+    "size3"
+   ],
+   "why": "left out for length; the article’s line has the tail, and the lead the white rump"
+  },
+  {
+   "say": "Plants made up a large share of its food. Invertebrates were in it too, in low percentages.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "left out for length; it says in the past tense, without naming a study, what the first line of Food already tells"
+  },
+  {
+   "say": "Had Lady Impey succeeded, the book’s writer thought it highly probable that the bird might by his time have become “an ornament of our woods”.",
+   "on": [
+    "voice7"
+   ],
+   "why": "a guess of 1850; the first fun fact has its smaller line already"
+  },
+  {
+   "say": "The egg was about one inch and seven-eighths in breadth, and the Earl of Derby found it very similar in appearance to the egg of the Capercailzie.",
+   "on": [
+    "size2",
+    "nest4"
+   ],
+   "why": "left out for length, and few children know a Capercailzie; the egg’s colour and its length stand under the third fun fact"
+  },
+  {
+   "say": "It belongs to the family Phasianidae. The article calls it a landfowl, and a relatively large one.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ],
+   "why": "a family’s Latin name is not worth a child’s while; left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Himalayan monal”, the revision of 12 October 2026: no sentence, list or caption gives one. Wikidata, item Q742818, as it stood on 6 December 2026: none. Gould, 1850–83, the unnumbered page of the account: none in the passages held."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch. Wikidata has only a “litter size” of 3.9, which is no whole number and is not shown as a count.",
+   "looked": "Wikipedia, “Himalayan monal”, the revision of 12 October 2026: no sentence or list gives a number of eggs; one caption names a collection of the bird’s eggs in a museum, without a number. Wikidata, item Q742818, as it stood on 6 December 2026: a “litter size” of 3.9 and no other count of eggs. Gould, 1850–83, the unnumbered page of the account: one batch of seven eggs in a menagerie, which the book does not call a clutch."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet sets no figure of the book, so the page has no hero and opens with its lead.",
+  "No Nesting part: the article has no sentence on nest, eggs or young, and the book’s passages tell only of birds kept in England (broods reared in a menagerie, seven eggs about to hatch, one broken egg described). A Nesting part needs a line on the nest, and no source in hand has one; so the eggs stand under Fun facts, the card’s nest (“ground”) is not shown, and a note says that no clutch was found. The seven eggs are not shown as a clutch: the book calls them a batch from which young were expected, and does not say one hen laid them.",
+  "Heights: the article’s opening gives 2,100–4,500 m, its part on habitat 2,400 to 4,500 m with the bird commonest from 2,700 to 3,700 m, and a winter descent to 2,000 m. The ruler shows the opening’s span and the commonest heights; the winter figure stands in a line; the 2,400 m is under candidates. The book of 1850–83 has the bird chiefly between seven and ten thousand feet, told in its own words and not turned into metres.",
+  "Length and weight: the sentence gives inches and pounds first and the metric figures in brackets; the page shows the metric ones as written there.",
+  "Five pairs to the square mile: the sentence gives no metric figure, so it stands in a line, in the sentence’s own unit, and not as a figure.",
+  "“Late in the 1700s”: the book says “the latter part of the last century”, and the same passage dates itself “at this time, June 1850”. The page’s wording is that reckoning.",
+  "Lady Impey: the book names “Lady Impey” and spells the species impeyanus; the article says the scientific name is for Lady Mary Impey. The first fun fact joins the two and cites both.",
+  "The crest: the sentence that tells of status and authority begins with “It”; read after the sentence before it, which ends with the crest, the page takes “It” for the crest and cites both sentences.",
+  "The map, India: the book’s words “the hilly regions of Upper India” hold the name of India, so by the rule of names India is filled whole (the area “India”, not its main part: the book names no far part by itself), though the bird of the book lives only in the hills of the north. The line under the legend and the line under the map both say so. On this map India’s fill does not take in the areas “Jammu and Kashmir” and “Arunachal Pradesh”, which the map’s set keeps as areas of their own. Left to the writer by a ruling of 7 Dec 2026 was whether a land is filled when a source names only a small part of it; India is filled, because the article’s sentences name India as well.",
+  "The map, from sentences: one sentence gives the native range. Afghanistan and Pakistan stand in it after “from” and are filled by the clause “end” (each joins the other fills); Nepal and Bhutan by “named”, though the sentence takes the range through the Himalayas in them; Tibet by “part” (the sentence has its south; the area is Xizang). Another sentence names two Indian states as the ends of the stretch where the bird is recorded in India; they are filled by “end”. India itself is not filled a second time for the sentences.",
+  "The map, two areas of one name: the set has “Jammu and Kashmir” and “Arunachal Pradesh” each twice, as an area of its own and as a state. The sentence speaks of Indian states, so the state areas are filled. The rest of the wider area “Jammu and Kashmir” (Ladakh, and the land a sentence calls Azad Kashmir, where it gives the bird only as recorded) stays plain; no line of the page names it. Pakistan is filled whole for the range sentence; that another sentence gives the bird as common in one province is told in the second line of Range and not under the map.",
+  "The map, not drawn: the Himalayas (a range of mountains); Europe (the book says the bird has not been naturalized there) and England (living birds carried there and kept: no place of the bird). Places in Pakistan that a sentence gives only as records (Kaghan, Palas Valley, Azad Kashmir) are named in no line of the page.",
+  "S3: three sentences of the article speak of a status or use a status’s word: the opening (the same status as Wikidata’s, no year), one on threats in some areas, one on Pakistan (not held to be endangered there). None states another Red List status or a year; all three are in status_read, and the two of the Conservation part are told in its lines.",
+  "Wikipedia’s own words: the article is short, so the page may show 24 of them. They are spent on four figures (length, weight, two spans of height) and on the seven names in the map’s legend; no food picture stands on the page, and the foods are told in lines.",
+  "Food pictures: none. The build has no picture for tubers, nuts, shoots or leaves, and the word count above leaves no room for one under insects.",
+  "The wingspan: no source in hand gives one. The game card prints 33 cm, which the page does not show (a page shows only the card’s nest)."
+ ]
+}

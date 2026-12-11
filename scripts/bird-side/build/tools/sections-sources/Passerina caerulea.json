@@ -1,0 +1,26 @@
+{
+ "bird": "Passerina caerulea",
+ "files": {
+  "sections/wikipedia/Blue_grosbeak.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue_grosbeak",
+   "fetched": "2026-12-07T20:02:01Z",
+   "bytes": 171891,
+   "sha256": "aa41e162498043de29bfa90442dd9b960bc44b9a0cb18fb6ee223558f24142ec",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q794337.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q794337.json",
+   "fetched": "2026-12-05T02:37:51Z",
+   "bytes": 144851,
+   "sha256": "3b8d9928f5ef12a3fba3d7c38cd126683aa96e913beb6adf6656d5b938eef648",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q794337.html": {
+   "url": "https://www.wikidata.org/wiki/Q794337",
+   "fetched": "2026-12-07T20:02:06Z",
+   "bytes": 530389,
+   "sha256": "668c1532f02697fdf489e54778218c746325a6f212b1a960deddd8419f11b2c5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

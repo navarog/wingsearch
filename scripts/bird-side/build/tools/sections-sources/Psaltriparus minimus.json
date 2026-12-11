@@ -1,0 +1,26 @@
+{
+ "bird": "Psaltriparus minimus",
+ "files": {
+  "sections/wikipedia/American_bushtit.html": {
+   "url": "https://en.wikipedia.org/wiki/American_bushtit",
+   "fetched": "2026-12-07T16:30:28Z",
+   "bytes": 291845,
+   "sha256": "67983d5e4d538bf9f12f4012657d34a59171a340d92baaddca0e06500a5623aa",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q2746307.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2746307.json",
+   "fetched": "2026-12-05T02:38:53Z",
+   "bytes": 124790,
+   "sha256": "c5ed9dbb78f6e2f251287f4f1bb39cf5e6cf65c38145835a8fa15404ee0299bb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2746307.html": {
+   "url": "https://www.wikidata.org/wiki/Q2746307",
+   "fetched": "2026-12-07T16:30:33Z",
+   "bytes": 454072,
+   "sha256": "765d827b5390a98d3173c43b46ecc79fa572d3cd06ec668ca6ef2fc035d85c85",
+   "licence": "CC0 1.0"
+  }
+ }
+}

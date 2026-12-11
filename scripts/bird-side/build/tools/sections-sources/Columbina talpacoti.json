@@ -1,0 +1,26 @@
+{
+ "bird": "Columbina talpacoti",
+ "files": {
+  "sections/wikipedia/Ruddy_ground_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Ruddy_ground_dove",
+   "fetched": "2026-12-07T14:45:04Z",
+   "bytes": 134343,
+   "sha256": "f06f732ba9ffd9a001553be92679b74b08dd3192771cd69eee1882cb8c40d24c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1386698.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1386698.json",
+   "fetched": "2026-12-05T05:34:46Z",
+   "bytes": 150794,
+   "sha256": "32aabc9dfc7d2c723d14d9bd174d5e22f75e733fdedb98b456bcf72a00f0f788",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1386698.html": {
+   "url": "https://www.wikidata.org/wiki/Q1386698",
+   "fetched": "2026-12-07T14:45:09Z",
+   "bytes": 542255,
+   "sha256": "d7049f8d37417413942ec6b63ee99ee69cc6f7bdfeeb8eb34100d45eb87f4403",
+   "licence": "CC0 1.0"
+  }
+ }
+}

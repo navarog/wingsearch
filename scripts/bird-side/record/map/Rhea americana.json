@@ -1,0 +1,51 @@
+{
+ "bird": "Rhea americana",
+ "fills": [
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "found throughout the Argentine Republic",
+   "fact": "map1"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia, Brazil, Paraguay, and Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Bolivia, Brazil, Paraguay, and Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Bolivia, Brazil, Paraguay, and Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Bolivia, Brazil, Paraguay, and Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Pampas of S. America north of Rio Negro",
+   "why": "the Pampas are a part of a continent, and the river is a limit (“north of”); no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "down to the Rio Negro in Patagonia, and, in decreasing numbers, and associating with Darwin’s Rhea, to a considerable distance south of that river",
+   "why": "a limit (“down to”) set by a river, and a stretch told only by its distance south of that river; no area of the map’s set is named Rio Negro or Patagonia",
+   "fact": "nd2"
+  }
+ ]
+}

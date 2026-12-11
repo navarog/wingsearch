@@ -1,0 +1,26 @@
+{
+ "bird": "Oreortyx pictus",
+ "files": {
+  "sections/wikipedia/Mountain_quail.html": {
+   "url": "https://en.wikipedia.org/wiki/Mountain_quail",
+   "fetched": "2026-12-07T12:56:20Z",
+   "bytes": 242891,
+   "sha256": "c2e23cd1aae43cdf735222d42d90f4bd67b4553fff51525b01c47931395d59f1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q594810.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q594810.json",
+   "fetched": "2026-12-05T05:48:46Z",
+   "bytes": 129443,
+   "sha256": "ea36b2e81407ddd5fcd58a64576b8ca227f3af70fe9044cfb992f6ee53d8b49f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q594810.html": {
+   "url": "https://www.wikidata.org/wiki/Q594810",
+   "fetched": "2026-12-07T12:56:57Z",
+   "bytes": 475857,
+   "sha256": "21b2179aeab7a267666be44588455a64341265f1371b6ba91295a2b9a99101b1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

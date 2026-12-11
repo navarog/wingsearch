@@ -1,0 +1,26 @@
+{
+ "bird": "Rupicola peruvianus",
+ "files": {
+  "sections/wikipedia/Andean_cock-of-the-rock.html": {
+   "url": "https://en.wikipedia.org/wiki/Andean_cock-of-the-rock",
+   "fetched": "2026-12-08T00:12:18Z",
+   "bytes": 196553,
+   "sha256": "8ba9439d720e68a04e0cb3cef3d1cd7629245ffafee45d8bb384aed1179f7183",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q490393.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q490393.json",
+   "fetched": "2026-12-08T00:12:39Z",
+   "bytes": 131216,
+   "sha256": "9d45caed61597bf3f25a553342b2b411b27838cc080721abe568b32b9b627af3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q490393.html": {
+   "url": "https://www.wikidata.org/wiki/Q490393",
+   "fetched": "2026-12-08T00:12:29Z",
+   "bytes": 465436,
+   "sha256": "88f67773d4fef65a66ddcff0bb23cdb31ba0796a604a76a1378259fe0b96cf45",
+   "licence": "CC0 1.0"
+  }
+ }
+}

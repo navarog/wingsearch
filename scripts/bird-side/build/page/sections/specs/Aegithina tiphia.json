@@ -1,0 +1,828 @@
+{
+ "bird": "Aegithina tiphia",
+ "slug": "common-iora",
+ "name": "Common Iora",
+ "sources": {
+  "wikipedia": "Common_iora",
+  "wikidata": "Q26537"
+ },
+ "why": [
+  "The lead is the male’s display in the air: the article opens with it and comes back to it, and the 1880 book likens the flying male to a ball of feathers. The book’s older name for the bird is said there, where the page first quotes the book.",
+  "The article gives no measure of the bird but the clutch and the days to hatching, so the length stands in the book’s own inches, in a line, and the page’s one ruler is the clutch’s, under Nesting. The packet names no figure, so there is no picture. The book carries the food, the nest, the flight and the whistle; the map is filled from the book and from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The ball of feathers",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the breeding season a male iora puts on a show. He fluffs up his feathers and spirals through the air, looking like a ball of yellow, white, green and black.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is his courtship display, seen mainly after the monsoons. He shoots upward with every feather fluffed out, then spirals back down to the perch he left. Once landed, he fans out his tail and lets his wings droop.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1880 book on the birds of Ceylon, today’s Sri Lanka, calls this bird the Common Bush-Bulbul: the same bird under an older name. Of the male darting from one tree to another it says:",
+      "on": [
+       "H:s",
+       "habits5"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "habits5",
+      "from": "puffing out while on the wing",
+      "to": "than any thing else."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "An 1880 book measured the bird in inches. Its length, in the book’s own words:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "size1q",
+      "quote": "size1",
+      "from": "Length 5·2 to 5·6 inches",
+      "to": "Length 5·2 to 5·6 inches"
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male’s wings and tail are black all year. In the breeding season his cap and back are black too, and his two white wing bars show up particularly well.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1880 book calls the yellow of the underside “rich yellow, most brilliant on the throat and chest”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A female’s tail is olive and her wings are greenish. Underneath, both she and the male are yellow.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forest and in scrub. Its bright colours and loud whistling make it easy to notice.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1880 book found it fond of open groves of trees, the edge of jungle and the plants along roadsides.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The same book says it is partial to large trees. In Ceylon (today’s Sri Lanka) those usually stood about the houses of Europeans, so it was one of the most familiar birds there.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food3",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a word of an 1880 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Ioras look for food in small groups, up in the trees, picking insects from among the branches. Sometimes they join feeding flocks of mixed species.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1880 book calls it restless: it hops about the leaves after its food and often clings, like a tit, to a thin twig.",
+      "on": [
+       "food4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The book’s writer had now and then seen one dart out, snatch a passing moth or butterfly from the air, land again and swallow it whole.",
+      "on": [
+       "food5"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Large mantises and other winged insects were often found in its small stomach, he adds.",
+      "on": [
+       "food5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "Two to four greenish white eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1880 book:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "only one with eggs: the number was two",
+         "to": "only one with eggs: the number was two"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "about 14 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "clutch",
+        "label": "One clutch"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small, tight cup of grass, held together by cobwebs. It sits where a tree forks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book says it builds about 15 or 20 feet above the ground. The nest is usually of cotton woven in with fine grass or thin tendrils, its bottom stuck to the bark with cobwebs.",
+      "on": [
+       "size5",
+       "size6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are greenish white. Male and female both sit on them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3",
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1880 book describes two eggs as dirty white or whitish grey with large, faded brownish spots, and adds from a Mr. Hume that the eggs are at times pink or salmon-coloured.",
+      "on": [
+       "nest6",
+       "size7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Behaviour_and_ecology/p1/s3",
+      "from": "the song is",
+      "to": "wheeeee-tee"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a mix of whistles, chattering and churrs.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1880 book says a pair will sometimes spend a full hour in one tree, searching the boughs and leaves for insects. Every now and then the male gives a flute-like whistle, which the book writes “chēē-tōōō”.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The same book calls its flight laboured at best: only from one tree to the next, with quick wingbeats and a dipping body that together make a whirring sound. Its guess at the cause: perhaps the long, fluffy flank feathers.",
+      "on": [
+       "habits4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range10",
+       "from": "a common bird in Ceylon",
+       "to": "a common bird in Ceylon"
+      }
+     },
+     {
+      "area": "su-INX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range6",
+       "from": "in many portions of the Indian peninsula",
+       "to": "in many portions of the Indian peninsula"
+      }
+     },
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range8",
+       "from": "In Burmah it is also common",
+       "to": "the Irrawaddy Delta in tolerable abundance"
+      }
+     },
+     {
+      "area": "MYS",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "voice5",
+       "from": "it extends through the Malay peninsula",
+       "to": "Sumatra, Borneo"
+      }
+     },
+     {
+      "area": "SGP",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "voice5",
+       "from": "Singapore",
+       "to": "Singapore"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range6",
+       "from": "the regions beyond the Bay of Bengal",
+       "to": "the regions beyond the Bay of Bengal"
+      },
+      "why": "a direction from a bay, not the name of a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range7",
+       "from": "the central provinces, Chota Nagpur",
+       "to": "the central provinces, Chota Nagpur"
+      },
+      "why": "names of the book’s day for parts of India; no area of the map’s set bears them, and they lie inside India, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range7",
+       "from": "extending northwards to Oudh",
+       "to": "along the Himalayas to Assam"
+      },
+      "why": "a limit of the range (“extending northwards to”, “to Assam”) along a range of mountains: the book says how far north the bird goes. Nepal is not filled for it; the other places lie inside India, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "voice5",
+       "from": "Borneo",
+       "to": "Borneo"
+      },
+      "why": "an island, and the map’s set has no single area of that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“Ceylon” is drawn as Sri Lanka and “Burmah” as Myanmar: this site’s own match of old names. India’s main part is filled whole for “the Indian peninsula”, and Malaysia whole for the words that name the Malay peninsula and Borneo.",
+    "on": [
+     "range10",
+     "range6",
+     "range8",
+     "voice5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "THA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p2/s1",
+      "from": "northern Thailand"
+     }
+    },
+    {
+     "area": "LAO",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Description/p2/s1",
+      "from": "Laos"
+     }
+    },
+    {
+     "area": "KHM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p2/s1",
+      "from": "Cambodia"
+     }
+    },
+    {
+     "area": [
+      "ID-AC",
+      "ID-SU",
+      "ID-SB",
+      "ID-RI",
+      "ID-JA",
+      "ID-SS",
+      "ID-BE",
+      "ID-LA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Description/p2/s1",
+      "from": "Sumatra"
+     }
+    },
+    {
+     "area": [
+      "ID-BT",
+      "ID-JK",
+      "ID-JB",
+      "ID-JT",
+      "ID-YO",
+      "ID-JI",
+      "ID-BA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Description/p2/s1",
+      "from": "Java and Bali"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1880 and, where the legend says “Wikipedia”, from a sentence of the article. India’s main part is coloured whole, though the book says “many portions”; Thailand and Laos whole, though the sentence writes “northern Thailand/Laos”. Of Indonesia only Bali and the provinces on Sumatra and Java are coloured. Left plain: Borneo, but for Malaysia’s part of it (the map has no single area for that island); Nepal, which the book names only where it tells how far north the range goes; southern China and Palawan, small parts of large lands; and every other land of the first line’s two regions.",
+    "of": [
+     "nd3",
+     "nd4",
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives across Southeast Asia and the tropical Indian subcontinent.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Southeast Asia, populations named as subspecies live in Myanmar, Cambodia, Sumatra’s island chain, Borneo, Java, Bali and Palawan, in northern Thailand and Laos, and in southern China.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "An 1880 book follows it from Ceylon (today’s Sri Lanka) over many parts of the Indian peninsula to Burmah (today’s Myanmar), and southward through the Malay Peninsula to Singapore, Sumatra, Borneo and Java.",
+      "on": [
+       "range10",
+       "range6",
+       "range8",
+       "voice5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and dangers",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1880 book calls it a common bird in Ceylon (today’s Sri Lanka), and just as common in many parts of the Indian peninsula.",
+      "on": [
+       "range10",
+       "range6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Snakes, lizards, crows and the crow-pheasant are among the animals that prey on its nests. The banded bay cuckoo may also parasitise a nest, leaving its eggs for others to hatch.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5",
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People in the south of India said that this bird repeats the words “Shoubhiya, Shoubhiya” before rain. An 1880 book has that from a writer named Jerdon.",
+      "on": [
+       "range9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Ioras may sometimes mimic other birds’ calls, those of drongos for example.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The bird that George Edwards pictured in 1747 was a specimen sent from Bengal to London, to Joseph Dandridge, a designer of silk patterns who was a naturalist too.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In 1747 George Edwards, an English naturalist, pictured and described the bird in a book of his. His English name for it: “Green Indian Fly-Catcher”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In 1758 Carl Linnaeus, a Swedish naturalist, gave it the scientific name Motacilla tiphia and pointed to Edwards’s work.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Aegithina, set up in 1816 by Louis Pierre Vieillot, an ornithologist from France. The name is Ancient Greek, after a mythical bird of which Aristotle wrote.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies recognised",
+       "stat": {
+        "id": "subs",
+        "fig": "11",
+        "unit": "subspecies",
+        "as": "Eleven subspecies",
+        "on": [
+         "wp:Taxonomy/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1880 book gives its scientific name as Iora tiphia. In its lines the bird is also “this Bulbul”, “the Bush-Bulbul” and “the Bush-creeper”.",
+      "on": [
+       "H:s",
+       "range6",
+       "range10",
+       "nest5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In India its forms live along the Himalayas, in the north-west, on the northern plains and in the south; the form of the south-west lives in Sri Lanka too.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "four sentences on subspecies told as one line of places; the Range was long, and the map fills India whole"
+  },
+  {
+   "say": "The black on a breeding male’s upper side varies a great deal, and he can be mistaken for Marshall’s iora, whose tail always has white tips.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a good mark for a birdwatcher; the page was at its length, and the look has three tiles"
+  },
+  {
+   "say": "An iora’s beak is pointed, with a notch.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "a small detail; the sentence has a term (culmen) the page cannot explain from its sources"
+  },
+  {
+   "say": "Ioras change their feathers twice in a year.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "the page was at its length; the line on the male says what changes with the season"
+  },
+  {
+   "say": "Where the word tiphia comes from is uncertain; Tiphys, who steered the ship of the Argonauts in Greek myth, may be behind it.",
+   "on": [
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "the sentence is hard to read with certainty (a Greek word, a tiara and a hero in one row); Its names has four tiles"
+  },
+  {
+   "say": "A blood parasite was described from a common iora collected in Goa.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ],
+   "why": "the sentence does not say what the named thing is; not for a child of ten"
+  },
+  {
+   "say": "An 1880 book found it all through Ceylon’s low country and in the hills up to about 2500 feet, but not in the damp timber-jungles of the south.",
+   "on": [
+    "range10",
+    "habitat4"
+   ],
+   "why": "a note on one island in 1880; Habitat has three tiles and the page was at its length"
+  },
+  {
+   "say": "An 1880 book calls it numerous in the open cultivated lands of Ceylon’s south and west, and no less so in low scrubby jungle round the north coasts.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "districts of one island; the line on groves, jungle edges and roadsides says the kind of place"
+  },
+  {
+   "say": "The writer of the 1880 book found a nest in the north of Ceylon in July, and believed the bird breeds all the year round if different districts are counted.",
+   "on": [
+    "nest5"
+   ],
+   "why": "a belief of the writer’s, and the article gives the season as mainly after the monsoons"
+  },
+  {
+   "say": "An 1880 book has the nest fixed to the upper side of a small level bough, generally near a fork; it adds from a Mr. Hume that it is sometimes between one or two upright twigs.",
+   "on": [
+    "size5"
+   ],
+   "why": "two wordings of it were doubted by a second reader; the height and the make of the nest are shown"
+  },
+  {
+   "say": "An 1880 book gives, from a Mr. Hume, the average size of an egg as 0·69 by 0·54 inch, and the hollow of the nest as about 2 inches across.",
+   "on": [
+    "size7",
+    "size6"
+   ],
+   "why": "two more measures in inches; the page keeps the length and the height of the nest"
+  },
+  {
+   "say": "The 1880 book’s other measures: wing 2·4 to 2·6, tail 1·7 to 2·0, with the tarsus, the toe and the bill.",
+   "on": [
+    "size1"
+   ],
+   "why": "a specimen’s measures without a unit said for each; the length alone is shown"
+  },
+  {
+   "say": "To the writer of the 1880 book the male’s whistle gave the idea that the little bird must be in a very contented frame of mind.",
+   "on": [
+    "food3"
+   ],
+   "why": "a charming aside; the page was at its length and keeps the whistle itself"
+  },
+  {
+   "say": "An 1880 book has the range reach north to Oudh, Dehra Doon, Kumaon and Nepal, and along the Himalayas to Assam.",
+   "on": [
+    "range7"
+   ],
+   "why": "a list of old district names; they stand behind “About this map” as places named and not drawn"
+  },
+  {
+   "say": "An 1880 book describes long white feathers on the lower flanks, and white marks on the wing.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the quotation in the lead already shows the long white flank-plumes"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Common iora”, the revision of 23 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q26537, as it stood on 11 September 2026: it has no statement of a mass. Legge, A History of the Birds of Ceylon, 1880, vol. 1, pp. 490–493: the passages held give lengths only."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Common iora”, the revision of 23 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q26537, as it stood on 11 September 2026: it has no statement of a wingspan. Legge, A History of the Birds of Ceylon, 1880, vol. 1, pp. 490–493: the only measure of a wing is “wing 2·4 to 2·6”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The size: the article gives no length, weight or wingspan. The 1880 book’s length (5·2 to 5·6 inches) stands in a line, in the book’s own words and units; it is not turned into metric, because the book’s measures are held as a quotation and not as a number. The card prints a wingspan of 21 cm; a page shows only the card’s nest.",
+  "The clutch: the article has two to four; the 1880 book’s writer found one nest with eggs, and it held two. Both are shown. Wikidata’s “litter size” is 2.8, a number with a fraction, and is not shown.",
+  "The eggs’ colour: greenish white in the article; dirty white or whitish grey with brownish spots in the 1880 book, which adds from Hume that they are at times pink or salmon-coloured. The article’s stands on the face, the book’s under it as the book’s.",
+  "The voice: the article writes the song one way, the 1880 book writes the male’s whistle another way (with long marks over the vowels). Both are shown, each as its source’s; nothing says they are the same sound.",
+  "The season: in the article the display comes mainly once the monsoons are over. The 1880 book’s writer believed the bird breeds all the year round, taking different districts together. The article’s stands; the book’s belief is among the candidates.",
+  "Several sentences of the article speak of “ioras” and not of this species by name (the food in the trees, the mixed flocks, the mimicry). The page keeps the word “ioras” in those lines.",
+  "Old names: the 1880 book’s “Ceylon” is told as today’s Sri Lanka and its “Burmah” as today’s Myanmar. No source in hand states the match; it is this site’s own, said in the line under the legend, and today’s name stands beside the old one wherever a line of the page tells it. The heading’s footnote mark is left out where the name is shown.",
+  "The 1880 book’s description of the plumage (the passage with the rich yellow) does not say whose it is; the page takes only the yellow of the underside from it, which the article gives for both sexes.",
+  "The map, India: the book says the bird is common in many portions of the Indian peninsula, and the map fills India’s main part whole. The article names parts that the map’s set has no areas for (the north-west, the northern plains, the south-west, the rest of the south); the set’s own regions of India are groups of states under other bounds, so the land is not drawn in parts. Goa and Bengal are named in the article only for one specimen each.",
+  "The map, Malaysia: the book takes the bird through the Malay peninsula and on to Borneo, and Malaysia lies on both. It is filled whole for that stretch of the book’s sentence. A second reader read the fill false while its words named the peninsula alone (Malaysia holds land on Borneo that those words do not cover), and true for the longer stretch. The rest of Borneo stays plain: the island is named by the book and the article, and the map’s set has no single area for it.",
+  "The map, Sumatra, Java and Bali: filled for the article’s sentence as the provinces of Indonesia that lie on those islands (eight on Sumatra, six on Java, and Bali). The book names Sumatra and Java too. The sentence’s words for Sumatra speak of its island chain; the provinces filled are those of the main island.",
+  "The map, Thailand and Laos: filled whole though the sentence names only the north (it writes the two with a stroke between them, and the page reads “northern” of both). As one place of two lands a second reader doubted it, for that stroke; each land by itself was read true under the clause of a part. Southern China and Palawan, each a small part of a large land, are left plain and named under the map.",
+  "The nest’s place: the article sets it where a tree forks. The 1880 book has it on the upper side of a small level bough, generally near a fork, and adds from Hume that it is sometimes between upright twigs. Two wordings of the book’s place were doubted by a second reader, so the page gives the book’s height and the make of the nest, and the book’s place stands among the candidates.",
+  "The length of the page: 60 statements and about 1,300 words on the face, above the guides’ aim. The legend takes about 170 of them (the book’s own words for Myanmar and Malaysia, and the names of fifteen provinces of Indonesia), the two lines about the map about 135.",
+  "The map, Nepal: the book names it in a row of places to which the range extends northwards. That is a limit, so Nepal is not filled; no sentence of the article names it. The other places of that row lie inside India.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, a threat or the trend of its numbers; the page looked for none of these elsewhere.",
+  "Not used from Wikidata: “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The 1747 specimen of the third fun fact and the bird’s first English name stand in two places (Fun facts, Its names): one tells where the specimen came from, the other who pictured and named the bird."
+ ],
+ "status_read": []
+}

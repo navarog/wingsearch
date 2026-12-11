@@ -1,0 +1,14 @@
+{
+ "bird": "Butorides virescens",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top, wide mouth line, folded hind legs, webbed feet (could also be: a toad (less likely, the body is smooth and the eyes stand high))",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front, with bulging eyes, folded hind legs and webbed feet.",
+   "round": "610"
+  }
+ ]
+}

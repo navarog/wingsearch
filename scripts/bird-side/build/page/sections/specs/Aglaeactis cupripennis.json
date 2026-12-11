@@ -1,0 +1,613 @@
+{
+ "bird": "Aglaeactis cupripennis",
+ "slug": "shining-sunbeam",
+ "name": "Shining Sunbeam",
+ "sources": {
+  "wikipedia": "Shining_sunbeam",
+  "wikidata": "Q1271890"
+ },
+ "why": [
+  "The article says one thing of this hummingbird that it says of no other sunbeam: it has no white feathers, male or female. So the lead is that, with the bird’s length beside it; the colours it does have stand under Size and look, for the subspecies the article describes in full, with the weights of the two sexes on one ruler.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The short article allows 28 of Wikipedia’s own words; they go to the length, the two weights, the clutch, the two spans of days and the map’s three names, and the heights of the ground it lives on and of its nest are told in lines. The voice is left out: its two sentences are quotations from another work."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sunbeam with no white",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hummingbird is the only sunbeam with no white in its feathers.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Neither males nor females have any.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12–13",
+        "unit": "cm",
+        "as": "12 to 13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "7.6–8.1",
+         "unit": "g",
+         "as": "7.6 to 8.1 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "6.9–7.5",
+         "unit": "g",
+         "as": "6.9 to 7.5 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The males are the heavier birds."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Males and females both have a black bill that is short and straight.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A female looks much like a male. The green and gold low on her back and on her rump are duller, though, or missing.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "On a male of the subspecies cupripennis, the crown and the upper back are dark brown. Lower down, the back and the rump are lilac-gold, and that turns silvery green just above the tail.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "His throat is rufous with dusky grey dots, his belly is reddish brown, and his breast is buff in patches.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "His tail feathers range from dark brown to rufous, and their edges are usually bronzy.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is páramo and sub-páramo: grassland country with shrubs and trees scattered over it.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Cloudforest is another of its homes. So are semi-arid ridges that have a few trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is what it looks for, anywhere from the ground up to the treetops.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The plants it feeds at are of many kinds: trees, vines and bromeliads. Three of them are Fuchsia, Puya and Embothrium.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It eats small arthropods as well, and gets them by hawking.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "16–18",
+         "unit": "days",
+         "as": "16 to 18 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "24–27",
+         "unit": "days",
+         "as": "24 to 27 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Moss and cobweb are what the nest is built of: a compact cup, lined inside with soft plant fibres.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nest’s place is a branch or an epiphyte, 4 to 10 m up as a rule. Sometimes it is higher: up to 15 m above the ground.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The female sits on them alone.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males defend patches of plants that are in flower.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In Colombia at least, it moves between higher and lower ground with the seasons.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia, Ecuador and Peru are each filled whole, though other sentences say less: the three ranges of the Andes in Colombia, Peru only as far south as Lima and Cuzco, two of its departments, and heights between 2,500 and 4,300 m.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p2/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, which names the three countries of the first line below and no part of any, so each is filled whole. The lines on the two subspecies name parts: the Andes in Colombia, and Peru no further south than two of its departments, Lima and Cuzco. The map set has no such parts, and the map marks no heights.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Three countries are home to it: Colombia, Ecuador and Peru.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its range is large.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Colombia the subspecies cupripennis lives in all three ranges of the Andes. Southward its range crosses Ecuador and reaches two departments of Peru, La Libertad and Huánuco.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The other subspecies, caumatonota, lives in Peru, from the range of cupripennis south as far as two more departments, Lima and Cuzco.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It lives at heights between 2,500 and 4,300 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many there are. The number is believed to be steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "As a rule it is fairly common.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It lives in many kinds of habitat, and several protected areas are home to it.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A male’s colours depend on where he lives. The further south, the redder his tail, the darker his crown and the brighter his underparts.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The bird sometimes decorates the outside of its nest with bark or lichen.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "When it breeds depends on the place. In Colombia the season runs from March to September, while Ecuador’s lies between February and April.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In Peru it breeds in November and in April, and possibly in the months between.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It belongs to a group of hummingbirds known as the “brilliants”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Two subspecies were recognised as of 2022. Their names are cupripennis and caumatonota.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The rump of caumatonota is a shimmering amethyst; that sets it apart from cupripennis.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Earlier, people divided it into more subspecies: as many as six.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Today’s purple-backed sunbeam, too, has been counted as one of this bird’s subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives a clutch of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the statement has a reference of its own and may be shown, but it says what the article’s figure says; the same number twice under one name tells a child nothing more"
+  },
+  {
+   "say": "Wikidata has one mass, 1.13 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight, and nothing read says whether an egg or a hatchling was weighed; the weights of grown males and females are the article’s"
+  },
+  {
+   "say": "Its tribe is Heliantheini, its subfamily Lesbiinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two names of science that a child of ten gains nothing from; the group’s English name stands under Its names"
+  },
+  {
+   "say": "The heights it lives at, 2,500 to 4,300 m, as a figure.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "as a figure it would take four more of Wikipedia’s words, and 5% of this short article is 28, of which the length, the weights, the clutch, the days and the map’s names use 26; the heights are told in a line under the map"
+  },
+  {
+   "say": "The nest’s heights above the ground, as figures on a ruler.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "two more figures would take about ten of Wikipedia’s words, which the article’s 5% does not leave; the sentence also begins with “It”, so a reader given it alone could not tell that the nest is meant. The heights are told in a line that cites the sentence before as well"
+  },
+  {
+   "say": "The feathers over the tail of caumatonota are a purplish amethyst.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "the sentence’s word for those feathers is one a child does not know; the line keeps the rump, which carries the difference"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Shining sunbeam”, the revision of 28 July 2026: nothing in it gives one. Wikidata, item Q1271890, as it stood on 7 September 2026: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird.",
+   "looked": "Wikipedia, “Shining sunbeam”, the revision of 28 July 2026: no sentence names one. Wikidata, item Q1271890, as it stood on 7 September 2026: nothing on threats."
+  }
+ ],
+ "doubts": [
+  "The lead: the one thing the article marks this bird out by is a thing it lacks, white feathers, which the sentence calls unique among the sunbeams. The title and the first line say that and no more; no sentence says that the other sunbeams have white, so the page does not say it either. The length stands beside it as the first figure of the page.",
+  "Whose colours: the article describes males of the subspecies that carries the species’ own name (the “nominate”) in four sentences, and only the first names whose feathers are meant. The sentence on the subspecies tells that the nominate is cupripennis; the lines say “a male of the subspecies cupripennis” and cite that sentence and the first of the row as well.",
+  "The feathers over the tail: the article has a word of science for them, in the sentence on the male and in the one on the other subspecies. The line on the male says “just above the tail”; the line on the other subspecies keeps to the rump.",
+  "The change of colour towards the south is told of the male, in a sentence that stands among those on the nominate subspecies. The fun fact says it of a male and cites that sentence alone.",
+  "The voice: the article gives the song and the calls in two sentences that stand in quotation marks as the words of another work (wp:Vocalization/p1/s1 and wp:Vocalization/p1/s2). Nothing of that work may stand on a page but a link, so no line rests on either sentence and no word of them is shown: the page says nothing of the voice.",
+  "Wikipedia’s own words: 5% of this short article is 28 words. The figures shown (the length, two weights, the clutch, two spans of days) and the map’s three names take 26. So the heights the bird lives at and the heights of its nest are told in lines, in the page’s own words, with their hedges.",
+  "The clutch: the article and Wikidata’s “litter size” agree on two. The figure is the article’s; Wikidata’s is kept among the candidates.",
+  "The days on the eggs: the article has 16 to 18. Wikidata’s 17 days cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "Wikidata’s only mass is 1.13 gram, marked “birth weight”; it is not shown. Nothing read says whether an egg or a hatchling was weighed, and the weights of grown birds are the article’s.",
+  "Wikidata’s item has a range map as a file, without a source; a page shows no file of someone else’s and reads nothing from one.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year. The article’s box also names a listing under CITES, which is no Red List status and stands in no sentence; it is not shown.",
+  "Threats: no sentence names one. The article says that the numbers are thought not to change, that the bird is fairly common as a rule and that protected areas hold it; the page tells those, and a note in the sources says that no threat was found.",
+  "Food pictures: none. The build holds no picture of nectar, the food the article names first, and by the guide no other picture stands for a main food; the arthropods are told in a line.",
+  "Words the article does not explain: páramo and sub-páramo (the sentence itself says what kind of country they are, and the line tells that), cloudforest, semi-arid, epiphyte, arthropods and hawking. The lines keep them and add no meaning of their own.",
+  "The breeding season in Peru: the sentence names two months and sets “possibly between” in brackets before them. The small line under the third fun fact says the two months and, with the sentence’s hedge, the months between.",
+  "“Brilliants”: the opening sentence sets the English name of the bird’s group in quotation marks, as a name and not as the words of another work; the line under Its names keeps the name so. The sentence can be read to give that name to the tribe; the line says only that the bird’s group goes by it.",
+  "The subspecies: the article dates its count of two (2022) and the line keeps the date. Earlier counts went up to six, and a bird that has a species name of its own today was once put under this one; both stand under Its names.",
+  "The map rests on one sentence, the second of the opening, which names three lands and no more (Colombia, Ecuador, Peru): each is filled whole, kind “lives”, clause “named”. Two other sentences say where in them the two subspecies live: in every chain of the Andes that Colombia has, on through Ecuador, and in Peru down to four departments that they name. The map’s set has neither the mountain chains nor the departments, so nothing finer can be drawn; by the answer of 7 Dec 2026 on a part the set lacks, the line under the map says which parts the source names.",
+  "The heights: one sentence gives the span of heights the bird ranges over. The map cannot show heights, so the three lands are filled whole, lowlands and all; the line under the legend and the line under the map say so, and the line on the heights stands right under the map.",
+  "Ecuador is drawn as the whole land (the area ECU), which takes in the Galapagos Islands, as on the hummingbird pages made before. The set also has “Ecuador (main part)”. The guide takes the main part only where the source names the far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe; so the whole land is drawn, and the hand-back puts the main part as a decision. The generator words the picture of this map as running from 92° W to 57° W. By those figures it reaches far enough west to take the islands in, so on this page the choice should show; the picture itself was not opened.",
+  "Colombia is named in two more sentences (for movements with the seasons, and for a breeding season), Ecuador and Peru in one more each (the breeding seasons): none of them changes the map.",
+  "The card prints no nest type for a hummingbird; the page shows the card’s word as it is. The card prints no wingspan either (0).",
+  "No wingspan: neither the article nor the item gives one."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

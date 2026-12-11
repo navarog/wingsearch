@@ -1,0 +1,26 @@
+{
+ "bird": "Lophophorus impejanus",
+ "files": {
+  "sections/wikipedia/Himalayan_monal.html": {
+   "url": "https://en.wikipedia.org/wiki/Himalayan_monal",
+   "fetched": "2026-12-07T15:15:00Z",
+   "bytes": 220255,
+   "sha256": "7b8bb40115754ff59b1c20948b91ff1bdd56a0a010351854f1f4b95bec9b6cc4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q742818.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q742818.json",
+   "fetched": "2026-12-07T15:15:21Z",
+   "bytes": 135275,
+   "sha256": "4b3d2e217d7e7cb6b74ff738b81a7912641781b2cfa48f692a376fb09759f72b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q742818.html": {
+   "url": "https://www.wikidata.org/wiki/Q742818",
+   "fetched": "2026-12-07T15:15:10Z",
+   "bytes": 475071,
+   "sha256": "4bf8b636a2d360293aa0e74ad06bb1c8d563c2c90722ff98f66ac00ab682366a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

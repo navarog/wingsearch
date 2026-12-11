@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page, Route } from '@playwright/test'
 import { test, expect, expectPath, drawsCard } from './fixtures'
-import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand } from './made-up-sightings'
+import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand, withoutItsPart } from './made-up-sightings'
 
 // The frame that the two maps of a bird's page share: the map of recorded sightings and the range map of
 // the part about the bird, one shown at a time.
@@ -15,7 +15,10 @@ import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand } from './made-u
 // The eight made-up birds (scripts/bird-side/sightings/made_up_site.py):
 //   four that have the part "The bird" and enough hexagons: both views, the sightings first;
 //   the Wrybill, with the part and three hexagons: its range map alone, as today;
-//   the American Robin, a card without the part: the sightings alone, under a heading of their own;
+//   the American Robin, for a card without the part: the sightings alone, under a heading of their own. The part
+//   has come to its page since, so every test that opens that card with the made-up maps shows the site without
+//   the Robin's entry in its list of the cards that have the part (`shownWithoutItsPart`), and holds
+//   the frame to standing alone; only the tests of the build as it is have the Robin as it is;
 //   the Trumpeter Swan with eight hexagons, the fewest that give the view, and the Red Junglefowl with seven.
 
 const ROOT = join(__dirname, '..')
@@ -82,6 +85,25 @@ async function toFrame(page: Page) {
     scroller.scrollTop += the.getBoundingClientRect().top - bar - 12
   })
   await twoFrames(page)
+}
+
+/**
+ * The card the made-up counts name for the sightings alone, shown as a card without the part is: from here on the
+ * site's list of the cards that have the part is served without its entry. `alone()` is for a page of that card
+ * that is open, with its frame in sight: the entry was taken out once for each page that was loaded, and the
+ * frame stands alone, with no chip, no arrow and no part around it.
+ */
+async function shownWithoutItsPart(context: BrowserContext) {
+  const without = await withoutItsPart(context, ALONE)
+  let loaded = 0
+  return {
+    alone: async (page: Page) => {
+      loaded++
+      expect(without.times(), 'the card’s entry is taken out of the site’s list of the cards that have the part').toBe(without.needed * loaded)
+      await expect(frame(page)).toHaveClass(/(^| )mf-alone( |$)/)
+      await expect(side(page).locator('.mf-chips, .mf-arrow, #sources')).toHaveCount(0)
+    },
+  }
 }
 
 const landsIn = (page: Page, map: string) => side(page).locator(`${map} g.rm-b path`).count()
@@ -603,9 +625,12 @@ test('a bird without the part “The bird” ends with the map of sightings alon
 }) => {
   await visitor(context, baseURL)
   await serveMadeUp(context)
+  // The card the made-up counts name for the sightings alone is shown as a card without the part is: the site's
+  // list of the cards that have the part is served without it, where the list has it.
+  const partless = await withoutItsPart(context, ALONE)
   await open(page, ALONE.id)
-  expect(ALONE.slug, 'the bird has no part on the site').toBeNull()
-  expect(madeUpBird(ALONE.name)).toMatchObject({ view: true, part: false })
+  expect(partless.times(), 'the card’s entry is taken out of the site’s list of the cards that have the part').toBe(partless.needed)
+  expect(madeUpBird(ALONE.name)).toMatchObject({ view: true })
   await toFrame(page)
 
   // Last on the sheet, where the part about the bird stands on the pages that have it.
@@ -788,8 +813,10 @@ for (const bird of [...BOTH, ALONE, EIGHT]) {
   test(`a map of sightings draws the coast and hexagons and no line between two lands (${bird.name})`, async ({ page, context, baseURL }) => {
     await visitor(context, baseURL)
     await serveMadeUp(context)
+    const without = bird === ALONE ? await shownWithoutItsPart(context) : null
     await open(page, bird.id)
     await toFrame(page)
+    await without?.alone(page)
     await landsArrive(page, SEEN_MAP)
     const drawn = await lines(page)
     expect(drawn.length, 'the coast is drawn').toBeGreaterThan(0)
@@ -1074,6 +1101,7 @@ for (const bird of [...BOTH, ALONE, RANGE_ONLY]) {
     test.skip(!isMobile, 'the narrow screens are a phone’s')
     await visitor(context, baseURL)
     await serveMadeUp(context)
+    const without = bird === ALONE ? await shownWithoutItsPart(context) : null
     const reaching = () => page.evaluate(() => {
       const scroller = document.querySelector('.card-page')
       const sheet = scroller.querySelector('.sheet').getBoundingClientRect()
@@ -1096,6 +1124,7 @@ for (const bird of [...BOTH, ALONE, RANGE_ONLY]) {
         continue
       }
       await toFrame(page)
+      await without?.alone(page)
       expect(await reaching(), `${width}px, the sightings`).toEqual({ out: [], sideways: [0, 0] })
       expect(await withoutBand(page), `${width}px: made-up maps without the band that says so`).toEqual([])
       if (bird === ALONE) continue
@@ -1250,8 +1279,10 @@ test('a page that is served the made-up maps says so on every one, and the look 
   await visitor(context, baseURL)
   await serveMadeUp(context)
   for (const bird of [BOTH[0], ALONE]) {
+    const without = bird === ALONE ? await shownWithoutItsPart(context) : null
     await open(page, bird.id)
     await toFrame(page)
+    await without?.alone(page)
     expect(await withoutBand(page), bird.name).toEqual([])
     await expect(frame(page).locator('.seen-head')).toContainText('(made-up counts, not data)')
     expect(await side(page).locator(`${SEEN_MAP} > title`).textContent(), bird.name).toContain('drawn from made-up counts, not data')

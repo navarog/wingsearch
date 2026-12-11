@@ -1,0 +1,935 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Alectrurus risora",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male in breeding plumage has a very long black tail. Its outermost pair of feathers is highly modified: bare shafts at the base, then inner webs that are very wide.",
+   "key_sha256": "73a2444e1a245ac753a09c349f6243bbf5cb383ada949f10c2470e835440e509",
+   "note": "Grounds: 'tail is black […]' and 'shafts are bare […]'. The line's 'then' stands for the outer two-thirds.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These two feathers are turned to the vertical, and carried lower than the tail’s other feathers.",
+   "key_sha256": "3cd94c9f6c4a8cc186b743d160f4a4a738b5ee85e9710d613bcdf0d8ad1ab221",
+   "note": "Grounds: 'they are rotated […]'. The 'outer pair' is the two feathers.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, not counting the male’s tail: about 20 cm",
+   "key_sha256": "295bda902eba409e3a6aea09922df5110e4127481b60ca6b66aa3817c55e30e1",
+   "note": "Grounds: 'about 20 cm […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s tail: 10 cm",
+   "key_sha256": "2b2bc2920a8730600e702e3899b9e23034378510567b5075517c99b927099c24",
+   "note": "Grounds: 'the male's 10 […]'. The sentence gives no hedge for this figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "tail-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives the whole length as 11·0 inches, the outer tail feathers as 8·0 and the middle ones as 2·0.",
+   "key_sha256": "aa20cfb58516f701d5948b71a33401c883197615a30bbec849a589d256a9f623",
+   "note": "Grounds: 'whole length 11·0 inches, wing 3·0; tail, outer rectrices 8·0, middle 2·0', from Sclater and Hudson, Argentine Ornithology, 1888–89. The kind of source and the years match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male in breeding plumage is mostly black on the face and on the back, with white lores, a white supercilium, white scapulars and a grey rump.",
+   "key_sha256": "705f5f20810f86fb97734448e6648f152d463c6f594fdc1eff2179fa55d751b7",
+   "note": "Grounds: 'mostly black face […]' and 'back is mostly […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "look-m2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below, males are white, except for a broad band of black over the breast.",
+   "key_sha256": "018435f8023abdca093789b2eac0f288f1f775f433f1da7d6a4a81499440368c",
+   "note": "Grounds: 'wide black band […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "throat",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male’s throat is bare, and pinkish orange or pinkish red. Males that are not breeding have white feathers there and, usually, a shorter tail.",
+   "key_sha256": "f2f84a7d55826aee45f55146a03ff08e84f3d52ec29bf4d1d67909d44e34cecb",
+   "note": "Grounds: 'bare pinkish red […]' and 'white-feathered throat […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "female",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where a male is black, on the head, wings, tail and upperparts, a grown female is mottled brown.",
+   "key_sha256": "c5b18d55d80adc71ce8b72d10d61ec86ad45d593c1b8467c33815465a9f61c2a",
+   "note": "Grounds: 'Adult females are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "female-tail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s outermost tail feathers are long as well; their shafts are mostly bare, with racquets at the tip.",
+   "key_sha256": "5eed7d240cfce22fab15446cba31e27d4a14655978bfcd8cf36ceaf50549db59",
+   "note": "Grounds: 'Their tail's outer […]'.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in open country of several kinds, among them marshes, savanna and damp grassland. There it favours places with tall grass.",
+   "key_sha256": "2b18ebb94555a0c6cab5b45713146a8a15ec914c9924559085f39faabd0eed97",
+   "note": "\"primarily inhabits a […]\": the line keeps the hedge as \"mainly\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s10"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it is found: up to 500 m",
+   "key_sha256": "4290ee75b8a24f78d7906102dab1bf5961b645174318c802351cc3c0bde633e3",
+   "note": "\"In elevation it […]\": the number, unit and \"up to\" all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s12"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It perches in plain view, on a fence post, a shrub or tall grass, and takes its prey in sallies: in mid-air, which is called hawking, and to the grasses.",
+   "key_sha256": "1672c3f0c917249b7a7f218d4c1e59f87e0155419e1419476c1170fefd931f6b",
+   "note": "\"perches conspicuously on […]\": the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "ca948a90c3d3a359f3a56d75ab152afa2c383f55112e385f1b5b7e0ff2fac590",
+   "note": "\"The clutch is […]\": the span matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 16–18 days",
+   "key_sha256": "6b33ed301ceb66f6f4d6400dd38429149697d9c2c0239610201ad7eec62067e3",
+   "note": "\"The incubation period […]\": the figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 12–14 days",
+   "key_sha256": "b5234d0df3720ae62fce21d3fef29333a62f7b5292bcdec83665ae1e1fc5b2ef",
+   "note": "\"fledging occurs 12 […]\": the figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a grass cup with a lining of feathers. It is hidden on the ground or close to it.",
+   "key_sha256": "248b651c13c72e0d4b39586874baf82e55c10163e5ca56730aecba4883669478",
+   "note": "\"a cup made […]\": the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has it from a Mr. Gibson that he found its nest on the ground amongst herbage: a neat structure of dried grass, holding three white eggs with a faint cream-coloured tinge.",
+   "key_sha256": "0980a80b00ee2c770d1e09faa44dc7b6001ffc6fd3b4bbb5d0e0a01338d3ff2f",
+   "note": "The grounds cite the Sclater & Hudson book of 1888–89: \"Mr. Gibson found its nest on the ground amongst herbage ... neat structure of dried grass, containing three white eggs with a faint cream-coloured tinge\". The kind of source, the year and the words all match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. All the work is the female’s: she builds the nest, sits on the eggs, and broods and feeds the nestlings.",
+   "key_sha256": "a5b8a92ee505ac1462edcccd0f589aeaec319985fd0050a1f3ebeba569e9bb3c",
+   "note": "\"two to three […]\" and \"The female alone […]\": the colon limits \"all the work\" to these listed tasks.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is polygynous, and his territory takes in several females.",
+   "key_sha256": "f0f64e25e31ae0caa532e44f2291921933f05c6511537e64486856c31e8a0d76",
+   "note": "\"Males are polygynous […]\": the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying male whips his tail up and down. At times he lets the long feathers point downward.",
+   "key_sha256": "b0f65052d800c7746e29db38166e733898958fa00526aebbc362336e2446c59f",
+   "note": "Matches \"Males whip their […]\"; \"at times\" keeps the \"sometimes\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding it forms flocks, in which up to 30 birds have been noted.",
+   "key_sha256": "4ca03e74d686e3a67e410a3772478654e1164877d4f69aa360613d5223cec652",
+   "note": "Matches \"During the non […]\", and the \"up to\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just one call has been described. Females give it when they and their young are close together, and its last note falls.",
+   "key_sha256": "fcf1edf57efa9b60745bfbba8df7efc1122069630a0ec3770cfc2fd309bf4145",
+   "note": "Matches \"The only described […] ... whose last note descends.\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina and Brazil are filled whole, though the book speaks only of the eastern portion of the Argentine Republic and of S. Brazil. The pampas in the neighbourhood of Patagonia, its southern end of the range, are not drawn.",
+   "key_sha256": "08956a4ffb4e12d8feeaefff9d1a3448c75e459ad1b3c7b65d98c1704bbe8617",
+   "note": "p. 124 says \"the eastern portion of the Argentine Republic\", but p. 123 gives \"Argentine Republic\" without that limit, so \"the book speaks only of the eastern portion\" overstates the book. The rest stands: \"S. Brazil\", and \"ranging as far south as the pampas in the neighbourhood of Patagonia\" is named but not drawn.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Paraguay and Argentina. To Uruguay and Brazil it comes as a vagrant.",
+   "key_sha256": "aafd1ebddbb5acac3bd84bd1a817fa3dbe647680925c0efc7424113223bf62e2",
+   "note": "Matches \"found in Argentina […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sources differ about its range. One account, as of 2020, has it only from the south of Paraguay’s Presidente Hayes Department southward into the north-east of Argentina, down to Corrientes Province.",
+   "key_sha256": "a666652fa9aa15f48f2f53a78f281f74ef384c8311c400be514fb0512f830b66",
+   "note": "Matches \"Sources differ\" and Birds of the […]\"; the line leaves out the source's name, which is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once its range went further: southward in Argentina, and eastward into Uruguay and the south of Brazil. Brazil’s last documented record dates from 1974, Uruguay’s from 1986.",
+   "key_sha256": "a450d2aaca203cc0a273e7441c5bfd540aa252a103cad6e155b4ee9653cb85ba",
+   "note": "Matches \"formerly ranged further […] last records of 1974 and 1986; it leaves out Buenos Aires Province, which is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN assessed the bird as Threatened at first, in 1994, and has had it as Vulnerable from 1994 on.",
+   "key_sha256": "feeddd9cf0b5fd19baf506c231acede97b9ec782177cd1888da469a7fe342981",
+   "note": "Matches \"originally in 1994 assessed ... as Threatened and […].\"",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mature birds, by estimate: 3,000–6,000 birds",
+   "key_sha256": "0512ef437a7bf60d3d6b0fc5be4863f352ea18dae44b248cc6d76dccd857c73d",
+   "note": "Matches \"estimated population of […]\"; the figure, the span and the hedge \"estimated\" are kept, and the name \"Mature birds\" is what the sentence counts.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range was once large and has shrunk greatly. Within it, the bird is known locally, at fewer than 100 places.",
+   "key_sha256": "1b4e2f37e347de29cebf932b27a383b2a15645547aaec46ee326c80a77034c18",
+   "note": "Matches \"formerly large range […].\"",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chief threats to the populations left in Argentina are the turning of natural grassland into farmland and overgrazing by cattle. Of its old range there, only about 10% still has the bird.",
+   "key_sha256": "d51725412055ba1f2ac75c41ed3bb434da2dbe35397a9b1420523df26763c7ce",
+   "note": "Grounds: \"principal threats to […]\" are agricultural conversion and […], and the bird is found \"in […]\". The line keeps the \"about\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main threats in Paraguay are grassland lost to plantations of Eucalyptus, cattle ranching, invasive grasses brought in, and too much burning.",
+   "key_sha256": "d7258b6f3fd20c41d270630168946ba6531e15ed2f5a93131d8296535bdec2ba",
+   "note": "Grounds: \"loss of grassland […]\". \"Plantations\" is a plain rendering of afforestation.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it is usually seen singly or in pairs, but cites Azara, who says he saw a flock of thirty, all of them females.",
+   "key_sha256": "c05465ef1a3fb1de3af1e8ed6d380a30fe93c92843f6feb49e94dfbe91d2667c",
+   "note": "Sclater & Hudson, 1888–89: \"usually seen singly or in pairs; Azara says he saw a flock of thirty individuals, but as they were all females\". The kind of source and the year match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writers guess from this that the females may sometimes be gregarious, and the males always solitary.",
+   "key_sha256": "86ac0277a5dd79228981542a1359987cf3d7f4bdfaadcb061f105af601ae2967",
+   "note": "Grounds: \"it may be that ... the females are sometimes gregarious, and the males always solitary\". \"Guess\" keeps the hedge \"it may be\"; leaving out the Lichenops comparison is no fault.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Mr. Gibson, cited in a book of 1888–89, says its flight is singularly feeble, like the fluttering passage of a butterfly, while the tail streams out behind.",
+   "key_sha256": "3bf8ff2428114684e4be950a92974745ca8ebecd5cf229940a0e2c367bd3faf4",
+   "note": "Grounds: \"Mr. Gibson ... says the flight is singularly feeble, resembling the fluttering passage of a butterfly through the air, while the tail streams out behind\", in the 1888–89 book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot described it formally in 1824 as Muscicapa risora, which wrongly put it in the family of the Old World flycatchers.",
+   "key_sha256": "555a67c2122171677dd84c431b12b83feeebb097f5056859f4217235ae04ec72",
+   "note": "Grounds: \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet he himself had set up the genus Alectrurus, in 1816; the bird was moved into it afterwards.",
+   "key_sha256": "aa73f984c2854e89afe0bccbb3f85e663c365bed46b0f99b49d6421e3b45291f",
+   "note": "Grounds: \"in 1816 he […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the tyrant flycatchers, the family Tyrannidae. The cock-tailed tyrant is in its genus, Alectrurus, as well.",
+   "key_sha256": "8215ca7399cb5fd24b46b4cacb09049e5b662e112c9ae3303f9e24ecad89c637",
+   "note": "Grounds: \"in the family […]\" and \"shares genus Alectrurus […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 lists it as Alectrurus risorius, with “(Vieill.)” after the name, and calls it the “Strange-tailed Tyrant”.",
+   "key_sha256": "22c8aa11b3e144787d63aa40fdfc07d28bbc4a4ae22c817b3ab8ce0d347b0287",
+   "note": "Grounds: \"123. ALECTRURUS RISORIUS (Vieill.). (STRANGE-TAILED TYRANT.)\" in the 1888–89 book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says Azara named the species Cola estraña (Strange-tail), and mentioned that its Guarani name is ‘guira-yetapá’ (Scissor-tail).",
+   "key_sha256": "03b7576871b68f25bcf0e9b64133ad4cc9c25f3341aa78007b346ff4cdfc8bf2",
+   "note": "Grounds: \"Azara named this species Cola estraña (Strange-tail), but mentions incidentally that its Guarani name is ‘guira-yetapá’ (Scissor-tail)\". Leaving out that the term covers several species is an omission, not a fault.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Strange-tailed tyrant”, the revision of 26 November 2026: no sentence, list or caption gives one. Wikidata, item Q1272664, as it stood on 21 August 2026: no wingspan. Sclater and Hudson, 1888–89, p. 123: the folded wing only (“wing 3·0”).",
+   "key_sha256": "759e97a6ae5ed1b3b8326ff6826177b002339e6e4aa1765556f56d8548f14b3c",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050. The book's p. 123 gives only \"wing 3·0\", the folded wing."
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Strange-tailed tyrant”, the revision of 26 November 2026: no sentence, list or caption gives one. Wikidata, item Q1272664, as it stood on 21 August 2026: no mass. Sclater and Hudson, 1888–89, pp. 123–124: none in the passages held.",
+   "key_sha256": "ffa514d589d84a87e7b13c1b1ca81b273373e101436442f0f2b63e44958e18fd",
+   "note": "No weight or mass appears in any part of the article. Wikidata has no P2067, and none of the held book passages gives one."
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "87ba8ff3f132f9f89d6ffaef67485e326ac66f9e3588ebfd61febe588560876c",
+   "note": "The picture is a scarab beetle, judged a stand-in for the word \"insects\". The line says only that a beetle stands for insects.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “ranging as far south as the pampas in the neighbourhood of Patagonia”, and the map does not draw it: the southern end of the range (“as far south as”), not a place of its own.",
+   "key_sha256": "d692929947e9bf064fa27678bb4d12bab18ff1e8784a4bbbaedbdc4954b821e6",
+   "note": "The book says \"ranging as far south as the pampas in the neighbourhood of Patagonia\". That is a southern limit, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888–89, each land whole, though of Argentina the book names only the eastern portion and of Brazil only the south (“S. Brazil”). Uruguay and Brazil stay filled for the book, although the first line below has the bird there as a vagrant. The pampas near Patagonia, the book’s southern end, are not drawn; nor, by themselves, are Presidente Hayes Department and Corrientes Province.",
+   "key_sha256": "689f7b5f4f285839deadc0f0f53375c4d6cbbd74e517c490e89773ceb0dfe3c4",
+   "note": "The map's Lives list is Paraguay, Uruguay, Argentina, Brazil. The book names \"the eastern portion of the Argentine Republic\" and \"S. Brazil\". The page's first line has the bird \"as a vagrant […]\". The pampas are listed as not drawn, and Presidente Hayes and Corrientes are not drawn by themselves.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range2",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It inhabits Paraguay, Uruguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "45f633a85fec9d933f93cf4665a6c8fdfd893147d1000f760fe2f66e6911f664",
+   "note": "\"It inhabits Paraguay\" names the area and says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It inhabits Paraguay, Uruguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bef51375207ab5586a2a50f55bc59136aff8c4bec25ab8f6f847a7b89e899b27",
+   "note": "\"It inhabits Paraguay, Uruguay\" names Uruguay as a place the bird lives, which fits Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the eastern portion of the Argentine Republic”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aebf60a3443b4a6af6c3649409f71afaaa8e0e319b2003399209165ad70479f3",
+   "note": "\"It inhabits ... the eastern portion of the Argentine Republic\" names Argentina as inhabited, which fits Lives. The book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hab. S. Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ab075967563a3809ef7f594f463080930143dab24885c33c4ae3067530d66d0a",
+   "note": "\"Hab. S. Brazil\" gives Brazil as a place of the bird's habitat, which fits Lives. The book means only the south, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a2fcc60c4639cd3b3ec7985af4605cbf53d3ca999486caf7fbadaad0a5753969",
+   "note": "The sentence says only \"is a Vulnerable species\", with no other Red List status and no year. Wikidata's source is the Red List 2021.3.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The strange tail",
+   "key_sha256": "6739795d9a8e748b7cb86bb6788f8e95cb93525f0179601e26166c2501764191",
+   "note": "Everything under the title is about the tail: 'Their tail is […]', the bare shafts and wide inner webs, the 10 cm male tail and the 1888–89 book's tail measures. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "false",
+   "line": "Size and look",
+   "key_sha256": "0bf26ff19c8b45b3d6a4f6962b7e9872d4207683b3c98fa7d41a5031e2a437ea",
+   "note": "Everything under this title is plumage: the black face, white lores and supercilium, scapulars, breast band, throat and female's mottled brown. No figure or word about size stands under it, so 'Size' claims more than its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "7f0b897ef65d26bc6b3037cf6322570debb66245516a93dbd411417c14858c10",
+   "note": "The figure 3 stands on Wikidata's statement 'litter size: 3', which names its source, so 'Wikidata has:' is accurate.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one described call, in Wikipedia’s words",
+   "key_sha256": "8fc5ad9f9e371e3d1abb48b73b2e394c0e3308f47c7c81e98e3868cd667793b9",
+   "note": "The article says 'The only described […]\"', which matches 'The one described call' and the quoted words.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their number is believed to be falling.",
+   "key_sha256": "f7f93392c326e9acc0bd6e3e7158ba7d80431b098f840baba89bc7348e44df35",
+   "note": "The article says the estimated population of […]', and the line keeps the hedge 'believed'.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Argentina is filled whole, though one passage of the book speaks of the eastern portion of the Argentine Republic; Brazil is filled whole, though the book names S. Brazil. The pampas in the neighbourhood of Patagonia, the southern end of the range in the book, are not drawn.",
+   "key_sha256": "89b5829b0a5e93d2a748904c50846043cfb9a78cc2a26263121382e3770fb5d9",
+   "note": "The map rule lists Argentina and Brazil whole. The book says “the eastern portion of the Argentine Republic” in one passage (p. 124) and “Hab. S. Brazil” (p. 123), and the map says “Named in the book, not drawn: ranging as far south as the pampas in the neighbourhood of Patagonia.”",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888–89, each land whole, though the book names only the south of Brazil (“S. Brazil”) and, in one passage, only the eastern portion of Argentina. Uruguay and Brazil stay filled for the book, although the first line below has the bird there as a vagrant. The pampas near Patagonia, the book’s southern end, are not drawn; nor, by themselves, are Presidente Hayes Department and Corrientes Province.",
+   "key_sha256": "6056c45afb6cf84c6dd6e51f964e153a3bfd3ae4c4ea76b3ab8f20f062faf54e",
+   "note": "The book (1888–89) has “S. Brazil” and, on p. 124, “the eastern portion of the Argentine Republic”, while the map fills Paraguay, Uruguay, Argentina and Brazil whole. The page's line says “To Uruguay and Brazil it comes as a vagrant”; the pampas near Patagonia are not drawn, and the map fills only whole lands, so Presidente Hayes and Corrientes have no fill of their own.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range2",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The strange tail",
+   "key_sha256": "2185965fab02439a540f10e332ad59db895aae65667ce596f9d1d45dac832b18",
+   "note": "Everything under the title is about the male's very long, highly modified tail, “rotated to the […]”, plus its length, “excluding the male's […] tail”. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "987b6cbb886c0978c36f46e04e9a0b01c208da00ce3c2e704e2b9f10985877d0",
+   "note": "Under the title stand the plumage of males and females (“mostly black face”, “mottled brown”) and the book's measurements (“whole length 11·0 inches … outer rectrices 8·0, middle 2·0”), so it covers both size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of a nest that a Mr. Gibson found on the ground amongst herbage: neat, of dried grass, with three white eggs faintly tinged with cream.",
+   "key_sha256": "629c39541d9006f2a1f15c4000a2724324e4727037c9c7ad7b2214bacabe848b",
+   "note": "The book (Sclater and Hudson, Argentine Ornithology, 1888–89) says \"Mr. Gibson found its nest on the ground amongst herbage… a neat structure of dried grass, containing three white eggs with a faint cream-coloured tinge\". The line keeps all of this, the hedge \"faint\" included.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The eggs are white. Only the female builds the nest, sits on the eggs, and broods and feeds the nestlings.",
+   "key_sha256": "47072a5e02c0b9d6d0405ece05619b044176b8d8dddf56cdd8f920aef9033c61",
+   "note": "\"The clutch is […]\" and \"The female alone […]\" carry both sentences of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot described it formally in 1824 as Muscicapa risora, wrongly putting it among the Old World flycatchers.",
+   "key_sha256": "3501c132816f555cf16fe67475ff185013925995c89aec2b3522dfe9e186de4d",
+   "note": "\"formally described in […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The call, in Wikipedia’s words",
+   "key_sha256": "4e2a98bf1386f66ef26de52ce4188300780c6dd6579609efc710628cf37ecc76",
+   "note": "The label says simply \"The call\", but the grounds say \"The only described […]\". The label can be read as the bird's call in general, while the grounds give only the females' call near their young.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "tail-book",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives the whole length as 11·0 inches, the outer tail feathers as 8·0 and the middle ones as 2·0. Its 8·0 inches are about 20 cm, twice the 10 cm that Wikipedia gives for the male’s tail.",
+   "key_sha256": "29d0a6b8e69db08842a58127ddd7a87b241d848043886fff9c87a023c07783b7",
+   "note": "The book (Sclater and Hudson, Argentine Ornithology, 1888–89) gives \"whole length 11·0 inches … tail, outer rectrices 8·0, middle 2·0\". 8·0 inches is about 20 cm, and that is twice the \"male's 10 […]\" in Wikipedia's sentence.",
+   "rests_on": [
+    "size1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9d0dd894e7f73ec1095e7d38f4cdb095445c090d83a4566183cb8622571df039",
+   "note": "The lines under the title describe the plumage of males and females (the look) and give the book's lengths and Wikipedia's tail figure (the size). The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "size1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectrurus risora",
+   "fact": "call1",
+   "kind": "say",
+   "round": "960",
+   "verdict": "true",
+   "line": "Just one call has been described: a faint, gentle whistle. Females give it when they and their young are close together, and its last note falls.",
+   "key_sha256": "6f6a9432aa7cc073da8f2dd60c2fb84b7c0d171adb447a73d9abf736db5d4a50",
+   "note": "The grounds say \"The only described […].\" The line restates each part in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  }
+ ]
+}

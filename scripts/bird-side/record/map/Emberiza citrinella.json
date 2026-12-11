@@ -1,0 +1,69 @@
+{
+ "bird": "Emberiza citrinella",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "we believe, indigenous in every part of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "Russia east to Irkutsk",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "northwest Turkey",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KAZ",
+   "kind": "lives",
+   "words": "northern Kazakhstan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRQ",
+   "kind": "winters",
+   "words": "Iraq, Iran",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "winters",
+   "words": "Iraq, Iran",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "the main islands",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "the main islands",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [],
+ "not_here": [
+  {
+   "area": "IMN",
+   "words": "the Isle of Man",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ]
+}

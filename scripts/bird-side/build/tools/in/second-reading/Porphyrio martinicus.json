@@ -1,0 +1,82 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines agree. The scientific name and MALE are set in capitals and small capitals (type style); a handwritten pencil cross stands before GALLINULA and is not print.",
+   "words": "PURPLE GALLINULE. Gallinula martinica, Linn. PLATE CCCIII.—Male."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "Reader, although you may think it strange, I candidly assure you that I have experienced a thousand times more pleasure while looking at the Purple Gallinule flirting its tail while gaily moving over the broad leaves of the water-lily, than I have ever done while silently sitting in the corner of a crowded apartment, gazing on the flutterings of gaudy fans and the wavings of flowing plumes."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print has 'sylph-' at a line end and 'like' on the next line, so the cut-out cannot show whether the hyphen belongs to the word (sylph-like) or only divides it (sylphlike). The letters agree.",
+   "words": "Methinks I now see the charming creature gliding sylph-like over the leaves that cover the lake, with the aid of her lengthened toes, so admirably adapted for the purpose, and seeking the mate, who, devotedly attached as he is, has absented himself, perhaps in search of some secluded spot in which to place their nest."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Purple Gallinule is a constant resident in the United States, although peculiar to our southern districts, where I have met with it at all seasons. It is in the Floridas, the lower parts of Alabama, and among the broad marshes bordering the Gulf of Mexico, in Lower Louisiana, that I have observed its habits. Beyond the Carolinas eastward, it is only met with as an accidental straggler."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It never, I believe, ascends the Mississippi beyond Memphis, where indeed it is but rarely seen; but between Natchez and the mouths of the great river, it is abundant on all the retired bayous and small lakes. The southern portions of Georgia are also furnished with it; but in South Carolina it is rare. Proceeding south-westward along the Gulf of Mexico, I have found it as far as Texas, where it breeds, as well as in Louisiana, where I observed it coming from the south in May, 1837."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "In the summer months, the Purple Gallinules remove with their broods to the prairies or large savannahs bordering the bayous or lakes on which they have bred, and remain in those places, which are generally covered with thick and tall grass, until the beginning of September, when the vegetation having been dried up by the intense heat and drought, neither food nor sufficient concealment can be obtained."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "During all this while, its notes are as frequently heard as during the breeding season. They resemble the delicate whistling sounds of the Blue-winged Teal during its residence with us."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "On the approach of winter, all the Purple Gallinules leave the savannahs, and betake themselves to the immediate vicinity of ponds, bayous, or rivers, where through experience they become shy, vigilant, and cunning. They seldom remove from one place to another, or travel at all, unless by night, although in sequestered parts they feed both on land and on the water by day."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "'inces-santly' is divided at a line end.",
+   "words": "At this period their calls are almost incessantly heard during the whole night, and are elicited during the day by any musical or remarkable noise."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The nest is generally placed among a kind of rushes that are green at all seasons, round, very pithy, rarely more than five feet high, and grow more along the margins of ponds than in the water itself. The birds gather many of them, and fasten them at the height of two or three feet, and there the nest is placed. It is composed of the most delicate rushes, whether green or withered, and is quite as substantial as that of the Common Gallinule, flattish, having an internal diameter of eight or ten inches, while the entire breadth is about fifteen."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The eggs, which are from five to seven, rarely more, are very similar to those of the Common Gallinule, being of a light greyish-yellow, spotted with blackish-brown. The young are at first quite black, and covered with down. They are fully fledged by the first of June, when, as I have said, they and their parents remove to the wet savannahs in the neighbourhood."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "'disturb-ance' is divided at a line end.",
+   "words": "The jerking motions of the tail of this bird, whenever it is disturbed, or attracted by any remarkable object, are very quick, and so often repeated as to have a curious appearance. It runs with great speed, and dives with equal address, often moving off under water with nothing but the bill above. The lightness and ease with which it walks on the floating plants are surprising, for in proceeding they scarcely produce any perceptible disturbance of the water."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "The flight of this species is less swift than that of the Common Gallinule, or of the Rails, unless when it is travelling far, when it flies high, and advances in a direct course by continued flappings; but when it is in its breeding or feeding grounds, its flight is slow and short, seldom exceeding thirty or forty yards, and with the legs hanging down; and it alights among the herbage with its wings spread upwards in the manner of the Rails. It often alights on the low branches of trees and bushes growing over the water, and walks lightly and gracefully over them."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "The Purple Gallinule not unfrequently alights on ships at sea."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "It is easily kept alive if fed with bread soaked in milk; and on this food I have known several that remained in good health for years."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "'Rale Bleu' is in italics and has no accent in the print, as given; 'estima-tion' is divided at a line end and the print goes on after it with a comma, beyond the last word given.",
+   "words": "In Louisiana, where it is called Rale Bleu, its flesh is not held in much estimation"
+  },
+  "size6-1": {
+   "same": true,
+   "words": "Male, 13½, 21½."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Breeds and resides from Texas to South Carolina. Stragglers are seen as far as Massachusetts. Up the Mississippi to Memphis. Rather common in Louisiana and Florida."
+  }
+ }
+}

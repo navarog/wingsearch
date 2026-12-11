@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sternula nereis davisae",
+ "common": "New Zealand Fairy Tern",
+ "card": {
+  "id": 530,
+  "common": "New Zealand Fairy Tern",
+  "set": "promoNZ",
+  "points": 6.0,
+  "wingspan_cm": 49,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "As of 2025 there are fewer than a dozen breeding pairs of this once-widespread tern.",
+  "power": "Discard up to 3 bonus cards. For each, cache 3 [fish] from the supply on this bird. Then draw 1 new bonus card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Sternula nereis davisae.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 34,
+  "volumes_not_searched": 0,
+  "headings_found": 12,
+  "lines_to_read": 15,
+  "read_by_a_person": "Gould’s Handbook to the Birds of Australia (1865), volume 2, leaves 414 and 415, has an account under “Sp. 607. STERNULA NEREIS, Gould. Little Tern.”: it tells of the birds of the islands in Bass’s Straits and of the south and west coasts of Australia (Flinders Island, Rottnest and Garden Islands). That is the Australian form of the species; the card’s bird is the form of New Zealand, of which the account says nothing, so it is another bird’s account. Gould’s folio Birds of Australia, volume 7, leaf 125, has the same “STERNULA NEREIS” of Australia. The lines the look names in the British Museum’s Catalogue carry a collector’s name (“Davison”) under other birds."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

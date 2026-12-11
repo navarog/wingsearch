@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'THE BLACK-THROATED DIVER.' with the hyphen; the Latin name is set in small capitals with an acute accent on the A of arcticus, a comma after it, 'Linnæus' with the ligature and a full stop.",
+   "words": "THE BLACK-THROATED DIVER. Colymbus árcticus, Linnæus."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Black-throated Diver is by far the rarest in winter of the three species which annually visit the coasts of England; and the examples obtained generally prove to be immature birds, although adults are sometimes met with as far south as the Channel, and westward to the estuary of the Dart in Devon, or occasionally in Wales."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The year is 1834, with no comma after it; long dashes stand after 'birds' and after 'Reid', as in the words.",
+   "words": "In Scotland, as long ago as 1834 this Diver was shown by Jardine and Selby to be a breeding-species in Sutherland, and it is now known to be widely though thinly scattered over the counties of the north and west; and a pair of birds—with their nest cut out from the soil, procured in Caithness by Col. L. H. L. Irby and Capt. S. G. Reid—fill an attractive case in the British Museum."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Perthshire' is divided in the print at a line end ('Perth-' / 'shire'), so the picture alone cannot tell whether it is 'Perthshire' or 'Perth-shire' ('Inverness-shire', just before it, has its hyphen inside the line); the words give 'Perthshire'.",
+   "words": "Several of the lochs of Inverness-shire, Perthshire, Ross and Argyll, as well as many in the Outer Hebrides, afford congenial summer-quarters, and Mr. T. E. Buckley observed birds during May, June and July on some of the lakes of Rousay in the Orkneys."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Færoes' is printed with the ligature. The t of 'met' is worn at the top and looks like a short stroke, but the word reads as 'met'. 'Mediterranean' is divided at a line end; one word.",
+   "words": "The Black-throated Diver has been recorded as an exceptional visitor to the Færoes; while in winter it is met with on the coasts and inland waters of the Continent down to the Mediterranean, Black and Caspian Seas."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "In summer it is decidedly rare as a breeding-species to the southward of the German side of the Baltic, but northward and eastward it is very abundant on the lakes of Scandinavia, Finland and Russia; while, by way of Kolguev and the south island of Novaya Zemlya, it can be traced across Siberia to the Pacific."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In winter it visits Japan."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Both decimal points are raised points (3·25 and 2·15); 'olive-' has its hanging hyphen before 'to russet-brown', as in the words.",
+   "words": "In Scotland the margin of a green island in some fairly large fresh-water loch is usually selected; the 2 eggs being laid in May, often on a substantial mass of crushed vegetable matter; they vary in colour from olive- to russet-brown, with sparse spots of black or umber: measurements 3·25 by 2·15 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "In the Petchora district Messrs. Harvie-Brown and Seebohm found a large floating nest, partially supported by aquatic plants."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "Incubation lasts 28 days (W. Evans)."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The cry of this Diver is loud and discordant, the flight is said to be unusually rapid, and the food consists chiefly of fish."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'upper-parts' and 'under-parts' are both printed with a hyphen inside the line, as in the words.",
+   "words": "The adult in summer has the crown and hind-neck ash-grey; upper-parts nearly black, barred and spotted with white; chin and throat purplish-black, with an intermediate half-collar of short white streaks; sides of the neck striped with black and white; under-parts white; bill black; irides red; legs and feet brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The decimal point of 11·75 is a raised point, as in the words.",
+   "words": "Length about 27 in.; wing 11·75 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length about 27 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The decimal point of 11·75 is a raised point, as in the words.",
+   "words": "wing 11·75 in."
+  }
+ }
+}

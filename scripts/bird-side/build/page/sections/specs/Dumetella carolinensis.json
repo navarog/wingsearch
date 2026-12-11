@@ -1,0 +1,860 @@
+{
+ "bird": "Dumetella carolinensis",
+ "slug": "gray-catbird",
+ "name": "Gray Catbird",
+ "sources": {
+  "wikipedia": "Gray_catbird",
+  "wikidata": "Q831597"
+ },
+ "why": [
+  "The bird is named for one sound, its mew, and the article gives its voice more room than anything else: the mimicry, the alarm call, the song sung from hiding. So the lead is the voice; the page has no picture, because the packet names no figure of the book.",
+  "The book is Audubon’s, of 1840–44, and its writer tells what he saw himself. It stands beside the article where the two can be compared: the eggs, the nest, the song, and above all the range, where the book has the bird unknown in lands that the article of today gives it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bird that mews",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its name comes from its call, which is like a cat’s. Its signature sound is a mew.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Predation_and_threats/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a mimic too: it imitates other birds’ songs, those of tree frogs, even the sounds of machines.",
+      "on": [
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "When alarmed, it gives a call like a male mallard’s quiet ones.",
+      "on": [
+       "wp:Vocalizations/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A book of 1840–44 says the name it bears has helped bring it “into some degree of contempt”.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length",
+        "stat": {
+         "id": "len",
+         "fig": "20.5–24",
+         "unit": "cm",
+         "as": "from 20.5 to 24 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "22–30",
+         "unit": "cm",
+         "as": "22 to 30 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of an adult",
+        "stat": {
+         "id": "w",
+         "fig": "23.2–56.5",
+         "unit": "g",
+         "as": "from 23.2 to 56.5 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Weight, on average",
+        "other": true,
+        "stat": {
+         "id": "w-avg",
+         "fig": "35–40",
+         "unit": "g",
+         "as": "average of 35–40 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a plain lead gray nearly all over. The top of its head is darker, and the feathers under its tail are rust-coloured.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look the same; usually the only clue is how they behave in the breeding season.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers dense plant growth, above all where there are thorny plants. Scrub, wood edges, overgrown farmland and orchards people have given up are generally among its favourite places.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "It tends to avoid dense woods without a break, and it does not live in coniferous pine woodland.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It also lives in cities, suburbs and the countryside, and in winter it seems to keep company with people even more.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Breeding/p1/s4",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fruit and berries in its diet",
+       "stat": {
+        "id": "fruit",
+        "fig": "50",
+        "unit": "%",
+        "as": "approximately 50%",
+        "on": [
+         "wp:Feeding/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore: arthropods and berries are what it mainly eats.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Moths, caterpillars, grasshoppers, beetles and ants make up most of its food in summer.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s2",
+        "from": "1–5, with 2–3 eggs most common"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a bulky cup, set in a tree or shrub not far above the ground.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1840–44 calls the nest large, built of dry twigs and briars and lined with black fibrous roots.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are a light blue.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A book of 1840–44 gives “from four to six” eggs, “of a plain glossy greenish-blue, without spots”.",
+      "on": [
+       "nest8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It sings most of its phrases only once. A brown thrasher usually sings each twice, a northern mockingbird three to four times.",
+      "on": [
+       "wp:Vocalizations/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Many songbirds sing from a perch in plain view. A catbird often sings from within a small tree or bush, hidden by the leaves.",
+      "on": [
+       "wp:Vocalizations/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A book of 1840–44 hears in its song “many of the gentler trills and sweeter modulations of our various woodland choristers”.",
+      "on": [
+       "voice3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It meets predators aggressively: it flashes its wings and tail at them and mews, and is even known to attack and peck one that gets too near its nest.",
+      "on": [
+       "wp:Predation_and_threats/p1/s2",
+       "wp:Predation_and_threats/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-FL",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "spend the winter in the southern portions of East Florida",
+       "to": "spend the winter in the southern portions of East Florida"
+      }
+     },
+     {
+      "area": [
+       "US-GA",
+       "US-NC",
+       "US-SC"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "food1",
+       "from": "pass in abundance through Georgia and the Carolinas",
+       "to": "pass in abundance through Georgia and the Carolinas"
+      }
+     },
+     {
+      "area": "US-PA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "voice1",
+       "from": "Pennsylvania is particularly favoured by them",
+       "to": "Pennsylvania is particularly favoured by them"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the greater number retire beyond the limits of the United States",
+       "to": "the greater number retire beyond the limits of the United States"
+      },
+      "why": "the book says here that most of the birds leave this land for the winter, and names no land they go to"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "the whole of the western country",
+       "to": "the middle portions of Massachusetts"
+      },
+      "why": "“the western country” is a region and names no single land; “from Virginia to the middle portions of Massachusetts” gives the two ends of a stretch: limits, with no land named between them"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "unknown in the State of Maine, as well as in the British provinces",
+       "to": "unknown in the State of Maine, as well as in the British provinces"
+      },
+      "why": "the book says the bird is missing from these lands: “unknown”"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "very rarely seen in the State of Louisiana",
+       "to": "very rarely seen in the State of Louisiana"
+      },
+      "why": "the book’s hedge: the bird is “very rarely seen” there, and its writer has known none to breed there"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MEX",
+      "sub-central-america"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mexico, Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the Caribbean"
+     }
+    },
+    {
+     "area": "BMU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Bermuda"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Florida is filled whole, as a winter land, though the book speaks only of the southern portions of East Florida.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a book of 1840–44: the states in the legend. Filled for sentences of Wikipedia’s: Mexico, Central America, the Caribbean and Bermuda. North America’s temperate part east of the Rockies, the bird’s home in the first line below, is not filled: the sentence names no land of it. The United States is not filled for its south-east, a winter land in that line: a fill of the whole land would cover the book’s states. Louisiana is not filled: the book has the bird very rarely seen there. Virginia and Massachusetts are not filled: the book names them as the ends of a stretch. Maine and “the British provinces” are not filled: the book calls the bird unknown there. The book’s “western country” is not drawn: it names no land.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "nd2",
+     "nd3",
+     "nd4",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of North America’s temperate part east of the Rockies is its home. For the winter it migrates to the Caribbean, Central America, Mexico and the south-east of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The writer of a book of 1840–44 found some wintering in the south of East Florida. He saw none east of the middle of Massachusetts, and calls the bird unknown in Maine and “the British provinces”.",
+      "on": [
+       "range1",
+       "range3",
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Widespread and plentiful in general, it often seems scarcer than it is, because it keeps hidden. Its range and its numbers are large.",
+      "on": [
+       "wp:Predation_and_threats/p2/s1",
+       "wp:Predation_and_threats/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "On Bermuda it was once very common. In recent years forest loss and introduced species that rob its nests have greatly reduced its numbers there.",
+      "on": [
+       "wp:Predation_and_threats/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It can produce two sounds at once, because its songbird syrinx is well developed.",
+      "on": [
+       "wp:Vocalizations/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It tends to peck at more fruit than it manages to eat.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "A book of 1840–44 says that in early spring it rids fruit trees of thousands of larvae and insects, which in one day would destroy far more fruit than it eats in a whole season.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Eggs that a brown-headed cowbird, a brood parasite, lays in its nest it will destroy by pecking them.",
+      "on": [
+       "wp:Predation_and_threats/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is the one bird in the genus Dumetella. That name is built on dūmus, a Latin word for “thorny thicket”, and means roughly “small thornbush-dweller”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described it first, in 1766, as Muscicapa carolinensis. People then widely believed it was an Old World flycatcher of some sort.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Louis Pierre Vieillot called it felivox, “cat voice”: a name made from two Latin words, vox (“voice”) and felis (“cat”).",
+      "on": [
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1840–44 heads its account “Cat-bird” and names the bird Orpheus carolinensis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Predation_and_threats/p2/s2",
+   "why": "it names the IUCN and says the bird is not held to be threatened, which agrees with Wikidata’s status; it gives no category by name and no year. The line of the part that rests on it tells only of the bird’s range and numbers, and states no status."
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a grown male at 35.7 g, a grown female at 39.6 g, and a birth weight of 3.8 g.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wd:P2067:1"
+   ],
+   "why": "the two grown weights lie inside Wikipedia’s span and beside its average, which stand on the ruler; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 gives the length as 9 inches.",
+   "on": [
+    "number1"
+   ],
+   "why": "one figure of an old book, inside Wikipedia’s span of today; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 calls the plumage above “blackish-grey”, the head and tail “brownish-black” and the under tail-coverts “brownish-red”.",
+   "on": [
+    "size21"
+   ],
+   "why": "the article’s colours stand on the face; left out for length"
+  },
+  {
+   "say": "Bill, eyes, legs and feet are blackish; wing and tail feathers are black, some edged with white; a young bird is plainer still and buffy under the tail.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The writer of a book of 1840–44 found Pennsylvania “particularly favoured” by it: one could hardly pass an orchard, a garden, a field or the border of a wood without hearing its plaintive notes.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the map’s legend shows the book’s words on Pennsylvania; left out for length"
+  },
+  {
+   "say": "In winter it is fond of thickets rich in berries, above all near water. On Bermuda the places it likes best are myrtle swamp and scrub.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "left out for length; the sentence on Bermuda is the ground of that land’s fill on the map"
+  },
+  {
+   "say": "It breeds in half-open country with thick, low growth.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the first line of Habitat says nearly the same"
+  },
+  {
+   "say": "It also eats cherries, elderberries, blackberries, holly berries, bay and poison ivy, mealworms and earthworms. It looks for food mostly on the ground, among fallen leaves, but in trees and shrubs as well.",
+   "on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s3",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "Food has its pictures, its figure and its line; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 gives its food as “fruits and berries of all descriptions, worms, wasps, and various other insects”, and has it feed in early September on the berries of sweet gum, poke and sumach and on grass seeds.",
+   "on": [
+    "food5",
+    "food1"
+   ],
+   "why": "the map’s legend shows the book’s words on Georgia and the Carolinas; left out for length"
+  },
+  {
+   "say": "Two trees whose winter fruit it likes well, Cymbopetalum mayanum and Trophis racemosa, can be planted to draw it to a park or a garden.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "two scientific names with no English ones; not a child’s fact"
+  },
+  {
+   "say": "A book of 1840–44 says two and sometimes three broods are raised in a season.",
+   "on": [
+    "nest9"
+   ],
+   "why": "the article gives no number of broods to set beside it; left out for length"
+  },
+  {
+   "say": "Father and mother feed the chicks by turns.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1840–44 describes its flight as low and often rapid, mostly in glides, with sudden jerks of the tail, and says it is very fond of bathing and of rolling in the dust or sand of roads and fields.",
+   "on": [
+    "habits1",
+    "habitat2"
+   ],
+   "why": "Behaviour keeps to the voice and to predators; left out for length"
+  },
+  {
+   "say": "It often pecks the eggs of other kinds of birds; it is not known whether it does so for extra food or to have fewer rivals for food.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "the fun fact on cowbird eggs is the plainer one; three fun facts are the most"
+  },
+  {
+   "say": "“Pishing” sounds can draw it near.",
+   "on": [
+    "wp:Predation_and_threats/p1/s1"
+   ],
+   "why": "the article does not say what such sounds are"
+  },
+  {
+   "say": "People usually call its song raspier than a mockingbird’s, and not so musical.",
+   "on": [
+    "wp:Vocalizations/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Normally it is back where it breeds by May, and most leave in September or October; it seems to be staying longer and longer, and nowadays some remain till mid-winter in places as northerly as Ohio. Spring migration lasts from March to May, the autumn one from late August into November.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "left out for length; a line that named Ohio would also have to be answered under the map (an end of a range, named with a hedge, is not filled)"
+  },
+  {
+   "say": "Apart from the odd stray it keeps to the eastern side of the American Cordillera; as a stray it has reached western Europe, extremely rarely.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "left out for length; stray birds fill no land of the map"
+  },
+  {
+   "say": "A book of 1840–44 says most leave the United States about the middle of October, and that the bird is very rarely seen in Louisiana, where its writer knew none to breed.",
+   "on": [
+    "range1",
+    "range2"
+   ],
+   "why": "the map’s legend and the line under it tell of Louisiana; the article’s months stand under candidates too"
+  },
+  {
+   "say": "Wikidata lists it as active by day (“diurnality”).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a bare word of a database, with no sentence of the article beside it"
+  },
+  {
+   "say": "In some places it goes by the name of slate-colored mockingbird. The second word of its scientific name means “from the Carolinas”.",
+   "on": [
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names has its four tiles"
+  },
+  {
+   "say": "The genus name points to how it sings while hidden in undergrowth.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "left out for length; Behaviour tells of the hidden singer"
+  },
+  {
+   "say": "Vieillot believed the bird was a true thrush, and a book of 1840–44 speaks of it among “our other Thrushes”; mimids were widely counted as thrushes until the 1850s.",
+   "on": [
+    "wp:Taxonomy/p4/s3",
+    "habitat2",
+    "wp:Taxonomy/p5/s1"
+   ],
+   "why": "a point of classification, not a child’s fact; left out for length"
+  },
+  {
+   "say": "For a long time, up to 1907, the genus was widely called Galeoscoptes, a name of 1850 that means roughly “capped mockingbird”. Dumetella is the older name: C. T. Wood published it in 1837 under a pseudonym, and who its author was stayed unsolved until 1989.",
+   "on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p3/s4",
+    "wp:Taxonomy/p3/s5",
+    "wp:Taxonomy/p3/s6"
+   ],
+   "why": "a history of names for grown readers; left out for length"
+  },
+  {
+   "say": "The smaller birds of Bermuda were described in 1901 as a subspecies, bermudianus, which was never widely accepted; today the species is generally held to have no subspecies.",
+   "on": [
+    "wp:Taxonomy/p6/s1",
+    "wp:Taxonomy/p6/s2",
+    "wp:Taxonomy/p6/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It is a perching bird of medium size, one of the mimids, and, like the black catbird, one of the basal lineages of that family.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ],
+   "why": "a point of classification; left out for length"
+  },
+  {
+   "say": "On Bermuda the great kiskadee and the European starling are among the introduced species that prey on its nests.",
+   "on": [
+    "wp:Predation_and_threats/p3/s1"
+   ],
+   "why": "the line on Bermuda says “introduced species”; the two names were left out for length"
+  },
+  {
+   "say": "United States law gives this bird special protection, through its 1918 Migratory Bird Treaty Act.",
+   "on": [
+    "wp:Predation_and_threats/p3/s2"
+   ],
+   "why": "left out for length; read true in round 601 as a line of Conservation"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero. The lead has no ruler either: no source gives two figures of one unit for the voice. The rulers stand under Size and look.",
+  "The map, the book’s fills. Florida is filled whole as a winter land for “the southern portions of East Florida” (a part the map’s set lacks; “East Florida” taken as an older name of a part of Florida). Georgia, North Carolina and South Carolina are filled as “Lives” for birds that “pass in abundance” in early September: found there, on passage. Pennsylvania is filled as “Lives” for “particularly favoured”.",
+  "Louisiana: the book says “very rarely seen”, and that its writer knew none to breed there. A first draft filled it as “Lives”, reading the words as rarity and not as a straggler’s land (the ruling’s row on a land called rare). The second reader read that fill false in round 601: a rarity, which the rule for a book leaves unfilled. So Louisiana is not filled; the words stand under not_drawn and the line under the map says so. Said in the hand-back.",
+  "Virginia and Massachusetts: the book has the bird “plentifully dispersed from Virginia to the middle portions of Massachusetts”. By the guide’s rule for a book, “from … to …” gives limits, and the states between them are not named, so neither end is filled and the words stand under not_drawn. One could read the words as placing the bird in both states; said in the hand-back.",
+  "The United States as a whole, and Canada. The article’s words for the native range name a region (the temperate part of North America, on the eastern side of the Rocky Mountains), which the rulings draw as Canada and the United States. The main part of the United States could not be filled for those words: the generator refuses a sentence’s fill that lies over the book’s states. The area of the whole country (with Alaska and Hawaii) is not refused, because its shape is another path than the states’; a first draft, never read, had it. It was taken out before the first round: it is the same fill by another name, it would lie over the book’s states all the same, and it adds Alaska and Hawaii. Canada was filled for the region’s words in round 601, by the clause “part”; the second reader read that false, because the sentence names a region and not Canada. So neither land is filled for the region, and the line under the map says that the region is not filled. Said in the hand-back.",
+  "The book calls the bird unknown in “the British provinces”, and in Maine; the article of today gives the bird most of the temperate part of North America on the eastern side of the Rocky Mountains. The page says both, each as its source’s: the book’s in the last line of Range and under not_drawn, the article’s in the first line of Range. Neither is drawn.",
+  "Maine: the book calls the bird unknown there; no sentence of the article names Maine. It is left plain, under not_drawn, and no “not here” is made: the article’s region would take Maine in.",
+  "The winter lands: the sentence names the Caribbean, Central America and Mexico outright; the map’s set has areas named Central America and Caribbean, and they are filled whole as “Winters”. The south-east of the United States, named for the winter too, is a part the set lacks; only Florida is a winter land on the map, for the book.",
+  "Bermuda is filled as “Lives” for the sentence that tells of its habitats there; another sentence says its numbers there are greatly reduced, which is no hedge on its presence.",
+  "The clutch: the article has 1–5 eggs with 2–3 most common (shown in its own words, since the hedge “most common” is none the generator knows); the 1840–44 book has four to six. Both are shown, each as its source’s.",
+  "Egg colour: light blue in the article, “a plain glossy greenish-blue, without spots” in the book; both shown.",
+  "Size: Wikipedia’s spans stand on the rulers. The book’s length of 9 inches lies inside the span and is under candidates; Wikidata’s weights (male 35.7 g, female 39.6 g, birth weight 3.8 g) lie inside the span or beside the average and are under candidates. The card’s wingspan of 28 cm is not shown: only the nest is taken from the card.",
+  "The status: one sentence of the article names the IUCN and says the bird is not held to be threatened; it gives no category and no year, so it is under status_read and not beside the status. The second sentence of the first Conservation line takes from it only that the range and the numbers are large.",
+  "The law of 1918 that protects the bird in the United States is under candidates, left out for length. The Act’s full name with its year is seven words in a row of the article, so that line gives the year before the name.",
+  "Food pictures: ants, caterpillars and berries, three pairs that a reader of pictures has held before; no new pair, and no stand-in.",
+  "The book’s first passage of the fun fact (food3) is used twice: for the “contempt” the name brought the bird, in the lead, and for the larvae and insects it clears from fruit trees.",
+  "Length: 53 statements and about 1,000 words on the face, above the 900 aimed at. The Range runs long because the line under the map has to name each land that is left out, and here that is most of the lands the book and the article name."
+ ]
+}

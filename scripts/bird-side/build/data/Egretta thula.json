@@ -1,0 +1,288 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Egretta thula",
+ "common": "Snowy Egret",
+ "card": {
+  "id": 223,
+  "common": "Snowy Egret",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 104,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "In the 1880's, these birds' wispy plumes were literally worth their weight in gold.",
+  "power": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 137,
+   "page": "99",
+   "lines": [
+    [
+     137,
+     16
+    ],
+    [
+     137,
+     17
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "99",
+     "text_layer": "317. ARDEA CANDIDISSIMA, Gm. (SNOWY EGRET.)",
+     "text": "317. ARDEA CANDIDISSIMA, Gm. (SNOWY EGRET.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Snowy Egret”, Ardea candidissima: the card’s bird under its older name",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 137,
+   "page": "99",
+   "lines": [
+    [
+     137,
+     22
+    ],
+    [
+     137,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "99",
+     "text_layer": "Description. — White above and beneath; adult with a long occipital crest of decomposed feathers and dorsal plumes lengthened; lores and toes yellow; bill black, yellow at base; legs black, behind yellowish at the lower part: whole length 24'0 inches, wing 9'5, tail 4*0.",
+     "text": "Description.—White above and beneath; adult with a long occipital crest of decomposed feathers and dorsal plumes lengthened; lores and toes yellow; bill black, yellow at base; legs black, behind yellowish at the lower part: whole length 24·0 inches, wing 9·5, tail 4·0.",
+     "differences": [
+      {
+       "text_layer": "Description. — White",
+       "scan": "Description.—White"
+      },
+      {
+       "text_layer": "24'0 inches",
+       "scan": "24·0 inches"
+      },
+      {
+       "text_layer": "wing 9'5",
+       "scan": "wing 9·5"
+      },
+      {
+       "text_layer": "tail 4*0",
+       "scan": "tail 4·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 137,
+   "page": "99",
+   "lines": [
+    [
+     137,
+     27
+    ],
+    [
+     137,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "99",
+     "text_layer": "The Snowy Egret is common on the pampas, and throughout all the warm portions of North and South America; but does not range so far south as Ardea egretta.",
+     "text": "The Snowy Egret is common on the pampas, and throughout all the warm portions of North and South America; but does not range so far south as Ardea egretta.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 137,
+   "page": "99",
+   "lines": [
+    [
+     137,
+     29
+    ],
+    [
+     137,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "99",
+     "text_layer": "It is a very pretty bird in its dazzling white plumage, and is more active and social in its habits than most Herons, being usually seen in small flocks, and often associates with Ibises and other aquatic species.",
+     "text": "It is a very pretty bird in its dazzling white plumage, and is more active and social in its habits than most Herons, being usually seen in small flocks, and often associates with Ibises and other aquatic species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 137,
+   "page": "99",
+   "lines": [
+    [
+     137,
+     26
+    ],
+    [
+     137,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "99",
+     "text_layer": "North and South America.",
+     "text": "North and South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "habits1",
+     "range2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 137,
+   "parts": [
+    [
+     "Nomencl.ip. 125; Durnford,",
+     "271 (Entrerios)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 137,
+   "parts": [
+    "An account of its breeding-habits has already been given."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "habits1",
+  "range2"
+ ]
+}

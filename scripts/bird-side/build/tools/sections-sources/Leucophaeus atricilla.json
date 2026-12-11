@@ -1,0 +1,40 @@
+{
+ "bird": "Leucophaeus atricilla",
+ "files": {
+  "sections/wikipedia/Laughing_gull.html": {
+   "url": "https://en.wikipedia.org/wiki/Laughing_gull",
+   "fetched": "2026-12-07T21:34:27Z",
+   "bytes": 197510,
+   "sha256": "76eabc33878a1875f56d960859031526112e527a35463a40a9c9a27621b61508",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q528764.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q528764.json",
+   "fetched": "2026-12-05T05:47:44Z",
+   "bytes": 149669,
+   "sha256": "ef72034ad7b65ea0d051f046144ab45a685f78cbb5a84c43f4836487b6d4979f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q528764.html": {
+   "url": "https://www.wikidata.org/wiki/Q528764",
+   "fetched": "2026-12-07T21:34:32Z",
+   "bytes": 560648,
+   "sha256": "f0259e10081d813ad00681a754cee033084615b6bc297cf978f472c5a935953c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25674579.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25674579.json",
+   "fetched": "2026-12-06T13:16:15Z",
+   "bytes": 41879,
+   "sha256": "096021ae18f2eff9e960f1ae8da67754fc8bed7df7809ec11f3310ff5c3dda94",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25674579.html": {
+   "url": "https://www.wikidata.org/wiki/Q25674579",
+   "fetched": "2026-12-07T21:34:37Z",
+   "bytes": 207064,
+   "sha256": "8041ce5436d23044f8138b285b88a73432e54817549dc62a02fb05c8218cf4c5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

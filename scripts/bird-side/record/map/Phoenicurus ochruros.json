@@ -1,0 +1,85 @@
+{
+ "bird": "Phoenicurus ochruros",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "the temperate and southern parts of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "the greater portion of North Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "BEL",
+   "kind": "breeds",
+   "words": "breeds in Belgium, the north of France, and the whole of southern Germany",
+   "fact": "map3"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "breeds",
+   "words": "breeds in Belgium, the north of France, and the whole of southern Germany",
+   "fact": "map3"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "breeds in Belgium, the north of France, and the whole of southern Germany",
+   "fact": "map3"
+  },
+  {
+   "area": "MAR",
+   "kind": "breeds",
+   "words": "Morocco",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "winters",
+   "words": "Wales",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "winters",
+   "words": "Ireland",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "cross the Mediterranean in autumn",
+   "why": "a sea that the book has most of the birds cross in autumn; a direction of travel, not a land",
+   "fact": "nd1"
+  },
+  {
+   "words": "Sussex, Devonshire, and Cornwall",
+   "why": "names of counties; no area of the map’s set has these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "crosses the Irish Channel",
+   "why": "a stretch of sea, not a land; the land beyond it, Ireland, is drawn",
+   "fact": "nd3"
+  },
+  {
+   "words": "the banks of the Meuse and Ourthe",
+   "why": "two rivers; the land the book names with them, Belgium, is drawn",
+   "fact": "nd4"
+  }
+ ]
+}

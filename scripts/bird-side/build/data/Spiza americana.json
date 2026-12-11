@@ -1,0 +1,315 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spiza americana",
+ "common": "Dickcissel",
+ "card": {
+  "id": 98,
+  "common": "Dickcissel",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 25,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This bird used to live in the eastern US, but its range has shrunk due to habitat loss.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 502,
+   "page": "446",
+   "lines": [
+    [
+     502,
+     33
+    ],
+    [
+     502,
+     34
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 502,
+     "page": "446",
+     "text_layer": "S. ameriea'na. (Lat., of America. Fig. 302.) Black-throated Bunting.",
+     "text": "S. america'na. (Lat., of America. Fig. 302.) Black-throated Bunting.",
+     "differences": [
+      {
+       "text_layer": "ameriea'na",
+       "scan": "america'na"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. americana, “Black-throated Bunting”: the card's bird under the English name the Key gives it",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n499/mode/1up",
+   "note": "the English name stands in small capitals in the print and is set here with small letters",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 502,
+   "page": "446",
+   "lines": [
+    [
+     502,
+     45
+    ],
+    [
+     502,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 502,
+     "page": "446",
+     "text_layer": "Length 6.00- 7.00; extent 10.50-11.00; wing 3.25-3..50, sharppointed; tail 2.30-2.75, emarginate.",
+     "text": "Length 6.00–7.00; extent 10.50–11.00; wing 3.25–3.50, sharp-pointed; tail 2.30–2.75, emarginate.",
+     "differences": [
+      {
+       "text_layer": "6.00- 7.00",
+       "scan": "6.00–7.00"
+      },
+      {
+       "text_layer": "3.25-3..50",
+       "scan": "3.25–3.50"
+      },
+      {
+       "text_layer": "sharppointed",
+       "scan": "sharp-pointed"
+      },
+      {
+       "text_layer": "10.50-11.00",
+       "scan": "10.50–11.00"
+      },
+      {
+       "text_layer": "2.30-2.75",
+       "scan": "2.30–2.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n499/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 503,
+   "page": "447",
+   "lines": [
+    [
+     503,
+     1
+    ],
+    [
+     503,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 503,
+     "page": "447",
+     "text_layer": "An elegant species, of trim form, tasteful colors, and very smooth plumage, abundant in fertile portions of the Eastern U. S.; N. to Massachusetts; W. to Kansas, Nebraska, Colorado, and S. W. even to Arizona; rather southerly, scarcely reaching the N. border of the U. S. anywhere, except in the region of the Great Lakes, where it extends into southern Ontario; winters wholly extralimital, in Central and even South America; breeds throughout its U. S. range.",
+     "text": "An elegant species, of trim form, tasteful colors, and very smooth plumage, abundant in fertile portions of the Eastern U. S.; N. to Massachusetts; W. to Kansas, Nebraska, Colorado, and S. W. even to Arizona; rather southerly, scarcely reaching the N. border of the U. S. anywhere, except in the region of the Great Lakes, where it extends into southern Ontario; winters wholly extralimital, in Central and even South America; breeds throughout its U. S. range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n500/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n500/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 503,
+   "page": "447",
+   "lines": [
+    [
+     503,
+     6
+    ],
+    [
+     503,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 503,
+     "page": "447",
+     "text_layer": "The local distribution of the birds within their general range is irregular, apparently fortuitous, and seems to have changed of late years, the species being rare E. of the Alleghanies, and absent from many Atlantic localities where it used to be common, as in the District of Columbia, for example.",
+     "text": "The local distribution of the birds within their general range is irregular, apparently fortuitous, and seems to have changed of late years, the species being rare E. of the Alleghanies, and absent from many Atlantic localities where it used to be common, as in the District of Columbia, for example.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n500/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n500/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 503,
+   "page": "447",
+   "lines": [
+    [
+     503,
+     10
+    ],
+    [
+     503,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 503,
+     "page": "447",
+     "text_layer": "Nest on the ground, or in a low bush; eggs 4-.5, normally plain greenish-white, rarely speckled; 0.80 X 0.65.",
+     "text": "Nest on the ground, or in a low bush; eggs 4–5, normally plain greenish-white, rarely speckled; 0.80 × 0.65.",
+     "differences": [
+      {
+       "text_layer": "4-.5",
+       "scan": "4-5"
+      },
+      {
+       "text_layer": "0.80 X 0.65",
+       "scan": "0.80 × 0.65"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n500/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n500/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the stroke between 4 and 5 is short, about as long as the hyphen of “greenish-white” on the same line, as the second reader says; the strokes of “10.50–11.00” and “2.30–2.75” in the same account, enlarged beside it, are the same short stroke: it is the dash this book prints between two figures, which the build sets as an en dash in every figure range of the book, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "eggs 4–5, normally",
+        "picture_has": "eggs 4-5, normally",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The stroke between 4 and 5 is short, to my eye no longer than the hyphen of 'greenish-white' on the same line, so it looks like a hyphen where the words have an en dash. The type is small in this cut-out and I cannot be certain of the length of the stroke; I do not decide it in favour of the words. All letters, figures, the semicolons, the decimal full stops and the multiplication sign agree.",
+      "words": "Nest on the ground, or in a low bush; eggs 4–5, normally plain greenish-white, rarely speckled; 0.80 × 0.65.",
+      "then": "kept: enlarged to 400 %, the stroke between 4 and 5 is short, about as long as the hyphen of “greenish-white” on the same line, as the second reader says; the strokes of “10.50–11.00” and “2.30–2.75” in the same account, enlarged beside it, are the same short stroke: it is the dash this book prints between two figures, which the build sets as an en dash in every figure range of the book, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "habitat1",
+     "range1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 502,
+   "parts": [
+    "Bill dark horn-blue; feet brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "habitat1",
+  "range1",
+  "nest1"
+ ]
+}

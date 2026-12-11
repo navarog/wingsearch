@@ -19,7 +19,9 @@ test('a bird\'s detail links to its species pages, in a new tab, without fetchin
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText('American Robin')
 
-  const row = dialog.getByRole('navigation', { name: 'Learn more about this bird' })
+  // The links under the card. A page that ends with the part about the bird itself has a second row under the
+  // same name, at the part's end (e2e/bird-side.spec.ts holds that one), so the row is asked for by its own element.
+  const row = dialog.locator('app-species-links').getByRole('navigation', { name: 'Learn more about this bird' })
   await expect(row).toBeVisible()
   const links = row.getByRole('link')
   await expect(links).toHaveText(['eBird', 'All About Birds', 'Wikipedia'])

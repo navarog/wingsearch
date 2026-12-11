@@ -1,0 +1,40 @@
+{
+ "bird": "Lophochroa leadbeateri",
+ "files": {
+  "sections/wikipedia/Pink_cockatoo.html": {
+   "url": "https://en.wikipedia.org/wiki/Pink_cockatoo",
+   "fetched": "2026-12-07T21:32:16Z",
+   "bytes": 267973,
+   "sha256": "92277a8144d693ce06b8d7a4ad3f8b36a763666bd6b07b81e069b76fd0b67c40",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q644135.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q644135.json",
+   "fetched": "2026-12-05T03:12:18Z",
+   "bytes": 52015,
+   "sha256": "c8bcb4b853c7d9da3b7ba5744d08e9e9e0789ca15618d87ebdb7b2e4fe5703b6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q644135.html": {
+   "url": "https://www.wikidata.org/wiki/Q644135",
+   "fetched": "2026-12-07T21:32:27Z",
+   "bytes": 226720,
+   "sha256": "a9f5863a32be5b4620db88434e0a621b069eb2b9873108a6b2dcafb22fab7829",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074953.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074953.json",
+   "fetched": "2026-12-05T03:03:45Z",
+   "bytes": 90306,
+   "sha256": "efea0b91b4f7fa25c5c55bfba76fea422db8a1cc21591c0c812e042201538785",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074953.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074953",
+   "fetched": "2026-12-07T21:32:21Z",
+   "bytes": 319693,
+   "sha256": "f90ab35833e5d79dc8fba4b311068ea261dcfaf3fc2705bccbcc62be63ec9a44",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,960 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dryocopus martius",
+ "common": "Black Woodpecker",
+ "card": {
+  "id": 33,
+  "common": "Black Woodpecker",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 70,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Tree holes made by this bird provide homes for other species.",
+  "power": "Gain all [invertebrate] that are in the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     0
+    ],
+    [
+     291,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "DRYOCOPUS MARTIUS. Great Black Woodpecker.",
+     "text": "DRYOCOPUS MARTIUS. Great Black Woodpecker.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Great Black Woodpecker”, Dryocopus martius: the card’s bird under the book’s English name",
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     12
+    ],
+    [
+     291,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "Tue Great Black Woodpecker was first described as a British bird by Latham, in 1785, on the authority of his friend Mr. Tunstall, who informed him that it had sometimes been seen in Devonshire.",
+     "text": "The Great Black Woodpecker was first described as a British bird by Latham, in 1785, on the authority of his friend Mr. Tunstall, who informed him that it had sometimes been seen in Devonshire.",
+     "differences": [
+      {
+       "text_layer": "Tue Great",
+       "scan": "The Great"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     13
+    ],
+    [
+     291,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "During the interval between that date and 1869, no less than thirty notices of its occurrence in various English counties have been recorded; and every ornithologist of repute, from Montagu to Yarrell, have included it as a conspicuous species in our avifauna; besides which many other persons—collectors, sportsmen, and country gentlemen—have stated to me, and, doubtless, to many others, that, in such and such a wood, on some named day, they had seen a Great Black Woodpecker, one or more affirming that they had followed the bird from tree to tree without being able, from its extreme shyness, to get within shooting distance.",
+     "text": "During the interval between that date and 1869, no less than thirty notices of its occurrence in various English counties have been recorded; and every ornithologist of repute, from Montagu to Yarrell, have included it as a conspicuous species in our avifauna; besides which many other persons—collectors, sportsmen, and country gentlemen—have stated to me, and, doubtless, to many others, that, in such and such a wood, on some named day, they had seen a Great Black Woodpecker, one or more affirming that they had followed the bird from tree to tree without being able, from its extreme shyness, to get within shooting distance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     19
+    ],
+    [
+     291,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "In the ‘Field,’ of January 29, 1870, Mr. J. E. Harting gave a detailed account of the first twenty-five recorded instances of the occurrence of the bird in our island; and in a note with which he has recently favoured me, he has enumerated a number of others, making a total of thirty reported instances of this bird in Great Britain.",
+     "text": "In the ‘Field,’ of January 29, 1870, Mr. J. E. Harting gave a detailed account of the first twenty-five recorded instances of the occurrence of the bird in our island; and in a note with which he has recently favoured me, he has enumerated a number of others, making a total of thirty reported instances of this bird in Great Britain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     24
+    ],
+    [
+     291,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "I had hoped that so fine a Woodpecker would have headed our indigenous Picide; but, of the many persons who have asserted the occurrence of the bird, not one, I believe, has been able to verify his statement by pointing out where an authenticated British-killed specimen is to be seen; nor, I think, can any public museum or private collection produce one.",
+     "text": "I had hoped that so fine a Woodpecker would have headed our indigenous Picidæ; but, of the many persons who have asserted the occurrence of the bird, not one, I believe, has been able to verify his statement by pointing out where an authenticated British-killed specimen is to be seen; nor, I think, can any public museum or private collection produce one.",
+     "differences": [
+      {
+       "text_layer": "indigenous Picide",
+       "scan": "indigenous Picidæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     29
+    ],
+    [
+     291,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "I therefore give a figure of it, for the purpose of showing those who are unacquainted with the bird what it is like, and how it differs from the Greater Spotted Woodpecker, the Jackdaw, and the Nutcracker, one or other of which has probably been mistaken for it.",
+     "text": "I therefore give a figure of it, for the purpose of showing those who are unacquainted with the bird what it is like, and how it differs from the Greater Spotted Woodpecker, the Jackdaw, and the Nutcracker, one or other of which has probably been mistaken for it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     33
+    ],
+    [
+     291,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "Apart from England, and even just over the North Sea, the Great Black Woodpecker is tolerably common.",
+     "text": "Apart from England, and even just over the North Sea, the Great Black Woodpecker is tolerably common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     34
+    ],
+    [
+     291,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "In the pine-forests of Norway, Sweden, and Finmark it finds a congenial home, breeds, and rears its young.",
+     "text": "In the pine-forests of Norway, Sweden, and Finmark it finds a congenial home, breeds, and rears its young.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     35
+    ],
+    [
+     291,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "It also inhabits Switzerland, Sicily, Turkey, Greece, the Ionian Islands, Germany, Russia, Siberia, and Japan; and, if I mistake not, Mr. Swinhoe showed me specimens from Northern China.",
+     "text": "It also inhabits Switzerland, Sicily, Turkey, Greece, the Ionian Islands, Germany, Russia, Siberia, and Japan; and, if I mistake not, Mr. Swinhoe showed me specimens from Northern China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 291,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     291,
+     36
+    ],
+    [
+     291,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "unnumbered page",
+     "text_layer": "It is not found in the Atlas range, in North Africa; at least it is not included in Loche’s ‘ List of the Birds of Algeria’; consequently the European shores of the Mediterranean is the limit of its range in a southern direction.",
+     "text": "It is not found in the Atlas range, in North Africa; at least it is not included in Loche’s ‘List of the Birds of Algeria’; consequently the European shores of the Mediterranean is the limit of its range in a southern direction.",
+     "differences": [
+      {
+       "text_layer": "‘ List of",
+       "scan": "‘List of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n290/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 292,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     292,
+     32
+    ],
+    [
+     292,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "unnumbered page",
+     "text_layer": "The Great Black Woodpecker, like its congeners, is very shy and wary, and its power of flight appears to be very limited; its food consists of insects, which it searches for in the crevices of the bark of decaying trees.",
+     "text": "The Great Black Woodpecker, like its congeners, is very shy and wary, and its power of flight appears to be very limited; its food consists of insects, which it searches for in the crevices of the bark of decaying trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n291/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat14",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 292,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     292,
+     39
+    ],
+    [
+     292,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "unnumbered page",
+     "text_layer": "Specimens of the Great Black Woodpecker are often brought in the flesh from the Continent to the London markets, and I suspect that it is from this source that some of the reputed British examples have been derived; at least I know of one instance in which a specimen was purchased there, taken into the country, and palmed off as such.",
+     "text": "Specimens of the Great Black Woodpecker are often brought in the flesh from the Continent to the London markets, and I suspect that it is from this source that some of the reputed British examples have been derived; at least I know of one instance in which a specimen was purchased there, taken into the country, and palmed off as such.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n291/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 292,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     292,
+     44
+    ],
+    [
+     292,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "unnumbered page",
+     "text_layer": "The eyes were bright king’s yellow; the naked orbits reddish black; basal portion of the sides of both mandibles wax-white, the remainder black; legs and feet olivaceous black; general plumage dull black, slightly tinged with green on the neck and chest; crown of the head scarlet.",
+     "text": "The eyes were bright king’s yellow; the naked orbits reddish black; basal portion of the sides of both mandibles wax-white, the remainder black; legs and feet olivaceous black; general plumage dull black, slightly tinged with green on the neck and chest; crown of the head scarlet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n291/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 292,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     292,
+     48
+    ],
+    [
+     292,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "unnumbered page",
+     "text_layer": "The female has the back part of the head only scarlet.",
+     "text": "The female has the back part of the head only scarlet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n291/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "name3",
+     "voice1",
+     "habitat3",
+     "habitat4",
+     "habitat5",
+     "habitat6",
+     "range2",
+     "habitat7",
+     "food1",
+     "habitat14",
+     "size5",
+     "size6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 291,
+   "parts": [
+    "Dendrocopus pinetorum, Brehm, Vog."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 291,
+   "parts": [
+    [
+     "Deutschl., p. 185,",
+     "ibid., p. 185."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 291,
+   "parts": [
+    "Picid., tom. 1. p. 31, tab. 10. figs. 5, 6, 7."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 291,
+   "parts": [
+    [
+     "To omit, however,",
+     "be just."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 291,
+   "parts": [
+    [
+     "From one of the",
+     "getting one."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 291,
+   "parts": [
+    [
+     "The woodman said",
+     "our search."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 291,
+   "parts": [
+    [
+     "Our way lay chiefly",
+     "of bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 291,
+   "parts": [
+    [
+     "But on crossing",
+     "and disappeared."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 292,
+   "parts": [
+    [
+     "Not far from",
+     "much alarm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 292,
+   "parts": [
+    [
+     "A tap from the",
+     "the vicinity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 292,
+   "parts": [
+    [
+     "In this position",
+     "am acquainted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 292,
+   "parts": [
+    [
+     "We afterwards heard",
+     "the female."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 292,
+   "parts": [
+    [
+     "The entrance-hole was",
+     "the tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 292,
+   "parts": [
+    [
+     "On examining it",
+     "the interior."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 292,
+   "parts": [
+    [
+     "The roof of the",
+     "the bottom."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 292,
+   "parts": [
+    [
+     "The woodman meanwhile",
+     "anticipated catastrophe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 292,
+   "parts": [
+    [
+     "He then went",
+     "the cavity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 292,
+   "parts": [
+    [
+     "To my intense",
+     "the bottom."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 292,
+   "parts": [
+    [
+     "I immediately ascended,",
+     "strong enough."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 292,
+   "parts": [
+    [
+     "In the interval",
+     "my hands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 292,
+   "parts": [
+    [
+     "In their smooth",
+     "P. viridis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 292,
+   "parts": [
+    [
+     "The fresher one",
+     "been incubated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat13",
+   "leaf": 292,
+   "parts": [
+    [
+     "When blown this",
+     "their beauty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 292,
+   "parts": [
+    [
+     "In shape they",
+     "the case."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 292,
+   "parts": [
+    [
+     "The hole was",
+     "fresh hole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 292,
+   "parts": [
+    [
+     "Of the three",
+     "one old.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 292,
+   "parts": [
+    [
+     "Latham states that",
+     "greatest numbers.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 292,
+   "parts": [
+    [
+     "The following notes",
+     "Mr. Gatcombe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "name3",
+  "voice1",
+  "habitat3",
+  "habitat4",
+  "habitat5",
+  "habitat6",
+  "range2",
+  "habitat7",
+  "food1",
+  "habitat14",
+  "size5",
+  "size6"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines in capitals except (Gm.). A speck stands above the U of MOLOTHRUS; a mark on the paper.",
+   "words": "94. MOLOTHRUS BONARIENSIS (Gm.). (ARGENTINE COW-BIRD.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print sets the long dash close up to both sides (Description.—Uniform); the words have a space on each side of it. Taken as width of spaces, not counted. The three decimal points are raised points (7·5, 4·5, 3·0), as in the words. Colon after 'feet black'.",
+   "words": "Description. — Uniform shining purplish black; less lustrous on wings and tail; bill and feet black: total length 7·5 inches, wing 4·5, tail 3·0."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Double curly quotation marks round Tordo, Pajaro Negro and Blackbird, set off by thin spaces in the print; no accents on 'Comun' or 'Pajaro' in the print, none in the words.",
+   "words": "This species is the Tordo Comun of Azara, and is usually called “Tordo” or “Pajaro Negro” by the Spanish, and “Blackbird” by the English-speaking Argentines."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "'North-American' stands across a line end (North- / American); the hyphen is taken as the word's own, since two separate words would need none there.",
+   "words": "A more suitable name, I think, is the Argentine Cow-bird, which has been given to it by some writers on ornithology, Cow-bird being the name of the closely allied North-American species, Molothrus pecoris."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This Cow-bird is widely distributed in South America, and is common throughout the Argentine country, including Patagonia, as far south as Chupat."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The Cow-birds are sociable to a greater degree than most species, their companies not breaking up during the laying-season; for, as they are parasitical, the female merely steals away to drop her egg in any nest she can find, after which she returns to the flock."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "They follow the domestic cattle about the pastures, and frequently a dozen or more birds may be seen perched along the back of a cow or horse."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "When the animal is grazing they group themselves close to its mouth, like chickens round a hen when she scratches up the ground, eager to snatch up the small insects exposed where the grass is cropped close."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "A speck stands above the e of 'when'; a mark on the paper, not an accent.",
+   "words": "The song of the male, particularly when making love, is accompanied with gestures and actions somewhat like those of the domestic Pigeon."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "A speck stands at the baseline after 'her' in 'about her in the air'; a mark on the paper, not a full stop.",
+   "words": "He swells himself out, beating the ground with his wings, and uttering a series of deep internal notes, followed by others loud and clear; and occasionally, when uttering them, he suddenly takes wing and flies directly away from the female to a distance of fifty yards, and performs a wide circuit about her in the air, singing all the time."
+  },
+  "voice6-1": {
+   "same": true,
+   "words": "On rainy days, when they are driven to the shelter of trees, they will often sing together for hours without intermission, the blending of innumerable voices producing a rushing sound as of a high wind."
+  },
+  "nest13-1": {
+   "same": true,
+   "note": "The print has the number '5.' before the first word given; not compared.",
+   "words": "Several females often lay in one nest, so that the number of eggs in it frequently makes incubation impossible."
+  },
+  "nest14-1": {
+   "same": true,
+   "words": "One December I collected ten nests of the Scissor-tail (Milvulus tyrannus) from my trees; they contained a total of 47 eggs, 12 of the Scissor-tails and 35 of the Cow-birds."
+  },
+  "nest17-1": {
+   "same": true,
+   "note": "The print has the number '6.' before the first word given; not compared.",
+   "words": "The Cow-birds, male and female, destroy many of the eggs in the nests they visit, by pecking holes in the shells, breaking, devouring, and stealing them."
+  },
+  "nest35-1": {
+   "same": true,
+   "note": "The print has the number '3.' before the first word given; not compared. 'Cow-bird' stands across a line end after its own hyphen.",
+   "words": "The comparatively short time the embryo takes to hatch gives it another and a great advantage; for, whereas the eggs of other small birds require from fourteen to sixteen days to mature, that of the Cow-bird hatches in eleven days and a half from the moment incubation commences; so that when the female Cow-bird makes so great a mistake as to drop an egg with others that have already been sat on, unless incubation be very far advanced, it still has a chance of being hatched before or contemporaneously with the others; but even if the others hatch first, the extreme hardiness of the embryo serves to keep it alive with the modicum of heat it receives."
+  },
+  "nest43-1": {
+   "same": true,
+   "words": "No doubt the Cow-bird lays a much larger number than that; my belief is that every female lays from sixty to a hundred eggs every season, though I have nothing but the extraordinary number of wasted eggs one finds to judge from."
+  },
+  "nest48-1": {
+   "same": true,
+   "words": "About half the eggs one finds, or nearly half, are pure unspotted white, like the eggs of birds that breed in dark holes."
+  },
+  "nest49-1": {
+   "same": true,
+   "words": "After the pure white, the most common variety is an egg with a white ground, densely and uniformly spotted or blotched with red."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Hab. Argentina, Paraguay, Bolivia, and Brazil."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 7·5, as in the words.",
+   "words": "total length 7·5 inches"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Chaetura vauxi",
+ "files": {
+  "sections/wikipedia/Vaux%27s_swift.html": {
+   "url": "https://en.wikipedia.org/wiki/Vaux%27s_swift",
+   "fetched": "2026-12-07T14:41:38Z",
+   "bytes": 166135,
+   "sha256": "30c0a6c9bb08e4346b540b42564a4883770e88e9f15dccb84ce040562690c2d7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1262078.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1262078.json",
+   "fetched": "2026-12-05T02:48:00Z",
+   "bytes": 133127,
+   "sha256": "aeb7f5143c1bbbecbfe71cecb22d33d81a52b76180aea0a06f1cc2e91b979190",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1262078.html": {
+   "url": "https://www.wikidata.org/wiki/Q1262078",
+   "fetched": "2026-12-07T14:41:43Z",
+   "bytes": 483015,
+   "sha256": "8cd492d4e6a8e7cc28a9763ab94156249bbd779b3829851f282cb3eb6a5bb468",
+   "licence": "CC0 1.0"
+  }
+ }
+}
