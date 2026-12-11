@@ -406,6 +406,50 @@ for (const [language, name] of Object.entries({ da: 'Danish', fr: 'French', lt: 
   })
 }
 
+// The tests from here to the one about raw line breaks hold appendix entries to the printed
+// appendix: the appendix of the base game, and the pages of the rulebooks of the European
+// expansion, of the Oceania expansion and of Asia that explain the birds' powers. The entries of
+// the birds of those four boxes were held against it in December 2026, word for word, and each
+// test says which box and which page its entries were read on. No other printing of the appendix
+// was read. An entry is the field Note of a bird; a symbol of the print is the site's word in
+// square brackets. Each bird is found by its name and not by its id, for the reason given at the
+// Bushlark's test. Whoever reads another word in the printed appendix changes the cell (the sheet
+// Birds of scripts/transform/wingspan-note-list.xlsx), makes the data again, and writes here
+// where it was read.
+const entryOf = name => {
+  const note = birdNamed(name).Note
+  assert.ok(note, `${name} has no appendix entry`)
+  return note
+}
+// Every appendix entry of the English data, to say of a slip that it is gone from all of them.
+const everyEntry = birds.map(bird => bird.Note).filter(Boolean)
+const noEntrySays = (words, why) => {
+  const still = birds.filter(bird => bird.Note && bird.Note.includes(words)).map(bird => bird['Common name'])
+  assert.deepEqual(still, [], `"${words}" ${why}`)
+}
+
+// Four entries had a slip of typing that the printed appendix does not have.
+// - Masked Lapwing (Oceania expansion, p. 6): "Remove each die from he birdfeeder" for "from the
+//   birdfeeder".
+// - Coal Tit (European expansion, p. 5): "end-ofround goals" for "end-of-round goals". The print
+//   breaks the word at a line's end, after "end-of-".
+// - Common Little Bittern and Squacco Heron (European expansion, p. 7): "If no with [card] that
+//   habitat" for "If no [card] with that habitat": the symbol and the word after it had changed
+//   places.
+test('four appendix entries are without their slips of typing, as the printed appendix has them', () => {
+  assert.ok(everyEntry.length > 0)
+  assert.ok(entryOf('Masked Lapwing').includes('Remove each die from the birdfeeder as you gain food.'),
+    'Masked Lapwing\'s entry does not say "Remove each die from the birdfeeder as you gain food."')
+  noEntrySays('from he birdfeeder', 'is the slip Masked Lapwing\'s entry had until December 2026')
+  assert.ok(entryOf('Coal Tit').includes('for the purposes of end-of-round goals,'),
+    'Coal Tit\'s entry does not say "for the purposes of end-of-round goals,"')
+  noEntrySays('end-ofround', 'is the slip Coal Tit\'s entry had until December 2026')
+  for (const name of ['Common Little Bittern', 'Squacco Heron']) {
+    assert.equal(entryOf(name), 'If no [card] with that habitat is available, do not gain anything.')
+  }
+  noEntrySays('If no with', 'is the slip the entries of Common Little Bittern and Squacco Heron had until December 2026')
+})
+
 test('no English card text has a raw line break (the app needs <br>)', () => {
   const bad = []
   for (const [file, cards] of [['bonus.json', bonuses], ['master.json', birds], ['hummingbirds.json', hummingbirds]]) {

@@ -12414,7 +12414,7 @@
     "Wildlife Gardener":null,
     "id":76,
     "Native name":null,
-    "Note":"[seed] cached on these birds do not count as being in your supply for the purposes of end-ofround goals, even though they can be used to play more birds.",
+    "Note":"[seed] cached on these birds do not count as being in your supply for the purposes of end-of-round goals, even though they can be used to play more birds.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -13700,7 +13700,7 @@
     "Wildlife Gardener":null,
     "id":85,
     "Native name":null,
-    "Note":"If no with [card] that habitat is available, do not gain anything.",
+    "Note":"If no [card] with that habitat is available, do not gain anything.",
     "CardType":"Bird",
     "rulings":[
 
@@ -33403,7 +33403,7 @@
     "Wildlife Gardener":null,
     "id":313,
     "Native name":null,
-    "Note":"For dice showing two types of food, you may gain both types. However, this bird\u2019s power lets you gain at most 1 token of each food type. Remove each die from he birdfeeder as you gain food.<br><br>While resolving this power, roll the dice just once at the beginning. If, as a result of gaining food with this bird\u2019s power, the remaining dice in the birdfeeder are showing just one face, you may not reroll them as part of the Masked Lapwing\u2019s action.",
+    "Note":"For dice showing two types of food, you may gain both types. However, this bird\u2019s power lets you gain at most 1 token of each food type. Remove each die from the birdfeeder as you gain food.<br><br>While resolving this power, roll the dice just once at the beginning. If, as a result of gaining food with this bird\u2019s power, the remaining dice in the birdfeeder are showing just one face, you may not reroll them as part of the Masked Lapwing\u2019s action.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -49574,7 +49574,7 @@
     "Wildlife Gardener":null,
     "id":230,
     "Native name":null,
-    "Note":"If no with [card] that habitat is available, do not gain anything.",
+    "Note":"If no [card] with that habitat is available, do not gain anything.",
     "CardType":"Bird",
     "rulings":[
 
