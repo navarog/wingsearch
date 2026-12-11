@@ -722,12 +722,16 @@ for (const views of ['', VIEWS])
     })
 
     const birds = cardsOf('bird').slice(0, 50)
+    // A card every tenth of a second by the page's clock, and not a tenth of a second after the
+    // card before it was opened: on a busy machine those pauses came on top of the time a card
+    // takes, and the fifty took nine seconds, which is no hurry to a limit of four a second
+    // (11 Dec 2026).
     const took = await page.evaluate(async numbers => {
       const began = performance.now()
-      for (const number of numbers) {
+      for (const [index, number] of numbers.entries()) {
         history.pushState(null, '', `/wingsearch/card/${number}`)
         window.dispatchEvent(new PopStateEvent('popstate'))
-        await new Promise(done => setTimeout(done, 100))
+        await new Promise(done => setTimeout(done, Math.max(0, began + (index + 1) * 100 - performance.now())))
       }
       return performance.now() - began
     }, birds.map(card => card.number))
