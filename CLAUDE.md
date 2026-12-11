@@ -275,7 +275,10 @@ and with the real address service what a first visit is told as:
 English on the site as it is whatever the browser asks for,
 the browser's language once a list has it shipped with an edition behind it,
 and with such a list English and then the browser's language for a page view that opens off the list,
-once the list is seen in it.
+once the list is seen in it,
+and without the rules question page the browser's language,
+and never English,
+at the address that page had.
 `src/app/count.directive.spec.ts` holds the directive a template counts a control with to stand-in controls of each kind:
 a click on a button,
 a link and a fold's line,
@@ -462,7 +465,13 @@ the link above the list,
 the page's dialog,
 the page's address with a question and without (a page opened at it, Back or Forward onto it and a link inside the app),
 a question in the address,
-and what the count is told and sends.
+and what the count is told and sends:
+the kind of page,
+and the screen that is drawn,
+which is the page's own by its name while the site has the page,
+and the list's,
+never the page's,
+for the page's old address without it.
 The specs of the page set the state they are about with `tryRulesPage(true)`, and `tryRulesPage()` afterwards puts the flag's own value back, as the specs of the Fan Art Pack filter do with theirs.
 `src/app/bird-side/bird-side.spec.ts` holds the site's frame around the part about the bird (see "The bird side of a bird's page"):
 that a bird without the part is answered at once and asks for nothing,
