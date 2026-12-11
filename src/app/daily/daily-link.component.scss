@@ -5,9 +5,15 @@
     font-weight: 700;
 }
 
-// The line is cut where the door has no room for all of it.
+// The line is cut where the door has no room for all of it. What cuts it sideways would also cut
+// the letters' feet, which reach under a line as low as the door's: the room above and below is for them.
 .about {
+    // What is said to a screen reader after the line stands where the line's own end is, which is
+    // past the door's edge when the line is cut: the line is what it is placed and cut by, or it
+    // made the page a little wider than a window of 420px.
+    position: relative;
     min-width: 0;
+    padding: .2em 0;
     overflow: hidden;
     font-weight: 400;
     text-overflow: ellipsis;

@@ -4,6 +4,17 @@
     display: block;
 }
 
+// Every box of the band is measured with its padding and its edge.
+.band,
+.band-in,
+.home,
+.mid,
+.doors,
+.door,
+.doors ::ng-deep > * > a {
+    box-sizing: border-box;
+}
+
 .band {
     padding: var(--ws-s3) var(--ws-s3) 0;
     background: var(--ws-band);
@@ -78,12 +89,11 @@
 // A door that the shell hands in is a part of its own with a link in it (the link to Birdle, the
 // link to the rules question page): its element takes a door's share of the row, and its link is
 // drawn as the band's own door is. `::ng-deep` because the link is in that part's template.
-// Its share begins at 20px, which is the padding the band's own door has at its two ends beside
-// its share, so that every door is as wide as the next.
+// Its share is the share of the band's own door, so that every door is as wide as the next.
 .doors ::ng-deep > app-daily-link,
 .doors ::ng-deep > app-ruling-finder-link {
     display: flex;
-    flex: 1 1 20px;
+    flex: 1 1 0;
     min-width: 0;
 }
 
