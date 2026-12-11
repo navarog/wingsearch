@@ -49,10 +49,9 @@ const CONDOR = {
   ground: 'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
   scan: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._1)_BHL40383022.jpg',
 }
-// A plate was found for Black Vulture and is held back (scripts/plates/decisions.json): the
-// page of its scan states a licence without saying clearly whom it asks to be named. It keeps
-// its silhouette. (A plate whose licence the pack can credit is in plates-licence.spec.ts.)
-const VULTURE = { id: 32, scientific: 'Coragyps atratus', names: { en: 'Black Vulture', de: 'Rabengeier' } }
+// A plate was found for the Emu and is held back (scripts/plates/decisions.json): the page of
+// its scan says that the plate shows another bird than the card's. It keeps its silhouette.
+const EMU = { id: 286, scientific: 'Dromaius novaehollandiae', names: { en: 'Emu', de: 'Emu' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
 const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons' }
@@ -73,10 +72,18 @@ const BARBET = 376
 // The next two are a bird and a hummingbird whose scan is under a licence that asks for credit,
 // which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
 // the longest of a hummingbird's page.
-// The last two have a sentence after their ground that came later: the longest ground with the
+// The next two have a sentence after their ground that came later: the longest ground with the
 // sentence that the source states no rights, and the sentence about a name that was first given to
 // another bird.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99]
+// The last is on the ground of the two years, whose sentence says both: its scan is under a licence
+// that asks for credit, it was edited after the cut, which its licence's line then says, and its
+// plate prints another name than its card's, which is a sentence more. In a column 270px wide it is
+// as tall as the longest credit before it.
+// The last two are prints of one collection whose first line names two artists, the one who drew the
+// plate and the one who engraved it or put it on stone, which is a line more where the column is
+// narrow: a hummingbird's, which is then as tall as the tallest credit of a hummingbird's page, in a
+// column 320px wide in every language, and a bird's.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
@@ -379,6 +386,9 @@ async function setLanguage(context: BrowserContext, baseURL: string, language: s
 
 async function find(page: Page, scientific: string) {
   await searchBox(page).fill(scientific)
+  // The one tile, and that bird's: a list of one tile can be the list of the search before, which is in
+  // the page until this search is drawn.
+  await expect(tiles(page).locator('.scientific')).toHaveText([scientific])
   await expect(tiles(page)).toHaveCount(1)
   return tiles(page).first()
 }
@@ -665,12 +675,12 @@ for (const language of ['en', 'de'] as const) {
       await expect(dialog).toHaveCount(0)
 
       // A bird whose plate is held back: as a bird without one. Nothing of the plate is asked for.
-      const vulture = await find(page, VULTURE.scientific)
-      await expect(vulture.locator('.title')).toHaveText(VULTURE.names[language])
-      await expect(art(vulture)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${VULTURE.id}\\.webp`))
-      await expect(vulture.locator('.beak')).toHaveCount(0)
-      await vulture.click()
-      await expect(dialog.locator('app-bird-card .title')).toHaveText(VULTURE.names[language])
+      const emu = await find(page, EMU.scientific)
+      await expect(emu.locator('.title')).toHaveText(EMU.names[language])
+      await expect(art(emu)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${EMU.id}\\.webp`))
+      await expect(emu.locator('.beak')).toHaveCount(0)
+      await emu.click()
+      await expect(dialog.locator('app-bird-card .title')).toHaveText(EMU.names[language])
       await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
@@ -692,7 +702,7 @@ for (const language of ['en', 'de'] as const) {
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird that has none')
         .not.toContain(String(BOOBY.id))
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird whose plate is held back')
-        .not.toContain(String(VULTURE.id))
+        .not.toContain(String(EMU.id))
       expect(seen.credits.length, 'the credits file is fetched once').toBe(1)
       expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
     })
@@ -1419,7 +1429,7 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
           await page.evaluate(() => document.fonts.ready)
           await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
           if (id < 2000) await expect(credit(dialog).locator('.note')).toHaveText(words(BEAK_NOTE))
-          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0))
+          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0) + (manifest[id].printedName ? 1 : 0))
           await expect(credit(dialog).locator('.also')).toHaveCount(manifest[id].also ? 1 : 0)
           await credit(dialog).getByRole('button').scrollIntoViewIfNeeded()
 
@@ -2042,7 +2052,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
     .toHaveText('The source notes a copyright of 1855 in its record of the book and says nothing else about rights.')
   await expect(fromABook.getByRole('link')).toHaveAttribute('href', WOODPECKER.scan)
   // A plate that is held back is not in the list.
-  await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${VULTURE.names.en}$`) }) })).toHaveCount(0)
+  await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${EMU.names.en}$`) }) })).toHaveCount(0)
 
   // Every row: the bird, who made the plate and when, the source by name with a link to the scan's
   // own page that opens in a new tab, and the ground. The link's text and address are the file's.

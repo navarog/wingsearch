@@ -2042,7 +2042,7 @@ one line names the library the scan comes from and the source,
 whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
-Abbott's Booby, which has no plate, and the Black Vulture, whose plate is held back, keep their silhouettes and their pages have no plate.
+Abbott's Booby, which has no plate, and the Emu, whose plate is held back, keep their silhouettes and their pages have no plate.
 No note opens when the plates or the silhouettes are picked in the list.
 The footer says in one line what the painted birds are,
 in both languages (in German the sentence in English, as the language file has it, before a button with the German name),
@@ -2263,6 +2263,16 @@ One serves a person's own picture under CC BY 4.0,
 whose credit names no offered licence,
 and then a picture under CC0,
 whose credit and row say that its maker waived all rights in it and have no line about a licence.
+One serves a plate that rests on two years ([made-up-plate.mjs](made-up-plate.mjs)):
+under the plate and in the bird's row the credit names who painted it,
+says in one line the year the painter died and the year the plate was published,
+and has the link to its source,
+with no word past the credit or the row and no sentence about a death beside the ground.
+One serves an old plate whose page speaks as the holder of the file:
+the credit and the row name the library the scan comes from,
+the account and the licence,
+whose address is read from its link,
+beside the ground of the plate itself.
 A licensed plate's credit has a line more than any other,
 so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
 at 1200 and 1424px:
@@ -2298,7 +2308,8 @@ the plate's place has the larger picture of the same edit where the build's file
 and the card still has the pack's file.
 The three plates that were looked at with them and left as they are have no such line.
 The credits list has the line in the rows of those seven,
-in as many rows as the build's file of credits has edited plates and in none of the three,
+in as many rows as the build's file of credits has edited plates that are under no licence and in none of the three,
+with what was done said in the licence's line of an edited plate that is under one,
 and says above its rows what was done to some plates and how,
 and after that,
 in the same paragraph,
@@ -4150,6 +4161,192 @@ One is about the build and not the tool: the pack's folder must reach the build 
 A last test, at both window sizes, measures what a card prints over its bird picture and holds the tool's numbers (`scripts/bird-art/card-window.mjs`) to the build.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
+
+### After a press a test waits, and a late page finds the test that does not
+
+**After a press, a key or a text typed into a field, a test waits for what that step changes.
+It does not read the page once.**
+The page draws what a press changed in its next pass, some milliseconds after the click's handler has run (CLAUDE.md, "Tests", has what was measured).
+A read that comes between the two sees the page as it was.
+Whether it does goes by the machine: such a test is green for weeks and red on a day the read is fast.
+
+**What reads once.**
+`textContent()`,
+`innerText()`,
+`getAttribute()`,
+`inputValue()`,
+`count()`,
+`all()`,
+`allTextContents()`,
+`isVisible()`,
+`boundingBox()`,
+`evaluate()`,
+`evaluateAll()`,
+`page.url()` and `page.title()` each read the page once,
+and so does every helper of a spec file that is built of them.
+**What waits.**
+An assertion on a locator or on the page (`await expect(locator).toHaveText(…)`, `toHaveCount`, `toBeVisible`, `toBeFocused`, `toHaveURL`),
+`expect.poll(() => read())`,
+`expect(async () => { … }).toPass()` and `page.waitForFunction`.
+Where a helper reads several things at once, `await expect.poll(() => helper(page)).toEqual(…)` holds them together as the single read did.
+
+**A wait helps only if the step has to be drawn for the wait to come true.**
+Waits that held nothing, each with a single read, a key or a press behind it:
+
+- **A wait for the address.**
+  The address is written inside the click, and the list that goes with it is drawn in the next pass.
+  `settled()` of `view-address.spec.ts` therefore waits two frames in the page after the address.
+- **A wait for a box that the click itself shows or puts away.**
+  A note's box and the language picker's panel are shown and hidden inside the click; the tint of the texts a note names and the rows of the panel are drawn in the next pass.
+- **A wait that was true before the step.**
+  A list of one tile after a search, where the search before it found one tile too: `find()` of `plates.spec.ts` waits for the tile to say the bird's scientific name.
+- **A wait for a card's name.**
+  A card's page is in the document before it is shown: it is held back until it is whole, and its dialog grows to its size for a moment.
+  A text as it is drawn (`innerText`), a place, a tap and a print come after `.card-page.arriving` is gone, or are polled.
+- **A wait for no page to be held back, before the page is drawn.**
+  A card's page is in the document,
+  with its sheet in sight,
+  before it is drawn,
+  and until the pass that draws it nothing marks it as held back:
+  `.card-page.arriving` and `.rail.links-pending` each count none at once.
+  The address is written before that pass as well.
+  `drawsCard(page, id)` of `fixtures.ts` waits for the pass that draws the card, whose picture is named by the card's id, and the wait for no page to be held back comes after it.
+- **A wait for the page's language.**
+  `<html lang>` is written when a language's file arrives,
+  and the page is drawn in that language in its next pass:
+  its words,
+  the marks on what is still English,
+  a card's page,
+  and a request that the language brings.
+  After that wait a test waits for a text of the language or for the mark, and where it holds that nothing was added, for the pass itself (two frames in the page).
+- **A wait for the network to rest, after a scroll.**
+  `waitForLoadState('networkidle')` is over at once on a page whose network has rested once since it was loaded.
+  A scroll can bring cards of the list near the window,
+  and such a card asks for its bird's picture in the page's next pass:
+  a count of the requests that begins after that wait can begin before the picture is asked for,
+  and the picture is then counted as something a later press asked for.
+  `translated-rulings.spec.ts` waits until every card of the list near the window is painted, and a frame more, before it counts.
+
+**A key and a press wait as a read does.**
+The suggestions of the bonus cards field hear a key only once they are drawn: an Escape or a Tab that comes sooner leaves them open behind the keyboard.
+Enter chooses a suggestion only once it is marked, which is a moment after it is drawn.
+The cross that clears a field is drawn in the pass after a text was typed into the field: a Tab that comes sooner goes past where the cross will stand.
+Escape leaves a card only once the card is in the page: straight after the Enter that opens it nothing hears the key, and a wait for no card is true before the card has come.
+The layer behind an open list takes a press only once it is shown, a frame after the list.
+The suggestions of the bonus cards field stand at the top of the window until they are at their place under the field,
+which is some passes after the keyboard has come to the field:
+on a phone that is over the field,
+and a picture of the field waits for them as a key does.
+The rows of the language picker follow what is typed into its search field in the next pass: a count of them, and a Tab through them, wait for "Your languages" to be gone.
+So a test waits for the field's `aria-expanded`,
+for `mat-option.mat-mdc-option-active`,
+for the cross,
+for the card's dialog,
+or for `.cdk-overlay-backdrop-showing` to be in sight,
+before the key or the press.
+And an assertion that takes one element (`toHaveText('…')`) ends the test in the moment two elements fit its locator,
+as two dialogs do while one card goes and the next comes:
+handed a list (`toHaveText(['…'])`) it waits for exactly that one.
+
+**What may be read once.**
+What is changed inside the event itself:
+by the browser (a `<details>` that opens, the focus after Tab, a selection, `:focus-visible`),
+by a listener that writes to the page itself (the frame of the two maps),
+or by a handler that calls something at once (`window.open` for a form).
+And what the step does not change at all.
+
+**A press that must change nothing.**
+A wait cannot show that something stayed as it was: an assertion that is true before the press is true at once.
+Such a test first waits for something else that the same press changes, and reads what must not have changed after that: what one pass draws is there together.
+Where the press draws nothing that a test can wait for,
+the test waits for the pass itself,
+by two frames in the page (`requestAnimationFrame` twice, which the pass comes before),
+and says so beside the read.
+
+**A late page finds such a test, with far less luck than the page as built.**
+
+```bash
+E2E_LATE_MS=100 npx playwright test e2e/<file>.spec.ts --trace=off --repeat-each=8
+```
+
+With `E2E_LATE_MS` set,
+every page the tests open runs each timer and each frame's callback that many milliseconds later than it was asked for ([late-page.ts](late-page.ts) says exactly what is late and what is not).
+The pass that draws a step then comes that much later than the step, and a test that waits for it is as green as on the page as built.
+`--trace=off` brings the reads forward once more: a recorded trace takes a picture of the page around every step.
+The suite and the workflow never set the variable, and without it no page is touched.
+`late-page.spec.ts` holds the tool.
+All of its tests but one run with the suite: that one holds a run with the variable set to being a late one, and runs only in such a run.
+A browser that a test starts itself (`chromium.launch`, once in `bird-side.spec.ts` and once in `bird-art.spec.ts`) is not late,
+and neither is a test that takes its `test` from elsewhere than `fixtures.ts`.
+
+**What a late run finds every time, and what only often.**
+Counted on 11 Dec 2026 on one busy machine, on `master`'s tests as they were before they waited, with `--trace=off`:
+
+- **A read that is sent straight after a press: every time.**
+  The read after "Hide the English text" was red in each of 48 runs on a page 100 ms late and in each of 16 on a page 300 ms late.
+  On the page as built it was red in none of 100 runs with the trace recorded and in 91 of 100 without.
+- **A key or a press that comes too early, and a read behind a wait that holds nothing: often, and not every time.**
+  Six such tests, run eight times each on both screens, were red in 41 of 128 runs on a page 100 ms late and in 91 of 128 on a page 300 ms late.
+  The Escape straight after the Enter that opens a card was early in 10 of 16 runs at 100 ms and in 12 of 16 at 300 ms;
+  the keys in the list of expansions in 13 of 32 and in 32 of 32;
+  the press beside a list that a pointer opened in 16 of 32 both times;
+  and the reads behind a wait for the address,
+  in three tests,
+  in 2 of 48 and in 31 of 48.
+  One of those three was red in none of its 32 runs, and had been red once in the suite's run.
+  Why such a test is not early every time was not measured.
+
+So **one green run on a late page does not clear a test.**
+**Run a new test there several times before it is handed over** (`--repeat-each=8`),
+its keys and its presses on a later page as well (`E2E_LATE_MS=300`),
+and read each test that is red there and green on the page as built.
+**The whole suite was run on a late page twice** (11 Dec 2026).
+Once on a page 100 ms late, on `master` before any of its tests waited: every test that was red there and green on the page as built was read, and the ones that did not wait were mended.
+Once more with those mends,
+on a page 300 ms late,
+with `--timeout=120000`,
+on another machine:
+that run found tests that the first had not,
+keys that came before the bonus cards' suggestions or before the marked one,
+and reads behind a wait for no page to be held back,
+behind a wait for the page's language and behind a wait for the network to rest.
+Those wait now too.
+**Each run is a sample**: a test whose key, press or read is early only now and then can have been green in both.
+
+Some kinds of test are red on a late page without being wrong:
+
+- **A test that counts frames or waits for frames of its own.**
+  Its frames are late too:
+  `daily-reveal.spec.ts` counts the frames in which the reveal is on the page and finds three where it asks for more,
+  and `ruling-note.spec.ts` waits two frames after each of 160 keys and runs out of its 30 s.
+  On a page 300 ms late `question-leaves.spec.ts`,
+  `card-page-sign.spec.ts` and one test of `bird-page-forms.spec.ts` do not see the frames they count within their time,
+  and the tests of `bird-side.spec.ts`,
+  which wait two frames in the page many times,
+  run out of their 60 s,
+  as some of `plates.spec.ts` and `plate-large.spec.ts` run out of theirs.
+- **A test that holds a time of the page.**
+  On a page 300 ms late no load is shown within the half second that `card-page-sign.spec.ts` asks for,
+  and a later page of a visit is held a little over the second and a half that `fan-art-section.spec.ts` allows it.
+- **Presses in a row with a locator's `click()`.**
+  A count of the search row works out its next state from the state it was last handed,
+  which the pass brings up to date:
+  a press that comes before the pass of the press before it is worked out from the state before that press (`readable-text.spec.ts`).
+  A locator's `click()` waits two frames for its target to stand still, which the page as built draws within; a page that is 100 ms late does not.
+- **An event that the test sends by hand.**
+  `view-address.spec.ts` sends a page a `pageshow` and waits for the address to hold the rules question again,
+  which the site puts back in a later task;
+  on a late page it was not back within the test's five seconds.
+  What keeps it away that long was not found, and the test is skipped while the site has no rules question page.
+- **A file that a late page asks for a second time.**
+  On a page 300 ms late the drawing of a bird's page was asked for twice where `fan-art-section.spec.ts` holds it to once:
+  the served page asks for it,
+  the app's part draws what the browser then holds,
+  and the tests' browser keeps no file from one request to the next.
+  Whether the late part came after the browser had let go of the picture was not measured.
+
+A late page does not turn a test red that holds a press to changing nothing: such a read is as green early as late.
+Those are found by reading.
 
 ### How long a test may take
 

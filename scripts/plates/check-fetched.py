@@ -57,6 +57,16 @@ holds a record to that where the record quotes those words ("read.licence"). The
 page, so this script does: a record with a licence whose fetched page has those words has to quote
 them. A record without a licence is not asked: such a plate rests on a ground, or is held back.
 
+The artist field of a file page of Wikimedia Commons names a person who has a page of their own
+there in a box of that person's, with the life dates. A record says how it accounts for the names
+of that field ("evidence.names"), and the import takes its word, because it reads no page. So this
+script counts the boxes: a record that says the field names one artist ("one") is refused where
+the field has a box for more than one person, and one that says every name is linked to life dates
+("linked") where the field has more boxes than the record has people ("pageSays.people"). Two
+records came into the pack as "one" whose field names a second person, the one who put the plate on
+stone and the one who engraved it; nothing had counted. A name the field gives in plain words has
+no box and is not counted: that is still for whoever writes the record.
+
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
 does not read them; they are for a reader with the picture at hand.
@@ -104,6 +114,33 @@ def versions(raw):
     history = re.search(r'(?is)<table\b[^>]*\bclass="[^"]*\bfilehistory\b[^"]*"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
     # A row of the list is a version; the row of headings has no cell of its own.
     return len(re.findall(r'(?is)<tr\b[^>]*>\s*<td\b', history.group(1))) if history else None
+
+
+def artists(raw):
+    """Whom the artist field of a file page of Wikimedia Commons names in a box of their own, or None without the field."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    page = raw.decode('utf-8', 'replace')
+    # The field's own cell follows the cell that names it ("Artist", "Author"), and ends where the next
+    # field of the page is named. The page writes the id with the underscore as a character reference.
+    label = re.search(r'(?is)<td\b[^>]*\bid="fileinfotpl(?:_|&#95;)aut"[^>]*>', page)
+    if not label:
+        return None
+    field = page[label.end():]
+    following = re.search(r'(?is)<td\b[^>]*\bclass="[^"]*\bfileinfo-paramfield\b', field)
+    field = field[:following.start()] if following else field
+    # A box begins with the person's name, in an element with the id "creator".
+    boxes = re.findall(r'(?is)<span\b[^>]*\bid="creator"[^>]*>(.*?)</span\s*>', field)
+    return [' '.join(html.unescape(re.sub(r'(?s)<[^>]*>', ' ', box)).split()) for box in boxes]
+
+
+def history_entries(raw):
+    """The rows of the file history of a file page of Wikimedia Commons as plain words, the newest first."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    history = re.search(r'(?is)<table\b[^>]*\bclass="[^"]*\bfilehistory\b[^"]*"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
+    rows = re.findall(r'(?is)<tr\b[^>]*>\s*(<td\b.*?)</tr\s*>', history.group(1)) if history else []
+    return [html.unescape(re.sub(r'(?s)<[^>]*>', ' ', row)) for row in rows]
 
 
 def squash(words):
@@ -252,6 +289,37 @@ def main():
                             f'{said if "versions" in (record.get("pageSays") or {}) else "nothing of a second one"}; '
                             f'a record gives the number where there is more than one, and whoever writes it reads what the entry of the '
                             f'current version says ({address})')
+        # A record that says every version after the first is a bot's turn of the file quotes the words
+        # of each such entry, the newest first ("pageSays.turned"): each row of the history but the
+        # oldest ends with the words quoted for it, and the import holds the words to being a turn.
+        turned = (record.get('pageSays') or {}).get('turned')
+        if turned is not None and listed is not None:
+            entries = history_entries(by_address[address].read_bytes())[:-1]
+            if len(entries) != len(turned) or any(not squash(entry).endswith(squash(words)) for entry, words in zip(entries, turned)):
+                problems.append(f'{key} pageSays.turned: the file history of the fetched page does not end each entry after the first '
+                                f'with the words the record quotes for it, the newest first ({address})')
+
+    # The artist field of a file page of Wikimedia Commons has a box for no more people than the record
+    # accounts for: one where it says the field names one artist, as many as it has people where it
+    # says every name is linked to life dates.
+    fields = 0
+    for key, record in records.items():
+        address = record['fetched']['page']['address']
+        names = (record.get('evidence') or {}).get('names')
+        if not address.startswith(COMMONS_FILE) or address not in by_address or names not in ('one', 'linked'):
+            continue
+        boxes = artists(by_address[address].read_bytes())
+        if boxes is None:
+            continue
+        fields += 1
+        people = (record.get('pageSays') or {}).get('people') or []
+        if names == 'one' and len(boxes) > 1:
+            problems.append(f'{key} evidence.names: the artist field of the fetched page names {len(boxes)} people in a box of their '
+                            f'own ({", ".join(boxes)}) and the record says that it names one; a record accounts for everyone '
+                            f'the field names: "linked", with the life dates of each under "pageSays.people" ({address})')
+        elif names == 'linked' and len(boxes) > len(people):
+            problems.append(f'{key} pageSays.people: the artist field of the fetched page names {len(boxes)} people in a box of their '
+                            f'own ({", ".join(boxes)}) and the record has the life dates of {len(people)} ({address})')
 
     # A licence that its page states in the copyright holder's own words is quoted in those words, so that
     # the import can hold the record to whom such a licence asks to be named.
@@ -280,6 +348,7 @@ def main():
           f'{on_the_plates(records)} more are quoted from the plates themselves, which this does not read. '
           f'{licensed} pages of plates under a licence were read for the words of a copyright holder\'s own licence, '
           f'and the {holders} that have them are quoted with them. '
+          f'{fields} artist fields of file pages name no more people in a box of their own than their records account for. '
           f'{histories} file histories list the number of versions their records say.')
 
 
