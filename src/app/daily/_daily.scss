@@ -73,7 +73,7 @@ $line: #c9cbc2;
     border-radius: 12px;
     background-color: #ffffff;
     color: $ink;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     font-size: 16px;
     line-height: 24px;
     box-shadow: 0 11px 15px -7px rgba(0, 0, 0, .2), 0 24px 38px 3px rgba(0, 0, 0, .14);
@@ -84,7 +84,7 @@ $line: #c9cbc2;
 
     h2 {
         margin: 0 0 12px;
-        font: normal 34px/36px CardenioModernBold, AmaticSCBold, sans-serif;
+        font: normal 34px/36px CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         letter-spacing: 0;
     }
 }

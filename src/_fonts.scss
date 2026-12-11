@@ -422,3 +422,92 @@
     src: url('assets/fonts/pangolin-latin-400-normal.woff2') format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+
+// ---- The second part: the fonts of other scripts, each tied to its language ----
+//
+// Jost, Open Sans and Pangolin hold Latin, Cyrillic and Greek letters. A language that is written
+// in another script has a family of its own, which scripts/fonts/script-faces.json names, and a
+// page asks for that family's file only when the page is in the language:
+//
+//   - `:lang(<code>)` sets two properties, `--script-face` and `--script-name-face`, to the
+//     family's two names. Every stack of the site that ends in a generic family names one of them
+//     before it: `font-family: Jost, var(--script-face, sans-serif), sans-serif`, and
+//     `var(--script-name-face, sans-serif)` where the stack begins with one of the cards' title
+//     faces. On a page whose language has no rule here the properties are not set, and the stack
+//     is what it was. test/fonts.test.mjs fails on a stack without the property, with the line to
+//     write.
+//   - The family is one file with a weight axis from 400 to 700, declared under two names. Under
+//     the family's own name it is drawn at the weight the text asks for. Under the second name it
+//     is always drawn at 700: a name set in Cardenio Modern Bold is heavier than its text, and so
+//     is a name in a script that face does not have. Each name has an `italic` rule with the same
+//     file, so that a text in italics is drawn upright and not slanted by the browser: these
+//     scripts have no italics.
+//   - `local()` stands first, so a device that has the family draws with its own copy and asks
+//     for no file.
+//   - The `unicode-range` is the script's own blocks, so that neither the file nor a device's
+//     copy draws a Latin letter that a stack leaves to the device.
+//
+// The file of a script with thousands of characters holds those of its language's texts and no
+// others (scripts/fonts/script-subset.py makes it; the test says when a text has a character
+// more). The rule for one language is not a rule for another that shares the script's
+// characters: Japanese, Chinese and Korean write the same code points with other shapes.
+//
+// A language's own name stands on the pages of other languages too, in the language picker and
+// in the line that offers a language, each marked with the language. Those two name
+// 'Site Language Names' in their stacks and neither property, so that an English page with the
+// picker open asks for one small file and for no script's font. Its range is exactly the
+// characters it holds (scripts/fonts/language-names.py prints it), or every page would ask for
+// it: the name on the picker's button is set in a stack whose first two families no device of a
+// visitor need have.
+
+// Japanese: Noto Sans JP, cut to the characters of the site's Japanese texts and the kana a visitor types.
+@font-face {
+    font-family: 'Noto Sans JP';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: local('Noto Sans JP'), url('assets/fonts/noto-sans-jp-ja-wght.woff2') format('woff2');
+    unicode-range: U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans JP';
+    font-style: italic;
+    font-weight: 400 700;
+    font-display: swap;
+    src: local('Noto Sans JP'), url('assets/fonts/noto-sans-jp-ja-wght.woff2') format('woff2');
+    unicode-range: U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans JP Bold';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Noto Sans JP Bold'), url('assets/fonts/noto-sans-jp-ja-wght.woff2') format('woff2');
+    unicode-range: U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans JP Bold';
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Noto Sans JP Bold'), url('assets/fonts/noto-sans-jp-ja-wght.woff2') format('woff2');
+    unicode-range: U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+:lang(ja) {
+    --script-face: 'Noto Sans JP';
+    --script-name-face: 'Noto Sans JP Bold';
+}
+
+// The languages' own names, for the picker and for the line that offers a language.
+@font-face {
+    font-family: 'Site Language Names';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('assets/fonts/site-language-names.woff2') format('woff2');
+    unicode-range: U+65E5, U+672C, U+8A9E;
+}
