@@ -6437,9 +6437,6 @@
     "\u00d7": {
       "Translated": null
     },
-    "May Google Analytics count your visit too?": {
-      "Translated": "Darf Google Analytics deinen Besuch auch z\u00e4hlen?"
-    },
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "Jeder Besuch wird ohne Cookies von GoatCounter gez\u00e4hlt: die Website, von der du kommst, und dein Land."
     },
@@ -7276,6 +7273,15 @@
     },
     "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
+    },
+    "May Google Analytics count your visit?": {
+      "Translated": "Darf Google Analytics deinen Besuch z\u00e4hlen?"
+    },
+    "Visits are counted with GoatCounter, no cookies.": {
+      "Translated": "Besuche werden mit GoatCounter gez\u00e4hlt, ohne Cookies."
+    },
+    "What is counted": {
+      "Translated": "Was gez\u00e4hlt wird"
     },
     "Public domain: {artist} died in {died}, more than 70 years ago, and the plate was published in {year}, before 1929": {
       "Translated": null

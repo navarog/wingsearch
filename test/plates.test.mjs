@@ -469,6 +469,8 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 // The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
 // American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
+// And those whose pictures were cut on 9 Dec 2026, the day their plates came into the pack.
+const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702']
 // The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
 // its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
 const CUT_ON_10_DECEMBER = ['32', '256', '273', '448', '514', '603', '641', '706', '2032']
@@ -4013,16 +4015,21 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // record holds the day of its cut, so those are named above, and a file that is added later is added to that list
     // or gets a day of its own in the sentence.
     assert.deepEqual(difference(CUT_ON_7_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 7 December that is no file found by the bird\'s name')
+    assert.deepEqual(difference(CUT_ON_9_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 9 December that is no file found by the bird\'s name')
     assert.deepEqual(difference(CUT_ON_10_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 10 December that is no file found by the bird\'s name')
-    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_10_DECEMBER])
+    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
     const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
-    // Of 5 December, and of 9 and 10 December: the second are files of the plates that came on the 10th and of no other.
+    // Of 5 December; of the files that came into the pack on 9 December, whose file pages are of that day; and of 9 and
+    // 10 December: the third are files of the plates that came on the 10th and of no other.
     const fetchedOn5 = fetchedLater.filter(row => row.log_time_utc.startsWith('2026-12-05T'))
-    const fetchedForThe10th = fetchedLater.filter(row => !row.log_time_utc.startsWith('2026-12-05T'))
+    const fetchedForThe9th = fetchedLater.filter(row => CUT_ON_9_DECEMBER.includes(row.card_id))
+    assert.deepEqual(fetchedForThe9th.filter(row => row.what !== 'page' || !row.log_time_utc.startsWith('2026-12-09T')).map(row => row.address), [],
+        'a file of a plate that came on 9 December that is of another day than 4 December and is no file page of 9 December')
+    const fetchedForThe10th = fetchedLater.filter(row => !fetchedOn5.includes(row) && !fetchedForThe9th.includes(row))
     assert.deepEqual(fetchedForThe10th.filter(row => !CUT_ON_10_DECEMBER.includes(row.card_id) || !/^2026-12-(?:09|10)T/.test(row.log_time_utc)).map(row => row.address), [],
-        'a file of Wikimedia Commons of another day than 4 or 5 December that is not of a plate that came on 10 December, or not of 9 or 10 December')
+        'a file of Wikimedia Commons of another day than 4 or 5 December that is not of a plate that came on 9 or 10 December, or not of 9 or 10 December')
     // The days of December 2026 on which the files of the Internet Archive were fetched, in their order.
     const archiveFiles = table.filter(row => /^https:\/\/(?:[a-z0-9]+\.)*archive\.org\//.test(row.address))
     assert.deepEqual(archiveFiles.filter(row => !row.log_time_utc.startsWith('2026-12-')).map(row => row.address), [], 'a file of the Internet Archive of another month')
@@ -4051,14 +4058,14 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             [foundByName.filter(id => ['threshold', 'holeArea'].some(setting => setting in (everything[id].cut ?? {}))).length]],
         ['on which day the files of Wikimedia Commons were fetched', new RegExp('were fetched on 4 December 2026 '
             + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, the file page and the rendition of the American Bittern\'s wider scan, '
-            + 'and of the files found after the first nineteen [^()]*; '
+            + 'and of the files found after the first nineteen [^()]*; and on 9 December the file pages of the (\\d+) files that came into the pack that day[^();]*; '
             + '(\\w+) files on 9 and 10 December, of the (\\w+) plates that came on the 10th\\),'),
-            [fetchedOn5.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length]],
+            [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
-            + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December, '
+            + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December, and those of the (\\d+) files that came on 9 December on that day, '
             + 'and those of the (\\w+) that came on 10 December on that day\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_10_DECEMBER.length]],
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
             + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
@@ -4118,8 +4125,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     }
     // The files of 5 December, and which: every other rendition and file page of Wikimedia Commons is of 4 December.
     assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
-    assert.deepEqual(fetchedOn5.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition', '2026-12-05: Willow Tit, rendition'],
+    assert.deepEqual([...fetchedOn5, ...fetchedForThe9th].map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition', '2026-12-05: Willow Tit, rendition',
+            '2026-12-09: Brahminy Starling, page', '2026-12-09: Brazilian Merganser, page', '2026-12-09: Eurasian Coot, page', '2026-12-09: Great Eared Nightjar, page', '2026-12-09: Great Kiskadee, page', '2026-12-09: Greater Rhea, page', '2026-12-09: Inca Tern, page', '2026-12-09: Italian Sparrow, page', '2026-12-09: Large-Billed Crow, page', '2026-12-09: Olive-Backed Sunbird, page', '2026-12-09: Paradise Tanager, page', '2026-12-09: Pheasant Coucal, page', '2026-12-09: Red-Vented Bulbul, page', '2026-12-09: Sunbittern, page', '2026-12-09: Wattled Jacana, page', '2026-12-09: Zebra Dove, page'],
         'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
     // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its
     // card. The site owner allows such a plate where its ground rests on a year that was read on the plate itself, so
