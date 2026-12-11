@@ -29,7 +29,7 @@ import { WayBackService } from '../way-back.service'
 import { WORDS } from '../words.directive'
 import { SIGN_WORDS, artWanted, showsArtSign, tryArtWantedList } from './art-wanted'
 import { ArtWantedComponent } from './art-wanted.component'
-import List from './art-wanted.json'
+import { cards as LIST } from './art-wanted.json'
 
 // The sign that asks for hand-made art, on the silhouette of a bird for which no free painted
 // plate was found. Here: which cards carry it and with which display, what the sign is (a link of
@@ -38,7 +38,7 @@ import List from './art-wanted.json'
 
 const birds = initialState.birdCards as BirdCard[]
 const byName = (name: string) => birds.find(card => card['Common name'] === name)
-const listed = new Set(List.cards.map(card => card.id))
+const listed = new Set(LIST.map(card => card.id))
 
 // Five cards. Two of the list: a bird whose name has an apostrophe, and a hummingbird. A bird that
 // has a plate and one that has none, neither on the list. And a second bird of the list, for a
@@ -103,7 +103,7 @@ describe('which cards carry the sign', () => {
 
   it('goes by the list the repository has, and by another list only for as long as a spec tries one', () => {
     const carrying = () => birds.filter(card => artWanted(card.id)).map(card => card.id).sort((a, b) => a - b)
-    const ofTheFile = List.cards.filter(card => !hasPlate(card.id)).map(card => card.id).sort((a, b) => a - b)
+    const ofTheFile = LIST.filter(card => !hasPlate(card.id)).map(card => card.id).sort((a, b) => a - b)
 
     expect(carrying()).toEqual(ofTheFile)
     expect(ofTheFile.length).toBeGreaterThan(0)
@@ -116,7 +116,7 @@ describe('which cards carry the sign', () => {
   })
 
   it('every card of the list is a bird\'s or a hummingbird\'s under the name the list gives it', () => {
-    for (const entry of List.cards)
+    for (const entry of LIST)
       expect(birds.find(card => card.id === entry.id)?.['Common name']).withContext(String(entry.id)).toBe(entry.bird)
   })
 })
