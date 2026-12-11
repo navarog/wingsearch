@@ -224,8 +224,11 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
  * What is wrong with the names of use among a visit's requests, in the order the browser made
  * them. A name of use (a control's, a screen's, a member's) is an event at the visits address
  * with nothing beside it, and it is sent once for a page that is loaded: every page load begins
- * with the visit (the path `/`), so no name stands twice between two visits. (A test with two
- * tabs open at once would mix their requests; none has.)
+ * with the visit (the path `/`), so no name stands twice between two visits. A test with two
+ * tabs open at once mixes their requests. One has two (count-usage.spec.ts, a name of the row of
+ * the part about the bird opened in a tab of its own): there the first tab says two names after
+ * the second is open, which stand before the second tab's visit or after it, and neither is a
+ * name the second tab's page load says.
  */
 export function controlFaults(arrived: string[], visits: string[]): string[] {
   const faults: string[] = []

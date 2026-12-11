@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ANATOMIST, HABITATS, KINDS, ROWS, SETS, pickSets } from './controls-walk'
-import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, isUse, member, membersOf } from './count-names'
+import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, familyOf, isUse, member, membersOf } from './count-names'
 import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fixtures'
@@ -711,12 +711,21 @@ test.describe('Birdle', () => {
   // the row of the part about the bird, for a reader who opens one in a tab of its own. That tab
   // is a page load of the guessed bird's own address. The page it was loaded from is Birdle, so
   // its card is counted by its kind too, and is still when the tab is loaded again.
+  //
+  // Two pages send here at once, each with a limit of its own. Birdle's tab has just sent four
+  // requests when the name is pressed (the visit, Birdle's line, the language and the guess), so
+  // the press's two names leave when its four in a second let them: before the new tab's visit
+  // on one machine and after it on another. Both orders are right. So the press's names are
+  // waited for by themselves, and what the new tab's page load says is compared without them.
   test('a name of the row of the part about the bird, opened in a tab of its own from a guessed bird\'s card, is a page load of the bird\'s own address: counted by its kind and never by its number', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { more: ZONE })
     const { page } = told
     const guessed = birdNamed(WITH_PART)
     const led = cardOf(guessed.id)
     const visits = () => told.arrived.filter(address => new URL(address).searchParams.get('p') === '/').length
+    const ofThePress = (said: string) => said === 'bird-part-jump' || familyOf(said) === 'bird-part-jump'
+    /** What the tab's last page load has said: the names since the last visit, without the two of the press in Birdle's tab. */
+    const ofTheTab = () => sinceVisit(told).filter(said => !ofThePress(said))
     await openDaily(page)
     await guess(page, WITH_PART)
     await rows(page).getByRole('button', { name: `Open the card of ${WITH_PART}`, exact: true }).click()
@@ -733,18 +742,21 @@ test.describe('Birdle', () => {
     // The tab's page load: the visit, the kind of its page, whether it has the part, the language. No number.
     const byKind = sorted(['language-shown-en', ...pageOf(led).filter(said => said !== own(led))])
     await expect.poll(visits, soon).toBe(2)
-    await expect.poll(() => sinceVisit(told), soon).toEqual(byKind)
+    await expect.poll(ofTheTab, soon).toEqual(byKind)
     // The press on the name is counted in the puzzle's tab, as on any card's page: the row's name and the section, nothing of the bird.
-    expect(told.controls()).toEqual(['bird-part-jump'])
-    expect(told.members()).toHaveLength(1)
+    // The two are waited for before the tab is loaded again, so that they stand before the next visit whichever way round they came.
+    await expect.poll(told.controls, soon).toEqual(['bird-part-jump'])
+    await expect.poll(() => told.members().map(familyOf), soon).toEqual(['bird-part-jump'])
+    expect(told.uses().filter(ofThePress)).toHaveLength(2)
 
     // Loaded again, the tab is still a page that was loaded from Birdle.
     await tab.reload()
     await expect(tab.locator('.card-page-panel h1')).toHaveText(WITH_PART)
     await expect.poll(visits, soon).toBe(3)
-    await expect.poll(() => sinceVisit(told), soon).toEqual(byKind)
+    await expect.poll(ofTheTab, soon).toEqual(byKind)
     await tab.waitForTimeout(1500)
     expect(sinceVisit(told)).toEqual(byKind)
+    expect(told.uses().filter(ofThePress)).toHaveLength(2)
     expect(told.cards()).toEqual([])
     for (const count of told.counts) {
       expect(decodeURIComponent(count.url).toLowerCase(), count.url).not.toContain(WITH_PART.toLowerCase())
