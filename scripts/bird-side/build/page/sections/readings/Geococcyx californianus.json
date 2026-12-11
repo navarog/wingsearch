@@ -1,0 +1,866 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "This cuckoo can fly only a little. It lives mostly on the ground, and there it is a fast runner.",
+   "key_sha256": "b44d60fba4594e135cfd396e1a0f26947d8a789abea19c09e1f888e18ce2b8b0",
+   "note": "\"capable of limited […]\" supports flying only a little, living mostly on the ground and running fast. \"Cuckoo family, Cuculidae\" supports \"this cuckoo\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "v-top",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "It runs at up to: 32 km/h",
+   "key_sha256": "dc831625b3b6e86287742cc9cc15096067dc0c02624675ec55f06708d295f432",
+   "note": "\"can run at […])\": the number, the unit and the \"up to\" are all kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "v-rec",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Fastest runs reported: 42 km/h",
+   "key_sha256": "3c3a6e67ed6ddb888194de19a80a5a35bc2cec8d2a90e0297c63c92023234475",
+   "note": "\"Cases where roadrunners […]\": the figure matches, and \"reported\" keeps the source's hedge.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "v-ostrich",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "An ostrich: 60 km/h",
+   "key_sha256": "050f835aa4e87269629a429a12c3cbcaa1f91dc25859f258878554d637a9ff9d",
+   "note": "\"the 40 mph […]\": the 60 km/h is said of the ostrich, as the label says.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "When it runs, head and tail are held level with the ground, and the tail serves as a rudder for changing direction.",
+   "key_sha256": "ec4ee39217d480c8190362ccd2dddb1d74b86d19c97d7ee2117e46704516b397",
+   "note": "\"places its head […]\" matches the line closely.",
+   "rests_on": [
+    "wp:Locomotion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book says it is noted for its swiftness of foot: with its wings held out like outriggers, it “taxes the horse in a race”.",
+   "key_sha256": "1bd2dc3e51c03ceb533bd29b336fc9c83e7378ac41204df562d5571debcbec1c",
+   "note": "Coues, Key to North American Birds, 1903, is a book of 1903. It says \"noted for its swiftness of foot; aided by its wings held as outriggers, it taxes the horse in a race\", and the quote is exact.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "How long: about 52–62 cm",
+   "key_sha256": "da63b04b7a2b54a821d382c5f23323cf3bbe24ac9ccbf4d191c6fa9c260fcc3d",
+   "note": "\"about 52–62 […]\": the hedge \"about\", the span and the unit are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wings spread: 43–61 cm",
+   "key_sha256": "d521759429bc115140a9662c4146e548a9681b788d6a377cea18bb4fc24402a8",
+   "note": "\"has a 43 […]\": the figure is of the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "How heavy: 221–538 g",
+   "key_sha256": "ce67c1449cb07d387775c5f60749563def1afdca128c307949470c42120b78a5",
+   "note": "\"weighs 221–538 […])\" matches the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "How tall it stands: about 25–30 cm",
+   "key_sha256": "573f987e48f6a449947e4de68c0a00dcba128d42c94faa062d19c6b543fa9400",
+   "note": "\"stands around 25 […] ... tall\": \"about\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It is mostly brown above, streaked with black, and white on the belly. Brown feathers stand up as a crest on its head.",
+   "key_sha256": "8f6aa8d873a2e870662702cddb49041ddd68128c023026a48074422a6cee1509",
+   "note": "The grounds say 'mostly brown with […]', 'the belly is white' and 'A crest of […]'. Leaving out the pink spots and the eye patch is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A foot has four toes. Two point forward and two point back.",
+   "key_sha256": "36ef5b57254f3d3bbd37ca16c90335b3d32bb60f5986510d1509621edb0f260d",
+   "note": "The grounds say 'four toes on […]'.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its home is dry and half-dry scrubland with scattered plants: they typically cover less than half the ground and stand under 3 m high.",
+   "key_sha256": "26689cff59f5e1933c88a45a4be169a6f5604ea79177ff095c49a07e3455b1cc",
+   "note": "The grounds say 'arid and semiarid […]'. The line keeps the hedge 'typically'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Up to 8,000 years ago it was a bird of thin forest, not of scrubby desert, as prehistoric remains suggest. Only afterwards did it take to dry country.",
+   "key_sha256": "437d414b5a481d4bbd62209d8325e77853e6eeda5169082ead677ccfba913654",
+   "note": "The grounds say 'Prehistoric remains indicate […]'. 'Up to' matches 'until', and 'suggest' is no stronger than 'indicate'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Small animals are its main food: lizards, young rattlesnakes, mice, scorpions, centipedes, small birds, insects and spiders, even black widows and tarantulas. It eats some plants too.",
+   "key_sha256": "63216b039543966345f203b55dbb3ed3d86298e7ec543ce6f356b01e454894e0",
+   "note": "The grounds say 'feeds mainly on […]', name the same list including black widows […], and add 'and some plants'. The line keeps both 'mainly' and 'some'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It is quick enough to run its prey down.",
+   "key_sha256": "93b70ca658df5832b95a149a0ac5258ec89fc6cb959121d9d744ad972c46fc77",
+   "note": "The grounds say 'uses its speed […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "76476024d366829d83ad14049a68ed950c698c7d9eb32eda3e4c89d67be8830c",
+   "note": "The grounds say 'lay three to […] matches 3–6 eggs.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p3/s4"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 20 days",
+   "key_sha256": "0f2bb070dd7f8e5d37b45eb217425b9287057651c37be5afb4f99c17c69fefae",
+   "note": "The grounds say 'which hatch in […]'.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p3/s4"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Male and female build together: he brings the material, she makes the nest. It is a compact platform of thorny branches, low in a cactus, a bush or something man-made.",
+   "key_sha256": "f3217c237e78ed42a15fd7c3375a5bbb676a44f4ff7e5e2cdcfb343a3570c2ce",
+   "note": "The grounds say 'Both birds build […]' and 'built low in […]'. Leaving out the lining and height is no fault.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p3/s1",
+    "wp:Breeding_and_nesting/p3/s2",
+    "wp:Breeding_and_nesting/p3/s3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book thought less of it: “a rather slight structure of twigs”, made “as if the birds were just learning how to build”.",
+   "key_sha256": "c84db695fed202fbc537cb266954f0c285bfdea1625c89bfdfb02ae94004141b",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, which reads 'a rather slight structure of twigs … as if the birds were just learning how to build'. The quotes are exact, and the kind of source and year are right. 'Thought less of it' is a fair contrast between 'slight' and the article's 'compact'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The 1903 book calls the eggs white, under a chalky film, and counts 2 to 12 in a nest, perhaps not all laid by one female.",
+   "key_sha256": "26cd519fe3225c042b691473edb03ac80922bbc786f459bcf08aed892861b542",
+   "note": "The 1903 Coues Key says \"white in ground color with an overlying chalky film\" and \"2 to 12 in a nest, perhaps not all laid by the same ♀\". The source kind and year match.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Like some other cuckoos, a roadrunner now and then lays eggs in another bird’s nest: a northern mockingbird’s, say, or a common raven’s.",
+   "key_sha256": "5f63d6c796f13d91e40129bcea3604c4a1650c777e142570bb847f1c3ee2986b",
+   "note": "\"Similarly to some […].\" The line keeps \"some\" and \"occasionally\", and gives the two birds as examples.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p4/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It often sunbathes, and in the morning that warms it up faster: back to the sun, wings apart, the feathers of its back and head ruffled so that the black skin under them takes up the heat.",
+   "key_sha256": "1921d0e6302bee463f35c29ef20e50ec8feacbb93b33babe417b20dce58bc33b",
+   "note": "\"frequently sunbathes\", \"In the morning […]\", \"Wings apart … ruffles the black […]\". Leaving out that the feathers also absorb heat is an omission, not a fault.",
+   "rests_on": [
+    "wp:Thermoregulation/p2/s4",
+    "wp:Thermoregulation/p2/s6",
+    "wp:Thermoregulation/p2/s7"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "night",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Energy saved at night: over 30%",
+   "key_sha256": "29485eb23c4a935ca5e96191bc238a51e140be0fac8917b376059c76980d7dd6",
+   "note": "\"At night, it […]%\". The figure, the hedge and the name match.",
+   "rests_on": [
+    "wp:Thermoregulation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In the hot season the bird keeps busy mostly from sunrise till mid-morning, and again from late afternoon into the evening. Through the hottest hours it rests in shade.",
+   "key_sha256": "7c7a79f96111c63f3336f0d5320cc77cb6090b1cdd1fd64b94d443c32eaa3641",
+   "note": "\"active mostly from […]\" and \"rests in the […]\". \"Mostly\" is kept.",
+   "rests_on": [
+    "wp:Thermoregulation/p1/s2",
+    "wp:Thermoregulation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "coo",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "The male’s cooing, heard from: 250 m",
+   "key_sha256": "b35d9fd8adbc832b761a2e4dc61ec8bfa15f66a1957bd5a7df2ae2d594b83e42",
+   "note": "The cooing is \"emitted by the […])\". The figure and its name match.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "shrill",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "The female’s shrills, heard from: 300 m",
+   "key_sha256": "ab5dc9cbcf795c672039c0e22b50424d78ea25e8ea3cf545e1595fbf03863f60",
+   "note": "\"Females give off […] … shrills … which can be […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Mexico and California are filled whole, though the book says less of Mexico. “About this map” lists the book’s words that are not drawn.",
+   "key_sha256": "fd8cd1efc081ee2ac751962bedca6a77957d6ea85b07f6310aa15ecc8dce7d40",
+   "note": "Mexico (\"S. through much of Mexico\") and California are both filled, so that part holds. The grounds do not show a section titled \"About this map\", and its \"Named in the book, not drawn\" list includes Nevada, Utah, Oklahoma and Texas, which are drawn, so it is not plainly a list of the book's undrawn words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It lives in the south-west of the United States and in northern Mexico, and it does not migrate.",
+   "key_sha256": "5f3e8a21577548b3e627126790bb71a836e1dfae0e0bfba4b9c70e7c331977cc",
+   "note": "\"found in … the Southwestern […]\" and \"The species is […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It is seen regularly in seven states of the United States and in a small part of Colorado; in Arkansas, Kansas, Louisiana and Missouri less often. Mexico has it in 18 of its states.",
+   "key_sha256": "e635ccbab5dcbf31213a3444fe7a6fd4dea6f25010402817983d8ec9fbf27b72",
+   "note": "The sentence names seven US states seen regularly (California, Texas, New […]) plus \"a small portion […]. It also lists eighteen Mexican states, from Baja California to San Luis Potosí.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Its main enemies on the ground are cougars, lynxes, bobcats and coyotes. From the air, red-tailed hawks and Cooper’s hawks hunt it.",
+   "key_sha256": "691ce7e46da65f7acb41ff303573071b166d724f514d8cae896f5474b7f7882b",
+   "note": "The grounds say the primary predators 'include' coyotes, bobcats, lynxes […] Cooper's and red-tailed hawks. The line drops 'include' and gives the list as complete ('Its main enemies on the ground are…').",
+   "rests_on": [
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The roadrunner kept evil spirits away: so believed some Pueblo peoples, the Hopi among them.",
+   "key_sha256": "3179e02eba5419fe4b2813f8179474cdaadf70c0bb232c736ecbe25a7ff21685",
+   "note": "Matches 'Some Pueblo Native […]'. The hedge 'some' is kept.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A long-running Warner Bros. cartoon series has two main characters: the Road Runner and Wile E. Coyote. It began in 1949.",
+   "key_sha256": "3f63389c0066883e5a6b708553d301ac0d0017ff8896d135009916e9dcaf7023",
+   "note": "Matches 'two main characters … of a long […]'.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Real coyotes are among the animals that hunt roadrunners.",
+   "key_sha256": "568ddc22816195e76f1663f5c61c0880a85f1db3eac94e4930c3a3ac6d2cc330",
+   "note": "Coyotes are named among the 'ground predators' in 'The primary predators […]…'. 'Among the animals' keeps the list open.",
+   "rests_on": [
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A New Mexico cave gave up the oldest roadrunner fossil known, put at 33,500 years of age.",
+   "key_sha256": "3f9eb39a75d8b63a19447f029177905b044381ae0a558e45d176961d2a912f52",
+   "note": "Matches 'The oldest known […]'. 'Put at' keeps the estimate.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In English, Geococcyx californianus is the “earth-cuckoo” of California.",
+   "key_sha256": "fac327f291235cf35f9bdf8ce130e87b640fdc4b5d9e175915dc0ef69db09e6a",
+   "note": "Matches 'The scientific name […]\"'. The line only rewords it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It is also called the ground cuckoo, the snake killer and the chaparral cock.",
+   "key_sha256": "d01ad1d60321b417a37233de63f93ad92a7e7fb5afe2b065e14e9a3381fa2057",
+   "note": "Matches 'also known as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Among the names a 1903 book lists: Ground Cuckoo, Chaparral Cock, Road Runner, Snake Killer, Lizard Bird, Churca and Paisano.",
+   "key_sha256": "bf0e9a122528b0b99f19fd076b190af46e5cc54c52558519261ef741a54b1637",
+   "note": "Coues, Key to North American Birds, 1903, p. 605 lists 'Ground Cuckoo. Chaparral Cock. Road Runner. Snake Killer. Lizard Bird. Churca. Paisano.' The book and year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "New Mexico has made the roadrunner its state bird.",
+   "key_sha256": "828e05e5b15278d0007bff7adbb05e2afc47957298637e5113e0cfb3f5c6a06e",
+   "note": "Matches 'The greater roadrunner […]'.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "801",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird from people, or whether its numbers rise or fall. Read for it: Wikipedia, “Greater roadrunner”, the revision of 12 October 2026: no sentence speaks of either; one names the animals that hunt it, which the page shows. Wikidata, item Q634804, revision 2569311290: the status alone. Coues, 1903, vol. 2, pp. 605–607: calls it a common resident, and says nothing on either.",
+   "key_sha256": "244dae717bd1f8758d07db12896f05035d48fbf4e10d4d88acf6443802102472",
+   "note": "No sentence, list or box row gives a threat from people or a rise or fall in numbers. 'Human transformation of […]' is named only as a reason for a range shift northeast, and the box gives only Least Concern and Secure (NatureServe). Wikidata holds only the status (plus a range-map image), and Coues says 'a common resident in most of its U. S. range'."
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "No bird that can fly has been clocked running faster than the roadrunner. The ostrich is much larger and cannot fly at all.",
+   "key_sha256": "6b3ed914a4048ddc0a893e61f57d8445e69227501d207f2fa17a1f4e496b470f",
+   "note": "Grounds: \"the fastest running […].\" The line adds no figure and keeps both claims.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "No other cuckoo of the Americas is as large.",
+   "key_sha256": "5df04abc01fef04d3b04fd29044dda24a4dd6089e68b46e892ca94b4e851bf1e",
+   "note": "Grounds: \"is the largest […]\". \"No other cuckoo of the Americas is as large\" says the same.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "A snake stands for “reptiles”, a beetle for “insects” and cherries for “fruits”. The three words are a 1903 book’s.",
+   "key_sha256": "97492c9702dfd53fe5df83e811e490f9bd3324e61214a1e528118a2cde451a83",
+   "note": "The 1903 Coues book says \"feeds on fruits, reptiles, insects\". The readers saw a snake, a (scarab) beetle and cherries, which match the line.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Hers, up to 22 short shrills, sound like a coyote’s squeals.",
+   "key_sha256": "209cf41345b906b01fc010a6419cee7fd20992be1fd1c36a97c2fe959bf28377",
+   "note": "Grounds: \"Females give off […]\". The hedge \"up to\" is kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “Western U. S., southerly”, and the map does not draw it: a region of the United States named as a whole; the map does not fill the whole land for it, only single states, which the legend lists.",
+   "key_sha256": "22d5871aabec13547899ffc7dbf7229945c4e17e6f2545741520dcce8c39c66e",
+   "note": "The book's \"Western U. S., southerly\" names a region as a whole. The map's legend lists single states only (California, Arizona, New Mexico, Texas, Oklahoma, Nevada, Utah).",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “to Oregon, and in the interior to Nevada, Utah, Colorado, and southwestern Kansas; E. to portions of Oklahoma and western and southeastern Texas”, and the map does not draw it: limits: the book says how far north and how far east the bird goes; of these states Nevada, Utah, Oklahoma and Texas are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "cf980be8844404c7827d3e1b4fec18f90810da3d96757c279cc872aeaf13279c",
+   "note": "The book's \"N. ... to Oregon ... Nevada, Utah, Colorado, and southwestern Kansas; E. to portions of Oklahoma ... Texas\" gives northern and eastern limits. Nevada, Utah, Oklahoma and Texas are filled under Lives from Wikipedia's \"seen regularly in […] ...\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “including Lower California”, and the map does not draw it: the peninsula lies inside Mexico, which is already filled.",
+   "key_sha256": "697686fa6d60ec916161355f31194125d44c5c98a0b6936204d661870d6894ec",
+   "note": "The book says \"S. through much of Mexico, including Lower California\", which places the peninsula within Mexico. The map lists Mexico under Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903 and, for six states, from a sentence of Wikipedia’s. The United States is filled in seven states only; Mexico whole, though the lines below place the bird in its north. Arkansas, Kansas, Louisiana and Missouri, where it is seen less often, are not filled; nor is Colorado, where it has a small part; nor are the Americas as a whole, of whose cuckoos it is the largest.",
+   "key_sha256": "2b3e8a7a69552d61823031ce42c6424e9429815ba7701c9d50f02722f8d08160",
+   "note": "The map lists California and Mexico (from the book) and Texas, New Mexico […] and Utah (six, from Wikipedia), which makes seven US states. Wikipedia says \"less frequently in […] the page's own line says \"northern Mexico\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “through California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b4cc267754638122bc262078633b68d0fbd0d936c21f2f5fe7132da7872cdcd5",
+   "note": "The book says \"N. in the Pacific coast region through California to Oregon ... a common resident\": the range runs through California, not merely to it. The book may mean only the coastal part, which is allowed under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through much of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "874787e88955eaf3d0df3dfaf1a3dc4599c2ef76bbd6dab760aacf4cfdd7e68c",
+   "note": "The book says \"S. through much of Mexico\", so the bird is found there. The book means only a part (\"much of\"), which is allowed under the rule; the page fills Mexico whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Arizona”, “New Mexico”, “Texas”, “Oklahoma”, “Nevada” and “Utah” are filled and listed under “Lives”, for these words of Wikipedia’s: “Texas, New Mexico, Arizona, Nevada, Oklahoma, Utah”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0009c3cf7e05c99b4494ffab64a582deee15343aaea429b52306a5fbe6030814",
+   "note": "The sentence says 'It can be […]' with no hedge. Only Colorado ('a small portion') and the 'less frequently' states are hedged, and neither is filled here.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The cuckoo that runs",
+   "key_sha256": "ff6be58d5305056a0d9857a26b0fc804b1c25872a7691b77805258562b1df294",
+   "note": "The grounds call it 'a long-legged […]' that 'spends most of […]'. 'The cuckoo that runs' claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Locomotion/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d0a2380f7ef9879c406254684398ec642ff305b3b92e350dcdc0368b2321fbc3",
+   "note": "The row stands beside 'about 52–62 cm', and the sentence says 'about 52–62 […]'. So the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "dde2d45319853af4666a3b4c85bc61ca3f9529d9f80208b94716c81e942d7e7e",
+   "note": "The row stands beside '43–61 cm', and the sentence says 'has a 43 […]'. So 'wings, spread' is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "803c71318a7a1df51ec9a0356d8279b5f1823eb7b34fa2eeabeed206e9257643",
+   "note": "What stands under the title is length, wingspan, weight, height, plumage, crest and toes, all from the grounds. Those are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "6a93a081c2237c65e376930ae9bf8f1e992182064152f29fc0c4bf58b93c93da",
+   "note": "The quotation is cited as Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 606. That is a book of 1903.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The body cools down to 34 °C; before, it was at 40 °C.",
+   "key_sha256": "ef51f22a1b8290bb4cdffac6684b20730fe72ce6e88dea3e3f56ea97ca5c5b88",
+   "note": "The sentence reads 'At night ... lowering its body […])'. The line stands under the figure named 'Energy saved at night', so the night is given beside it.",
+   "rests_on": [
+    "wp:Thermoregulation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f1bb844be5cd137621365bbc9e54d7021c0157c10c8d8ef52383379ebc737a2e",
+   "note": "Under the title stand sunbathing, energy saving at night and the hours of activity, which are behaviour. The cooing heard at 250 m and the female shrills heard at 300 m are voice.",
+   "rests_on": [
+    "wp:Thermoregulation/p2/s4",
+    "wp:Thermoregulation/p2/s6",
+    "wp:Thermoregulation/p2/s7",
+    "wp:Thermoregulation/p2/s3",
+    "wp:Thermoregulation/p1/s2",
+    "wp:Thermoregulation/p1/s3",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Conservation and enemies",
+   "key_sha256": "3928a1a6872a293ce519d417a66469f195f900196ec3ac9f7b70537076a81d78",
+   "note": "Under the title stand the Wikidata IUCN status 'least concern' and the 'primary predators […]', which are conservation and enemies.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "Mexico and California are filled whole, though the book says less of Mexico.",
+   "key_sha256": "c91b771cfdd8e16ce911a71a046286a4c80baa232ca598b774365ebb5f53af36",
+   "note": "The map's words show California and Mexico both filled as Lives. The book says \"through California\" but only \"S. through much of Mexico\", so the line rightly says the book claims less of Mexico.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "Its main enemies include cougars, lynxes, bobcats and coyotes on the ground, and red-tailed hawks and Cooper’s hawks from the air.",
+   "key_sha256": "d103be3a3d7bec07c2defdb1dad6a632b5600ab3d7ec266b9f2de38ebcfc334e",
+   "note": "\"Primary predators\" is fairly rendered as \"main enemies\". The four ground predators (coyotes […], cougars) and two aerial ones (Cooper's hawks, red-tailed hawks) match the sentence.",
+   "rests_on": [
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geococcyx californianus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "Conservation and enemies",
+   "key_sha256": "b2dd84aba6042717499ca33be745ab4b0db4532308348bc86c0dddb4d72b080c",
+   "note": "The title stands over a Red List status (Least Concern, from Wikidata with an IUCN reference) and a line on predators. \"Conservation and enemies\" claims nothing beyond these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Predators/p1/s1"
+   ]
+  }
+ ]
+}

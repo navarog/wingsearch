@@ -1,0 +1,26 @@
+{
+ "bird": "Neochen jubata",
+ "files": {
+  "sections/wikipedia/Orinoco_goose.html": {
+   "url": "https://en.wikipedia.org/wiki/Orinoco_goose",
+   "fetched": "2026-12-08T00:12:13Z",
+   "bytes": 158180,
+   "sha256": "a544075b218cc2b50648903cfcf1098fb6968875cca1fff65305981b1726db1e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q905268.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q905268.json",
+   "fetched": "2026-12-05T05:34:00Z",
+   "bytes": 124534,
+   "sha256": "3a6cd0595735eaf586c447a8685e57d1b5dfa386b8bc0277714a8003d2fad9c5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q905268.html": {
+   "url": "https://www.wikidata.org/wiki/Q905268",
+   "fetched": "2026-12-08T00:12:24Z",
+   "bytes": 451245,
+   "sha256": "94effbb11271e774838ca8953d9078557706d7220b8a7b230db7f3ec225b3fdb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

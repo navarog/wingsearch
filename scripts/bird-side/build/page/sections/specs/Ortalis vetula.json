@@ -1,0 +1,800 @@
+{
+ "bird": "Ortalis vetula",
+ "slug": "plain-chachalaca",
+ "name": "Plain Chachalaca",
+ "sources": {
+  "wikipedia": "Plain_chachalaca",
+  "wikidata": "Q772929"
+ },
+ "why": [
+  "The lead is the call: the article has a loud chorus of several birds, morning and evening, and the 1903 book writes the syllables out and calls the bird very noisy. No source says in so many words that the bird is named for its call, so the title speaks of the chorus alone. The page has no picture, because the packet names no figure of the book.",
+  "The book’s entry is short and is of one form, the bird of Texas, so each line from it is told as of the form that book knew and called the Texan Guan, found from Mexico to Texas; its measures name no unit and stand in the book’s own words. Where the article gives numbers they are drawn: the weights of male and female on one ruler with Wikidata’s birth weight. The map is the book’s Mexico and Texas, with three lands of Central America from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The loud chorus",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its call is loud and harsh. Often several birds give it together, as a chorus with a rhythm.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:lead/p3/s1",
+      "from": "RAW-pa-haw",
+      "to": "cha-cha-LAW-ka"
+     },
+     "lead_in": "The call, as Wikipedia writes it"
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book wrote of one form of this bird, found from Mexico to Texas, and called that form the Texan Guan, or Chachalaca. It says the form is very noisy in the breeding season, April to June.",
+      "on": [
+       "H:s",
+       "range1",
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "nest1",
+      "from": "reiterating the syllables",
+      "to": "loud hoarse tone."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Early mornings and evenings are the main times for the chorus. The birds usually call from high in the trees.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "48–58",
+        "unit": "cm",
+        "as": "48–58 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book, of its Texan Guan, with no unit named:",
+        "stat": {
+         "id": "len-book",
+         "word": "size2",
+         "from": "Length 22.00–24.00",
+         "to": "Length 22.00–24.00",
+         "also": [
+          "H:s"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "468–794",
+         "unit": "g",
+         "as": "468–794 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "439–707",
+         "unit": "g",
+         "as": "439–707 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Wikidata’s birth weight",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Males are larger on average, but the two spans overlap, and male and female look the same. The last row is a single figure of Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is roughly as big as a common pheasant, with a long neck and a small head.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A patch of bare skin on its throat turns deep red in the breeding season, in males and females alike.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Grown birds are greyish on the head and neck, and dull olive-brown on the body and wings.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book says the tail of its Texan Guan is lustrous green, tipped with greyish white except on the middle pair of feathers.",
+      "on": [
+       "size1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forests, dry ones and moist ones, especially where scrub and savanna are mixed in.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It also lives where people have changed the land: in orchards, in croplands, and in the parks and gardens of suburbs.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Unlike other birds of its family, it can adapt to the scrub that grows up once tropical rainforest has been cleared.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Found as high as",
+       "stat": {
+        "id": "alt",
+        "fig": "1,850",
+        "unit": "m",
+        "as": "1,850 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats fruit, figs and the fruit of palms among them, and also seeds, leaves and flowers. It feeds up in the trees or down on the ground.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The food found most often was buds and small fruits of pigeon-berry. Berries of anacua and of coyotillo came next.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Where crops such as cucumbers and tomatoes grow, it is a pest at times.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four white eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book, of its Texan Guan:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "eggs 3–4, rarely 5",
+         "to": "eggs 3–4, rarely 5",
+         "also": [
+          "H:s"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "A whole nest across, on average",
+       "stat": {
+        "id": "nest-w",
+        "fig": "22",
+        "unit": "cm",
+        "as": "22 cm",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It lines its nest with leaves. The nest itself is a shallow saucer, made out of plant fibres and twigs and set in thick growth.",
+      "on": [
+       "wp:lead/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Nests sit in trees, big shrubs or vines, between 5 and 35 feet up.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white to cream in colour, and their shells are rough.",
+      "on": [
+       "wp:lead/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book says of its Texan Guan: the nest is a slight structure, in bushes; the eggs are large for the bird, with a thick and very hard shell like a Guinea Fowl’s.",
+      "on": [
+       "nest2",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "The early wet season is typically its time for breeding.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually lives in groups, of 15 birds at the most. It is secretive and wary.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "When in danger it prefers to run fast along the ground, or to leap and glide through tangles of brush.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is mostly active by day, above all in the evening and on cool mornings. While the day is hot it is mostly inactive.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Besides the loud call, it has peeping whistles and cackles too.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "MEX",
+       "US-TX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Mexico to Texas",
+       "to": "abounding in some localities"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the Lower Rio Grande Valley",
+       "to": "the Lower Rio Grande Valley"
+      },
+      "why": "the valley of a river; no area of the map’s set has that name, and Texas, where the book places the valley, is filled whole"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mexico and Texas are filled whole. Of Texas the book names only the Lower Rio Grande Valley, which is not drawn by itself.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BLZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Belize"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Guatemala"
+     }
+    },
+    {
+     "area": "HND",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Honduras"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Mexico and Texas are filled from a book of 1903; Belize, Guatemala and Honduras for a sentence of Wikipedia’s. That sentence names only the north of Guatemala and of Honduras, and of Mexico only the eastern coast and the Yucatán Peninsula. Not filled: Nicaragua, which the range just enters in the north; Costa Rica, where one small group lives apart; Georgia, where the bird was brought to three islands.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from the north of Honduras and of Guatemala, through Belize and the Yucatán Peninsula, up Mexico’s eastern coast to the lower Rio Grande in Texas. It also just gets into Nicaragua, in the north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "One small group lives apart from the rest, on the Nicoya Peninsula in the north of Costa Rica.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People brought it to three islands on Georgia’s coast and to San Patricio County, Texas. It is established there now.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The Red List of 2006 gave its numbers as 500,000 to 5,000,000 birds.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People hunt it only for subsistence, that is, for their own food. The Mayan people of southern Mexico do so, for example.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The subspecies of Útila Island has sometimes been put on lists as extinct. Surveys done recently confirmed that it is still there.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some people describe the calls of chachalacas as irritating noise, like a group of men having an argument.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A pair or a family group roosts together in a tree. The birds usually sit on a branch, often so close that they touch, all facing one way.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "quote": "habits1",
+      "from": "A notable bird",
+      "to": "in this country."
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "So a 1903 book on North American birds puts it. The same book says the bird is easily domesticated, and is said to be used as a game fowl.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book explains the second word of its scientific name: vetula is Latin for “a little old woman”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It belongs to one family with the other chachalacas, the guans and the curassows: the Cracidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The white-bellied chachalaca is a relative, and so is the West Mexican chachalaca. Both were once counted as subspecies of the plain one; today all major authorities treat them as species of their own.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "a count of the birds, with the Red List of 2006 named as where it comes from: it states no status, and its year is older than the edition Wikidata’s status rests on; the count stands as a line of Conservation"
+  },
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "says in three words that the bird is not threatened, which is what Least Concern means; no list and no year are named"
+  },
+  {
+   "on": "wp:Conservation/p1/s4",
+   "why": "of one subspecies alone, on an island: put down as extinct by some lists and found alive by surveys; no status of the species, and no year; told as a line of Conservation"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "By volume, the plants it eats most include coyotillo, Mexican ash, pigeon-berry and cedar elm.",
+   "on": [
+    "wp:Behavior/p2/s1"
+   ],
+   "why": "four plant names a child will not know; the foods found most often stand in a line of Food"
+  },
+  {
+   "say": "Male and female both arrange the stuff of the nest.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "Nesting has its four tiles; the width of the nest is taken from the same sentence"
+  },
+  {
+   "say": "A 1903 book also measures the “extent” at 24.00–28.00, the wing at 7.50–9.00, the tail at 9.00–11.00 and the tarsus at 2.00 or more.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit, and “extent” and “tarsus” would need explaining; the book’s length stands under “How long” in its own words"
+  },
+  {
+   "say": "A 1903 book calls the eggs oblong-oval, buff-coloured or creamy-white, averaging 2.35 × 1.65.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the egg’s measure names no unit; the article’s white to cream stands for the colour, and the book’s shell and clutch are shown"
+  },
+  {
+   "say": "A 1903 book describes the bird as dark glossy olivaceous, paler and tinged with brownish-yellow below, plumbeous on the head; bill and feet plumbeous, iris brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "hard words for a child of ten; the article’s colours stand in a line, and the book’s tail under it"
+  },
+  {
+   "say": "Its belly is pale to ochre; the eye is brown, the bill black, and dull grey is the colour of the feet and of the skin round the eye.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; Size and look has two lines on the look already"
+  },
+  {
+   "say": "Wikidata gives its daily rhythm as diurnal.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the article’s sentence says the same with more detail and stands in Behaviour; the item names its source only by an item number"
+  },
+  {
+   "say": "Animal food turned up in just four birds: small snails, caterpillars and one lace bug, presumably swallowed by chance along with plants.",
+   "on": [
+    "wp:Behavior/p2/s3"
+   ],
+   "why": "left out for length; the lines of Food name plants alone, as the article’s own count nearly does"
+  },
+  {
+   "say": "In Mexico their ranges overlap a little, yet no hybrids between them have been reported.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length; it speaks of the two relatives as much as of this bird"
+  },
+  {
+   "say": "Its blackish tail has a green gloss and a buff-white tip.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the 1903 book’s words for the tail stand on the page and say nearly the same"
+  },
+  {
+   "say": "Wikidata has a weight of 563 g, marked as an adult weight.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside the article’s spans for both male and female, which stand on the ruler; left out for length"
+  },
+  {
+   "say": "In Texas the chachalaca is looked on as a game animal.",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "left out for length, and so that it does not stand beside the 1903 book’s “game fowl”, which may mean another thing"
+  },
+  {
+   "say": "It is host to a parasitic worm, Dispharynx nasuta.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "not a fact for a child’s page"
+  },
+  {
+   "say": "The birds of Costa Rica are counted with the first-named subspecies, have also been put with the white-bellied one, and could be a subspecies not yet named.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a question of classification; Range says only that the group lives apart"
+  },
+  {
+   "say": "The article counts five subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "left out for length; the article lists them in a list, which a page does not cite"
+  },
+  {
+   "say": "On parts of the North American mainland where it was introduced, it is considered invasive.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "left out for length; the sentence does not say which parts"
+  },
+  {
+   "say": "It uses many kinds of place: primary and secondary forest, forest edges, forest along rivers, thorny scrub and shrubland.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "left out for length; the first line of Habitat gives the forests and the scrub"
+  },
+  {
+   "say": "The country where it breeds is tropical or subtropical; the stretch starts at the mesquite thickets of the Rio Grande Valley.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "Range tells the same stretch from the fuller sentence of the article’s section on distribution"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The book (Coues, 1903) enters one form only, the bird of Texas, under the names Texan Guan and Chachalaca. The lead says once that the book wrote of one form, found from Mexico to Texas, and gives its old name; every later line from the book is told as of “its Texan Guan” and rests on the heading beside its own passage. The passage of the range is cited only where it must be (the lead, the map): by chance it shares a row of six words with a sentence of the article, and every box that shows it adds to the count of Wikipedia’s words on the page (the checker was red at 61 words while five more lines cited it).",
+  "The length: the article has 48–58 cm; the book has 22.00–24.00 with no unit in the passage. Read as inches that is about 56 to 61 cm, the upper end of the article’s span and a little over it. The article’s figure stands on the face, the book’s under it in the book’s own words, with a label that says no unit is named.",
+  "The wingspan: the article gives none. The book’s “extent 24.00–28.00” names no unit and is not shown (it is among the candidates); the game card prints 66 cm, and a page shows only the card’s nest. No note of a wingspan “not found” is made, since the book’s passage has one.",
+  "Weights: the article’s spans for male and female stand on a ruler, with Wikidata’s 55 g, marked as a birth weight (it names a paper as its source). Wikidata’s 563 g, marked as an adult weight, lies inside both spans and is among the candidates.",
+  "The clutch: the article says two to four in two places; the book says 3–4, rarely 5, of its Texan Guan. Both are shown.",
+  "The nest: the article has it in vines, large shrubs or trees, at 5 to 35 feet (it gives no metric figure, so the line keeps feet); the book has it in bushes. Both are shown.",
+  "The eggs’ colour: the article says white to cream in its opening and white in its section on breeding; the book says buff-coloured or creamy-white. The page says white to cream.",
+  "The breeding season: the article says early in the wet season (a line of Nesting), the book April to June for the bird it knew (in the lead, with the noise). They need not disagree.",
+  "The range inside the article: its section on distribution has the bird along Mexico’s eastern coast, on the Yucatán Peninsula and in the north of Guatemala and Honduras; one sentence of its opening has it in the lowlands of the Pacific side, between Chiapas and the north of Nicaragua. The two do not fit well. The page follows the section on distribution and takes from the opening only that the birds of Costa Rica live apart.",
+  "The map, the book: the words for the range run from one land to another. They are read as two lands where the bird is (the entry is of the bird of Texas, and the valley named is a part of Texas), not as two limits; both are filled whole by the rule of names, and the valley is listed as not drawn. The second reader read both fills true. Words of the same shape (one land “to” another) can also be read as two limits and left undrawn; the builder may want to rule on it.",
+  "The map, Mexico: filled whole for the book’s one word, though the article names only its eastern coast and the Yucatán Peninsula; the line under the map says so. The article says two birds once counted as subspecies of this one are species of their own today and overlap with it slightly in Mexico; it names Mexico for this bird too, so the ruling on birds counted apart (C, 7 Dec 2026) takes nothing away.",
+  "The map, Central America: Belize is filled as a land named; Guatemala and Honduras whole for their northern parts (clause “part”). Nicaragua is left unfilled: the sentence has the range only just entering one part of its north, a small part beside the land, and the ruling of 7 Dec 2026 lets a writer leave such a land plain with a line under the map. Costa Rica is not filled (a small group cut off from the rest) and Georgia is not filled (three islands where the bird was introduced).",
+  "The status: Wikidata’s Least Concern rests on the Red List’s edition 2021.3. The article names the Red List of 2006 only as the source of a count of birds, says in a short sentence that the bird is not threatened, and tells of one subspecies that some lists had as extinct. None states another status of the species or a newer year; the three are named in status_read, and the status tile has no second line.",
+  "The game fowl: the book says the bird is said to be used as a game fowl; the article says that in Texas it counts as a game animal. The two may not mean the same thing. The book’s words stand among the fun facts, as the book’s; the article’s sentence is among the candidates.",
+  "The calls: the sentence about men arguing speaks of chachalaca calls and does not name this species; the fun fact keeps that wording.",
+  "Food pictures: “fruits” under the cherry (a stand-in, named under the pictures), “seeds” under the grain and “berries” under the blackcurrant are pairs that a reader of pictures has held before.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: 57 statements and about 1,080 words on the face, above the 500 to 800 aimed at; the map with its legend and its line takes over 200 of them. Eighteen further facts were weighed and stand under candidates."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus cornix",
+ "files": {
+  "sections/wikipedia/Hooded_crow.html": {
+   "url": "https://en.wikipedia.org/wiki/Hooded_crow",
+   "fetched": "2026-12-07T20:32:27Z",
+   "bytes": 362503,
+   "sha256": "34eea6665fb6ece27876af3c6939581a2941841141732aff5b19adf174b28a04",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25405.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25405.json",
+   "fetched": "2026-12-05T02:54:03Z",
+   "bytes": 165166,
+   "sha256": "6d691d9fde1770f9b22aeaf073a4c82faf2bc18415e74c89cedbc40bb85c6d45",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25405.html": {
+   "url": "https://www.wikidata.org/wiki/Q25405",
+   "fetched": "2026-12-07T20:32:32Z",
+   "bytes": 588418,
+   "sha256": "1d45b578aae99a31f0537928f4c6672bb37e423279efc0e018f24be992e5d0fc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

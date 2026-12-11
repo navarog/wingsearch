@@ -1,0 +1,847 @@
+{
+ "bird": "Turdus migratorius",
+ "slug": "american-robin",
+ "name": "American Robin",
+ "sources": {
+  "wikipedia": "American_robin",
+  "wikidata": "Q460967"
+ },
+ "why": [
+  "The lead is how many robins there are and how well people know them: the article counts no land bird of North America in greater numbers, and the book of 1840–44 says that every one knows the Robin and his song. The book’s account has no figure among its text, so the page has no picture.",
+  "Where the sources give numbers that can be drawn they are: the length against the spread wings, the average life against the oldest wild bird. The two shares of its food stand in a line, for the article’s hedge covers both and a figure could carry it for one only. The book’s one line of measures names no unit and is not shown. The map takes seven states from the book, and Alaska and Canada from the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Robins by the million",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "By a database of 2019, no land bird of North America is more numerous than the American robin, with 370 million birds.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1840–44 already counted it a bird that everybody knew:",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "nest1",
+      "from": "Every one knows",
+      "to": "his song."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The robin is taken for a sign of spring.",
+      "on": [
+       "wp:In_culture/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Robins tend to travel with the line where the average temperature is 3 °C: north in spring, and south again in autumn.",
+      "on": [
+       "wp:In_culture/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long (eastern birds)",
+       "stat": {
+        "id": "len",
+        "fig": "23–28",
+        "unit": "cm",
+        "as": "23 to 28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread (eastern birds)",
+       "stat": {
+        "id": "span",
+        "fig": "31–41",
+        "unit": "cm",
+        "as": "31 to 41 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "77",
+        "unit": "g",
+        "as": "about 77 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "Both are of the eastern subspecies; the article gives the others a similar size."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown robin is brown on the back. Its breast is reddish-orange, anything from a rich maroon red to a peachy orange.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A female tends to be less bright than a male; a book of 1840–44 gives her paler tints.",
+      "on": [
+       "wp:Description/p2/s1",
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in woodland, and also in more open farmland and in towns.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Nesting close to people’s homes does not trouble it.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "A book of 1840–44 says the nest is frequently placed on a level branch of an apple-tree.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "word": "food2",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”. “Berries” and “fruits” are a book’s words (1840–44); “caterpillars” is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food0",
+      "say": "As a rule, small invertebrates (mainly insects) make up about 40 percent of its food, and wild and grown fruits and berries about 60 percent.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts soft-bodied invertebrates mostly on the ground. It spots a worm with its eyes, or sometimes hears it, then pounces and pulls it out.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A book of 1840–44 has it eating snails and worms in spring and summer, berries and fruits in winter.",
+      "on": [
+       "food5",
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five cyan-colored eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "from four to six",
+         "to": "from four to six"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "hatch",
+        "fig": "14",
+        "unit": "days",
+        "as": "14 days",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest alone, most often in a thick bush or where two branches of a tree fork, 1.5 to 4.5 metres above the ground.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Outside are twigs, paper, feathers and long, coarse grass. Inside she smears mud and pads it with soft things such as fine grass.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are cyan in colour. A book of 1840–44 calls them a beautiful bluish-green, without spots.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood1",
+      "say": "Few North American birds lay their eggs as early. Normally the robin has two or three broods in a breeding season, April to July, and builds another nest for each.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and song",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is active mostly by day. In its winter quarters it gathers at night in big flocks, which roost in trees in hidden swamps or thick growth.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "The male’s song is complex and goes on almost without a break. People commonly call it a cheery carol.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "Robins often sing among the earliest of the songbirds, at dawn or hours before it, and among the last when evening comes.",
+      "on": [
+       "wp:Vocalization/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A book of 1840–44 says the male often courts on the ground. Its writer often saw him at earliest dawn on a May morning, strutting round the female as pompously as a pigeon.",
+      "on": [
+       "habits4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-LA",
+       "US-FL",
+       "US-GA",
+       "US-NC",
+       "US-SC"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "habitat4",
+       "from": "Louisiana, the Floridas",
+       "to": "the Carolinas"
+      }
+     },
+     {
+      "area": [
+       "US-MA",
+       "US-ME"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habitat4",
+       "from": "winters of Massachusetts and Maine",
+       "to": "winters of Massachusetts and Maine"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat4",
+       "from": "from North Carolina",
+       "to": "the 56th degree of north latitude"
+      },
+      "why": "a limit (“from … to”): the book says between which ends it breeds, east of the mountains, and one end is a line of latitude"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat4",
+       "from": "from the lower parts of Kentucky to Canada",
+       "to": "from the lower parts of Kentucky to Canada"
+      },
+      "why": "a limit (“from … to”): the book says between which two lands it is found all year, west of the mountains"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest8",
+       "from": "from the Texas",
+       "to": "the Columbia river"
+      },
+      "why": "limits (“from … to”) of the breeding range: a land named as one end, a line of latitude, a coast and a river"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Florida is filled for the book’s “the Floridas”, both Carolinas for “the Carolinas”. The book’s words that tell the range by its ends (“from … to …”) fill nothing.",
+    "on": [
+     "habitat4",
+     "nest8"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-AK",
+      "CAN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Alaska",
+      "to": "Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "A book of 1840–44 fills seven states; a sentence of Wikipedia’s fills Alaska and Canada. The words “most of North America” fill nothing: of the United States only eight states are filled. Mexico, an end of the range in the first two lines below, would stand apart from the filled lands and is left plain.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds over most of North America: south from Canada and Alaska as far as Mexico and the north of Florida.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most robins winter south of Canada: along the Pacific Coast, and in the stretch between Florida, the Gulf Coast and central Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1840–44 says flocks stay all winter even in snowy Massachusetts and Maine, while thousands move to Louisiana, the Floridas, Georgia and the Carolinas.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The robin has a very wide range and a large population, and its numbers appear to be holding steady.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People once killed robins for their meat. Now a law protects the bird wherever it lives in the United States.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The average life",
+        "stat": {
+         "id": "life",
+         "fig": "2",
+         "unit": "years",
+         "as": "about two years",
+         "on": [
+          "wp:Breeding/p4/s8"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The oldest wild robin known",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "14",
+         "unit": "years",
+         "as": "14 years",
+         "on": [
+          "wp:Breeding/p4/s8"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Pyracantha berries that have fermented draw robins in flocks. A bird that has eaten enough behaves as if drunk: it may fall over while it walks.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A robin can find an earthworm under the ground just by listening, experiments have shown.",
+      "on": [
+       "wp:Diet/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1840–44 says a robin will follow its owner and come to his call, and reports robins kept for nearly twenty years.",
+      "on": [
+       "voice14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name comes from the European robin, for its breast is reddish-orange. The two birds are not close relatives.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus named it Turdus migratorius in 1766. In Latin turdus is a thrush, and migrare means to migrate.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A book of 1840–44 calls it the American Robin or Migratory Thrush.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its eggs gave their name to a colour: robin egg blue.",
+      "on": [
+       "wp:In_culture/p3/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1840–44 sums up its measures in one line, “Male, 10, 14. Female, 9, 13.”, and prints no unit with it.",
+   "on": [
+    "size9"
+   ],
+   "why": "the print names no unit, so the line can be no figure; as bare numbers it tells a child nothing"
+  },
+  {
+   "say": "The writer of the book of 1840–44 stepped ashore in Labrador, and the first land bird he saw was a Robin; its notes were the first sound that met him.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long, and Labrador is a land the map cannot draw by itself"
+  },
+  {
+   "say": "In Labrador the book’s writer saw robins feed on small shells, which they probed or broke with ease.",
+   "on": [
+    "food5"
+   ],
+   "why": "the page ran long; the book’s food line keeps snails, worms, berries and fruits"
+  },
+  {
+   "say": "By the book of 1840–44 its migrations are irregular: it moves in loose flocks, high up, several hundred miles at once, when food is wanting or the weather is severe.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; Range keeps the book’s winter states"
+  },
+  {
+   "say": "The book of 1840–44 says people cherish and protect the robin, except in the shooting season.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the line on the law says that robins were once killed for meat"
+  },
+  {
+   "say": "The book’s nest: dry leaves, grass and moss, bound inside with a thick layer of mud and roots, lined with straw and fine grass.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the article’s line names the stuff of the nest, mud included; Nesting is full"
+  },
+  {
+   "say": "The book of 1840–44 gives two broods a season as the usual number.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the article’s two or three broods stand on the face; told in the doubts"
+  },
+  {
+   "say": "Its winter home is much like its breeding home, with more open ground.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In towns robins gather on a lawn that has just been mown, or where a sprinkler runs.",
+   "on": [
+    "wp:Diet/p2/s6"
+   ],
+   "why": "the page ran long; Habitat keeps the nest beside people’s homes"
+  },
+  {
+   "say": "A grown robin’s main enemy is the house cat; hawks and snakes hunt it too. A flock that feeds can be watchful, each bird minding how the others react.",
+   "on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2"
+   ],
+   "why": "the page ran long; Behaviour keeps the roost, the song and the courting"
+  },
+  {
+   "say": "Bird banders found that a quarter of young robins live through their first year.",
+   "on": [
+    "wp:Breeding/p4/s7"
+   ],
+   "why": "the page ran long; the ruler of the life span shows how short most lives are"
+  },
+  {
+   "say": "The young go from the nest two weeks after they hatch.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the page ran long; the days to hatching stand as a figure"
+  },
+  {
+   "say": "Rare strays reach western Europe; Great Britain had 30 on record when 2024 ended.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a land of stray birds, which the map does not fill; Range is full"
+  },
+  {
+   "say": "Robins tagged in Alaska travel up to 3.5 times as far between the seasons as robins tagged in Massachusetts.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "one study’s finding; the page ran long"
+  },
+  {
+   "say": "Cowbirds lay eggs in robins’ nests, and the robins usually throw the egg out.",
+   "on": [
+    "wp:lead/p4/s3"
+   ],
+   "why": "needs the cowbird explained; the page ran long"
+  },
+  {
+   "say": "It carries West Nile virus and lives longer with it than crows and jays do, so it passes the virus to more mosquitoes.",
+   "on": [
+    "wp:Diseases/p1/s1",
+    "wp:Diseases/p1/s3"
+   ],
+   "why": "a matter of disease, hard for a child of ten"
+  },
+  {
+   "say": "Males weigh 72 to 94 g and females 59 to 91 g.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the two spans overlap almost wholly; the average stands as the figure"
+  },
+  {
+   "say": "Three states (Wisconsin, Michigan, Connecticut) have made it their state bird, and a Canadian two-dollar note of 1986 showed it.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "The word robin is on record for this bird since 1703 at the latest.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps where the name came from"
+  },
+  {
+   "say": "The Tlingit people held that Raven made the robin to please people with its song.",
+   "on": [
+    "wp:In_culture/p1/s5"
+   ],
+   "why": "a belief of people, not a fact about the bird"
+  },
+  {
+   "say": "In summer a male guards a territory to breed in and keeps less company.",
+   "on": [
+    "wp:Behavior/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The book of 1840–44 says the old males sing whenever the sun shines warmly.",
+   "on": [
+    "voice7"
+   ],
+   "why": "the page ran long; the song has two lines from the article"
+  },
+  {
+   "say": "Now and then some robins stay the winter in southern Canada or the north of the United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the page ran long; the book’s line tells of flocks that winter in Massachusetts and Maine"
+  },
+  {
+   "say": "By day a winter flock splits into smaller groups that eat berries and fruits.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "the page ran long; the roost at night is the more telling half"
+  },
+  {
+   "say": "When August ends most have gone south; in February and March they start back.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; Range keeps where the bird breeds and winters"
+  },
+  {
+   "say": "Severe weather and the changing climate are threats to it.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "the page ran long; the article names the threats and says no more of them"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The size: the article’s length and wingspan are measured on the eastern subspecies, and its sentence adds that the others are of similar size. The page names the two figures as the eastern birds’ and says under the ruler that the others are of similar size.",
+  "The wingspan: the article has 31 to 41 cm; the game card prints 43. Only the article’s is shown: a page shows nothing of the card but the nest.",
+  "The weight: the article’s average of about 77 g is shown. Wikidata’s 77.3 gram (marked as an adult’s weight, with a paper as its source) agrees and is not shown beside it.",
+  "The book’s measures: the account ends with the line “Male, 10, 14. Female, 9, 13.”. The print names no unit, so the page shows no figure from it and converts nothing; the line stands among the candidates.",
+  "The clutch: the article has three to five eggs, the book of 1840–44 from four to six. Both are shown. Wikidata’s “litter size” of 3 names only the Wikimedia project it was imported from and may not be shown.",
+  "The broods: two or three by the article, usually two by the book. The article’s stand on the face.",
+  "The egg colour: cyan in the article, a beautiful bluish-green without spots in the book. One line gives both.",
+  "The life span: the article’s oldest wild robin reached 14 years; the book reports robins kept for nearly twenty. The book’s sentence before it speaks of a bird with an owner, so the fun fact tells the twenty years of kept robins and the ruler keeps to wild ones.",
+  "Active by day: the line rests on the article. Wikidata’s “diel cycle: diurnality” gives its source only as an item number and is not shown.",
+  "The breeding range: the book takes it from North Carolina (east of the mountains) and from Texas to the 56th degree of north latitude; the article from Alaska and Canada to the north of Florida and Mexico. The lines under the map are the article’s; the book’s limits are listed as not drawn.",
+  "The map, the book’s fills: Louisiana, Florida, Georgia and the two Carolinas as “Winters” for the book’s winter sentence; Massachusetts and Maine as “Winters” for the flocks that remain there the whole season in spite of snow. “The Floridas” is taken as the older name of Florida.",
+  "The map, Labrador: first filled as the area Newfoundland and Labrador, for the book’s shores of Labrador. The second reader answered false: the area holds the island of Newfoundland, which the book’s words do not cover. The fill was taken out. The words were then listed as not drawn, and the reason was worded four ways (the area holds Newfoundland too; the set has no area for Labrador by itself; a shore, and no area of that name; a shore where the writer landed): each was read “doubt”, because the reader of such a reason is given the book’s passage and not the map’s set. After three rewordings the entry was dropped, so the book’s Labrador stands neither on the map nor in its list; no line of the page names Labrador. Which stretch of coast the writer called Labrador in the 1830s the passages in hand do not say either.",
+  "The map, a region named as a whole: the article’s sentence on the breeding range names most of the continent. By the ruling of 7 Dec 2026 on such words Canada and the United States were filled for them, once. The second reader answered false: the words name a continent and neither land. The fill was taken out, and the line under the map says that these words fill nothing.",
+  "The map, the United States: for that one try the whole land had to be the area, since the generator refuses the main part (it would lie over every state the book fills); the whole land holds Hawaii. After the reader’s answer the land is filled in its parts only, by the rule of 6 Dec 2026: the seven states of the book, and Alaska, which the article’s sentence names. The line on the law, under Conservation, names the United States; the line under the map says that only the states named are filled.",
+  "The map, Alaska and Canada: filled as “Breeds” for the same sentence, which names them where its range begins in the north. The word before them tells an end of a range; the clause given is that the sentence names them as places of the bird, since the range runs south from them and they lie inside it.",
+  "The map, California: tried once as “Lives” for the article’s sentence on a western subspecies in the middle of that state. The second reader doubted it: the sentence speaks of one subspecies and its spread, and the bird’s presence is only implied. The fill was taken out; no line of the page names California. Massachusetts, which another sentence names for tagged robins, is filled for the book.",
+  "The map, Mexico: first filled as “Breeds”, as the southern end of the breeding sentence; the second reader doubted that an end says the bird breeds there. Then filled as “Winters” for the sentence on where most robins winter, which names the middle of Mexico; that was read true while California was filled beside it. With California out, Mexico is an end of a range that would stand apart from every other fill, and by the rule of 6 Dec 2026 such an end is not filled. It is left plain and the line under the map says so. The north of Florida, the other southern end, lies in a state the book fills as “Winters”.",
+  "The map, lands left plain: Great Britain, Sweden, Greenland, Belize, Jamaica, Puerto Rico and Hispaniola are named by the article for stray birds only (a hedge) and are not filled; no line of the page names them. Baja California Sur is named for a cut-off subspecies and is not filled. Connecticut, Michigan and Wisconsin are named by the article only as states whose state bird it is, which says nothing of where the bird lives; no line of the page names them. The Gulf Coast and the Pacific Coast, named in a line of Range, are coasts and no areas of the set.",
+  "The food shares: first drawn on a ruler. The second reader held that the article’s hedge before the first share covers the second too, and a figure can carry a hedge only where it stands right before the number. Both shares now stand in one line with the hedge on each.",
+  "The lead: its title first said that everyone knows the bird, in the book’s words; the second reader held that a claim of 1840–44 cannot stand as a title of today. The title now tells the numbers, and the book’s sentence stands under it as a quotation.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article gives the same status and no year.",
+  "The size of the range: the article’s sentence gives its extent with a unit of length where a unit of area is meant. The page says only that the range is very wide.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

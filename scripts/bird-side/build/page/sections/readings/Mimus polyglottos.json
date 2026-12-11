@@ -1,0 +1,1106 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No bird in North America is better known for copying the voices of other birds. It mimics other animals too, such as frogs, crickets, cats and dogs, and the sounds of man-made things: unoiled wheels, even car alarms.",
+   "key_sha256": "bf6cd5ba95048735d3fd72d0eaddb9c02ba1f8a6a5210b238ea5d4c5696212fe",
+   "note": "\"the species best […]\" carries the first sentence. The second matches \"cats, dogs, frogs […]\".",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "songs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Song types a mockingbird has: 43–203 types",
+   "key_sha256": "8d2c56d0c8d88ab8f145d3caa952b834c5e7d94e5eec99e5d6c9cbf9f05b9d1b",
+   "note": "\"ranges from 43 […]\". Leaving out \"the size varies […]\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Song_and_calls/p3/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "songs-tx",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Texas: 14–150 types",
+   "key_sha256": "a03d98177a56690a261ceedc21e6e9b54f6ae0dc4968074535b7d12428f554d2",
+   "note": "\"Repertoire sizes ranged […]\": the number, the span and the place all match.",
+   "rests_on": [
+    "wp:Song_and_calls/p3/s5"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes on adding to its store of songs all through its life.",
+   "key_sha256": "36ed01a03ab34fc64c2fc9cad90749c882af3ec1820f15b7f9ba0e6985ccbdae",
+   "note": "\"It continually expands […]\" is plainly restated.",
+   "rests_on": [
+    "wp:Song_and_calls/p3/s6"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book, which calls this bird the Common Mocking-bird, tells of a claim that it could copy the human voice as well. The writer himself never met with a case.",
+   "key_sha256": "4d70afc457b0fdad5356a0cd4d16794fe8f182e2d1e7e75c96f1b592e4e14e27",
+   "note": "Audubon's Birds of America, vol. 2, 1840–44, heads it \"COMMON MOCKING-BIRD\". It says \"I have heard it asserted that they possess the power of imitating the human voice, but have never met with an instance\".",
+   "rests_on": [
+    "H:s",
+    "voice17"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 20.5–28 cm",
+   "key_sha256": "7cbea2943433b81eba6b08ed52ff8110f42363ce2a2fe51e9bc5e41f5e51f9f9",
+   "note": "\"measure from 20.5 […] ... including a tail\" is the bird's whole length.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 31–38 cm",
+   "key_sha256": "fd12fa13a97b7cb4b30db8fac49e9ff24a7bb16dac85a1ea2dc0cbc1786f6513",
+   "note": "\"The wingspan can […]\" is said of the wingspan, matching the name \"Wings spread\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 40–58 g",
+   "key_sha256": "b28b88eb5da3967fb78a53dea3c0dd958c9666e9be6a9f5dfceeea67c0fb6b8a",
+   "note": "\"body mass is […]\" matches.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 10–13.4 cm",
+   "key_sha256": "96eb3e350e51610e1301a595bf8516f5599431551c70c2ac3c3cb4fd56e35c84",
+   "note": "\"the tail is […]\" matches.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is grey above and white or whitish-grey below. Male and female look alike, though males tend to be a little larger.",
+   "key_sha256": "7951de2cc52fd171098652fa6c912e0471a9d104ebb24c6c8ac0c11f0c00ca83",
+   "note": "The grounds say \"upper parts are […]\" and \"Males tend to […]\". The hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "White patches on its wings and tail show when it flies.",
+   "key_sha256": "5b4cd2e469a9dd30c5dfc95cac5327ffd7168b12310b52f5674fd9c4643ed0cd",
+   "note": "The grounds say 'Its tail and […]', which the line restates plainly.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers open ground where plants grow thinly. In dense forest it does not nest.",
+   "key_sha256": "71727a47e60032346af9a068bfad192ffb3a18906a168ec7eb8ad1161a6cc9de",
+   "note": "The grounds say 'prefers open areas […]' and 'does not nest […]', both carried faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In eastern regions it often lives in towns and suburbs, in parks and gardens. In western regions it favours chaparral and desert scrub, among other places.",
+   "key_sha256": "83997b92e3fb157725fedb07da2e4e252580f1c4334b68f71bbe976388a48436",
+   "note": "'Frequent residential areas' supports 'often lives', and 'among its preferred habitats' supports 'among other places'; parks, gardens, chaparral and desert scrub all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More mockingbirds now live in towns than outside them.",
+   "key_sha256": "b5dc1b2d542fce669977c875e74648e44bbbd2082113f8c7fbb04e6f075febb9",
+   "note": "The grounds say 'more northern mockingbirds […]'; 'towns' is a plainer word for urban habitats.",
+   "rests_on": [
+    "wp:Adaptation_to_urban_habitats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls these birds “naturally fond of loose sands”, and of country thinly set with small trees, briar patches and low bushes. The nearer one comes to the sea-shores, it says, the more plentiful they are.",
+   "key_sha256": "d36f2560a68e0ef6d2da7e25d29c1d50e1c61a83116ecfe2a4b559c421d59730",
+   "note": "The source is Audubon's Birds of America, a book dated 1840–44, so 'an 1840s book' is right. The quote 'naturally fond of loose sands' is exact, and 'scantily furnished with small trees, or patches of briars, and low bushes' and 'nearer you approach to the sea-shores, the more plentiful' are paraphrased faithfully.",
+   "rests_on": [
+    "habitat5",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It eats animals and plants alike. The small animals include beetles, ants, bees, wasps, grasshoppers, spiders, butterflies, caterpillars and earthworms; the plant food is berries, fruits and seeds.",
+   "key_sha256": "66cba92542391c2d55b1895ecee03e8991fe007207b967611a67ac4c30638905",
+   "note": "'Omnivore' and the listed arthropods and earthworms match the grounds. However, 'the plant food is berries, fruits and seeds' reads as a complete list, while the grounds also name 'occasionally flowers'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it breeds it lives largely on animal prey. In fall and winter it switches sharply to fruit.",
+   "key_sha256": "791369e598b257203fcff91383534cd21f959f87fd4679db1b042996cc0505da",
+   "note": "'Heavily consists of […]' supports 'largely', and 'a drastic shift […]' supports 'switches sharply'.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats garden fruits: tomatoes, apples, grapes, figs, and berries such as blackberries, raspberries and mulberries.",
+   "key_sha256": "b30c9e0d410cbc4ceab1056942e97ba9a68cfbfe03bdd127df2e48e9b1ddc7df",
+   "note": "Tomatoes, apples, grapes, figs, blackberries, raspberries and mulberries all stand in the grounds' list of garden fruits; the other berries are simply left out.",
+   "rests_on": [
+    "wp:Diet/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "391c46785c41594e3e186030a86d9d02d7521f97b9efa5a3c106308e8643eebe",
+   "note": "The grounds say 'The female lays […]', which matches 3–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: about 11–14 days",
+   "key_sha256": "f5feb3bf84861439f1f8b4b2df3212be9cc586e7cc7a7a55613f8d7c14d68286",
+   "note": "The grounds say 'They hatch after […]'; the number, the span and the hedge 'about' are all kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both birds of a pair build the nest, but most of the work is the male’s. His mate sits in the same shrub or tree and looks out for predators.",
+   "key_sha256": "e35954fdb7b9aec66f5ab9581661dd70b57dd5942d3b26ead5910aac8514c5a4",
+   "note": "Grounds: 'Both the male […]' and 'The male does […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: the birds pair and build their nests in the beginning of April, sometimes a fortnight earlier.",
+   "key_sha256": "6f105d90a0e83732b450debfbf4a1f5b5ef26bcbbcadca69077da4a7c40ae77f",
+   "note": "Audubon, 1840–44, p. 189: 'In the beginning of April, sometimes a fortnight earlier, the Mocking-birds pair, and construct their nests.' 'An 1840s book' fits both the kind of source and its date.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are greenish white or pale blue, blotched with brown or red. One measures about 25 mm by 18 mm.",
+   "key_sha256": "5d31ac6d1cf0df2b365b8a06fa24d2116d292245d484b511a1a934f71f4d23da",
+   "note": "Grounds: 'pale blue or […].' The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls the eggs light green, blotched and spotted with umber, and generally one inch long.",
+   "key_sha256": "d7ce6742f4e1dbc6753cb264dd14c1853b0fadecbc444547fe456791246634a2",
+   "note": "Audubon, 1840–44: 'light green, blotched and spotted with umber' (p. 189) and 'generally one inch in length' (p. 193). The hedge 'generally' is kept.",
+   "rests_on": [
+    "nest8",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It defends its nest and the ground around it fiercely, against birds and other animals. It is bold enough to attack much bigger birds, hawks included.",
+   "key_sha256": "f2b173780fb3f75a730eb7469e07a10d52a785ad6baece0982dd0ed19f4dfab8",
+   "note": "Grounds: 'aggressively defend their […].'",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It harasses cats and dogs that it takes for a threat, and at times it goes for people.",
+   "key_sha256": "b42131398f875fa6566ea26232bdffe56037639cd16c91d95e383a9a6ea3147c",
+   "note": "Grounds: 'harassing domestic cats […].' The hedge 'at times' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If a predator will not give up, special calls may bring mockingbirds from the territories next door to help with the defence.",
+   "key_sha256": "d5c3b53dfb1e29708520756ef34ad12e01f33ecdc5a750c3fd7706ae190de2d8",
+   "note": "Grounds: 'When a predator […].' The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looking for food, it often spreads its wings in an odd two-step movement that shows off the white patches. Bird experts disagree about what this is for.",
+   "key_sha256": "9e02d0339430b054e77a258e4c976a0a7ae6dd1011e6b5f624945b3b929d712d",
+   "note": "Grounds: 'While foraging, they […]' and 'There is disagreement […].'",
+   "rests_on": [
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: searching for food on the ground, the birds “frequently open their wings as butterflies do when basking in the sun”, move a step or two, and throw their wings out again.",
+   "key_sha256": "d7cb2360f95b6ec90ad723fbc6c0a3f4e1748ef94e06b78b0874d552524675c0",
+   "note": "Audubon, 1840–44, p. 190: 'Whilst searching for food on the ground … they frequently open their wings as butterflies do when basking in the sun, moving a step or two, and again throwing out their wings.' The quotation is exact.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas is filled whole: an 1840s book says the bird is abundant there and breeds there.",
+   "key_sha256": "8edad05ebf780ea24a488e869f95abbb49fa078150c0103ad5d8e072928d768e",
+   "note": "Audubon, 1840–44, p. 193: 'This species is abundant in the Texas, where it breeds.' This names the land and says the bird nests there, which matches the legend's 'Breeds'. If 'the Texas' of the 1840s meant only part of today's state, that is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range begins at the Maritime provinces, in the south of Canada. In the west it reaches southern Oregon. Southward it covers nearly the whole of the continental United States below the Pacific Northwest and the northern Plains states, the Greater Antilles, and most of Mexico.",
+   "key_sha256": "980f390aff6d037235c42d1a5097e8ccc8b2bd8b556b91a45517591106b9d6a4",
+   "note": "Follows 'from the Maritime […]'. The line leaves out the limit 'to eastern Oaxaca […]', and leaving it out is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Generally it stays in its range the whole year, but birds of the northern part often go south for the winter.",
+   "key_sha256": "2479756c5c4ddd7be606eb1da14d768af90653d4c71b014b2619c24a2ea0e04a",
+   "note": "Keeps both hedges of 'generally a year […]' and 'often move south […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the first half of the 1900s many mockingbirds came into New York, Ohio, Iowa, Vermont and Maine. In California the bird once kept to the desert country; by the 1970s it lived in most counties. People brought it to Hawaii in the 1920s.",
+   "key_sha256": "57469d87e41280b0870cd10aaa179f39db8474acf653a26148dd09b241bd0b04",
+   "note": "Rests on 'received an influx […]' for 'first five decades […] ... residential in most counties', and 'human-mediated introductions ... Hawaii (... in the 1920s)'. The line only uses plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1800s its numbers fell a good deal in some areas along the eastern coast of the United States. The main cause was a growing fashion for keeping mockingbirds in cages: many wild birds were caught and sold. Since then its numbers have come back, thanks to work done to protect it.",
+   "key_sha256": "48f368fe00bc0f1f6567b0596bbc68d387f7c18208b2156306b7bfe062e0f003",
+   "note": "Matches 'dropped significantly in […]', 'main contributor ... rising popularity ... as cage birds' and 'rebounded as a […]'.",
+   "rests_on": [
+    "wp:Predation_and_threats/p3/s1",
+    "wp:Predation_and_threats/p3/s2",
+    "wp:Predation_and_threats/p3/s3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says that good singing birds of this kind often bring a high price.",
+   "key_sha256": "b11ddc9c5e21ce32fcbc983948eb48fdcf9012cd77e49c3658e6a854137872b1",
+   "note": "The source is Audubon's Birds of America, vol. 2, 1840–44, so 'an 1840s book' is right. The words 'often bring a high price' are kept with their hedge.",
+   "rests_on": [
+    "voice16"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its life span, as observed: up to 8 years",
+   "key_sha256": "8967dcea365cca0b889dceb495f95cfa54a960da9a9c6b98b1399f4145044f8f",
+   "note": "Matches 'lifespan is observed […]', keeping the hedge 'up to'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "life-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A captive bird: up to 20 years",
+   "key_sha256": "a03c40d3a35ba8c92e3bfd50afaf68e05102765d3b108a885d367fcf7dfaa5ba",
+   "note": "Matches 'captive birds can […]'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mockingbirds can tell one person from another. In a study published in 2009, one person stood near a nest and touched it while others stayed away. Later the birds knew the intruder again and behaved defensively, and took no notice of the rest.",
+   "key_sha256": "adc08983b66800b9d0b13eb991a12427f20e80ac68be4c6287d4d485de8c847d",
+   "note": "Rests on 'ability to identify […]' and 'recognized the intruder […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Intelligence/p1/s1",
+    "wp:Intelligence/p1/s2",
+    "wp:Intelligence/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several mockingbirds were pets of Thomas Jefferson. One of them was called “Dick”.",
+   "key_sha256": "261e239a66fafa1ea703fa06248bcd87770702d06e693e82f38da23678e6622f",
+   "note": "Matches 'had several pet […]\"'.",
+   "rests_on": [
+    "wp:In_culture/p5/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three times a mockingbird has turned up in Britain, on the far side of the Atlantic. The latest was there from February to May 2021, moving north-east from Devon by way of West Sussex to Northumberland.",
+   "key_sha256": "c4bf5503791e087da8184bc0e165435d378be41cf1224f7c539d78448f48d1cc",
+   "note": "Matches 'three times as […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish zoologist, first described it, in 1758. He took it for a kind of thrush and named it Turdus polyglottos.",
+   "key_sha256": "8b15847f705308668dd03d1a417d56f62dbe85bd5ab05d25675436230ab4102a",
+   "note": "The ground says 'Swedish zoologist Carl […]'. The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mimus, the name of its genus today, is Latin for “mimic”. Polyglottos goes back to Ancient Greek words for “many” and “tongue”: a name for its outstanding skill at mimicking sounds.",
+   "key_sha256": "3a56a5215d9f77b1dab71952bfd7d25580bfb42794d61d54edd1f7f023beec93",
+   "note": "The ground gives 'Mimus, is Latin […]\"', polyglottos 'from polus, \"many […]\"', and 'representing its outstanding […]'. Leaving out 'harmonious' is only an omission.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book heads its account “Common Mocking-bird” and prints the scientific name as Orpheus polyglottus.",
+   "key_sha256": "05039a51b101b012c2480c63a3ca4e0fe46a43ed1869c70299beffe7bc39a30e",
+   "note": "The ground is Audubon's Birds of America, vol. 2, 1840–44, which prints 'COMMON MOCKING-BIRD. ORPHEUS POLYGLOTTUS'. That is a book of the 1840s, and both the heading and the name match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five states of the USA have it as their state bird; Texas is one of them.",
+   "key_sha256": "5ef3e7fd0c488128207a0b2d7471caa58aa9bb49065f2eec7ca6b41616cf9fe0",
+   "note": "The ground says 'state bird of […]'. That is five present states, Texas among them; South Carolina is only 'previously'.",
+   "rests_on": [
+    "wp:State_bird/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many it has differs from region to region.",
+   "key_sha256": "cd2392311a1e6d721cc11efab96a213a26da79f5c69c859ae5adee080794f3ff",
+   "note": "The ground says 'the size varies […]', which carries the line.",
+   "rests_on": [
+    "wp:Song_and_calls/p3/s4",
+    "wp:Song_and_calls/p3/s5"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Body and tail are almost the same length.",
+   "key_sha256": "f0caa26f4e6eee734cf5fe57e21d8f4a22523397854590276d4ee3642e02c326",
+   "note": "The ground says 'including a tail […]', which carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of an 1840s book. The other two words are Wikipedia’s.",
+   "key_sha256": "40f16418a09bdd25045cc6571d404fd2c89e8185534ab4a1609df6bdc9d997c3",
+   "note": "'insects' comes from Audubon (1840–44), and 'caterpillars' and 'berries' come from Wikipedia's diet sentence. The picture under 'insects' is a beetle, a stand-in for the word, so 'A beetle stands for' fits.",
+   "rests_on": [
+    "food4",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas is filled from a book of the 1840s, the other places for sentences of Wikipedia’s. Canada and the United States are filled only in the parts that a source names one by one, though the first line below has the bird breeding in nearly the whole of the continental United States. Oregon and Mexico are filled whole, though that line gives only Oregon’s south and most of Mexico. North America as a whole is not filled, and Britain, where a fun fact tells of three strays, is left plain.",
+   "key_sha256": "5dae67ca49b3e762a097dfb040511203bcae795d068d9760be985e6752d719c1",
+   "note": "The map list matches every claim. Texas is filled from the book, and the named US and Canadian parts are listed one by one. Oregon and Mexico are filled though the sentence says 'southern Oregon' and 'the majority […]'. There is no North America fill and no Britain fill, and the fun fact tells of 'three times as […]'.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “abundant in the Texas, where it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1e243ee5d3a4b21aefbb8c8ac7d6508da52ffb60b0d731f7a060a73897b1e977",
+   "note": "The book says 'abundant in the Texas, where it breeds'. It names the area and says the bird nests there, so the Breeds fill is carried.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “New Brunswick”, “Nova Scotia” and “Prince Edward Island” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Maritime provinces”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "37f01d371bc57a449330e679c9f693cf4299bcd6a5cb85f6a70bdfce5dd38de1",
+   "note": "The sentence says 'breeding range is […]'. That names the Maritimes as an end of the breeding range, and the name covers New Brunswick, Nova Scotia and Prince Edward Island, so the Breeds fill is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Oregon” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Oregon”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "14ad02048cad891e3d02168218fb7ea523ff116a2092b6350f527d4f3d387073",
+   "note": "\"breeding range is […] … westwards to southern Oregon\" gives southern Oregon as the western limit of the range. It is unclear whether it says the bird breeds in Oregon, and it names only the south of the state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Cuba”, “Jamaica”, “Haiti”, “Dominican Republic” and “Puerto Rico” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Greater Antilles”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5aa3022cb9c9ef485a3e2f3311446a3efdc3b7992bb6da5955d779216be8809d",
+   "note": "\"breeding range is … the Greater Antilles\" names the islands as breeding range without a hedge. Cuba, Jamaica, Hispaniola (Haiti and the Dominican Republic) and Puerto Rico all lie in the Greater Antilles.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the majority of Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a259d1b40eff415b10fe344b54e0a082b763af47ee5d6c0e31f138e13cc966dc",
+   "note": "\"breeding range is … the majority of […]\" says the bird breeds over most of Mexico.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Maine”, “Vermont”, “Ohio”, “Iowa” and “New York” are filled and listed under “Lives”, for these words of Wikipedia’s: “Maine, Vermont, Ohio, Iowa, and New York”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6b2501ea7b7158492f961b78891b137778b52c72eb30b0402b119743f44798c3",
+   "note": "\"Within the first […]\" tells of a past spread. It does not plainly say the bird lives there now.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8b04e662b311b5a909ecfc73fee15cca732bef2526f7a7069dec9cc6ded7c2c8",
+   "note": "\"by the 1970 […]\" of California says the bird lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hawaii” is filled and listed under “Lives”, for these words of Wikipedia’s: “Hawaiian Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3a1bbce5dc1322003e90e8454f70ff2e61c82a744978b1da1f5e4332469e5439",
+   "note": "\"The species is […] … on the Hawaiian Islands\" says without a hedge that the bird lives there.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ce4c38d37527f30c765a1010b34c46f2b4c34eab6fa8213794736a948c47510f",
+   "note": "\"listed as a […]\" states no other Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The great mimic",
+   "key_sha256": "1f97dd13193336d1727d80aca23fd2845215ef63eedeaaa7d01f4b758131a7a5",
+   "note": "\"the species best […]\" imitating other birds, together with its wide mimicry and large repertoire, carries the title \"The great mimic\".",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s3",
+    "wp:Song_and_calls/p3/s4",
+    "wp:Song_and_calls/p3/s5",
+    "wp:Song_and_calls/p3/s6",
+    "H:s",
+    "voice17",
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, tail and all",
+   "key_sha256": "31005a5aa877e685b2e37d15084da805098fa9fcb1dd874afcdad05232d6c76d",
+   "note": "\"measure from 20.5 […] … including a tail\" is the length with the tail, as the row name says.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f22d570c2c8ce6a9d2986bcdfd6b76c2e73abefdfddd63294b5e1684d58edebc",
+   "note": "\"The wingspan can […]\" is the span of the spread wings, as the row name says.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "450313add63c0853b47516c628cb0472c83740d262021782c34126bab9fc914d",
+   "note": "Everything under the title is size (length 20.5–28 cm, wingspan, mass, tail 10–13.4 cm) or look (grey above, whitish below, white wing and tail patches). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says:",
+   "key_sha256": "d787f100c292d1241ad416d6a90bac866202d5459d813424879a1fe0f43630d1",
+   "note": "The quotation is from Audubon's The Birds of America, vol. 2, 1840–44, a book of the 1840s.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on them.",
+   "key_sha256": "d20e6659f539209b61eb1a451528810edea74d89e52095060544ad56fbe64bcf",
+   "note": "The ground says 'after about 11 […]', which carries 'The female sits on them.'",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the page shows 'bowl' under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "bcabd974e7940eb24a1cbeadfc7ebc6205142d5cdd976d1b090975ca65e16fa1",
+   "note": "What stands under it is the IUCN status (least concern), the 19th-century decline and rebound through conservation efforts, the cage-bird price line, and lifespans of up to 8 and up to 20 years. All of these fall under 'conservation and life span'.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Predation_and_threats/p3/s1",
+    "wp:Predation_and_threats/p3/s2",
+    "wp:Predation_and_threats/p3/s3",
+    "voice16",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It eats animals and plants alike. Among the small animals are beetles, ants, bees, wasps, grasshoppers, spiders, butterflies, caterpillars and earthworms; among the plant foods are berries, fruits and seeds.",
+   "key_sha256": "4103ca905d698ed92d95d336b51222300694d7672c83dec6ce5f9cfc549cddb8",
+   "note": "\"an omnivore\" and the listed arthropods, earthworms, berries, fruits and seeds are all in the grounds. Leaving out the occasional foods is not a fault.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Texas is filled whole: an 1840s book says the bird is abundant there and breeds there.",
+   "key_sha256": "e94e4c6c8ad512c8f9b919a310169303b01724a6dcb08ec457e6f87c279c6d7f",
+   "note": "Audubon, The Birds of America, vol. 2, 1840–44: \"abundant in the Texas, where it breeds\". That carries a Breeds fill of Texas and the 1840s date.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In California the bird once kept to the desert country; by the 1970s it lived in most counties. People brought it to Hawaii in the 1920s, and it is found on the Hawaiian Islands.",
+   "key_sha256": "915d281d0beb171449ab9def193b9203bb5bd783551d1b7b740af15963c18219",
+   "note": "\"restricted to the […] ... residential in most counties\", \"Hawaii (where it […])\" and \"found ... on the Hawaiian Islands\" match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Texas is filled from a book of the 1840s, the other places for sentences of Wikipedia’s. Of the United States the map fills only Texas, California, Hawaii, Florida and Arizona, though the first line below has the bird breeding in nearly the whole of the continental United States. Mexico is filled whole, though that line gives it most of Mexico. Not filled: Canada’s Maritime provinces and southern Oregon, the ends of the range in that line; the five states of the list below, whose sentence tells of a past spread; North America as a whole; and Britain, where a fun fact tells of three strays.",
+   "key_sha256": "5168dfd779964856fa0dd3f1dbd3b0aefc69e1fb11f9acda63cc56c4fe6bb983",
+   "note": "Most claims match the map and the grounds. But \"nearly the whole of the continental United States\" drops the limit \"south of the […]\", so it can be read as more than the sentence says.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Song_and_calls/p3/s5",
+    "wp:Predation_and_threats/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Florida” is filled and listed under “Lives”, for these words of Wikipedia’s: “Florida”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dea984f68522333850700bb2bebf3a877edc7f8c283c0725e98d53418a4f6793",
+   "note": "\"two studies of […]\" names Florida only in passing while speaking of song repertoire. It does not say the bird lives there.",
+   "rests_on": [
+    "wp:Song_and_calls/p3/s5"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Arizona” is filled and listed under “Lives”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f676eb1f771e9c408f7bdbf3a8aca1528552c1b8b7229de9b268895ba060420f",
+   "note": "\"Dry seasons also […]\" speaks of the effect of dry seasons. It implies populations there only in passing, so it is unclear that it carries a Lives fill.",
+   "rests_on": [
+    "wp:Predation_and_threats/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Many mockingbirds came into these states in the first half of the 1900s; the list is in Wikipedia’s words",
+   "key_sha256": "a248b1978bda070bc48b10afbb2ed05d1447565bf421974f0af42025476453a6",
+   "note": "\"Within the first […]\" carries \"many mockingbirds came into these states in the first half of the 1900s\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "An 1840s book: it flies by short jerks of body and wings, and at every jerk its tail gives a strong twitch.",
+   "key_sha256": "f4090429e5efdd26d2425e2840e732ec5b22da690097135c77e5beb319c9338b",
+   "note": "The line closely follows \"performed by short jerks of the body and wings, at every one of which a strong twitching motion of the tail is perceived\". The grounds give the book's date as 1840–44, which carries \"An 1840s book\".",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Texas is filled whole: an 1840s book says the bird is abundant there and breeds there.",
+   "key_sha256": "0e2fe0013986229a4f0598df85b91a05d38fb69324bb0125b6a826791d5cb324",
+   "note": "The book says \"This species is abundant in the Texas, where it breeds\", and the map fills Texas under Breeds. \"The Texas\" is an older name for the same land, and the book (1840–44) fits \"an 1840s book\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Texas is filled from a book of the 1840s, the other places for sentences of Wikipedia’s. Of the United States the map fills only Texas, California and Hawaii, though the first line below takes the breeding range through far more of the continental United States. Mexico is filled whole, though that line gives it most of Mexico. Not filled: Canada’s Maritime provinces and southern Oregon, the ends of the range in that line; the five states of the list below, whose sentence tells of a past spread; North America as a whole; and Britain, where a fun fact tells of three strays.",
+   "key_sha256": "e085e062fcba26c7c2ae21a0d8bb205281a32eaf73b024feb24ef4e6dc50f640",
+   "note": "Most of the note agrees with the grounds: \"practically the entire […]\", \"the majority of Mexico\", the five states with an \"influx\" in the 20th century, and \"three times […]\". But the map also fills Puerto Rico, a US territory, so \"Of the United States the map fills only Texas, California and Hawaii\" can be read as wrong.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Texas is filled from a book of the 1840s, the other places for sentences of Wikipedia’s. Of the fifty states of the United States the map fills only three, Texas, California and Hawaii, though the first line below takes the breeding range through far more of the continental United States. Mexico is filled whole, though that line gives it most of Mexico. Not filled: Canada’s Maritime provinces and southern Oregon, the ends of the range in that line; the five states of the list below, whose sentence tells of a past spread; North America as a whole; and Britain, where a fun fact tells of three strays.",
+   "key_sha256": "0804d2c1384757b36d064cff8fe9f1f0af9fcfceabfd8fa617ff777f7eebe0d1",
+   "note": "The map lists Texas (Breeds, from Audubon's 1840–44 'Birds of America': 'abundant in the Texas, where it breeds'), California and Hawaii (Lives), and Mexico whole, against 'practically the entire […]'. Canada's Maritime provinces, southern Oregon, the five states of the 20 […] 'influx' sentence, North America and Britain ('three times as […]') are all unfilled, as the note says.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mimus polyglottos",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "605",
+   "verdict": "true",
+   "line": "Broods a year: about 2–4 broods",
+   "key_sha256": "6a21570d3bb41b7ff1048d852f0633302bb25943a56e36a35c6ab0a1607003fe",
+   "note": "The sentence says pairs \"hatch about […]\"; the line keeps the number, the span and the hedge \"about\", and the name \"Broods a year\" is what the figure is.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  }
+ ]
+}

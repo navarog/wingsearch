@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'HIRUNDO NEOXENA,' followed by italic 'Gould.'; 'Welcome Swallow.' on the next line.",
+   "words": "HIRUNDO NEOXENA, Gould. Welcome Swallow."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Print has curly apostrophes in 'Griffith’s' and 'Cuvier’s' and curly double marks round “Animal Kingdom”, the same forms as the words; 'neoxena' in italics with a small n. A small raised dot after 'the' in 'whole of the southern' looks like a speck on the paper, not punctuation.",
+   "words": "On the contrary, the Swallow figured in Griffith’s edition of Cuvier’s “Animal Kingdom” is certainly the Australian bird; but as the specific term there given had been previously employed by Sparmann, as mentioned above, the necessity of a new name for the present species has been forced upon me; and that of neoxena has suggested itself as appropriate, from the circumstance of its appearance throughout the whole of the southern portions of Australia being hailed as a welcome indication of the approach of spring, and its arrival there associated with precisely the same ideas as those popularly entertained respecting our own pretty Swallow in Europe."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The two species are in fact beautiful representatives of each other, and assimilate not only in their migratory movements, but also most closely in their whole habits, actions and economy."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "A few stragglers remain in New South Wales during the whole of the winter, but their numbers cannot be for a moment compared with those to be observed in the summer, and which during the colder months have wended their way to a warmer and more congenial climate, where insect life is sufficiently abundant for the support of so great a multitude."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "I have never been able to trace this bird very far to the north; it certainly does not visit Java, nor I believe New Guinea, neither have I yet seen it from Port Essington or any part of the north coast, although it is probable that its range does extend thus far."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The natural breeding-places of this bird are the deep clefts of rocks and dark caverns, but since the colonization of Australia it has in a remarkable degree imitated its European prototype, by selecting for the site of its nest, the smoky chimneys, the chambers of mills and out-houses, or the corner of a shady verandah; the nest is also similarly constructed, being open at the top, formed of mud or clay, intermingled with grass or straw to bind it firmly together, and lined first with a layer of fine grasses and then with feathers."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The shape of the nest depends upon the situation in which it is built, but it generally assumes a rounded form in front."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The eggs are usually four in number, of a lengthened form; the ground colour pinky white, with numerous fine spots of purplish brown, the interspaces with specks of light greyish brown, assuming in some instances the form of a zone at the larger end; they are from eight to nine lines long by six lines broad."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "At Swan River the breeding-season is in September and October."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "The food consists of small flies and other insects."
+  },
+  "range21-1": {
+   "same": true,
+   "note": "The words end at 'Van Diemen’s Land' with no closing mark; the print goes on there with '; and Mr. Caley, ...' (after the last word given, not compared).",
+   "words": "It arrives in Van Diemen’s Land about the middle or end of September, and after rearing at least two broods departs again northwards in March; but it is evident that the migratory movement of the Swallow, and doubtless that of all other birds, is regulated entirely by the temperature and the more or less abundant supply of food necessary for its existence; for I found that in New South Wales, and every country in Australia within the same latitude, it arrived much earlier and departed considerably later than in Van Diemen’s Land"
+  },
+  "size21-1": {
+   "same": true,
+   "words": "Forehead, chin, throat and chest rust-red; head, back of the neck, back, scapularies, wing-coverts, rump and upper tail-coverts deep steel-blue; wings and tail blackish brown, all but the two centre feathers of the latter with an oblique mark of white on the inner web; under surface very pale brown; under tail-coverts pale brown passing into an irregular crescent-shaped mark near the extremity and tipped with white; irides dark brown; bill and legs black."
+  }
+ }
+}

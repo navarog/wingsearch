@@ -1,0 +1,688 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phylidonyris novaehollandiae",
+ "common": "New Holland Honeyeater",
+ "card": {
+  "id": 316,
+  "common": "New Holland Honeyeater",
+  "set": "oceania",
+  "points": 0.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Honeyeaters are important pollinators of several plant species.",
+  "power": "Gain 1 [nectar] from the birdfeeder, if there is one.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     0
+    ],
+    [
+     105,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "MELIPHAGA NOVA-HOLLANDLA, Pig. and Horsf. New Holland Honey-eater.",
+     "text": "MELIPHAGA NOVÆ-HOLLANDIÆ, Vig. and Horsf. New Holland Honey-eater.",
+     "differences": [
+      {
+       "text_layer": "NOVA-HOLLANDLA",
+       "scan": "NOVÆ-HOLLANDIÆ"
+      },
+      {
+       "text_layer": "Pig. and",
+       "scan": "Vig. and"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Meliphaga Novæ-Hollandiæ”, “New Holland Honey-eater”: the card’s bird under its older genus",
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     13
+    ],
+    [
+     105,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "Independently of its claim to this distinction from the circumstance of its being the oldest known, it is the species to which the generic term is especially applicable, since, I conceive, it feeds less upon insects and more upon nectarine juices than any other of the family.",
+     "text": "Independently of its claim to this distinction from the circumstance of its being the oldest known, it is the species to which the generic term is especially applicable, since, I conceive, it feeds less upon insects and more upon nectarine juices than any other of the family.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     16
+    ],
+    [
+     105,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "The Meliphaga Nove-Hollande is one of the most abundant and familiar birds inhabiting the colonies of New South Wales, Van Diemen’s Land, and South Australia: all the gardens of the settlers are visited by it, and among their shrubs and flowering plants it annually breeds.",
+     "text": "The Meliphaga Novæ-Hollandiæ is one of the most abundant and familiar birds inhabiting the colonies of New South Wales, Van Diemen’s Land, and South Australia: all the gardens of the settlers are visited by it, and among their shrubs and flowering plants it annually breeds.",
+     "differences": [
+      {
+       "text_layer": "Nove-Hollande",
+       "scan": "Novæ-Hollandiæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     18
+    ],
+    [
+     105,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "It is not a migratory species, but occasionally deserts some districts for others whose flowering plants offer it a more tempting /oca/le, and furnish it with a more abundant supply of food: the belts of Banksias, growing on sterile, sandy soils, afford it so congenial an asylum, that I am certainly not wrong in stating that they are never deserted by it, or that the one is a certain accompaniment of the other.",
+     "text": "It is not a migratory species, but occasionally deserts some districts for others whose flowering plants offer it a more tempting locale, and furnish it with a more abundant supply of food: the belts of Banksias, growing on sterile, sandy soils, afford it so congenial an asylum, that I am certainly not wrong in stating that they are never deserted by it, or that the one is a certain accompaniment of the other.",
+     "differences": [
+      {
+       "text_layer": "/oca/le",
+       "scan": "locale"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     22
+    ],
+    [
+     105,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "The range enjoyed by this species appears to be confined to the south-eastern portions of Australia: it is abundant on the sandy districts of South Australia wherever the Banksias abound; but to the westward of this part of the country I have not traced it.",
+     "text": "The range enjoyed by this species appears to be confined to the south-eastern portions of Australia: it is abundant on the sandy districts of South Australia wherever the Banksias abound; but to the westward of this part of the country I have not traced it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     25
+    ],
+    [
+     105,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "At the Swan, and the other parts of the western coast, it certainly is never found: In Van Diemen’s Land it is much more numerous on the northern than on the southern portion of the island; it is also most abundantly dispersed over all the islands in Bass’s Straits, whose sandy, sterile soil favours the growth of the Banksias; it is equally common over every part of the colony of New South Wales, which may, in fact, be regarded as the great stronghold of the species; at the same time I must not fail to observe, that the districts bordering the sea-coast are most favourable to the growth of its favourite tree; hence while it is there most numerous, in the interior of the country it is seldom to be seen.",
+     "text": "At the Swan, and the other parts of the western coast, it certainly is never found. In Van Diemen’s Land it is much more numerous on the northern than on the southern portion of the island; it is also most abundantly dispersed over all the islands in Bass’s Straits, whose sandy, sterile soil favours the growth of the Banksias; it is equally common over every part of the colony of New South Wales, which may, in fact, be regarded as the great stronghold of the species; at the same time I must not fail to observe, that the districts bordering the sea-coast are most favourable to the growth of its favourite tree; hence while it is there most numerous, in the interior of the country it is seldom to be seen.",
+     "differences": [
+      {
+       "text_layer": "found: In",
+       "scan": "found. In"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     31
+    ],
+    [
+     105,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "It evinces a more decided preference for shrubs and low trees than for those of a larger growth; consequently it is a species particularly subject to the notice of man while it flits from bush to bush.",
+     "text": "It evinces a more decided preference for shrubs and low trees than for those of a larger growth; consequently it is a species particularly subject to the notice of man while it flits from bush to bush.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     33
+    ],
+    [
+     105,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "Nor is it the least attractive of the Australian Fauna; the strikingly-contrasted markings of its plumage, and the beautiful appearance of its goldenedged wings, when passing with its quick, devious and jumping flight from shrub to shrub, rendering it a conspicuous and pleasing object.",
+     "text": "Nor is it the least attractive of the Australian Fauna; the strikingly-contrasted markings of its plumage, and the beautiful appearance of its golden-edged wings, when passing with its quick, devious and jumping flight from shrub to shrub, rendering it a conspicuous and pleasing object.",
+     "differences": [
+      {
+       "text_layer": "goldenedged",
+       "scan": "golden-edged"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     37
+    ],
+    [
+     105,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "It has a loud, shrill, liquid, although monotonous note.",
+     "text": "It has a loud, shrill, liquid, although monotonous note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     37
+    ],
+    [
+     105,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "Its food, which consists of the pollen and juices of flowers, is procured while clinging and creepmg among them in every variety of position: it also feeds on fruits and insects.",
+     "text": "Its food, which consists of the pollen and juices of flowers, is procured while clinging and creeping among them in every variety of position: it also feeds on fruits and insects.",
+     "differences": [
+      {
+       "text_layer": "creepmg",
+       "scan": "creeping"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     40
+    ],
+    [
+     105,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "It usually rears two or three broods during the course of the season, which lasts from August to January: the nest is very easily found, being placed, in the forest, in any low open bush, and in the gardens among the shrubs and flowers: one of the nests in my collection was taken from a row of peas in the kitchen-garden of the Government House at Sydney.",
+     "text": "It usually rears two or three broods during the course of the season, which lasts from August to January: the nest is very easily found, being placed, in the forest, in any low open bush, and in the gardens among the shrubs and flowers: one of the nests in my collection was taken from a row of peas in the kitchen-garden of the Government House at Sydney.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     43
+    ],
+    [
+     105,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "It is usually placed at about eighteen inches or-two feet from the ground, and is a somewhat compact structure, composed of small wiry sticks, coarse grasses, and broad and narrow strips of bark; the inside is lined with the soft woolly portion of the blossoms of small ground plants: it usually lays two, but occasionally three eggs, which are of a pale buff, thinly spotted and freckled with deep chestnut-brown, particularly at the larger end, where they not unfrequently assume the form of a zone; their medium length is nine lines and a half, and breadth nearly seven lines.",
+     "text": "It is usually placed at about eighteen inches or two feet from the ground, and is a somewhat compact structure, composed of small wiry sticks, coarse grasses, and broad and narrow strips of bark; the inside is lined with the soft woolly portion of the blossoms of small ground plants: it usually lays two, but occasionally three eggs, which are of a pale buff, thinly spotted and freckled with deep chestnut-brown, particularly at the larger end, where they not unfrequently assume the form of a zone; their medium length is nine lines and a half, and breadth nearly seven lines.",
+     "differences": [
+      {
+       "text_layer": "or-two",
+       "scan": "or two"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 105,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     105,
+     49
+    ],
+    [
+     105,
+     58
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "unnumbered page",
+     "text_layer": "The sexes are alike in colour and may be thus described:— Top of the head and cheeks black, with minute white feathers on the forehead round the base of the upper mandible; a superciliary stripe, a moustache at the base of the upper mandible, and a small tuft of feathers immediately behind the ear-coverts white; feathers on the throat white and bristle-like; upper surface brownish black, becoming browner on the rump; wings brownish black, the outer edges of the quills margined at the base with beautiful wax-yellow, and faintly margined with white towards the extremities; tail brownish black, margined externally at the base with wax-yellow, and all but the two centre feathers with a large oval spot of white on the inner web at the tip; under surface white, broadly striped longitudinally with black, the black predominating on the breast and the white on the abdomen; irides white; bill and feet black.",
+     "text": "The sexes are alike in colour and may be thus described:— Top of the head and cheeks black, with minute white feathers on the forehead round the base of the upper mandible; a superciliary stripe, a moustache at the base of the upper mandible, and a small tuft of feathers immediately behind the ear-coverts white; feathers on the throat white and bristle-like; upper surface brownish black, becoming browner on the rump; wings brownish black, the outer edges of the quills margined at the base with beautiful wax-yellow, and faintly margined with white towards the extremities; tail brownish black, margined externally at the base with wax-yellow, and all but the two centre feathers with a large oval spot of white on the inner web at the tip; under surface white, broadly striped longitudinally with black, the black predominating on the breast and the white on the abdomen; irides white; bill and feet black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "habits1",
+     "food2",
+     "range1",
+     "range2",
+     "habitat1",
+     "habits2",
+     "voice1",
+     "food3",
+     "nest1",
+     "size1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 105,
+   "parts": [
+    "\"New Holland Creeper, White’s Journ., pl. in p. 186.—Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 105,
+   "parts": [
+    "Hist., vol. iv. p. 171.—Shaw’s Gen."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 105,
+   "parts": [
+    "Ois. dor., tom. ii. p. 91. pl. 57."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 105,
+   "parts": [
+    "Nat., tom. xiv. p. 328; and Ency."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 105,
+   "parts": [
+    "Class. of Birds, vol. 11. p. 326."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 105,
+   "parts": [
+    [
+     "Meliornis Nove-Hollandie G.",
+     "Edit., p. 19."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "habits1",
+  "food2",
+  "range1",
+  "range2",
+  "habitat1",
+  "habits2",
+  "voice1",
+  "food3",
+  "nest1",
+  "size1",
+  "size2"
+ ]
+}

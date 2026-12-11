@@ -1,0 +1,308 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Argusianus argus",
+ "common": "Great Argus",
+ "card": {
+  "id": 458,
+  "common": "Great Argus",
+  "set": "promoAsia",
+  "points": 5.0,
+  "wingspan_cm": 72,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "The male of this monogamous pheasant displays its spectacular tail in its elaborate mating ritual.",
+  "power": "Cache 1 [invertebrate], [seed], or [fruit] from your supply on this bird to lay 1 [egg] on a bird in your [forest].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-7",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     0
+    ],
+    [
+     217,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "ARGUSIANUS ARGUS. Great Argus Pheasant.",
+     "text": "ARGUSIANUS ARGUS. Great Argus Pheasant.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Argusianus argus, “Great Argus Pheasant”: the card's bird under today's scientific name; the text is signed R. B. S., the letters of Sharpe, the book's second writer",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     14
+    ],
+    [
+     217,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "Tuts splendid Pheasant is chiefly known as an inbabitant of the Malayan peninsula, whence it ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim, and it also extends into the island of Sumatra.",
+     "text": "This splendid Pheasant is chiefly known as an inhabitant of the Malayan peninsula, whence it ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim, and it also extends into the island of Sumatra.",
+     "differences": [
+      {
+       "text_layer": "Tuts splendid",
+       "scan": "This splendid"
+      },
+      {
+       "text_layer": "inbabitant",
+       "scan": "inhabitant"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n216/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range21",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 217,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     217,
+     16
+    ],
+    [
+     217,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "unnumbered page",
+     "text_layer": "In Borneo its place is taken by the allied species Argusianus grayi; but the common Argus is said to reach to Siam, where it was obtained by the late M. Mouhot.",
+     "text": "In Borneo its place is taken by the allied species Argusianus grayi; but the common Argus is said to reach to Siam, where it was obtained by the late M. Mouhot.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n216/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name4",
+     "range21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 217,
+   "parts": [
+    [
+     "Traité d’Orn. p.",
+     "giganteus, Temm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 217,
+   "parts": [
+    [
+     "Soc. 1863, pp.",
+     "32.—Elliot, Monogr."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 217,
+   "parts": [
+    "F. 1878, B 427.—Id. 1879, pp. 68-110.—Id. & Marsh."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 217,
+   "parts": [
+    [
+     "Mus. p. 25 (1867).—-Blyth,",
+     "argus, Salvad."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 217,
+   "parts": [
+    [
+     "Several descriptions have",
+     "Archipelago,’ Messrs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 217,
+   "parts": [
+    [
+     "Hume and Marshall’s",
+     "on Pheasants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 217,
+   "parts": [
+    [
+     "He gives full",
+     "scrupulously clean."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 217,
+   "parts": [
+    [
+     "They haunt exclusively",
+     "trees above."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 217,
+   "parts": [
+    [
+     "These clear spaces",
+     "short intervals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 217,
+   "parts": [
+    [
+     "Except in the",
+     "close by."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 217,
+   "parts": [
+    [
+     "“They are the",
+     "off quietly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 217,
+   "parts": [
+    [
+     "They will never",
+     "retreat through."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name4",
+  "range21"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Haemorhous cassinii",
+ "files": {
+  "sections/wikipedia/Cassin%27s_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Cassin%27s_finch",
+   "fetched": "2026-12-08T00:08:51Z",
+   "bytes": 129644,
+   "sha256": "138080255116a2a9653ec67102f41d92090a744a67c56f790ce1d195473bf417",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075783.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075783.json",
+   "fetched": "2026-12-05T02:39:29Z",
+   "bytes": 119383,
+   "sha256": "535ee3f78826ce53799d59ed9039f78cb1c8541b4155bfafa7e53170415b80e7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075783.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075783",
+   "fetched": "2026-12-08T00:09:01Z",
+   "bytes": 442616,
+   "sha256": "36627559b80a142ec8eb0fb23cdccacd58e8da8e780f83312de36be32051052e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

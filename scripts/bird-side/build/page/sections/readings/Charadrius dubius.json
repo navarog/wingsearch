@@ -1,0 +1,1062 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Charadrius dubius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small plover has a black mask over its eyes. Round the eye runs a yellow ring that is easy to notice.",
+   "key_sha256": "9ae804e88ab3659671bd07e44f0e31ad400144430af22102648673d716fa0330",
+   "note": "Grounds: \"a small plover\" and \"a black […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The clear yellow ring is one way to tell it from the common ringed plover, which is larger. The pattern of the head and the colour of the legs differ as well.",
+   "key_sha256": "265a098c1f2c6e60d90cba58d40a1a94590a3e2f8569cff2099fa13d8487cf9a",
+   "note": "Grounds: \"differs from the […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes the ring round the eye as thick and fleshy, and of a bright straw-yellow.",
+   "key_sha256": "cf08f918c1631e499764084d90f6416262d54505cf66ebf07f50ce1beb58041d",
+   "note": "Gould 1873: \"The thick and fleshy ring round the eye was of a bright straw-yellow\"; the kind of source and the year match.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult is mostly brown above: its back and wings are grey-brown and its cap is brown. Its forehead, breast and belly are white, and one black band goes round the neck.",
+   "key_sha256": "040068c07974afb4365b27bddb4e55d0e7c1b0a19b86e43ba946a56ca67fd952",
+   "note": "Grounds: \"mostly brown upperparts\", \"grey-brown back […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a short dark bill and flesh-coloured legs, and every one of its toes is webbed.",
+   "key_sha256": "e54e5ea15335c63a2a8b73b72de5754b4f15046344a31a9b3493bd8f14f5c6e7",
+   "note": "Grounds: \"a short dark bill\" and \"The legs are […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes the bill as black, tinged with fleshy yellow at the base of its lower half, and the eyes as black, full and round.",
+   "key_sha256": "d5d93caaa2beeb199a949807994df5036f2d253572ff483331d10b604ac55f47",
+   "note": "Gould 1873: \"the bill black, with a tinge of fleshy yellow at the base of the under mandible; the eyes black, full, and round\". \"Lower half\" is a plain rendering of \"under mandible\".",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "wt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives the weight of one bird, a young male of that year in excellent condition, and beside it that of a female of “the Common Ring-Dotterel” shot on the same day.",
+   "key_sha256": "06d320d7cf537cd2578654e6707e84bfdb9b0f626b7f85c11ef35c903ae3e6e2",
+   "note": "Gould 1873: \"a young male bird of the year in capital condition\" and \"a female of the Common Ring-Dotterel shot the same day\". The line gives no figures, so none can differ.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on open gravel near fresh water. Islands, gravel pits and the edges of rivers are places of that kind.",
+   "key_sha256": "48df680fb18cc010313417084553c3a069f12c94d8626e561d95802cac2df6dc",
+   "note": "Grounds: \"breeds in open […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Habitats_and_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it is often found on shingly beaches of the coast, yet is on the whole less a bird of the sea than its relative: it rather prefers the sides of inland waters.",
+   "key_sha256": "9f7c1c0e962845c253fcbfa797333356d706ab9209eb95d965fc67588e374600",
+   "note": "Gould 1873: \"frequently found on the shingly beaches of the coast, it is on the whole less maritime than its congener; for it rather affects the sides of inland waters\". \"Often\" keeps the hedge of \"frequently\", and \"relative\" is a plain word for \"congener\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it feeds on worms and insects. It looks for them on muddy ground, usually by sight.",
+   "key_sha256": "341be115e6094063499aa52af278b3a7d511fb4eb28fe8542250aca6d0ca1e13",
+   "note": "Grounds: \"diet consists mainly […]\" and \"forage for food […]\". The hedges \"mainly\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Habitats_and_range/p2/s2",
+    "wp:Habitats_and_range/p2/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book lists larvae, worms and the countless insects that live at the edges of the waters it visits.",
+   "key_sha256": "b665d58f40d6618ea2293ebd5b88db27fe84d865b787a083584b556e850c2264",
+   "note": "The book says 'Its food consists of larvæ, worms, and the infinite number of insects which occur on the borders of the waters it frequents'. The line matches this, and the book is Gould, 1873.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its nest on stony ground where little or nothing grows.",
+   "key_sha256": "cc1b1d34dadd42f9d417ce4a0eca79d7a16bbae296799b98a0b2f554d9c0ff59",
+   "note": "'They nest on […]' carries 'stony ground where little or nothing grows'.",
+   "rests_on": [
+    "wp:Habitats_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has the eggs laid on bare shingle, or among the thin plants that grow in the places it likes.",
+   "key_sha256": "d8eef8981e750c1040128f3de6c058a257d97938187bef5b2308cfc8bf62863a",
+   "note": "The book has the eggs laid 'either on the bare shingle or among the scanty herbage growing in the situations it affects'. Leaving out 'four freckled' and 'with the exception of Britain' is an omission, not a fault.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female take turns sitting on the eggs.",
+   "key_sha256": "b12d3541663721fdff905f3670dc7a7dd26b62e540583a9a9fac5fad1e2498ba",
+   "note": "'Both males and […].'",
+   "rests_on": [
+    "wp:Habitats_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book reports what a Mr. Harting noticed beside a reservoir, where several of “the common species” stood at the same time: this bird’s note was not a double whistle like theirs. It was similar to the note of the Common Sandpiper.",
+   "key_sha256": "94fae5115928d92a4da7da61f4a1d949691b504432d9a9d93a10ccbba0be4909",
+   "note": "The book says 'Several of the common species were on the side of the reservoir at the same time' and that 'its note was not a double whistle like the note of that bird, but was similar to that of the Common Sandpiper'. 'Theirs' fairly renders 'that bird' as the common species.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it is said to be sociable, with several broods brought up in one place.",
+   "key_sha256": "e99f1d50f0412e1c40a4abbdfab14d694e3fa4d29064cdd810ef502da3f4a227",
+   "note": "The book says it 'is said … to be sociable in its habits, several broods being brought out in the same locality'. The line keeps the hedge 'said'.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also said not to be shy: one may come fairly near it.",
+   "key_sha256": "4723c25b15a1496db68858f3a9439d73f50761a5c3cd24a4a15a8cb34eb86bb8",
+   "note": "The book says it 'is said … not shy, but admitting of a somewhat near approach'. The line keeps the hedge with 'also said'.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, as the map’s set has it. That takes in the British Islands, where the book calls the bird a merely accidental visitor, and Iceland, the Faroe Islands, Svalbard and Jan Mayen, which it does not name. India, China and Africa are filled whole too; in Africa the book names the Nile, which is not drawn, and Algeria.",
+   "key_sha256": "26383a46c8c44849dda562ab0f041cdcf42bb0d70398cd1423e9587a83335a10",
+   "note": "The grounds show Europe, India, China and Africa as filled, the British Islands as 'a merely accidental visitor', and the Nile as 'not drawn'. They do not show that the map's Europe area takes in Iceland, the Faroe Islands, Svalbard and Jan Mayen, so that part of the line cannot be checked.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of the Old World. It breeds across the Palearctic, north-western Africa included.",
+   "key_sha256": "e7414b64647203956c7d6558d2ad4e096d329b4a1e3c3683e306ad06122d8385",
+   "note": "The grounds say 'native to the […]' and 'breeding habitat … across the Palearctic […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habitats_and_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant, and Africa is where it spends the winter.",
+   "key_sha256": "37a7ba999fcb96d94167aee8c77ab0b7ad1928d70035919792ed4c77a7d1f85e",
+   "note": "'They are migratory […].'",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Habitats_and_range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says that in the British Islands the bird is seldom seen: a merely accidental visitor on its migrations, nearly every time in spring or autumn.",
+   "key_sha256": "32d07f98798961040262eff1b1048a47fb37848a3a6c7066204c3baaba76310d",
+   "note": "The book says \"but seldom seen\", \"a merely accidental visitor during its periodical migrations\" and \"nearly every instance of its occurrence having taken place in spring and autumn\", and the grounds give 1873.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the continent of Europe, it says, the bird is numerous. It names India, China and Africa as well, and says the bird breeds in all the countries it has named, except Britain.",
+   "key_sha256": "bbdd93e023e3cdc0db8e5547e0dfa31dd5f463438fe4000346442910bf8a26da",
+   "note": "The book says \"On the continent of Europe it is numerous\" and names India, China and Africa (\"found in Africa\"). It also says \"With the exception of Britain, the Little Ring-Dotterel breeds in all the countries above mentioned.\"",
+   "rests_on": [
+    "range2",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The 1873 book also names lands of Europe one by one: Sweden, which the bird visits occasionally in summer; Germany; Provence and Italy; and Malta, where it is common and arrives in March.",
+   "key_sha256": "78d7db2528acb74e521c7ec0c3decd9993fa1ec5a99f45c00ac082a6a6ea5d88",
+   "note": "The book gives Sweden only as \"Nilsson states\" and Malta only as \"Mr. Wright says it is common in Malta and Gozo, where it arrives in March\". The line drops these attributions and states both as the book's own claim; only \"it certainly inhabits Provence and Italy\" is the book's own word.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "AEWA, an agreement for conserving the migratory waterbirds of Africa and Eurasia, applies to this plover.",
+   "key_sha256": "c864a75bb90e0d34695f8f20188642d7beebb730842b79c666e648d743a0a81b",
+   "note": "The ground says it \"is one of […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word dubius in its scientific name is Latin for “doubtful” or “uncertain”.",
+   "key_sha256": "35d7c12bd9493bfc0b930d51cd5897037e6ec4840a2cc4678fd519eb4e0f5633",
+   "note": "The ground says \"dubius is Latin […]\\\"\"; the line leaving out one gloss is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The reason: Pierre Sonnerat, a naturalist from France, had thought that the common ringed plover and this bird might be one and the same, with this one just a variant.",
+   "key_sha256": "2ae21cfafd1d81232ae2aa872b49b5ca6ba1c03b5daea01192ba6b3a7e1e4d83",
+   "note": "The ground says \"since French naturalist […]\"; the line leaves out the year, which is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says this plover is said to migrate in small parties of five to ten, and always at night.",
+   "key_sha256": "5ffe55c32f5ca56a4f5cee89775d331df27cd0b0cc8720758850d0426ef8ea4c",
+   "note": "The book says \"is said to migrate in small companies of from five to ten in number, the movement being always made at night\", and the line keeps the hedge \"is said to\".",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book points to the wing: of this bird’s primaries, the big flight feathers, only the outermost has a white shaft, while in “the larger species” they all have.",
+   "key_sha256": "c8a2f18f9f5daf70753b9ab2e219e442833fbf8b125f68d4062e1ce8e5de7668",
+   "note": "The book says \"the primaries are of a uniform blackish brown, with the exception of the shaft of the outer one, which is white; while in the larger species the shafts of all the primaries are white.\" The gloss \"big flight feathers\" adds no claim.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Giovanni Antonio Scopoli, a naturalist from Austria, formally described the bird in 1786.",
+   "key_sha256": "8405d1139f416376960effcbad7bb43a8fabedc8cf926b152d2fa5e3fb150b2f",
+   "note": "The ground says \"formally described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives the scientific name as Thinornis dubius. The genus Thinornis now holds seven plovers, and this is one of them.",
+   "key_sha256": "61b1ffbcb3860d16fcaf6b411107f79738d63640deb9382651ae519ade19453a",
+   "note": "The grounds say \"The little ringed […])\" and \"now one of […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thinornis joins two words of Ancient Greek, one for “beach” or “sand” and one for “bird”.",
+   "key_sha256": "fc228b7f46358e9f488ac66fa1e25ef4fdeda952a13abec251467d1a522e86db",
+   "note": "The ground says the genus name […]'\". The line says the same thing in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account with the scientific name Ægialitis minor and the English name Little Ringed Plover. In its text it also calls the bird the Little Ring-Dotterel and the Little Ring-Plover.",
+   "key_sha256": "5963c80f7a13beb8a3919699da8a4b4a8fb6da72593cf1fc9ed7d8aafea57f59",
+   "note": "The heading reads \"ÆGIALITIS MINOR. Little Ringed Plover.\" The text of the same 1873 Gould volume uses \"the Little Ring-Dotterel\" and \"The Little Ring-Plover\".",
+   "rests_on": [
+    "H:s",
+    "nest1",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Little ringed plover”, the revision of 4 May 2026: no sentence speaks of either. Wikidata, item Q18851, as it stood on 14 November 2026: the status alone. Gould, 1873, vol. 4, the two unnumbered pages of the bird’s account: nothing on either.",
+   "key_sha256": "75cd5b111110f20d7bd94081b6e64df309006f96a69d00ffd35ed78eed3c8521",
+   "note": "The article's Conservation section gives only the AEWA agreement and the IUCN least concern listing; no part of the article names a threat or a rise or fall in numbers. Wikidata has only P141 on status, and the Gould passages say nothing of either."
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1873 book’s.",
+   "key_sha256": "1f6115cb8547a87ac839e9399351c58fe0d3b57df2d5f19e1747ad1b53018b6f",
+   "note": "The picture under \"insects\" is judged a stand-in: a scarab beetle. Both \"larvæ\" and \"insects\" come from Gould 1873: \"Its food consists of larvæ, worms, and ... insects\". The line claims nothing about the larvæ picture, which was unread.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “plentiful on the Nile”, and the map does not draw it: a river, not a land; it runs inside the filled Africa.",
+   "key_sha256": "acc118107174924157b904b5627ca54e2f8d0f4e09b3dba5ab65bf7c1dbc075b",
+   "note": "The book has \"it is also found in Africa, being plentiful on the Nile\", which places the Nile in Africa. The map's words list \"plentiful on the Nile\" as named but not drawn, and Africa is filled.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every fill is from a book of 1873 and shows a land where that book says the bird is found. Where it breeds and where it winters is told in the first tile below, from Wikipedia: the map shows Africa only as a land where it is found, and does not draw the Old World or the Palearctic as such.",
+   "key_sha256": "2bb19b0dcbd5eff655c107e85cb698723ad2d838b3673e5dc5f0268e57f0d381",
+   "note": "The fills are Europe, India, China and Africa, all from Gould 1873, where the bird is \"numerous\", \"a regular migrant\" or \"also found\". The tile's breeding and wintering words match the Wikipedia sentences \"across the Palearctic […]\" and \"winter in Africa\".",
+   "rests_on": [
+    "range2",
+    "range2",
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:Habitats_and_range/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Habitats_and_range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “On the continent of Europe it is numerous”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a2fdee8d3f8967a128489ce1c99f922a1ce4a6709abe1d47307b4b705ca85e30",
+   "note": "The book says \"On the continent of Europe it is numerous\". \"The continent of Europe\" can be read as mainland Europe, which sets the islands apart. Yet the area as filled holds the United Kingdom, Ireland, Iceland and other islands, so it is unclear the words cover the whole area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “as well as in India and China, it is a regular migrant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "852f3c8ab36c4e8afacbede01ed88393b314a350bd0b0f47398e616f75e01ee3",
+   "note": "The book says \"as well as in India and China, it is a regular migrant\", which names India as a place where the bird is found. That fits the legend word \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “as well as in India and China, it is a regular migrant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "66eadff1345742299dbf7ce0c1a34251c7db018548cf8e7fbb1edba624141d45",
+   "note": "The book says \"as well as in India and China, it is a regular migrant\". \"China\" is a shorter name for the land, and the bird is said to be there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Lives”, for these words of the book: “it is also found in Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fedae52b550d822b4aa209e5b69b6a51814305ffca05eac9092c6665badf2fa2",
+   "note": "The book says \"it is also found in Africa\", which fits \"Lives\". The book seems to mean mainly the Nile and Algeria, only a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "69603d538ad0a5b4feaf4690cf1f91ca492d1b772308e751193de26f80fb5742",
+   "note": "The sentence says only \"listed as a […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow eye-ring",
+   "key_sha256": "7aef3eee41b5d9e4bd2414e3cac5aadfd1f7f5d0418af8738dfdccdd779e6242",
+   "note": "The grounds give \"a noticeable yellow eyering\" and \"the presence […]\" as a mark that sets it apart. The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "b81e596db98c2b4a902eb82884cfd85abc3b09609758ca9fbbc2e8918fdfdafc",
+   "note": "Wikidata gives \"wingspan: 45 centimetre\". \"Wings spread\" names a wingspan rightly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "6315aad23331095dd97b2c75d53dd186f8558f46b58e26653b19ee1188213f81",
+   "note": "The 45 cm figure is Wikidata's \"wingspan: 45 centimetre\", with a BTO reference.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "73311f5c0ab475eaf83024f088f69341fa77560e2d21d7aafb421d953fde5f5a",
+   "note": "Beneath the title stand a wingspan figure, an 1873 weight comparison and descriptions of plumage, bill, legs and eyes. All are size or look, and each rests on its ground.",
+   "rests_on": [
+    "wd:P2050",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "habits6",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "44c2b5e981a248cfa1648ef6d8609c98298aac5d034071819de2bcbd1d97cebc",
+   "note": "Wikidata gives \"litter size: 4\", sourced to a study of avian clutch size. \"Eggs in a clutch\" fits that figure.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "b292a9b3fbee9098d41f796e11041efa9a08333e83478f75f0f9c7fe08b1a64d",
+   "note": "The figure 4 is Wikidata's \"litter size: 4\".",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "5f0a03014bcb2cbc6bcd3984ea1703850c100f9e81869e5f7455383525c4fa72",
+   "note": "The quotation is from John Gould, The Birds of Great Britain, vol. 4, 1873, which is a book of 1873. The quoted words \"its four freckled eggs\" stand in it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "81c630c91b778845d11493b28e072f5aefa4d49604a1757f9bf7cd7e3db4cb79",
+   "note": "Wikidata gives \"egg incubation period: 24 day\". \"Days the eggs are sat on\" is a plain wording of the incubation period.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "6458d4e481ead74e75d99df7a396d75900219118e5a3fba643c0cca734bb0083",
+   "note": "The 24 days is Wikidata's \"egg incubation period: 24 day\", stated in British Trust for Ornithology.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints \"nest: ground\" and the page shows \"ground\", so the title \"On the game card, the nest is:\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f1225616c58fb44489f5b3a85d8988d69e6abf43f94a4d9ebd0d896935abadc2",
+   "note": "The lines under the title are the bird's note, \"not a double whistle\" but \"similar to that of the Common Sandpiper\" (voice), and being \"sociable\" and \"not shy\" (behaviour). The title \"Behaviour and voice\" claims nothing beyond them.",
+   "rests_on": [
+    "voice2",
+    "nest6",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Europe the map fills only the lands the book names singly: Sweden, Germany, Malta and Italy’s main part. Europe as a whole is not filled, though the book calls the bird numerous on the continent of Europe; nor are the British Islands, where it calls the bird a merely accidental visitor. India, China and Africa are filled whole.",
+   "key_sha256": "9d12e001fbe6f3a218c991b8b7d7835becced2eac414bdcb6b4c8281829c77d0",
+   "note": "The legend fills Sweden, Germany, Italy (main part), Malta, India, the People's Republic of China and Africa. It lists 'On the continent of Europe it is numerous' and the British Islands ('a merely accidental visitor') as named but not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range5",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “On the continent of Europe it is numerous”, and the map does not draw it: the book means the mainland, which it sets against the British Islands; an area for the mainland alone is not in the map’s set.",
+   "key_sha256": "01e6aa33f9afbca6d2ce99f48954693359ab2c3f68708616edaa79ae475eb546",
+   "note": "'On the continent of Europe it is numerous' follows straight on the sentence about the British Islands, so it is fairly read as the mainland set against them. The legend lists it as not drawn.",
+   "rests_on": [
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In the British Islands the Little Ringed […] but seldom seen, and must be regarded as a merely accidental visitor”, and the map does not draw it: seldom seen there and, by the book’s own words, a merely accidental visitor: a straggler, and such a place is not filled.",
+   "key_sha256": "49b4db227906cfc5adacbab00206ad78eeec0314207399d31b3dc545b3cc649b",
+   "note": "The book says 'but seldom seen, and must be regarded as a merely accidental visitor', so the reason given for not filling matches its words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Central Europe”, and the map does not draw it: a part of a continent, for which the map’s set has no area.",
+   "key_sha256": "04d50f7c2972f0dafbcb328000562dd0da4c232d913d55cae31632a2ecbf4621",
+   "note": "'Temminck that it is found in Germany and Central Europe': Central Europe is a part of a continent, not a land, and it is listed as not drawn.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Provence”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "cd9da3c739bbd539aacb9ef9d1aaa55c237501cb4052751c155fbf70ce525bf2",
+   "note": "'it certainly inhabits Provence and Italy': Provence is listed as not drawn. The map's set is not given here, but nothing shows it has an area of that name.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Ornithologie de la Savoie”, and the map does not draw it: the title of another writer’s book, and no area of the map’s set has the name Savoie.",
+   "key_sha256": "f16f06144301e27aafe90e989042fe020b68a108f6a57d25465e51155d86b06f",
+   "note": "'Bailly gives it a place in his ‘Ornithologie de la Savoie’' is the title of another writer's book, not a statement that the bird is in a land.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “tolerably abundant in Corfu in April and May, particularly in the Val de Corissia and Potamo, but only remaining a few days”, and the map does not draw it: an island for which the map’s set has no area, and the birds stayed there only a few days.",
+   "key_sha256": "106f2978b16fd65890e9c732269ae9b8d8e21d5f7730da575b2e5bd3b9114651",
+   "note": "'tolerably abundant in Corfu in April and May … but only remaining a few days' supports both that Corfu is an island and that the birds stayed only a few days.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1873, as lands where the bird is found. The lines below say more than the map shows: it breeds across the Palearctic and winters in Africa (Wikipedia), and it is numerous on the continent of Europe (the book). Provence, Corfu and the other places the book names that are not drawn stand under “About this map”.",
+   "key_sha256": "7a490514fa11328edbdcac8a1c23c0bfc60c7fae6cc2d01afc37b76c264fd7ca",
+   "note": "The book is of 1873 and the fills are 'Lives' (found there). Wikipedia gives 'across the Palearctic […]' and 'winter in Africa', and the book gives 'On the continent of Europe it is numerous', all as the note says.",
+   "rests_on": [
+    "range2",
+    "habits1",
+    "range5",
+    "range5",
+    "range5",
+    "range5",
+    "range2",
+    "range1",
+    "range1",
+    "range5",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Habitats_and_range/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Habitats_and_range/p2/s1",
+    "range1",
+    "range2",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it occasionally visits Sweden in summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed10116f7bb4ceff50e4816e030792bb3d8755a682688235eed2e7caf8224148",
+   "note": "'it occasionally visits Sweden in summer' says the bird is there, but 'occasionally' may mark an irregular visitor or straggler, which the page's rule leaves unfilled. It is unclear the words carry a whole-country 'Lives' fill.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c309a6f24f55ec52b117876f5dff443bfc54f1792eec50c26f9db7aa0626daf7",
+   "note": "'Temminck that it is found in Germany' names Germany and says the bird is found there, which matches 'Lives'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it certainly inhabits Provence and Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62caf5b6aab1e80fb3630e5193b0740036e8e37653ff2abf5f3022e48508ad97",
+   "note": "The book says \"it certainly inhabits Provence and Italy\". \"Inhabits\" means it is found there, which carries \"Lives\", and \"Italy\" covers its main part.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Malta” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is common in Malta and Gozo, where it arrives in March”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a8346e3c42b244d32b891d09049828659ab3434ac3cd98b6f68e46f79cb986cf",
+   "note": "The book says \"it is common in Malta and Gozo, where it arrives in March\", which means it is found there and carries \"Lives\". Gozo belongs to Malta, and arriving in March does not make it a straggler.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In Europe the map fills three lands that the book names singly: Germany, Malta and Italy’s main part. Not filled are Europe as a whole, though the book calls the bird numerous on the continent of Europe; Sweden, which it visits occasionally in summer; and the British Islands, where the book calls it a merely accidental visitor. India, China and Africa are filled whole.",
+   "key_sha256": "e9f6969d548e01426cbe5cfc21116324cdaa626f5639f91b948b763cc1cc8379",
+   "note": "The legend fills Germany (\"it is found in Germany\"), Italy (main part) (\"inhabits Provence and Italy\") and Malta (\"common in Malta and Gozo\"), and fills India, PRC and Africa whole. Under \"Named in the book, not drawn\" stand \"On the continent of Europe it is numerous\", \"occasionally visits Sweden in summer\" and the British Islands as \"a merely accidental visitor\", all as the line says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range5",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “it occasionally visits Sweden in summer”, and the map does not draw it: by the book’s word an occasional visitor there, in summer, which may be no more than a straggler; a land named with such a hedge is not filled.",
+   "key_sha256": "6d543692189e12b2c76661b569e6180b78f712d0d0fc5040b3dc50f0328deab1",
+   "note": "The book says \"Nilsson states that it occasionally visits Sweden in summer\", and the map lists Sweden as named but not drawn. \"May be no more than a straggler\" is a hedged reading of \"occasionally\" and does not state more than the book.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1873, as lands where the bird is found. The lines below say more than the map shows: it breeds across the Palearctic and winters in Africa (Wikipedia), and it is numerous on the continent of Europe (the book). Provence, Corfu and the other places the book names that are not drawn stand under “About this map”.",
+   "key_sha256": "1b2202d80c2432c8a88375385cc5948d850d73918ccc9480fba555eae5257908",
+   "note": "The book is Gould 1873, and the legend fills each land under \"Lives\". \"Breeds ... across the Palearctic\" and \"winter in Africa\" (Wikipedia) and \"On the continent of Europe it is numerous\" (the book) are the lines below. Provence and Corfu stand in the map's \"Named in the book, not drawn\" list; the grounds do not show the heading \"About this map\" by name.",
+   "rests_on": [
+    "range2",
+    "habits1",
+    "range5",
+    "range5",
+    "range5",
+    "range2",
+    "range1",
+    "range1",
+    "range5",
+    "range5",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Habitats_and_range/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Habitats_and_range/p2/s1",
+    "range1",
+    "range2",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0c49283ee7ccb349e0329c287625cdc1e1f52a94d00e10a06d4e0aa147857164",
+   "note": "The title fits what stands under it. 'Size' is carried by the wingspan (45 centimetre) and the 1873 weights; 'look' is carried by the plumage, bill and leg lines (mostly brown upperparts, black neckband, white forehead and belly, short dark bill, flesh-coloured legs).",
+   "rests_on": [
+    "wd:P2050",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1873 book’s.",
+   "key_sha256": "3a4b1385811378cc223eaf153bf86f75ce35b24c4b9b2f4440942a201654ee02",
+   "note": "The picture under “insects” is a beetle, judged a stand-in, so “A beetle stands for” is fair. Both words on the page, “larvæ” and “insects”, are in Gould's 1873 sentence “Its food consists of larvæ, worms, and the infinite number of insects…”.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "which",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "In Europe the map fills three lands that the book names singly: Germany, Malta and Italy’s main part. Not filled are Europe as a whole, though the book calls the bird numerous on the continent of Europe; Sweden, which it visits occasionally in summer; and the British Islands, where the book calls it a merely accidental visitor. India, China and Africa are filled whole.",
+   "key_sha256": "1faa915d93e606689e7facc3c72a1c40ae84abd5f3e292674fa4e0659c9302bf",
+   "note": "The line matches the legend: Germany (\"it is found in Germany\"), Malta (\"common in Malta and Gozo\"), Italy main part (\"inhabits Provence and Italy\"), and India, China and Africa filled whole. The unfilled places are right too: \"On the continent of Europe it is numerous\", \"occasionally visits Sweden in summer\" and \"merely accidental visitor\" for the British Islands. The map fills only part of Italy, which the rule allows.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range5",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "The book names “In the British Islands”, and the map does not draw it: the book calls the bird seldom seen there and a merely accidental visitor: a straggler, and such a place is not filled.",
+   "key_sha256": "f24d1c1932a130dee2a8deacb913ed27f52c367f0f019230a391e48d0eac506e",
+   "note": "The book says \"In the British Islands the Little Ringed […] but seldom seen, and must be regarded as a merely accidental visitor\", which carries \"seldom seen\" and a straggler that is not filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Filled from a book of 1873, as lands where the bird is found. The lines below say more than the map shows: it breeds across the Palearctic and winters in Africa (Wikipedia), and it is numerous on the continent of Europe (the book). Provence, Corfu and the other places the book names that are not drawn stand under “About this map”.",
+   "key_sha256": "8289f71708ac6c91de7e47c77379f0ab6945430d04f24352ff444fa174e54cb8",
+   "note": "The 1873 book gives the filled lands as places where the bird is found. Wikipedia says it breeds \"across the Palearctic\" and \"winter in Africa\", and the book says \"On the continent of Europe it is numerous\". Provence and Corfu are listed as \"Named in the book, not drawn\"; the heading \"About this map\" is not itself shown in the grounds.",
+   "rests_on": [
+    "range2",
+    "habits1",
+    "range5",
+    "range5",
+    "range5",
+    "range2",
+    "range1",
+    "range1",
+    "range5",
+    "range5",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Habitats_and_range/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Habitats_and_range/p2/s1",
+    "range1",
+    "range2",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Charadrius dubius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "6f323bbd656eb4f8454492ffe1c7940374bb50a362e26d69cae9f02b1edf0c3b",
+   "note": "Wikidata gives \"wingspan: 45 centimetre\", and \"Its wings, spread\" names that figure plainly without claiming more.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  }
+ ]
+}

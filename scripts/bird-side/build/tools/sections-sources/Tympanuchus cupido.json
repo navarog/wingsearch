@@ -1,0 +1,26 @@
+{
+ "bird": "Tympanuchus cupido",
+ "files": {
+  "sections/wikipedia/Greater_prairie-chicken.html": {
+   "url": "https://en.wikipedia.org/wiki/Greater_prairie-chicken",
+   "fetched": "2026-12-07T16:33:29Z",
+   "bytes": 260366,
+   "sha256": "263814c5f5db1892677cbe4b94f525740b026fbf7a0f9644e9986805641e902f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q19630.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19630.json",
+   "fetched": "2026-12-05T02:42:10Z",
+   "bytes": 135509,
+   "sha256": "88903ca5dee4a194b5b3772494e0ba22957bc027a700295a169bc016f5fd46c9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q19630.html": {
+   "url": "https://www.wikidata.org/wiki/Q19630",
+   "fetched": "2026-12-07T16:33:39Z",
+   "bytes": 498151,
+   "sha256": "d6bc0b80873e1c1f92d644acc698dd4b18bfbee07b921e0602855fef1f02b634",
+   "licence": "CC0 1.0"
+  }
+ }
+}

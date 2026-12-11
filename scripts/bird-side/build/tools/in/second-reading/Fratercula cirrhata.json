@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "TUFTED PUFFIN in small capitals (type style). The stress mark after 'cirra' is a slanting prime-like mark; the words give a straight apostrophe (mark present in both). 'cirrata' in italics (type style).",
+   "words": "L. cirra'ta. (Lat. cirrata, having curly locks. Figs. 719, 720, 721.) Tufted Puffin."
+  },
+  "crests-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'base', beyond the words given.",
+   "words": "Adult ♂ ♀, in summer: Crests about 4 inches long, straw-yellow, some of the posterior feathers black at base"
+  },
+  "bill-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'vermilion', beyond the words given.",
+   "words": "Bill, feet, and eye-ring vermilion"
+  },
+  "measures-1": {
+   "same": true,
+   "note": "'ex-' ends a line and 'tent' begins the next (one word); full-stop decimals and range dash as in the words.",
+   "words": "Length 15.00–16.00; extent 27.00; wing 7.75; tail 2.75"
+  },
+  "lenn-1": {
+   "same": true,
+   "words": "Length 15.00–16.00"
+  },
+  "extn-1": {
+   "same": true,
+   "words": "Length 15.00–16.00; extent 27.00"
+  },
+  "winter-1": {
+   "same": true,
+   "note": "Double curly quotation marks with the full stop inside the closing mark, as in the words.",
+   "words": "Adults in winter: Plumage as in summer, but crests shed, and white of face replaced by dusky; feet pale salmon flesh-color; iris “pale blue.”"
+  },
+  "young-1": {
+   "same": true,
+   "words": "Young: No crests, and no white face."
+  },
+  "nestlings-1": {
+   "same": true,
+   "note": "'Nest-' ends a line and 'lings' begins the next (one word).",
+   "words": "Nestlings in down uniformly sooty, only paler below; but the first feathers of the belly come out white."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Coasts and islands of North Pacific, S. in winter on the American side to Santa Barbara Islands, southern California, and on the Asiatic side to Japan; accidental on Atlantic coast to Maine."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "General habits and economy of other Puffins; nesting similar."
+  },
+  "egg-1": {
+   "same": true,
+   "words": "Egg single, rough, dead-white"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "There is a loomery of this species as far south as the Farallones, off San Francisco, Cal."
+  },
+  "parka-1": {
+   "same": true,
+   "words": "Skins both of the Tufted and of the Horned Puffin are much used by the Aleuts of Alaska for clothing, about 45 being sewn together to make a garment called the parka."
+  },
+  "cap721-1": {
+   "same": true,
+   "note": "FIG. is set in small capitals in the caption (type style); long dash with spaces as in the words.",
+   "words": "Fig. 721. — Tufted Puffin. (L. A. Fuertes.)"
+  }
+ }
+}

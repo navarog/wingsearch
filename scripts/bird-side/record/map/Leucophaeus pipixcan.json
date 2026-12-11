@@ -1,0 +1,70 @@
+{
+ "bird": "Leucophaeus pipixcan",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "chiefly in British America",
+   "fact": "map1",
+   "why": "“Breeds from southern Minnesota northward”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "winters",
+   "words": "Argentina",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "Caribbean",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHL",
+   "kind": "winters",
+   "words": "Chile",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "winters",
+   "words": "Peru",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from southern Minnesota northward",
+   "why": "a limit (“from … northward”): the book says from where northward it breeds, not that it breeds all through that state",
+   "fact": "nd1"
+  },
+  {
+   "words": "Winters to South and Central America",
+   "why": "a limit (“to”): the book says how far the bird goes for the winter, not that it winters all through South or Central America",
+   "fact": "nd2"
+  },
+  {
+   "words": "in North America migrating through the interior, chiefly west of the Mississippi, and east of the Rocky Mts. to the Arctic regions",
+   "why": "the way the bird takes when it migrates, not a land where it stays; the book tells it by a river, a range of mountains and a direction",
+   "fact": "nd3"
+  },
+  {
+   "words": "has never been observed in the Atlantic States",
+   "why": "the book says the bird is missing there, and no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines: the English name in capitals with a stop; 'ORPHEUS RUFUS,' in small capitals with a large O, then 'Linn.' in italics; 'PLATE CXLI.—' in capitals, then 'MALE, FEMALE, AND NEST.' in small capitals with large M, F and N. A cross-shaped mark stands before ORPHEUS; it is a pencil mark by hand, not print.",
+   "words": "FERRUGINOUS MOCKING-BIRD. Orpheus rufus, Linn. PLATE CXLI.—Male, Female, and Nest."
+  },
+  "range1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "known, may be said",
+     "picture_has": "known, may ,be said (a small comma-shaped mark low on the line between 'may' and 'be')",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Everything else agrees. Between 'may' and 'be' a small comma-shaped mark sits on the base line, apart from 'may' and close before 'be'. A comma makes no sense there and it does not sit where a printed comma sits, so it is probably a stray mark or a blemish, but I cannot tell that for certain from the picture and do not decide it in favour of the words.",
+   "words": "The Brown Thrush, or Thrasher, by which names this bird is generally known, may be said to be a constant resident in the United States, as immense numbers are found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas.",
+   "then": "kept: enlarged to 250 %, the mark between “may” and “be” is a small speck below the line, paler than the ink and much smaller than the comma after “known”; it is a blemish of the paper and no mark of the print, and the first reading stands"
+  },
+  "range3-1": {
+   "same": true,
+   "words": "During spring and summer they are met with in all our Eastern States."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "They also enter the British provinces, and are sometimes seen in Nova Scotia; but I observed none farther north."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "Those which breed in the Middle and Eastern Districts return to the south about the beginning of October, having been absent fully six months from that genial region, where more than half of the whole number remain at all seasons."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "No sooner has the bird reached its destined abode, than whenever a fair morning occurs, it mounts the topmost twig of a detached tree, and pours forth its loud, richly varied, and highly melodious song."
+  },
+  "voice8-1": {
+   "same": true,
+   "words": "The actions of this species during the period of courtship are very curious, the male often strutting before the female with his tail trailing on the ground, moving gracefully round her, in the manner of some pigeons, and while perched and singing in her presence, vibrating his body with vehemence."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "In Louisiana, the Brown Thrush builds its nest as early as the beginning of March; in the Middle Districts rarely before the middle of May; while in Maine, it seldom has it finished before June."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'horse hair' is two words in the print, as in the words.",
+   "words": "But wherever it is situated, you find it large, composed externally of dry twigs, briars, or other small sticks, imbedded in and mixed with dried leaves, coarse grass, and other such materials, thickly lined with fibrous roots, horse hair, and sometimes rags and feathers."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The eggs are from four to six, of a pale dull buff colour, thickly sprinkled with dots of brown."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "Two broods are usually raised in the Southern States, but rarely more than one in the Middle and Northern Districts."
+  },
+  "nest11-1": {
+   "same": true,
+   "words": "Both male and female sit on the eggs."
+  },
+  "voice15-1": {
+   "same": true,
+   "note": "'tchai, tchai' and 'weō' in italics (type style); the long mark over the o of 'weō' is in the print.",
+   "words": "They resent the intrusion even of man, assaulting him, and emitting a strong guttural note resembling tchai, tchai, accompanied by a plaintive weō, and continued until the enemy retires."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "The food of this Thrush, which is also known by the name of French Mocking-bird, consists of insects, worms, berries, and fruits of all sorts."
+  },
+  "food6-1": {
+   "same": true,
+   "words": "In winter, they resort to the berries of the dogwood, the sumach, and holly, and ascend to the tops of the tallest trees in search of grapes."
+  },
+  "range12-1": {
+   "same": true,
+   "words": "It is abundant in the Texas, and breeds there."
+  }
+ }
+}

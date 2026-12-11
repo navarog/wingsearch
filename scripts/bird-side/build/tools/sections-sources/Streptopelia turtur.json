@@ -1,0 +1,26 @@
+{
+ "bird": "Streptopelia turtur",
+ "files": {
+  "sections/wikipedia/European_turtle_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/European_turtle_dove",
+   "fetched": "2026-12-07T12:39:48Z",
+   "bytes": 251946,
+   "sha256": "0d0d9a7bd4c5775c823e8e5a55a5bec0d523c011aabbfcd414dd4150178eb78c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q168514.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q168514.json",
+   "fetched": "2026-12-05T02:53:05Z",
+   "bytes": 204966,
+   "sha256": "bdbc054db85c4e6a000535ea6cc678d1bcaf0fe590e53ff19b04109ee835aa85",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q168514.html": {
+   "url": "https://www.wikidata.org/wiki/Q168514",
+   "fetched": "2026-12-07T12:40:35Z",
+   "bytes": 727809,
+   "sha256": "1aa69de5e54c0bf46d2a511ebd60d49f969e5ec661d105bd0990239c36c8f0bd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,730 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pipilo maculatus",
+ "common": "Spotted Towhee",
+ "card": {
+  "id": 228,
+  "common": "Spotted Towhee",
+  "set": "core",
+  "points": 0.0,
+  "wingspan_cm": 28,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds forage by hopping backwards to uncover insects and seeds in the leaf litter.",
+  "power": "Gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 384,
+   "page": "164",
+   "lines": [
+    [
+     384,
+     8
+    ],
+    [
+     384,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "164",
+     "text_layer": "ARCTIC GROUND-FINCH. +PirrIto arcticus, Swains. PLATE CXCIV.—Mate anp Femate.",
+     "text": "ARCTIC GROUND-FINCH. Pipilo arcticus, Swains. PLATE CXCIV.—Male and Female.",
+     "differences": [
+      {
+       "text_layer": "+PirrIto arcticus, Swains.",
+       "scan": "Pipilo arcticus, Swains."
+      },
+      {
+       "text_layer": "Mate anp Femate.",
+       "scan": "Male and Female."
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "“Arctic Ground-Finch”, Pipilo arcticus of Swainson: a species to Audubon, today the form arcticus of the card's bird",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n277/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name and the words after the plate's number in capitals and small capitals; they are set here with small letters. The cross the text layer has before the scientific name is a faint mark on this copy's page, not print.",
+   "of": "of the form arcticus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 384,
+   "page": "164",
+   "lines": [
+    [
+     384,
+     11
+    ],
+    [
+     384,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "164",
+     "text_layer": "This handsome species was first described by Mr. Swainson in the Fauna Boreali-Americana. Dr. RicHArpson in the same work states, that it was observed only on the plains of the Saskatchewan, where he supposes it breeds, as one specimen was obtained late in July.",
+     "text": "This handsome species was first described by Mr. Swainson in the Fauna Boreali-Americana. Dr. Richardson in the same work states, that it was observed only on the plains of the Saskatchewan, where he supposes it breeds, as one specimen was obtained late in July.",
+     "differences": [
+      {
+       "text_layer": "RicHArpson",
+       "scan": "Richardson"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n277/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n277/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 384,
+   "page": "164",
+   "lines": [
+    [
+     384,
+     14
+    ],
+    [
+     384,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "164",
+     "text_layer": "It arrives there in the end of May, and frequents shady and moist clumps of wood, being generally seen on the ground.",
+     "text": "It arrives there in the end of May, and frequents shady and moist clumps of wood, being generally seen on the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n277/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n277/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 384,
+   "page": "164",
+   "lines": [
+    [
+     384,
+     16
+    ],
+    [
+     384,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "164",
+     "text_layer": "It feeds on grubs, and is solitary and retired.",
+     "text": "It feeds on grubs, and is solitary and retired.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n277/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n277/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 389,
+   "page": "165",
+   "lines": [
+    [
+     389,
+     13
+    ],
+    [
+     389,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "165",
+     "text_layer": "Mr. Townsenp informs me, that it is called “Chlawa-th’l’’? by the Chinook Indians, and is abundant on tne banks of the Columbia, where it is found mostly on the ground, or on bushes near the ground, rarely ascending trees.",
+     "text": "Mr. Townsend informs me, that it is called “Chlawa-th’l” by the Chinook Indians, and is abundant on the banks of the Columbia, where it is found mostly on the ground, or on bushes near the ground, rarely ascending trees.",
+     "differences": [
+      {
+       "text_layer": "Townsenp",
+       "scan": "Townsend"
+      },
+      {
+       "text_layer": "“Chlawa-th’l’’?",
+       "scan": "“Chlawa-th’l”"
+      },
+      {
+       "text_layer": "tne banks",
+       "scan": "the banks"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n280/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 389,
+   "page": "165",
+   "lines": [
+    [
+     389,
+     18
+    ],
+    [
+     389,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "165",
+     "text_layer": "The eggs of this bird in my possession measure an inch and an eighth in length, and seven-eighths in breadth.",
+     "text": "The eggs of this bird in my possession measure an inch and an eighth in length, and seven-eighths in breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n280/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 389,
+   "page": "165",
+   "lines": [
+    [
+     389,
+     24
+    ],
+    [
+     389,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "165",
+     "text_layer": "Columbia river, and northward to the Fur Countries. Abundant. Migratory.",
+     "text": "Columbia river, and northward to the Fur Countries. Abundant. Migratory.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n280/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 389,
+   "page": "165",
+   "lines": [
+    [
+     389,
+     19
+    ],
+    [
+     389,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "165",
+     "text_layer": "They are broadly rounded at the larger end, and fall off rather abruptly at the other extremity. The spots and markings are vermilion, intermixed with larger spots of neutral tint, on a pure white ground.",
+     "text": "They are broadly rounded at the larger end, and fall off rather abruptly at the other extremity. The spots and markings are vermilion, intermixed with larger spots of neutral tint, on a pure white ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n280/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 390,
+   "page": "166",
+   "lines": [
+    [
+     390,
+     9
+    ],
+    [
+     390,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 390,
+     "page": "166",
+     "text_layer": "Bill brownish-black. Iris red. Feet and claws reddish-brown.",
+     "text": "Bill brownish-black. Iris red. Feet and claws reddish-brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n281/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n281/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 390,
+   "page": "166",
+   "lines": [
+    [
+     390,
+     9
+    ],
+    [
+     390,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 390,
+     "page": "166",
+     "text_layer": "The general colour of the plumage is black, that colour extending over part of the breast, the sides and lower tail-coverts orange-red, the central part of the breast and abdomen white, the feathers of the tibiz dusky, margined with whitish.",
+     "text": "The general colour of the plumage is black, that colour extending over part of the breast, the sides and lower tail-coverts orange-red, the central part of the breast and abdomen white, the feathers of the tibiæ dusky, margined with whitish.",
+     "differences": [
+      {
+       "text_layer": "tibiz",
+       "scan": "tibiæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n281/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n281/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 390,
+   "page": "166",
+   "lines": [
+    [
+     390,
+     20
+    ],
+    [
+     390,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 390,
+     "page": "166",
+     "text_layer": "Adult Female. The female is smaller. The parts which are black in the male, are blackish-grey, which on the fore part and sides of the neck is tinged with reddishbrown.",
+     "text": "Adult Female. The female is smaller. The parts which are black in the male, are blackish-grey, which on the fore part and sides of the neck is tinged with reddish-brown.",
+     "differences": [
+      {
+       "text_layer": "reddishbrown",
+       "scan": "reddish-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n281/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n281/mode/1up"
+   ],
+   "of": "of the form arcticus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "food1",
+     "nest4",
+     "size1",
+     "habitat6",
+     "nest5",
+     "looks1",
+     "looks2",
+     "looks3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat3",
+   "leaf": 384,
+   "parts": [
+    [
+     "My friend Mr.",
+     "Rocky Mountains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 384,
+   "parts": [
+    [
+     "Like the common",
+     "humble subsistence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 384,
+   "parts": [
+    [
+     "It is much more",
+     "difficulty followed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 384,
+   "parts": [
+    [
+     "In a few minutes,",
+     "of alarm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 384,
+   "parts": [
+    [
+     "When undisturbed during",
+     "and familiar"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 389,
+   "parts": [
+    [
+     "On the 14th of",
+     "its reception."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 389,
+   "parts": [
+    [
+     "It was made of",
+     "a foundation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 389,
+   "parts": [
+    [
+     "The eggs were",
+     "chocolate spots."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 389,
+   "parts": [
+    [
+     "His description of",
+     "Mr. Noutratt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 389,
+   "parts": [
+    "Biog., vol. v. p. 49. inch, Swains. and Rich."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 390,
+   "parts": [
+    [
+     "Wings of ordinary",
+     "the fourth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 390,
+   "parts": [
+    "Feet and claws reddish-brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 390,
+   "parts": [
+    [
+     "Length to end",
+     "its claw;3,."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 390,
+   "parts": [
+    "tail 83 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 390,
+   "parts": [
+    [
+     "Length to end of tail 8 inches;",
+     "that species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 390,
+   "parts": [
+    "tail 8 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "food1",
+  "nest4",
+  "size1",
+  "habitat6",
+  "nest5",
+  "looks1",
+  "looks2",
+  "looks3"
+ ]
+}

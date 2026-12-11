@@ -1,0 +1,877 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is brightly coloured: his chest and his underparts are violet-blue.",
+   "key_sha256": "2e49c6234ae474e3028f8932d196382f354cff3a0df6c36c1833cf87279f8bb2",
+   "note": "The grounds say \"The males are […]\" and \"the males have […]\". The line says only this.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rump is violet-blue too, and so are the upper tail-coverts, small feathers that cover the base of the tail.",
+   "key_sha256": "c1a043389e2f92780c99405e96a8776addf13e9364e98a80665caeb1c519d2f4",
+   "note": "\"The rump and […].\" The added gloss only explains the word upper tail-coverts and claims nothing new about the bird.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heights it prefers: 2,000–5,000 m",
+   "key_sha256": "8651f5a4110cd60a6ee9d42a75e5a053ef393818339491bc0bf56e81c41bdc46",
+   "note": "\"prefers dry mountainous […]\". The number, unit, span and the word \"prefers\" all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "brow1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike have a white eyebrow, and a crown of light brown.",
+   "key_sha256": "8d5b8e314d36517c8bef7c326846ca715e9c3c499232844aafe882ecabf20d60",
+   "note": "\"Both males and […]).\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old book, John Gould’s The Birds of Asia (1850–83), calls this bird by an older name, the Yarkand Tit. It speaks of a “very curious little bird”.",
+   "key_sha256": "3a923a6ab9eeca56fc59d71aec092ac5845100a8c63be84ddba15ce3131f7d75",
+   "note": "The book's heading reads \"LEPTOPŒCILE SOPHIÆ, Severtz. Yarkand Tit.\" and the text has \"This very curious little bird\". The grounds give the book as Gould, The Birds of Asia, 1850–83.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "book1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The figures on the book’s plate were drawn “of the size of life”, from a male specimen that Captain Biddulph had lent.",
+   "key_sha256": "ecc2c507a21fb79884821aee440c9f58d942bd7f9fa98ee6acad2d807a1188aa",
+   "note": "\"Captain Biddulph for lending me the male specimen from which the figures in the Plate are drawn, these being of the size of life.\"",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 8.5–10 cm",
+   "key_sha256": "c4177e3a088dbc6b320d53a9ef566bdac69ab5b85b017709e1cc90574da2994c",
+   "note": "\"are 8.5–10 […]\". The figure is the bird's length, with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 6–8 g",
+   "key_sha256": "6786d27e04746831427124eb1bc5adf643fca792aa6bbe9aa0556eb6bcb8526b",
+   "note": "\"weighing 6–8 g\". The figure is the bird's weight, with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "eggw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg, on average: 1.14 g",
+   "key_sha256": "c764806dbede0da1d625614309e94527b0eee1f590220b87ec062e92c0fc980a",
+   "note": "\"Eggs average 1.14 […]\". The figure is a mean egg mass, and the line keeps \"on average\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is comparatively long.",
+   "key_sha256": "415f0c7dfabea8271bd06a4c09363b6682fd9be256e9862b824c58b47c81d1d2",
+   "note": "\"The tail is […].\" \"Comparatively\" keeps the same hedge.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is generally the duller bird. Her pale underparts tell her from the male, whose underparts and chest are violet-blue.",
+   "key_sha256": "54d6dce671a9557bdb0b71ac48cfdd669df33158a29d4863865d20c5f23bd26f",
+   "note": "The source says \"Females are generally […]\"; the line keeps \"generally\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dry shrubland in the mountains is the kind of country it prefers.",
+   "key_sha256": "79b910afafb5415e339ecdce021144774dd477c1500a4cb4864da675de7cfe54",
+   "note": "\"prefers dry mountainous shrubland\" is carried by the line. It leaves out the 2,000–5,000 m span, which is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the birds tend to spread out to lower ground.",
+   "key_sha256": "eb76b0b459eb0d99b96a3a09e3cd0fc0df8bf0e838d1fdc3d7a1829f1c02658b",
+   "note": "\"They tend to […]\" is carried by the line, and it keeps the hedge \"tend to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another sentence of the article gives its natural habitat as boreal forests, the forests of the north.",
+   "key_sha256": "c56e6a65f0be97e12dcf5e7b5f0422f1f31c2f3591cd4c005e12de0e493096c0",
+   "note": "\"Its natural habitat […]\" is a separate sentence from the shrubland one, so \"another sentence\" holds. \"Forests of the north\" is a plain gloss of \"boreal\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study in Karakoram National Park found it an uncommon resident, a bird that stays all year. In winter, more birds flowed in.",
+   "key_sha256": "a8f708889ec562b3229f9854b3df444ea39d4682ae65f8a7fd0d104ecc5b698f",
+   "note": "\"uncommon residents, and […]\" is carried by the line. \"Stays all year\" glosses \"resident\" and \"more birds flowed in\" glosses \"influx\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly small insects and spiders. Most of them it catches on the ground.",
+   "key_sha256": "4c3dd55b695e2ecaa1f0ce9fececb2c1033391bc6c29945fb2d3ec8c0b6af198",
+   "note": "\"chiefly small insects and […]\" is carried by the line. \"Mostly\" and \"most of them\" keep both hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It searches for food with great energy, looking under roots and under rocks. Some insects, though, may be taken in the air.",
+   "key_sha256": "18b1d01d59bdc342e6fc7b7f18843ae7694fe6798db50473a964c15f804fe054",
+   "note": "\"vigorous foragers, and […]\" and \"Some insects may […]\" are carried, and the line keeps \"some\" and \"may\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the colder months it also eats seeds and berries, in small amounts. The chicks are given nothing but insect food.",
+   "key_sha256": "c2fd68b39cc38edc4b83199aee436ba7666913b25e7ca989672372ad3e23275e",
+   "note": "\"supplemented by a […]\" and \"Chicks are fed […]\" are carried by the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "38ba361128dde61e2610587a7940f1a9ee16502b21421c7ce87b7e514826d383",
+   "note": "\"Four to six ... are laid, although […]\": 4–6 is the sentence's figure, but under the bare name \"Eggs in a clutch\" it can be read as the full span, which the sentence gives as up to nine.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nesth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest above the ground: about 0.9 m",
+   "key_sha256": "92e0e1aca3034f2d66abdc0ea68e57a37b901e2627b1861072d1be8b878cd501",
+   "note": "\"placed in shrubs […]\" matches the line: same number, same unit and the hedge \"about\" kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: about 20.5 days",
+   "key_sha256": "fde26f7ea5d2cc1004d9a1c6458c624fa3c9b9d94359b88d289e39269ffd0c7d",
+   "note": "\"Incubation lasts around […].\" The line keeps the figure and the hedge as \"about\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at fledging (leaving the nest): about 17.5 days",
+   "key_sha256": "1939e5d7f459881af6aba7af22a7d3cc3283aa30a985b6538411c2ab106fb14a",
+   "note": "\"fledging – which occurs […]\". The figure and the hedge are kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s9"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are whitish, and their tips are spotted with red-brown. As many as nine may be laid.",
+   "key_sha256": "fb40e30055017f3e87f45beb4f12608d9db1ca259f93482e664f7a6571e0b4f0",
+   "note": "\"whitish eggs with […]\". \"As many as nine may be laid\" keeps the \"may\"; leaving out four to six is no fault.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks hatch naked. Their eyes stay shut until they are about 7 days old; at that age, males can be told from females.",
+   "key_sha256": "20af5fe93ed54e69fd585dce6d50f7ab7eefe2c8463f1f57944f1fde482833cb",
+   "note": "\"naked and do […]\" and \"At this time […]\" carry the line, hedge kept as \"about\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s11",
+    "wp:Breeding_and_nesting/p1/s12"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is shaped like a dome and set in a shrub. Male and female build it together, over two weeks.",
+   "key_sha256": "90f3a3f687e59fadc3334c186c7fe7ddddcebbe8f2ad98c36c8f602c328a05f1",
+   "note": "\"Nests are dome […]\" and \"Both sexes build […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s4",
+    "wp:Breeding_and_nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds are monogamous: one male pairs with one female. The pair share the duties of nesting.",
+   "key_sha256": "4dc470bcc7ac9015da52a56f239771cd10e1c1ee3468165b1054bef8430dfb8b",
+   "note": "\"Pairs are monogamous […].\" The gloss \"one male pairs with one female\" is just plainer words for monogamous.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it generally lives as one of a pair. When the season ends, the birds gather in flocks that number 25 or more.",
+   "key_sha256": "a0d1ecd4432af677080ec6defa699fcfbcc5b550acefabec5efb14522db46e7f",
+   "note": "\"generally live in […]\". The \"generally\" and \"25 or more\" are kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, birds of other species may join these flocks.",
+   "key_sha256": "7cf947fdc0c9a043c48534c824cceaabc322ba93cbb71f8f27aad1c3c4de42eb",
+   "note": "\"During winter these […].\" The \"may\" is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Tibet’s mountains, a study found that no other local songbird starts to breed so early: generally in early April. The breeding runs on through July. Higher up, it starts later.",
+   "key_sha256": "fa5fffed4b363db5dd93dcfb0ebe21b990ed5b9a7f3001525cb5d1bedfc596c0",
+   "note": "\"begins breeding before […]\" and \"Breeding is delayed […]\" carry each part, with \"generally\" kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1",
+    "wp:Breeding_and_nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The Tibetan study saw two females tending one nest. That means the species may breed cooperatively: more birds than one pair may care for a nest.",
+   "key_sha256": "790a754370666840773236392141f5864471ce59841570dc3e8c9616c56ddf34",
+   "note": "The grounds carry \"two females attending […]\". The line's explanation, \"more birds than one pair may care for a nest\", is a definition the grounds do not give.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, nesting together is rare: under 1% of the nests have it. In a relative, the black-throated bushtit, the figure is 50%.",
+   "key_sha256": "a9392750ac64d9a02e81c3312f586c974c8287f85f4af0ff03b6807a83bb67b4",
+   "note": "Grounds: \"Cooperative nesting remains rare … less than 1 […].\" The line keeps the figures and who they belong to.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Central Asia is filled whole, all five lands of it; the book names the region for the bird’s genus. Turkestan and Yarkand, where it places the bird itself, are not drawn: the map has no area under those names.",
+   "key_sha256": "709378e8ba3750756fb8e692406c290934cff1821ac8fb61be8b6673e47ae0bf",
+   "note": "The grounds carry that the book names Central Asia for the genus (\"a genus peculiar to Central Asia\") and that Turkestan and Yarkand are \"Named in the book, not drawn\". Nothing in the grounds says Central Asia is \"all five lands\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives all year round in the Tian Shan mountains and in central China. The Himalayas have it too, mainly in winter.",
+   "key_sha256": "f99b7c06c20a7f5575b9631ecdea691e36979c5883e3bd1b94df79bab9de6b67",
+   "note": "Grounds: \"resident in the […].\" The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much of Northwest China lies within its range, and so do the Himalayas and the plateau of Tibet.",
+   "key_sha256": "68a2c1286d5e899d6af92c981f21000428a2b7b97f0937103fa334b626644364",
+   "note": "Grounds: \"ranges in the […].\" \"Much of\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book knew the bird “only in Turkestan and Yarkand”. So it appeared to stand for a genus, a group of related birds, found in Central Asia alone.",
+   "key_sha256": "045f2f0d98eab3f3654eff27c44692d3e713478dedcb770332f02acf3d7a81db",
+   "note": "Grounds: \"appears to be the representative of a genus peculiar to Central Asia, as it is at present known to occur only in Turkestan and Yarkand.\" The line keeps \"appeared\", and its gloss of genus is fair. It says only \"old book\", so no year is claimed.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 2005 to 2007, the study in Tibet saw nests decline significantly. It was not certain what lay behind so steep a loss.",
+   "key_sha256": "9531972f48d04f75c11ddf89e13042c585cf72e54cfbbbf7a1c5dffd46c05f83",
+   "note": "Grounds: \"a significant decline […].\"",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "pred",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest failure from predation: 34%",
+   "key_sha256": "6379bb17d777786d28e43e23f0895ced4f3ab4b868fbca0f7fad4754e5d428c5",
+   "note": "Grounds: \"Predation accounts for … nest failure: only 34%.\"",
+   "rests_on": [
+    "wp:Survival/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "pred-others",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average for birds of similar habitats: 80%",
+   "key_sha256": "f87bf86b1e5d0040dbf0f066d6490d7ecb43ad131990080e649fea5864dae547",
+   "note": "Grounds: \"an average of […].\" The figure is named as that average.",
+   "rests_on": [
+    "wp:Survival/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest failure through predators is relatively low for this bird. The reason may be that its nests are well camouflaged, or simply that predators are lacking where it lives.",
+   "key_sha256": "e7d7a4751f0c1edfbce1c58bcc8e32523ed62f0621d1da776c3b5bb559c8b4a5",
+   "note": "Grounds: \"relatively low rate […]\" and \"This may be […].\" The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Survival/p1/s1",
+    "wp:Survival/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The climate it lives in is very cold. Yet it lacks a special blood vessel that, in many birds fitted for the cold, runs through the skull in a way that keeps heat loss as small as can be.",
+   "key_sha256": "6e64dcb40a0aee2b301d3fadceaf88ef1ac3af9058ea491a91bd2f99e31eab1d",
+   "note": "Grounds: \"Despite living in […]\" and \"In many cold […].\"",
+   "rests_on": [
+    "wp:Survival/p1/s3",
+    "wp:Survival/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That it has none points to other ways of getting through the cold.",
+   "key_sha256": "fc7ec99b83a551a3026e3ebbce5567fc29cda71dcafd4a856dd9e8d8e5684f44",
+   "note": "The grounds say \"the white-browed […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Survival/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One discovery was “egg dumping”: the whole clutch of one female lay in a nest that was not hers.",
+   "key_sha256": "657e741cc726e4b1529493faaf1fcb8faa663ea9ddbe20d49ac627547bd93a44",
+   "note": "The grounds say \"egg dumping, in […]\". The line carries this, and leaving out \"not as a […]\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late in the season, the broods tended to hold a larger share of females.",
+   "key_sha256": "6c09e283e4727cecfbf871909e687b574f596e3738332f3e9fe96907016c3e90",
+   "note": "The grounds say \"Broods raised late […]\". The hedge \"tended\" is kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s10"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nikolai Severtzov, a Russian ornithologist (a scientist who studies birds), was the first to describe the species. That was in 1873.",
+   "key_sha256": "c771e58733af5122361099083fb7aa82db169c307191c99a8bb3f71427346d5a",
+   "note": "The grounds say \"first described in […]\". The gloss of \"ornithologist\" adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book spells him “Dr. Severtzoff”, calls him “the celebrated Russian traveller”, and says that he discovered the bird in Turkestan.",
+   "key_sha256": "eee63ed1ad90e900126ac37094ba1e8e3cde4e4668bc89d7c1326158173493ae",
+   "note": "Gould says \"In the former country it was discovered by Dr. Severtzoff\", and the former country is Turkestan in \"only in Turkestan and Yarkand\". The book also calls him \"the celebrated Russian traveller\".",
+   "rests_on": [
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leptopoecile, the first word of its scientific name, goes back to the Greek word leptos: “slender” or “delicate”.",
+   "key_sha256": "a6563a8be564a383de6861d12a4ab5fc3557c445520bb5d2500e5663b2366986",
+   "note": "The grounds say \"Leptopoecile, comes from […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word, sophiae, comes from the woman’s name Sophia: so James A. Jobling supposed, and he thought it might refer to a tsarina (an empress) of Russia. More likely, though, it refers to Severtzov’s own wife, Sofia Alexandrovna Poltoratskaya.",
+   "key_sha256": "d36b3b0c7cca51629253a37beb81469df6df71a7dec81c9f5f14cea3a2e34b12",
+   "note": "The grounds say \"Jobling supposed ... comes from the […]\", which keeps the \"might\". They also say \"It is more […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1865–1866, for about a year, she was a member of his Tian Shan expedition. She gathered insects and plants; and, being a talented artist, she drew many sketches.",
+   "key_sha256": "e4c08d785d583d1f09a47e4950b22edb0389a2424b3dc4e27a0794e3df5bbd73",
+   "note": "The grounds say \"For about a […]\" and \"collected plants and […]\". Leaving out Issyk-Kul is an omission only.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the bushtit family, the Aegithalidae. Four subspecies of it are recognised; the exact borders between their ranges are not well known.",
+   "key_sha256": "b061f7c0e0632e5bfda965b90f8ef75f4cfa141b859aa4be28a76fed55779188",
+   "note": "The grounds give \"bushtit family\", \"family Aegithalidae\", \"Four subspecies are recognized\" and \"exact range boundaries […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-browed tit-warbler”, the revision of 26 November 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q1590939, as it stood on 20 September 2026: no wingspan. Gould, 1850–83, vol. 2, the unnumbered page of the account: none in the passages in hand.",
+   "key_sha256": "78ce795c5bd9427d5429c2953731724cc498cca28e307217e7ef90bfc47d1046",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata item has no P2050 statement, and the Gould passages give none."
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A flying beetle stands for “insects”.",
+   "key_sha256": "9a496bb41f1291a83784989c1c09b404669326a114ecbdb6ab32022334d9f06c",
+   "note": "The words insects, seeds and berries come from Wikipedia's diet sentences. The picture under \"insects\" is a winged scarab beetle, judged a stand-in, which is what the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Turkestan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "ca22796d28354b5b413c5fbddc6d4dbc6e9529108ab84dee745c3235f22aa0dd",
+   "note": "The book says the bird occurs \"only in Turkestan and Yarkand\", and the map grounds in note-4 list Turkestan as \"Named in the book, not drawn\". The full name set of the map is not given among the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Yarkand”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "7cb1ce71d29ea374b2a7866f4bce0887e6a7dbe89a9aa07f1467f1e0b8aab714",
+   "note": "The book names Yarkand, and the map grounds in note-4 list Yarkand as \"Named in the book, not drawn\". The full name set of the map is not given among the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Central Asia is filled from an old book (1850–83) that names the region for the bird’s genus; its Turkestan and Yarkand are names that no area of the map has. Northwest China and Tibet (Xizang on the map) are each filled whole for a sentence of Wikipedia’s: one says “much of” Northwest China, the other names the mountains of Tibet. China is filled in these two parts only; “central China” is no area of the map. Not drawn either: the Tian Shan and the Himalayas (mountains), the Tibetan Plateau, and Karakoram National Park.",
+   "key_sha256": "49014a96f5b65757a090eb1486a7a026ca7b2c3f448941a61050906d10f7f36e",
+   "note": "Most of the note matches its grounds, including \"much of Northwest China\", \"mountains of Tibet\" and the genus \"peculiar to Central Asia\". But the claim that \"central China\" is no area of the map cannot be checked, since the set is not given. The map does have a \"Northwest China\" area, which suggests the set may also hold a Central China region, where Wikipedia says the bird \"is resident\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Breeding_and_nesting/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central Asia” (a subregion of the map’s set; it holds: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) is filled whole and listed under “Lives”, for these words of the book: “the representative of a genus peculiar to Central Asia, as it is at present known to occur only in Turkestan and Yarkand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0fe9b037ee7f898c9b4c8b14e562e776befbf5b0cb4aada6a4724115050aa4fc",
+   "note": "The book says Central Asia of the genus (\"a genus peculiar to Central Asia\"), not directly of where the bird is found, and it confines the bird to \"only Turkestan and Yarkand\". Yarkand lies outside the map's five-country Central Asia, and the book's 19th-century Central Asia is wider than that area, so it is unclear the words carry this fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northwest China (People's Republic of China)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Northwest China”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ecf19e56f726e2b61467ea465fb2f5eecec16c992ee5b06737bd36f1c36e7482",
+   "note": "\"It ranges in ... much of Northwest China\" says the bird lives there. Under the stated rule, a part fills the area whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Xizang” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tibet”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "25c0dcc9b32aa6860b5a53456718cec676fd4f2cec128e9388904f13b316d683",
+   "note": "\"A study in […]\" places the bird in Tibet, which carries \"Lives\". Under the stated rule, a part fills the area whole.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Violet-blue feathers, high in the mountains",
+   "key_sha256": "21ee04d1c37fbaf03787c70a0a53c63484ca537e2310953cd7d82c3efb4bb846",
+   "note": "\"males have violet […]\" and \"The rump and […]\" carry the colour. \"dry mountainous shrubland […]\" carries \"high in the mountains\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p1/s3",
+    "H:s",
+    "range1",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "690a7807d2d8bc58375ee53c4880bbdc7f89dd08b1a5f343c6c5af79a22e99f8",
+   "note": "Under the title stand length (8.5–10 cm), weight (6–8 g), egg mass, tail length and plumage differences, all of size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Breeding_and_nesting/p1/s7",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "What follows is what the card prints: \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch (nine at the most): 4–6 eggs",
+   "key_sha256": "b84e974912953f90376bec23a45ce42ffc473f9ee65c7bca42d70ac124428b39",
+   "note": "The source says \"Four to six […]\". The 4–6 figure and the upper bound of nine both match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "At one nest, the study in Tibet saw two females in attendance. It means that “cooperative breeding” may be a practice of this species.",
+   "key_sha256": "8a0e912b4517b6852c49d3c0e5b75a9397a9aab9a7c7b26dd340e8d43b8aa028",
+   "note": "The source says \"two females attending […]\". The line keeps the single nest and the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Northwest China is filled whole, though its sentence says only “much of” it. Tibet, which the map calls Xizang, is filled whole, though its sentence names only the mountains there.",
+   "key_sha256": "72c59351cce6280e0b3d7062d3eefeeacf7e8abdbf9b6381d5deb84b25a200e9",
+   "note": "The legend and the map rule show Northwest China and Xizang filled as \"Lives\". The sentences say \"much of Northwest China\" and \"the mountains of Tibet\", which is exactly what the line states.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptopoecile sophiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s; the old book’s words fill no land. Northwest China and Tibet (Xizang on the map) are each filled whole: one sentence says “much of” Northwest China, the other names the mountains of Tibet. Of China, only these two parts are filled; “central China”, named in the first line below, is not drawn. Not drawn either: the Tian Shan and the Himalayas (mountains), the Tibetan Plateau, Karakoram National Park, and the old book’s Central Asia, Turkestan and Yarkand. The book, of 1850–83, names Central Asia for the bird’s genus.",
+   "key_sha256": "66154323c98232859a9d88132540f3299c99feadddc01fba66af258d490ea133",
+   "note": "The map lists only \"Northwest China\" and \"Xizang\", so central China, the Tian Shan, the Himalayas, the plateau, Karakoram and the book's places are rightly listed as not drawn. Gould (1850–83) calls the bird \"the representative of a genus peculiar to Central Asia\", which matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Breeding_and_nesting/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  }
+ ]
+}

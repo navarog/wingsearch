@@ -1,0 +1,26 @@
+{
+ "bird": "Scolopax minor",
+ "files": {
+  "sections/wikipedia/American_woodcock.html": {
+   "url": "https://en.wikipedia.org/wiki/American_woodcock",
+   "fetched": "2026-12-07T16:31:04Z",
+   "bytes": 298623,
+   "sha256": "2273f3c245e6ac6a99dc9cbd87cb70698b8c480126ae93594cd3060ca169103c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q694319.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q694319.json",
+   "fetched": "2026-12-05T02:35:49Z",
+   "bytes": 137327,
+   "sha256": "01b8a82604c0685329703305630864a54cf67578669ddb1f8f727cd809f1e9e7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q694319.html": {
+   "url": "https://www.wikidata.org/wiki/Q694319",
+   "fetched": "2026-12-07T16:31:14Z",
+   "bytes": 501575,
+   "sha256": "1bb5368f8d698aeaf91097fa5e8d024fb65202a9b11a0f8ed3a750533a1f8ae6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

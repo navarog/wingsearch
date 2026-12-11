@@ -1,0 +1,176 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Casuarius casuarius",
+ "common": "Southern Cassowary",
+ "card": {
+  "id": 342,
+  "common": "Southern Cassowary",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": "*",
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These aggressive birds are important for dispersing the seeds of large fruits in the rainforest.",
+  "power": "Discard a bird from your [forest] and put this bird in its place (do not pay an egg cost). If you do, lay 4 [egg] on this bird and gain 2 [fruit] from the supply.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 218,
+   "page": "206",
+   "lines": [
+    [
+     218,
+     10
+    ],
+    [
+     218,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "206",
+     "text_layer": "Sp. 494. CASUARIUS AUSTRALIS, Wall. AUSTRALIAN CASSOWARY.",
+     "text": "Sp. 494. CASUARIUS AUSTRALIS, Wall. AUSTRALIAN CASSOWARY.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Casuarius australis, Wall.”, “Australian Cassowary”: the cassowary of northern Australia, which is the card’s bird, the Southern Cassowary; the article gives Australian cassowary as another of its English names",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n217/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 218,
+   "page": "206",
+   "lines": [
+    [
+     218,
+     14
+    ],
+    [
+     218,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "206",
+     "text_layer": "Although no specimen of this bird has been brought before the scientific world, we cannot, I think, doubt that a species of this form does really exist in the northern part of Australia; but whether it be identical with some previously described species inhabiting New Guinea and the neighbouring islands, or entirely new, must remain for the present an open question.",
+     "text": "Although no specimen of this bird has been brought before the scientific world, we cannot, I think, doubt that a species of this form does really exist in the northern part of Australia; but whether it be identical with some previously described species inhabiting New Guinea and the neighbouring islands, or entirely new, must remain for the present an open question.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n217/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n217/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 218,
+   "parts": [
+    [
+     "This Cassowary, when",
+     "of bright"
+    ],
+    {
+     "leaf": 219,
+     "p": [
+      "blue and scarlet,",
+      "beautiful appearance."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 219,
+   "parts": [
+    [
+     "On that part",
+     "high hills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 219,
+   "parts": [
+    [
+     "The flesh was",
+     "single meal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 219,
+   "parts": [
+    [
+     "It is very wary,",
+     "a rifle.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1"
+ ]
+}

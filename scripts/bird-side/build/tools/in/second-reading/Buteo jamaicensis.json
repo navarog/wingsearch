@@ -1,0 +1,90 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "RED-TAILED HAWK. Buteo borealis."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "The print has single curly quotation marks, opening and closing, as the words have; the closing mark follows the comma. A space stands after the opening mark in the print.",
+   "words": "The Red-tail, or ‘Hen Hawk,’ as it is commonly termed, is one of the best known of all our raptorial birds."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its large size, wide distribution, and habit of frequenting open ground while hunting, cause it to be noticed by the most indifferent observer."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "Not certain in one place: the mark after 'reptiles' in the second line. It looks like a comma with a faint small speck above it; the speck is much lighter than the point of the semicolon after 'numbers' in the next line, so it reads as a comma, but a semicolon cannot be ruled out. 'hun-ger' is divided at the line end.",
+   "words": "Abundant proof is at hand to show that this Hawk greatly prefers the smaller mammals, reptiles, and batrachians, taking little else when these are obtainable in sufficient numbers; but if hard pressed by hunger it will eat almost any form of animal life, such as poultry and other birds, insects, crawfish, and even offal or carrion."
+  },
+  "food8-1": {
+   "same": true,
+   "note": "'indi-viduals' is divided at the line end.",
+   "words": "In the warmer parts of the year, the Red-tail feeds quite extensively on snakes and frogs, and individuals may be seen flying with snakes in their talons, or may be started from the marshes while watching for frogs."
+  },
+  "food10-1": {
+   "same": true,
+   "words": "Meadow mice seem to form the staple article of its food, although at times other species of mice, arboreal and ground squirrels, rabbits, or an occasional mole or shrew are found among the stomach contents."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "While thus soaring, as at other times, it utters its penetrating but not unpleasant note."
+  },
+  "food21-1": {
+   "same": true,
+   "note": "'deter-mine' is divided at the line end.",
+   "words": "When other individuals are near, or in captivity when persons are present, it has the habit of covering its food from sight by spreading its tail and dropping the wings, and while feeding it reaches well back under the canopy thus formed, making it difficult to determine the character of the quarry."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In winter a few hardy individuals may occasionally be found north of latitude 42°, but the great majority pass south and spread over the country even into Florida."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "The Red-tailed Hawk proper inhabits eastern North America west to the Great Plains, north at least to latitude 60°, and south to eastern Mexico, and probably breeds throughout most of this range, though more commonly north of the parallel of 40°."
+  },
+  "habitat6-1": {
+   "same": true,
+   "note": "'sepa-rated' is divided at the line end; in the print a new paragraph begins after 'United States:'.",
+   "words": "In the West it is separated into the three following geographical races, so that as a species its range covers the whole United States: The Western Red-tailed Hawk (Buteo borealis calurus) inhabits the country west of the Rocky Mountains, as well as portions of Mexico."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "Krider’s Red-tailed Hawk (Buteo borealis kriderii) is found in the Great Plains from Minnesota to Texas, and extends east casually to Illinois."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "'re-cently' is divided at the line end.",
+   "words": "Harlan’s Red-tailed Hawk (Buteo borealis harlani), which until recently was considered a good species, dwells in the lower Mississippi Valley and Gulf States, east to Georgia, and extends casually to Iowa, Illinois, and Pennsylvania."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Two other races occur in North America south of the Mexican frontier, one (Buteo borealis lucasanus) on the peninsula of Lower California, and the other (Buteo borealis costaricensis) in Central America."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The print sets 'mm' as small raised letters close after each figure; decimal points stand on the line. All figures agree.",
+   "words": "Length: 19 to 25 inches (482 to 635mm); extent, 49 to 58 inches (1245 to 1475mm); wing, 13.50 to 17.75 inches (342 to 451mm); tail, 8.50 to 10.50 inches (216 to 267mm)."
+  },
+  "number4-1": {
+   "same": true,
+   "words": "Length: 19 to 25 inches"
+  },
+  "number1-1": {
+   "same": true,
+   "words": "extent, 49 to 58 inches"
+  },
+  "food30-1": {
+   "same": true,
+   "note": "'ba-trachians' is divided at the line end. All ten figures agree.",
+   "words": "Of 562 stomachs examined by the author, 54 contained poultry or game birds; 51, other birds; 278, mice; 131, other mammals; 37, batrachians and reptiles; 47, insects; 8, crawfish; 13, offal; and 89 were empty."
+  },
+  "food31-1": {
+   "same": true,
+   "note": "A small speck stands after 'constitute'; not a mark of the print.",
+   "words": "It has been demonstrated by careful stomach examination that poultry and game birds do not constitute more than 10 per cent of the food of this Hawk, and that all the other beneficial animals preyed upon, including snakes, will not increase this proportion to 15 per cent."
+  }
+ }
+}

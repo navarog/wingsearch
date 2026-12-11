@@ -1,0 +1,51 @@
+{
+ "id": "sclater1869-sclater1869-leaf391",
+ "volume": "sclater1869-sclater1869",
+ "leaf": 391,
+ "page": "189",
+ "page_from": "the scan data",
+ "source": "Exoticornitholo00Scla/n390_w1200.jpg",
+ "source_sha256": "8a14d90e07122f61b887e33bb0572d803c4657e93d215cdb8a0f09ddb71f93f0",
+ "source_size": [
+  1302,
+  1757
+ ],
+ "box_set_by_eye": [
+  40,
+  935,
+  1006,
+  1150
+ ],
+ "cut": [
+  321,
+  935,
+  846,
+  1150
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "sclater1869-sclater1869-leaf391.webp",
+ "size": [
+  525,
+  215
+ ],
+ "bytes": 14240,
+ "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n390/mode/1up",
+ "lettering": "none read",
+ "ground": {
+  "holds": true,
+  "says": "published in London in 1869; the maker is not named (not named in the book; no name was read on the cut)",
+  "makers": [],
+  "published": 1869
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Branta canadensis",
+ "files": {
+  "sections/wikipedia/Canada_goose.html": {
+   "url": "https://en.wikipedia.org/wiki/Canada_goose",
+   "fetched": "2026-12-07T12:54:31Z",
+   "bytes": 525482,
+   "sha256": "b658b3e21d86e5c198d4ee8c51b4148ff339c7b099c6ff7ad2e633e7a771b387",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26733.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26733.json",
+   "fetched": "2026-12-05T02:39:09Z",
+   "bytes": 199088,
+   "sha256": "940e80be37487d5b99c6d2cd12e7e742bc827947a722e7bfcae67f373ff20c14",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26733.html": {
+   "url": "https://www.wikidata.org/wiki/Q26733",
+   "fetched": "2026-12-07T12:55:07Z",
+   "bytes": 734486,
+   "sha256": "9c4630523ffd1c62e83db42607de1d3a2c203bfd266c03a7eb22f607e7bca293",
+   "licence": "CC0 1.0"
+  }
+ }
+}

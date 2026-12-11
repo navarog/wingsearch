@@ -1,0 +1,87 @@
+{
+ "bird": "Tympanuchus phasianellus",
+ "fills": [
+  {
+   "area": "CA-SK",
+   "kind": "lives",
+   "words": "Abundant on the Saskatchewan Plains",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AK",
+   "kind": "lives",
+   "words": "Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "lives",
+   "words": "Alberta",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ND",
+   "kind": "lives",
+   "words": "North Dakota",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MI",
+   "kind": "lives",
+   "words": "Michigan and Wisconsin",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WI",
+   "kind": "lives",
+   "words": "Michigan and Wisconsin",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WA",
+   "kind": "lives",
+   "words": "Washington",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NE",
+   "kind": "lives",
+   "words": "Nebraska Sandhills",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Missouri, lat. 41°, to Slave Lake, lat. 61°",
+   "why": "the two ends of a stretch (“… to …”), each given with its latitude: limits, not places of their own",
+   "fact": "nd1"
+  },
+  {
+   "words": "Rocky Mountains",
+   "why": "a range of mountains",
+   "fact": "nd2"
+  },
+  {
+   "words": "Accidental in the northern parts of Illinois",
+   "why": "the book calls the bird “accidental” there: a straggler",
+   "fact": "nd3"
+  },
+  {
+   "words": "the north branch of the Platte (Lorimie’s Fork)",
+   "why": "a branch of a river",
+   "fact": "nd4"
+  },
+  {
+   "words": "any of the other large species that occur in the United States",
+   "why": "the words set the bird, as food, against the other large species of that land; they do not give the land as this bird’s range",
+   "fact": "nd5"
+  }
+ ]
+}

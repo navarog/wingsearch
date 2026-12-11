@@ -1,0 +1,40 @@
+{
+ "bird": "Coloeus monedula",
+ "files": {
+  "sections/wikipedia/Western_jackdaw.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_jackdaw",
+   "fetched": "2026-12-07T21:34:11Z",
+   "bytes": 634171,
+   "sha256": "3d84c0c89cea0f41230355120abc088b34e090fbef55e95c4341b9660ef348be",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25345384.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25345384.json",
+   "fetched": "2026-12-05T05:53:04Z",
+   "bytes": 137030,
+   "sha256": "a5542c539ebd4c32facf011e6408070e019abb63edc61f419f1f519ce3fdcb84",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25345384.html": {
+   "url": "https://www.wikidata.org/wiki/Q25345384",
+   "fetched": "2026-12-07T21:34:16Z",
+   "bytes": 504215,
+   "sha256": "641e6f20f5c883645a8597d15fb8455a8862106f3e7a0523b01a121d4923bdd6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25394.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25394.json",
+   "fetched": "2026-12-06T13:16:09Z",
+   "bytes": 77990,
+   "sha256": "a3c1830c17867093aee47ff8b9ef1e6deb1f7699de47d7b0088b3c76f8a21b66",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25394.html": {
+   "url": "https://www.wikidata.org/wiki/Q25394",
+   "fetched": "2026-12-07T21:34:22Z",
+   "bytes": 351851,
+   "sha256": "78d994669aa78626d5b5d0163b0dff8f6be7ec1786fe954eede4566a86627eb0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

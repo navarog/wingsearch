@@ -1,0 +1,776 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco rusticolus",
+ "common": "Gyrfalcon",
+ "card": {
+  "id": 482,
+  "common": "Gyrfalcon",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 131,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Humans have long valued these formidable birds of prey for falconry and hunting.",
+  "power": "Draw 3 [card] from the deck. Tuck 1 with wingspan less than 100cm (if available) behind this bird; return the other cards, in any order, to the top of the deck.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-1",
+   "leaf": 219,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     219,
+     0
+    ],
+    [
+     219,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "unnumbered page",
+     "text_layer": "FALCO GYRFALCO, Linn. Norwegian or Gyrfalcon.",
+     "text": "FALCO GYRFALCO, Linn. Norwegian or Gyrfalcon.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Falco gyrfalco, Linn., “Norwegian or Gyrfalcon”: the card's bird as the book knows it in Norway, Lapland and Finland; the book counts the Iceland and the Greenland Falcons as species apart",
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 219,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     219,
+     22
+    ],
+    [
+     219,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "unnumbered page",
+     "text_layer": "The young Gyrfalcon, on leaving the nest, is much darker than a young Icelander of the same age—the back, wings, and tail being of a nearly uniform blackish brown, while the feathers of the under surface (which are also of the same colour) are but narrowly edged with white.",
+     "text": "The young Gyrfalcon, on leaving the nest, is much darker than a young Icelander of the same age—the back, wings, and tail being of a nearly uniform blackish brown, while the feathers of the under surface (which are also of the same colour) are but narrowly edged with white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 219,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     219,
+     35
+    ],
+    [
+     219,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "unnumbered page",
+     "text_layer": "The countries inhabited by the Gyrfaleon are Norway, Lapland, and Finland; in all probability it is also found in the northern parts of Russia, if not in Siberia.",
+     "text": "The countries inhabited by the Gyrfalcon are Norway, Lapland, and Finland; in all probability it is also found in the northern parts of Russia, if not in Siberia.",
+     "differences": [
+      {
+       "text_layer": "Gyrfaleon",
+       "scan": "Gyrfalcon"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 219,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     219,
+     36
+    ],
+    [
+     219,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "unnumbered page",
+     "text_layer": "It habitually breeds in the three countries first mentioned, and. probably also in the two latter.",
+     "text": "It habitually breeds in the three countries first mentioned, and probably also in the two latter.",
+     "differences": [
+      {
+       "text_layer": "and. probably",
+       "scan": "and probably"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 219,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     219,
+     37
+    ],
+    [
+     219,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "unnumbered page",
+     "text_layer": "In autumn many of the young and, doubtless, some of the old birds proceed directly south, and winter in more temperate latitudes; thus it is at that season that it appears in Holland.",
+     "text": "In autumn many of the young and, doubtless, some of the old birds proceed directly south, and winter in more temperate latitudes; thus it is at that season that it appears in Holland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest19",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 220,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     220,
+     36
+    ],
+    [
+     220,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "unnumbered page",
+     "text_layer": "I can confirm Mr. Wheelwright’s assertion that the Gyrfalcon inhabits the Dovre fjeld; for, although I did not see it during my visit to that elevated region in July 1856, a large rock was pointed out to me by a most trustworthy person as a place where the bird annually constructs its nest and rears its young.",
+     "text": "I can confirm Mr. Wheelwright’s assertion that the Gyrfalcon inhabits the Dovre fjeld; for, although I did not see it during my visit to that elevated region in July 1856, a large rock was pointed out to me by a most trustworthy person as a place where the bird annually constructs its nest and rears its young.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n219/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 220,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     220,
+     39
+    ],
+    [
+     220,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "unnumbered page",
+     "text_layer": "It may be expected that I should give some account of the estimation in which this noble bird was formerly held in the palmy days of falconry, when it was commonly employed to capture the Crane, the Wild Goose, and the Bustard",
+     "text": "It may be expected that I should give some account of the estimation in which this noble bird was formerly held in the palmy days of falconry, when it was commonly employed to capture the Crane, the Wild Goose, and the Bustard",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n219/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name21",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 219,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     219,
+     10
+    ],
+    [
+     219,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "unnumbered page",
+     "text_layer": "To render my meaning more apparent, I must inform those of my readers who are not well versed in ornithology that it is a question among naturalists whether the Norwegian, the Iceland, and the Greenland Falcons are one and the same species, or whether each possesses characters of sufficient importance to distinguish it from its congeners. Whatever conclusions some may have arrived at with regard to their specific value, I for my own part cannot but regard them as distinct from each other.",
+     "text": "To render my meaning more apparent, I must inform those of my readers who are not well versed in ornithology that it is a question among naturalists whether the Norwegian, the Iceland, and the Greenland Falcons are one and the same species, or whether each possesses characters of sufficient importance to distinguish it from its congeners. Whatever conclusions some may have arrived at with regard to their specific value, I for my own part cannot but regard them as distinct from each other.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 219,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     219,
+     16
+    ],
+    [
+     219,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 219,
+     "page": "unnumbered page",
+     "text_layer": "The true Gyrfalcon or Norwegian bird is by far the darkest in colour, and somewhat the smallest in size, the fully adult male being but little larger and having wings scarcely longer than the female of Falco peregrinus, to which it assimilates rather closely in colouring and in possessing the beautiful greyish bloom which pervades the plumage of that species.",
+     "text": "The true Gyrfalcon or Norwegian bird is by far the darkest in colour, and somewhat the smallest in size, the fully adult male being but little larger and having wings scarcely longer than the female of Falco peregrinus, to which it assimilates rather closely in colouring and in possessing the beautiful greyish bloom which pervades the plumage of that species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name22",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 220,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     220,
+     46
+    ],
+    [
+     220,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 220,
+     "page": "unnumbered page",
+     "text_layer": "It will not, however, be superfluous to mention that the present bird was held in as great, if not greater estimation than any other member of the family to which it belongs.",
+     "text": "It will not, however, be superfluous to mention that the present bird was held in as great, if not greater estimation than any other member of the family to which it belongs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n219/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n219/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest2",
+     "range3",
+     "habits1",
+     "range4",
+     "nest19",
+     "range6",
+     "name21",
+     "size21",
+     "name22"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 219,
+   "parts": [
+    [
+     "norvegicus, Wolley, Sale",
+     "gyrfalco, Blas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 219,
+   "parts": [
+    [
+     "List of Birds",
+     "Birds, p. 18."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 219,
+   "parts": [
+    [
+     "Wrruovr a few",
+     "my wish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 219,
+   "parts": [
+    [
+     "That the true",
+     "when immature.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 219,
+   "parts": [
+    [
+     "With respect to",
+     "ensuing springs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 219,
+   "parts": [
+    [
+     "“Mr. Wolley was,",
+     "noble bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 219,
+   "parts": [
+    [
+     "The curious fact",
+     "escape notice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 220,
+   "parts": [
+    [
+     "‘On my way from",
+     "the account."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 220,
+   "parts": [
+    [
+     "However, I had",
+     "nest was."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 220,
+   "parts": [
+    [
+     "Getting three Reindeer,",
+     "lay... . ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 220,
+   "parts": [
+    [
+     "We had not long",
+     "uttering a cry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 220,
+   "parts": [
+    [
+     "I now knew there",
+     "the rock."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 220,
+   "parts": [
+    [
+     "This was a joyful",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 220,
+   "parts": [
+    [
+     "We were ascending",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 220,
+   "parts": [
+    [
+     "Then I went below;",
+     "climb up."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 220,
+   "parts": [
+    [
+     "Then I drew myself,",
+     "large nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 220,
+   "parts": [
+    [
+     "I put two of",
+     "cautiously withdrew."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 220,
+   "parts": [
+    "The nest appeared to have been quite freshly made."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 220,
+   "parts": [
+    [
+     "The sticks of",
+     "dry grass."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 220,
+   "parts": [
+    [
+     "The eggs were",
+     "in safety."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 220,
+   "parts": [
+    [
+     "I had luckily",
+     "at Muoniovara."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 220,
+   "parts": [
+    [
+     "There were young",
+     "Astur palumbarius."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 220,
+   "parts": [
+    [
+     "The tree in which",
+     "the top."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 220,
+   "parts": [
+    [
+     "I can hardly",
+     "this species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 220,
+   "parts": [
+    [
+     "“T have not had",
+     "in Norway."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 220,
+   "parts": [
+    [
+     "The eggs brought",
+     "brick-dust-red colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 220,
+   "parts": [
+    [
+     "“The Lap name",
+     "the Ptarmigan.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest2",
+  "range3",
+  "habits1",
+  "range4",
+  "nest19",
+  "range6",
+  "name21",
+  "size21",
+  "name22"
+ ]
+}

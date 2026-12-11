@@ -1,0 +1,26 @@
+{
+ "bird": "Grallina cyanoleuca",
+ "files": {
+  "sections/wikipedia/Magpie-lark.html": {
+   "url": "https://en.wikipedia.org/wiki/Magpie-lark",
+   "fetched": "2026-12-07T16:32:22Z",
+   "bytes": 247684,
+   "sha256": "ee7524db0719bb334524cf844c6490b13771e071e6fe5834ad90735475d36985",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1190650.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1190650.json",
+   "fetched": "2026-12-05T03:03:40Z",
+   "bytes": 140506,
+   "sha256": "681e805766419d3e9a444062a110758ebc48e7d4acd163144c377da9324b80b7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1190650.html": {
+   "url": "https://www.wikidata.org/wiki/Q1190650",
+   "fetched": "2026-12-07T16:32:32Z",
+   "bytes": 510502,
+   "sha256": "a0e24524a35d2af75d5773cebf841614a9c1884a8f5bc926c568a2c59f2a1d8c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

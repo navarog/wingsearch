@@ -371,6 +371,7 @@ and the frame's six words following the language.
 to handing the part both answers once both are known,
 to waiting for a map no longer than the page's own three seconds,
 and to a map that stands alone at the end of the sheet of a bird without the part.
+Its specs of the part go by a list of their own of the birds that have it, with one bird in it, as the specs of the two forms do, so none of them changes when a bird gets its page.
 A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
 or it writes to the address of the page the specs run in.
@@ -2226,7 +2227,8 @@ The checks of `test/bird-side.test.mjs` that run Python (the pages against their
 which starts with the build job and needs nothing of it.
 They read every page of the part,
 so they take longer with every bird that has one:
-on one machine about 4 and a half minutes with 193 birds and 11 and a half with 392,
+on one machine about 4 and a half minutes with 193 birds,
+11 and a half with 392 and 20 and a half with 568,
 which no run of the workflow has timed.
 They were part of the build job's data step until 8 Dec 2026, when that job, which every shard waits for, took 9 min 28 s with 193 birds.
 The build job's data step still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
@@ -2240,6 +2242,13 @@ nothing lets that job pass red or skip its step,
 the deploy needs it,
 and the file reads the variable in one line and gives the skip to exactly its tests that run a script.
 **When that job takes longer than the slowest shard, the check is what to cut, by bird.**
+With 568 birds it does,
+by those times:
+20 and a half minutes on one machine,
+which is half the job's limit of 40 minutes,
+where the slowest shard is expected to take 8 to 10 and a half,
+so the deploy can wait for this job after the last shard has passed.
+The check has not been cut.
 On master the `deploy` job runs as soon as the build job,
 the job `bird-pages` and every shard have passed,
 so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 to 10 and a half minutes, then the deploy):
@@ -5167,8 +5176,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 392 birds it is 17.2 kB,
-  and the first load is 8.2 kB more than it was at 193 birds (3.1 kB gzipped),
+  at 568 birds it is 24.9 kB,
+  and the first load is 7.0 kB more than it was at 392 birds (2.6 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
@@ -5248,6 +5257,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
   One box that scrolls is behind another statement:
   on the Pheasant Coucal's page a habitat of Wikidata's has an address of the IUCN Red List as its source,
   and its box scrolls sideways by 47px at 390px.
+  The box behind the conservation status on the Baird's Sparrow's page and on the Neotropic Cormorant's is of that kind (49 and 51px).
+  A third kind is the box of a passage of a book that runs over two pages of its scan:
+  the line under the passage that leads to the two pages does not break,
+  and the box scrolls sideways by 85px at 390px (one box of the Emu's page, two of the Twite's, one of the Green Pheasant's).
   That is the pages' own style,
   so it is not mended on the site:
   `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the ones that scroll there too),
@@ -5326,7 +5339,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 392 birds of 8 December 2026,
+  For all 568 birds of 10 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   13 to 26 kB;
@@ -5335,7 +5348,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   with a book's picture of up to 134 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 392 birds as with 193: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 568 birds as with 392: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -5549,7 +5562,7 @@ What is here is the tool that writes the request and draws the maps, the one way
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 392 birds is 6.6 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 568 birds is 9.1 kB gzipped.
   Today it is 215 bytes, and that request is the one thing a card's page asks for that it did not ask for before.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).

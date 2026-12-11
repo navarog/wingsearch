@@ -1,0 +1,1006 @@
+{
+ "bird": "Anser anser",
+ "slug": "greylag-goose",
+ "name": "Greylag Goose",
+ "sources": {
+  "wikipedia": "Greylag_goose",
+  "wikidata": "Q25882"
+ },
+ "why": [
+  "The article’s opening gives this goose one claim above the others: most breeds of farm goose come from it, and it was tamed very early. So the lead is that, with the bird measured against its spread wings on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The 1873 book is about Britain, where the bird had shrunk back to the north of Scotland by then; the article tells the same retreat and the return since. So the map keeps the book’s Scotland and adds the lands that sentences name, and the book’s weighed pair of Irish geese stands beside the article’s weight."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The wild bird behind most breeds of farm goose",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Most breeds of farm goose descend from this wild bird. People had tamed it by 1360 BCE, if not earlier.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "74–91",
+         "unit": "cm",
+         "as": "74 to 91 centimetres",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "147–180",
+         "unit": "cm",
+         "as": "147 to 180 centimetres",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is the biggest and bulkiest grey goose, yet lighter in build and nimbler than its farmyard relative.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Its weight",
+       "stat": {
+        "id": "w",
+        "fig": "2.16–4.56",
+        "unit": "kg",
+        "as": "2.16 to 4.56 kilograms",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Males are generally the larger sex.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size2",
+      "say": "A note printed in an 1873 book gives the weights of two Irish geese: the male ten pounds, the female seven pounds and a half.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are greyish brown with pale edges. The bill is orange or pink, the legs pink.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s4",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding places are moors dotted with lochs, fens, marshes and peat bogs, lake shores, and small islands some distance out at sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it is often on estuaries, salt marshes, freshwater marshes, steppes, bogs, flooded fields, or pasture close to streams, rivers and lakes.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s5",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s4",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour/p1/s10",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, and a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mostly plants, grasses above all, and often grazes on pastures among sheep or cows.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter it also picks up grain on stubble fields, and sometimes feeds on growing crops, most of all at night.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "typical clutch is four to six eggs",
+        "on": [
+         "wp:Behaviour/p4/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "Another sentence has:",
+        "stat": {
+         "id": "clutch2",
+         "fig": "3–5",
+         "unit": "eggs",
+         "as": "three to five eggs",
+         "on": [
+          "wp:lead/p2/s3"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Fully fledged at",
+       "stat": {
+        "id": "fledge",
+        "fig": "8–9",
+        "unit": "weeks",
+        "as": "eight or nine weeks",
+        "on": [
+         "wp:Behaviour/p4/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs start out creamy white and soon get stained. Most are laid a day apart.",
+      "on": [
+       "wp:Behaviour/p4/s4",
+       "wp:Behaviour/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest lies on the ground among reeds, low shrubs, rushes or heather, or on a floating raft of plants.",
+      "on": [
+       "wp:Behaviour/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The female sits for about 28 days, the male on guard nearby. Soon after hatching the young can leave the nest; both parents care for them.",
+      "on": [
+       "wp:Behaviour/p4/s6",
+       "wp:Behaviour/p4/s7",
+       "wp:Behaviour/p4/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Pairs tend to stay together for years, most of them probably for life. Yet 5 to 8% split up and find new mates.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A gander that has chased off a predator comes back to his mate with a “triumph call”: a ringing honk, then a deep cackle, neck stretched out level with the ground.",
+      "on": [
+       "wp:Behaviour/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Its call is a loud cackle like a farm goose’s. A flock sounds like hounds baying.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "at present confined to the northern part of Scotland, the Hebrides",
+       "to": "at present confined to the northern part of Scotland, the Hebrides"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "in the British Islands in former times",
+       "to": "in the British Islands in former times"
+      },
+      "why": "the book speaks here of former times, not of its own day"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "the temperate and northern regions of the Old World",
+       "to": "any portion of the New"
+      },
+      "why": "parts of the world, told by climate and direction, that name no single land; and the book says the bird has not been found in the New World"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest4",
+       "from": "Lochs Shin and Merkland, as well as several parts of the Reay Forest",
+       "to": "Lochs Shin and Merkland, as well as several parts of the Reay Forest"
+      },
+      "why": "lochs and a forest, which are not lands; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest7",
+       "from": "all along the shores of the Gulf of Bothnia up to Tornea",
+       "to": "all along the shores of the Gulf of Bothnia up to Tornea"
+      },
+      "why": "the shores of a gulf, and a limit (“up to”); the words name no land"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range1",
+       "from": "may be sparingly seen in Ireland",
+       "to": "may be sparingly seen in Ireland"
+      },
+      "why": "the book hedges (“may be sparingly seen”): it does not plainly say that the bird lives there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Scotland is filled whole, though the book names its northern part and the Hebrides. Nothing else is filled for the book.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ENG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p5/s2",
+      "from": "England"
+     }
+    },
+    {
+     "area": [
+      "ISL",
+      "su-NOR",
+      "SWE",
+      "su-DNK",
+      "FIN",
+      "EST",
+      "LVA",
+      "LTU"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Iceland, Norway, Sweden, Denmark, Finland",
+      "to": "the Baltic States"
+     }
+    },
+    {
+     "area": "POL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Poland"
+     }
+    },
+    {
+     "area": [
+      "ROU",
+      "DEU",
+      "su-NLD"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Romania, Germany and the Netherlands"
+     }
+    },
+    {
+     "area": [
+      "TUR",
+      "RUS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Taxonomy/p2/s1",
+      "from": "Turkey, and Russia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Scotland is filled from a book of 1873; England (whole, though the bird has much of it) and the lands under “Breeds” for sentences of Wikipedia’s. Ireland is not filled: the book says only that the bird “may be sparingly seen” there; nor is the rest of the British Isles, where the book speaks of what the range “may have been in the British Islands in former times”. Europe is not filled whole: the first line below names its north and centre. Not drawn, as no lands of the map: the book’s “regions of the Old World”, its “portion of the New”, lochs, forest and gulf.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its western race breeds in Iceland and in Europe’s north and centre; the eastern in Turkey, Romania and Russia, and far on to the east.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Northern birds often fly south for the winter, though many stay put.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Great Britain it drew back north until wild pairs bred only in northern mainland Scotland and the Outer Hebrides. Feral populations, set up elsewhere in the 20th century, have now won back much of England.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1",
+       "wp:Distribution_and_habitat/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In autumn 1867 the writer of an 1873 book saw Grey Lags with broods at Lochs Shin and Merkland, enough to convince him it might be counted a common bird there.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "On the Orkney islands 300 pairs once bred. In 2009 the count was 10,000; in 2019, 64,000.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Crops suffer so much there that the geese may now be hunted for most of the year.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Britain the greylag took to potatoes in the 1940s, after the pink-footed goose. It now regularly looks for the tubers on ploughed fields.",
+      "on": [
+       "wp:Behaviour/p1/s8",
+       "wp:Behaviour/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Thomas Bewick’s day, geese were driven on foot to market in London in flocks a thousand strong, some 13 or 14 km a day.",
+      "on": [
+       "wp:In_human_culture/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Some farmers painted sand and tar on the birds’ feet against wear from the road.",
+      "on": [
+       "wp:In_human_culture/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 and put it among the ducks, as Anas anser.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Anser is the Latin word for “goose”.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1873 book heads its account “Anser ferus”, with the English name “Grey Lag Goose”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Iceland’s breeders winter in the British Isles.",
+   "on": [
+    "wp:Behaviour/p6/s5"
+   ],
+   "why": "the map cannot show it: a winter fill of the British Isles would lie over the book’s Scotland; named on the face it asked for one more clause under the map, and the page is long"
+  },
+  {
+   "say": "In several areas its numbers have shot up, and there it has become a pest.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s1"
+   ],
+   "why": "left out for length; Orkney’s counts and its hunting season tell it by one case"
+  },
+  {
+   "say": "It also takes fruits and water plants, and animals too: small fish, molluscs, insects.",
+   "on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s10"
+   ],
+   "why": "left out for length; the pictures already show fruits and insects"
+  },
+  {
+   "say": "Egyptian paintings from 1360 BCE or before show tame geese like the pink-beaked eastern race.",
+   "on": [
+    "wp:In_human_culture/p4/s1"
+   ],
+   "why": "left out for length; the lead keeps the date"
+  },
+  {
+   "say": "Norway’s greylags are estimated to have grown three- to five-fold from 1995 to 2015.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s2"
+   ],
+   "why": "left out for length; Orkney’s counts tell the same more sharply"
+  },
+  {
+   "say": "In 390 BCE the Gauls attacked. The sacred geese kept on the Capitoline Hill in Rome gave the alarm.",
+   "on": [
+    "wp:In_human_culture/p2/s3",
+    "wp:In_human_culture/p2/s4",
+    "wp:In_human_culture/p2/s5"
+   ],
+   "why": "a third fun fact, said of geese kept by people, as the walk to London is; one such is enough, and the page is long"
+  },
+  {
+   "say": "Wikidata has a grown male at 3.692 kg and a grown female at 3.237 kg.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "they lie inside Wikipedia’s span, and Wikidata does not say whether they are means; the book’s two weighed geese show the sexes apart; left out for length"
+  },
+  {
+   "say": "It lives in flocks: while some birds keep watch, the rest can feed without looking out for predators all the time.",
+   "on": [
+    "wp:Behaviour/p5/s1",
+    "wp:Behaviour/p5/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The spelling “graylag” has been used in the USA.",
+   "on": [
+    "wp:lead/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Konrad Lorenz made his pioneering studies of imprinting on this goose.",
+   "on": [
+    "wp:In_human_culture/p4/s4"
+   ],
+   "why": "the article does not say what imprinting is, and unexplained it tells a child little; left out for length"
+  },
+  {
+   "say": "Wikidata has a wingspan of 1.55 m.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside Wikipedia’s span, which stands on the lead’s ruler; the card’s 164 cm is the game’s and is not shown"
+  },
+  {
+   "say": "Wikidata has a weight of 160 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it; left out for length"
+  },
+  {
+   "say": "The mean weight is about 3.3 kg.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the ruler has the span, with Wikidata’s grown male and grown female beside it; a fourth row said little more"
+  },
+  {
+   "say": "Its bill is 6.4 to 6.9 cm long; one folded wing measures 41.2 to 48 cm, the tail 6.2 to 6.9 cm, the tarsus 7.1 to 9.3 cm.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "measures for a handbook; the ruler has the length and the spread wings"
+  },
+  {
+   "say": "The gap between the sexes is wider in the eastern race, which on average is also the bigger of the two races.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "left out for length; the line keeps what holds for both races"
+  },
+  {
+   "say": "An 1873 book calls the female “conspicuously less in size”; it says she has the male’s colours, but lacks “the black markings on the chest”, and that the grey of her rump “is not so pure”.",
+   "on": [
+    "size21"
+   ],
+   "why": "left out for length; the article has black spots on breast and belly without telling the sexes apart, and the passage does not say whether it speaks of one female or of all"
+  },
+  {
+   "say": "It has a round, bulky body, a long thick neck, and a big head and bill.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the lead already has it as the bulkiest grey goose"
+  },
+  {
+   "say": "The head is darker, breast and belly paler, with black spots that vary in number; young birds mostly lack the spots, and their legs are greyish.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In flight, or when it stretches its wings, the forewing and the rump show pale grey.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Grown birds have feathers that lie in folds on the neck, like a concertina.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Geese seem to know other geese they have met by their voices. Goslings cheep or whistle softly; grown birds hiss when angry or threatened.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ],
+   "why": "Behaviour has its four tiles"
+  },
+  {
+   "say": "It likes thick cover on the ground: heather, rushes, reeds, bushes, willow thickets.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "left out for length; the Nesting line names the plants round the nest"
+  },
+  {
+   "say": "It comes onto farm land as well, and at night moves off to sandbanks and shoals by the sea, mudbanks in estuaries, or lonely lakes.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "left out for length; Food tells of the crops"
+  },
+  {
+   "say": "Grass is poor in nutrients, so the bird has to spend much of its time feeding.",
+   "on": [
+    "wp:Behaviour/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Other plant food: sea clubrush tubers and water plants like duckweed. Acorns are eaten at times, and on the coast it may eat seagrass.",
+   "on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s7"
+   ],
+   "why": "left out for length; the build has an acorn picture, but the sentence says only “sometimes”, which a picture cannot carry"
+  },
+  {
+   "say": "It is known to have fed on peas, lentils, buckwheat, barley, wheat, oats and root crops.",
+   "on": [
+    "wp:Behaviour/p1/s6"
+   ],
+   "why": "a list; the Food lines already tell of grain and growing crops"
+  },
+  {
+   "say": "The eggs measure 85 by 58 mm on average. Sitting begins once the last egg has come.",
+   "on": [
+    "wp:Behaviour/p4/s4",
+    "wp:Behaviour/p4/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The builders use bits of reed, heather sprigs, grass and moss, with down and small feathers mixed in.",
+   "on": [
+    "wp:Behaviour/p4/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book reports that Mr. Dresser found it breeding all along the shores of the Gulf of Bothnia up to Tornea, and got the eggs at the end of May.",
+   "on": [
+    "nest7"
+   ],
+   "why": "left out for length: it is Mr. Dresser’s finding in the book’s words, and the gulf and the town are places the map cannot draw; they stand in the box of the map as not drawn"
+  },
+  {
+   "say": "Two ganders often pair up: depending on the flock, 14 to 20% of pairs may be such.",
+   "on": [
+    "wp:Behaviour/p3/s1"
+   ],
+   "why": "Behaviour has its four tiles; left out for length"
+  },
+  {
+   "say": "The parents shed the big feathers of wing and tail and cannot fly for about a month; they fly again at about the time their young first do.",
+   "on": [
+    "wp:Behaviour/p4/s8"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "Each year many young birds meet on the Rone Islands, off Gotland in the Baltic, and moult there.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ],
+   "why": "left out for length; the islands are no area of the map’s set"
+  },
+  {
+   "say": "After hatching, some families group together and defend their young jointly, mobbing or attacking a predator. A gander’s mate, and even young that cannot fly yet, answer his triumph call in kind.",
+   "on": [
+    "wp:Behaviour/p5/s3",
+    "wp:Behaviour/p5/s5"
+   ],
+   "why": "left out for length; the triumph call itself stands"
+  },
+  {
+   "say": "A family holds together for a year: the young go only when their parents, on a new nesting territory the next year, drive them off. In Europe at least, the routes are old ones with known stopping places, and the young learn them from their parents.",
+   "on": [
+    "wp:Behaviour/p6/s1",
+    "wp:Behaviour/p6/s2",
+    "wp:Behaviour/p6/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It leaves its northern breeding grounds rather late in autumn (Iceland by November) and may start back as early as January.",
+   "on": [
+    "wp:Behaviour/p6/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Winters have grown milder since the 1950s. Europe’s birds now fly less far for the cold months, or even stay all year.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "left out for length; the second Range line says that many stay put"
+  },
+  {
+   "say": "Central Europe’s birds travel south for the winter as far as North Africa and Spain; others go to Iraq, Turkey and the Balkans.",
+   "on": [
+    "wp:Behaviour/p6/s5"
+   ],
+   "why": "ends of winter journeys, which the map does not fill; named on the face they would each need a word under the map"
+  },
+  {
+   "say": "Birds of Asia fly to Iran, Azerbaijan and Pakistan, to the north of India and Bangladesh, and east to China.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "the map’s places are spent on where the bird breeds and on England; a line that named these lands would name six more that the map leaves plain"
+  },
+  {
+   "say": "The eastern race breeds east as far as the north-east of China.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the first Range line says “far to the east”; the end of the range, named, would ask for one more place on a map that has five from sentences already"
+  },
+  {
+   "say": "The western race also breeds in the Baltic States, the north of Russia and the east of Hungary, and here and there in Austria, Belgium, the United Kingdom, Slovakia, the Czech Republic and North Macedonia.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "not on the face: a line that named these lands would name lands the map leaves plain"
+  },
+  {
+   "say": "It reaches Japan and South Korea only as a very rare winter visitor; North America has tame geese gone wild and now and then a stray greylag; New Zealand’s wild-living geese probably escaped from farms, and Australia has such birds in its east and south-east.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "very rare visitors, strays and escaped farm geese: none is a land the map fills, and the page is long enough"
+  },
+  {
+   "say": "As a result of the rise in numbers, farmers have far more trouble with geese grazing their land.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s3"
+   ],
+   "why": "left out for length; the line says it has become a pest"
+  },
+  {
+   "say": "The pink-footed goose had found out in Britain, in the 1920s, that potatoes can be eaten, and began to feed on waste ones.",
+   "on": [
+    "wp:Behaviour/p1/s8",
+    "wp:Behaviour/p1/s9"
+   ],
+   "why": "left out for length; the fun fact names the pink-footed goose and keeps the greylag’s own part"
+  },
+  {
+   "say": "It sometimes crosses with other geese, the barnacle goose and the Canada goose among them, and now and then with the mute swan.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "a fourth fun fact"
+  },
+  {
+   "say": "The best quill pens were cut from the big feathers of a goose’s left wing, which curve away from a right-handed writer’s eyes.",
+   "on": [
+    "wp:In_human_culture/p4/s2"
+   ],
+   "why": "a fourth fun fact; said of geese, not of the wild bird"
+  },
+  {
+   "say": "Pulling a wishbone goes back to the roast goose eaten at Michaelmas; people once held that its bone could foretell things.",
+   "on": [
+    "wp:In_human_culture/p3/s2"
+   ],
+   "why": "a fifth fun fact; said of geese, not of the wild bird"
+  },
+  {
+   "say": "Long ago the goose was held sacred across Eurasia: tied more than 5,000 years ago to a healing goddess in towns of the Tigris and Euphrates delta, to the sun god in Egypt, to the goddess of love in Greece and Rome.",
+   "on": [
+    "wp:In_human_culture/p2/s1",
+    "wp:In_human_culture/p2/s2",
+    "wp:In_human_culture/p2/s3",
+    "wp:In_human_culture/p2/s4"
+   ],
+   "why": "the geese of the Capitol stand for this among the fun facts"
+  },
+  {
+   "say": "The taming took place in Ancient Egypt, 3,000 years ago at the least, among the first of any animal.",
+   "on": [
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "the lead gives the date the opening gives, 1360 BCE; one date is enough"
+  },
+  {
+   "say": "Farm geese and wild greylags can breed with each other, and the young show marks of both.",
+   "on": [
+    "wp:Taxonomy/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "There are two races: the western greylag, A. a. anser, and the eastern, A. a. rubrirostris. They grade into each other where their ranges meet. Tame geese now and then go by “A. a. domesticus”, a name not accepted for a subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "left out for length; the first Range line tells of the two races"
+  },
+  {
+   "say": "Today the genus Anser holds 11 geese, and this bird is its type species.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1873 book places the bird in the temperate and northern regions of the Old World, and says it had not yet been found in the New.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the line under the map tells of the regions; said again as a line it only made Range longer"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The clutch: two sentences of the article differ. One, further down, gives the typical clutch (four to six) and adds that smaller and larger ones are not unusual; the opening gives three to five. The typical clutch stands as the figure with its hedge, the opening’s span under it. Wikidata’s 4.9 has a fraction (by its look a mean) and is not shown.",
+  "Weights: Wikipedia’s span stands as the figure. Wikidata’s grown male (3.692 kg) and grown female (3.237 kg) lie inside it and are under candidates: Wikidata does not say whether they are means; so is the article’s own mean, about 3.3 kg. The 1873 book’s two weights are those of two Irish birds in a note printed in the book under no one’s name; they stand in a line, in pounds as the book has them.",
+  "The book’s line on the female (size21) stands on the leaf a few lines after the note on the two Irish geese; the passage itself does not say whether it speaks of that one female or of females in general. It is not on the face (under candidates); the note’s two weights show the sexes apart.",
+  "The sexes: the article has males generally larger; the book calls the female conspicuously smaller, and its two weighed birds agree. No disagreement.",
+  "Days on the eggs: the article writes the number out in words, which the generator’s figures do not read beyond twelve; it stands in a line as about 28 days.",
+  "The map, the book’s fills: Scotland whole for the book’s northern part of Scotland and the Hebrides (the Hebrides are kept inside the fill’s words; the set has no area of that name). The legend’s word is “Lives”: the passage that tells of broods (nest4) names lochs and a forest, not Scotland. Ireland was filled at first for the book’s “may be sparingly seen in Ireland” (a land the book calls scarce for the bird, which the ruling of 7 Dec 2026 fills), as Ireland and Northern Ireland together, since the Ireland of an 1873 book is the whole island. The second reader doubted both areas in round 601 for the hedge (“may”, “sparingly”); the fill was taken out without rewording, the book’s words stand as not drawn, and the line under the map says so.",
+  "The map, places from sentences (five places, fifteen areas): England, by the clause “part”, from the sentence that has the bird back in much of it; five lands, then Poland, then Germany, the Netherlands and Romania, from the one sentence that lists where the western race breeds; Turkey and Russia from the sentence on the two races. Norway, Denmark and the Netherlands are drawn as their main parts (ruling 1). Russia is filled whole: its sentence carries the range on eastwards into Asia. The legend’s words for the first place end with the Baltic States, and Estonia, Latvia and Lithuania are filled for that name (a name that holds several areas fills each of them; the builder added the three areas after the writer’s hand-back, and the place was read “true” in round 605). The words themselves were added after round 601: the checker held the first reading of that place for a row of the article’s words one word longer than the page showed (the generator’s own next word, “The”, is also the sentence’s next word), and a reading cannot be taken back; with the three more words shown, the row is the page’s own quotation.",
+  "Not filled, though sentences name them: the north of Russia and the east of Hungary (parts; Russia is filled whole from the other sentence, Hungary is left out to keep the places few), the United Kingdom (a fill would lie over the book’s Scotland; the bird breeds there only locally) with Austria, Belgium, Slovakia, the Czech Republic and North Macedonia (locally), the north-east of China (an end of the range, which would join Russia; left out to keep the places few, and not named on the face), the winter lands of Asia and of the south (ends of journeys, or left out to keep the places few), South Korea and Japan (very rare), North America, New Zealand and Australia (strays and escaped farm geese). None of these stands on the face.",
+  "England: the sentence says feral flocks were started there in the 20th century and that the bird has come back to much of the land. It is filled, because the sentence gives the bird a large part of England today and the next one says these flocks are merging with the others; a reader may rule that birds brought by people should stay off the map.",
+  "The fun fact on the walk to London is said by the article of geese kept by people, in its part on the greylag in human culture; the page says “geese” there, not “greylags”. The geese of Rome’s Capitol, of the same kind, are under candidates.",
+  "The Orkney islands: the sentence gives 300 breeding pairs and then two larger counts with their years and no unit; the page says “the count” for those two and makes no ruler of them. The islands lie in the Scotland the map fills, and the line under the map does not name them."
+ ]
+}

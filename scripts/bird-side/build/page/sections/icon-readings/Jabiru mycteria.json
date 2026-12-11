@@ -1,0 +1,23 @@
+{
+ "bird": "Jabiru mycteria",
+ "readings": [
+  {
+   "icon": "lorc/snake",
+   "word": "snakes",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a snake seen from the side, its body bent in an S: head at the top right with an eye and a mouth line, thick body, tail tapering to a point at the left (could also be: the letter S, or a worm or an eel; snake is much likelier because of the head with eye and mouth)",
+   "verdict": "fits",
+   "note": "The picture shows a snake bent in an S with a head, an eye, a mouth line and a pointed tail, which is the animal the word names.",
+   "round": "icons-7a-1"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of the head, wide body, folded hind legs at the sides, front legs in the middle, webbed feet with toes (could also be: a toad)",
+   "verdict": "fits",
+   "note": "The picture shows a sitting frog from the front with bulging eyes, folded hind legs and webbed feet, which is the animal the word names.",
+   "round": "icons-7a-1"
+  }
+ ]
+}

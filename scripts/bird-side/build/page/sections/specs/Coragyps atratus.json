@@ -1,0 +1,842 @@
+{
+ "bird": "Coragyps atratus",
+ "slug": "black-vulture",
+ "name": "Black Vulture",
+ "sources": {
+  "wikipedia": "Black_vulture",
+  "wikidata": "Q213366"
+ },
+ "why": [
+  "The lead is the bird as a scavenger that works in a group: the article has it living mainly on carrion, searching in groups and doing useful work by clearing carcasses away, and the 1903 book found it half tame in the towns of the southern coast, where people valued it. That is what a child would remember of a vulture.",
+  "Where the sources give numbers they are drawn: length and spread wings as figures, the two spans of weight on one ruler, the clutch beside the old book’s own words. On the map only South America is filled from the 1903 book; its states stand after a limit or are stragglers’ lands, and its chief region has no area of its own. The parts of the United States, and Central America with Mexico, are filled for sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The clean-up crew",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This vulture lives by scavenging. In wild country it eats mainly carrion, the bodies of dead animals, and it generally searches for food in a group.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p1/s5",
+       "wp:Feeding/p1/s1",
+       "wp:Ecology_and_behavior/p1/s12"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "By clearing carrion away it does important work for the living world around it, as other vultures do: left lying, the carrion could spread disease.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book places it chiefly in the “S. Atlantic and Gulf States”, especially near the sea: “there very numerous, outnumbering Turkey-Buzzards, and semi-domesticated in the towns, where their good offices are appreciated”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "56–74",
+        "unit": "cm",
+        "as": "56–74 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.33–1.67",
+        "unit": "m",
+        "as": "1.33–1.67 m",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight in the Andes and North America",
+        "stat": {
+         "id": "w1",
+         "fig": "1.6–3",
+         "unit": "kg",
+         "as": "1.6 to 3 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Weight in tropical lowlands",
+        "other": true,
+        "stat": {
+         "id": "w2",
+         "fig": "1.18–1.94",
+         "unit": "kg",
+         "as": "1.18–1.94 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are mainly glossy black. The head and the neck have no feathers; their skin is dark grey and wrinkled.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "When it flies, a white patch shows under the edge of the wing: the primary feathers have white bases.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A 1903 book finds it smaller in its measures than the bird it calls “C. aura”, “but a heavier bird”: “length about 2 feet; extent only about 4½ feet”.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes open country best, where woods or brush stand here and there.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It also lives in moist lowland forests, in grasslands and shrublands, in swamps and wetlands, on pastures and in what is left of badly damaged forests.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A black vulture is usually seen up in the air, soaring, or else perched on a fence post or a dead tree.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p3/s2",
+        "from": "small snakes"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p3/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p3/s2",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a rat for “small mammals”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds a meal with its own sharp eyes, or it follows other vultures to a carcass: the turkey vulture and the two yellow-headed vultures.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5",
+       "wp:lead/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Those three find carrion by smell: they pick up a gas that dead animals give off when decay begins, and so can search even under the forest canopy.",
+      "on": [
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Now and then it eats deer or livestock, and it is the only New World vulture that goes after cattle. Its prey there is mostly newborn: lambs, piglets and calves.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "generally two eggs",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "2 as a rule, rarely 1 or 3",
+         "to": "2 as a rule, rarely 1 or 3"
+        }
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "hatch",
+        "fig": "28–41",
+        "unit": "days",
+        "as": "28 to 41 days",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It generally uses no nest material. The eggs are laid in a wood, on the ground, inside a hollow log or in another kind of hole, seldom higher than 3 m.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says it nests like the bird it calls “C. aura”, and that the eggs are laid from March to May.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is oval, on average 7.56 cm by 5.09 cm. Its smooth shell is grey-green, bluish or white. Round the larger end it is marked, in varying ways, with blotches or spots of lavender or pale brown.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Both parents sit on the eggs, and both feed the nestlings, bringing up food for them at the nest. The young spend two months in the nest and fly with skill once they are 75 to 80 days old.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s8",
+       "wp:Breeding/p2/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "It soars high while it looks for food, and glides on wings held level. Its flapping comes in short bursts with short glides between, and it flaps more often than a turkey vulture.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1",
+       "wp:Ecology_and_behavior/p1/s2",
+       "wp:Ecology_and_behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "A 1903 book has it flap “five or six times in rapid succession, then sail a few moments”, and finds its flight heavy, “even laborious”, beside “the stately motion of their relatives”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It has no syrinx, the organ birds make their voice with, so it can make very few sounds. It generally keeps silent, though it can hiss and grunt when agitated or while it feeds.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s8",
+       "wp:Ecology_and_behavior/p1/s9",
+       "wp:lead/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost1",
+      "say": "It is a sociable bird: large groups roost together. Where turkey vultures live too, it will roost with groups of them in dead trees, on the bare branches.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s10",
+       "wp:Ecology_and_behavior/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "roost1b",
+      "say": "A 1903 book saw the two kinds “sitting side by side sunning themselves upon chimney or house-top”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Central and South America",
+       "to": "Central and South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "S. Atlantic and Gulf States",
+       "to": "especially in maritime regions"
+      },
+      "why": "a group of states told by an ocean and a gulf, and the country near the sea; no area of the map’s set has such a name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "N. regularly to North Carolina",
+       "to": "straggling to Massachusetts and even Maine"
+      },
+      "why": "North Carolina stands after “N. … to”, a limit: how far north the bird goes regularly; in Massachusetts and Maine the book has it only straggling"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "up the Mississippi Valley",
+       "to": "Ohio, Indiana, Illinois, Iowa, and Kansas"
+      },
+      "why": "the valley of a river, not a land, and after “to” five states as a limit: how far up the valley the bird goes"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "casually South Dakota",
+       "to": "not authenticated as occurring on Pacific side"
+      },
+      "why": "South Dakota is named with “casually”, a straggler’s word; of the Pacific side the book says the bird is not proved to occur there, and a side is no area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Of the book’s “Central and South America”, South America is filled for the book, whole. Central America is filled for a sentence of Wikipedia’s instead, which names Mexico with it. “About this map” lists the states and the other places the book names that are not drawn, its “S. Atlantic and Gulf States” among them.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-region-south",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "southern United States"
+     }
+    },
+    {
+     "area": "US-region-northeast",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "northeastern United States"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Mexico",
+      "to": "Central America"
+     }
+    },
+    {
+     "area": "US-OH",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Breeding/p1/s2",
+      "from": "Ohio"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South America is filled from a book of 1903. The rest is filled for sentences of Wikipedia’s: Central America with Mexico, the South and the Northeast of the United States, and Ohio. The United States is filled in these parts only. The book’s “S. Atlantic and Gulf States” are no area of the map; the South is filled whole for Wikipedia’s words instead. Massachusetts and Maine, where the 1903 book had the bird only straggling, are filled with the Northeast. Not filled: Indiana, Illinois, Iowa and Kansas, which the book names with Ohio as how far the bird goes up the Mississippi Valley; South Dakota, where the book has it casually; the Pacific side, where the book says it is not authenticated; and the Midwest as a whole, of which Wikipedia names the southernmost regions. South America is filled whole; the first line below takes the range only as far as Uruguay, central Chile and Peru.",
+    "of": [
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "rng1",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from the north-east of the United States, through Mexico and Central America, to Uruguay, central Chile and Peru in South America. It is common all over Brazil.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Usually it stays the whole year wherever it lives. Birds at the far north of the range may migrate a short way, and others may make local moves when conditions turn bad.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Northward the range has been growing during the 21st century: it now reaches farther into the north-east of the United States and into the Midwest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book had it going north regularly as far as North Carolina, and from there “straggling to Massachusetts and even Maine”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Whether its numbers are going up or down is unknown. They are very large: an estimated 50 to 100 million mature birds.",
+      "on": [
+       "wp:Legal_protections/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the United States a law of 1918, its Migratory Bird Treaty Act, protects the bird. Without a permit nobody there may take, kill or keep one; whoever does can be fined up to 15,000 US dollars and jailed for up to six months.",
+      "on": [
+       "wp:lead/p3/s8",
+       "wp:Legal_protections/p1/s1",
+       "wp:Legal_protections/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Cattle ranchers count it a threat because it preys on newborn cattle. Yet such kills are rarely seen as they happen, and vultures gather quickly at any carcass, so it is unclear whether most of the reported livestock deaths are really their work.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1",
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It often lets its droppings fall on its own legs. As the water in them evaporates, the bird is cooled; white streaks stay behind on the legs.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s6",
+       "wp:Ecology_and_behavior/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It may decorate the ground around its nest with bottle caps and other metal things, shards of glass, or bright bits of plastic.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Sometimes these vultures are seen picking ticks off resting capybaras and Baird’s tapirs, and eating them.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book heads its account “C. urubu” and calls the bird “Carrion-crow” and “Black Vulture”. It explains “urubu” as a South American name of some bird of this family.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Wikipedia’s article has the scientific name Coragyps atratus, and counts “urubu” among the other names the bird is known by.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The genus name Coragyps means “raven-vulture” and is drawn together from the Greek words for those two birds. The species name atratus means “clothed in black”.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It is no close relative of the Eurasian black vulture, for all the like name and look; that bird belongs to the vultures of the Old World. In its own genus, Coragyps, it is the only living member.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Fifty vultures weighed in Texas came to 2.15 kg on average, 119 in Venezuela to 1.64 kg.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the ruler of the two spans of weight tells the same thing: northern birds are the heavier; the page ran long"
+  },
+  {
+   "say": "A 1903 book: wing 17.00 inches, which is 43.2 cm; tail 8.00; tarsus 3.00.",
+   "on": [
+    "size2",
+    "number2"
+   ],
+   "why": "the article measures a wing bone, not the wing; a second wing figure beside it would puzzle a child, and the bare figures have no unit"
+  },
+  {
+   "say": "A 1903 book, beside the “Turkey-buzzard”: more thick-set, with less sweep of wing and a shorter and more rounded tail, beyond which the feet may project.",
+   "on": [
+    "size3"
+   ],
+   "why": "Size and look has its four tiles; the book’s flight and the two birds side by side are shown under Behaviour"
+  },
+  {
+   "say": "Broad wings that are rather short, and a short, square tail.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ],
+   "why": "the page ran long; the white wing patch is the mark a child can look for"
+  },
+  {
+   "say": "It tends to live in fairly open places with scattered trees, where dead animals are easier to find.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "says the first Habitat line once more"
+  },
+  {
+   "say": "Near people it may search rubbish dumps for scraps and offal; it also takes eggs, fruit, fish, dung and rotting plants.",
+   "on": [
+    "wp:Feeding/p1/s2",
+    "wp:lead/p3/s3"
+   ],
+   "why": "the page ran long; Food keeps how it finds a meal and what it kills"
+  },
+  {
+   "say": "Black vultures in a flock easily chase a turkey vulture, which mostly feeds alone, off a carcass.",
+   "on": [
+    "wp:Ecology_and_behavior/p1/s12",
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "the page ran long; the lead already has the group"
+  },
+  {
+   "say": "A calf lets vultures come near in its first weeks; a group then pecks at its eyes, nose or tongue until it goes into shock.",
+   "on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "too grim for a child of ten; the Food line says that it kills newborn animals"
+  },
+  {
+   "say": "Black vultures of Northern California were seen to snip the birth cords of sea lion pups and eat the afterbirth.",
+   "on": [
+    "wp:Feeding/p4/s1"
+   ],
+   "why": "names a land far from every other the article gives for the bird, and the 1903 book says the bird was not proved on the Pacific side: left out, and California is not filled (see the doubts)"
+  },
+  {
+   "say": "When breeding starts depends on latitude: in the United States, Florida’s birds begin as early as January, Ohio’s generally not before March.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; the old book’s months stand under the nest line"
+  },
+  {
+   "say": "A 1903 book gives the eggs as usually a little over 3.00 × 2.00, tinged with pale greenish or bluish.",
+   "on": [
+    "nest1"
+   ],
+   "why": "bare figures without a unit; the article’s egg line gives the size in centimetres and the same colours"
+  },
+  {
+   "say": "Chicks hatch in buff down, where turkey vulture chicks are white.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Raccoons, coatis and foxes readily eat eggs and nestlings they find; few predators can threaten a grown bird.",
+   "on": [
+    "wp:Breeding/p2/s10",
+    "wp:Breeding/p2/s11"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It is often seen standing with wings spread, which is believed to dry the wings, warm the body and bake off bacteria.",
+   "on": [
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p2/s2"
+   ],
+   "why": "the page ran long; Behaviour keeps flight, voice and roost, each with the old book beside it where it has one"
+  },
+  {
+   "say": "Approached or disturbed, it is known to throw up its food, which puts off a predator and makes the bird lighter for take-off.",
+   "on": [
+    "wp:Ecology_and_behavior/p1/s5"
+   ],
+   "why": "weighed as a fun fact; the cooled legs, the decorated nest and the ticks were thought the better three"
+  },
+  {
+   "say": "Caribbean islands see it only as a vagrant.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "a stray’s land, which the map does not fill; Range has its three lines"
+  },
+  {
+   "say": "From 1990 to 2024 the United States counted 382 collisions of civil aircraft with these vultures.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s2"
+   ],
+   "why": "Conservation has its four tiles; the ranchers’ quarrel is the more telling"
+  },
+  {
+   "say": "Maya hieroglyphics show the bird, normally linked with death or drawn as a raptor.",
+   "on": [
+    "wp:In_popular_culture/p1/s1",
+    "wp:In_popular_culture/p1/s2"
+   ],
+   "why": "about people’s pictures more than about the bird"
+  },
+  {
+   "say": "William Bartram wrote of it in 1791 under the names carrion crow and black vulture.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; the 1903 book’s “Carrion-crow” stands under Its names"
+  },
+  {
+   "say": "A larger black vulture of the ice ages, counted by some as the same species, lived across the range of today’s bird.",
+   "on": [
+    "wp:Evolutionary_history_of_Coragyps/p1/s1",
+    "wp:Evolutionary_history_of_Coragyps/p2/s4"
+   ],
+   "why": "needs species and fossils explained; not for a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: the article’s description gives 1.33–1.67 m, its opening 1.5 m, which lies inside that span. Wikidata gives 1.829 metre (its source is a magazine article), above the article’s span; it is kept behind the “i” of the figure. The 1903 book’s “extent only about 4½ feet” is shown in the book’s words; the card prints 150 cm.",
+  "The length: the article’s 56–74 cm stands on the face; the 1903 book’s “about 2 feet” (61.0 cm) lies inside it and is shown in the book’s own words in the line under Size and look.",
+  "The clutch: the article and the 1903 book agree (two as a rule, one to three). The article’s opening speaks of two chicks raised each year, which is not a clutch and is not shown.",
+  "Where the eggs are laid: the article’s opening names caves, rock crevices and hollow trees, its Breeding section the ground in a wood, a hollow log or another cavity. The page follows the Breeding section; the card says “cavity”.",
+  "The map, the book’s “S. Atlantic and Gulf States”: a region of the United States named as a whole. The ruled row “Western U. S.” draws the whole United States for a region so named. It is not drawn so here, and the writer is not sure that the words are of that row’s kind: the same passage sets parts of the United States apart (North Carolina as the regular limit, the stragglers’ lands north of it, South Dakota, the Pacific side where the bird is “not authenticated”), so a fill of the whole land would paint what the book keeps out; of two rulings on one fill the narrower holds. By the guide, no area of the set has the region’s name, so the book’s words fill nothing and stand under “About this map”. The set’s group “South (United States of America)” holds those states and more; it is filled for the article’s words, not for the book’s.",
+  "The map, the five states: the book has the bird go up the Mississippi Valley “to Ohio, Indiana, Illinois, Iowa, and Kansas”. A first form of the map filled them as parts the book names, set against South Dakota, which the book calls casual. The second reader took the words for a limit, like “N. … to North Carolina”, and would not have the states filled; they stand under “About this map”. Ohio alone is filled, for a sentence of the article that has birds breeding there; it is listed under “Lives” like the lands around it, so that the map does not seem to say that the bird breeds in Ohio only.",
+  "The map, North Carolina: “N. regularly to North Carolina” is the guide’s own form of a limit and is not filled for the book. The state lies in the South, which is filled for the article.",
+  "The map, Massachusetts, Maine, South Dakota: stragglers’ lands in the book (“straggling”, “casually”), not filled for the book. Massachusetts and Maine lie in the Northeast, which is filled for the article’s sentence; South Dakota stays plain.",
+  "The map, Central and South America: the article itself names Mexico, Central America and South America for the bird, so the old book’s words are no far land. South America is filled for the book. The set’s Central America holds Mexico, and the second reader would not have it filled for the book’s words, which do not clearly cover Mexico; it is filled for the article’s sentence, which names Mexico and Central America side by side. The set’s South America holds the Falkland Islands, which no source names.",
+  "The map, the places from the article: the South (clause “named”: the set has the southern United States as a group of states), the Northeast (clause “end”: the article’s first sentence starts the range there, and it joins the South on the map), Central America with Mexico and Ohio (both “named”). The Midwest is not filled whole: the article names its southernmost regions, a part that is small beside the twelve states of the set’s group, and says the range has lately grown farther into it. The mid-Atlantic States of the article have no area of their own; they lie in the two groups that are filled.",
+  "The map, California: one sentence of the article reports these vultures from the north of California, feeding beside sea lions. It is a land named for one observation, far from every other fill, and the book says the bird was not authenticated on the Pacific side: not filled, and the sentence is not used on the page.",
+  "The map, the Caribbean and Trinidad: the article calls the bird a vagrant on Caribbean islands, and elsewhere speaks of birds breeding in Trinidad. Neither is on the page or on the map.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The book’s names: “C. urubu”, “C. aura”, “Turkey-buzzard” and “Carrion-crow” are said as the book says them, in quotation marks. That “C. aura” and the “Turkey-buzzard” are the turkey vulture is not said on the page: no ground of the packet says so. The book’s “their relatives” in the line on flight is left in the book’s words for the same reason.",
+  "The article’s sentence on the threshold for a threatened species is named among the status sentences; the page takes from it only the unknown trend and the estimated number of birds."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Legal_protections/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Legal_protections/p1/s4",
+   "why": "says the bird has not reached the Red List’s threshold for a threatened species: no other status and no year"
+  }
+ ]
+}

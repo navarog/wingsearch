@@ -1,0 +1,85 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with the hyphen (faint but there), as in the words; Latin name in small capitals (type style) with accents on the E of ACCENTOR and the A of MODULARIS; Linnæus with the ligature.",
+   "words": "THE HEDGE-SPARROW. Accéntor moduláris (Linnæus)."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'through-' ends a line and 'out' begins the next (one word); colon after 'Islands'.",
+   "words": "The Hedge-Sparrow is resident and generally distributed throughout the British Islands: the exceptions being the bleakest of the Outer Hebrides and the Shetlands, for in the Orkneys it has bred since 1887, and is increasing."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "Single curly quotation marks with the commas inside the closing marks, as in the words. The hyphen in 'Shuffle-wing' is faint but there.",
+   "words": "The Hedge-Sparrow is known by a variety of names, such as ‘Dunnock,’ ‘Dykie,’ ‘Smokie,’ and ‘Shuffle-wing’ (the last from its peculiar action)."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Single curly quotation marks; comma inside the closing mark after Haysogge, semicolon outside the closing mark after Isaac, as in the words.",
+   "words": "Chaucer called it ‘Haysogge,’ and to this day it is known in Surrey as ‘Isaac’; while some well-meaning writers name it the Hedge-Accentor, to show that it is no relative of the obnoxious House-Sparrow."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Degree sign after 60.",
+   "words": "In Norway the Hedge-Sparrow breeds as far north as the limit of forest growth, and eastward it occurs sparingly up to 60° N. lat. in the Ural Mountains; but from the greater part of these northern regions it migrates southwards in autumn; large numbers passing by Heligoland."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Throughout Europe, south of the Baltic, it is"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "generally distributed in summer down to the northern districts of Spain, and Mr. Tait found it nesting in the valley of the Douro, in Portugal; but in Southern Spain its familiar eggs have not yet been seen."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Petræa with the ligature.",
+   "words": "In the latter country, and, in fact, along the northern shores of the Mediterranean, it is a winter-visitor; wandering to the islands and to Algeria; Canon Tristram says that it is resident in the Lebanon; and Von Heuglin found it in winter in Arabia Petræa."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Its south-eastern breeding limit appears to be the Caucasus."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The hyphen in 'hedge-rows' is faint but there.",
+   "words": "The nest is seldom placed far from the ground, and is generally in hedge-rows and in tangled bushes, or among heaps of dry sticks; less frequently in ivy."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Short range dash in 4–6; raised points in ·78 and ·56 with no leading figure; 'in.,' with full stop and comma.",
+   "words": "Roots and green moss, with hair and wool for the lining, are the materials employed; and the 4–6 blue eggs, measuring about ·78 by ·56 in., may frequently be found early in March; two, and sometimes three broods being reared in the season."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The hyphen in the first 'Hedge-Sparrow' is faint but there; 'Pied Wagtail' without a hyphen, as in the words.",
+   "words": "An old and popular belief, alluded to by Chaucer, and, long after, by Shakespeare, is that the Hedge-Sparrow is usually selected by the Cuckoo as a foster-parent for its young; while the observations of Jenner and others on the behaviour of nestling Cuckoos, have tended to strengthen the idea, for, owing to the situations adopted, the nests of the Hedge-Sparrow are easily found and watched; yet it may be doubted whether the nests of the Meadow-Pipit and Pied Wagtail are not greater favourites."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The food consists of spiders, small beetles and other insects, worms, seeds, and, in severe weather, any crumbs and sweepings obtainable in the neighbourhood of habitations."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The short song of the Hedge-Sparrow is commenced, even in our islands, as early as February, and in the south of Europe it may be heard all through the winter."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'dusky brown' without a hyphen in the print, as in the words; the hyphen in 'yellowish-brown' is faint but there.",
+   "words": "The adult male has the head and nape slate-grey, streaked with brown; ear-coverts brown; back and wings rufous-brown, with umber streaks; the lower wing-coverts with buffish-white tips, which form a narrow but distinct bar; quills and tail dusky brown; chin, throat and upper breast slate-grey; belly dull white; sides and flanks pale reddish-brown, with dark streaks; bill brown, lighter at the base; legs and feet yellowish-brown."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Comma after 'Length'; raised points in 5·5 and 2·75; short range dash in 3rd–5th.",
+   "words": "Length, 5·5 in.; wing to the tips of 3rd–5th and longest primaries 2·75 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Comma after 'Length'; raised point in 5·5.",
+   "words": "Length, 5·5 in."
+  }
+ }
+}

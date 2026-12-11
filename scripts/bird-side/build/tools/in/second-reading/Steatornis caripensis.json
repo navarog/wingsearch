@@ -1,0 +1,77 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The print has cariepensis (with ie), as the words give it.",
+   "words": "This is the Guacharo, or Oil-bird (Steatornis cariepensis)"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Like the latter birds it is crepuscular and comes out to feed at night, and there the semblance ends."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "A small stray speck stands under the n of inland; it is not a printed mark.",
+   "words": "The Guacharo, strictly a bird of the night, breeds only in the darkest caves both on the sea-coast and inland, and it is principally known as an inhabitant of the island of Trinidad, whence the British Museum has received most of its specimens."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "To procure the nest, my friend, the late Dr. Bevan Rake, had to approach the caves in a boat from the sea, and he not only sent me specimens of the mud-built nest, but some of the young"
+  },
+  "nest3-2": {
+   "same": true,
+   "note": "fruit-stones is divided at a line end after fruit-, so it cannot be told from the print whether the hyphen belongs to the compound or only to the division.",
+   "words": "birds as well, and, more curious still, a collection of fruit-stones with which the floor of the cave was strewn."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "These should be, according to the observations made by Dr. Stolzmann in Peru, the stones of a species of Nectandra, which are rejected by the bird after the fleshy portion of the fruit has been devoured, and the last-named naturalist says that the fruit is seized by the birds when in full flight from the ends of the slender boughs on which it grows."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The last e of sieve has a very thin cross-stroke and looks like c; the same look of e is found elsewhere in this type, so it is read as e.",
+   "words": "In some places the Indians illuminate the cave with torches fixed to long poles, and then the nests can be seen at a height of fifty or sixty feet up, in funnel-like holes at the top of enormous grottoes, the roof of which is pierced like a sieve."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The first e of recesses has a very thin cross-stroke and looks like c; read as e.",
+   "words": "When scared, the birds fly round and round the cave, or hide in the recesses of the rocks, whence they call to each other with plaintive cries."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "In the darkness little else can be heard than the calls of the birds and the fluttering of their wings, and Stolzmann says that sixty shots fired at random into the roof of the cave only brought down eleven birds."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "The double quotation marks round Oil are curly in the print, as in the words.",
+   "words": "Hence arises the popular name of “Oil” bird for the Guacharo, and the Indians make special expeditions to the caves and capture numbers of the young, building their huts of palm-leaves near the entrance of the cave, and melting down the fat of the nestlings in clay pots."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "The double quotation marks are curly in the print, with the comma and the last full stop inside them, as in the words. The e of butter looks like c (thin cross-stroke); read as e.",
+   "words": "The “oil season,” as it is called, takes place about midsummer, and the fat is known as “Guacharo butter.”"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The old birds throw up the stones when flying, and the number of fruits which they swallow is remarkable, as Stolzmann, whose account of the species has been quoted here, states that he has shot birds in the evening with their crops quite empty, and within half-an-hour afterwards he has shot specimens with seven and eleven fruits in their crops."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The accompanying figure shows the nest of the"
+  },
+  "nest4-2": {
+   "same": true,
+   "words": "Guacharo, and this, it will be seen, is a hard structure in shape resembling a cheese, and not unlike, as I said before, the nest of a Flamingo."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The young bird sent me by Dr. Bevan Rake from the caves of Trinidad was such a mass of yellow oily fat, that it was some little time before I could find where the bird itself was concealed."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "Not certain: a faint small mark stands after are (are fed); it is much lighter than the ink of the print and looks like a speck on the paper, not a printed comma.",
+   "words": "Stolzmann says that the young are fed on Nectandra fruits, and the stones are thrown up by the nestlings without any apparent effort on their part, the ejection of the stone being signalized by a slight movement of the feathers of the throat, when the mouth is gently opened, and the stone appears."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Sappho sparganurus",
+ "files": {
+  "sections/wikipedia/Red-tailed_comet.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-tailed_comet",
+   "fetched": "2026-12-08T00:06:21Z",
+   "bytes": 229909,
+   "sha256": "0bcbb1c412a0b25a3f1e0a9bf3cac9ef92f9b728c6bdbc2f383883194868f6fa",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q589093.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q589093.json",
+   "fetched": "2026-12-05T05:39:50Z",
+   "bytes": 112026,
+   "sha256": "2e6fcf83a4e142e695d211927fbd285434852d461f0a88c0cc4d8259a33a3107",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q589093.html": {
+   "url": "https://www.wikidata.org/wiki/Q589093",
+   "fetched": "2026-12-08T00:06:31Z",
+   "bytes": 402360,
+   "sha256": "7ab084dcb1c5cbd4d0518d1f4603cda222fc9ee3618a0332afc8bd32a8da035f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

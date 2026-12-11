@@ -1,0 +1,827 @@
+{
+ "bird": "Sitta whiteheadi",
+ "slug": "corsican-nuthatch",
+ "name": "Corsican Nuthatch",
+ "sources": {
+  "wikipedia": "Corsican_nuthatch",
+  "wikidata": "Q180051"
+ },
+ "why": [
+  "What the article and the card both put first is the island: this bird lives on Corsica and on no other land, and no other bird is endemic there. So the lead is the island and the old pine forests on it; the pines come back under Habitat, Food, Nesting and Conservation, because the bird eats their seeds, nests in their dead trunks and suffers when they burn or are felled.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map fills Corsica alone, for a sentence that names the island. Where the article gives numbers the page draws them (the bird beside its wings and its bill; three counts of the birds that do not agree), and the one block of Wikipedia’s words is the contact call written out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Only on Corsica",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small bird lives on one island in all the world: Corsica.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Plumage_and_measurements/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No other kind of bird is found only on Corsica, or even only in metropolitan France.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "There it lives in old, high-lying forests of Corsican pine, and comes down lower in winter.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–12",
+        "unit": "cm",
+        "as": "11–12 cm",
+        "on": [
+         "wp:Plumage_and_measurements/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "11–12.6",
+        "unit": "g",
+        "as": "11–12.6 grams",
+        "on": [
+         "wp:Plumage_and_measurements/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Wings, tip to tip",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "21–22",
+         "unit": "cm",
+         "as": "21–22 cm",
+         "on": [
+          "wp:Plumage_and_measurements/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "1.6",
+         "unit": "cm",
+         "as": "1.6 cm",
+         "on": [
+          "wp:Plumage_and_measurements/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is bluish-grey; below, greyish-white with more or less buff. In both sexes the throat and the head’s sides are white.",
+      "on": [
+       "wp:Plumage_and_measurements/p2/s1",
+       "wp:Plumage_and_measurements/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male has a black cap and a black stripe through the eye, with a broad white stripe between the two. A female’s cap is grey like her back.",
+      "on": [
+       "wp:Plumage_and_measurements/p2/s2",
+       "wp:Plumage_and_measurements/p2/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers forests of Corsican pine with clearings scattered through them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it can be found",
+       "stat": {
+        "id": "alt",
+        "fig": "750–1,800",
+        "unit": "m",
+        "as": "750–1,800 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "From April to October its usual home is deep valleys 1,000 to 1,500 m above the sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Old pines give it plenty to eat. It is missing where the trees are thinner than 28 cm across, and where Corsican pines are outnumbered by other trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "In winter it comes lower, and may then live where Corsican pines grow mixed with maritime pines, or in forests of silver fir.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Pine seeds are its main food. In summer it also takes small insects.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In November the pine cones start to open, and it pulls the seeds out with its fine bill.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The seeds are pine seeds; the picture shows grain."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "For the months from March to November, though, the article says it lives mostly on small creatures: insects, their larvae and spiders. One catch in four is made in the air, from a lookout perch.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It is more often up in the treetops during spring and summer, picking among the pine needles at the branch tips as a tit does. Come autumn, it searches trunks and big branches instead.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–6",
+        "unit": "eggs",
+        "as": "five to six eggs",
+        "on": [
+         "wp:lead/p1/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14–17",
+        "unit": "days",
+        "as": "14 to 17 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Age when the young leave the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "22–24",
+        "unit": "days",
+        "as": "22 to 24 days",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hole in an old pine’s trunk, 2 to 30 m above the ground.",
+      "on": [
+       "wp:lead/p1/s8",
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "To nest, it needs conifers 200 to 300 years old whose trunks are soft enough: dead, worm-eaten or partly struck by lightning.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Both birds of the pair dig the hole, and often they reuse one that great spotted woodpeckers dug.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and white, with reddish-brown spots, mostly at the broad end. Only the female sits on them, and the male feeds her 3.2 times an hour on average.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The article gives two counts: five to six eggs in one sentence, four to six (5.1 on average) in another.",
+      "on": [
+       "wp:lead/p1/s8",
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Like every nuthatch it can climb along branches head down. It is rarely seen on the ground.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A pair keeps one territory all year, and both birds defend it against intruders. It is not a shy bird.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A pair’s territory",
+       "stat": {
+        "id": "terr",
+        "fig": "3–10",
+        "unit": "ha",
+        "as": "three to ten hectares",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalisations/p1/s1",
+      "from": "a light, whistling pu",
+      "to": "pupupupu"
+     },
+     "lead_in": "Its contact call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its song is clear, ringing and fast, and brings the alpine swift to mind.",
+      "on": [
+       "wp:Vocalisations/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Males start to sing in late December, though the breeding season is not until April and May.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-FXC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Corsica"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Corsica is filled whole. The bird’s range covers most of the island, not all of it.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled for a sentence of Wikipedia’s that names Corsica. France, which two other lines of the page name, is filled in Corsica alone: the bird is found only on that island. The forests that the lines name lie on Corsica and have no fill of their own.",
+    "of": [
+     "mapw1",
+     "lead2",
+     "con2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found over most of Corsica, a very mountainous island.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It does not migrate: it stays all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The Tartagine-Melaja forest is the northern end of its range, the Ospedale forest the southern end.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Two groups live apart from the rest: in Castagniccia, in the island’s north-east, and in the southern forest of Cagna.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In 1988 it was counted as near threatened; for 2004, 2008 and 2009 as least concern. From 2010 on it has been counted as vulnerable.",
+      "on": [
+       "wp:Numbers_and_status/p1/s5",
+       "wp:Numbers_and_status/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "All birds, a 2013 estimate",
+        "stat": {
+         "id": "pop-all",
+         "fig": "4,600–6,600",
+         "unit": "birds",
+         "as": "4,600–6,600 birds",
+         "on": [
+          "wp:Numbers_and_status/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Grown birds among them",
+        "other": true,
+        "stat": {
+         "id": "pop-grown",
+         "fig": "3,100–4,400",
+         "unit": "birds",
+         "as": "3,100–4,400 mature individuals",
+         "on": [
+          "wp:Numbers_and_status/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Another estimate, with no year",
+        "stat": {
+         "id": "pop-lead",
+         "fig": "2,000",
+         "unit": "birds",
+         "as": "about 2,000 individuals",
+         "on": [
+          "wp:lead/p2/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The numbers do not agree. The first two are one estimate of 2013; for the third its sentence names no year."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The fall in its numbers can be put down to fire and logging. Corsican pines are lost faster than they grow back, and cutting down dead pines makes nesting harder for it.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In August 2003 forest fires struck hard; by the following spring the population was down by 37.5%.",
+      "on": [
+       "wp:Threats/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In France the law protects it fully: nobody may kill, catch or disturb it on purpose, or take its eggs and nests.",
+      "on": [
+       "wp:Protection/p1/s1",
+       "wp:Protection/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "John Whitehead found the bird on 13 June 1883, when he had gone out to watch alpine swifts. He would not say exactly where, for fear that collectors would wipe the species out.",
+      "on": [
+       "wp:Discovery_and_studies/p1/s1",
+       "wp:Discovery_and_studies/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Nearly six years before Whitehead, an Italian ornithologist had already watched one. He thought it was a Eurasian nuthatch, did not shoot it, and only reported it in 1890.",
+      "on": [
+       "wp:Discovery_and_studies/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It hides some seeds under bark, lichens or plant litter, to eat out of season: above all when early spring snow blocks the pine cones, or on cold, wet days when the cones stay shut.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The whiteheadi in its scientific name, Sitta whiteheadi, is for John Whitehead. He was the ornithologist who made the bird known to science in 1883.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is sometimes called Whitehead’s nuthatch. Corsican speakers have several names for it, among them capinera, furmicula, pichja sorda and pichjarina.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "From 1905 until the 1950s, experts treated it as one form (a subspecies) of another bird, the red-breasted nuthatch.",
+      "on": [
+       "wp:Nomenclature/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its two nearest relatives are the red-breasted and the Chinese nuthatch; the split from the Chinese bird is put at roughly a million years back.",
+   "on": [
+    "wp:lead/p2/s3",
+    "wp:Molecular_phylogeny_and_evolution/p1/s2",
+    "wp:Molecular_phylogeny_and_evolution/p2/s2"
+   ],
+   "why": "a family tree is hard for a child of ten, the article itself says today’s ranges need not show the old ones, and Its names already tells how it was once counted with the red-breasted bird"
+  },
+  {
+   "say": "A 2005 study found the nests of neighbouring pairs 284 to 404 m apart.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "left out for length; the territory’s size says the same thing in a plainer way"
+  },
+  {
+   "say": "The nest’s entrance is 3 to 4 cm wide and the hollow about 12 cm deep on average.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length; Nesting has its four tiles"
+  },
+  {
+   "say": "Usually 3 to 6 young fledge, 4.3 on average; a pair that loses its first brood tries again from 28 May to 16 June.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "left out for length; the clutch, the days on the eggs and the days in the nest are the figures a child asks for"
+  },
+  {
+   "say": "A few ringed birds are known to have reached six years; 61.6% of males are reckoned to live through a year.",
+   "on": [
+    "wp:Breeding/p4/s4"
+   ],
+   "why": "a record by itself is no fun fact by the rule, and the article says that how long the bird lives is poorly known"
+  },
+  {
+   "say": "Great spotted woodpeckers may widen a nest hole to get at the young; garden dormice, jays and sparrowhawks are named as likely or possible predators too.",
+   "on": [
+    "wp:Threats/p2/s1",
+    "wp:Threats/p2/s2",
+    "wp:Threats/p2/s3"
+   ],
+   "why": "Conservation has its four tiles, and the article hedges each of these predators differently; the fire, the logging and the law matter more"
+  },
+  {
+   "say": "The summer fires of 2000 could have touched 4% of all the birds; the Restonica gorges lost 6 territories of 12.",
+   "on": [
+    "wp:Threats/p1/s3",
+    "wp:Threats/p1/s4"
+   ],
+   "why": "one fire with its figure is enough; the page tells the fires of 2003"
+  },
+  {
+   "say": "A 2011 study reckoned that 98% of the range would still suit the bird in 2100 if only the climate changed.",
+   "on": [
+    "wp:Threats/p3/s3"
+   ],
+   "why": "a forecast with two hedges; the line on fires and people says what the article concludes from it"
+  },
+  {
+   "say": "Pairs were counted at nearly 3,000 in the 1950s, 2,000 to 3,000 in the 1960s to 1980s and 2,075 to 3,010 in 2000; the range was put at 430, 240 and, in 2011, 185 (the unit as the pinned text has it is km, beside square miles).",
+   "on": [
+    "wp:Numbers_and_status/p1/s1",
+    "wp:Numbers_and_status/p1/s2",
+    "wp:Numbers_and_status/p1/s4"
+   ],
+   "why": "the ruler of Conservation counts birds, and pairs are another unit; the areas stand in the pinned text with a unit of length where an area is meant, so no figure can be shown with its unit"
+  },
+  {
+   "say": "A 2011 paper reckoned a fall of 10% in ten years.",
+   "on": [
+    "wp:Numbers_and_status/p1/s6"
+   ],
+   "why": "the sentence stands under the status as the ground of the year 2010; the fires of 2003 give the fall a figure a child can picture"
+  },
+  {
+   "say": "The Aïtone forest has a nuthatch trail, the regional park made a small comic strip about the bird, and a Corsican bird group took it for its logo.",
+   "on": [
+    "wp:In_culture/p1/s3",
+    "wp:In_culture/p1/s4"
+   ],
+   "why": "three fun facts are the most a page holds, and the two about its finding and the one about its hidden seeds are more the bird’s own"
+  },
+  {
+   "say": "In 2006 a pair of nuthatches that looked much like this bird was seen in the Altai, far from Corsica; what they were is not settled.",
+   "on": [
+    "wp:Discovery_and_studies/p5/s1",
+    "wp:Discovery_and_studies/p5/s3",
+    "wp:Discovery_and_studies/p5/s4"
+   ],
+   "why": "a sighting of an unknown bird, not a fact about this species; it would also name four far lands under a map of Corsica"
+  },
+  {
+   "say": "A folded wing is 7 cm long and the tail, which is rather short, 3.5 cm. Young birds can be told apart by sex eleven days after hatching.",
+   "on": [
+    "wp:Plumage_and_measurements/p1/s2",
+    "wp:Plumage_and_measurements/p2/s7"
+   ],
+   "why": "left out for length; the ruler keeps the length, the wings and the bill"
+  },
+  {
+   "say": "The agitated calls and the song written out in letters.",
+   "on": [
+    "wp:Vocalisations/p1/s2",
+    "wp:Vocalisations/p1/s3"
+   ],
+   "why": "a page holds one block of Wikipedia’s words; the contact call is the shortest and the one a child can say aloud"
+  },
+  {
+   "say": "Fires that come more often and burn harder, and more human activity in the forests, threaten its home more than the changing climate itself.",
+   "on": [
+    "wp:Threats/p3/s4"
+   ],
+   "why": "left out for length; the line on fire and logging names the same danger"
+  },
+  {
+   "say": "Outside the breeding season it may join mixed flocks of other small birds. When the pines bear plenty, the cones may feed it until March.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "left out for length; Food keeps what it eats, when, and where on the tree it looks"
+  },
+  {
+   "say": "The nest is built of bark, shavings and pine needles and lined with softer stuff such as moss, lichen, feathers or horsehair.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "left out for length; the tree and the hole matter more for this bird than the lining"
+  },
+  {
+   "say": "It is especially plentiful in the massifs of Monte Incudine, Monte Renoso, Monte Rotondo and Monte Cinto.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "four names of mountains that a child cannot place; the two ends of the range and the two groups apart stay"
+  },
+  {
+   "say": "Richard Bowdler Sharpe described it in March 1884, from the first male that Whitehead had collected.",
+   "on": [
+    "wp:Nomenclature/p1/s1",
+    "wp:Discovery_and_studies/p1/s3"
+   ],
+   "why": "left out for length; the name’s story is Whitehead’s"
+  },
+  {
+   "say": "Summer in its forests is fairly dry; winter brings heavy rain, snow or both.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the weather of the island, not a thing the bird does; left out for length"
+  },
+  {
+   "say": "Where the bird is likeliest, the trees are big: over 16 m high and over 58 cm thick. The more open forests higher up suit it less.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length; Habitat already says how thick a tree must be and how high the bird goes"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: one sentence of the article says five to six eggs, another four to six with a mean of 5.1 (and Whitehead found five in each of two nests). The figure on the face is the first, because only that sentence writes the span with its unit and nothing between; a small line under the line on the eggs tells both counts. Wikidata’s “litter size” of 5.5 is no whole number and is not shown.",
+  "The numbers: the article’s first part gives about 2,000 birds, with no year, and calls a moderate decline possible; its part on numbers gives 3,100 to 4,400 grown birds, or 4,600 to 6,600 in all, as an estimate of 2013. The two cannot be ranked from the article, so all three figures stand on one ruler, each named for what it is, with a note that they do not agree. A reader is given a sentence without its place, so no line of the page says where in the article a figure stands.",
+  "The areas of the range (430, 240 and 185) stand in the pinned text with “km” where square kilometres must be meant (the square miles beside them show it). No figure is shown from them.",
+  "The length: the opening says about 12 cm, the part on measurements 11 to 12 cm. The page shows the span.",
+  "Wikidata’s mass of 1.47 g is marked there as a birth weight, not the weight of a grown bird, and the article gives an egg weight that is far smaller; the page cannot say what was weighed and shows neither. The item’s “endemic to Corsica” names no source and is not shown; the article carries that fact.",
+  "The status: Wikidata’s is vulnerable, from the Red List’s edition 2021.3. The article says vulnerable too, and gives the history: near threatened in 1988, least concern for 2004, 2008 and 2009, vulnerable since 2010. That history stands under the status as the article’s, in our words. The opening’s sentence on the status names no year and is in status_read.",
+  "The map rests on one sentence that names the island as the only place of the bird: Corsica (the set’s area for the island, a part of France) is filled whole as “lives”, clause “named”. The kind is “lives” and not “all year”, though the article calls the bird sedentary: the sentence that names the island does not use that word. France as a whole and France’s main part are not filled: the article names metropolitan France only as the land that holds the island, the bird is not on the mainland, and the one sentence with mainland France is about another nuthatch. By the ruling of 6 Dec 2026 a land of which the sentences name a part that the set has is filled in that part alone, and the line under the map says so. The forests and districts on Corsica that the Range lines name are no areas of the set.",
+  "The two cut-off groups (Castagniccia, the Cagna forest) lie on Corsica, inside the one fill; the rule against filling a land for a cut-off population does not touch the island itself.",
+  "The fires of August 2003: the sentence says the population was 37.5% smaller the following spring and does not say of which stretch of forest; the line keeps the sentence’s own breadth and adds nothing.",
+  "The local names: the sentence ends by saying where at least one of them is used (Corte); it is not clear whether that is said of the last name or of all four, so the page leaves the town out.",
+  "The food pictures: the build holds no picture of a pine cone or a pine seed. The picture of grain stands under Wikipedia’s word “seeds” (a pair a reader of pictures has passed for that word), and the note under it says that the seeds are pine seeds; a beetle stands for “insects”.",
+  "Lands that the article names for other birds or for a sighting of an unknown bird (North America, Algeria, the Balearic Islands, China, Kazakhstan, Mongolia, Russia) are no places of this bird; no line of the page names them, and the map does not fill them."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s5",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

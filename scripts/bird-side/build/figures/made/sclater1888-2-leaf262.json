@@ -1,0 +1,51 @@
+{
+ "id": "sclater1888-2-leaf262",
+ "volume": "sclater1888-2",
+ "leaf": 262,
+ "page": "216",
+ "page_from": "the scan data",
+ "source": "argentineornitho02sclarich/n261_w1200.jpg",
+ "source_sha256": "2d5ae6529cc796790894f87fc8ae99259ac0ad46e6ab8ea7d5f0feeefe69b0ff",
+ "source_size": [
+  1371,
+  2265
+ ],
+ "box_set_by_eye": [
+  160,
+  1210,
+  1267,
+  1869
+ ],
+ "cut": [
+  279,
+  1233,
+  1183,
+  1869
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "sclater1888-2-leaf262.webp",
+ "size": [
+  640,
+  450
+ ],
+ "bytes": 45956,
+ "scan": "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up",
+ "lettering": "none read",
+ "ground": {
+  "holds": true,
+  "says": "published in London in 1889; the maker is not named (not named in the book; the lettering under the cut names its first printing, P. Z. S. 1860, p. 208; no name was read on the cut)",
+  "makers": [],
+  "published": 1889
+ }
+}

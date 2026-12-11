@@ -1,0 +1,2441 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Molothrus bonariensis",
+ "common": "Shiny Cowbird",
+ "card": {
+  "id": 677,
+  "common": "Shiny Cowbird",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 28,
+  "egg_limit": 0.0,
+  "nest": "none",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Shiny cowbirds have been found to lay eggs in the nests of over 200 different bird species.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on another bird in this row.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 112,
+   "page": "72",
+   "lines": [
+    [
+     112,
+     11
+    ],
+    [
+     112,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "72",
+     "text_layer": "94. MOLOTHRUS BONARIENSIS (Gm.). (ARGENTINE COW-BIRD.)",
+     "text": "94. MOLOTHRUS BONARIENSIS (Gm.). (ARGENTINE COW-BIRD.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Argentine Cow-bird”, Molothrus bonariensis: the card’s bird under the book’s English name",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 112,
+   "page": "72",
+   "lines": [
+    [
+     112,
+     19
+    ],
+    [
+     112,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "72",
+     "text_layer": "Description. — Uniform shining purplish black; less lustrous on wings and tail; bill and feet black: total length 7'5 inches, wing 4'5, tail 3*0.",
+     "text": "Description. — Uniform shining purplish black; less lustrous on wings and tail; bill and feet black: total length 7·5 inches, wing 4·5, tail 3·0.",
+     "differences": [
+      {
+       "text_layer": "7'5 inches",
+       "scan": "7·5 inches"
+      },
+      {
+       "text_layer": "wing 4'5",
+       "scan": "wing 4·5"
+      },
+      {
+       "text_layer": "tail 3*0",
+       "scan": "tail 3·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 112,
+   "page": "72",
+   "lines": [
+    [
+     112,
+     23
+    ],
+    [
+     112,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "72",
+     "text_layer": "This species is the Tor do Comun of Azara, and is usually called \" Tor do \" or \" Pajaro Negro \" by the Spanish, and \" Blackbird\" by the English-speaking Argentines.",
+     "text": "This species is the Tordo Comun of Azara, and is usually called “Tordo” or “Pajaro Negro” by the Spanish, and “Blackbird” by the English-speaking Argentines.",
+     "differences": [
+      {
+       "text_layer": "Tor do Comun",
+       "scan": "Tordo Comun"
+      },
+      {
+       "text_layer": "\" Tor do \" or \" Pajaro Negro \"",
+       "scan": "“Tordo” or “Pajaro Negro”"
+      },
+      {
+       "text_layer": "\" Blackbird\"",
+       "scan": "“Blackbird”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 112,
+   "page": "72",
+   "lines": [
+    [
+     112,
+     25
+    ],
+    [
+     112,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "72",
+     "text_layer": "A more suitable name, I think, is the Argentine Cow-bird, which has been given to it by some writers on ornithology, Cow-bird being the name of the closely allied North- American species, Molothrus pecoris.",
+     "text": "A more suitable name, I think, is the Argentine Cow-bird, which has been given to it by some writers on ornithology, Cow-bird being the name of the closely allied North-American species, Molothrus pecoris.",
+     "differences": [
+      {
+       "text_layer": "North- American",
+       "scan": "North-American"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 112,
+   "page": "72",
+   "lines": [
+    [
+     112,
+     29
+    ],
+    [
+     112,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "72",
+     "text_layer": "This Cow-bird is widely distributed in South America, and is common throughout the Argentine country, including Patagonia, as far south as Chupat.",
+     "text": "This Cow-bird is widely distributed in South America, and is common throughout the Argentine country, including Patagonia, as far south as Chupat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 113,
+   "page": "73",
+   "lines": [
+    [
+     113,
+     7
+    ],
+    [
+     113,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "73",
+     "text_layer": "The Cow-birds are sociable to a greater degree than most species, their companies not breaking up during the laying-season; for, as they are parasitical, the female merely steals away to drop her egg in any nest she can find, after which she returns to the flock.",
+     "text": "The Cow-birds are sociable to a greater degree than most species, their companies not breaking up during the laying-season; for, as they are parasitical, the female merely steals away to drop her egg in any nest she can find, after which she returns to the flock.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 113,
+   "page": "73",
+   "lines": [
+    [
+     113,
+     14
+    ],
+    [
+     113,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "73",
+     "text_layer": "They follow the domestic cattle about the pastures, and frequently a dozen or more birds may be seen perched along the back of a cow or horse.",
+     "text": "They follow the domestic cattle about the pastures, and frequently a dozen or more birds may be seen perched along the back of a cow or horse.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 113,
+   "page": "73",
+   "lines": [
+    [
+     113,
+     16
+    ],
+    [
+     113,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "73",
+     "text_layer": "When the animal is grazing they group themselves close to its mouth, like chickens round a hen when she scratches up the ground, eager to snatch up the small insects exposed where the grass is cropped close.",
+     "text": "When the animal is grazing they group themselves close to its mouth, like chickens round a hen when she scratches up the ground, eager to snatch up the small insects exposed where the grass is cropped close.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 113,
+   "page": "73",
+   "lines": [
+    [
+     113,
+     21
+    ],
+    [
+     113,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "73",
+     "text_layer": "The song of the male, particularly when making love, is accompanied with gestures and actions somewhat like those of the domestic Pigeon.",
+     "text": "The song of the male, particularly when making love, is accompanied with gestures and actions somewhat like those of the domestic Pigeon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 113,
+   "page": "73",
+   "lines": [
+    [
+     113,
+     23
+    ],
+    [
+     113,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "73",
+     "text_layer": "He swells himself out, beating the ground with his wings, and uttering a series of deep internal notes, followed by others loud and clear; and occasionally, when uttering them, he suddenly takes wing and flies directly away from the female to a distance of fifty yards, and performs a wide circuit about her in the air, singing all the time.",
+     "text": "He swells himself out, beating the ground with his wings, and uttering a series of deep internal notes, followed by others loud and clear; and occasionally, when uttering them, he suddenly takes wing and flies directly away from the female to a distance of fifty yards, and performs a wide circuit about her in the air, singing all the time.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 113,
+   "page": "73",
+   "lines": [
+    [
+     113,
+     39
+    ],
+    [
+     113,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "73",
+     "text_layer": "On rainy days, when they are driven to the shelter of trees, they will often sing together for hours without intermission, the blending of innumerable voices producing a rushing sound as of a high wind.",
+     "text": "On rainy days, when they are driven to the shelter of trees, they will often sing together for hours without intermission, the blending of innumerable voices producing a rushing sound as of a high wind.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest13",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 115,
+   "page": "75",
+   "lines": [
+    [
+     115,
+     9
+    ],
+    [
+     115,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 115,
+     "page": "75",
+     "text_layer": "Several females often lay in one nest, so that the number of eggs in it frequently makes incubation impossible.",
+     "text": "Several females often lay in one nest, so that the number of eggs in it frequently makes incubation impossible.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n114/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n114/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest14",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 115,
+   "page": "75",
+   "lines": [
+    [
+     115,
+     10
+    ],
+    [
+     115,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 115,
+     "page": "75",
+     "text_layer": "One December I collected ten nests of the Scissor-tail (Milvulus tyrannus) from my trees; they contained a total of 47 eggs, 12 of the Scissor-tails and 35 of the Cow-birds.",
+     "text": "One December I collected ten nests of the Scissor-tail (Milvulus tyrannus) from my trees; they contained a total of 47 eggs, 12 of the Scissor-tails and 35 of the Cow-birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n114/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n114/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest17",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 115,
+   "page": "75",
+   "lines": [
+    [
+     115,
+     19
+    ],
+    [
+     115,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 115,
+     "page": "75",
+     "text_layer": "The Cow-birds, male and female, destroy many of the eggs in the nests they visit, by pecking holes in the shells, breaking, devouring, and stealing them.",
+     "text": "The Cow-birds, male and female, destroy many of the eggs in the nests they visit, by pecking holes in the shells, breaking, devouring, and stealing them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n114/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n114/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest35",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 117,
+   "page": "77",
+   "lines": [
+    [
+     117,
+     19
+    ],
+    [
+     117,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "77",
+     "text_layer": "The comparatively short time the embryo takes to hatch gives it another and a great advantage; for, whereas the eggs of other small birds require from fourteen to sixteen days to mature, that of the Cowbird hatches in eleven days and a half from the moment incubation commences; so that when the female Cow-bird makes so great a mistake as to drop an egg with others that have already been sat on, unless incubation be very far advanced, it still has a chance of being hatched before or contemporaneously with the others; but even if the others hatch first, the extreme hardiness of the embryo serves to keep it alive with the modicum of heat it receives.",
+     "text": "The comparatively short time the embryo takes to hatch gives it another and a great advantage; for, whereas the eggs of other small birds require from fourteen to sixteen days to mature, that of the Cow-bird hatches in eleven days and a half from the moment incubation commences; so that when the female Cow-bird makes so great a mistake as to drop an egg with others that have already been sat on, unless incubation be very far advanced, it still has a chance of being hatched before or contemporaneously with the others; but even if the others hatch first, the extreme hardiness of the embryo serves to keep it alive with the modicum of heat it receives.",
+     "differences": [
+      {
+       "text_layer": "that of the Cowbird",
+       "scan": "that of the Cow-bird"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest43",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 118,
+   "page": "78",
+   "lines": [
+    [
+     118,
+     9
+    ],
+    [
+     118,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "78",
+     "text_layer": "No doubt the Cow-bird lays a much larger number than that; my belief is that every female lays from sixty to a hundred eggs every season, though I have nothing but the extraordinary number of wasted eggs one finds to judge from.",
+     "text": "No doubt the Cow-bird lays a much larger number than that; my belief is that every female lays from sixty to a hundred eggs every season, though I have nothing but the extraordinary number of wasted eggs one finds to judge from.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest48",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 118,
+   "page": "78",
+   "lines": [
+    [
+     118,
+     32
+    ],
+    [
+     118,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "78",
+     "text_layer": "About half the eggs one finds, or nearly half, are pure unspotted white, like the eggs of birds that breed in dark holes.",
+     "text": "About half the eggs one finds, or nearly half, are pure unspotted white, like the eggs of birds that breed in dark holes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest49",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 118,
+   "page": "78",
+   "lines": [
+    [
+     118,
+     36
+    ],
+    [
+     118,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "78",
+     "text_layer": "After the pure white, the most common variety is an egg with a white ground, densely and uniformly spotted or blotched with red.",
+     "text": "After the pure white, the most common variety is an egg with a white ground, densely and uniformly spotted or blotched with red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 112,
+   "page": "72",
+   "lines": [
+    [
+     112,
+     22
+    ],
+    [
+     112,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "72",
+     "text_layer": "Hab. Argentina, Paraguay, Bolivia, and Brazil.",
+     "text": "Hab. Argentina, Paraguay, Bolivia, and Brazil.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 112,
+   "page": "72",
+   "lines": [
+    [
+     112,
+     20
+    ],
+    [
+     112,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "72",
+     "text_layer": "total length 7'5 inches",
+     "text": "total length 7·5 inches",
+     "differences": [
+      {
+       "text_layer": "7'5 inches",
+       "scan": "7·5 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n111/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "7·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "voice1",
+     "name2",
+     "range1",
+     "nest2",
+     "habits1",
+     "food3",
+     "voice2",
+     "voice3",
+     "voice6",
+     "nest13",
+     "nest14",
+     "nest17",
+     "nest35",
+     "nest43",
+     "nest48",
+     "nest49",
+     "range2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 112,
+   "parts": [
+    [
+     "Nomencl. p. 37;",
+     "Barroios, Bull."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 112,
+   "parts": [
+    [
+     "It seems strange",
+     "the smaller,"
+    ],
+    {
+     "leaf": 113,
+     "p": [
+      "shyer, inconspicuous individuals",
+      "it intrudes."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 113,
+   "parts": [
+    [
+     "They feed on",
+     "resemble Starlings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 113,
+   "parts": [
+    [
+     "The male has",
+     "while feeding."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 113,
+   "parts": [
+    [
+     "In spring they",
+     "and grubs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 113,
+   "parts": [
+    [
+     "The homely object",
+     "every year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 113,
+   "parts": [
+    [
+     "Her language consists",
+     "to sing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 113,
+   "parts": [
+    [
+     "In the evening,",
+     "painful emotions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 113,
+   "parts": [
+    [
+     "At the end of",
+     "seems carpeted"
+    ],
+    {
+     "leaf": 114,
+     "p": [
+      "with black, and",
+      "black foliage."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 114,
+   "parts": [
+    [
+     "At such times",
+     "pernicious habit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 114,
+   "parts": [
+    [
+     "In some seasons",
+     "of cattle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 114,
+   "parts": [
+    [
+     "Though I have",
+     "of nature."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 114,
+   "parts": [
+    [
+     "The Cow-birds, as",
+     "ground. 2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 114,
+   "parts": [
+    "They also occasionally lay in old forsaken nests."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 114,
+   "parts": [
+    [
+     "This I have often",
+     "them. 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 114,
+   "parts": [
+    [
+     "They also frequently",
+     "actually begun."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 114,
+   "parts": [
+    [
+     "When this happens",
+     "foster-brothers. 4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 114,
+   "parts": [
+    [
+     "One female often",
+     "Molothrus pecoris"
+    ],
+    {
+     "leaf": 115,
+     "p": "of North America.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 115,
+   "parts": [
+    [
+     "I conclude that",
+     "nearly alike."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 115,
+   "parts": [
+    [
+     "So when I find",
+     "bird. 5."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 115,
+   "parts": [
+    [
+     "It is worthy",
+     "first nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 115,
+   "parts": [
+    [
+     "Probably three fourths",
+     "Cow-birds. 6."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 115,
+   "parts": [
+    [
+     "This is the most",
+     "different degrees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 115,
+   "parts": [
+    [
+     "I have often",
+     "their places."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest19",
+   "leaf": 115,
+   "parts": [
+    [
+     "I have seen the",
+     "the eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest20",
+   "leaf": 115,
+   "parts": [
+    [
+     "In some nests",
+     "other species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 115,
+   "parts": [
+    [
+     "After reading the",
+     "parasitical species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest21",
+   "leaf": 115,
+   "parts": [
+    [
+     "That it is able",
+     "over the"
+    ],
+    {
+     "leaf": 116,
+     "p": "eggs and young of the species upon which it is parasitical.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest22",
+   "leaf": 116,
+   "parts": [
+    [
+     "Some of these",
+     "evolution, &c. 1."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest23",
+   "leaf": 116,
+   "parts": [
+    [
+     "The egg of the",
+     "acquainted with."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest24",
+   "leaf": 116,
+   "parts": [
+    [
+     "The harder shell",
+     "broken. 2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest25",
+   "leaf": 116,
+   "parts": [
+    [
+     "The vitality or",
+     "further advantage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest26",
+   "leaf": 116,
+   "parts": [
+    [
+     "I have examined",
+     "over them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 116,
+   "parts": [
+    [
+     "The following instance",
+     "of formation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest27",
+   "leaf": 116,
+   "parts": [
+    [
+     "Though birds do",
+     "premature eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest28",
+   "leaf": 116,
+   "parts": [
+    [
+     "Some species, however,",
+     "fresh nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest29",
+   "leaf": 116,
+   "parts": [
+    [
+     "Their method is",
+     "more trouble."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest30",
+   "leaf": 116,
+   "parts": [
+    [
+     "The Sisopygis icterophrys",
+     "within another,"
+    ],
+    {
+     "leaf": 117,
+     "p": [
+      "and the observer",
+      "it or not."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest31",
+   "leaf": 117,
+   "parts": [
+    [
+     "Finding a very",
+     "over them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest32",
+   "leaf": 117,
+   "parts": [
+    [
+     "In trying to",
+     "my hand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest33",
+   "leaf": 117,
+   "parts": [
+    [
+     "The young Tyrant-birds",
+     "six weeks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest34",
+   "leaf": 117,
+   "parts": [
+    [
+     "Probably after the",
+     "senses. 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest36",
+   "leaf": 117,
+   "parts": [
+    [
+     "Whenever the Molothrus",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest37",
+   "leaf": 117,
+   "parts": [
+    [
+     "It is never engaged",
+     "other species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest38",
+   "leaf": 117,
+   "parts": [
+    [
+     "In our domestic",
+     "than others."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest39",
+   "leaf": 117,
+   "parts": [
+    "Some of our small birds rear two, others",
+    {
+     "leaf": 118,
+     "p": [
+      "only one brood",
+      "half employed."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest40",
+   "leaf": 118,
+   "parts": [
+    [
+     "But the Cow-bird",
+     "and a half."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest41",
+   "leaf": 118,
+   "parts": [
+    [
+     "From the beginning",
+     "are found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest42",
+   "leaf": 118,
+   "parts": [
+    [
+     "I find that small",
+     "sixteen eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest44",
+   "leaf": 118,
+   "parts": [
+    [
+     "In wild districts",
+     "cultivated districts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest45",
+   "leaf": 118,
+   "parts": [
+    [
+     "Parasitical eggs are",
+     "with them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 118,
+   "parts": [
+    [
+     "But in cultivated",
+     "planted by man."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest46",
+   "leaf": 118,
+   "parts": [
+    "Diversity in Colour of Eggs."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest47",
+   "leaf": 118,
+   "parts": [
+    [
+     "There is an extraordinary",
+     "so varied."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest50",
+   "leaf": 119,
+   "parts": [
+    [
+     "Perhaps the rarest",
+     "family resemblance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 119,
+   "parts": [
+    "Habits of the young M. bonariensis."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 119,
+   "parts": [
+    [
+     "There is also",
+     "tremulous notes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 119,
+   "parts": [
+    [
+     "It is not, then,",
+     "own offspring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 119,
+   "parts": [
+    [
+     "But the young",
+     "is given."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest51",
+   "leaf": 119,
+   "parts": [
+    [
+     "How does the",
+     "the nest?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 119,
+   "parts": [
+    [
+     "On thrusting my",
+     "of danger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest52",
+   "leaf": 119,
+   "parts": [
+    [
+     "The young of",
+     "its escape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice11",
+   "leaf": 119,
+   "parts": [
+    [
+     "But any thing",
+     "its necessities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 119,
+   "parts": [
+    [
+     "December 24. —",
+     "finding himself"
+    ],
+    {
+     "leaf": 120,
+     "p": "on the ground, he immediately made off, half-flying.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice12",
+   "leaf": 120,
+   "parts": [
+    [
+     "After a hard",
+     "the moment."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest53",
+   "leaf": 120,
+   "parts": [
+    [
+     "I then put him",
+     "adjacent twig."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 120,
+   "parts": [
+    [
+     "The worms I handed",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 120,
+   "parts": [
+    [
+     "Last summer I",
+     "come to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 120,
+   "parts": [
+    [
+     "It proved to",
+     "open mouth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice13",
+   "leaf": 120,
+   "parts": [
+    [
+     "After remaining a",
+     "bird's back."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 120,
+   "parts": [
+    [
+     "In the two foregoing",
+     "young Molothrus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest54",
+   "leaf": 120,
+   "parts": [
+    [
+     "As the nests",
+     "incongruous appearance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 120,
+   "parts": [
+    [
+     "But in the habits",
+     "or inadaptation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest55",
+   "leaf": 120,
+   "parts": [
+    [
+     "When the nest",
+     "and plains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 120,
+   "parts": [
+    [
+     "The young Molothrus",
+     "importunate cries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 120,
+   "parts": [
+    [
+     "Thus the little",
+     "perched on."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 120,
+   "parts": [
+    [
+     "The habit is",
+     "(Anthus correndera)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 121,
+   "parts": [
+    [
+     "In December, when",
+     "small birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits9",
+   "leaf": 121,
+   "parts": [
+    [
+     "Yet these birds",
+     "their station."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest56",
+   "leaf": 121,
+   "parts": [
+    [
+     "It thus happens",
+     "Chi mangos."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest57",
+   "leaf": 121,
+   "parts": [
+    [
+     "Darwin's opinion that",
+     "long intervals?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest58",
+   "leaf": 121,
+   "parts": [
+    [
+     "If it is favourable",
+     "structure permanent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest59",
+   "leaf": 121,
+   "parts": [
+    [
+     "It is said ('",
+     "manifestly disadvantageous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest60",
+   "leaf": 121,
+   "parts": [
+    [
+     "Of the Coccyzus",
+     "hatched simultaneously."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest61",
+   "leaf": 121,
+   "parts": [
+    [
+     "But if it is",
+     "frequently fall."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest62",
+   "leaf": 121,
+   "parts": [
+    [
+     "By occasionally dropping",
+     "become hereditary."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits10",
+   "leaf": 121,
+   "parts": [
+    [
+     "Be this as it",
+     "two genera."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits11",
+   "leaf": 121,
+   "parts": [
+    "As regards the VOL. i. o",
+    {
+     "leaf": 122,
+     "p": [
+      "origin of the",
+      "the genus."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest63",
+   "leaf": 122,
+   "parts": [
+    [
+     "The apparently transitional",
+     "this species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits12",
+   "leaf": 122,
+   "parts": [
+    [
+     "Habits vary greatly;",
+     "not unchangeable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits13",
+   "leaf": 122,
+   "parts": [
+    [
+     "Thus it happens",
+     "immutable structure."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 122,
+   "parts": [
+    [
+     "For example, without",
+     "of life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits14",
+   "leaf": 122,
+   "parts": [
+    [
+     "But, however much",
+     "frequently reappear."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits15",
+   "leaf": 122,
+   "parts": [
+    [
+     "Seemingly capricious actions",
+     "obsolete instincts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits16",
+   "leaf": 122,
+   "parts": [
+    [
+     "To the same cause",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits17",
+   "leaf": 123,
+   "parts": [
+    [
+     "But assuming it",
+     "the inquiry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest64",
+   "leaf": 123,
+   "parts": [
+    [
+     "Should all or",
+     "the genus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits18",
+   "leaf": 123,
+   "parts": [
+    [
+     "Thus C. livia",
+     "ancestral habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits19",
+   "leaf": 123,
+   "parts": [
+    [
+     "In the other",
+     "uncertain manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits20",
+   "leaf": 123,
+   "parts": [
+    [
+     "Now, in Molothrus",
+     "have described."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest65",
+   "leaf": 123,
+   "parts": [
+    [
+     "Before and during",
+     "the Dendrocolaptidse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest66",
+   "leaf": 123,
+   "parts": [
+    [
+     "This does not",
+     "such breeding-places."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest67",
+   "leaf": 123,
+   "parts": [
+    [
+     "It is surprising",
+     "the interior."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits21",
+   "leaf": 123,
+   "parts": [
+    [
+     "Sometimes one will",
+     "obscurity within."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest68",
+   "leaf": 123,
+   "parts": [
+    [
+     "Sometimes one is",
+     "it, disappeared."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest69",
+   "leaf": 124,
+   "parts": [
+    [
+     "That it is a",
+     "now possesses."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest70",
+   "leaf": 124,
+   "parts": [
+    [
+     "I may mention",
+     "the work."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest71",
+   "leaf": 124,
+   "parts": [
+    [
+     "So universal is",
+     "ancestral habit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest72",
+   "leaf": 124,
+   "parts": [
+    [
+     "Another interesting circumstance",
+     "usually built."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest73",
+   "leaf": 124,
+   "parts": [
+    [
+     "To say that the",
+     "external conditions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest74",
+   "leaf": 124,
+   "parts": [
+    [
+     "Again the want",
+     "and habit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest75",
+   "leaf": 124,
+   "parts": [
+    [
+     "I am inclined",
+     "the Dendrocolaptidse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest76",
+   "leaf": 124,
+   "parts": [
+    [
+     "We have evidence",
+     "nest-making one."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest77",
+   "leaf": 124,
+   "parts": [
+    [
+     "The Synallaxes build",
+     "same genus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest78",
+   "leaf": 124,
+   "parts": [
+    [
+     "In some species",
+     "transitional state."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest79",
+   "leaf": 124,
+   "parts": [
+    "Machetornis rixosa sometimes makes an elaborate",
+    {
+     "leaf": 125,
+     "p": [
+      "nest in the angle",
+      "the tree."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest80",
+   "leaf": 125,
+   "parts": [
+    [
+     "The Yellow House-Sparrow",
+     "covered nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest81",
+   "leaf": 125,
+   "parts": [
+    [
+     "The fact that",
+     "occasionally does."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest82",
+   "leaf": 125,
+   "parts": [
+    [
+     "It may be added",
+     "white eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest83",
+   "leaf": 125,
+   "parts": [
+    [
+     "As with M. rixosa",
+     "for itself."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest84",
+   "leaf": 125,
+   "parts": [
+    [
+     "Let us suppose",
+     "also lost."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest85",
+   "leaf": 125,
+   "parts": [
+    [
+     "A diminution in",
+     "be defeated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 125,
+   "parts": [
+    [
+     "In Buenos Ay",
+     "the ovens."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest86",
+   "leaf": 125,
+   "parts": [
+    [
+     "Again, Machetornis rixosa",
+     "invariably defeated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest87",
+   "leaf": 125,
+   "parts": [
+    [
+     "I have seen a",
+     "the siege."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest88",
+   "leaf": 125,
+   "parts": [
+    [
+     "Thus some events",
+     "been lost."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits23",
+   "leaf": 125,
+   "parts": [
+    [
+     "But the parasitical",
+     "a nestbuilder."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits24",
+   "leaf": 125,
+   "parts": [
+    "The origin of the instinct may have been in the occasional",
+    {
+     "leaf": 126,
+     "p": [
+      "habit, common to",
+      "present one."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest89",
+   "leaf": 126,
+   "parts": [
+    [
+     "M.. pecoris and",
+     "lay together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest90",
+   "leaf": 126,
+   "parts": [
+    [
+     "If we suppose",
+     "maternal instinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest91",
+   "leaf": 126,
+   "parts": [
+    [
+     "The continual intercrossing",
+     "other genera."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest92",
+   "leaf": 126,
+   "parts": [
+    [
+     "Certainly in this",
+     "other birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest93",
+   "leaf": 126,
+   "parts": [
+    [
+     "I have supposed",
+     "ancestral habit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "voice1",
+  "name2",
+  "range1",
+  "nest2",
+  "habits1",
+  "food3",
+  "voice2",
+  "voice3",
+  "voice6",
+  "nest13",
+  "nest14",
+  "nest17",
+  "nest35",
+  "nest43",
+  "nest48",
+  "nest49",
+  "range2",
+  "number1"
+ ]
+}

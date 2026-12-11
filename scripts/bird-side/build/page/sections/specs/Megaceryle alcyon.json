@@ -1,0 +1,770 @@
+{
+  "bird": "Megaceryle alcyon",
+  "slug": "belted-kingfisher",
+  "name": "Belted Kingfisher",
+  "sources": {
+    "wikipedia": "Belted_kingfisher",
+    "wikidata": "Q736052"
+  },
+  "why": [
+    "The lead is the plunge: Wikipedia has the bird sit in plain view by the water and dive in head first for fish, and the 1903 book explains its close, oily feathers by the same habit. The two speeds the article gives, of the flight and of the dive, stand on one ruler there.",
+    "The page keeps the 1903 book beside the article where the two meet: the length and the spread of the wings, the clutch, the depth of the burrow, and the freezing water that sends the bird south. Habitat was thin and stands with Range under “Where it lives”. Conservation has the status and the book’s word on how common the bird was; the article says nothing of threats."
+  ],
+  "hero": {
+    "figure": "coues1903-2-leaf53",
+    "alt": "An old black-and-white drawing of a bird perched on a thin twig with fine needles, seen from the side and facing left. It has a long, straight, pointed bill, a ragged crest that stands up from its head, a white throat and collar, a dark band across the breast and small pale dots on its dark wings.",
+    "credit": "From Coues, 1903, p. 573, in the middle of the page. The picture is signed L. A. Fuertes."
+  },
+  "parts": [
+    {
+      "part": "lead",
+      "title": "The plunge for fish",
+      "tiles": [
+        {
+          "line": {
+            "id": "lead1",
+            "say": "This kingfisher is often seen sitting in plain view on a tree, a post or some other lookout near water, before it dives in head first after a fish.",
+            "on": [
+              "wp:Ecology_and_behaviour/p1/s1"
+            ]
+          },
+          "big": true
+        },
+        {
+          "ruler": {
+            "rows": [
+              {
+                "label": "Flying, at its fastest",
+                "stat": {
+                  "id": "fly",
+                  "fig": "72",
+                  "unit": "km/h",
+                  "as": "72km/h",
+                  "on": [
+                    "wp:Ecology_and_behaviour/p2/s1"
+                  ]
+                }
+              },
+              {
+                "label": "A speed it can hit the water at",
+                "other": true,
+                "stat": {
+                  "id": "dive",
+                  "fig": "40",
+                  "unit": "km/h",
+                  "as": "40km/h",
+                  "on": [
+                    "wp:Ecology_and_behaviour/p2/s1"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "lead3",
+            "say": "A 1903 book calls its feathers compact and oily, made to resist the water that the birds constantly plunge into after fish.",
+            "on": [
+              "food1",
+              "habitat1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "size",
+      "title": "Size and look",
+      "tiles": [
+        {
+          "figs": [
+            {
+              "kicker": "How long",
+              "stat": {
+                "id": "len",
+                "fig": "28–35",
+                "unit": "cm",
+                "as": "28–35 cm",
+                "on": [
+                  "wp:Description/p1/s1"
+                ],
+                "others": [
+                  {
+                    "id": "len-book",
+                    "number": "len"
+                  }
+                ]
+              }
+            },
+            {
+              "kicker": "Wings spread",
+              "stat": {
+                "id": "span",
+                "fig": "48–58",
+                "unit": "cm",
+                "as": "48–58 cm",
+                "on": [
+                  "wp:Description/p1/s1"
+                ],
+                "others": [
+                  {
+                    "id": "ext-book",
+                    "number": "ext"
+                  }
+                ]
+              }
+            },
+            {
+              "kicker": "What it can weigh",
+              "stat": {
+                "id": "weight",
+                "fig": "113–178",
+                "unit": "g",
+                "as": "113–178 g",
+                "on": [
+                  "wp:Description/p1/s2"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "ruler": {
+            "rows": [
+              {
+                "of": "len",
+                "label": "Its length"
+              },
+              {
+                "of": "span",
+                "label": "Its wings, spread",
+                "kind": "span"
+              }
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "look1",
+            "say": "It is a stocky bird of middling size, with a big head, a shaggy crest and a long, heavy bill. The bill is black, and grey at its base.",
+            "on": [
+              "wp:Description/p1/s1",
+              "wp:Description/p2/s1",
+              "wp:Description/p2/s2"
+            ]
+          },
+          "more": {
+            "id": "look1b",
+            "say": "Typically a grown female is a little bigger than a grown male.",
+            "on": [
+              "wp:Description/p1/s3"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "look2",
+            "say": "Male and female share a slate-blue head, a big white collar, a wide blue band on the chest and white underparts. The female has a second band as well, a rufous one, on her upper belly and down her flanks.",
+            "on": [
+              "wp:Description/p2/s4",
+              "wp:Description/p2/s6"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "food",
+      "tiles": [
+        {
+          "line": {
+            "id": "food1",
+            "say": "Fish is its main food, a 1903 book says. But in the way of its family, the book goes on, it devours many other animals too, such as small snakes, lizards, frogs, toads, crawfish, grasshoppers, crickets and beetles.",
+            "on": [
+              "habitat1"
+            ]
+          }
+        },
+        {
+          "tiles": [
+            {
+              "icon": "lorc/snake",
+              "word": {
+                "id": "eat1",
+                "word": "habitat1",
+                "from": "small snakes",
+                "to": "small snakes"
+              }
+            },
+            {
+              "icon": "lorc/frog",
+              "word": {
+                "id": "eat2",
+                "wpw": "wp:Ecology_and_behaviour/p1/s2",
+                "from": "amphibians"
+              }
+            },
+            {
+              "icon": "delapouite/cricket",
+              "word": {
+                "id": "eat3",
+                "word": "habitat1",
+                "from": "crickets",
+                "to": "crickets"
+              }
+            },
+            {
+              "icon": "delapouite/raspberry",
+              "word": {
+                "id": "eat4",
+                "wpw": "wp:Ecology_and_behaviour/p1/s2",
+                "from": "berries"
+              }
+            }
+          ],
+          "tiles_note": "A frog stands for “amphibians”, and an insect that could as well be a grasshopper stands for “crickets”. “Small snakes” and “crickets” are a 1903 book’s words; “amphibians” and “berries” are Wikipedia’s."
+        },
+        {
+          "line": {
+            "id": "food2",
+            "say": "It eats other things too: berries, insects, molluscs, reptiles and amphibians, and small crustaceans, small birds and small mammals.",
+            "on": [
+              "wp:Ecology_and_behaviour/p1/s2"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "food3",
+            "say": "The writer of the 1903 book often saw the bird away from water in the West, where it could get no fish at all.",
+            "on": [
+              "food2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "nesting",
+      "tiles": [
+        {
+          "figs": [
+            {
+              "kicker": "Eggs in a clutch",
+              "stat": {
+                "id": "clutch",
+                "fig": "5–8",
+                "unit": "eggs",
+                "as": "five to eight eggs",
+                "on": [
+                  "wp:Ecology_and_behaviour/p4/s2"
+                ]
+              },
+              "also": {
+                "label": "A 1903 book says:",
+                "stat": {
+                  "id": "clutch-book",
+                  "word": "nest4",
+                  "from": "oftenest 6 or 8 in number",
+                  "to": "oftenest 6 or 8 in number"
+                }
+              }
+            },
+            {
+              "kicker": "How deep the nest tunnel goes",
+              "stat": {
+                "id": "depth",
+                "fig": "0.9–1.8",
+                "unit": "m",
+                "as": "0.9 to 1.8 m",
+                "on": [
+                  "wp:Ecology_and_behaviour/p4/s2"
+                ]
+              },
+              "also": {
+                "label": "A 1903 book has it burrow to a depth of",
+                "stat": {
+                  "id": "depth-book",
+                  "word": "size3",
+                  "from": "6 or 8 feet",
+                  "to": "6 or 8 feet"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "id": "nest1",
+            "say": "The nest is a long tunnel that both parents dig into the bank of a river or into a bank of sand.",
+            "on": [
+              "wp:Ecology_and_behaviour/p4/s1",
+              "wp:Ecology_and_behaviour/p5/s1"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "eggs1",
+            "say": "The female lays the eggs. Then mother and father share the work of sitting on them and of feeding the young.",
+            "on": [
+              "wp:Ecology_and_behaviour/p4/s2"
+            ]
+          },
+          "more": {
+            "id": "eggs1b",
+            "say": "A 1903 book calls the eggs crystal white and says they are laid at the widened far end of the tunnel.",
+            "on": [
+              "size3"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "nest1b",
+            "say": "A 1903 book finds the burrow in the face of cut banks of earth. Sometimes, it says, the eggs can almost be reached at arm’s length; at other times they may be “three to five yards under ground”.",
+            "on": [
+              "nest1"
+            ]
+          },
+          "more": {
+            "id": "nest2b",
+            "quote": "nest2"
+          }
+        },
+        {
+          "card": {
+            "id": "card-nest",
+            "card": "nest"
+          },
+          "label": "On the game card, the nest is:"
+        }
+      ]
+    },
+    {
+      "part": "behaviour",
+      "title": "Behaviour and voice",
+      "tiles": [
+        {
+          "line": {
+            "id": "beh1",
+            "say": "As it flies about the place where it lives, it often gives a rattling call that is typical of it.",
+            "on": [
+              "wp:Ecology_and_behaviour/p3/s1"
+            ]
+          },
+          "more": {
+            "id": "beh1b",
+            "say": "To a 1903 book its loud rattling notes were as familiar a sound along the streams as the noise of a mill-dam or of machinery.",
+            "on": [
+              "size3"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "beh2",
+            "say": "Before it eats its catch, it has been seen pounding it on the perch or on the ground. That stuns the prey and kills it.",
+            "on": [
+              "wp:Ecology_and_behaviour/p1/s3"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "beh3",
+            "say": "In the breeding season a male may strongly defend the space right around the nest, chasing off other belted kingfishers and predators alike.",
+            "on": [
+              "wp:Ecology_and_behaviour/p4/s3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "range",
+      "title": "Where it lives",
+      "map": {
+        "fills": [
+          {
+            "area": "con-north-america",
+            "kind": "lives",
+            "word": {
+              "id": "map1",
+              "word": "range1",
+              "from": "N. Am., common everywhere",
+              "to": "N. Am., common everywhere"
+            },
+            "why": {
+              "id": "map1w",
+              "say": "“N. Am.” is the book’s short word for North America, and the map fills the continent whole for it",
+              "on": [
+                "range1"
+              ]
+            }
+          }
+        ],
+        "not_drawn": [
+          {
+            "word": {
+              "id": "nd1",
+              "word": "range1",
+              "from": "only forced southward by freezing of the waters",
+              "to": "only forced southward by freezing of the waters"
+            },
+            "why": "a direction (“southward”): the book names no land that the bird is driven to"
+          },
+          {
+            "word": {
+              "id": "nd2",
+              "word": "food2",
+              "from": "away from water in the West",
+              "to": "away from water in the West"
+            },
+            "why": "a part of the continent told by a direction (“the West”); nothing is filled under that name"
+          }
+        ]
+      },
+      "which": {
+        "id": "which",
+        "say": "The book says “N. Am., common everywhere”, which names the whole continent, and the map fills North America whole for it, as one continent. “About this map” lists the book’s other words of place, which are not drawn.",
+        "on": [
+          "range1",
+          "food2"
+        ]
+      },
+      "map_wikipedia": [
+        {
+          "area": [
+            "CAN",
+            "su-USB",
+            "su-USK"
+          ],
+          "kind": "breeds",
+          "rule": "named",
+          "word": {
+            "id": "mapw1",
+            "wpw": "wp:Distribution_and_habitat/p1/s1",
+            "from": "Canada",
+            "to": "Alaska"
+          }
+        },
+        {
+          "area": "MEX",
+          "kind": "winters",
+          "rule": "named",
+          "word": {
+            "id": "mapw2",
+            "wpw": "wp:Distribution_and_habitat/p1/s2",
+            "from": "Mexico"
+          }
+        },
+        {
+          "area": [
+            "BLZ",
+            "GTM",
+            "HND",
+            "SLV",
+            "NIC",
+            "CRI",
+            "PAN"
+          ],
+          "kind": "winters",
+          "rule": "named",
+          "word": {
+            "id": "mapw3",
+            "wpw": "wp:Distribution_and_habitat/p1/s2",
+            "from": "Central America"
+          }
+        },
+        {
+          "area": "sub-caribbean",
+          "kind": "winters",
+          "rule": "named",
+          "word": {
+            "id": "mapw4",
+            "wpw": "wp:Distribution_and_habitat/p1/s2",
+            "from": "the West Indies"
+          }
+        }
+      ],
+      "map_note": {
+        "text": "North America is filled whole, as one continent, from a book of 1903 that says “N. Am., common everywhere”. Canada, the main part of the United States and Alaska are marked “Breeds”, and Mexico, the seven lands of Central America and the Caribbean (the West Indies of the lines below) are marked “Winters”, for sentences of Wikipedia’s. The south of the United States is not marked “Winters” by itself. Greenland keeps the continent’s “Lives”, though the lines below have only stray birds reach it. Venezuela, Colombia and the Guianas are not filled: the bird is only a rare visitor to their north. Hawaii, the Azores, Ireland and the United Kingdom are not filled: only stray birds reach them.",
+        "of": [
+          "map1",
+          "mapw1",
+          "mapw2",
+          "mapw3",
+          "mapw4",
+          "rng1",
+          "rng2",
+          "rng2b",
+          "rng3"
+        ]
+      },
+      "tiles": [
+        {
+          "line": {
+            "id": "rng1",
+            "say": "It breeds over the greater part of North America, in Canada and in the United States, Alaska included, beside inland waters or on coasts. In most of its range it is the only kingfisher there is.",
+            "on": [
+              "wp:Distribution_and_habitat/p1/s1"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "rng2",
+            "say": "For the winter, birds from the north of the range move to the West Indies, Central America, Mexico and the south of the United States. It is a rare visitor to the north of Colombia, of Venezuela and of the Guianas.",
+            "on": [
+              "wp:Distribution_and_habitat/p1/s2"
+            ]
+          },
+          "more": {
+            "id": "rng2b",
+            "say": "On migration some may stray far out from land. The bird has turned up by accident on several islands, Hawaii and the Azores among them, and as a vagrant, extremely rare, in Greenland, Ireland and the United Kingdom, which has five records since 1908.",
+            "on": [
+              "wp:Distribution_and_habitat/p1/s3"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "rng3",
+            "say": "Where the water freezes, in the north of its range, it leaves; in warmer parts it stays all year. A few may hang on in the north through even the coldest winters, though not in the Arctic, if some water stays open.",
+            "on": [
+              "wp:Distribution_and_habitat/p2/s1",
+              "wp:Distribution_and_habitat/p2/s2"
+            ]
+          },
+          "more": {
+            "id": "rng3b",
+            "say": "A 1903 book put it the same way: the bird is resident, or is only forced southward when the waters freeze.",
+            "on": [
+              "range1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "conservation",
+      "tiles": [
+        {
+          "status": {
+            "id": "status",
+            "wd": "P141"
+          }
+        },
+        {
+          "line": {
+            "id": "con1",
+            "say": "A 1903 book called it common everywhere in North America.",
+            "on": [
+              "range1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "fun",
+      "facts": [
+        {
+          "head": {
+            "id": "ff1",
+            "say": "A few belted kingfishers together are known as a “rattle”, in keeping with their rattling call. Two more words for such a little group: a “concentration” and a “kerfuffle”.",
+            "on": [
+              "wp:Ecology_and_behaviour/p3/s1",
+              "wp:Ecology_and_behaviour/p3/s2"
+            ]
+          }
+        },
+        {
+          "head": {
+            "id": "ff2",
+            "say": "The nest tunnel often slopes uphill. One possible reason: in a flood, air stays trapped in the raised end, and the chicks there can survive.",
+            "on": [
+              "wp:Ecology_and_behaviour/p5/s1",
+              "wp:Ecology_and_behaviour/p5/s2"
+            ]
+          }
+        },
+        {
+          "head": {
+            "id": "ff3",
+            "say": "A 1903 book says that a swallow’s hole is sometimes made bigger to suit a kingfisher.",
+            "on": [
+              "nest5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "names",
+      "tiles": [
+        {
+          "line": {
+            "id": "nam1",
+            "say": "Carl Linnaeus, a Swedish naturalist, gave the bird its scientific name in 1758, in the tenth edition of his book Systema Naturae. He called it Alcedo alcyon.",
+            "on": [
+              "wp:Taxonomy/p1/s1",
+              "wp:Taxonomy/p1/s2"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "nam2",
+            "say": "Today its genus is Megaceryle, which Johann Jakob Kaup, a German naturalist, set up in 1848. The name joins megas, Ancient Greek for “great”, to Ceryle, a genus that existed already.",
+            "on": [
+              "wp:Taxonomy/p1/s3",
+              "wp:Taxonomy/p1/s4"
+            ]
+          },
+          "more": {
+            "id": "nam2b",
+            "say": "The word alcyon means “kingfisher” in Latin.",
+            "on": [
+              "wp:Taxonomy/p1/s5"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "nam3",
+            "say": "A 1903 book sets the bird under the short name “C. (S.) al'cyon”, explains alcyon as Latin for a kingfisher, and calls it the Belted Kingfisher.",
+            "on": [
+              "H:s"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "nam4",
+            "say": "No living bird is closer kin to it than the ringed kingfisher. In all likelihood the two come from an African bird of the genus Megaceryle that colonised the Americas.",
+            "on": [
+              "wp:Taxonomy/p2/s2"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "say": "A 1903 book calls the female’s band a chestnut belly-band, with sides of the same colour.",
+      "on": [
+        "look2"
+      ],
+      "why": "the article’s line tells of the band; the page ran over 60 statements"
+    },
+    {
+      "say": "A 1903 book says a nest sometimes holds only 5 eggs, and that 12 or more may be found in one.",
+      "on": [
+        "nest4"
+      ],
+      "why": "the book’s usual clutch stands under the figure; Nesting is full"
+    },
+    {
+      "say": "A 1903 book says the male sometimes makes burrows that it calls cock-burrows.",
+      "on": [
+        "nest5"
+      ],
+      "why": "the book does not say what such a burrow is for, and no source in hand explains the name"
+    },
+    {
+      "say": "A 1903 book describes the upper parts, a broad bar on the breast and the sides under the wings as dull blue with fine black shaft-lines.",
+      "on": [
+        "look1"
+      ],
+      "why": "the article’s colours are shown; “shaft-lines” is a hard word for a child of ten"
+    },
+    {
+      "say": "A 1903 book gives the size of an egg in bare figures, 1.35 × 1.05.",
+      "on": [
+        "size3"
+      ],
+      "why": "the book writes no unit there, and the page converts nothing that is not given as a number with its unit"
+    },
+    {
+      "say": "Young birds look much like grown ones, but young males have the rufous band too; theirs is rather mottled, and a young female’s is much thinner than a grown female’s.",
+      "on": [
+        "wp:Description/p2/s7",
+        "wp:Description/p2/s8"
+      ],
+      "why": "Size and look has four tiles already"
+    },
+    {
+      "say": "Wings and back are slate blue as well; each feather ends in a black tip that carries small white dots.",
+      "on": [
+        "wp:Description/p2/s5"
+      ],
+      "why": "a detail; the look has two lines already"
+    },
+    {
+      "say": "People are campaigning for the bird as mascot of a university in Illinois; its supporters point to the female’s colours, blue and orange, which are the university’s too.",
+      "on": [
+        "wp:In_popular_culture/p1/s1",
+        "wp:In_popular_culture/p1/s2"
+      ],
+      "why": "about people more than about the bird; the three fun facts are things the bird does or is called"
+    },
+    {
+      "say": "The records farthest south come from the Galapagos, which a few migrants reach, apparently not each year.",
+      "on": [
+        "wp:Distribution_and_habitat/p1/s4"
+      ],
+      "why": "Range is full; the line on stray birds names fewer lands than the article lists"
+    },
+    {
+      "say": "The large kingfishers of Megaceryle were once placed in the genus Ceryle, together with the pied kingfisher.",
+      "on": [
+        "wp:Taxonomy/p2/s1"
+      ],
+      "why": "needs “genus” explained twice over; Its names has four tiles already"
+    },
+    {
+      "say": "Linnaeus built his name on what Mark Catesby, John Ray and George Edwards had published before him: descriptions and pictures.",
+      "on": [
+        "wp:Taxonomy/p1/s2"
+      ],
+      "why": "three names and three years; not for a child of ten"
+    },
+    {
+      "say": "Wikidata gives an adult weight of 147 gram.",
+      "on": [
+        "wd:P2067"
+      ],
+      "why": "it lies inside the span Wikipedia gives, which stands on the face; the item has a second mass, marked as a birth weight"
+    }
+  ],
+  "not_found": [
+    {
+      "id": "nf-threat",
+      "what": "threats",
+      "none": "a threat to the bird, or whether its numbers rise or fall.",
+      "looked": "Wikipedia, “Belted kingfisher”, the revision of 22 November 2026: no sentence speaks of either. Wikidata, item Q736052, as it stood on 27 November 2026: the status, and nothing on either. Coues, 1903, vol. 2, pp. 573–574: only that the bird was common everywhere."
+    }
+  ],
+  "doubts": [
+    "The length: Wikipedia gives 28–35 cm, the 1903 book 12.00–13.00 inches, which is 30.5–33.0 cm and lies inside Wikipedia’s span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+    "The spread of the wings: Wikipedia gives 48–58 cm, the 1903 book 21.00–23.00 inches (53.3–58.4 cm), inside Wikipedia’s span. Wikipedia’s stands on the face, the book’s behind the “i”. The card prints 53.",
+    "The clutch: Wikipedia has five to eight eggs; the 1903 book says oftenest 6 or 8, sometimes only 5, and 12 or more now and then. Both are shown under the figure; the book’s extremes are among the candidates. Wikidata’s “litter size” is 6.5, a number with a fraction, and is not shown.",
+    "The depth of the burrow: Wikipedia’s figure is 0.9–1.8 m. The 1903 book says 6 or 8 feet, and in another place three to five yards under ground, both deeper. The book’s figures are shown in its own words, not converted: the packet gives them as words, not as numbers with a unit.",
+    "The speeds: the article gives them in miles per hour with km/h in brackets, written without a space. The flight’s figure is a ceiling in its sentence; the hedge stands too far before the figure to be part of how the figure is written, so the name of the row carries it (“at its fastest”). The dive’s figure is given as a speed the bird can dive at; the row’s name says no more.",
+    "The stray birds: the article’s sentence lists the Azores among several Pacific islands, though the Azores lie in the Atlantic. The page says “several islands” and names Hawaii and the Azores without the ocean.",
+    "The nest tunnel: one sentence of the article calls it horizontal, another says that it often slopes uphill. A first wording said “level” in Nesting; a second reader doubted it beside the slope, so Nesting now says only that the tunnel is long, and the slope stands, with its possible reason, among the fun facts.",
+    "The book’s name: the heading reads C. (S.) al'cyon, with the book’s stress mark after “al”. The page gives the heading’s letters as they stand and does not spell the two short letters out: no ground in the packet says what they stand for.",
+    "The map, North America: the book’s only words for the range are “N. Am., common everywhere”. They were taken as words of the kind of “Temperate N. Am.” and “N. Am. at large”, which the rulings of 7 Dec 2026 draw as Canada with the United States (main part), each whole. By the rule of names alone the bare name of the continent would fill the whole continent, from Greenland to Panama with the Caribbean, as two earlier pages do; the article knows the bird in Greenland only as a vagrant, and an extremely rare one, and has it only winter south of the United States, so the narrower drawing is also the truer one. The legend carries a line that names the ruling.",
+    "The map, Alaska: marked “Breeds” for the article’s sentence that has the bird breed in Canada and in the United States, with Alaska (clause “named”). Canada and the main part of the United States keep the book’s “Lives”: a sentence does not paint over a book’s fill. The line under the map says so.",
+    "The map, the winter lands: Mexico, the seven lands of Central America (Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama) and the Caribbean, read as the land of “the West Indies” as on earlier pages, are marked “Winters” for one sentence of the article (clause “named”). The south of the United States, named in the same sentence, is a part of a land the book fills and is not marked by itself; the set’s region “South” of the United States was not taken for it.",
+    "The map, lands left out: Venezuela, Colombia and the Guianas (the article has the bird a rare visitor to their northern areas only: a hedge and a part; not filled, and the line under the map says so). Hawaii, the Azores, Greenland, Ireland and the United Kingdom, named in a Range line, and Ecuador with the Galapagos, the Netherlands, Portugal and three small Pacific islands, which the page does not name: accidental visitors and extremely rare vagrants, not filled. The book’s “the West” and “southward” are directions and are listed in “About this map”.",
+    "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), the “litter size” of 6.5 (a fraction) and the two masses (147 gram as an adult weight, 13.5 gram as a birth weight); the adult’s weight on the page is Wikipedia’s span.",
+    "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, on threats or on numbers; a note in the sources says so.",
+    "The lead: the head-first plunge is taken as what the bird is known for; the rattling call and the female’s extra band stand under their own parts."
+  ],
+  "status_read": []
+}

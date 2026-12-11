@@ -1,0 +1,590 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Recurvirostra novaehollandiae",
+ "common": "Red-Necked Avocet",
+ "card": {
+  "id": 332,
+  "common": "Red-Necked Avocet",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 75,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "As avocets sweep their bills from side to side through water, they snap up small invertebrates for food.",
+  "power": "If the player to your left or right has an [invertebrate] in their personal supply, gain 1 [invertebrate] from the general supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     0
+    ],
+    [
+     117,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "RECURVIROSTRA RUBRICOLLIS, Temm. Red-necked Avocet.",
+     "text": "RECURVIROSTRA RUBRICOLLIS, Temm. Red-necked Avocet.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Recurvirostra rubricollis”, “Red-necked Avocet”: the card’s bird under an older scientific name; the list of names under the heading has Vieillot’s “Novæ-Hollandiæ”, the name it has today",
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     8
+    ],
+    [
+     117,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "Tue western and southern portions of Australia appear to be inhabited by this beautiful Avocet in far greater numbers than any other.",
+     "text": "The western and southern portions of Australia appear to be inhabited by this beautiful Avocet in far greater numbers than any other.",
+     "differences": [
+      {
+       "text_layer": "Tue western",
+       "scan": "The western"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     9
+    ],
+    [
+     117,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "I did not myself meet with it during my rambles in New South Wales, but I have now and then seen it in collections from those parts.",
+     "text": "I did not myself meet with it during my rambles in New South Wales, but I have now and then seen it in collections from those parts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     10
+    ],
+    [
+     117,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "It is one of the few birds, the range of which extends on both sides of the equator, and which find an equally congenial habitat in the northern hemisphere as in the southern.",
+     "text": "It is one of the few birds, the range of which extends on both sides of the equator, and which find an equally congenial habitat in the northern hemisphere as in the southern.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     14
+    ],
+    [
+     117,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "Like its European representative, the Red-necked Avocet frequents the shallow parts of lakes, inlets of the sea, and the muddy banks of rivers, often wading knee-deep in the water, and readily swimming when necessity requires it so to do.",
+     "text": "Like its European representative, the Red-necked Avocet frequents the shallow parts of lakes, inlets of the sea, and the muddy banks of rivers, often wading knee-deep in the water, and readily swimming when necessity requires it so to do.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     17
+    ],
+    [
+     117,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "Its food consists of minute marine mollusca and insects, which it gathers from the surface of the mud with its delicately organized bill, the structure of which is admirably adapted for the purpose: not less appropriate is the structure of its feet; which being partially webbed, enable the bird to pass over the soft surface of the ground with far greater ease than could be effected by any of the Sandpipers, whose toes are divided to their base.",
+     "text": "Its food consists of minute marine mollusca and insects, which it gathers from the surface of the mud with its delicately organized bill, the structure of which is admirably adapted for the purpose: not less appropriate is the structure of its feet; which being partially webbed, enable the bird to pass over the soft surface of the ground with far greater ease than could be effected by any of the Sandpipers, whose toes are divided to their base.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     21
+    ],
+    [
+     117,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "In Western Australia the favourite localities of this bird are the lakes in the neighbourhood of Perth and on Rottnest Island, where it is seen in small flocks in company with the Amantopus leucocephalus.",
+     "text": "In Western Australia the favourite localities of this bird are the lakes in the neighbourhood of Perth and on Rottnest Island, where it is seen in small flocks in company with the Himantopus leucocephalus.",
+     "differences": [
+      {
+       "text_layer": "Amantopus",
+       "scan": "Himantopus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     23
+    ],
+    [
+     117,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "In South Australia, the River Murray and the shores of Lake Alexandrina afford situations equally adapted for its existence.",
+     "text": "In South Australia, the River Murray and the shores of Lake Alexandrina afford situations equally adapted for its existence.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     25
+    ],
+    [
+     117,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "Its flight is easy and capable of being long sustained.",
+     "text": "Its flight is easy and capable of being long sustained.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     27
+    ],
+    [
+     117,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "Head and upper half of the neck chestnut, extending downwards on the front of the neck; middle of the wings, primaries and part of the scapularies black, the rest of the plumage white; irides bright red; bill black; legs greyish blue; tarsi and feet tinged with olive.",
+     "text": "Head and upper half of the neck chestnut, extending downwards on the front of the neck; middle of the wings, primaries and part of the scapularies black, the rest of the plumage white; irides bright red; bill black; legs greyish blue; tarsi and feet tinged with olive.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "india1",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     12
+    ],
+    [
+     117,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "I have seen numerous specimens from the provinces of India, which so closely accorded with the Australian bird, that I could not discover the slightest difference between them.",
+     "text": "I have seen numerous specimens from the provinces of India, which so closely accorded with the Australian bird, that I could not discover the slightest difference between them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 117,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     117,
+     26
+    ],
+    [
+     117,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "unnumbered page",
+     "text_layer": "The sexes are alike in plumage and differ but little in size.",
+     "text": "The sexes are alike in plumage and differ but little in size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "range3",
+     "habits1",
+     "habitat1",
+     "size1",
+     "habitat2",
+     "habitat3",
+     "habits2",
+     "size2",
+     "india1",
+     "sexes1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 117,
+   "parts": [
+    "Birds of Australia, Part IT."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 117,
+   "parts": [
+    "Nat., tom. i. p. 103? and Ency."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1h",
+   "leaf": 117,
+   "parts": [
+    "Ya-jin-god-rong, Aborigines of the lowland districts of Western Australia."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "range3",
+  "habits1",
+  "habitat1",
+  "size1",
+  "habitat2",
+  "habitat3",
+  "habits2",
+  "size2",
+  "india1",
+  "sexes1"
+ ]
+}

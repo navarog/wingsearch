@@ -1,0 +1,568 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Branta canadensis",
+ "common": "Canada Goose",
+ "card": {
+  "id": 60,
+  "common": "Canada Goose",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 132,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The oldest known Canada Goose was at least 33 years old.",
+  "power": "Discard 1 [seed] to tuck 2 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     6
+    ],
+    [
+     384,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "B. canaden'sis. (Of Canada. Fig. 633.) Canada Goose. Common Wild Goose. Cravat Goose. Common or Bio Gray Goose. Bay Goose. Reef Goose. Blackheaded Goose. Canada Brant. Honker. Bustard (from old Canadian-French outarde).",
+     "text": "B. canaden'sis. (Of Canada. Fig. 633.) Canada Goose. Common Wild Goose. Cravat Goose. Common or Big Gray Goose. Bay Goose. Reef Goose. Black-headed Goose. Canada Brant. Honker. Bustard (from old Canadian-French outarde).",
+     "differences": [
+      {
+       "text_layer": "Bio Gray",
+       "scan": "Big Gray"
+      },
+      {
+       "text_layer": "Blackheaded",
+       "scan": "Black-headed"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "B. canadensis, “Canada Goose”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     9
+    ],
+    [
+     384,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "Tail normally 18-20-feathered.",
+     "text": "Tail normally 18–20-feathered.",
+     "differences": [
+      {
+       "text_layer": "18-20",
+       "scan": "18–20"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     9
+    ],
+    [
+     384,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "Adult ^ 9: Bill, feet, head, and neck black; on chin a broad white patch or \"cravat\" mounting on sides of head behind eyes, sometimes broken on chin; not extending forward to jaws; white touches usually on eyelids.",
+     "text": "Adult ♂ ♀: Bill, feet, head, and neck black; on chin a broad white patch or “cravat” mounting on sides of head behind eyes, sometimes broken on chin; not extending forward to jaws; white touches usually on eyelids.",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "\"cravat\"",
+       "scan": "“cravat”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     29
+    ],
+    [
+     384,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "Length 3 feet or more; extent 5 feet; wing 18-20 inches; tail 7.00; tarsus 3.00-3.50; middle toe and claw more; bill about 2.00.",
+     "text": "Length 3 feet or more; extent 5 feet; wing 18–20 inches; tail 7.00; tarsus 3.00–3.50; middle toe and claw more; bill about 2.00.",
+     "differences": [
+      {
+       "text_layer": "18-20",
+       "scan": "18–20"
+      },
+      {
+       "text_layer": "3.00-3.50",
+       "scan": "3.00–3.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     29
+    ],
+    [
+     384,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "Length 3 feet or more",
+     "text": "Length 3 feet or more",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "label": "Length",
+   "value": "3",
+   "unit": "feet",
+   "qualifier": "or more",
+   "qualifier_place": "after",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "91.4",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     30
+    ],
+    [
+     384,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "extent 5 feet",
+     "text": "extent 5 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "5",
+   "unit": "feet",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "152.4",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     30
+    ],
+    [
+     384,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "wing 18-20 inches",
+     "text": "wing 18–20 inches",
+     "differences": [
+      {
+       "text_layer": "18-20",
+       "scan": "18–20"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "18–20",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "45.7–50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     34
+    ],
+    [
+     384,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "North America at large. The most generally distributed and on the whole most abundant Goose of our country.",
+     "text": "North America at large. The most generally distributed and on the whole most abundant Goose of our country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     38
+    ],
+    [
+     384,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "It breeds in various parts of the northern U. S., sometimes in trees, but many individuals pass farther north to nest.",
+     "text": "It breeds in various parts of the northern U. S., sometimes in trees, but many individuals pass farther north to nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     43
+    ],
+    [
+     384,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "Eggs 5-9, usually 5 or 6, ellipsoidal, smooth, pale dull greenish or whitish, about 3.50 X 2.50.",
+     "text": "Eggs 5–9, usually 5 or 6, ellipsoidal, smooth, pale dull greenish or whitish, about 3.50 × 2.50.",
+     "differences": [
+      {
+       "text_layer": "3.50 X 2.50",
+       "scan": "3.50 × 2.50"
+      },
+      {
+       "text_layer": "5-9",
+       "scan": "5–9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 384,
+   "page": "904",
+   "lines": [
+    [
+     384,
+     17
+    ],
+    [
+     384,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "904",
+     "text_layer": "General color brownish-gray, paler or more ashy-gray below, all the feathers with paler gray or whitish edges, those of sides of body usually darker than rest of under parts; lower belly and crissum definitely white, with a very well marked line of demarcation.",
+     "text": "General color brownish-gray, paler or more ashy-gray below, all the feathers with paler gray or whitish edges, those of sides of body usually darker than rest of under parts; lower belly and crissum definitely white, with a very well marked line of demarcation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "look2",
+     "size3",
+     "number1",
+     "number2",
+     "number3",
+     "range1",
+     "nest1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "size2",
+  "look2",
+  "size3",
+  "number1",
+  "number2",
+  "number3",
+  "range1",
+  "nest1",
+  "nest2"
+ ]
+}

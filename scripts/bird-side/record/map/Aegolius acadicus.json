@@ -1,0 +1,46 @@
+{
+ "bird": "Aegolius acadicus",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Eastern N. Am., inhabits the U. S. from Atlantic to Pacific",
+   "fact": "map1",
+   "why": "“Eastern N. Am.” names no land of the map’s set. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole. That is more land than the book means",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern N. Am., inhabits the U. S. from Atlantic to Pacific",
+   "fact": "map1",
+   "why": "“Eastern N. Am.” names no land of the map’s set. This page’s rule for these words, a ruling of 7 Dec 2026 for its maps: Canada and the United States (main part) are filled, each whole. That is more land than the book means",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "S. into Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "su-USK",
+   "kind": "lives",
+   "words": "southeastern and southcentral Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "goes N. to lat. 52° in British Am.",
+   "why": "a limit (“N. to”), given as a line of latitude; the map’s set has no area that ends at such a line",
+   "fact": "nd1"
+  },
+  {
+   "words": "in regions E. of the Mississippi Valley it is most frequently found in the N. half of the U. S., but in the Rocky Mts. ranges throughout",
+   "why": "parts told by a river’s valley, a half of a land and a range of mountains; no area of the map’s set has such a name; the United States, which these words name, is filled already",
+   "fact": "nd2"
+  }
+ ]
+}

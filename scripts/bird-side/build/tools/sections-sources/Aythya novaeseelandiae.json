@@ -1,0 +1,26 @@
+{
+ "bird": "Aythya novaeseelandiae",
+ "files": {
+  "sections/wikipedia/New_Zealand_scaup.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Zealand_scaup",
+   "fetched": "2026-12-07T15:14:02Z",
+   "bytes": 220915,
+   "sha256": "1774423d7315b0266ec61001128a8a8524a1a54fa74d5e2a55c9256e18eae31b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q646096.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q646096.json",
+   "fetched": "2026-12-05T05:49:12Z",
+   "bytes": 133535,
+   "sha256": "8a327e19a0c61e9f22a2ee93d4b2d161da4c9883b78cbdab006a6758771a8acd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q646096.html": {
+   "url": "https://www.wikidata.org/wiki/Q646096",
+   "fetched": "2026-12-07T15:14:13Z",
+   "bytes": 478488,
+   "sha256": "562df9dba09388f49837376e677e6b4ab2e9e9f4af0b8bb67b7a066b68b91275",
+   "licence": "CC0 1.0"
+  }
+ }
+}

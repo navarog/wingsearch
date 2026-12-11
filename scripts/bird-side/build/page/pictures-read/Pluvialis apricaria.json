@@ -1,0 +1,25 @@
+{
+ "bird": "Pluvialis apricaria",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf839",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two birds on open ground with tufts of grass. The nearer bird stands side-on on long thin legs, with a speckled back, a short bill and a black face and underside edged with white; a paler bird behind it holds its head up.",
+   "agrees": true,
+   "remark": "The figure is an unframed black-line wood engraving of two plover-like birds on bare ground, with long grass blades at the left and a dark tussock at the lower right. The nearer bird is side-on on long thin legs, with a densely speckled back and wings, a short dark bill, and a black face, throat, breast and belly bordered by a white band that runs from above the eye down the neck and along the flank; behind it a paler, lightly speckled bird has its head raised. Everything the line says can be seen and it names nothing that is not there. It leaves out that the nearer bird faces right with its legs set apart as in a stride, that the paler bird is at the right, seen from the front with its bill pointing left and no black on it, and that a low hill rises in the background.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "saunders1899-leaf839",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 547, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The number printed at the top of the page is 547, beside the running head CHARADRIIDÆ, and the figure sits in the upper part of the page, above the heading THE GOLDEN PLOVER and the text, so the page number and the place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the one doubtful spot is the lower right corner, where a small cross-hatched patch with a few curled strokes above it looks like the shading of a stone or tuft and forms no letters I could read. The author Saunders and the year 1899 cannot be seen on these pictures (the page shows only the running head, the page number and the sheet mark U U 2), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}

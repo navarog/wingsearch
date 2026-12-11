@@ -1,0 +1,20 @@
+{
+ "bird": "Leptopoecile sophiae",
+ "fills": [
+  {
+   "area": "CN-region-northwest-china",
+   "kind": "lives",
+   "words": "Northwest China",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-XZ",
+   "kind": "lives",
+   "words": "Tibet",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

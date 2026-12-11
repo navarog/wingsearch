@@ -1,0 +1,69 @@
+{
+ "bird": "Nannopterum brasilianum",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map1"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "not uncommon in Paraguay",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Mexico and Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "Californian coasts",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUB",
+   "kind": "breeds",
+   "words": "Bahamas, Cuba, and Trinidad",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BHS",
+   "kind": "breeds",
+   "words": "Bahamas, Cuba, and Trinidad",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "breeds",
+   "words": "Bahamas, Cuba, and Trinidad",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "at Concepcion in Entrerios",
+   "why": "one place where an observer found the bird, named with the district it lies in; the map marks no single place of that kind",
+   "fact": "nd1"
+  },
+  {
+   "words": "In the vicinity of Buenos Ayres several well-known authorities have met with it, and Durnford found it common and resident in Chupat",
+   "why": "the first is the country round one place, and the map marks no single place of that kind; “Chupat” is the book’s name for where one observer found the bird, and the map marks nothing under that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "very abundant in La Plata, where the native name for it is Viguá; and it is also very common in the Patagonian rivers",
+   "why": "“La Plata” is the book’s own name for a region, which the map does not mark under that name; the Patagonian rivers are rivers, and the map marks no river",
+   "fact": "nd3"
+  }
+ ]
+}

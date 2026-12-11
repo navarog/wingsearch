@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rhyticeros plicatus",
+ "common": "Blyth's Hornbill",
+ "card": {
+  "id": 276,
+  "common": "Blyth's Hornbill",
+  "set": "oceania",
+  "points": 7.0,
+  "wingspan_cm": 150,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Hornbills will occupy a cockatoo nest and kick out the cockatoos.",
+  "power": "Discard all [egg] from 1 of your birds with a [cavity] nest. Tuck twice that many [card] from the deck behind this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Rhyticeros plicatus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 57,
+  "volumes_not_searched": 0,
+  "headings_found": 5,
+  "lines_to_read": 16,
+  "read_by_a_person": "Read on the text layer, 8 Dec 2026, every leaf the look and the bird’s row name. In Blanford’s Fauna of British India, Birds, vol. 3 (1895), leaves 160 and 161, the name “Buceros plicatus” stands in the lists of older names under two other hornbills, “1054. Rhytidoceros undulatus. The Malayan Wreathed Hornbill.” and “1055. Rhytidoceros subruficollis. Blyth’s Wreathed Hornbill.”, each time with “apud” and “nec”: a name that earlier writers had given those birds by mistake. Neither is the card’s bird; leaf 457 is the book’s index. No volume of the build has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

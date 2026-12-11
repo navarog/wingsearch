@@ -1,0 +1,424 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rupornis magnirostris",
+ "common": "Roadside Hawk",
+ "card": {
+  "id": 667,
+  "common": "Roadside Hawk",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 79,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These generalists sometimes take advantage of fires and army ant swarms to catch fleeing prey.",
+  "power": "Reset the birdfeeder. Cache all [invertebrate] and [rodent] from the birdfeeder on this bird, if available.",
+  "color": "teal",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 359,
+   "page": "173",
+   "lines": [
+    [
+     359,
+     4
+    ],
+    [
+     359,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "173",
+     "text_layer": "ASTURINA NATTERERI (NATTERER'S BUZZARD-HAWK).",
+     "text": "ASTURINA NATTERERI. (NATTERER’S BUZZARD-HAWK).",
+     "differences": [
+      {
+       "text_layer": "NATTERERI (",
+       "scan": "NATTERERI. ("
+      },
+      {
+       "text_layer": "NATTERER'S",
+       "scan": "NATTERER’S"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Asturina nattereri, “Natterer's Buzzard-Hawk”: the Brazilian form of the card's bird, which the book counts as a species of its own beside the Guianan “true magnirostris”",
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n358/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 360,
+   "page": "174",
+   "lines": [
+    [
+     360,
+     15
+    ],
+    [
+     360,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "174",
+     "text_layer": "As will be seen from von Pelzeln’s list, Natterer collected a large number of this species in various parts of Southern and Inner Brazil; but the specimens referred to as obtained by him at Barra do Rio Negro are more probably referable to the true A. magnirostri’s.",
+     "text": "As will be seen from von Pelzeln’s list, Natterer collected a large number of this species in various parts of Southern and Inner Brazil; but the specimens referred to as obtained by him at Barra do Rio Negro are more probably referable to the true A. magnirostris.",
+     "differences": [
+      {
+       "text_layer": "magnirostri’s.",
+       "scan": "magnirostris."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 360,
+   "page": "174",
+   "lines": [
+    [
+     360,
+     22
+    ],
+    [
+     360,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "174",
+     "text_layer": "Prince Max. of Neuweid, tells us this Hawk is one of the commonest birds of prey in all the provinces of Brazil which he visited, and was met with in the open districts as well as in the forests.",
+     "text": "Prince Max. of Neuweid, tells us this Hawk is one of the commonest birds of prey in all the provinces of Brazil which he visited, and was met with in the open districts as well as in the forests.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 360,
+   "page": "174",
+   "lines": [
+    [
+     360,
+     24
+    ],
+    [
+     360,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "174",
+     "text_layer": "It appears to frequent most such parts of the country as are varied with bushes, woods and roads, and may be often seen perched on the branch of a moderately sized tree, watching for its prey, which consists of all sorts of small animals.",
+     "text": "It appears to frequent most such parts of the country as are varied with bushes, woods and roads, and may be often seen perched on the branch of a moderately sized tree, watching for its prey, which consists of all sorts of small animals.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 360,
+   "page": "174",
+   "lines": [
+    [
+     360,
+     26
+    ],
+    [
+     360,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "174",
+     "text_layer": "In its crop Prince Max. usually found grasshoppers, and the remains of birds, mice, and other small mammals.",
+     "text": "In its crop Prince Max. usually found grasshoppers, and the remains of birds, mice, and other small mammals.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 360,
+   "page": "174",
+   "lines": [
+    [
+     360,
+     27
+    ],
+    [
+     360,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "174",
+     "text_layer": "The flight and cry of this bird are stated to resemble those of the European Buzzard.",
+     "text": "The flight and cry of this bird are stated to resemble those of the European Buzzard.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 360,
+   "page": "174",
+   "lines": [
+    [
+     360,
+     31
+    ],
+    [
+     360,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "174",
+     "text_layer": "We have, therefore, thought it better to call the present bird nattererd, after the illustrious Naturalist who first appreciated the differences between the two species.",
+     "text": "We have, therefore, thought it better to call the present bird nattereri, after the illustrious Naturalist who first appreciated the differences between the two species.",
+     "differences": [
+      {
+       "text_layer": "nattererd,",
+       "scan": "nattereri,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 359,
+   "page": "173",
+   "lines": [
+    [
+     359,
+     25
+    ],
+    [
+     359,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "173",
+     "text_layer": "The name magnirostres must therefore be retained for the Guianan representative of this section of the genus, from which the present species may be easily distinguished by the rich rufous colouring of the undersurface, particularly of the flanks and thighs.",
+     "text": "The name magnirostris must therefore be retained for the Guianan representative of this section of the genus, from which the present species may be easily distinguished by the rich rufous colouring of the under-surface, particularly of the flanks and thighs.",
+     "differences": [
+      {
+       "text_layer": "magnirostres must",
+       "scan": "magnirostris must"
+      },
+      {
+       "text_layer": "undersurface",
+       "scan": "under-surface"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n358/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n358/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "food1",
+     "food2",
+     "habitat1",
+     "voice2",
+     "voice3",
+     "size21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 359,
+   "parts": [
+    "O_O",
+    {
+     "leaf": 360,
+     "p": [
+      "{ | | | I | |",
+      "magnirostris) macrorhynchus."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "food1",
+  "food2",
+  "habitat1",
+  "voice2",
+  "voice3",
+  "size21"
+ ]
+}

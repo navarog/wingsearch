@@ -1135,7 +1135,9 @@ Space in the field must type a space,
 Enter and Space on the field's clear button must clear the search and leave the panel alone,
 and the header itself must still open and close the panel from the keyboard (Tab to it, where it is tinted as the focused header always was, then Enter and Space) and on a click.
 
-[species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the links under the card art:
+[species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the links under the card art,
+which it asks for by their own element,
+because a page that ends with the part about the bird has a second row of links under the same name:
 eBird,
 All About Birds and Wikipedia,
 each with its exact address and `target="_blank"` with `rel="noopener"`,
@@ -2892,6 +2894,11 @@ The Eurasian Wryneck's box and the Willow Tit's also hold the address of an arch
 which is 316 and 327px wider than the box at 390px and 124 and 135px wider in a window 1280px wide:
 they are the boxes that are pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
 One pinned box is behind another statement, a habitat of Wikidata's on the Pheasant Coucal's page: its source is an address of the IUCN Red List, which is 47px wider than the box at 390px.
+The box behind the conservation status on the Baird's Sparrow's page and on the Neotropic Cormorant's is of that kind, 49 and 51px wider.
+A third kind is the box of a passage of a book that runs over two pages of its scan:
+the line under the passage that leads to the two pages is one run of text that does not break,
+85px wider than the box at 390px.
+One box of the Emu's page, two of the Twite's and one of the Green Pheasant's are such, and none of them scrolls in a window 1280px wide.
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
 Two tests plant what those looks are there for and require each to be named:
@@ -2981,16 +2988,19 @@ the pictures of every map were the same,
 byte for byte,
 taken either way.
 The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
-Of the 392 maps of 8 December 2026 twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
-and of the tests the one that comes nearest has 1.28 times what its floor asks.
+Of the 392 maps of 8 December 2026 twenty-five were under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
+and of the tests the one that came nearest had 1.28 times what its floor asks.
+Of the 568 maps of 10 December 2026 forty are under a floor alone there,
+and the test that comes nearest (Black Noddy to Jamaican Mango) has 1.01 times what its floor asks;
+at the phone's size nineteen maps are under a floor alone and the nearest test has 5.3 times what its floor asks.
 The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
 **A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
-Of the orders those birds could stand in, about one in nine has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
+Of the orders the 568 birds could stand in, about one in ten has such a test at the desktop's size, and one in ten thousand at the phone's, where a map has five times the pixels.
 More maps a test make that rarer and every such test longer: with seven a test it is one order in a hundred, and with eight three in a thousand.
 The maps are dealt evenly so that no test is what the fives leave over.
 Cut into plain fives, the last test held the last one, two or three maps of the index, and the index ends with the Silvereye's map, which has a third of a floor alone.
 With 193 birds that test had 1.10 times what its floor asks, and with any one bird but the Silvereye taken out of the list it was two maps under a floor, with no pixel wrong.
-Dealt evenly, no list with one of the 392 birds taken out has a test under a floor.
+Dealt evenly, no list with one of its birds taken out has a test under a floor, with 392 birds and with 568.
 A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 Another gives an area of a map a stroke that is as clear as glass, to see the look at the map's lines find it: it is asked of the styles alone, with nothing drawn.
 In another language of the site the page above the part must speak that language,
@@ -3076,8 +3086,12 @@ the Trumpeter Swan with exactly eight hexagons and the Red Junglefowl with seven
 which is the one number from both sides,
 the Wrybill with the range map alone,
 and the American Robin,
-which has no part "The bird",
+for a card without the part "The bird",
 with the sightings alone.
+The part has come to the Robin's page since,
+so the test of a card without the part shows the site without the Robin's entry in its list of the cards that have it:
+`withoutItsPart()` answers the request for the site's script with the script as the build made it but for that entry,
+and the test fails where the entry is not found exactly once.
 What is held:
 that a bird of eight hexagons has both views with the sightings first and one of seven or three has no chip,
 no arrow and no second map,

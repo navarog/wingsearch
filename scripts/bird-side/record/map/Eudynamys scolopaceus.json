@@ -1,0 +1,111 @@
+{
+ "bird": "Eudynamys scolopaceus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "one of the noisiest birds in Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "very common in most parts of the Indian peninsula",
+   "fact": "map2"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Iran, Pakistan, India, Bangladesh, Maldives",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Iran, Pakistan, India, Bangladesh, Maldives",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Iran, Pakistan, India, Bangladesh, Maldives",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MDV",
+   "kind": "lives",
+   "words": "Iran, Pakistan, India, Bangladesh, Maldives",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-CHI",
+   "kind": "lives",
+   "words": "China",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "the Greater Sundas",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "the Greater Sundas",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRN",
+   "kind": "lives",
+   "words": "the Greater Sundas",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Singapore",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Southern Thailand",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "the Philippines",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Ramisserum Island",
+   "why": "an island; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "in the Palani hills it likewise occurs; in the Deccan",
+   "why": "hills and a region; no area of the map’s set has either name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Jaffna peninsula",
+   "why": "a peninsula of the island; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

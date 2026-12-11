@@ -1,0 +1,885 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird usually keeps well hidden and is hard to watch. It is heard more often than seen: in the breeding season what gives it away is mostly the male’s call, loud and booming, a sound like a clogged pump.",
+   "key_sha256": "f667ea3428e26b33cb54050f17a762d4039513f3cb35a64f333d5fd8e4dc172b",
+   "note": "The grounds carry every part: \"usually keeps itself […]\". The hedges \"usually\" and \"chiefly\" are kept as \"usually\" and \"mostly\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s5",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the male’s note early in the breeding season a deep choking croak, like the noise of a stake being driven into boggy soil. That, it says, is why the bird is commonly named “Stake-driver” or “Post-driver”.",
+   "key_sha256": "a75f2460e905c180c97d47a6eb28d065e7e6e66865cfbe9d9f484631dc29c87a",
+   "note": "The grounds are Saunders, 1899, a book. It says \"deep choking croak, resembling the noise made by driving a stake in boggy soil, whence its common name of 'Stake-' or 'Post-driver'\", which the line follows faithfully.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While calling, the bird jerks its head up and then forward. It repeats the sound as many as seven times.",
+   "key_sha256": "e4c7bd919bc2eadb36d2fcdbd3603dcecb2fbcecbfa06c214af59c63cc85e9b1",
+   "note": "\"head is thrown […]\" match \"jerks its head up and then forward\" and \"as many as seven times\".",
+   "rests_on": [
+    "wp:Behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 58–85 cm",
+   "key_sha256": "83e38b7fe228b3bded748e3cb1d47afe02c7a1b72feb1e3c73499593c1fb84a4",
+   "note": "\"58–85 cm […]\" matches in number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 92–115 cm",
+   "key_sha256": "27e9eb00f1310d703275e8c40bac2c344e2aaa99caa83827b8e96a4638bad94d",
+   "note": "\"92–115 cm […]\" is a wingspan, not a wing length, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 370–1,072 g",
+   "key_sha256": "b9725147780d37954f5bd32dead4b7f8f6822cc5f7352a68065a82aa42571584",
+   "note": "\"body mass of […]\" matches in number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A big, chunky brown bird. It looks very much like the Eurasian bittern but is slightly smaller, and its feathers are speckled, not barred.",
+   "key_sha256": "97e118e3cc904a8c7320e50cbafd51b7f1e5a49559903d391f1ffb04c894fc0b",
+   "note": "The line follows \"large, chunky, brown […] ... slightly smaller ... speckled rather than […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book compares it with the Old World bird too: alike in general plumage, but this one is smaller, and its bill, legs and feet are more slender.",
+   "key_sha256": "06761a56c4704fb9c37283c4b31071a943204d69d78b34b985fee97d32321963",
+   "note": "Saunders, 1899, says \"resembles our Old World bird in general plumage, but is smaller in size; its bill, legs and feet are more slender\". The line leaves out the rest, which is no fault.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the neck’s side sits a long patch of bluish black. The female’s is smaller than the male’s.",
+   "key_sha256": "7dad926f1b32a400686c4072aac1853b9beb5a53016fec824b908dc6292dab87",
+   "note": "\"bluish-black elongated […]\" is restated correctly from the other side.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives by water: in marshes and bogs, and where thick plants line the edges of shallow lakes and ponds. The water can be fresh, brackish or salty.",
+   "key_sha256": "a688db5a14c13d7f27954ec0ddc11bad9e98d6d2dbfcaf5a24204db95d2e84e6",
+   "note": "\"aquatic bird ... bogs, marshes and […]\" carries each part of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it looks for food in open places too: wet pastures and meadows.",
+   "key_sha256": "158f4994d8fc995314a67ac209afbcc926c61f85ca0b84e09235ad0b1809e160",
+   "note": "The grounds say 'It sometimes feeds […].' The line keeps 'sometimes' and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish are its main food. It also eats other small animals with backbones, and crustaceans and insects too.",
+   "key_sha256": "27478dbc9adbb1e78ec676ba932a0315342c8b2b6efe880519b52cacde269b83",
+   "note": "The grounds say it 'feeds mostly on […].' 'Main food' matches 'mostly', and 'small animals with backbones' is a plain word for 'small vertebrates'.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Behavior/p3/s1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it usually feeds on frogs, lizards and small mammals, yet calls it “almost omnivorous”: a bird that eats nearly anything.",
+   "key_sha256": "5c7ae4da8031673682023597a8aad4c5aa9cc687d9d755c91edebbceb721d49e",
+   "note": "Saunders (1899) says 'usually feeds on frogs, lizards, and small mammals, but it is almost omnivorous.' The source kind, the year, the hedge 'usually' and the gloss of 'almost omnivorous' all fit.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual way to hunt is to walk stealthily among the plants and through shallow water, stalking prey. Sometimes it waits in ambush instead, standing still.",
+   "key_sha256": "427978be9fc4d353184ecdaf847f57a9688f4e80a390ea6f7bc1635420f5ab0e",
+   "note": "The grounds say it 'usually hunts […].' Both hedges are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high over the water the nest usually sits: about 15 cm",
+   "key_sha256": "e19478da84c21834bef37b2700bfbc796f47b555814697ec5959b3e18c1e64f0",
+   "note": "The grounds say 'The nest is […].' The number, the unit and both hedges ('usually', 'about') match, and the name fits.",
+   "rests_on": [
+    "wp:Behavior/p4/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a rough platform among coarse marsh plants such as cattails and bulrushes. The female builds it from rushes and dead stalks, with a lining of coarse grass in bits; the male stands guard.",
+   "key_sha256": "7d3714d6dcbe8c7e6ba46e5bee47f3fde69ede23427a1a5b705956c0d4c90f36",
+   "note": "The line rests on 'nests solitarily in […]' and 'a rough platform […]'. It leaves out the twigs and the hedge 'usually' for the height, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p4/s1",
+    "wp:Behavior/p4/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says a nest on dry ground is a very slight structure of reeds and grass, while one where floods may come is sometimes raised considerably.",
+   "key_sha256": "5b1ad9dd7effa2beb73296062c8393fab083bd6dc8867d5ca04777779bd89a69",
+   "note": "Saunders (1899) says: 'on dry ground, the nest is a very slight structure of reeds and grass; but in places liable to inundations it is sometimes considerably elevated.' 'Where floods may come' is a plain rendering of 'liable to inundations', and the line keeps 'sometimes'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are olive-buff, without speckles, and bluntly oval; on average they measure 49 by 37 mm. The female sits on them for twenty-nine days.",
+   "key_sha256": "bc5e743c9102962dd4d0dc64386c5e8c3ed29048a8e168394b29d31b9aca22a6",
+   "note": "The grounds give 'bluntly ovoid in […]' and 'incubated by the […].' The line adds nothing and keeps 'average'.",
+   "rests_on": [
+    "wp:Behavior/p4/s4",
+    "wp:Behavior/p4/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs: about 4 weeks",
+   "key_sha256": "cb0d0a6f69253e65577d19ddde7ab8d09dc57ca5e5a0ac4d4c3564f2bece9ab9",
+   "note": "The grounds say 'the female incubates […]... for about four weeks.' The figure, the unit and the hedge 'about' match.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leaving the nest: about 2 weeks",
+   "key_sha256": "a59d69d64bdb3f19f9fc574296011d0523e6b3abbc836983e7d2535e65bdf531",
+   "note": "The grounds say 'They leave the […].' The figure, the unit and the hedge 'about' match.",
+   "rests_on": [
+    "wp:Behavior/p4/s6"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fully fledged: 6–7 weeks",
+   "key_sha256": "4423c815c58f5bc3952a9cbf20233cbb628d6803cd5bcd2bdea53b4bd4ee3c78",
+   "note": "\"are fully-fledged […]\" matches 6–7 weeks, and the label names the right stage.",
+   "rests_on": [
+    "wp:Behavior/p4/s6"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bittern that senses it has been seen stays stock-still, bill pointing upward. Its camouflage colours then make it blend in with the leaves around it.",
+   "key_sha256": "07ca4b769b4429ec396289e18883b0d24012161501a7742ea9d91f7436c60e06",
+   "note": "\"If it senses […]\" is restated without addition.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives alone. It is active mainly at night, and most of all at dusk.",
+   "key_sha256": "df0997abb9f8dba2ae271ed0fef7fc44b1ff8b3f68f3ef4832d1ef624392f4d1",
+   "note": "\"a solitary bird\" carries \"lives alone\", and \"mainly nocturnal and […]\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It holds a territory, and it has a display to threaten an intruder: it slowly lifts long white plumes on its shoulders, which lay hidden before. They stand out like wings and nearly meet over its back, like a ruff.",
+   "key_sha256": "4c423c7a6fa8b52683dad7973e820449f18bbcd4d0f8a22f62c541a9e25f9176",
+   "note": "\"territorial bird\" and \"threat display\" are in the grounds, and \"slowly erecting long […]\" is restated. The intruder is named in the second ground.",
+   "rests_on": [
+    "wp:Behavior/p3/s2",
+    "wp:Behavior/p3/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How the bittern makes its call is not fully understood. One suggestion: it puffs out its neck little by little by filling its food pipe, the esophagus, with air, and a soft clicking or hiccuping sound goes with that.",
+   "key_sha256": "bbbdf5bd5081dfc23bf194ee4cfaec0bc92daad8cd3000542f7bede4e75273a1",
+   "note": "\"not fully understood\" and \"It has been […]\" are kept with their hedge.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Caribbean is filled whole for the book’s “West Indian Islands”, and Guatemala and Bermuda are filled whole. For the lands where the bird breeds the book gives only limits, the 58th parallel and “down to Texas”, and these are not drawn. Greenland and the British Islands (the book’s “our islands”) are not drawn either: the book knows only stray birds there. “About this map” lists these places.",
+   "key_sha256": "031902a159fc84befb7a33bbe5e402dc7f8dc12be10c0d8acfb007538cd74ad8",
+   "note": "\"In winter it visits the West Indian Islands and Guatemala\" carries Winters for Caribbean and Guatemala. \"a regular and sometimes an abundant visitor to the Bermudas\" carries Lives. The 58th parallel and \"down to Texas\" are only limits, and the lone \"exhausted example\" at Egedesminde, Greenland, is a stray. The British \"some thirty occasions\" are of a bird that is \"an inhabitant of America\", so the line fairly calls them strays.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "habitat2",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter finds it in some of Central America, on the Caribbean islands, all over Florida and in the states of the United States that lie on the Gulf Coast. Its breeding lands are Canada and the north and middle of the United States.",
+   "key_sha256": "b0cf1d6fa21c40e3784a09c74b28bdd6e9d8ddb7cc4b2863078fa415ed1cb3f8",
+   "note": "\"wintering in the […]\" and \"breeding in Canada […]\" are restated, and \"parts of\" is kept as \"some of\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls its autumn migration extended and bold. On that journey, the book says, it is a regular and sometimes an abundant visitor to the Bermudas; on the way back north in March it turns up there less often.",
+   "key_sha256": "3fe9966b1eb6f6107406785a6237336370f17934b30eb68ac33b13f91dff469e",
+   "note": "The grounds date the book 1899. \"on its extended and bold autumnal migration it is a regular and sometimes an abundant visitor to the Bermudas, where it also occurs, though with less frequency, on its passage northward in March\" is faithfully restated.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird migrates over long distances, and a very few stray as far as Europe, Great Britain and Ireland included.",
+   "key_sha256": "04110457cbbd76baf5bc106fd02c408108c1f3a8922ad153d7c94c637307e0e9",
+   "note": "\"As a long […]\" is carried by \"a very few stray as far as Europe\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book of British birds says the bird has been obtained on some thirty occasions in “our islands”.",
+   "key_sha256": "a94c549bb0e73bd311a4e4555bec7edd9d7ad32cc94d166d4c44c565a37e2f8d",
+   "note": "The 1899 Illustrated Manual of British Birds says \"has been obtained on some thirty occasions in our islands\", and the line keeps the hedge \"some\".",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across its wide range the bird is fairly common, and its total population is large. All the same, its numbers are believed to be falling.",
+   "key_sha256": "8e60ae64fa72a54f6cfb372f220d2b512ab53ee33ccb6138826210d0622bc02a",
+   "note": "\"fairly common over […]\" and \"the total population […]\" carry the line. It only leaves out the south and the cause.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many parts of the range numbers are going down, since habitat is being lost. This shows most in the south of the range: human development and chemical contamination there leave less and less suitable habitat.",
+   "key_sha256": "a7d4845a1885db222e04960444c1864e27cdc3150893a552e0d64431d6a4ff22",
+   "note": "\"declining in many […]\" and \"particularly noticeable in […]\" carry it. \"Shows most\" is a fair plain rendering of \"particularly noticeable\".",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How did American bitterns reach Britain? An 1899 book has little doubt that many, probably most, were helped across by resting on the yards of ships: above all steamers, whose square sails were seldom set. Even a cargo boat, it reckons, would carry a bird some 300 miles further in each twenty-four hours.",
+   "key_sha256": "63df7a5615d8c76182390e07905b01a49917e8c183026c267721565227647636",
+   "note": "Saunders 1899 says \"little doubt that many, and probably most of our visitors, have been aided … rest on the yards of vessels; especially on those of steamers, the square-sails of which are seldom set\" and \"even on cargo-boats, some 300 miles further\" each twenty-four hours. The hedges are kept.",
+   "rests_on": [
+    "habits1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that a hungry bird, or one driven off its ship, could land with its long slender feet on floating seaweed along the Gulf Stream and find small fish and crustaceans there.",
+   "key_sha256": "dbe1daa890cd9555d05d22af1b506b18e3f8532b12441842ba0efd7ece3f29bd",
+   "note": "\"if hungry, or dislodged from its ship, its long slender feet would enable it to alight on … floating sea-weeds found on the line of the Gulf Stream … small fish, crustaceans\". The line's \"could\" keeps the book's conditional.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species was first described from a bird that had strayed to England: in 1813 Thomas Rackett, an English clergyman, described it from a vagrant he examined in Dorset.",
+   "key_sha256": "9497e51e5e01637c2e62defb0e432af10b5a03ec993f05632ec2111671d71d9d",
+   "note": "\"first described in […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says Montagu first told the bird apart as a new species, from one killed in Dorsetshire in 1804.",
+   "key_sha256": "b8e1e4544b5191b280006f629027f037982d93a567b2ef6ab7c3eb3a3122d694",
+   "note": "The 1899 Saunders book says \"first distinguished as a new species by Montagu, from a specimen killed in Dorsetshire in 1804\".",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks are fed one at a time. Each in turn pulls the female’s beak down, and she passes food she has brought up straight into the chick’s beak.",
+   "key_sha256": "667474d7597fde6f89bd9397e5954e85d8a3a2d0224739cf8471a1f7ba698830",
+   "note": "\"fed individually, each […]\". \"Food she has brought up\" is a plain rendering of \"regurgitated\".",
+   "rests_on": [
+    "wp:Behavior/p4/s5"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call has earned it many folk names. Among them are “stake driver”, “thunder pumper”, “bog bumper”, “water belcher” and “mire drum”.",
+   "key_sha256": "2040ffe9aaaf0079c1709a2d07c9eab78d6659bee304137399fc331a798e1cd8",
+   "note": "\"Many folk names […]\". All five names listed in the line appear in the grounds: Choate's \"bog bumper\" and […]\", and \"thunder pumper\", \"mire drum\" and […]\" among the other names.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lentiginosus, the second half of its scientific name, means “freckled” in Latin, a nod to its speckled feathers.",
+   "key_sha256": "15f58fed6adf34cee486e71b0351c5d20342b46236b9081e4d1f31e550df6b51",
+   "note": "\"lentiginosus is Latin […]\". \"A nod to\" is a plain rendering of \"refers to\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A frog stands for “amphibians”, a snake for “reptiles” and a rat for “small mammals”. “Small mammals” is an 1899 book’s word; the other two are Wikipedia’s.",
+   "key_sha256": "4a9cf5afecd8ed4452ad2fcc87d9f598f64e2bf825ae03e583a7ef97b066bd42",
+   "note": "The page's \"amphibians\" and \"reptiles\" rest on the Wikipedia sentence, and its \"small mammals\" rests on Saunders 1899 (\"frogs, lizards, and small mammals\"). The frog, snake and rat pictures are all stand-ins for those words.",
+   "rests_on": [
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p3/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South of the 58th parallel in the Fur-countries, it is found, as a breeding-species, down to Texas”, and the map does not draw it: two limits of the breeding lands: a line of latitude in “the Fur-countries”, a name that no area of the map’s set has, and “down to Texas”, the southern end.",
+   "key_sha256": "3e8de48ae32b2462bc9377d3717b940730008ab3867007ba70c992d91095771a",
+   "note": "The book says \"South of the 58th parallel in the Fur-countries, it is found, as a breeding-species, down to Texas\". These are a northern latitude limit and a southern end of the breeding range, and \"Fur-countries\" is no area of the map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its range on the MacKenzie River extends to the Arctic Ocean”, and the map does not draw it: a river and a limit: how far north the range reaches, where the book thinks the bird probably rare.",
+   "key_sha256": "f1ee814946364fc04b09f7ab31c4d674452f9024756ab38e4b5f91c6863622b6",
+   "note": "The book says \"its range on the MacKenzie River extends to the Arctic Ocean, though the bird is probably rare so far north\". That is a river and a northern limit, and the hedge \"probably rare\" is kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Egedesminde in Greenland”, and the map does not draw it: a straggler: the book tells of one exhausted bird caught there in 1869.",
+   "key_sha256": "6e9d5b66d43a1c972d78b78c7f7991b700ee66600fb2ce57226ab9289f7cb129",
+   "note": "The book says \"An exhausted example of this species was captured by dogs at Egedesminde in Greenland, in 1869\". That is one bird and a straggler, as the line says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been obtained on some thirty occasions in our islands”, and the map does not draw it: stragglers: the book, a manual of British birds, calls the bird an inhabitant of America and counts some thirty occasions in the British Islands.",
+   "key_sha256": "3fd58043ebb2aaaf6706beffa9c83d3bf93ffa1b633e18b09b7e6d14d4d57db2",
+   "note": "The book says \"although an inhabitant of America, has been obtained on some thirty occasions in our islands\", and its title is An Illustrated Manual of British Birds. The hedge \"some\" is kept.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States and Canada are marked “Breeds”, and Florida and Mexico “Winters”, for sentences of Wikipedia’s; the Caribbean, Guatemala and Bermuda are filled from a book of 1899. Each area is filled whole, which is more than the first line below says: for breeding it names only the north and middle of the United States. That land is drawn as its main part, without Alaska and Hawaii, which the lines below do not name: the fill follows a ruling of 7 Dec 2026 for the maps. Of the Gulf Coast states only Florida is marked “Winters”. On the mainland south of the United States only Mexico and Guatemala are filled. Europe, with Great Britain and Ireland, is not filled: the bird is only a very rare stray there.",
+   "key_sha256": "c71b66b3ba17e5b351c1d6cd35ee5fe68a0c864f0dabec4cf6c68a40b7a58726",
+   "note": "The map record and the Wikipedia sentences ground each claim: breeding in \"Canada […]\", winter in Florida and Mexico, the book's areas filled from 1899, and only \"a very rare […]\". The ruling of 7 Dec 2026 is not among the grounds, so I could not check it.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits the West Indian Islands and Guatemala”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "86c9ea549d1f8401eff9d2a41e3a223ec66091ed54a08c5df1e90370b70e80e6",
+   "note": "\"In winter it visits the West Indian Islands\": the West Indies is an older name for the Caribbean islands, and the book says the bird winters there. The book may mean only part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits the West Indian Islands and Guatemala”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db79124cc40118d0aa9be18430a90fe991301ab368a940c39b524b4902ba53fd",
+   "note": "\"In winter it visits the West Indian Islands and Guatemala\" names Guatemala as a place where the bird winters.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bermuda” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a regular and sometimes an abundant visitor to the Bermudas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "302b69d68b3340f14fcf67a52a3baedfc589144a0ed93dafec90271ec406d213",
+   "note": "\"a regular and sometimes an abundant visitor to the Bermudas\" says the bird is found in Bermuda as a regular visitor on migration, not as a straggler. That fits \"Lives\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1644611ab63ab7fd4a0aca04bdeed4ee9d01d2177cc7d781d0d1e4e87d568f8a",
+   "note": "\"breeding in Canada\" carries the \"Breeds\" fill, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6feb6265a215d9269cf989bbaa1e22e884f785ab03a0ca7524feb3cd46bcaa30",
+   "note": "\"breeding in ... the northern and […]\" says the bird breeds in that land, though only in a part of it. The whole-area fill follows the page's stated rule and is flagged in note-6.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “Winters”, for these words of Wikipedia’s: “all of Florida”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4de3cf5cf767c0758bb1de027bb895de23760b136278a88e370d0ac4ac551dd8",
+   "note": "The sentence says the bird is \"wintering in ... all of Florida […]\". That names Florida as a wintering land, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b33a34bd9e382f5881c76af092ae367ffd5223025a68caa18189f901999c5030",
+   "note": "The sentence says it \"overwinters in ... the Caribbean Islands […]\". That names Mexico as a wintering land, with no hedge; the hedged \"past records\" are for Panama and Costa Rica only.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "13e53bb681131e617dd8ffe4d511d814d36bee53322086f663ca8fee7f0ab9ff",
+   "note": "The sentence gives only \"Least Concern\" from the IUCN and no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a014af303a60ccbd8cf915c97bc092e347227ef60931afe18933a358ac76ac02",
+   "note": "The sentence gives only \"least concern\" from the IUCN and no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How the call has been written down, in Wikipedia’s words",
+   "key_sha256": "c289341bfdeed2c2ea7fca93c7e726adc96bec21398c62959f045cf7cd0e08ff",
+   "note": "The block quotes Wikipedia's \"which has been […]'\", which is how the call has been written down.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The booming call",
+   "key_sha256": "3ad6fe60fb1ca5a47d3fe41258eca8fe63cc76409eb51f55e9280dd5f62a1996",
+   "note": "The part rests on \"a loud, booming call\" and \"chiefly noticeable by […]\". The title claims nothing more than the grounds.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s5",
+    "wp:lead/p2/s2",
+    "wp:Behavior/p1/s5",
+    "nest4",
+    "wp:Behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d38a272e99a782119a60873ac365dfcecab365c12077dacc31c9ea6f7b1d5fae",
+   "note": "The ground reads \"It is 58 […]\", so the row is the length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "71c02e1d532592facb6f86d694a8600a0800dcf51e61caa91d97b769683a2e39",
+   "note": "The ground reads \"a 92–115 […]\", so the row is the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b9990ce10f61e13a1b55c42e0a199999fb64626b2acb4a3d4480c75a84c1d622",
+   "note": "Under the title stand the length, wingspan and mass, then plumage, size comparisons and the neck patch. All of these are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "size2",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0f7a52cc5f3be76c1d24aedf4f4e290fd479f1d5d0a918c1c5a1a4d5e3f272a5",
+   "note": "The ground reads \"Up to about […]\", which is the eggs laid in a nest, and the figure keeps the hedge \"Up to about\".",
+   "rests_on": [
+    "wp:Behavior/p4/s3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "e5554829e9e1b9ef42f1bc2e0e3fbddda2438a522cbaee4261187c7dc22357a0",
+   "note": "The ground is Howard Saunders, An Illustrated Manual of British Birds, 1899, which is a book of that year. It says \"The eggs, 4–7 in number\", which matches the figure shown.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label over it claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The United States and Canada are marked “Breeds”, and Florida and Mexico “Winters”, for sentences of Wikipedia’s; the Caribbean, Guatemala and Bermuda are filled from a book of 1899. Each area is filled whole, which is more than the first line below says: for breeding it names only the north and middle of the United States. That land is drawn as its main part, without Alaska and Hawaii, which the lines below do not name. Of the Gulf Coast states only Florida is marked “Winters”. On the mainland south of the United States only Mexico and Guatemala are filled. Europe, with Great Britain and Ireland, is not filled: the bird is only a very rare stray there.",
+   "key_sha256": "6c47000df897ea60bf18f92fd208acfb8866f81c2ab46fe282de34ceadc5453a",
+   "note": "The note matches the map line ('Lives: Bermuda. Breeds: Canada, United States (main part). Winters: Caribbean, Guatemala, Florida, Mexico') and its sources: Wikipedia's 'breeding in Canada […]', 'all of Florida' and 'overwinters in ... Mexico', the 1899 book's 'West Indian Islands and Guatemala' and 'the Bermudas', and 'very rare vagrant […]'. It names no fill kind for the Bermuda area it attributes to the book, so it claims nothing more than the grounds show.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Botaurus lentiginosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "The booming call",
+   "key_sha256": "5e665b93658ab62d4fda5de3cc4354de6b07a298d6679123ca802ba854207e0d",
+   "note": "The grounds say the male has \"a loud […]\". The rest of the section describes that call, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s5",
+    "wp:lead/p2/s2",
+    "nest4",
+    "wp:Behavior/p1/s6"
+   ]
+  }
+ ]
+}

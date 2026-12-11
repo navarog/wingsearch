@@ -1,0 +1,83 @@
+{
+ "bird": "Phoenicurus fuliginosus",
+ "fills": [
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BTN",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LAO",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "lives",
+   "words": "Afghanistan, Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Pakistan, Thailand, and Vietnam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

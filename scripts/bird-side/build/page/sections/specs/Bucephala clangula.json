@@ -1,0 +1,820 @@
+{
+ "bird": "Bucephala clangula",
+ "slug": "common-goldeneye",
+ "name": "Common Goldeneye",
+ "sources": {
+  "wikipedia": "Common_goldeneye",
+  "wikidata": "Q29865"
+ },
+ "why": [
+  "The lead is the eye: Wikipedia says the duck has its name from its eyes, which are golden-yellow, and the 1903 book gives the male of the American bird an iris of that colour and lists a name made from it. The book’s picture beside the lead is the head, with the eye and the white patch.",
+  "Where the sources give numbers they are drawn: male against female, the article’s wings against the 1903 book’s, and the three shares of the prey. The book speaks of the bird of America only, and every line that tells its words says so; the lands of Europe and Asia rest on the article. Habitat was thin and stands with Range under “Where it lives”."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf409-fig649",
+  "alt": "An old black-and-white picture of a duck’s head and neck, seen from the side and facing left. The head is dark and puffy, with a pale eye, a dark bill and a round white patch between the two; the neck below it is white.",
+  "credit": "From Coues, 1903, p. 929, in the upper part of the page. The caption names L. A. Fuertes, and the picture is signed “LAF”."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The golden eye",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The name of this duck comes from its eyes, which are golden-yellow.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book on North America’s birds gives the male an iris of golden-yellow, and lists “Brass-eyed Whistler” among the names of the American bird.",
+      "on": [
+       "male1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a sea duck of middling size. A similar duck, Barrow’s goldeneye, is its nearest relative.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "77–83",
+        "unit": "cm",
+        "as": "77–83 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "A grown male’s weight",
+       "stat": {
+        "id": "wt-m",
+        "fig": "1,000",
+        "unit": "g",
+        "as": "approximately 1,000 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "A grown female’s weight",
+       "stat": {
+        "id": "wt-f",
+        "fig": "800",
+        "unit": "g",
+        "as": "approximately 800 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s size",
+        "stat": {
+         "id": "len-m",
+         "fig": "45–51",
+         "unit": "cm",
+         "as": "45–51 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown female’s size",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "40–50",
+         "unit": "cm",
+         "as": "40–50 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its wings, spread, in a 1903 book",
+        "other": true,
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "Two sources side by side for the wings: Wikipedia’s article and a 1903 book on North American birds, whose span begins and ends lower."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male’s head is dark and shines greenish, with a round white patch under the eye. His back is dark too, and his neck and belly are white.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book on North America’s birds gives the grown male a head glossed mostly green, and a large spot, round or oval, before the eye.",
+      "on": [
+       "male1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown female has a brown head, and her body is mostly grey. The feet and legs are orange-yellow.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The 1903 book calls the American female’s head “snuffy-brown” and less puffy, gives her a white collar on the neck, and says she is smaller than the male.",
+      "on": [
+       "size2",
+       "size3",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Crustaceans",
+        "stat": {
+         "id": "f-crust",
+         "fig": "32",
+         "unit": "%",
+         "as": "about 32%",
+         "on": [
+          "wp:Food_and_feeding/p1/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Water insects, about",
+        "other": true,
+        "stat": {
+         "id": "f-ins",
+         "fig": "28",
+         "unit": "%",
+         "as": "28%",
+         "on": [
+          "wp:Food_and_feeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Molluscs, about",
+        "stat": {
+         "id": "f-moll",
+         "fig": "10",
+         "unit": "%",
+         "as": "10%",
+         "on": [
+          "wp:Food_and_feeding/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Each bar is a share of its prey, counted over the whole year."
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans”, and a beetle for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a diving bird and looks for its food under water. While it nests, its main prey is insects; on migration and in winter, crustaceans.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Here and there, water plants and the eggs of fish can matter as food as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "5 or 6 to 10–12 or more",
+        "to": "5 or 6 to 10–12 or more"
+       },
+       "whose": "The words of a 1903 book on North American birds."
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "28–32",
+        "unit": "days",
+        "as": "28 to 32 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Ducklings leave the nest after",
+       "stat": {
+        "id": "leave",
+        "fig": "24–36",
+        "unit": "hours",
+        "as": "about 24–36 hours",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Left to itself, it nests in a hole in a large tree, and it comes back there year upon year. It will readily take a nest box as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs of the American Golden-eye as smooth, rather glossy and pale greenish: anything from a clear sea-green to a dingy greyish green, “but not buffy”.",
+      "on": [
+       "nest2",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "Only the female sits on the eggs. After about one to two weeks of it, the male leaves her.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "sit1b",
+      "say": "The 1903 book has the American ducklings, in their down, dark sooty-brown above with white spots, and white on the cheeks and throat.",
+      "on": [
+       "young1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These ducks are aggressive and hold territories. Their courtship displays are elaborate.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A 1903 book calls the American bird an expert diver and a very strong flier.",
+      "on": [
+       "habits1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "As the young grow more independent, or once their mothers have left them, the broods of different females commonly start to mix.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A young goldeneye can fly once it is 55 to 65 days old.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Hawks, owls and eagles of various kinds may catch a goldeneye. Bears, weasels, mink and raccoons have preyed on females with their broods; so, even, have northern flickers and American red squirrels.",
+      "on": [
+       "wp:Predators/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "North America at large",
+       "to": "North America at large"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "a common winter Duck of the U. S.",
+       "to": "a common winter Duck of the U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "and somewhat farther S.",
+       "to": "and somewhat farther S."
+      },
+      "why": "a direction (“farther S.”): the book names no land south of the United States"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "N. to the limit of trees",
+       "to": "N. to the limit of trees"
+      },
+      "why": "a limit (“N. to …”): it says how far north the bird breeds, and names no land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "from the northern borders of the U. S.",
+       "to": "from the northern borders of the U. S."
+      },
+      "why": "a limit (“from …”): it says where the breeding lands begin; the United States is drawn for the book’s winter ducks"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “North America at large”, and the map fills the whole continent for it. For “a common winter Duck of the U. S.” the main part of the United States is marked “Winters”, whole. Three more stretches of the book’s words are not drawn; “About this map” lists them.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-SCT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Scotland"
+     }
+    },
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Scandinavia"
+     }
+    },
+    {
+     "area": [
+      "EST",
+      "LVA",
+      "LTU"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Baltic States"
+     }
+    },
+    {
+     "area": "RUS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "northern Russia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled whole, as one continent, from a book of 1903 that says “North America at large”; for the same book the main part of the United States is marked “Winters”. The first line below names less of the continent: Canada and the north of the United States. On the map Canada keeps the book’s “Lives”, and the north of the United States is not marked by itself. Scotland, Norway’s main part and Sweden (for “Scandinavia”), Estonia, Latvia and Lithuania (for the Baltic States) and Russia are marked for a sentence of Wikipedia’s. Each is filled whole, though of Russia the sentence names only the north. No land is marked “Breeds”, though the first line below tells of the breeding home. Outside the United States no winter land is drawn: the lines below name none.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding home is the taiga. It is found on forest lakes and rivers of the boreal north: right across Canada, in the north of the United States and of Russia, and in Scandinavia, Scotland and the Baltic States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migrant. Most birds spend the winter at milder latitudes, on sheltered waters by the coast or on open waters inland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book finds the American Golden-eye in North America at large. In the north, it says, the bird stays all year, or is only driven south from its summer home when the waters freeze.",
+      "on": [
+       "nest1",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The same book calls the American bird a common winter duck of the United States and somewhat farther south, and has it breed mostly in high latitudes, north to the limit of trees.",
+      "on": [
+       "nest1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "North America’s duck hunters killed around 188,300 goldeneyes a year in the 1970s.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Clearance and pollution have degraded the places where it breeds and the places where it winters.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1903 book writes of the American bird’s “whistling wings”. American Whistler, Whistle-wing, Jingler and Merry-wing are among the names it lists for the bird.",
+      "on": [
+       "habits1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The 1903 book finds the American bird “very handsome”, but its meat “rank and fishy”.",
+      "on": [
+       "habits1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Some of the tree holes it nests in were made by large woodpeckers: black woodpeckers or pileated woodpeckers. Others were left where a limb broke.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Bucephala, the name of its genus, is taken from boukephalos, Ancient Greek for “bullheaded” or “large-headed”. It points to the bulbous shape of the bufflehead’s head.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book lists Bull-head, Great-head and Iron-head among the names of the American bird.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its second name, clangula, comes from clangere, a Latin word meaning “to resound”. Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758; his name for it was Anas clangula.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book treats the bird of America under the name “C. clan'gula america'na” and calls it the American Golden-eye.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Today two subspecies are recognised. The bill of the one called americana is longer and thicker than that of the other, clangula.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Brood parasitism happens quite commonly among goldeneyes, and less often with other kinds of duck.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the article names the thing without saying what it is, and no source in hand explains it; a child of ten could not read the line"
+  },
+  {
+   "say": "Red-necked grebes, common loons and other goldeneye mothers have been known to kill goldeneye young, as rivals.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "grim, and the page ran long; the animals that prey on the bird stand under Behaviour"
+  },
+  {
+   "say": "Yet in North America the goldeneye is known to gain, for a short while, when lakes turn acid.",
+   "on": [
+    "wp:Conservation/p1/s4"
+   ],
+   "why": "the page passed 60 statements; the sentence gives no reason, and a child could not make sense of it without one"
+  },
+  {
+   "say": "It is one of the birds covered by AEWA, an agreement on conserving the migratory waterbirds of Africa and Eurasia.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "a treaty’s name and little more; Conservation keeps the hunters’ count and the damage to its waters"
+  },
+  {
+   "say": "The goldeneyes killed in the 1970s were a little under 4% of all waterfowl killed in Canada in those years, and under 1% in the US.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "the page ran long; the count for one year says enough"
+  },
+  {
+   "say": "On average an egg is 58.1 to 60.6 mm long and 42.6 to 44.0 mm across, and weighs 61.2 to 66.6 g.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; the colour of the eggs, in the 1903 book’s words, tells a child more"
+  },
+  {
+   "say": "The 1903 book gives the egg’s size as “2.20–2.40 × about 1.70”.",
+   "on": [
+    "nest2"
+   ],
+   "why": "bare figures without a unit: they could only be quoted, and a child could not read them"
+  },
+  {
+   "say": "The 1903 book’s length for the American bird is 17.00–20.00 inches, which is 43.2–50.8 cm.",
+   "on": [
+    "len"
+   ],
+   "why": "the page passed 60 statements; it agrees with Wikipedia’s sizes for male and female, so the ruler keeps the book’s wings, which differ"
+  },
+  {
+   "say": "The 1903 book also measures the wing, the tail, the tarsus, the middle toe and the bill.",
+   "on": [
+    "size3"
+   ],
+   "why": "bare figures without a unit, shown only as a long quotation; too fine for this page"
+  },
+  {
+   "say": "The 1903 book gives the American male a bill that is black or greenish-dusky, and orange feet with dusky webs and black claws.",
+   "on": [
+    "male1"
+   ],
+   "why": "Size and look has four tiles; the eye, the gloss and the spot are told"
+  },
+  {
+   "say": "The 1903 book says the American female’s bill is usually varied with yellowish at the end.",
+   "on": [
+    "size2"
+   ],
+   "why": "Size and look is full"
+  },
+  {
+   "say": "More names from the 1903 book’s heading: American Garrot, American Morillon, Whistle Duck, Whiffler, Copperhead, Cub-head or Cob-head, Cur.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page shows eight of the heading’s names already; the heading does not say what these mean"
+  },
+  {
+   "say": "Linnaeus first gave Europe as the type location, and in 1761 he narrowed it to Sweden.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "“type location” would need explaining; not for a child of ten"
+  },
+  {
+   "say": "Its genus Bucephala holds three species; Spencer Baird, an American naturalist, set it up in 1858.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps what the two names mean"
+  },
+  {
+   "say": "Linnaeus’s description stands in his Systema Naturae, in its tenth edition.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; the year and the first name are told"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird: the 1903 book’s account stands under “C. clan'gula america'na”, the American Golden-eye, which the data file calls the American form of the card’s species. What the book says, it says of the bird of America, and every line that tells the book’s words says so (“the American bird”, “a 1903 book on North America’s birds”). The lands of Europe and Asia rest on the article alone.",
+  "The size: Wikipedia’s sentence gives 45–51 cm for grown males and 40–50 cm for grown females and does not call the figure a length; the rows of the ruler say “size”. The 1903 book’s length of 17.00–20.00 inches (43.2–50.8 cm), with the female at about the lower end, agrees and is not shown; it is among the candidates.",
+  "The wingspan: Wikipedia gives 77–83 cm, the 1903 book an extent of 27.00–32.00 inches, which is 68.6–81.3 cm: lower at both ends. Both stand on the ruler, each named. Wikidata’s 0.7 metre (its source is a paper on flight speeds) lies below Wikipedia’s span and inside the book’s; it is not shown. The card prints 73.",
+  "The weight: Wikipedia’s approximate 1,000 g for males and 800 g for females are shown. Wikidata’s 1 kilogram (male) and 800 gram (female) agree and are not shown.",
+  "The clutch: the article gives no number of eggs. The figure is the 1903 book’s own words, “5 or 6 to 10–12 or more”, said of the American bird; the book calls the eggs indefinitely many.",
+  "The white patch: the article puts the male’s round white patch under the eye; the 1903 book puts a large round or oval spot before the eye and does not name its colour in that sentence (it adds that there is no white behind the eye). Both are shown, each as its source’s; the book’s line does not call the spot white.",
+  "The male’s head in the book: the line first said “the male of the American bird”. A second reader would not take the book’s description of the grown male for the American bird’s from the passage and the heading alone, so the line now says only that the book is one on North America’s birds, which its title carries.",
+  "The legs and feet: the article’s sentence on their colour follows the one on the female and says “their”; the page gives the colour without saying whose. The 1903 book gives the American male orange feet and says the female’s are as his.",
+  "The shares of the prey: the article’s sentence sets “about” before the first of its three figures. The names of the second and third rows carry the word too, on the reading that it is meant of all three.",
+  "The food pictures: “insects” is taken out of the article’s “aquatic insects”, so that the picture stands under a pair a reader has held (a beetle for “insects”); the next sentence of the article names insects by themselves as the main prey while nesting. The ruler’s row says water insects. Molluscs have no picture in the build and stand on the ruler only.",
+  "The male’s leaving: the article gives the time after which the male leaves the sitting female in figures, with “about”; the page writes the figures as words (“about one to two weeks”).",
+  "The map, North America: the book’s first words of range are “North America at large”. A bare name of the continent fills the continent, which the map’s set has as an area, as the Canada Goose’s and the Belted Kingfisher’s pages of this half do for the same book’s words. The fill takes in Greenland, Mexico, Central America and the Caribbean, which no source of this page names for the bird; the line under the map says that the continent’s fill is more land than the lines below name.",
+  "The map, the United States: the book’s “a common winter Duck of the U. S.” marks the United States (main part) as “Winters”, as the rulings of 7 Dec 2026 draw a book’s “U. S.”; Alaska and Hawaii are not marked for it. The book also has the bird breed from the northern borders of the U. S., and the article has it in the northern United States: neither is drawn, since the land carries the winter mark and the words name a limit or a part. The line under the map says so.",
+  "The map, Canada: the article’s sentence names Canada, but as “Lives” it would only say the book’s fill again (the generator refuses that), and the sentence itself says “found”, not “breeds”; the sentence before it says only that the taiga is where the bird breeds. So Canada keeps the book’s “Lives” and no land is marked “Breeds”.",
+  "The map, Europe and Asia: filled for one sentence of the article, as “Lives” (the sentence says the birds are found there). Scotland is its own area. “Scandinavia” is drawn as Norway’s main part and Sweden (the row “Scandinavia” of the rulings of 7 Dec 2026, and ruling 1: a land of Europe as its main part). “The Baltic States” fills Estonia, Latvia and Lithuania: one name that holds three areas of the set. “Northern Russia” fills Russia whole by the clause “part”: the set has no area for the north of Russia, and the north is no small part of the land; the line under the map says that the sentence names only the north.",
+  "The map, not drawn: the book’s “somewhat farther S.” (a direction), “N. to the limit of trees” (a limit) and “from the northern borders of the U. S.” (a limit) are listed in “About this map”. “Resident northerly or only forced S.” and “high latitudes” are told in the Range lines and not listed there: directions, no place. The line under the legend first said that the box lists the book’s other words of place; a second reader doubted it for those two, and it now says that three more stretches are not drawn.",
+  "The line under the map first said that the lines below name only Canada and the United States of the continent; a second reader read that false, since the book’s own line below says North America at large. It now says so of the first line alone.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a Red List status; the generator found none that speaks of one.",
+  "The names for the wings: the 1903 book’s heading has “American Whistler” and “Brass-eyed Whistler”, and no bare “Whistler”. A second reader doubted a first wording with the bare name; the fun fact now gives “American Whistler”. That these names come from the whistling wings is not said by the book, and the page does not say it.",
+  "Brood parasitism: the article says it is quite common among goldeneyes and less frequent with other duck species, and does not say what it is or which way it goes with the other ducks. Not shown; among the candidates.",
+  "The picture: the cut is signed “LAF”, and the packet’s line of the figure reads L. A. Fuertes in the caption. The book’s lettering under the figure is no passage of the proved data, so the page shows no caption. The leaf’s second figure is another bird’s and is not used.",
+  "Not used from Wikidata: the range map image (it names no source, and a page reads nothing from a map of someone else’s), the wingspan and the two masses (see above).",
+  "Length: 58 statements and about 1,250 words on the face, above the guide’s aim; the map with its legend and its lines takes about 370 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

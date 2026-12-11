@@ -1,0 +1,787 @@
+{
+ "bird": "Prunella modularis",
+ "slug": "dunnock",
+ "name": "Dunnock",
+ "sources": {
+  "wikipedia": "Dunnock",
+  "wikidata": "Q26698"
+ },
+ "why": [
+  "The lead is the dunnock’s family life: the article gives most of its room to it (a female with more than one mate, two males feeding at one nest, broods of mixed fathers), and nothing else it tells is as much this bird’s own. How pairs and trios share the care stands there too. The wing-flicking behind the old name “Shuffle-wing” stands under Behaviour.",
+  "The 1899 book carries what the article lacks: the food list, the places of the nest, the eggs’ size and date, the country names, the cuckoo belief, and Europe and Norway on the map. Habitat is thin and stands with Range under “Where it lives”. Conservation has the status and one line of the book’s, since the article is silent on numbers and threats."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf229",
+  "alt": "An old black-and-white engraving of one small bird perched on a thin twig with a few leaves, seen from the side and facing left. It has a short, thin, pointed bill, dark streaks on its head, back and wings, and a plain breast; faint bushes are sketched behind it.",
+  "credit": "From Saunders, 1899, p. 93, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "One nest, two males",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "At a dunnock’s nest it is common to see three grown birds bring food to the chicks: one female and two males.",
+      "on": [
+       "wp:Mating_systems/p1/s7"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A female often breeds with two males at once, or with more. Among birds that is quite rare.",
+      "on": [
+       "wp:Mating_systems/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3",
+      "say": "Chicks that hatch together in a nest are often the young of different fathers. DNA tests have shown it.",
+      "on": [
+       "wp:Mating_systems/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "In a pair, male and female care for the young at about the same rate. In a trio, the female and the top male do more for the chicks than the second male does.",
+      "on": [
+       "wp:Parental_care_and_provisioning/p1/s2",
+       "wp:Parental_care_and_provisioning/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13–14.5",
+        "unit": "cm",
+        "as": "typically measures 13–14.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "The length an 1899 book gives",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is about as big as a robin. Its back is brown with blackish streaks, its underside brownish, and its bill fine and pointed.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It looks somewhat like a small house sparrow. Like the sparrow, it is drab, and that plain look may be a camouflage that evolved to save it from being hunted.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown bird’s head is dull grey, and male and female are coloured alike. Young birds have browner heads, looser and fluffier feathers, and streaks that show more all over.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1899 book describes the grown male: head and nape slate-grey with brown streaks, chin, throat and upper breast slate-grey too, belly dull white, legs and feet yellowish-brown.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book lists its food: spiders, small beetles and other insects, worms and seeds. In severe weather it adds any crumbs and sweepings it can get near houses.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It usually feeds on the ground, where it often looks for the animals called detritivores. It will take seeds too, above all in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "typically lay three to five unspotted blue eggs",
+        "on": [
+         "wp:Nest/p1/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "4–6 blue eggs",
+         "to": "4–6 blue eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built low down, in a bush or in a conifer. It is mostly twigs and moss, with a lining of something soft: wool, say, or feathers.",
+      "on": [
+       "wp:Nest/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book finds the nest seldom far from the ground: generally in hedge-rows and tangled bushes or among heaps of dry sticks, less often in ivy. Roots and green moss go into it, the book says, with a lining of hair and wool.",
+      "on": [
+       "nest3",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are blue and have no spots.",
+      "on": [
+       "wp:Nest/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "quote": "size1",
+      "from": "the 4–6 blue eggs",
+      "to": "being reared in the season."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Dunnocks flick their wings again and again, most of all in quarrels over territory or when they compete for mates. No other small brown bird of about that size in Europe does so.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The habit gave rise to an old nickname, “shufflewing”. An 1899 book writes it “Shuffle-wing” and says the name comes from the bird’s peculiar action.",
+      "on": [
+       "wp:Description/p1/s7",
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Dunnocks hold territories, and may fight other birds that come too near their nests. Males sometimes share one territory under a strict order of rank. The top males tend to be the older birds, and birds in their first year usually rank below them.",
+      "on": [
+       "wp:Territoriality/p1/s1",
+       "wp:Territoriality/p1/s2",
+       "wp:Territoriality/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its main call is a shrill “tseep”, kept up for a long time, with a short, weak trill. The call gives the bird away; otherwise it is easy to overlook.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Its song is a quick, sweet warble with a thin, tinkling sound. An 1899 book on British birds says the short song begins “even in our islands” as early as February, and may be heard all through the winter in the south of Europe.",
+      "on": [
+       "wp:Description/p2/s2",
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "Throughout Europe, south of the Baltic, it is generally distributed in summer",
+       "to": "Throughout Europe, south of the Baltic, it is generally distributed in summer"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "The book names Europe and narrows it at once: south of the Baltic, and down to the north of Spain. Europe is one area of the map’s set and is filled whole, the Faroe Islands too. That is more land than the book means.",
+       "on": [
+        "nest1"
+       ]
+      }
+     },
+     {
+      "area": "su-NOR",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "In Norway the Hedge-Sparrow breeds",
+       "to": "the limit of forest growth"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "eastward it occurs sparingly",
+       "to": "large numbers passing by Heligoland"
+      },
+      "why": "“eastward … up to” gives a direction and a limit, a line of latitude in a range of mountains; by Heligoland the birds are only passing"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "down to the northern districts of Spain",
+       "to": "have not yet been seen"
+      },
+      "why": "“down to” marks a limit of the summer lands; Portugal is named for one valley only; of Southern Spain the book says that no eggs had been seen"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat2",
+       "from": "along the northern shores of the Mediterranean",
+       "to": "to the islands and to Algeria"
+      },
+      "why": "a coast, and islands that the book does not name; of Algeria the book says no more than that the bird wanders there"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat2",
+       "from": "in winter in Arabia Petræa",
+       "to": "in winter in Arabia Petræa"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest2",
+       "from": "Its south-eastern breeding limit",
+       "to": "the Caucasus"
+      },
+      "why": "a limit, and a range of mountains"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book has the bird there in summer south of the Baltic and down to the north of Spain. The British Islands, where the book calls the bird resident, the bleakest of the Outer Hebrides and the Shetlands excepted, have no fill of their own: they keep the fill of Europe. Lebanon is marked for a sentence of Wikipedia’s; the book names “the Lebanon” too, citing Canon Tristram for the bird as resident there. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "nest1",
+     "habitat2",
+     "range2",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Asian Russia"
+     }
+    },
+    {
+     "area": "LBN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Lebanon"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Iran"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899, but for Russia in Asia, Lebanon, Iran and New Zealand, which are marked for words of Wikipedia’s. Europe is filled whole, the Faroe Islands with it: more land than the book means. The British Islands, where the 1899 book’s line below has the bird resident, are not marked apart from Europe. Russia in Asia is filled whole, though the first line below only has the bird’s range run into it; Iran is filled whole, though that line names its north. The Caucasus, named in the same line, is not filled: the map fills no range of mountains. Of south-west Asia only Lebanon and Iran are filled.",
+    "of": [
+     "map1",
+     "map1w",
+     "map3",
+     "mapw1",
+     "mapw4",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The dunnock is found all through temperate Europe and on into the Asian part of Russia. Its range also reaches into south-west Asia, including the Caucasus, northern Iran and Lebanon.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "People brought dunnocks to New Zealand on purpose in the 1800s. Today they are common there and spread widely over the country, and they live on some of its offshore islands too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1899 book calls it resident and generally distributed in the British Islands. From the greater part of its northern lands, Norway among them, the book has it move south in autumn, and along the northern shores of the Mediterranean it makes it a winter visitor.",
+      "on": [
+       "range2",
+       "habitat1",
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Among its favourite places are woods, shrubs, gardens and hedgerows. No other bird of the accentor family is as widespread, and it is the only one found commonly in temperate lowlands: the others live in uplands or, the Siberian accentor, in subarctic lowlands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1899 book found the bird generally distributed in the British Islands. In the Orkneys, it says, it had bred since 1887 and was increasing.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book tells of an old and popular belief, alluded to by Chaucer and, long after, by Shakespeare: that the cuckoo usually picks this bird to bring up its young. The book doubts whether the nests of the Meadow-Pipit and the Pied Wagtail are not greater favourites.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "For a male dunnock, being the boss brings no more chicks. Where males live as a group, fatherhood is usually shared equally among them.",
+      "on": [
+       "wp:Territoriality/p1/s3",
+       "wp:Territoriality/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says that Chaucer called this bird “Haysogge”, and that in Surrey it was known to that day as “Isaac”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Dunnock” is made of the English word “dun”, which means dingy brown or dark-coloured, and “ock”, a diminutive: a form for something little. The name first meant “little brown bird”.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Accentor”, the name of its family, is Latin of after the classical age. It is a word for someone who sings together with another person.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "English names it once had, largely out of use now: titling, hedge warbler, hedge sparrow and hedge accentor.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book heads its account “The Hedge-Sparrow” and calls the bird Accentor modularis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book says it is known by a variety of names, such as “Dunnock”, “Dykie”, “Smokie” and “Shuffle-wing”. Some well-meaning writers, it adds, name it the Hedge-Accentor, to show that it is no relative of the House-Sparrow.",
+      "on": [
+       "name1",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described the dunnock in 1758 and named it Motacilla modularis. “Modularis” is Latin for “modulating” or “singing”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Not all dunnocks live so: there are plain pairs, males with several females, and pairs of males that hold a territory with several females; one female with more than one male is the most common way.",
+   "on": [
+    "wp:Mating_systems/p2/s2",
+    "wp:Mating_systems/p2/s3",
+    "wp:Mating_systems/p2/s4",
+    "wp:Mating_systems/p2/s5"
+   ],
+   "why": "the page ran long; the lead keeps to the one way that is the most common"
+  },
+  {
+   "say": "A male gives the young as much care as matches his success at mating.",
+   "on": [
+    "wp:Mating_systems/p1/s7"
+   ],
+   "why": "the page ran long, and it is hard for a child of ten"
+  },
+  {
+   "say": "Today its genus is Prunella, a name that goes back to a German word for the bird, a small form of the word for brown.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the page ran long; Its names keeps the English names and the first describer"
+  },
+  {
+   "say": "An 1899 book: this bird’s nests are easily found and watched, which helped the cuckoo belief along.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the fun fact keeps the belief and the book’s doubt"
+  },
+  {
+   "say": "A mating is over in a tenth of a second, and a bird may mate over a hundred times in one day.",
+   "on": [
+    "wp:Mating_systems/p1/s6"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "A male pecks at the female before mating, so that a rival’s sperm is thrown out.",
+   "on": [
+    "wp:Mating_systems/p1/s5"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Where food is plentiful a female’s territory shrinks a great deal, and a male can more easily keep her to himself; where food is scarce the territories grow and the females gain.",
+   "on": [
+    "wp:Mating_systems/p3/s2",
+    "wp:Mating_systems/p3/s3",
+    "wp:Territoriality/p3/s4",
+    "wp:Territoriality/p3/s5"
+   ],
+   "why": "hard for a child of ten; the lead keeps to what can be seen at a nest"
+  },
+  {
+   "say": "A study found that males tend not to tell their own young from another male’s, yet feed more when they are surer of being a father.",
+   "on": [
+    "wp:Parental_care_and_provisioning/p2/s1",
+    "wp:Parental_care_and_provisioning/p2/s2"
+   ],
+   "why": "the lead’s small line says as much in fewer words"
+  },
+  {
+   "say": "A female’s range is almost always hers alone; males that are close kin hardly ever hold a territory together.",
+   "on": [
+    "wp:Territoriality/p2/s1",
+    "wp:Territoriality/p2/s4"
+   ],
+   "why": "the page ran long; Behaviour keeps the order of rank among the males"
+  },
+  {
+   "say": "A brood may be raised by a female alone, by several females with one male’s help, or by several females and several males.",
+   "on": [
+    "wp:Parental_care_and_provisioning/p1/s1"
+   ],
+   "why": "a list of cases; Nesting keeps the pair and the trio"
+  },
+  {
+   "say": "One list accepts seven subspecies, another only three, and one study would make three species of the bird.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "The genus Prunella was set up in 1816 by Vieillot, an ornithologist from France.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "Its names is full"
+  },
+  {
+   "say": "An 1899 book measures the wing as 2·75 in.",
+   "on": [
+    "size3"
+   ],
+   "why": "the packet gives it only inside a quotation, not as a number with its unit; the length is shown"
+  },
+  {
+   "say": "An 1899 book cites Canon Tristram for the bird as resident in the Lebanon, and Von Heuglin for a winter bird in Arabia Petræa.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the map and its box carry both places; Range has three tiles under the map"
+  },
+  {
+   "say": "An 1899 book: Mr. Tait found it nesting in the valley of the Douro, in Portugal; in Southern Spain its eggs had not yet been seen.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a detail of two lands; the box “About this map” shows the words"
+  },
+  {
+   "say": "An 1899 book places the south-eastern limit of breeding at the Caucasus, with an “appears”.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article names the Caucasus too; the first Range line has it"
+  },
+  {
+   "say": "An 1899 book: back and wings rufous-brown with umber streaks; a narrow but distinct bar on the wing; sides and flanks pale reddish-brown with dark streaks; bill brown.",
+   "on": [
+    "size2"
+   ],
+   "why": "the small line on the male is long enough"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Dunnock”, the revision of 18 November 2026: no sentence gives one, nor any list, table or caption. Wikidata, item Q26698, as it stood on 20 November 2026: no mass. Saunders, 1899, pp. 93–94: none."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia has 13–14.5 cm with “typically”; the 1899 book’s 5·5 inches are 14.0 cm and lie inside that span. Both stand on one ruler.",
+  "The wingspan: the article gives none. Wikidata’s 0.21 metre (its source is a paper on the flight speeds of birds) is shown and named as Wikidata’s; the card prints 20 cm.",
+  "The clutch: Wikipedia has three to five with “typically”, the 1899 book “4–6”. Both are shown. Wikidata’s “litter size” is 4.9, by its look a mean: not shown.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 14 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "The egg’s size stands only in the book’s own words, in inches, inside a quotation: the packet gives it as no number with a unit, so nothing is converted.",
+  "The food line names “detritivores” and does not say what they are: a second reader would not take a gloss that the article does not give.",
+  "The voice: the book’s “even in our islands” is kept in quotation marks; the book is a manual of British birds, and its islands are the British ones.",
+  "The lead: the family life (a female and two males at a single nest) is taken as what the bird is known for, by the room the article gives it. The wing-flicking and the plain brown look stand under Behaviour and under Size and look.",
+  "The second fun fact rests on one sentence: fatherhood is as a rule shared evenly in a group of males, so that rank brings the top male no gain in young. Another part of the article ties a male’s share to how well he kept the female to himself; the page does not try to square the two.",
+  "The cuckoo: the belief is the 1899 book’s to tell and to doubt; the article says nothing of cuckoos. The names Meadow-Pipit and Pied Wagtail are written as the book writes them.",
+  "The heading’s name is written Accentor modularis, without the stress marks the book prints on it.",
+  "The map, Europe: the book’s words name Europe and narrow it (south of the Baltic, down to the north of Spain). They are taken as words of the kind the ruling of 7 Dec 2026 fills as Europe whole; that is the writer’s judgement. The set’s Europe holds Iceland, the Faroe Islands, all of Norway with Svalbard and Jan Mayen, Sweden and Finland: no source names any of them but Norway. Kind “Lives”, since the book says “distributed in summer”, not that it nests everywhere there.",
+  "The map, Spain and Portugal: neither has a fill of its own. The book has the bird in the north of Spain in summer; of the south it says that no eggs had been seen, and its next sentence makes “the latter country” a winter land (a second reader was not sure which country that is, so the page does not say it). “Lives” with the rest of Europe is true of Spain as a whole. Portugal is named for one valley, which the guide does not fill. The northern shores of the Mediterranean, the book’s winter land, show as “Lives” too.",
+  "The map, the British Islands: first filled “All year” (the United Kingdom and Ireland) for the book’s “resident … throughout the British Islands”. Three rounds of second readers would not have it: the name is that of neither area, and the United Kingdom holds the islands the book names as exceptions. The fill was taken out; both lands keep the “Lives” of Europe, and the lines under the legend and under the map say so. The map shows less than the book says there.",
+  "The map, Norway: filled as its main part (“Breeds”), by the ruling on lands of Europe; Svalbard and Jan Mayen keep the “Lives” of the filled Europe.",
+  "The map, Lebanon: first filled “All year” for the book’s “resident in the Lebanon”; a second reader doubted it (the book may mean the mountains, and it reports another man’s word). It is now marked “Lives” for the article’s sentence, which names Lebanon outright; the line under the legend says that the book names it too.",
+  "The map, Russia in Asia: filled whole for the article’s two words, by the clause for an end of a range; the sentence does not say how far into it the bird goes, and the map shows far more land than the bird can be thought to hold.",
+  "The map, New Zealand: filled for the article’s sentence on the birds brought there; they are widespread in the country, so the fill is by the clause “named”, not left out as a cut-off population.",
+  "The map, not filled: Algeria (the book has the bird wandering there; a far land that only the old book names, which the ruling of 7 Dec 2026 leaves plain), Arabia Petræa and the Caucasus (no area of the set), Heligoland (birds passing), south-west Asia as a whole. The book’s exceptions in the British Islands (the bleakest of the Outer Hebrides, the Shetlands) are named in the line under the legend and not in “About this map”: their line there was doubted three times and taken out.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article names no status.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": []
+}

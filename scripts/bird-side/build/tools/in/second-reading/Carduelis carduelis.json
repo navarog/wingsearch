@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "CARDUELIS ELEGANS. Goldfinch."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Quotation marks and the apostrophe in the print are curly, as in the words; the print sets a space after the opening mark, which is only width of space.",
+   "words": "How vast must be the numbers annually captured of this bird may be inferred from a passage in Mayhew’s ‘London Labour and London Poor,’ which states that 200 persons gain a livelihood by capturing Goldfinches, Linnets, and other birds, which in nearly every instance are sold to the metropolitan poor."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "With us the Goldfinch is a stationary bird; still great accessions to the numbers of those always resident in this country arrive from the Continent."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Every observer of nature who resides on the Sussex coast will tell you that Goldfinches arrive in considerable numbers from the south during their vernal flights in March or April, and that these foreign birds are larger and finer than those bred in the neighbourhood of London."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "After the breeding-season is over, the Goldfinches roam about in companies of from eight to ten in"
+  },
+  "nest2-2": {
+   "same": true,
+   "words": "number, and sometimes assemble in small flocks."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Independently of the British Islands, over which the bird is generally distributed, the Goldfinch inhabits all parts of the Continent, from Norway, Sweden, and Russia to the Mediterranean and Black Seas; it is also found in Northern Africa, Asia Minor, and Persia, but not in India, its place there, or rather in the Himalayas, being supplied by another and equally interesting species, the Carduelis caniceps."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "The history of the Goldfinch would be incomplete without an allusion to its capacity for receiving instruction, and the consequent readiness with which it may be taught many amusing tricks, such as drawing up water for itself, raising the lid of a small box to obtain the seeds within, feigning death, &c."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The nest of the Goldfinch is placed indifferently among the trees of orchards, gardens, and plantations, at various heights, according to the suitability of the sites that occur, sometimes among the very topmost branches."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The first letter of 'near' (before Cookham) is slightly broken in the print but reads as n.",
+   "words": "A very beautiful nest, taken at Formosa, near Cookham, in Berkshire, in July 1860, was placed on one of the loftiest branches of a tall sycamore, and was curiously interwoven between the slender forks of the extremity of the branch; the interior was deep, the walls somewhat thick, and the whole presented a round and compact appearance."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The eggs, four in number, were of a pale greenish stone-colour, somewhat faintly blotched with light reddish purple, the blotches becoming more numerous towards the larger end, and having among them a few very distinct patches of rich umber."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "Not read for certain: the mark after 'lichens' stands at the very right edge of the cut-out and is small; it looks like a comma (as the words have) but a full stop cannot be fully excluded. Everything else agrees.",
+   "words": "Mr. Macgillivray describes the nest as resembling that of the Chaffinch in form, but as being more elaborately interwoven with wool and hair,—the exterior being composed of moss and lichens, and occasionally thread, twigs, and other substances; the interior, of the down of various plants, cotton, and such other delicate filaments as the bird meets with."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "Mr. Salvin mentions that at Djendeli, in the Eastern Atlas, the Goldfinch builds a neat nest, composed almost entirely of the flowers of the tamarisk."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "They now affect open upland districts, commons, sterile wastes, and all situations suited to the growth of their favourite thistle, groundsel, and plantain. This food, however, is not suitable for the young, and they are accordingly fed with caterpillars and other insects; hence considerable good must be effected by these birds during the breeding-season."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "I have already spoken of its prettiness, and I may add that its colouring is both harmonious and beautiful; its form also is graceful, elegant, and well-proportioned; the Goldfinch is, in fact, the gay gentleman of our smaller birds. In most instances where much decoration is given, it is usually confined to the male; but in the present case the two sexes are nearly alike."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The young birds of the year have the whole of the head, neck, back, and sides of the chest of a nearly uniform greyish brown; in other respects they resemble the female; the black of the head begins to appear about the middle of September, and the red towards the end of that month."
+  }
+ }
+}

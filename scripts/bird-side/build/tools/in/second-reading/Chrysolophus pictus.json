@@ -1,0 +1,50 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "THAUMALEA PICTA. Golden Pheasant."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is set as a capital A followed by small capitals (ALTHOUGH), the opening of the article; taken as type style. A speck stands after 'it' in 'characterized it as'; a mark on the paper.",
+   "words": "Although this beautiful bird has been a denizen of our aviaries for upwards of a hundred years, we know no more of its history or of the districts of China it inhabits than we did when the illustrious Swede characterized it as Phasianus pictus; and what Latham wrote respecting it half a century ago is all that can be said about it at the present day."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It is reported to frequent the northern rather than the southern portion of China."
+  },
+  "size1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "and spurious wing blackish brown",
+     "picture_has": "and spnrious wing blackish brown",
+     "class": "letter"
+    }
+   ],
+   "note": "Not certain. Opened three times: the third letter of 'spurious' at the head of the seventh line does not look like the other u's of the page; it looks like an n, as if the letter u had been set upside down. At the size of the cut-out I cannot settle it, so I do not call it the same. Everything else agrees, read line by line. A dot stands at the baseline after 'greater' (before 'coverts') and looks like a full stop; I take it for a speck on the paper, because like specks stand before 'mottled' (twice), after 'brown,' in 'primaries dark brown, with' and under the o of 'orange-brown'.",
+   "words": "The head of the male is ornamented with a silky crest of fine amber-yellow feathers, those at the back of the head and neck being much prolonged, square at the ends, and of a rich orange-red, with a transverse narrow bar of blackish blue at the tip; at the will of the bird, these feathers are capable of being raised and brought forward, so as nearly to meet at the front of the neck; the feathers of the upper half of the back are of a dark glossy green, bordered at their rounded tips with a narrow band of velvety black; lower part of the back and rump rich wax-yellow; wing-coverts mottled dark brown and chestnut; greater coverts and spurious wing blackish brown with deep buff shafts and a line of the same hue along the margin of the outer web; primaries dark brown, with a broad band of pale buff along the basal two-thirds of the outer web, beyond which the apical portion of the shaft becomes of the same tint; secondaries dark brown, mottled with chestnut on their outer margins; tertiaries deep rich blue; cheeks flesh-coloured, sparingly clothed with feathers of the same tint; throat light orange-brown, all the under surface intense scarlet; upper tail-coverts long, narrow, of a rich crimson, and falling down on each side of the tail; two centre tail-feathers deep or blackish brown, mottled with numerous irregularly shaped blotches of buffy brown arranged in a series of diagonal rows; the remaining tail-feathers crossed diagonally with alternate wavy bands of dark and buffy brown, which become deeper in colour and less diagonal as the feathers recede from the centre; all the tail-feathers of a light buff at their extremities; irides orange; bill yellow at the tip, horny at the base; feet pale yellow.",
+   "then": "corrected: enlarged to 500 %, the third letter of “spurious” is ill printed: two stems whose join cannot be told for certain (a u, or a u set upside down); the passage now ends before the clause that holds the word (“greater coverts and … outer web”), and a passage of its own begins after it; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Six printed lines, clean and legible throughout. The words begin at 'The head of the male' and end at 'chestnut'; the print goes on after it with ' ; greater coverts and', which was not compared. Hyphens in 'amber-yellow', 'orange-red', 'wax-yellow', 'wing-coverts', every comma and semicolon, and the spelling 'velvety' agree with the print.",
+    "words": "The head of the male is ornamented with a silky crest of fine amber-yellow feathers, those at the back of the head and neck being much prolonged, square at the ends, and of a rich orange-red, with a transverse narrow bar of blackish blue at the tip; at the will of the bird, these feathers are capable of being raised and brought forward, so as nearly to meet at the front of the neck; the feathers of the upper half of the back are of a dark glossy green, bordered at their rounded tips with a narrow band of velvety black; lower part of the back and rump rich wax-yellow; wing-coverts mottled dark brown and chestnut"
+   }
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'yellowish' is divided at a line end (yel-lowish).",
+   "words": "The female is rusty brown, barred on the head, neck, and back with very dark brown, which markings become much smaller and irregular on the lower part of the back and upper tail-coverts, where the lighter hue becomes freckled with dark brown; wings dark brown, banded with reddish buff; under surface yellowish buff, banded on the neck with narrow, and on the flanks with broad, bands of blackish brown; tail crossed by alternate and irregular diagonal bands of black and greyish buff, which are broad and conspicuous on the central feathers, but become narrower and more regular on the lateral ones; irides hazel; feet like those of the male, but somewhat paler."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The accompanying Plate, in which the figures are about two-thirds of the natural size, will give a good idea of the great difference in the colouring of the sexes."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Nine printed lines, legible throughout. The print has 'outer web ;' before the first word given, not compared. Three places to mention, none read as a difference: (1) 'upper tail-coverts' is divided at the end of the fourth line as 'tail-' / 'coverts', so the print cannot itself show whether the hyphen belongs to the word; the words give 'tail-coverts', and the print has 'tail-feathers' with a hyphen, undivided, three times. (2) There is a small dark speck under the 'o' of 'brown' in 'orange-brown'; it looks like a spot on the paper, not a printed mark. (3) There is a small speck between 'base' and the semicolon in the last line ('base ; feet'); it looks like a spot, the mark reads as a semicolon. The closing full stop after 'feet pale yellow' is printed.",
+   "words": "primaries dark brown, with a broad band of pale buff along the basal two-thirds of the outer web, beyond which the apical portion of the shaft becomes of the same tint; secondaries dark brown, mottled with chestnut on their outer margins; tertiaries deep rich blue; cheeks flesh-coloured, sparingly clothed with feathers of the same tint; throat light orange-brown, all the under surface intense scarlet; upper tail-coverts long, narrow, of a rich crimson, and falling down on each side of the tail; two centre tail-feathers deep or blackish brown, mottled with numerous irregularly shaped blotches of buffy brown arranged in a series of diagonal rows; the remaining tail-feathers crossed diagonally with alternate wavy bands of dark and buffy brown, which become deeper in colour and less diagonal as the feathers recede from the centre; all the tail-feathers of a light buff at their extremities; irides orange; bill yellow at the tip, horny at the base; feet pale yellow."
+  }
+ }
+}

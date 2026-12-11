@@ -1,0 +1,862 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Calypte anna",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other hummingbird lives all year round as far north as this one.",
+   "key_sha256": "9f467c9642c592a075b6141ec2caf57062efd2f58ece591fce942e3e511f457c",
+   "note": "The ground says the bird has \"the northernmost year […]\", and the line restates that faithfully.",
+   "rests_on": [
+    "wp:Northern_range_expansion/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Seattle it does not migrate: it lives through winters with long frosts, snow and high winds.",
+   "key_sha256": "97a0c2ba8360e24863af4d90a256ac9570acc79a69315b2e958a6a0096afc9df",
+   "note": "The ground says \"non-migrating residents […]\" who live through winter \"enduring […]\". \"Long frosts\" is a plain wording of the first part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 9.9–10.9 cm",
+   "key_sha256": "3ae3268a4f7619d9243cb4c29451e04355d183bb3599c232c351b3bd82eafe21",
+   "note": "The ground gives \"(9.9 to 10.9 […]\", so the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 12 cm",
+   "key_sha256": "916fa9af08e36f2d52ddfec24cc4152daba5108287d295a017b691c5444211c2",
+   "note": "The ground gives \"a wingspan of […])\". \"Wings, spread\" correctly names the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male’s crown and throat shine crimson to reddish pink; no other hummingbird of North America has a red crown. Without direct sun they can seem dull brown or grey.",
+   "key_sha256": "3b367f43f230f374254afbf26bdbf27a9b1fe2f240e1d5b92d02c753a68af0a7",
+   "note": "The grounds say the adult male has a \"crimson-red ... to a reddish […]\". They also say it is \"the only […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tiny parts of the feathers throw light back like half-open Venetian blinds, so the colours change with the angle of the light.",
+   "key_sha256": "572d20ca4335cb1fbbb8e55351d75d73fc83add0656395637b89b4e9cd9cd53f",
+   "note": "The ground says \"The barbules reflect […]\", and the colour \"varies ... with the changing […]\". \"Tiny parts of the feathers\" plainly renders barbules.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 2.8–5.7 g",
+   "key_sha256": "13cb7d84ead23aa1963a6b0dd26d191deb9966445a965505813a844e40946ae9",
+   "note": "The ground gives \"a weight range of ... (2.8 to 5.7 g)\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back is a shimmering bronze-green, its chest and belly pale grey, its flanks green.",
+   "key_sha256": "216ed9404c33cee09c44cbdfec2e56f3981c63dae8c133ab99f5426437de5d64",
+   "note": "The ground says \"an iridescent bronze […]\". The ground's \"They\" is taken as the species, as the line does.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is long, straight and thin.",
+   "key_sha256": "20f7f4f906d0796a33264fe694fcf78a808a5f870fecb3bc5fa1a1a7d1ca2137",
+   "note": "The ground says \"Their bills are […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and young males wear a dull green crown and a grey throat, with some red shimmer or none. Their dark tail is rounded, and its outer feathers are tipped with white.",
+   "key_sha256": "2224a2e1a24a5d8ed49aa6f4414a6aaadf623825af0936809c0e08729c818133",
+   "note": "The ground says \"Females and juvenile […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open woods, in places with shrubs and in mountain meadows.",
+   "key_sha256": "bf984b3a5debddf663b43a75f978f463096db2cc9a66cde772e9327e90e2af65",
+   "note": "Matches 'Open-wooded or […]'. Leaving out the Pacific coast range is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has taken to towns as well, and is a common sight in backyards and parks.",
+   "key_sha256": "6a46a284f22630e091cd3e7096ac8753986f3d2bdc1ff5aa2a13631d3805b57a",
+   "note": "Matches 'have adapted to […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the low ground grew hotter with the changing climate of the 21st century, the bird spread up into the cooler summers of California’s mountains, the Sierra Nevada among them, as high as 2,825 m.",
+   "key_sha256": "64ecae9eb6c95bbaf6bb8771ebfbdd1e6fc21e0c1716f60dd5d79e87cb5673a3",
+   "note": "Matches 'rising temperatures at […] California mountains 'such as the […]', and 'up to 2,825 metres'; 'as high as' keeps the 'up to'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks nectar from flowers with a long tongue that it can stretch out.",
+   "key_sha256": "a4c97cea6163cd71ab812c448bc2e6200eb73d6f452cf974c921f3e00747c3f5",
+   "note": "Matches 'feed on nectar […]'.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes insects, the sap of trees, and sugar water from feeders.",
+   "key_sha256": "faf96f024a394c95c0a589e658eb230fabf31f11fa5d8c80f01181ff24a4dc91",
+   "note": "Matches 'consumes tree sap […]'.",
+   "rests_on": [
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches insects on the wing, or picks them out of spider webs where they are stuck. Sometimes it even eats the spider.",
+   "key_sha256": "056e40921ff6455d5be4e7a0d946f4be2509fcaa567d9f93d76fe12a4e28baf4",
+   "note": "Matches 'capture flying insects […]'; the 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males that get plenty of protein in their food have more colourful crowns, and more shimmer in their head feathers, than males that get little.",
+   "key_sha256": "696f94ec2f4f75f69a9f84a018cd35dc87c26997d2f3ee4edcf7b7104ace39f9",
+   "note": "Matches 'elevated levels of protein ... more colorful crowns […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, across: 3.8–5.1 cm",
+   "key_sha256": "8ee839a716a07c1a55338aa6533305f1104c188c08b9373762141937236e3845",
+   "note": "The grounds say '3.8-to-5.1-centimetre ... diameter nest'; 'across' is the diameter, and the number, unit and span are the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: in a tree or a shrub, among vines, or on a wire or something else that people made.",
+   "key_sha256": "4ad49588d21407f262742b71b8eb2f9affde0aefbc8d2b5d28fc60e0ce596a6b",
+   "note": "Matches 'The female bird […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is round, of animal hair, downy feathers and plant fibres bound with spider silk. Chips of lichen hide the outside; now and then, flakes of paint or cigarette paper do.",
+   "key_sha256": "8d154dcf41810945e084294174e5d6c90d9cf87c07112218b6958bfb3b6756ee",
+   "note": "Matches 'round', 'plant fibers, downy […]' and 'occasionally ... paint chips and […]'. Leaving out the plant debris is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mother raises the young without help from the male. Nests are known from the middle of December to as late as June; when, depends on place and climate.",
+   "key_sha256": "d61b543a9d0d1e2855f9a2df578d5211123f14f057ca0f518f2027fde0abe484",
+   "note": "The grounds say \"The female raises […]\" and \"known to nest […]\". The line keeps the \"known to\" hedge and the dependence on place and climate.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls the bird the Anna Humming-bird. Its writer tells of a nest that his friend Thomas Nuttall saw on a low oak bush, the female sitting on it. Its two eggs were “pure white, of a nearly elliptical form, five-twelfths of an inch long”.",
+   "key_sha256": "5a9555e72734e973dd3f0795d9ad13cbc8128b963686e5a2474fe684965a4ba1",
+   "note": "The grounds date the book 1840–44, give the title \"ANNA HUMMING-BIRD\", name Nuttall as \"My good friend\" who saw a nest \"on a low oak bush… on which the female was sitting\", and describe the eggs as \"two in number, are pure white, of a nearly elliptical form, five-twelfths of an inch long\". The quoted words match the source.",
+   "rests_on": [
+    "H:s",
+    "nest1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nuttall gave him the nest: “very small, even for the size of the bird”, an inch and a half deep and an inch and a quarter across the mouth, outside.",
+   "key_sha256": "e9396793e6cfd4c2ce4169f34950ef91b2dfb587bd32c97623ae4f91a933c1ec",
+   "note": "The grounds say \"which he has presented to me\" and \"very small, even for the size of the bird, being an inch and a half in depth, and an inch and a quarter in breadth externally at the mouth\". The line's figures and its \"outside\" match.",
+   "rests_on": [
+    "nest2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most hummingbirds of the northern temperate lands do not sing in courtship; this male does. His thin, squeaky song, broken by chirps and buzzes, goes on for over 10 seconds.",
+   "key_sha256": "1270bd3389eb381af74139c42044558fcf804d13d5221613ec95c3210d6dfaab",
+   "note": "The grounds say \"Unlike most northern […]\" and \"thin and squeaky […]\".",
+   "rests_on": [
+    "wp:Song_and_courtship/p1/s1",
+    "wp:Song_and_courtship/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male can be seen diving above his territory, for show. When a female flies in, he climbs about 40 m, then dives over her.",
+   "key_sha256": "5c099cc885de169e851c1a95b4cf28479365277090a46196e368eb300fcf04bc",
+   "note": "The grounds say \"males can be […]\" and \"rises up about […]\". The line keeps \"about\" and \"for show\" renders \"display\".",
+   "rests_on": [
+    "wp:Song_and_courtship/p1/s3",
+    "wp:Song_and_courtship/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "dive1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nearing the bottom he reaches 27 metres a second on average: 385 times his body’s length each second. At the bottom his tail feathers make a sound that some describe as an explosive squeak.",
+   "key_sha256": "33b7b95b6d7936f8fa54d02661c4e80a65f3ff0762a5f00b473367653cf9d3d1",
+   "note": "The grounds say \"approaches the bottom […]\" and the sound is \"produced by the […]\"\".",
+   "rests_on": [
+    "wp:Song_and_courtship/p1/s5",
+    "wp:Song_and_courtship/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "torpor1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds short of body fat or of feathers can still live through freezing spells: they slow the rate at which their bodies use energy and go into a state called torpor.",
+   "key_sha256": "51efb2146f5f3e28700d6eb8e434115c8db5477aec0d6a8f0eb408f81e0dad69",
+   "note": "The ground says birds \"with inadequate stores […]\".",
+   "rests_on": [
+    "wp:Torpor/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled without Alaska and Hawaii. The book’s “Rocky Mountains towards California” names mountains and a direction, and is not drawn.",
+   "key_sha256": "7e876764265776f95a96cc666fdad9219369b2242eea392adb3871de40b7e56a",
+   "note": "The legend shows \"United States (main part)\" filled for \"found within the limits of the United States\" and lists \"Named in the book, not drawn: Rocky Mountains towards California\". The line describes exactly that.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on North America’s western coast, from southern Canada down to the north of Baja California. Inland it reaches western Texas, south-eastern Utah, the far south of Nevada, and southern and central Arizona.",
+   "key_sha256": "085ccbfa7d8c43cafd09e02c52c45d76a632056efede5ba1bcd956b34ab5f5db",
+   "note": "The ground says \"along the western […]\". The line matches each place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within that range it tends to stay all year.",
+   "key_sha256": "d9ddd4a333c50e352e20a27cbcd61b6b122766901da57fab2536066266b5bfb7",
+   "note": "The ground says \"They tend to […]\", and the line keeps the hedge \"tend to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Once it lived only in the scrub country called chaparral, in Baja California and California. During the 1960s and the 1970s it spread east to Arizona, and north to Washington, Oregon and British Columbia.",
+   "key_sha256": "8491afbaa53f1313cd1a10a820ba7b38fa0b8eccb6ba96030e150abead74785e",
+   "note": "The source says the range \"expanded northward to […]\". The date may belong only to the eastward spread, but the line gives it to both directions.",
+   "rests_on": [
+    "wp:Northern_range_expansion/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No one has counted, but a good share of the Pacific Northwest’s birds likely still fly south for the winter (as of 2017).",
+   "key_sha256": "e014d0e3ea6a04fdb6a52ab3a6532c1e57b6355a1c9ad51d757f977a34232b45",
+   "note": "\"Although quantitative data […]\": the hedge and the date are kept.",
+   "rests_on": [
+    "wp:Northern_range_expansion/p4/s3"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Least concern on the Red List too, as of 2021.",
+   "key_sha256": "e90d4c2b328ca9a5e707b89398416d38b3da66a7586098def5a8e5bdad8bcff4",
+   "note": "\"As of 2021, the ... IUCN Red List ... lists Anna's hummingbird […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "pop1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate of 2021 puts 8 million of these birds in Canada and the western United States; their numbers have been rising since 1970.",
+   "key_sha256": "fb81a358e3f9dcfe5fd4e31439fdc8d9ab2c284aef44035e515d16d22fee5a08",
+   "note": "\"According to a […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "pop1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the whole world the estimate is 9.6 million grown birds.",
+   "key_sha256": "5a30c92fcb3977fdcc372b583cb0710252c4a6473dc854a1c7f23683eb502d80",
+   "note": "\"The global population […]\": \"grown birds\" is a plain rendering of \"mature individuals\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1970s, garden plants near people’s homes, on the Pacific coast and in deserts inland, have given it more nectar and more places to nest. So it could breed farther north along the coast without migrating.",
+   "key_sha256": "12c7176763d614df6694a8d2c2673bf08c87b991e9c032317a24988258475477",
+   "note": "\"Since the 1970 […].\"",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its staying all year in the Pacific Northwest depends, among other things, on nectar feeders that people keep going in winter.",
+   "key_sha256": "5e4d2ce503db3ff57796751c63ff096fe54984bf6fe06d20106394deee19b202",
+   "note": "\"Year-round residence ... dependent on acclimation […]\": the line's \"among other things\" keeps the other factors.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight it can shake its body 55 times a second to throw off rain, or, in dry weather, pollen and dirt from its feathers.",
+   "key_sha256": "f019afac9fe12fe585cba0f3b37cd688ac00d5d628badf61c1f6025c9f1052de",
+   "note": "\"can shake their […].\"",
+   "rests_on": [
+    "wp:Pollination/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A single twist takes four hundredths of one second, and the head feels a force 34 times as strong as gravity.",
+   "key_sha256": "7dfe3d24eedb07d476e133c0f77d6daf79346cbde842510edc747fd97f4b2709",
+   "note": "\"Each twist lasts […].\"",
+   "rests_on": [
+    "wp:Pollination/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There is evidence that the flying bird charges itself with static electricity, so that pollen clings to its beak and feathers. That helps it carry pollen to hundreds of flowers in a day.",
+   "key_sha256": "a6423006ce8b215c29e52578084f722cf664b48ff4105a78ff422337d2624aa5",
+   "note": "\"There is evidence […].\"",
+   "rests_on": [
+    "wp:Pollination/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two cities have made it their official bird: Vancouver in British Columbia and Sedona in Arizona.",
+   "key_sha256": "fde7f403133d30ccdae254a25592c2e63f01c6008b69606f6cea47cbb4f2db25",
+   "note": "Grounds: \"the official city […]\". The line names the same two cities.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Anna of its name was the Duchess of Rivoli, Anna Masséna, whose husband the Duke studied birds.",
+   "key_sha256": "5e8238ffa5122cb64d54c33bb432f0771bbefa1891ca6f50212cd20604d6db86",
+   "note": "Grounds: \"named after Anna […]\" and \"married the ornithologist […]\". These carry both the name and the husband who studied birds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "René Lesson, a French naturalist, described and pictured it in 1829 from a bird collected in California. He named it Ornismya anna.",
+   "key_sha256": "c8f841458739ac2a265c4d27ba6de77013312249b90d98c3c03fd747af2ecc69",
+   "note": "Grounds: \"formally described and […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name Calypte, given in 1856, probably comes from an Ancient Greek word for a head-dress, or a veil that a woman wears.",
+   "key_sha256": "3905e435e50114fcf3132aaf4ece0eba59235d7623b0b9b417bdd24e2113adca",
+   "note": "Grounds: \"introduced in 1856\" and \"probably from the […]'\". The line keeps the hedge \"probably\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840s book gives its scientific name as Trochilus Anna.",
+   "key_sha256": "7901120cd669281396a2ac037c44d76ebec1e033c077fb8e7a8555e4c3841f9b",
+   "note": "The 1840–44 Audubon volume prints \"Trochilus Anna, Less.\", and \"1840s book\" fits that span.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Rocky Mountains towards California”, and the map does not draw it: a range of mountains and a direction (“towards”); the book does not say that the bird is in California.",
+   "key_sha256": "b6aa557c741c6fc8197adb6957168d9ba4973009b6a99f5faa0f192d500874ac",
+   "note": "The book's words are only \"Rocky Mountains towards California\": a range of mountains and a direction. Nothing in the grounds says the bird is in California.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled from a book of 1840–44, which says only that the bird is found within its limits; British Columbia and Baja California from a sentence of Wikipedia’s. The lines below name much less: of the United States only California, Oregon, Washington, Arizona and parts of Nevada, Utah and Texas; of Canada only its south, where British Columbia alone is filled.",
+   "key_sha256": "a68286ba6a7c1c7ce6def161086337236f7aff644d33409400dbd0bb6483adff",
+   "note": "The book says \"now found within the limits of the United States\", and the sentence names British Columbia and Baja California. The page lines name southern Canada and California, Oregon, Washington, Arizona and parts of Nevada, Utah and Texas, as the note says.",
+   "rests_on": [
+    "range1",
+    "wp:Northern_range_expansion/p3/s1",
+    "wp:Northern_range_expansion/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Northern_range_expansion/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found within the limits of the United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "207e71c244d406c7b27ae1da4a41371ba0417c71ae47b9ab8295216feae0fe90",
+   "note": "The book says the bird is \"now found within the limits of the United States\", which names the area and says the bird is found there. The book likely means only part of the country, but that is allowed under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "50ee149fc09c7712697baa4006bd06a95354bc188400eabf3c2ce7275cbab43e",
+   "note": "The sentence says \"it expanded northward […]\", so British Columbia is now within the bird's range.",
+   "rests_on": [
+    "wp:Northern_range_expansion/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” is filled and listed under “Lives”, for these words of Wikipedia’s: “Baja California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7f1a04656b7a8df01fe590ca439603b0f831bb8dd79ae367b5c64e3e5c10a574",
+   "note": "The sentence says \"range was originally […]\" and then that the range expanded from there. This names Baja California as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Northern_range_expansion/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farthest north, all year round",
+   "key_sha256": "d5bc5f275086e30d6b2364db8bf3ebd9b2d12f215e82af42582978f3d36f4d86",
+   "note": "\"northernmost year-round […]\" carries \"Farthest north, all year round\".",
+   "rests_on": [
+    "wp:Northern_range_expansion/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, for a grown bird:",
+   "key_sha256": "a5533f23e22ee7c327f1bda6b8606e8e3773befb4b71637c42bf7bf12149cd2d",
+   "note": "Wikidata marks the 4.3 g mass with the role \"adult weight\", so \"for a grown bird\" fits.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at hatching",
+   "key_sha256": "ed148f83fa5296de51b4be0f0bc8389eb38fe213066d76616852d79eb8f8342a",
+   "note": "Wikidata's role is \"birth weight\"; for a bird, birth is hatching, so \"Weight at hatching\" says no more than that.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure; the item calls it the birth weight.",
+   "key_sha256": "e581ad7a10b1adac81d4f5f14aca16c0b228243314c0f5dc47555fe451356d0d",
+   "note": "The 0.56 g figure is Wikidata's, marked \"birth weight\", as the line says.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "fa4af69cee4fdf8865b5c660ef5db5d15734ca7b4a5c2fa394a98ca6ac1b5d6b",
+   "note": "\"a weight range […])\" is the bird's weight; the plain row name claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At hatching",
+   "key_sha256": "1a82fedbc5cbdf98b284fec2aaa098120a812f1d869bb5c80f53a1a9b6b092c9",
+   "note": "The 0.56 g figure is marked \"birth weight\", which for a bird is the weight at hatching.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cfef5ba5f34a81f437c8fac60a35e64fba75fa63dd29d026851079ff304d8d2d",
+   "note": "The part holds weights and length (size) and plumage and bill (look), as the title says.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "79e3e96c4e93a87c08860a1a08c9420699ae959b7b64dd503be6fe89e9637e6c",
+   "note": "Wikidata's \"litter size: 2\" is cited to a study of \"avian clutch size\", so \"Eggs in a clutch\" fits.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "2037debdfe423e48d3285bd3b1a2861f889b81949e7a86943aade35f3d5d6159",
+   "note": "The figure 2 is Wikidata's \"litter size: 2\".",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Once it lived only in the scrub country called chaparral, in Baja California and California. Its range then grew north, to British Columbia, Washington and Oregon, and east, to Arizona, during the 1960s and the 1970s.",
+   "key_sha256": "05dc8cb75e46428bbad41f8089f6363f734476d1ebb8ac2b8ed47bb82b5e6884",
+   "note": "The ground says \"originally limited to […]\". The line keeps all of this. \"Scrub country\" only glosses the word chaparral and adds no claim about the bird.",
+   "rests_on": [
+    "wp:Northern_range_expansion/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States is filled from a book of 1840–44, which says only that the bird is found within its limits; British Columbia and Baja California from a sentence of Wikipedia’s. The lines below name much less: of the United States only California, Oregon, Washington, Arizona and parts of Nevada, Utah and Texas; of Canada only its south, where British Columbia alone is filled.",
+   "key_sha256": "cfa6d7749c3f57170423478f9e49598b7bc75c64b4aa288d708785d26ab368fe",
+   "note": "The book (Audubon, vol. 4, 1840–44) says only \"now found within the limits of the United States\", which matches the map's \"United States (main part)\". British Columbia and Baja California rest on the Wikipedia sentence. The page's lines do name only California, Oregon, Washington, Arizona, parts of Nevada, Utah and Texas, and \"southern Canada\" with British Columbia.",
+   "rests_on": [
+    "range1",
+    "wp:Northern_range_expansion/p3/s1",
+    "wp:Northern_range_expansion/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Northern_range_expansion/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calypte anna",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The United States is filled from a book of 1840–44, which says only that the bird is found within its limits; British Columbia and Baja California from a sentence of Wikipedia’s. The lines below name much less: of the United States only California, Oregon, Washington, Arizona, the far south of Nevada, south-eastern Utah and western Texas; of Canada only its south, where British Columbia alone is filled.",
+   "key_sha256": "928018b100c7e261a91911917218cb543d29ed6318eeb9191cd4e08e4375d3da",
+   "note": "Audubon's 1840–44 vol. 4 says only 'found within the limits of the United States'. The Wikipedia sentences name California, Baja California, Oregon, Washington, British Columbia and Arizona, plus 'southern Canada', 'extreme southern Nevada', 'southeastern Utah' and […]', so the note's account of what the lines name, and of British Columbia alone being filled in Canada, matches the grounds.",
+   "rests_on": [
+    "range1",
+    "wp:Northern_range_expansion/p3/s1",
+    "wp:Northern_range_expansion/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Northern_range_expansion/p3/s1"
+   ]
+  }
+ ]
+}

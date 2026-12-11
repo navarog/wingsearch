@@ -1,0 +1,26 @@
+{
+ "bird": "Casuarius casuarius",
+ "files": {
+  "sections/wikipedia/Southern_cassowary.html": {
+   "url": "https://en.wikipedia.org/wiki/Southern_cassowary",
+   "fetched": "2026-12-08T00:14:02Z",
+   "bytes": 301542,
+   "sha256": "f3f2563365e82a2b77d79cd843e0b4f1a007f01948d88eb55aad2d4134ec60be",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q375790.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q375790.json",
+   "fetched": "2026-12-05T03:06:24Z",
+   "bytes": 149032,
+   "sha256": "0b483e934d8756bc4f8efe4520d17d65c7d8efa5fbed8508e7538262bd0d903f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q375790.html": {
+   "url": "https://www.wikidata.org/wiki/Q375790",
+   "fetched": "2026-12-08T00:14:12Z",
+   "bytes": 537994,
+   "sha256": "e9916da4cd33581acdc9d1f0c045328678a065a4882069b95acf3ade6d1d191a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

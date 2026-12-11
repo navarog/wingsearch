@@ -1,0 +1,1642 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Hemiphaga novaeseelandiae",
+ "common": "Kererū",
+ "card": {
+  "id": 300,
+  "common": "Kererū",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 75,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This large fruit-eating pigeon also eats flowers and leaves.",
+  "power": "If the player to your left has a [nectar] in their personal supply, gain 1 [nectar] from the general supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-1",
+   "leaf": 365,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     365,
+     2
+    ],
+    [
+     365,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "unnumbered page",
+     "text_layer": "CAEPOPHAGA NOVA] ZE ALANDIiE. (NEW-ZEALAND PIGEON.)",
+     "text": "CARPOPHAGA NOVÆ ZEALANDIÆ. (NEW-ZEALAND PIGEON.)",
+     "differences": [
+      {
+       "text_layer": "CAEPOPHAGA NOVA] ZE ALANDIiE.",
+       "scan": "CARPOPHAGA NOVÆ ZEALANDIÆ."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Carpophaga novæ zealandiæ”, “New-Zealand Pigeon”: the card’s bird, the Kererū, under its older name (the native names under the heading are “Kuku, Kukupa, and Kereru”, and the list of names has “Hemiphaga novæ-zealandiæ, Bonap.”)",
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n364/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 365,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     365,
+     12
+    ],
+    [
+     365,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "unnumbered page",
+     "text_layer": "Native names. — Kuku, Kukupa, and Kereru.",
+     "text": "Native names.—Kuku, Kukupa, and Kereru.",
+     "differences": [
+      {
+       "text_layer": "names. — Kuku",
+       "scan": "names.—Kuku"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n364/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n364/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 365,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     365,
+     36
+    ],
+    [
+     365,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "unnumbered page",
+     "text_layer": "Total length 21 inches • extent of Aving 32; wing, from flexure, 1075; tail 8 5; bill, along the ridge 75, along the edge of lower mandible 1-4; middle toe and claAV 2'25; the lateral toes equal, being 75 shorter; hind toe 1-4.",
+     "text": "Total length 21 inches; extent of wing 32; wing, from flexure, 10·75; tail 8·5; bill, along the ridge ·75, along the edge of lower mandible 1·4; middle toe and claw 2·25; the lateral toes equal, being ·75 shorter; hind toe 1·4.",
+     "differences": [
+      {
+       "text_layer": "inches • extent",
+       "scan": "inches; extent"
+      },
+      {
+       "text_layer": "Aving 32",
+       "scan": "wing 32"
+      },
+      {
+       "text_layer": "flexure, 1075",
+       "scan": "flexure, 10·75"
+      },
+      {
+       "text_layer": "tail 8 5",
+       "scan": "tail 8·5"
+      },
+      {
+       "text_layer": "ridge 75",
+       "scan": "ridge ·75"
+      },
+      {
+       "text_layer": "mandible 1-4",
+       "scan": "mandible 1·4"
+      },
+      {
+       "text_layer": "claAV 2'25",
+       "scan": "claw 2·25"
+      },
+      {
+       "text_layer": "being 75",
+       "scan": "being ·75"
+      },
+      {
+       "text_layer": "hind toe 1-4",
+       "scan": "hind toe 1·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n364/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n364/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 % (leaf 365, line 37), a small point stands at mid height between the 8 and the 5 of “8·5”, fainter and smaller than the point of “10·75” before it but there; the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "tail 8·5;",
+        "picture_has": "tail 8 5 ; (a gap between the 8 and the 5, no point that I can see)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not read for certain. Every other word, figure and mark agrees, and the other points (10·75, ·75, 1·4, 2·25, ·75, 1·4) are clear raised points. In 'tail 8·5' I cannot see a point: there is a gap between the two figures about as wide as a point would need, so it is likely a point that printed faintly or failed, but I cannot confirm it from the picture and do not count it as agreeing.",
+      "words": "Total length 21 inches; extent of wing 32; wing, from flexure, 10·75; tail 8·5; bill, along the ridge ·75, along the edge of lower mandible 1·4; middle toe and claw 2·25; the lateral toes equal, being ·75 shorter; hind toe 1·4.",
+      "then": "kept: enlarged to 400 % (leaf 365, line 37), a small point stands at mid height between the 8 and the 5 of “8·5”, fainter and smaller than the point of “10·75” before it but there; the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1888-1",
+   "leaf": 365,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     365,
+     36
+    ],
+    [
+     365,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "unnumbered page",
+     "text_layer": "Total length 21 inches",
+     "text": "Total length 21 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n364/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n364/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "21",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 367,
+   "page": "231",
+   "lines": [
+    [
+     367,
+     30
+    ],
+    [
+     367,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "231",
+     "text_layer": "Op the large and well-defined group of fruit-eating Pigeons found dispersed over the sea-girt lands of the southern hemisphere, the single species inhabiting New Zealand is undoubtedly one of the finest both for size and brilliancy of plumage.",
+     "text": "Of the large and well-defined group of fruit-eating Pigeons found dispersed over the sea-girt lands of the southern hemisphere, the single species inhabiting New Zealand is undoubtedly one of the finest both for size and brilliancy of plumage.",
+     "differences": [
+      {
+       "text_layer": "Op the large",
+       "scan": "Of the large"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 368,
+   "page": "232",
+   "lines": [
+    [
+     368,
+     13
+    ],
+    [
+     368,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "232",
+     "text_layer": "In the spring and early summer it is generally very lean and unfit for the table; but as autumn advances and its favourite berries ripen, it rapidly improves in condition, till it becomes extremely fat.",
+     "text": "In the spring and early summer it is generally very lean and unfit for the table; but as autumn advances and its favourite berries ripen, it rapidly improves in condition, till it becomes extremely fat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food10",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 368,
+   "page": "232",
+   "lines": [
+    [
+     368,
+     26
+    ],
+    [
+     368,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "232",
+     "text_layer": "From July to September it lives almost entirely on taraire in the north, and on hinau, koeka, ramarama, and other smaller berries in the south.",
+     "text": "From July to September it lives almost entirely on taraire in the north, and on hinau, koeka, ramarama, and other smaller berries in the south.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food23",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 368,
+   "page": "232",
+   "lines": [
+    [
+     368,
+     28
+    ],
+    [
+     368,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "232",
+     "text_layer": "During the months of October, November, and December it is compelled to subsist in a great measure upon the green leaves of the kowhai ( Sophorct tetraptera), whauhi, and of several creeping plants.",
+     "text": "During the months of October, November, and December it is compelled to subsist in a great measure upon the green leaves of the kowhai (Sophora tetraptera), whauhi, and of several creeping plants.",
+     "differences": [
+      {
+       "text_layer": "( Sophorct tetraptera)",
+       "scan": "(Sophora tetraptera)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 369,
+   "page": "233",
+   "lines": [
+    [
+     369,
+     9
+    ],
+    [
+     369,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "233",
+     "text_layer": "The New-Zealand Pigeon is strictly arboreal, and appears, as a rule, to prefer the densest foliage.",
+     "text": "The New-Zealand Pigeon is strictly arboreal, and appears, as a rule, to prefer the densest foliage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food16",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 369,
+   "page": "233",
+   "lines": [
+    [
+     369,
+     10
+    ],
+    [
+     369,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "233",
+     "text_layer": "When not engaged in filling its capacious crop with fruit or berries, it generally reposes on a thick limb, with the tail drooping and half-spread, the wings closely folded, and the head diawn in , but on the slightest alarm it stretches up its lustrous neck, and gently sways its head to and fro, uttering a scarcely audible coo , slowly repeated.",
+     "text": "When not engaged in filling its capacious crop with fruit or berries, it generally reposes on a thick limb, with the tail drooping and half-spread, the wings closely folded, and the head drawn in; but on the slightest alarm it stretches up its lustrous neck, and gently sways its head to and fro, uttering a scarcely audible coo, slowly repeated.",
+     "differences": [
+      {
+       "text_layer": "diawn in , but",
+       "scan": "drawn in; but"
+      },
+      {
+       "text_layer": "coo , slowly",
+       "scan": "coo, slowly"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 369,
+   "page": "233",
+   "lines": [
+    [
+     369,
+     13
+    ],
+    [
+     369,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "233",
+     "text_layer": "It rises with an awkward flapping, and flies direct, with a rapid opening and closing of its wings, producing the sound so familiar to the gunners eai.",
+     "text": "It rises with an awkward flapping, and flies direct, with a rapid opening and closing of its wings, producing the sound so familiar to the gunner’s ear.",
+     "differences": [
+      {
+       "text_layer": "gunners eai.",
+       "scan": "gunner’s ear."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 369,
+   "page": "233",
+   "lines": [
+    [
+     369,
+     20
+    ],
+    [
+     369,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "233",
+     "text_layer": "I have remarked a peculiar soaring habit which this bird indulges in during the breeding-season. Mounting high in the air, in a direct upward course, it suddenly opens its wings and tail to theii full extent, and glides slowly downwards in an oblique direction, and without any apparent movement of those members.",
+     "text": "I have remarked a peculiar soaring habit which this bird indulges in during the breeding-season. Mounting high in the air, in a direct upward course, it suddenly opens its wings and tail to their full extent, and glides slowly downwards in an oblique direction, and without any apparent movement of those members.",
+     "differences": [
+      {
+       "text_layer": "theii full",
+       "scan": "their full"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 369,
+   "page": "233",
+   "lines": [
+    [
+     369,
+     28
+    ],
+    [
+     369,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "233",
+     "text_layer": "This species retires to the high wooded lands of the interior to breed; and its nest is therefore seldom met with.",
+     "text": "This species retires to the high wooded lands of the interior to breed; and its nest is therefore seldom met with.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 369,
+   "page": "233",
+   "lines": [
+    [
+     369,
+     29
+    ],
+    [
+     369,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "233",
+     "text_layer": "It is a very rude, flat structure, composed of twigs loosely placed together, and containing generally only one, but sometimes two eggs.",
+     "text": "It is a very rude, flat structure, composed of twigs loosely placed together, and containing generally only one, but sometimes two eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 369,
+   "page": "233",
+   "lines": [
+    [
+     369,
+     30
+    ],
+    [
+     369,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "233",
+     "text_layer": "Ihese are perfectly oval in form, measuiing 1-9 inch in length by 1’4 in breadth; the surface is smooth without being glossy, and of the purest white.",
+     "text": "These are perfectly oval in form, measuring 1·9 inch in length by 1·4 in breadth; the surface is smooth without being glossy, and of the purest white.",
+     "differences": [
+      {
+       "text_layer": "Ihese are",
+       "scan": "These are"
+      },
+      {
+       "text_layer": "measuiing 1-9 inch",
+       "scan": "measuring 1·9 inch"
+      },
+      {
+       "text_layer": "by 1’4 in",
+       "scan": "by 1·4 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name4",
+     "size2",
+     "number1",
+     "food1",
+     "food5",
+     "food10",
+     "food23",
+     "range6",
+     "food16",
+     "habits4",
+     "habits6",
+     "nest4",
+     "nest5",
+     "size8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 365,
+   "parts": [
+    "New-Zealand Pigeon, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 365,
+   "parts": [
+    [
+     "Irides and feet",
+     "soft expression."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 366,
+   "parts": [
+    [
+     "The size is appreciably",
+     "of yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 366,
+   "parts": [
+    [
+     "There is a lovely",
+     "feet carmine-red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 366,
+   "parts": [
+    [
+     "Another in the",
+     "almost white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 366,
+   "parts": [
+    [
+     "Another in my",
+     "pale tips."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 366,
+   "parts": [
+    "Irides, bill, and feet as in the normal bird."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 367,
+   "parts": [
+    [
+     "The distribution of",
+     "right wing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 367,
+   "parts": [
+    [
+     "I noticed this",
+     "with it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 367,
+   "parts": [
+    [
+     "In its native",
+     "profitable employment."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 367,
+   "parts": [
+    [
+     "Owing to the",
+     "a morning."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 367,
+   "parts": [
+    [
+     "In some districts",
+     "undiminished plenty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 367,
+   "parts": [
+    [
+     "The Bush and",
+     "white feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 367,
+   "parts": [
+    [
+     "Eyes pink, with",
+     "normal colour.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 367,
+   "parts": [
+    "Inst. vol. xviii. p. 129.) 2 H 2",
+    {
+     "leaf": 368,
+     "p": [
+      "“ season ” is",
+      "less variable."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 368,
+   "parts": [
+    [
+     "It is to be met",
+     "its fruit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 368,
+   "parts": [
+    [
+     "This bird seems",
+     "valuable tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 368,
+   "parts": [
+    [
+     "Be that as it",
+     "on Mangare."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 368,
+   "parts": [
+    [
+     "It is esteemed",
+     "the flesh."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 368,
+   "parts": [
+    [
+     "In January the",
+     "of fare."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 368,
+   "parts": [
+    [
+     "It is worth remarking",
+     "the seeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 368,
+   "parts": [
+    [
+     "Towards the close",
+     "abundant feast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 368,
+   "parts": [
+    [
+     "These tropical-looking palms",
+     "single day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 368,
+   "parts": [
+    [
+     "In May and June",
+     "sought after."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 368,
+   "parts": [
+    [
+     "It also feeds",
+     "that plant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 368,
+   "parts": [
+    [
+     "When the bird",
+     "the food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 368,
+   "parts": [
+    [
+     "The Pigeon-season, however,",
+     "excellent condition."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 368,
+   "parts": [
+    [
+     "Mr. Chapman’s old",
+     "impenetrable thicket."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 368,
+   "parts": [
+    [
+     "During the autumn",
+     "exceedingly fat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 368,
+   "parts": [
+    [
+     "Captain Mair, who",
+     "sheer fatness."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 368,
+   "parts": [
+    [
+     "It continued shy",
+     "its wings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 368,
+   "parts": [
+    [
+     "The late Dr.",
+     "domestic Pigeons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 368,
+   "parts": [
+    "I may also mention",
+    {
+     "leaf": 369,
+     "p": [
+      "here, as a somewhat",
+      "partially wild."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 369,
+   "parts": [
+    [
+     "There is probably",
+     "this Pigeon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 369,
+   "parts": [
+    [
+     "Some years ago",
+     "that department."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 369,
+   "parts": [
+    [
+     "In the bush it",
+     "its course."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 369,
+   "parts": [
+    [
+     "When seen from",
+     "native haunts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 369,
+   "parts": [
+    [
+     "I have remarked",
+     "the breeding-season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 369,
+   "parts": [
+    [
+     "I very frequently",
+     "quiet breeding-place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 369,
+   "parts": [
+    [
+     "Mr. J. D. Enys",
+     "halfgrown bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 369,
+   "parts": [
+    [
+     "A nest in the",
+     "from beneath."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 369,
+   "parts": [
+    [
+     "There is another",
+     "pretty object."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 369,
+   "parts": [
+    [
+     "The nest (which",
+     "all round."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 369,
+   "parts": [
+    [
+     "Mr. Spencer’s fine",
+     "at a spot"
+    ],
+    {
+     "leaf": 370,
+     "p": "not fifty feet from the reverend pastor’s study windows.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 370,
+   "parts": [
+    [
+     "And they would",
+     "their nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 370,
+   "parts": [
+    [
+     "Some colonists are",
+     "forests remain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 370,
+   "parts": [
+    [
+     "Its relative abundance",
+     "Lake Taupo."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food17",
+   "leaf": 370,
+   "parts": [
+    [
+     "Food of this",
+     "tribal feasts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 370,
+   "parts": [
+    [
+     "Notwithstanding its uncertain",
+     "with everywhere."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food18",
+   "leaf": 370,
+   "parts": [
+    [
+     "But there are",
+     "fruit-bearing trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 370,
+   "parts": [
+    [
+     "One of these",
+     "Seventy-mile Bush.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 370,
+   "parts": [
+    [
+     "A good macadamized",
+     "greater advantage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 370,
+   "parts": [
+    [
+     "Then, fringing the",
+     "harmonious whole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 370,
+   "parts": [
+    [
+     "The tree-fern with",
+     "close together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 370,
+   "parts": [
+    [
+     "Then you come",
+     "of underwood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 370,
+   "parts": [
+    [
+     "In the more recent",
+     "amazing variety."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 370,
+   "parts": [
+    [
+     "And so, on and",
+     "or covered"
+    ],
+    {
+     "leaf": 371,
+     "p": [
+      "with a spreading",
+      "adequate justice."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 371,
+   "parts": [
+    [
+     "As we approach",
+     "sombre foliage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat13",
+   "leaf": 371,
+   "parts": [
+    [
+     "But the principal",
+     "succeeds another."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food19",
+   "leaf": 371,
+   "parts": [
+    [
+     "In the autumn",
+     "three years."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 371,
+   "parts": [
+    [
+     "In the winter",
+     "the road."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat14",
+   "leaf": 371,
+   "parts": [
+    [
+     "The whole bush",
+     "great profusion."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 371,
+   "parts": [
+    [
+     "The pukapuka, which",
+     "green peduncle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat15",
+   "leaf": 371,
+   "parts": [
+    [
+     "Visit these woods",
+     "has changed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food20",
+   "leaf": 371,
+   "parts": [
+    [
+     "The hanging festoons",
+     "fallen petals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat16",
+   "leaf": 371,
+   "parts": [
+    [
+     "But the crowns",
+     "rank profusion."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 371,
+   "parts": [
+    [
+     "The rata, or",
+     "the branches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat17",
+   "leaf": 371,
+   "parts": [
+    [
+     "But the whole",
+     "pleasant perfume."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food21",
+   "leaf": 371,
+   "parts": [
+    [
+     "As a consequence",
+     "other birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat18",
+   "leaf": 371,
+   "parts": [
+    [
+     "We rest for awhile",
+     "and shade."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 371,
+   "parts": [
+    [
+     "The road lies",
+     "and kahi-"
+    ],
+    {
+     "leaf": 372,
+     "p": "katea.",
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 372,
+   "parts": [
+    [
+     "To add to the",
+     "untiring energy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 372,
+   "parts": [
+    [
+     "Then, as we move",
+     "sylvan valley."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 372,
+   "parts": [
+    [
+     "As the sun goes",
+     "invisible flies."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food22",
+   "leaf": 372,
+   "parts": [
+    [
+     "Then comes the",
+     "damp roadside."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat19",
+   "leaf": 372,
+   "parts": [
+    [
+     "Such is the New-Zealand",
+     "foregoing pages."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name4",
+  "size2",
+  "number1",
+  "food1",
+  "food5",
+  "food10",
+  "food23",
+  "range6",
+  "food16",
+  "habits4",
+  "habits6",
+  "nest4",
+  "nest5",
+  "size8"
+ ]
+}

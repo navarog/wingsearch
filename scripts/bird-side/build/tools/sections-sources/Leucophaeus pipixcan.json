@@ -1,0 +1,40 @@
+{
+ "bird": "Leucophaeus pipixcan",
+ "files": {
+  "sections/wikipedia/Franklin%27s_gull.html": {
+   "url": "https://en.wikipedia.org/wiki/Franklin%27s_gull",
+   "fetched": "2026-12-07T20:32:01Z",
+   "bytes": 184418,
+   "sha256": "12dc3d73b1d9a3bf461e10f0e54fc34d3667f0c08357db7b93025fec28228f38",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q756795.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q756795.json",
+   "fetched": "2026-12-05T00:41:24Z",
+   "bytes": 154012,
+   "sha256": "c0bbf722916d33057f9ec568e0b4b2229cb63a347e7c1cd7e64d25d2cf340f2e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q756795.html": {
+   "url": "https://www.wikidata.org/wiki/Q756795",
+   "fetched": "2026-12-07T20:32:06Z",
+   "bytes": 567668,
+   "sha256": "27f2860a1971bc44721cd148a770daf6e83b3b32703df16990f6235867b809cc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25264608.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25264608.json",
+   "fetched": "2026-12-05T00:54:47Z",
+   "bytes": 37776,
+   "sha256": "cc1b9e0f522f8ad48e8331eb21de79af64149ff4505161220459929dfe197503",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25264608.html": {
+   "url": "https://www.wikidata.org/wiki/Q25264608",
+   "fetched": "2026-12-07T20:32:12Z",
+   "bytes": 188126,
+   "sha256": "dd831db73c142fdf994421d7f2656d73cc8c365f9c53d9dfc0e84f3e7d990664",
+   "licence": "CC0 1.0"
+  }
+ }
+}

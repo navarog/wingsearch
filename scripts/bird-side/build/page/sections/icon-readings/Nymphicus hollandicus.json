@@ -1,0 +1,14 @@
+{
+ "bird": "Nymphicus hollandicus",
+ "readings": [
+  {
+   "icon": "lorc/wheat",
+   "word": "wheat",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three upright stalks of a cereal plant such as wheat, seen from the side, each with an ear of paired pointed grains at the top (could also be: leafy sprigs or young plants with paired leaves (less likely))",
+   "verdict": "fits",
+   "note": "The picture shows three cereal stalks with ears of paired grains, which reads as wheat.",
+   "round": "batch-10b"
+  }
+ ]
+}

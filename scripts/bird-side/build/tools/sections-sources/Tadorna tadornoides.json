@@ -1,0 +1,26 @@
+{
+ "bird": "Tadorna tadornoides",
+ "files": {
+  "sections/wikipedia/Australian_shelduck.html": {
+   "url": "https://en.wikipedia.org/wiki/Australian_shelduck",
+   "fetched": "2026-12-07T20:03:34Z",
+   "bytes": 143403,
+   "sha256": "55bdf6b301d466cd22a0f5948f5a77e1523290134a1b4e68298af72fe4490fa9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q761809.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q761809.json",
+   "fetched": "2026-12-05T03:00:03Z",
+   "bytes": 142121,
+   "sha256": "460c8c4d74bfeb69e0d923107e83b14efc3b844b9195c11e471abdd9fb1bf511",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q761809.html": {
+   "url": "https://www.wikidata.org/wiki/Q761809",
+   "fetched": "2026-12-07T20:03:39Z",
+   "bytes": 515172,
+   "sha256": "601e0ff1e8b8ce116dc9dae98587936c1d894fcc761fcbaa25c5b704140e6e56",
+   "licence": "CC0 1.0"
+  }
+ }
+}

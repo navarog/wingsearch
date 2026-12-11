@@ -1,0 +1,961 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Junco hyemalis",
+ "common": "Dark-Eyed Junco",
+ "card": {
+  "id": 97,
+  "common": "Dark-Eyed Junco",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 23,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Juncos summer in the cool woods but will use more open habitats in the winter.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 200,
+   "page": "88",
+   "lines": [
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 200,
+     "page": "88",
+     "text_layer": "COMMON SNOW-BIRD. Neru#A HYEMALIS, Linn.",
+     "text": "COMMON SNOW-BIRD. NEPHÆA HYEMALIS, Linn.",
+     "differences": [
+      {
+       "text_layer": "Neru#A HYEMALIS, Linn.",
+       "scan": "NEPHÆA HYEMALIS, Linn."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Common Snow-bird”, “Nephæa hyemalis, Linn.”: the card’s bird, the Dark-eyed Junco, under the names Audubon used",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 200,
+   "page": "88",
+   "lines": [
+    [
+     200,
+     4
+    ],
+    [
+     200,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 200,
+     "page": "88",
+     "text_layer": "This is one of our winter visitants from the north, which, along with many others, makes its appearance in Louisiana about the beginning of November, to remain a few months, and again, when spring returns, fly off, to seek in higher latitudes a place in which to nestle and rear its young.",
+     "text": "This is one of our winter visitants from the north, which, along with many others, makes its appearance in Louisiana about the beginning of November, to remain a few months, and again, when spring returns, fly off, to seek in higher latitudes a place in which to nestle and rear its young.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 200,
+   "page": "88",
+   "lines": [
+    [
+     200,
+     7
+    ],
+    [
+     200,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 200,
+     "page": "88",
+     "text_layer": "So gentle and tame does it become on the least approach of hard weather, that it forms, as it were, a companion to every child.",
+     "text": "So gentle and tame does it become on the least approach of hard weather, that it forms, as it were, a companion to every child.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 200,
+   "page": "88",
+   "lines": [
+    [
+     200,
+     9
+    ],
+    [
+     200,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 200,
+     "page": "88",
+     "text_layer": "Indeed, there is not an individual in the Union who does not know the little Snow-bird, which, in America, is cherished as the Robin is in Europe.",
+     "text": "Indeed, there is not an individual in the Union who does not know the little Snow-bird, which, in America, is cherished as the Robin is in Europe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 200,
+   "page": "88",
+   "lines": [
+    [
+     200,
+     26
+    ],
+    [
+     200,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 200,
+     "page": "88",
+     "text_layer": "They are aware of the advantages to be derived by them from larger birds scratching the earth, and in some degree keep company with Partridges, Wild Turkeys, and even Squirrels, for the purpose of picking up such food as these animals may deem beneath their notice.",
+     "text": "They are aware of the advantages to be derived by them from larger birds scratching the earth, and in some degree keep company with Partridges, Wild Turkeys, and even Squirrels, for the purpose of picking up such food as these animals may deem beneath their notice.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 205,
+   "page": "89",
+   "lines": [
+    [
+     205,
+     3
+    ],
+    [
+     205,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "89",
+     "text_layer": "It is a true hopping bird, and performs its little leaps without the least appearance of moving either feet or legs, in which circumstance it resembles the Sparrows.",
+     "text": "It is a true hopping bird, and performs its little leaps without the least appearance of moving either feet or legs, in which circumstance it resembles the Sparrows.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 205,
+   "page": "89",
+   "lines": [
+    [
+     205,
+     5
+    ],
+    [
+     205,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "89",
+     "text_layer": "Another of its habits, also indicative of affinity to these birds, is it resorting at night, during cold weather, to stacks of corn or hay, in which it forms a hole that affords a snug retreat during the continuance of such weather, or its recurrence through the winter.",
+     "text": "Another of its habits, also indicative of affinity to these birds, is it resorting at night, during cold weather, to stacks of corn or hay, in which it forms a hole that affords a snug retreat during the continuance of such weather, or its recurrence through the winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 205,
+   "page": "89",
+   "lines": [
+    [
+     205,
+     8
+    ],
+    [
+     205,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "89",
+     "text_layer": "In fine weather, however, it prefers the evergreen foliage of the holly, the cedar or low pines, among which to roost.",
+     "text": "In fine weather, however, it prefers the evergreen foliage of the holly, the cedar or low pines, among which to roost.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 205,
+   "page": "89",
+   "lines": [
+    [
+     205,
+     10
+    ],
+    [
+     205,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "89",
+     "text_layer": "Its flight is easy, and as spring approaches, and its passions become excited by the increased temperature, the males chase each other on wing, when their tails being fully expanded, the white and black colours displayed in them present a quite remarkable contrast.",
+     "text": "Its flight is easy, and as spring approaches, and its passions become excited by the increased temperature, the males chase each other on wing, when their tails being fully expanded, the white and black colours displayed in them present a quite remarkable contrast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 205,
+   "page": "89",
+   "lines": [
+    [
+     205,
+     22
+    ],
+    [
+     205,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "89",
+     "text_layer": "During the period when the huckleberries are ripe, they feed partially upon them, being found chiefly on the poorest mountain lands, in which that shrub grows most abundantly.",
+     "text": "During the period when the huckleberries are ripe, they feed partially upon them, being found chiefly on the poorest mountain lands, in which that shrub grows most abundantly.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 205,
+   "page": "89",
+   "lines": [
+    [
+     205,
+     24
+    ],
+    [
+     205,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "89",
+     "text_layer": "I have seen the Snow-birds far up the Arkansas, and in the province of Maine, as well as on our Upper Lakes.",
+     "text": "I have seen the Snow-birds far up the Arkansas, and in the province of Maine, as well as on our Upper Lakes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 205,
+   "page": "89",
+   "lines": [
+    [
+     205,
+     25
+    ],
+    [
+     205,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "89",
+     "text_layer": "I have been told of their congregating so as to form large flocks of a thousand individuals, but have never seen so many together.",
+     "text": "I have been told of their congregating so as to form large flocks of a thousand individuals, but have never seen so many together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 205,
+   "page": "89",
+   "lines": [
+    [
+     205,
+     34
+    ],
+    [
+     205,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "89",
+     "text_layer": "The principal breeding places of this species are in the range of the Alleghany Mountains, and their spurs, commencing in the State of Virginia, and continuing eastward.",
+     "text": "The principal breeding places of this species are in the range of the Alleghany Mountains, and their spurs, commencing in the State of Virginia, and continuing eastward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 206,
+   "page": "90",
+   "lines": [
+    [
+     206,
+     2
+    ],
+    [
+     206,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "90",
+     "text_layer": "It arrives in South Carolina in November, and departs in March.",
+     "text": "It arrives in South Carolina in November, and departs in March.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 206,
+   "page": "90",
+   "lines": [
+    [
+     206,
+     22
+    ],
+    [
+     206,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "90",
+     "text_layer": "Distributed, in winter, over the Southern, Western, and Middle Districts, as far as the base of the Rocky Mountains, and in the Fur Countries.",
+     "text": "Distributed, in winter, over the Southern, Western, and Middle Districts, as far as the base of the Rocky Mountains, and in the Fur Countries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 206,
+   "page": "90",
+   "lines": [
+    [
+     206,
+     24
+    ],
+    [
+     206,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "90",
+     "text_layer": "Breeds from Maryland eastward, on the mountains.",
+     "text": "Breeds from Maryland eastward, on the mountains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n151/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habits1",
+     "range2",
+     "food1",
+     "size2",
+     "nest1",
+     "habitat1",
+     "habits4",
+     "food3",
+     "habitat3",
+     "habits5",
+     "nest3",
+     "range5",
+     "habitat6",
+     "habitat7"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 200,
+   "parts": [
+    [
+     "During fine weather,",
+     "is perched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 200,
+   "parts": [
+    [
+     "This habit is",
+     "to them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 200,
+   "parts": [
+    [
+     "The report of",
+     "their avocations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 205,
+   "parts": [
+    [
+     "grass-seeds, to procure",
+     "bending panicles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 205,
+   "parts": [
+    [
+     "Harly in March,",
+     "and breed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 205,
+   "parts": [
+    [
+     "Although I never",
+     "their nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 205,
+   "parts": [
+    [
+     "Their flesh is",
+     "agreeable song."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 205,
+   "parts": [
+    [
+     "The twig on which",
+     "the plate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 205,
+   "parts": [
+    [
+     "It is merely",
+     "57th parallel."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 205,
+   "parts": [
+    [
+     "I did not find",
+     "Fringilla oregona."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 205,
+   "parts": [
+    [
+     "My friend Dr.",
+     "in considerable"
+    ],
+    {
+     "leaf": 206,
+     "p": "numbers.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 206,
+   "parts": [
+    "At this season it has a sweet note."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 206,
+   "parts": [
+    [
+     "In July the young",
+     "huckleberry bushes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 206,
+   "parts": [
+    [
+     "When kept in",
+     "always silent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 206,
+   "parts": [
+    [
+     "My friend Dr.",
+     "was four."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 206,
+   "parts": [
+    [
+     "The external diameter",
+     "about two."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 206,
+   "parts": [
+    [
+     "In size and appearance",
+     "Fringilla melodia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 206,
+   "parts": [
+    [
+     "The eggs measure",
+     "am acquainted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 206,
+   "parts": [
+    [
+     "Their groundcolour is",
+     "more sparse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 206,
+   "parts": [
+    "Orn., vol. ii. p. 129. ~ FRINGILLA HYEMALIS, Bonap."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 206,
+   "parts": [
+    "Biog., vol. i. p. 72; vol. v. p. 505."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habits1",
+  "range2",
+  "food1",
+  "size2",
+  "nest1",
+  "habitat1",
+  "habits4",
+  "food3",
+  "habitat3",
+  "habits5",
+  "nest3",
+  "range5",
+  "habitat6",
+  "habitat7"
+ ]
+}

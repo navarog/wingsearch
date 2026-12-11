@@ -1,0 +1,803 @@
+{
+ "bird": "Melanerpes erythrocephalus",
+ "slug": "red-headed-woodpecker",
+ "name": "Red-Headed Woodpecker",
+ "sources": {
+  "wikipedia": "Red-headed_woodpecker",
+  "wikidata": "Q578174"
+ },
+ "why": [
+  "The lead is the head the bird is named for: the article gives the three colours of a grown bird, has it crimson from the shoulders up, and warns against taking the red-bellied woodpecker for it. No figure of the book is set, so the page has no picture and opens with its lead.",
+  "The book of 1840–44 (Audubon) is at its best on what the bird does, so it stands with the apples under Food, with the visit to a garden under Behaviour and as the first fun fact. Habitat was thin and stands with Range under “Where it lives”; the food store stands under Food. The map is the book’s for the United States, Kentucky and Louisiana, with Canada from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red head",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown bird wears three colours: red on its head and neck, black on its back and tail, white on its belly and rump.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "From the shoulders up it is crimson all over.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Grown males and females have the very same plumage. A young bird is marked much like them, but its head is grey.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The red-bellied woodpecker, a bird of similar size, should not be mistaken for it. That one’s crown and nape are a vivid orange-red, and its back is patterned in black and white; the Red-headed’s back is solid black.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19–25",
+        "unit": "cm",
+        "as": "19 to 25 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "42.5",
+        "unit": "cm",
+        "as": "42.5 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "56–97",
+        "unit": "g",
+        "as": "56 to 97 g",
+        "on": [
+         "wp:Description/p2/s3"
+        ]
+       },
+       "whose": "On average: 76 g."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "2.1–3",
+         "unit": "cm",
+         "as": "2.1–3 cm",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "When it perches with folded wings, a three-cornered white patch shows low on its back; now and then it is called a “backpack” or a “saddle”. On each black wing the secondary flight feathers are white.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals alike; plants make up about two thirds of what it eats. Fruits and nuts are on its list too, and now and then a small rodent, or even other birds’ eggs.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A book of 1840–44 says it feeds on apples as well as other fruit. It drives its sharp, open bill into an apple with all its force, flies off with it to a fence-stake or a tree, and eats it there at leisure.",
+      "on": [
+       "food4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "The same book calls the number of insects it destroys incalculable: a full return to the farmer for the mischief it does in his garden and fields.",
+      "on": [
+       "food12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It keeps stores of food, which keep it well fed all year. It is known to have pushed food into tree holes, into cracks and under the bark of trees.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s5",
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Only three other kinds of woodpecker are seen to do this: the downy, the red-bellied and the acorn woodpecker.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "four to seven white eggs",
+        "on": [
+         "wp:Nesting/p1/s7"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "from two to six eggs",
+         "to": "from two to six eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "two weeks",
+        "on": [
+         "wp:Nesting/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days a young bird stays in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "27–31",
+        "unit": "days",
+        "as": "usually after 27 to 31 days",
+        "on": [
+         "wp:Nesting/p1/s10"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female chooses the spot for a new nest hole and shows her choice by tapping on it. If no hole is there yet, both parents drill one out; the male does most of that work.",
+      "on": [
+       "wp:Nesting/p1/s3",
+       "wp:Nesting/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Mostly the holes are in utility poles or dead trees, 2.45 to 24.5 m above the ground. A book of 1840–44 found some no more than six feet up, others as high as possible.",
+      "on": [
+       "wp:Nesting/p1/s6",
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The female lays them in early May and sits on them by day; at night the male takes over. A book of 1840–44 calls them pure white and translucent.",
+      "on": [
+       "wp:Nesting/p1/s7",
+       "wp:Nesting/p1/s8",
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood1",
+      "say": "A pair can raise two broods in one nesting season. They may start the second while still caring for the fledged young of the first, and commonly make a fresh hole for it.",
+      "on": [
+       "wp:Nesting/p1/s15",
+       "wp:Nesting/p1/s11",
+       "wp:Nesting/p1/s12"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Once a pair holds a territory, the parents defend it hard. They are known to have destroyed other birds’ nests and eggs inside it.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "In the breeding season a grown male sets up a territory, then calls and drums to draw a mate. On its territory the species drums, or calls “tchur-tchur”.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "pair1",
+      "say": "A pair, it is believed, mostly stays faithful and remains together over several breeding seasons. That is not certain, for there are reports of a male having more than one mate (polygyny).",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bookq0",
+      "say": "A book of 1840–44 describes its visit to a house and garden:",
+      "on": [
+       "voice3"
+      ]
+     },
+     "more": {
+      "id": "bookq",
+      "quote": "voice3"
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat6",
+       "from": "found in all parts of the United States",
+       "to": "found in all parts of the United States"
+      }
+     },
+     {
+      "area": "US-KY",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest7",
+       "from": "In Louisiana and Kentucky",
+       "to": "rears two broods each year"
+      }
+     },
+     {
+      "area": "US-LA",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "Great numbers spend the winter in Louisiana",
+       "to": "Great numbers spend the winter in Louisiana"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat10",
+       "from": "from Texas to Nova Scotia",
+       "to": "from Texas to Nova Scotia"
+      },
+      "why": "the two ends of the breeding range (“from … to …”): limits, not lands of their own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat10",
+       "from": "throughout the interior",
+       "to": "thence to Lake Huron"
+      },
+      "why": "a part of the land told without a name (“the interior”), then limits set by a river’s head waters and by a lake; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "the Southern Districts",
+       "to": "the Southern Districts"
+      },
+      "why": "a part of the United States told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest7",
+       "from": "the Middle Districts",
+       "to": "the Middle Districts"
+      },
+      "why": "a part of the United States; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole, for the book’s “all parts of the United States”. Louisiana is drawn as “Winters” for the book’s own sentence on it; the book also has two broods a year reared there. Texas and Nova Scotia, the book’s two ends of the breeding range, are not marked by themselves.",
+    "on": [
+     "habitat6",
+     "range5",
+     "nest7",
+     "habitat10"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1840–44, but for Canada, which a sentence of Wikipedia’s adds. Every land is filled whole, though the first line below gives as breeding lands only the south of Canada and, in the United States, the east-central part. The map does not show the yearly moves between north and south that the lines below tell of.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in temperate North America. It breeds in open country across the south of Canada and in the east-central part of the United States.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the greater part of its range, people have heavily changed the land it lives on.",
+      "on": [
+       "wp:Status/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds of the north typically set out by late October, to spend the winter in the range’s southern parts. By late April they have typically come back to where they breed.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A book of 1840–44 has them migrate by night, beginning in the middle of September and going on for a month or six weeks.",
+      "on": [
+       "range6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Birds of the south are not as likely to migrate as those of the north. The range where the bird winters has spread further north, probably because of climate change.",
+      "on": [
+       "wp:Migration/p1/s5",
+       "wp:Migration/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "From 2004 it was listed as near threatened; in 2018 it went back to least concern. In Canada and in several states of the US its status is “threatened”.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:lead/p1/s3",
+       "wp:Status/p3/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How much of its numbers it seemed to lose over 40 years",
+       "stat": {
+        "id": "decline",
+        "fig": "65.5",
+        "unit": "%",
+        "as": "65.5%",
+        "on": [
+         "wp:Status/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Most of the fall can be put down to the loss of its habitat and to the invasive European starling, which competes with it for nest holes. Less standing dead wood to nest in, limits on its food supply and, possibly, red-bellied woodpeckers competing for nest sites are named too.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Status/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Between 1966 and 2015 its numbers fell by more than 1.5% a year all through the valleys of the Mississippi and the Ohio and in central Florida.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Looking after its habitat more is claimed to have played a part in steadying its numbers.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1840–44: when nothing is seen moving in the bark, it gives a smart rap with its bill, bends its neck sideways and lays its head close. The least crawl of a beetle, or even of a grub, is found out at once, and the bird digs until it reaches its prey.",
+      "on": [
+       "food8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Most fledged young go off by themselves within two weeks or so. One that has not left the territory a few weeks on is chased out by its own parents.",
+      "on": [
+       "wp:Nesting/p1/s14"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1996 the postal service of the United States brought out a 2-cent stamp that shows a Red-headed Woodpecker, perched. Brought out again in 1999, it stayed on sale until 2006.",
+      "on": [
+       "wp:Popular_culture/p1/s1",
+       "wp:Popular_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The second word of its scientific name, erythrocephalus, joins two Classical Greek words: one meaning “red”, the other “headed”.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Mark Catesby, an English naturalist, described and drew it in a book that came out from 1729 to 1732. In it he used the English name “Red-headed Wood-pecker”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 1758 Carl Linnaeus, a Swedish naturalist, cited Catesby’s book and coined the scientific name Picus erythrocephalus.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1840–44 heads its account “The Red-headed Woodpecker. Picus erythrocephalus, Linn.”, and says the birds usually go by the name “Red-heads”.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "nam4",
+      "say": "Today it is placed in Melanerpes, a genus of 24 species. William Swainson, an English ornithologist, set the genus up in 1832 specially to hold this bird.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The red-bellied woodpecker gets its name from a faint reddish blush low on its belly.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "a fact about another bird; the lead keeps to how the two are told apart"
+  },
+  {
+   "say": "Its tail measures 6.6 to 8.5 cm, each wing 12.7 to 15 cm.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "a list of measures; the ruler keeps the bill beside the length and the spread wings"
+  },
+  {
+   "say": "The longest life known for a wild bird is 9.9 years.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a record by itself is no fun fact, and the page stood at its 60 statements"
+  },
+  {
+   "say": "A nest hole may be a natural one, the male’s winter hole, last season’s hole, or one in a fence post, a utility pole or a dead tree.",
+   "on": [
+    "wp:Nesting/p1/s4"
+   ],
+   "why": "a list; Nesting keeps where most holes are"
+  },
+  {
+   "say": "Both parents care for the hatched young; once out of the nest the young fly well, and most can feed themselves with little help.",
+   "on": [
+    "wp:Nesting/p1/s9",
+    "wp:Nesting/p1/s13"
+   ],
+   "why": "Nesting had its four tiles"
+  },
+  {
+   "say": "Lately some have been seen in winter in the north of Wisconsin, which is not counted as usual for the bird.",
+   "on": [
+    "wp:Migration/p1/s3"
+   ],
+   "why": "one state, named with a hedge; the line on the winter range says the same in general"
+  },
+  {
+   "say": "In the south of Canada and the United States’ east-central part it used to be a common bird.",
+   "on": [
+    "wp:Status/p3/s1"
+   ],
+   "why": "names the same lands as the first line under the map"
+  },
+  {
+   "say": "A book of 1840–44 calls sucking the eggs of small birds another bad habit of theirs.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article says as much, and the first line of Food has it"
+  },
+  {
+   "say": "A book of 1840–44: two broods a year in Louisiana and Kentucky, more usually only one in the Middle Districts.",
+   "on": [
+    "nest7"
+   ],
+   "why": "its words stand in the map’s legend"
+  },
+  {
+   "say": "It needs dead wood left standing to nest in.",
+   "on": [
+    "wp:Status/p3/s4"
+   ],
+   "why": "Habitat was too thin for a part of its own; the line on the causes of the fall names the dead wood"
+  },
+  {
+   "say": "The bird the species was first described from came from South Carolina.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "a term of naming that would need explaining"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "It is a bird of the day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "Wikidata gives the source only as an item number, and the fact says little"
+  },
+  {
+   "say": "A grown bird weighs 71.6 g, by Wikidata.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "lies inside the article’s span, near its average; one weight on the face is enough"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article has four to seven eggs, the book of 1840–44 two to six. Both are shown, the article’s as the figure and the book’s words under it.",
+  "The length: the article’s 19 to 25 cm stands on the face; the book’s 9 inches (22.9 cm) lies inside it and stands behind the “i”. The book’s spread of the wings, 17 inches, is no number of the proved data and is not shown; it is about 43 cm, beside the article’s 42.5 cm and the card’s 43.",
+  "The weight: the article’s span and its average are shown. Wikidata’s adult weight of 71.6 gram lies inside the span and is not shown; its other mass, 5.1 gram, is marked as a birth weight.",
+  "When the birds leave: the article has the northern birds start by late October, the book in the middle of September. Both are shown, each as its source’s.",
+  "The broods: the article allows two in one season; the book has two in Louisiana and Kentucky and more usually one in the Middle Districts. The book’s words stand in the map’s legend, not under Nesting.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. The article gives 2018 for the return to that status and 2004 for near threatened, and says that Canada and some states of the US count the bird as threatened: the line beside the status tells all three. The article words the change of 2018 in two ways (down-listed in its opening, returned in its part on the status); the page says the bird went back.",
+  "The passage on listening at the bark writes “the Woodpecker”; it stands in the account of this bird and is told as the book’s.",
+  "The name: the card prints Red-Headed Woodpecker; the lines write Red-headed, as the book and the article do. Catesby’s name for it is given without its first word, “The”.",
+  "Polygyny is glossed in the line on pairs as a male having more than one mate; the article gives only the word.",
+  "The map, the United States: the book says the bird is found in all parts of the United States. The main part is filled, without Alaska and Hawaii, as on the earlier pages for a book’s “U. S.” (the guide’s letter would fill the whole land where a book names no far part by itself; a book of 1840–44 cannot mean the two). The kind is “Lives”. The book also calls the birds residents of the United States, because many stay in the Southern Districts the whole winter and breed there in summer; the land is not drawn as “All year”, since the same book has the birds migrate. The set’s group of southern states was not filled for “the Southern Districts”: the book gives them no bounds, and a region of the United States named as a whole is drawn as the United States. Left to the builder as decisions.",
+  "The map, Louisiana and Kentucky: the book has great numbers winter in Louisiana and has two broods a year reared in Louisiana and Kentucky. Louisiana was first drawn as “All year” for the two passages together; a second reader in round 601 would not take the two for a stay of the whole year, so Louisiana is “Winters” for its own sentence, Kentucky “Breeds”, and the line under the legend says that the book has the bird breed in Louisiana too.",
+  "The map, Canada: filled whole as “Breeds” for the article’s sentence that names its south (clause “part”). Nova Scotia, which the book names as an end of the breeding range, lies inside it and is not marked by itself; nor is Texas, the other end, inside the filled United States. The article’s opening has the bird in the temperate part of the continent, which by the ruling on such words is Canada and the United States: the two lands the map fills.",
+  "Not marked by themselves: Wisconsin (seen there in winter of late, which the article calls not typical), Florida (its middle, named for a fall in numbers) and South Carolina (where the first described bird came from). All three lie inside the filled United States.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from someone else’s map) and “diel cycle: diurnality”, whose source is given as an item number.",
+  "The year of the book: the build cites the volume as 1840–44 (the copy scanned is dated 1844); the lines say “a book of 1840–44”.",
+  "Length: 60 statements and about 1,380 words on the face, of which the map with its legend and lines takes some 330. Habitat has no part of its own: its one sentence on changed land stands under the map, the open country in the first line there. The cuts are among the candidates.",
+  "The voice: a first wording gave the call to the male as his one call; a second reader in round 601 doubted it. The line now says what the article says: on its territory the species drums or gives the call."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p2/s1",
+   "why": "speaks of the down-listing without naming a status or a year; the small line under the yearly fall rests on it"
+  }
+ ]
+}

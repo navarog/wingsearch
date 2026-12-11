@@ -1,0 +1,25 @@
+{
+ "bird": "Oreortyx pictus",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf237",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a plump bird standing on the ground, seen from the side and facing left. Two long, thin plumes sweep back from the top of its head; it has a short bill, pale bars along its side and a dark tail.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of a plump, quail-like bird in side view, facing left, with both feet on a lightly sketched ground; two long thin plumes sweep back from the crown, the bill is short and stout, white scalloped bars run along the flank and the tail is dark and droops behind. Every statement of the line can be seen and nothing is said that is not there. It leaves out that the head is held high on an upright neck, that a white line runs from behind the eye down the side of the neck, that the folded wing has a pale edge, and that the legs are scaly with strong toes, set apart as in a step.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "coues1903-2-leaf237",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 757, in the middle of the page. The book’s caption says “From Tenney, after Audubon”; no maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 757, as the line says, and the caption under the figure reads 'Fig. 511. - Plumed Quail. (From Ten-ney, after Audubon.)', the name broken over two lines, which agrees with the quoted words. The figure stands at mid-height of the page, a little above the centre and at the right-hand side, with a second figure (Fig. 510, a quail's head) at the left at the same height; 'in the middle of the page' is right for the height but does not say right-hand side. I searched the four quarters and found no name, initials or monogram on the figure, only the bird, the ground strokes and a faint show-through of print in the upper right. The author Coues and the year 1903 cannot be seen on these pictures: the page shows only its running head and the page number.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

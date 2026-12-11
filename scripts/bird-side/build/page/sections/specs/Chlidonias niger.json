@@ -1,0 +1,779 @@
+{
+  "bird": "Chlidonias niger",
+  "slug": "black-tern",
+  "name": "Black Tern",
+  "sources": {
+    "wikipedia": "Black_tern",
+    "wikidata": "Q27215"
+  },
+  "why": [
+    "The lead is what sets this tern apart in its sources: it is dark where the terns called “white” are not, it keeps to inland water and marshes, and the article says it does not dive for fish as they do. The 1899 book’s picture shows the dark breeding bird in front.",
+    "Where the sources give numbers they are drawn: the length against the spread wings, and a grown bird’s weight against Wikidata’s weight at birth. Habitat was thin and stands in the lead and under Nesting. England’s lost colonies are told under Range (the article) and under Conservation (the book). The map’s breeding lands are Wikipedia’s, with the book’s North Africa."
+  ],
+  "hero": {
+    "figure": "saunders1899-leaf953",
+    "alt": "An old black-and-white engraving of two slender birds standing on grassy ground at the edge of water, both seen from the side. The nearer bird is dark all over, with a thin pointed bill and long pointed wings; the one behind it has a white face and underside and a dark cap, and a bush stands in the distance.",
+    "credit": "From Saunders, 1899, p. 633, in the upper part of the page. No maker’s name was read on the picture."
+  },
+  "parts": [
+    {
+      "part": "lead",
+      "title": "The dark tern of inland waters",
+      "tiles": [
+        {
+          "line": {
+            "id": "lead1",
+            "say": "Most of this small tern’s feathers are dark, as its name says. It is generally found on inland water or close to it.",
+            "on": [
+              "wp:lead/p1/s1",
+              "wp:Taxonomy/p1/s6"
+            ]
+          },
+          "big": true
+        },
+        {
+          "line": {
+            "id": "lead2",
+            "say": "The terns called “white” dive for fish. This tern does not: it finds its food in flight, picking things up at the water’s surface or near it, or snatching insects out of the air.",
+            "on": [
+              "wp:Distribution_and_habitat/p4/s1"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "lead3",
+            "say": "Its breeding places are freshwater marshes.",
+            "on": [
+              "wp:Distribution_and_habitat/p1/s1"
+            ]
+          },
+          "more": {
+            "id": "lead3b",
+            "say": "An 1899 book says it may be found in colonies on wet marshes or beside shallow pools, from about the third week of May.",
+            "on": [
+              "nest4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "size",
+      "title": "Size and look",
+      "tiles": [
+        {
+          "figs": [
+            {
+              "kicker": "How long",
+              "stat": {
+                "id": "len",
+                "fig": "25",
+                "unit": "cm",
+                "as": "25 cm",
+                "on": [
+                  "wp:Description/p1/s1"
+                ],
+                "others": [
+                  {
+                    "id": "len-book",
+                    "number": "number1"
+                  }
+                ]
+              }
+            },
+            {
+              "kicker": "Wings spread",
+              "stat": {
+                "id": "span",
+                "fig": "61",
+                "unit": "cm",
+                "as": "61 cm",
+                "on": [
+                  "wp:Description/p1/s1"
+                ]
+              },
+              "also": {
+                "label": "Wikidata has:",
+                "stat": {
+                  "id": "span-wd",
+                  "wd": "P2050"
+                }
+              }
+            },
+            {
+              "kicker": "How heavy",
+              "stat": {
+                "id": "weight",
+                "fig": "62",
+                "unit": "g",
+                "as": "62 g",
+                "on": [
+                  "wp:Description/p1/s1"
+                ],
+                "others": [
+                  {
+                    "id": "weight-wd",
+                    "wd": "P2067:2"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "ruler": {
+            "rows": [
+              {
+                "of": "len",
+                "label": "Its length"
+              },
+              {
+                "of": "span",
+                "label": "Its wings, spread",
+                "kind": "span"
+              }
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "look1",
+            "say": "Head, neck and belly are black and the back is dark grey, with white on the forewing. The tail, a light brownish grey, is “square”.",
+            "on": [
+              "wp:Description/p1/s4"
+            ]
+          },
+          "more": {
+            "id": "look1b",
+            "say": "In its non-breeding plumage grey takes the place of most of the black, but not of the cap.",
+            "on": [
+              "wp:Description/p1/s9"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "look2",
+            "say": "An 1899 book describes the grown bird in its breeding dress, the nearer one in its picture: head and neck dark lead-grey, nearly black on the crown and nape; back, wings and tail slate-grey; the tail slightly forked.",
+            "on": [
+              "size1"
+            ]
+          },
+          "more": {
+            "id": "look2b",
+            "say": "The book adds that the full dress comes only with the second spring, which is when the bird breeds.",
+            "on": [
+              "nest6"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "food",
+      "tiles": [
+        {
+          "tiles": [
+            {
+              "icon": "delapouite/flying-beetle",
+              "word": {
+                "id": "eat1",
+                "wpw": "wp:Distribution_and_habitat/p4/s2",
+                "from": "insects"
+              }
+            },
+            {
+              "icon": "lorc/frog",
+              "word": {
+                "id": "eat2",
+                "wpw": "wp:Distribution_and_habitat/p4/s2",
+                "from": "amphibians"
+              }
+            }
+          ],
+          "tiles_note": "A beetle stands for “insects”, a frog for “amphibians”. Both words are Wikipedia’s."
+        },
+        {
+          "line": {
+            "id": "food1",
+            "say": "Its main food is insects and fish, and it eats amphibians too.",
+            "on": [
+              "wp:Distribution_and_habitat/p4/s2"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "food2",
+            "say": "An 1899 book says it feeds chiefly on insects of the water and takes many of them on the wing, dragonflies for one. The book calls it very partial to leeches as well, and says it will take small fish.",
+            "on": [
+              "food1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "nesting",
+      "tiles": [
+        {
+          "figs": [
+            {
+              "kicker": "Eggs in a clutch",
+              "stat": {
+                "id": "clutch",
+                "fig": "2–4",
+                "unit": "eggs",
+                "as": "2–4 eggs",
+                "on": [
+                  "wp:Distribution_and_habitat/p1/s2"
+                ]
+              },
+              "also": {
+                "label": "An 1899 book says:",
+                "stat": {
+                  "id": "clutch-book",
+                  "word": "nest5",
+                  "from": "3 in number",
+                  "to": "3 in number"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "line": {
+            "id": "nest1",
+            "say": "Usually the nest is in one of two places: on the ground right beside the water, or out in the marsh on material that floats.",
+            "on": [
+              "wp:Distribution_and_habitat/p1/s2"
+            ]
+          },
+          "more": {
+            "id": "nest1b",
+            "say": "An 1899 book describes a nest of decayed plants, set on heaps of wrack that rise and fall with the water, or on the firmer hummocks of the bog.",
+            "on": [
+              "nest4"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "eggs1",
+            "say": "An 1899 book gives the eggs an ochre or olive-green ground colour with bold blotches of dark brown, and their size as “1·45 by 1 in.”",
+            "on": [
+              "nest5"
+            ]
+          }
+        },
+        {
+          "ruler": {
+            "rows": [
+              {
+                "of": "weight",
+                "label": "A grown bird’s weight"
+              },
+              {
+                "label": "Weight at birth, on Wikidata",
+                "other": true,
+                "stat": {
+                  "id": "w-birth",
+                  "wd": "P2067:1"
+                }
+              }
+            ],
+            "note": "The lower figure is Wikidata’s, which marks it “birth weight”."
+          }
+        },
+        {
+          "card": {
+            "id": "card-nest",
+            "card": "nest"
+          },
+          "label": "On the game card, the nest is:"
+        }
+      ]
+    },
+    {
+      "part": "behaviour",
+      "title": "Flight and voice",
+      "tiles": [
+        {
+          "line": {
+            "id": "beh1",
+            "say": "On the wing it looks slim. It beats its wings fully and with energy. Often it flies an erratic course while dropping to the surface to feed, which is the way of other terns too.",
+            "on": [
+              "wp:Description/p3/s1",
+              "wp:Description/p3/s2"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "voice1",
+            "say": "People have written its call as “kik”, a high-pitched sound.",
+            "on": [
+              "wp:Description/p4/s1"
+            ]
+          },
+          "more": {
+            "id": "voice1b",
+            "say": "An 1899 book writes the note as a shrill “crick, crick”.",
+            "on": [
+              "voice1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "range",
+      "title": "Where it lives",
+      "map": {
+        "fills": [
+          {
+            "area": "sub-northern-africa",
+            "kind": "breeds",
+            "word": {
+              "id": "map1",
+              "word": "nest3",
+              "from": "it also nests in the marshes of North Africa",
+              "to": "it also nests in the marshes of North Africa"
+            }
+          }
+        ],
+        "not_drawn": [
+          {
+            "word": {
+              "id": "nd1",
+              "word": "nest3",
+              "from": "it occasionally wanders to the south of Norway",
+              "to": "it occasionally wanders to the south of Norway"
+            },
+            "why": "the book has the bird there only as an occasional wanderer, and a straggler’s place is not filled for a book"
+          },
+          {
+            "word": {
+              "id": "nd2",
+              "word": "nest3",
+              "from": "it is not known to breed north of about lat. 60°",
+              "to": "or Russia"
+            },
+            "why": "a limit (“not … north of”): the book says how far north the bird breeds, in a sea, a gulf and a land"
+          },
+          {
+            "word": {
+              "id": "nd3",
+              "word": "range1",
+              "from": "cannot be traced beyond Western Turkestan",
+              "to": "cannot be traced beyond Western Turkestan"
+            },
+            "why": "a limit (“cannot be traced beyond”): the book says how far into Asia it knew the bird"
+          },
+          {
+            "word": {
+              "id": "nd4",
+              "word": "range1",
+              "from": "there is no authentic record from India or China",
+              "to": "there is no authentic record from India or China"
+            },
+            "why": "the book says it knows no sure record of the bird from these two lands"
+          },
+          {
+            "word": {
+              "id": "nd5",
+              "word": "range2",
+              "from": "In America, from Canada in summer to Chile in winter, its representative is H. surinamensis",
+              "to": "In America, from Canada in summer to Chile in winter, its representative is H. surinamensis"
+            },
+            "why": "the book counts the bird of America as another species, which stands there in this bird’s place; and “from … to” names the two ends of a range"
+          }
+        ]
+      },
+      "which": {
+        "id": "which",
+        "say": "Northern Africa is filled whole for the book’s “North Africa”, as a breeding land. Europe and Western Asia are filled whole for Wikipedia’s words, and so are Canada and the United States (main part), where the sentence means the greater part of Canada and the north of the United States; Alaska and Hawaii are not filled. The rest of Africa is marked “Winters” for Wikipedia’s words. The book’s lands in Europe, the rest of the Continent down to the Mediterranean and the England of former days, have no fills of their own: they lie in the filled Europe. “About this map” lists what the book names that is not drawn.",
+        "on": [
+          "nest3",
+          "nest1",
+          "wp:lead/p1/s1",
+          "wp:Distribution_and_habitat/p1/s1",
+          "wp:Distribution_and_habitat/p3/s2"
+        ]
+      },
+      "map_wikipedia": [
+        {
+          "area": [
+            "con-europe",
+            "sub-western-asia"
+          ],
+          "kind": "breeds",
+          "rule": "named",
+          "word": {
+            "id": "mapw1",
+            "wpw": "wp:lead/p1/s1",
+            "from": "breeds in Europe",
+            "to": "Western Asia"
+          }
+        },
+        {
+          "area": [
+            "CAN",
+            "su-USB"
+          ],
+          "kind": "breeds",
+          "rule": "part",
+          "word": {
+            "id": "mapw2",
+            "wpw": "wp:Distribution_and_habitat/p1/s1",
+            "from": "most of Canada",
+            "to": "the northern United States"
+          }
+        },
+        {
+          "area": [
+            "sub-western-africa",
+            "sub-middle-africa",
+            "sub-eastern-africa",
+            "sub-southern-africa"
+          ],
+          "kind": "winters",
+          "rule": "named",
+          "word": {
+            "id": "mapw3",
+            "wpw": "wp:Distribution_and_habitat/p3/s2",
+            "from": "winter in Africa"
+          }
+        }
+      ],
+      "map_note": {
+        "text": "Northern Africa is filled from a book of 1899, as a breeding land; Europe, Western Asia, Canada and the United States are filled for words of Wikipedia’s. Africa is the winter land of the Old World birds in the first line below: the map marks the rest of Africa “Winters” for those words and keeps the book’s “Breeds” in the north. Europe is filled whole, as a continent, England too, though the second line below says that England’s breeding birds are gone. Western Asia is filled whole, as a region: the sentence names no land inside it. South America is not filled: the first line below names only the coasts of its north. The book’s “from Canada in summer to Chile in winter” fills nothing: the book says it of the American bird, which it counts as another species. Western Turkestan, the book’s limit in Asia in the third line, is not filled.",
+        "of": [
+          "map1",
+          "mapw1",
+          "mapw2",
+          "mapw3",
+          "nd5",
+          "rng1",
+          "rng2",
+          "rng3b"
+        ]
+      },
+      "tiles": [
+        {
+          "line": {
+            "id": "rng1",
+            "say": "It breeds in Europe, in Western Asia and in North America, where its marshes lie across most of Canada and the north of the United States. For the winter it goes to coasts: Old World birds to Africa, North American birds to the north of South America, and some of those out on the open ocean.",
+            "on": [
+              "wp:lead/p1/s1",
+              "wp:lead/p1/s2",
+              "wp:Distribution_and_habitat/p1/s1",
+              "wp:Distribution_and_habitat/p3/s1",
+              "wp:Distribution_and_habitat/p3/s2"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "rng2",
+            "say": "Until the early 1800s black terns were plentiful in the Fens of eastern England, Cambridgeshire and Lincolnshire above all. Then its breeding grounds were drained on a large scale, which wiped out England’s birds by about 1840.",
+            "on": [
+              "wp:Distribution_and_habitat/p2/s1",
+              "wp:Distribution_and_habitat/p2/s3"
+            ]
+          },
+          "more": {
+            "id": "rng2b",
+            "say": "Each try to settle England again has failed. The later half of the 1900s brought just a few breeding records there, and a single one in Ireland.",
+            "on": [
+              "wp:Distribution_and_habitat/p2/s4"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "rng3",
+            "say": "An 1899 book says it is not known to breed north of about latitude 60° in the Baltic, the Gulf of Finland or Russia, though it now and then wanders to the south of Norway. Over the rest of the Continent, the book goes on, it is abundant in places that suit it, down to the Mediterranean, and it nests in the marshes of North Africa too.",
+            "on": [
+              "nest3"
+            ]
+          },
+          "more": {
+            "id": "rng3b",
+            "say": "In Asia the book cannot trace it beyond Western Turkestan, and knows no sure record from India or China.",
+            "on": [
+              "range1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "conservation",
+      "tiles": [
+        {
+          "status": {
+            "id": "status",
+            "wd": "P141"
+          }
+        },
+        {
+          "line": {
+            "id": "con1",
+            "say": "In North America its numbers have gone down in recent times, because it has lost habitat.",
+            "on": [
+              "wp:Conservation/p1/s1"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "con2",
+            "say": "It is one of the birds covered by AEWA, an agreement to conserve the migratory waterbirds of Africa and Eurasia.",
+            "on": [
+              "wp:Conservation/p2/s1"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "con3",
+            "say": "An 1899 book tells how England lost it: the bird came every spring to breed until drainage did away with most of the fens and morasses. Early in the 1800s its nests might have been found by hundreds on the alder-swamps; the last eggs on record were taken in Norfolk in 1858.",
+            "on": [
+              "nest1"
+            ]
+          },
+          "more": {
+            "id": "con3b",
+            "say": "In the book’s own day it chiefly frequented “our eastern and southern coasts, rivers, and inland waters” in April and early May, and the young began to appear in August.",
+            "on": [
+              "habitat1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "fun",
+      "facts": [
+        {
+          "head": {
+            "id": "ff1",
+            "say": "Thomas Pennant, a naturalist from Wales, visited Lincolnshire in 1769. He wrote that the black terns came in “vast flocks” and all but deafened a person with their noise.",
+            "on": [
+              "wp:Distribution_and_habitat/p2/s2"
+            ]
+          }
+        },
+        {
+          "head": {
+            "id": "ff2",
+            "say": "An 1899 book tells of a man who watched the black tern swoop down on field-crickets in the short moment when they showed at the mouths of their burrows.",
+            "on": [
+              "food1"
+            ]
+          }
+        },
+        {
+          "head": {
+            "id": "ff3",
+            "say": "At breeding time, in certain light, it can look blue: hence “blue darr”, an old name for it in English.",
+            "on": [
+              "wp:Taxonomy/p1/s7"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": "names",
+      "tiles": [
+        {
+          "line": {
+            "id": "nam1",
+            "say": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758 and called it Sterna nigra.",
+            "on": [
+              "wp:Taxonomy/p1/s1"
+            ]
+          },
+          "more": {
+            "id": "nam1b",
+            "say": "Its species name, niger, is Latin for “shining black”.",
+            "on": [
+              "wp:Taxonomy/p1/s5"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "nam2",
+            "say": "Chlidonias, the name of its genus, goes back to an Ancient Greek word that means “swallow-like”. One more English name of old was “carr swallow”, where carr means lake.",
+            "on": [
+              "wp:Taxonomy/p1/s3",
+              "wp:Taxonomy/p1/s4"
+            ]
+          },
+          "more": {
+            "id": "nam2b",
+            "say": "An 1899 book writes “Car-Swallow” where it speaks of Lincolnshire, and says the bird was called the “Blue Darr”.",
+            "on": [
+              "habitat1",
+              "nest1"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "nam3",
+            "say": "An 1899 book heads its account “The Black Tern” and gives the scientific name as “Hydrochelídon nigra”.",
+            "on": [
+              "H:s"
+            ]
+          }
+        },
+        {
+          "line": {
+            "id": "nam4",
+            "say": "The same book gives the tern that takes its place in America a name of its own, H. surinamensis: found from Canada in summer to Chile in winter, its adults deep black above and below.",
+            "on": [
+              "range2"
+            ]
+          },
+          "more": {
+            "id": "nam4b",
+            "say": "Wikipedia’s article has it as the North American race of the black tern. Whatever its plumage, it can be told apart from Europe’s form, and some people count it a separate species.",
+            "on": [
+              "wp:Description/p2/s1"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "say": "Its bill is black and 27 mm long, almost the length of the head.",
+      "on": [
+        "wp:Description/p1/s2",
+        "wp:Description/p1/s3"
+      ],
+      "why": "one sentence calls the bill short and weak-looking, the next long and slender; the page does not choose between them"
+    },
+    {
+      "say": "Young birds have a broad white collar, and there is a dark three-cornered patch before the eye.",
+      "on": [
+        "wp:Description/p1/s6"
+      ],
+      "why": "the sentence does not make plain which bird has the patch; the look has two lines already"
+    },
+    {
+      "say": "The face is white, the rump brownish grey, and greyish-brown smudges run down the sides of the white breast.",
+      "on": [
+        "wp:Description/p1/s5",
+        "wp:Description/p1/s7",
+        "wp:Description/p1/s11"
+      ],
+      "why": "the article does not say which plumage these sentences describe"
+    },
+    {
+      "say": "An 1899 book measures the bill 1·25 and the wing 8·5 in.",
+      "on": [
+        "size2"
+      ],
+      "why": "a specimen’s measures; the length stands behind the “i” of the figure"
+    },
+    {
+      "say": "An 1899 book: throat, breast and belly dark lead-grey, the vent white, the bill black, legs and feet short and reddish-brown.",
+      "on": [
+        "size1"
+      ],
+      "why": "the page ran long; the line keeps the book’s head, back and tail"
+    },
+    {
+      "say": "An 1899 book: in Lincolnshire a pair or two may now and then be seen in summer; the bird rarely reaches north of the Aire and the Humber, and a few stay in the south-west as late as November.",
+      "on": [
+        "habitat1"
+      ],
+      "why": "local detail of England in the 1890s; Conservation keeps the book’s spring passage"
+    },
+    {
+      "say": "An 1899 book: the American bird has much white on the carpal joints, and even its young are darker than those of the Old World.",
+      "on": [
+        "range2"
+      ],
+      "why": "about the bird the book counts apart; Its names says how the book treats it"
+    },
+    {
+      "say": "Linnaeus gave Europe as the place of the type; that is now narrowed to Uppsala in Sweden.",
+      "on": [
+        "wp:Taxonomy/p1/s2"
+      ],
+      "why": "a detail of naming for specialists"
+    },
+    {
+      "say": "Chlidonias holds four species today; Constantine Rafinesque, a French naturalist, set the genus up in 1822.",
+      "on": [
+        "wp:Taxonomy/p1/s3"
+      ],
+      "why": "Its names has four tiles already"
+    },
+    {
+      "say": "Two subspecies are counted.",
+      "on": [
+        "wp:Taxonomy/p2/s1"
+      ],
+      "why": "the list that names them is not among the article’s sentences; Its names tells of the American race"
+    },
+    {
+      "say": "Crosses between this bird and the white-winged tern are on record from Sweden and from the Netherlands.",
+      "on": [
+        "wp:Hybridisation_with_white-winged_tern/p1/s1"
+      ],
+      "why": "the page ran long, and a cross between two kinds of bird would need explaining"
+    },
+    {
+      "say": "Two young birds at a lake in England, one in 1978 and one in 1981 (both in September), were thought to be such crosses as well.",
+      "on": [
+        "wp:Hybridisation_with_white-winged_tern/p1/s2"
+      ],
+      "why": "two single birds; the line on crosses keeps Sweden and the Netherlands"
+    },
+    {
+      "say": "Birds of the American race have turned up as vagrants in Ireland and in Britain.",
+      "on": [
+        "wp:Vagrancy/p1/s1"
+      ],
+      "why": "the page ran long, and “vagrant” would need explaining"
+    },
+    {
+      "say": "The sound a large flock makes has been called “deafening”.",
+      "on": [
+        "wp:Description/p4/s1"
+      ],
+      "why": "the first fun fact tells of the deafening flocks in Pennant’s words"
+    }
+  ],
+  "not_found": [],
+  "doubts": [
+    "Which bird: the 1899 book’s Black Tern is the bird of the Old World only; it counts the American bird as another species (H. surinamensis). The article’s black tern takes in both, the American one as a race that some count apart. Every line that rests on the book is said as the book’s; its picture, measures, eggs and food are of the Old World bird.",
+    "The length: Wikipedia gives 25 cm, the 1899 book 9·6 inches, which is 24.4 cm. Wikipedia’s stands on the face, the book’s behind the “i”.",
+    "The wingspan: Wikipedia gives 61 cm (the card prints 61 too), Wikidata 0.539 m from a paper on flight speeds. Both are shown, Wikidata’s in a small line under the figure.",
+    "The weight: Wikipedia gives 62 g, Wikidata 60 g for an adult (behind the “i”) and 11 g marked as birth weight, which the page draws beside the grown bird’s under Nesting.",
+    "The clutch: Wikipedia has 2–4 eggs, the 1899 book 3. Both are shown.",
+    "The tail: the article calls it square (in quotation marks of its own), the 1899 book slightly forked. Both stand under Size and look, each as its source’s.",
+    "The bill: the article calls it short and weak-looking in one sentence and long and slender in the next. The page shows neither; the figure of 27 mm is among the candidates.",
+    "The plumage: the article’s description does not say which sentences are of the breeding bird. The page takes the black head, neck and belly from the sentence that names them and the grey winter bird from the sentence on non-breeding plumage; the white face and the breast smudges are left out.",
+    "Diving: one sentence of the article says the bird does not dive for fish; another has it diving down to the surface when it feeds. The page says “dropping to the surface” for the second.",
+    "England: the article has the English birds wiped out by about 1840; the 1899 book has the last eggs on record taken in Norfolk in 1858. Both are shown, each as its source’s.",
+    "The map, Europe: filled whole as “Breeds” for the article’s word “Europe” in its opening sentence. That takes in the United Kingdom, where both sources say the bird no longer breeds, and Iceland, the Faroe Islands and Ireland, which no source names as breeding lands. The book’s “rest of the Continent” was not used as a fill: its “rest” sets lands apart. A place marked “not here” could not be made: the generator takes a land out only of a book’s fill, and the bird still passes through.",
+    "The map, Western Asia: filled whole as the region of that name in the map’s set, which takes in Turkey, the Caucasus lands, the Levant and the Arabian peninsula. No source names a land inside it; the book’s Western Turkestan lies outside it, in what the set calls Central Asia.",
+    "The map’s legend: Europe and Western Asia stand as one place, under five words of the opening sentence. At first they were two places, each under its name alone; a second reader’s note on the second, cut short after three words, then ran on into the land’s name and made a row of the sentence’s words, which the checker counts in the record of the readings. As one place, those words are among the few the page shows as Wikipedia’s. The readings file was not touched: the note of round 601 is still in it as written.",
+    "The map, North America: the opening sentence names the continent, another sentence its parts (most of Canada, the north of the United States). The parts are filled: Canada whole and the United States’ main part whole, without Alaska and Hawaii.",
+    "The map, Africa: Northern Africa is filled as “Breeds” for the 1899 book alone (the article names Africa only as a winter land). The article’s Africa as a winter land is not filled: the generator refuses a fill for Wikipedia’s word over a fill of the book’s that lies inside it, and the sentences name coasts. South America is not filled either: the article names only the coasts of its north.",
+    "The map, America in the book: “from Canada in summer to Chile in winter” is said of the bird the book counts apart; it is listed as not drawn. Canada is filled for the article’s sentence instead.",
+    "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article names no status.",
+    "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+  ],
+  "status_read": []
+}

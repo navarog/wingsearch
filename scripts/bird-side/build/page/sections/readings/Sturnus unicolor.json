@@ -1,0 +1,704 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird looks very much like the common starling, though it is a little bigger. But in spring and summer its black feathers have no spots at all.",
+   "key_sha256": "a166de6aa466091ebb3ac46d28f84c67142e0883ccc446da52707847ddff9764",
+   "note": "The grounds say \"very similar to […]\" and that the plumage is \"entirely spotless […]\", which the line carries.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it does have spots, but only very small ones: its feathers then end in pale tips.",
+   "key_sha256": "ce06f34baac8f1c63e82bd03b8aa5ec1bbe0b277e09df30ec1b9862767400422",
+   "note": "The grounds say \"only with very […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its black is darker than the common starling’s and looks oily. Bright light brings out a slight purple or green gloss.",
+   "key_sha256": "97eed35ee2a963528c1e26acf60d484db926fb3202955aa8de9c84d901a66de4",
+   "note": "The grounds say \"darker, oily-looking […]\". The sentence sets this against the common starling.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is easy to mistake for a common starling, above all in winter. It can be taken for a common blackbird too, though that bird has a longer tail and no gloss.",
+   "key_sha256": "480c5ff0eb6bcb6e2c82b5e866133211b1d58cd8728233c9d17e202badbff318",
+   "note": "The grounds say confusion is \"particularly easy […]\", and that the blackbird \"differs most obviously […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says the grown male’s plumage is all “of a shining black, which is enlivened by reflections of purple and violet”.",
+   "key_sha256": "84a357507c50952a3d8172e89e82a28cb3e311c261ee83e96fc4df7ee64e2fb5",
+   "note": "The grounds are Gould, The Birds of Europe, vol. 3, 1837: \"The adult male has the whole of the plumage ... of a shining black, which is enlivened by reflections of purple and violet\". The line quotes this exactly.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a grown bird: 21–23 cm",
+   "key_sha256": "a3c68aa8570dde78ef6d4deceb4d7c25d5f2dfad6e637a89753f0981a66f1526",
+   "note": "The grounds give \"21–23 cm length\" for the adult.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a grown bird: 70–100 g",
+   "key_sha256": "7ac38770cc93a78f2cb88080dc69ff3909613b46920da6de2c89c8b4c53ad731",
+   "note": "The grounds give \"70–100 g weight\" for the adult.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The legs are a bright pink. The summer bill is yellow; its base is bluish on a male and pinkish on a female. The winter bill is duller, often blackish.",
+   "key_sha256": "49631f926beb1f4c622f9b1d00886ec8b8a07331f2e53235597334b6033cfd9b",
+   "note": "The grounds say \"Its legs are […]\" and \"yellow with a […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird wears a dull brown that is darker than a young common starling’s. Its bill is black and its legs are brown.",
+   "key_sha256": "0acf6e3a0845f26745aadcb3ca01ec1f775f1277fdc47e4473cdf766464f0ece",
+   "note": "The grounds say \"Young birds are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It uses many kinds of places and can be found wherever the land is reasonably open: on farmland, in olive groves, or where people live.",
+   "key_sha256": "d6fc7f4c0af44d6484ce4c4bab01f15297758855fdcfee4a0a297c25b78560ab",
+   "note": "The grounds say \"wide range of habitats ... any reasonably open […]\". The line gives these as examples.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives most thickly in open holm oak woods where animals graze, and in built-up places.",
+   "key_sha256": "81e5d4f7903702237a9abcf58e16629c763a5a97492d86fd02b793a736debe12",
+   "note": "The line rests on \"The highest population […]\". Leaving out Gibraltar is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book places it on “the rocky shores of the Mediterranean generally”.",
+   "key_sha256": "165fc33f1bd948d743c84beb87e6837d20c66a6144065eee990223c816228139",
+   "note": "Gould 1837 says \"the rocky shores of the Mediterranean generally\", and the line quotes it exactly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals, as its commoner relative does: all sorts of invertebrates, berries, and scraps that come from people.",
+   "key_sha256": "2485dc904281461b802dfa7deecedac72416de8080f703a45fe80787ea88beb5",
+   "note": "The line follows \"Like its more […]\" faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "3ddd0b855b89dbe0dea2fba501732f187fe267892870294c8d561b28f9b355bf",
+   "note": "\"typically lays three […]\" is carried as \"usually 3–5 eggs\", so the hedge and the span are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most starlings it breeds in holes. Its nest may be in a tree hole, in a building or in a crack of a cliff.",
+   "key_sha256": "65d91eda9d0083d0c6074ce8800e7a339b77dfb715b4a92f142422a3df719596",
+   "note": "The line matches \"Like most starlings […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book has it building “in the recesses of the rocks” or, failing those, in “old towers and ruins”.",
+   "key_sha256": "a7cb9c83f38027726313985a4313c2ef7910c64eea1b4f603116957709b88e65",
+   "note": "Gould 1837 has \"building in the recesses of the rocks, in the absence of which, old towers and ruins offer it an asylum... where it may raise its progeny\", which matches the line.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule a clutch has three to five eggs.",
+   "key_sha256": "db27a22f1b56e1047c4c1ef9bea4b745ff1e17e4515e390670362029aef42ef5",
+   "note": "\"As a rule\" keeps the hedge of \"typically lays three […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes company. It forms sizeable flocks, and common starlings are often among them.",
+   "key_sha256": "7754f49e51f2888773f09855fb663762a6624daecc30e14c66cf158449c6395e",
+   "note": "The line rests on \"gregarious, forming sizeable […]\". The 100,000 winter figure is left out, which is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are louder than the common starling’s, which they resemble. It mimics well, and it is noisy.",
+   "key_sha256": "cacfff6218ce024ad143bcef173e66d9b7b6715db521a5c356f085bb44bae855",
+   "note": "The line rests on \"a noisy bird […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book speaks of the bird’s “simple whistling strain”.",
+   "key_sha256": "66780b02fea6cd5aa9f7f723291001aa6ed38bc260d5cdf509918f1c83744f88",
+   "note": "Gould 1837 has \"their simple whistling strain\" in a passage about the male's throat feathers. The line names the source rightly and quotes it exactly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It walks; it does not hop. Its flight is strong and direct, and in the air it looks short in the tail, with wings like triangles.",
+   "key_sha256": "7193d3f4223399bf88c86c1afe123f6d027265faf6564bbc73019d9e31378af4",
+   "note": "The grounds say it \"walks rather […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Spain’s main part is filled whole, though the book speaks only of its warmer parts. The Mediterranean’s rocky shores and Northern Africa, which the book also names, are not drawn.",
+   "key_sha256": "477c0edd7e3c367fdd1c62d9d5a68da87f0d7da623f9dcd5fa7a53df49abef9f",
+   "note": "Spain (main part) is filled from \"the warmer parts of Spain\", and the map lists \"the rocky shores of the Mediterranean generally\" and \"the extent of the range … in Northern Africa\" as not drawn. But Egypt, which is in Northern Africa, is filled from the book's \"Egypt and Abyssinia\", so \"Northern Africa … not drawn\" can be read as saying more than the map shows.",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is much smaller than the common starling’s. It takes in only Northwest Africa, the Iberian Peninsula, the far south of France, and three islands: Sardinia, Corsica and Sicily.",
+   "key_sha256": "5893684c0b5338239cd3915d21fd89d438421c8b2fd6ba43702a76245e591580",
+   "note": "The grounds say \"much more restricted […]\". \"Confined to\" carries the \"only\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the most part it does not migrate.",
+   "key_sha256": "122177a2c7cd3721bdf57cba3d4842f968696edfa860142426b32194e937b2e2",
+   "note": "\"Largely non-migratory\" is kept by \"for the most part\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says it “may be observed in small numbers throughout the year” in the places it names.",
+   "key_sha256": "e66cc04e087835ff404ca446f729cacfbf8c86f254e483b4f3221df698a03851",
+   "note": "Gould's 1837 Birds of Europe says \"In these situations it may be observed in small numbers throughout the year\", and the situations are the places it names. The quote is exact and keeps its \"may\".",
+   "rests_on": [
+    "habits2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent decades its numbers have grown and its range has pushed north.",
+   "key_sha256": "79043f9059e092a7501fef3b5913eef4aa962a104c8b2f6490974258f7b31419",
+   "note": "The grounds say \"The population has […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1950 to 1980 it spread over all of Spain, whose north-east had lacked it. Since 1983 it has been settling in places on the south coast of mainland France.",
+   "key_sha256": "33794ea839d16be51499b242f2332ad1a07f1a9f69fb5b03849b03438da1d228",
+   "note": "The grounds say \"spreading to the […]\". \"Settling in places\" renders \"colonising locally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A winter flock can hold up to 100,000 birds.",
+   "key_sha256": "301fa1a6f0b0db04b200da90158e15a6f53f2668aca1b41123f4b780e66a0b5f",
+   "note": "The grounds say \"flocks … of up to […]\". The hedge \"up to\" is kept, and leaving out the mixing with common starlings is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1837 a book said it was not seen “in almost countless flocks”, and put that down to “the limited number of the species”.",
+   "key_sha256": "5bf0253a8204ff3cba0251d437760811529bc43be4382540f6faf1e1b7b35e44",
+   "note": "The 1837 book says \"if it is not seen congregated in almost countless flocks, it must be attributed to the limited number of the species\". Read with its \"observed in small numbers\", the \"if\" is a concession and does not weaken the claim, so the line keeps the sense.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its throat feathers are twice as long as a common starling’s. They make a shaggy “beard”, plainest when the bird sings.",
+   "key_sha256": "aa4bb98c78604187025ec703b63341a0114b6b045cdc4867c2e89cc31c1b3636",
+   "note": "The grounds say \"twice the length […]\" and \"forming a shaggy […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a hybrid of this bird and the common starling is found where both breed: in south-western France and north-eastern Spain.",
+   "key_sha256": "a383cc9c8527822bda398691fa8690b9edf5b91cf16d635bc7b8887bdd9b50e8",
+   "note": "The grounds say \"Hybrids with the […]\". \"Now and then\" keeps \"occasionally\", and the places match.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a passerine, and belongs to the starling family, the Sturnidae.",
+   "key_sha256": "96a655f0587c494a5d62511af936fc5dbc165b3640d56a9a79361c19128007f3",
+   "note": "The grounds say \"a passerine bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Sturnus, was split not long ago. Only two species were kept in it: this bird and the common starling.",
+   "key_sha256": "fc1d6bb40e979946062395879267bbcc34cb60d5c56150fb5e3f2374ec3de7c0",
+   "note": "The grounds say \"Subsequent to the […]\". \"Only two\" is carried by \"the only species retained\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book heads its account “Sardinian Starling”, and adds the name “L’Etourneau unicolore”.",
+   "key_sha256": "c7cc750fd5f560a5ad2646defab08fbabc8c6a02f235331f6837f371e994cc66",
+   "note": "Gould, The Birds of Europe, vol. 3, 1837 heads its account \"SARDINIAN STARLING. Sturnus unicolor, Marm. L’Etourneau unicolore.\" The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Spotless starling”, the revision of 15 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q836833, as it stood on 25 November 2026: none. Gould, The Birds of Europe, vol. 3, 1837: none in the heading and the six passages held.",
+   "key_sha256": "71b878bd9d31f9c49394dfc335998889f8b2fce62e3db123394b763b2e1f8059",
+   "note": "The article's sentences, box, captions and lists give a length (21–23 cm) and a weight but no wingspan. Wikidata has no P2050 statement, and the Gould passages give no measurement at all."
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the rocky shores of the Mediterranean generally”, and the map does not draw it: the shores of a sea: the words name no land.",
+   "key_sha256": "150cfc7c7d28327de4a6f2985d4612d788ce95660d8a29da8b85c6c6e41c1697",
+   "note": "The book says \"the rocky shores of the Mediterranean generally\". That is the shore of a sea and names no land, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the extent of the range which this species takes in Northern Africa”, and the map does not draw it: the book says that it could not trace, with any satisfaction, how far the bird ranges there.",
+   "key_sha256": "2063e643853cc7fb1c319826fb7ea499aaa65038cb307aab68d3f4f76e6a9fc8",
+   "note": "The book says \"We have not, with any degree of satisfaction, been able to trace the extent of the range which this species takes in Northern Africa\". The line restates this faithfully.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from an 1837 book: Spain’s main part, for “the warmer parts of Spain”; Sardinia; Egypt and Ethiopia. Egypt and Ethiopia rest on that book alone: its writer had seen the bird in no collection from Africa “with the exception of Egypt and Abyssinia”. Filled for a sentence of Wikipedia’s: Portugal’s main part, for the Iberian Peninsula; France’s main part, though only its far south is named; Sicily and Corsica. Northwest Africa is not filled: the sentence names no single land of it. The book’s Northern Africa is not drawn: the book could not trace the range there. The Mediterranean’s shores are not drawn: no land is named.",
+   "key_sha256": "2b7a1da32460cb11634627043c409c51178ca830b62d3253b4d7b9208799ab4a",
+   "note": "The note matches the map's list (Spain, Sardinia, Egypt, Ethiopia, Portugal, France, Sicily, Corsica) and is honest about the partial matches: \"warmer parts of Spain\" and \"southernmost France\". Egypt and Abyssinia appear only in the book's \"with the exception of Egypt and Abyssinia\", and the article names neither; Abyssinia is an older name for Ethiopia, though it may mean only part of today's land.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "habitat1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the warmer parts of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "06511e5785604b5149edc1efa813593e1c3473c6570ec368288212c5ece64a35",
+   "note": "The book says \"It is dispersed over the warmer parts of Spain\", which places the bird in Spain. The book means only part of Spain, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sardinia” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Sardinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a4975e3e829fd314e89def030a6c72ef61f732466a151910f29e3518168faa52",
+   "note": "The book says \"It is dispersed over ... Sardinia\", which names the area and says the bird is found there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Egypt and Abyssinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b888ebd4eb59d43b916852f941a118784c8d573bc43f8c1d9d4391bf85be3ea",
+   "note": "Gould says he has never seen it in any collection from that continent \"with the exception of Egypt and Abyssinia\", so he has had specimens from Egypt, which carries \"Lives\". His wider hedge (\"it would appear\") is about how far the range extends, not about Egypt.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ethiopia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Egypt and Abyssinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a655ccdafc381d8cb7926144af617f38ec3f25b28cf419e45e2854d9a7041eb0",
+   "note": "\"Abyssinia\" is the older name of Ethiopia, and Gould names it with Egypt as the only African lands he has specimens from. Under the rule, filling all of Ethiopia is no fault even if the book's Abyssinia means only part of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Iberian Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "839044a1bd216bfd3551183520a19d8c9715a69078797f70391f877ce39c20e6",
+   "note": "\"confined to the […]\" states the bird's range without a hedge. Mainland Portugal lies wholly within the Iberian Peninsula.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “southernmost France”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "64152513371072167902061da3f658c594d7cc91b35d901c06a8815b6b5e0f47",
+   "note": "The sentence names only \"southernmost France\", a part of the land, as range. Under the page's stated clause, a part fills the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Sicily” and “Corsica” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sicily, Corsica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5efd4b62255606e1a0df0eed3a79d0454760861e6ed451b10bf22659d7c6ecc8",
+   "note": "\"the islands of […]\" are named as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "No spots in summer",
+   "key_sha256": "ea379833453b1446cbdd4a2ebde3a40f5093584c8db89fd883044de4d2fe8618",
+   "note": "The grounds say the plumage \"is entirely spotless […]\", which carries \"No spots in summer\". The section beneath also covers the small winter spots.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "dcf88ef51c601ab9729a3a7dabda374e4aed999e4b7145c4991cd5e95ddd4b02",
+   "note": "Wikidata gives mass 95.4 gram, marked \"male organism\" and \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "5b2a1c3397021755ff67fa22598fd1934cffe3f53ce77cc5a5c7e4993318e078",
+   "note": "Wikidata gives mass 85.8 gram, marked \"female organism\" and \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birth weight, on Wikidata",
+   "key_sha256": "079dcffae2566bb9927007a1cc3779a7ed709e157673cf887fbf3a091b7ea2fb",
+   "note": "Wikidata gives mass 7.7 gram, marked \"birth weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e8bc98d742bf93a2f37cd71c3ab279e5a5cd216ee36147e2d6f28e552009baa6",
+   "note": "Everything under the title is size (length, weights) or look (legs, bill, young plumage), all matching the grounds; the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wd:P2067:1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The label claims only that what follows is the card's nest. The card prints \"nest: cavity\" and the page shows \"cavity\" under it, so the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sturnus unicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Spain’s main part is filled whole, though the book speaks only of its warmer parts. Egypt and Ethiopia are filled whole for the book’s “Egypt and Abyssinia”. The Mediterranean’s rocky shores, which the book also names, are not drawn; nor is Northern Africa as a whole.",
+   "key_sha256": "e8ba1ef1b6aebac934446f9ffd0225baaba03404764122cc7c0e952b4f5c7607",
+   "note": "The legend fills \"Spain (main part)\" for \"the warmer parts of Spain\" and \"Egypt, Ethiopia\" for \"Egypt and Abyssinia\". The map lists \"the rocky shores of the Mediterranean generally\" and \"the extent of the range which this species takes in Northern Africa\" as \"Named in the book, not drawn\", so the line says nothing beyond its grounds.",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  }
+ ]
+}

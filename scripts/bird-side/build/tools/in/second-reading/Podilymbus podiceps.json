@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "One line of heading in full capitals with a hyphen in PIED-BILLED and a full stop at the end, as in the words.",
+   "words": "THE PIED-BILLED DOBCHICK."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "There go the little Dobchicks, among the tall rushes and aquatic grasses that border the marsh."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print has curly double quotation marks round Water-witches, with the comma inside the closing mark, as the words have them.",
+   "words": "Cunning things! “Water-witches,” as they call you, I clearly see your bills, although you have withdrawn all of you save those parts, and sneak off towards yon great bunch of bulrushes."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small speck stands high between Brunswick and and; it is a spot on the paper, not a printed mark.",
+   "words": "It is found in New Brunswick and Nova Scotia, but I did not meet with it in Labrador or Newfoundland."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The date is printed 28th in old-style figures; the figures 2 and 8 are clear.",
+   "words": "I had the good fortune, on the 28th of June, to stumble upon a nest of this bird near the banks of the Wabash river, above Vincennes."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "It was large for the bird, raised several inches above the muddy and reedy shores of a pond, only a few feet from the water, and composed of decayed weeds, rushes, and earth."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The eggs, which were five, measured an inch and a quarter, by seven and a half-eighths, were smooth, rather rounded, and of a light greenish-white colour."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The curious habit which they have of sinking gradually backward in the water, at the sight of an enemy, is very pleasing to observe."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "This bird retires to rest on the floating beds of rushes met with in ponds, or on the edges of the shores; and in such places you may see it sitting upright, and dressing its plumage in the sunshine."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "The food of the Pied-billed Dobchick consists of small fry, plants, seeds, aquatic insects, and snails; along with which they swallow gravel."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "They seem to form particular attachments to certain ponds or small lakes, where, until they are closed by ice, you may always observe a pair or a family."
+  },
+  "habitat6-1": {
+   "same": true,
+   "note": "A small speck stands high after the word when; it is a spot, not a printed mark.",
+   "words": "They seem to have a dislike to swift-running streams, and when on them keep to the eddies along the shores."
+  },
+  "range8-1": {
+   "same": true,
+   "note": "The words end at other without a mark; in the print a colon follows other and the sentence goes on (in the south and west during autumn). The colon stands after the last word given, so it is not counted.",
+   "words": "The Pied-billed Dobchick may be met with in almost every part of the United States, at one season or other"
+  },
+  "range9-1": {
+   "same": true,
+   "note": "The words begin in the middle of a printed sentence, after and winter, which stands before the first word given and is not compared. A blot lies under the t of waters; the word is still plain.",
+   "words": "in the east and north-west in spring and summer, mostly on fresh waters of all descriptions, yet when these are covered with ice, on bays and estuaries, where it searches for shrimps and fry, although under other circumstances such haunts are not congenial to it."
+  }
+ }
+}

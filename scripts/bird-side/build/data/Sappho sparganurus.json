@@ -1,0 +1,420 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sappho sparganurus",
+ "common": "Red-Tailed Comet",
+ "card": {
+  "id": 2010,
+  "common": "Red-Tailed Comet",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 31,
+   "page": "3",
+   "lines": [
+    [
+     31,
+     1
+    ],
+    [
+     31,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 31,
+     "page": "3",
+     "text_layer": "232. SPARGANURA SAPPHO (Lesson). (SAPPHO HUMMING-BIRD.)",
+     "text": "232. SPARGANURA SAPPHO (Lesson). (SAPPHO HUMMING-BIRD.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Sparganura sappho (Lesson), “Sappho Humming-bird”: the card's bird under its older name",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 31,
+   "page": "3",
+   "lines": [
+    [
+     31,
+     8
+    ],
+    [
+     31,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 31,
+     "page": "3",
+     "text_layer": "Description. — Head, upper back, wing-coverts, and under surface shining bronze-green; lower back and upper tail-coverts shining crimson; tail dark brown at base, remaining part fiery orange, tipped with black; basal half of outer web of external rectrices pale brown; wings purplish brown; under tailcoverts light brown with purplish centres; bill and feet black: whole length 6-2 inches, wing 2-5, tail 4-1.",
+     "text": "Description.—Head, upper back, wing-coverts, and under surface shining bronze-green; lower back and upper tail-coverts shining crimson; tail dark brown at base, remaining part fiery orange, tipped with black; basal half of outer web of external rectrices pale brown; wings purplish brown; under tail-coverts light brown with purplish centres; bill and feet black: whole length 6·2 inches, wing 2·5, tail 4·1.",
+     "differences": [
+      {
+       "text_layer": "Description. — Head",
+       "scan": "Description.—Head"
+      },
+      {
+       "text_layer": "tailcoverts",
+       "scan": "tail-coverts"
+      },
+      {
+       "text_layer": "6-2",
+       "scan": "6·2"
+      },
+      {
+       "text_layer": "2-5",
+       "scan": "2·5"
+      },
+      {
+       "text_layer": "4-1",
+       "scan": "4·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 31,
+   "page": "3",
+   "lines": [
+    [
+     31,
+     12
+    ],
+    [
+     31,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 31,
+     "page": "3",
+     "text_layer": "length 6-2 inches",
+     "text": "length 6·2 inches",
+     "differences": [
+      {
+       "text_layer": "6-2",
+       "scan": "6·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6·2",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 31,
+   "page": "3",
+   "lines": [
+    [
+     31,
+     13
+    ],
+    [
+     31,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 31,
+     "page": "3",
+     "text_layer": "Female: crown and back greenish brown; throat and sides of face buify white, spotted with green; rest of under surface whitish, with large spots of green on the flanks; rump and upper tail-coverts shining crimson; central rectrices crimson, lateral rectrices brownish glossed with crimson; outer web of external rectrix white; bill and feet black.",
+     "text": "Female: crown and back greenish brown; throat and sides of face buffy white, spotted with green; rest of under surface whitish, with large spots of green on the flanks; rump and upper tail-coverts shining crimson; central rectrices crimson, lateral rectrices brownish glossed with crimson; outer web of external rectrix white; bill and feet black.",
+     "differences": [
+      {
+       "text_layer": "buify",
+       "scan": "buffy"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 31,
+   "page": "3",
+   "lines": [
+    [
+     31,
+     18
+    ],
+    [
+     31,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 31,
+     "page": "3",
+     "text_layer": "Bolivia and North-western Argentina.",
+     "text": "Bolivia and North-western Argentina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 31,
+   "page": "3",
+   "lines": [
+    [
+     31,
+     19
+    ],
+    [
+     31,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 31,
+     "page": "3",
+     "text_layer": "Dr. Burmeister tells us that the Sappho Humming-bird is not uncommon in Mendoza, Catamarca, and Tucuman, but keeps to the mountains, and does not descend on to the plains.",
+     "text": "Dr. Burmeister tells us that the Sappho Humming-bird is not uncommon in Mendoza, Catamarca, and Tucuman, but keeps to the mountains, and does not descend on to the plains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 31,
+   "page": "3",
+   "lines": [
+    [
+     31,
+     21
+    ],
+    [
+     31,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 31,
+     "page": "3",
+     "text_layer": "In the neighbourhood of Mendoza it specially affects the flowers of Loranthus cuneifolius •• at Tucuman Dr. Burmeister found it also on the orange-blossoms.",
+     "text": "In the neighbourhood of Mendoza it specially affects the flowers of Loranthus cuneifolius; at Tucuman Dr. Burmeister found it also on the orange-blossoms.",
+     "differences": [
+      {
+       "text_layer": "cuneifolius •• at",
+       "scan": "cuneifolius; at"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n30/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "size2",
+     "range1",
+     "habitat1",
+     "food2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 31,
+   "parts": [
+    "Nomencl. p. 80; White, P. Z. S. 1882, p. 615 (Catamarca)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 31,
+   "parts": [
+    "Troch. p. 154; Salvin, Ibis, 1880, p. 360 (Tucuman, Salta)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 31,
+   "parts": [
+    [
+     "White (P. Z.",
+     "Andean region."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 31,
+   "parts": [
+    "In Quichua, Humming-birds generally are called ' Tuminicos.'"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 31,
+   "parts": [
+    [
+     "When these birds",
+     "follow them.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "size2",
+  "range1",
+  "habitat1",
+  "food2"
+ ]
+}

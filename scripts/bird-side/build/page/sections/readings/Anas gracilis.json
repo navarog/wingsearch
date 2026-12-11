@@ -1,0 +1,1154 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anas gracilis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck is a great wanderer of the air and flies long distances. In Australia it roams, and after rain it is quick to move into places that then suit it.",
+   "key_sha256": "87f000192e9080a8611f8270f14562a0cf87bc9dc6f165454e4544b3d91770ba",
+   "note": "Matches \"a great avian […]\" and \"nomadic in Australia […].\"",
+   "rests_on": [
+    "wp:Migration/p2/s1",
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "flight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flights across the dry inland: up to 1,200 km",
+   "key_sha256": "4f6a9579fa4132ebc45339dd5a0ae89c984236118e01e85714876d96a613520a",
+   "note": "The figure, unit, hedge and name all match \"flights occurred over […].\"",
+   "rests_on": [
+    "wp:Migration/p2/s9"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "rainfar",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far off the rain or flood was: up to 1,050 km",
+   "key_sha256": "9c7f6c54d23cce050dea4ba5c51b1f0a35e303ca681059a4e54e63eb41c9a285",
+   "note": "Matches \"rainfall and/or […]\"; the hedge \"up to\" is kept.",
+   "rests_on": [
+    "wp:Migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one Australian study of grey teal, 13 of the 32 long flights on record (each over 150 km) were put down to rain or floods.",
+   "key_sha256": "97cd3e577688323de08db81dbdce0c642925446c98f7b61f574062e902f5e3c0",
+   "note": "Matches \"13 out of […]\" in a study of grey teal […].",
+   "rests_on": [
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some flights of tracked birds were set off by thunderstorms hundreds of kilometres away. Such storms give off low-frequency sound, which the teal could detect; they then moved towards it.",
+   "key_sha256": "ea2a197625b047dd89b0612a47bb985a7e6ae3805e5ea225238b6333f472a8e6",
+   "note": "Matches \"some flight movements […]\" that were \"hundreds of […]\", and that through \"low-frequency sound […].\"",
+   "rests_on": [
+    "wp:Migration/p3/s5",
+    "wp:Migration/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "span-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book lists, after each length in inches, the “extent of wings”: 25·5 for its adult male and 23·5 for its female.",
+   "key_sha256": "96bb8b3b9dfc1a851465b16f13f4dd0e9b8ea0100971d6c9a85caae436216b4e",
+   "note": "Buller 1888 gives \"Length 17 inches; extent of wings 25·5\" for the adult male and \"Length 15·5 inches; extent of wings 23·5\" for the female.",
+   "rests_on": [
+    "size2",
+    "fem1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A brown, mottled duck with flashes of green and white on its wings. Male and female wear the same colours.",
+   "key_sha256": "02f0bd13356ea6ce6d517a81a7654554070ee0ee32a47b18f0a949f177b79064",
+   "note": "Matches \"a mottled brown […]\" and \"Males and females […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "eye1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It can be told by the crimson iris of its eyes, which stands out more in adult males. A young bird’s eye is dull brown until it matures.",
+   "key_sha256": "111f7cdc63041601a0ee1ed0f5f4f76fc54b6b86605f7d25fa0558ff8b2ab64b",
+   "note": "The first sentence is carried by \"crimson coloured iris... relatively more prominent […].\" But in \"they can be […]\" the grounds never say who \"they\" are, so \"a young bird\" is not plainly carried.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "eye1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book describes the irises of its adult male as dark brown.",
+   "key_sha256": "27c62015f83377eec8bc27e8d29cb3a73e46562d86e25011cfdb65bacd6d8a18",
+   "note": "Buller 1888, under \"Adult male\": \"Irides dark brown.\"",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers shallow water, such as lagoons, swamps and freshwater lakes that are not deep.",
+   "key_sha256": "e13c4d0e3a5ba0b209bf16e805b71917d494a5716cdc7bd4615b62290eec6505",
+   "note": "Matches \"prefers to live […].\"",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also prefers a good cover of plants growing round the water’s edge, so out in the open it is seldom seen.",
+   "key_sha256": "e79af5f0e5aa651783ecfa84bf4cd502215fd77f6bca9780e03769919ba030d1",
+   "note": "The grounds say it 'prefers areas that […]', so it is 'not often seen […]'. 'Seldom seen' keeps that hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "low",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers land below: 300 m",
+   "key_sha256": "c4b4114f6542077a298913e9a6ba19f4ca61cb244fd862d710340bcf4b43f86f",
+   "note": "The grounds say it 'prefers areas […]'. The number, unit and wording match.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends not to settle above: 900 m",
+   "key_sha256": "e5ccae98d26bd1971d81c2f843f675512846ff169c28152989c954a0a797ac28",
+   "note": "The grounds say it 'does not tend […])'. 'Tends not to settle above' keeps the hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is small animals without backbones, found where it lives: among them the larvae of mosquitoes, midges, caddisflies and water beetles. It also eats seeds of the water plants there.",
+   "key_sha256": "5d029a0a3b6cc0adff852cd1c71e094bfc19825e6404070d3112749abc21407d",
+   "note": "The grounds say its diet is 'mostly consisting of […]', naming larvae of midges, water […], and 'seeds from aquatic […]'. The line keeps 'mostly' and all four larvae.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Australia it feeds mostly on plants, seeds above all: they make up 87–97% of what it eats there.",
+   "key_sha256": "69e2b7c99b606eb543014074553a1a427aacb89316256636fde24774abfe1647",
+   "note": "The grounds say it feeds 'mostly on plant […]', and 'It constitutes 87 […]', where 'It' most likely means plant material. The line's 'they make up 87–97%' comes right after 'seeds above all' and can be read as giving that share to seeds alone.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s3",
+    "wp:Diet_and_foraging/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It regularly dredges mud at estuaries and bare lake edges and filters food out. In shallow water it dabbles and tips up for small animals just under the surface; seeds it strips from water plants.",
+   "key_sha256": "7497d25d292a893dcc69cdd28d331606a2fb581440664f43b050d4fdbaef354b",
+   "note": "The grounds say it will 'regularly retrieve […]' by 'dredging out estuary […]'. They also name dabbling and upending […] for invertebrates 'from just […]', and stripping seeds 'from the aquatic vegetation'. The line follows all three.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s2",
+    "wp:Diet_and_foraging/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–7 eggs",
+   "key_sha256": "4fa43aad38b3befae7fe6786c99dccd124d546d5f9923c0932ea07fd9c03a8d4",
+   "note": "The grounds say 'Between 1–7 […]', which is what a clutch is. The figure matches, though the article's own 'average clutch' of 6–14 sits oddly beside it.",
+   "rests_on": [
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "clutch-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch An average clutch:: 6–14 eggs",
+   "key_sha256": "7736abf31b36990809c29c41a03c7177a899030dd271ab8d4ea1621368cc9be0",
+   "note": "The grounds say 'an average clutch […]', and the figure matches. The name is garbled ('Eggs in a clutch An average clutch::') but does mark the figure as an average clutch.",
+   "rests_on": [
+    "wp:Reproduction/p4/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 25–31 days",
+   "key_sha256": "8fbd134290cb370be5355d12618c29ffa4cb17d5208d3e333ca8b71aa3e6de5b",
+   "note": "The grounds say the female 'incubates them for […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: usually 35–40 days",
+   "key_sha256": "b933674aac89299a3107e5f2616824cd87913982b483a8a035263dfd077e4d48",
+   "note": "The grounds say 'Fledging usually occurs […]'. The line keeps 'usually' and the span.",
+   "rests_on": [
+    "wp:Reproduction/p6/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is usually on the ground, among plants such as reeds and tall grass. Often it is in a tree hollow instead, and some are in rabbit burrows.",
+   "key_sha256": "52d6b805a115ee72908eb96a1eef05cab03230cbff206f0523105f1bb3f272f3",
+   "note": "Grounds give \"usually on the ground\", vegetation that \"may include reeds […]\", \"often also ... in tree hollows\" and \"also in ... rabbit burrows\". The line keeps these hedges, and \"such as\" fairly renders \"may include\".",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Habitat/p1/s6",
+    "wp:Habitat/p1/s7",
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female hollows out a bowl in the earth, fills it with litter from round the site and rings it with down.",
+   "key_sha256": "94f58adf527b1007908fe3c33ad5494875cb7ada536e5aaac2b1f1597ae38463",
+   "note": "Matches \"Females will create […].\"",
+   "rests_on": [
+    "wp:Reproduction/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are creamy white, with no clear speckles. One is laid about every 24 hours, early in the morning.",
+   "key_sha256": "c4ef81b9126f0913101af8aba1ed93cd9248cf93bc28b003d307d6402c4ff018",
+   "note": "Matches \"creamy white and […]\" and \"approximately 24-hour […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grey teal pair for the long term: a pair stays together all year and keeps the same mate over several seasons.",
+   "key_sha256": "9d2427888d830cfd219e86a199fb0f38d027ee87931da1482eebd5fadb668f0b",
+   "note": "Matches \"pair-bonds are […]\" and \"Couples stay together […]\". Leaving out the moult flocks is only an omission.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls a lot, most of all at night. The male’s call is soft; the female’s is a loud quack.",
+   "key_sha256": "743d82cf8d540b087c8e92338d23f17e9d769a4b2323e6e4a06d4f4cb08cead2",
+   "note": "Matches \"a vocal duck […]\" and \"The male gives […].\"",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book saw it swimming in pairs at times, but usually in small flocks of twelve or more.",
+   "key_sha256": "5acc621443db2544c05feb07c51d53ba204d0cbe6c50987f8d649640acd93eb0",
+   "note": "Buller's 1888 History of the Birds of New Zealand says \"sometimes swims in pairs, but usually associates in small flocks of a dozen or more\". The source kind, the year and both hedges are kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer watched birds, scared up from a marsh, rise high and then drop suddenly into a creek in a fast, slanting, rather awkward flight.",
+   "key_sha256": "d03fff0b6b023e4370ad6f7d1e837fff54b27f1d74f1703d24955a51228d1543",
+   "note": "Matches \"on being disturbed from the marsh ... rose high in the air, and came down suddenly into the creek with a rapid, oblique, and rather awkward flight\". The writer is Buller.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "New Zealand and Australia are filled whole, though the 1888 book calls the bird rare in most parts of New Zealand and, of Australia, names its north and South Australia. New Zealand’s fill takes in its small far islands, such as the Chatham Islands, where the article says the bird has been seen wandering. Indonesia is filled whole for a sentence of Wikipedia’s.",
+   "key_sha256": "ba580f5fb550a118d784920052caa8c0f6927b7674224da1e3231cb99f18166a",
+   "note": "The legend does show New Zealand, Australia (for \"Northern Australia\") and Indonesia (Breeds, Wikipedia's words) filled. Nothing in the grounds shows that the map's New Zealand area takes in the Chatham Islands, so that claim is not carried.",
+   "rests_on": [
+    "range1",
+    "wp:New_Zealand_range/p2/s3",
+    "wp:Natural_global_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Indonesia, New Guinea, Australia and New Zealand. It can be seen in New Caledonia and the Solomons too, where it is a vagrant.",
+   "key_sha256": "142f56e377af28ec59e08f8b17b53d89ac4867efb8d84014a67bd1c5cf56b796",
+   "note": "Matches \"breeding species ... Australia, New Zealand […]\" and \"can also be […]\".",
+   "rests_on": [
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It came to New Zealand by itself, from Australia, where far more of them live. In New Zealand it was rare until the 1950s; then several events of nature in Australia sent its numbers up hugely.",
+   "key_sha256": "9388b5ff8e650354eec08ca39ac1261b6b63688466901f88eb574e51700bbf58",
+   "note": "Matches \"self-introduced species […]\" and \"rare in New […]\".",
+   "rests_on": [
+    "wp:New_Zealand_range/p1/s1",
+    "wp:New_Zealand_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book calls it rare in most parts of New Zealand; its writer got his first ones in 1866.",
+   "key_sha256": "b0a621063c03e01c62b803c742868fb688e455d2e3e423129fe7f6f24e0940db",
+   "note": "Buller 1888: \"of rare occurrence in most parts of New Zealand\" and \"I obtained my first specimens ... (in 1866)\".",
+   "rests_on": [
+    "range1",
+    "first1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1957 a drought drove large numbers out of Australia and across to New Zealand. Today it is very common and found all over New Zealand.",
+   "key_sha256": "70140c9bf32b845003d5a16748a9e16c69c2152425215337219aac7123db5fbd",
+   "note": "\"In 1957, large […]\" and \"a very common […]\".",
+   "rests_on": [
+    "wp:New_Zealand_range/p1/s2",
+    "wp:Description/p5/s3",
+    "wp:New_Zealand_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "con-num",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counts in New Zealand: an estimated 20,000 birds in 1976, then 50,000 in 2005 and about 120,000 in 2014. The whole world then held over 1 million.",
+   "key_sha256": "2491461170f01a38477f34bf59d8a02cc6dd944f9f13173d296feaa81f044de3",
+   "note": "\"estimated at 20,000 […] ... 50,000 in 2005\" and \"In 2014 there […]\". The line keeps \"estimated\" and \"about\", though the heading word \"Counts\" is loose for estimates.",
+   "rests_on": [
+    "wp:Game_season_and_conservation_status/p1/s1",
+    "wp:Game_season_and_conservation_status/p1/s2",
+    "wp:Game_season_and_conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia counts the grey teal as a game bird; it is among the birds most often shot there in the hunting season. New Zealand protects it fully: there it may not be hunted.",
+   "key_sha256": "8989cc095d318bb0d1dc7c4a666163668478ae69fd551ffcd9a96390eaa376f5",
+   "note": "\"considered a game bird\", \"one of the […] ... cannot be hunted\".",
+   "rests_on": [
+    "wp:Game_season_and_conservation_status/p1/s1",
+    "wp:Predators,_parasites,_and_diseases/p1/s2",
+    "wp:Predators,_parasites,_and_diseases/p1/s3",
+    "wp:Predators,_parasites,_and_diseases/p1/s4",
+    "wp:Game_season_and_conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, at least 6% of them are shot in the hunting season: they are often seen flying with huge flocks of ducks that may be hunted.",
+   "key_sha256": "991614bc330679d77424ac8c7e5f58e0e62ed20c81ecf9f58f433ae3474d94b0",
+   "note": "\"At least 6 […]\".",
+   "rests_on": [
+    "wp:Game_season_and_conservation_status/p1/s8",
+    "wp:Game_season_and_conservation_status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "con-pred",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predators are a greater danger to ducklings than to adults, as a rule. Swimming ducklings may be taken by swamp harriers, rats and eels.",
+   "key_sha256": "cea649a48ba32be8a18977ebdadcc52d9d0f344d9aa71f21d2ec374aa6cf0308",
+   "note": "\"tend to be […]\" and \"at risk from […]\". \"As a rule\" and \"may\" keep the hedge.",
+   "rests_on": [
+    "wp:Predators,_parasites,_and_diseases/p2/s1",
+    "wp:Predators,_parasites,_and_diseases/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mother looks after the young by herself. But if need be, for example when she dies, the father takes over and raises the ducklings.",
+   "key_sha256": "6c1d2b3d0d569a427b2939a1d60198a900695756ca9a1e26d029bf32883cec27",
+   "note": "\"Female grey teal […] ... and raise the ducklings\".",
+   "rests_on": [
+    "wp:Reproduction/p5/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown grey teal go through a moult in which they cannot fly; it has no fixed time of year.",
+   "key_sha256": "5e2fc9193e89b337762c0a4b562388cfb22fe4c7878f547a10706eba6a210139",
+   "note": "\"Adult grey teal ... undergo a flightless […]\".",
+   "rests_on": [
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia, in a long wet season, birds put the wing moult off so that they can go on breeding.",
+   "key_sha256": "143d8d822bd50ed874eba14990436fe0d3653d75615db4686bec114bb71cdb21",
+   "note": "\"in Australia ... during a prolonged […]\". The hedged \"probably\" reason is not stated in the line.",
+   "rests_on": [
+    "wp:Description/p6/s4",
+    "wp:Description/p6/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is reckoned that a grey teal lives roughly 2–4 years. Yet the oldest wild adult on record reached 9 years in New Zealand, and 21 in Australia.",
+   "key_sha256": "7d43c9a1bfcf96fe655dd0f0a7f8961ca996fc3058f6d8f4b89dbe5abdc40aea",
+   "note": "\"approximate life expectancy […]\" and \"21 years old […]\".",
+   "rests_on": [
+    "wp:Survival_rates_and_life_expectancy/p1/s8",
+    "wp:Survival_rates_and_life_expectancy/p1/s9",
+    "wp:Survival_rates_and_life_expectancy/p1/s10"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Māori it is called tētē.",
+   "key_sha256": "d8081ca644b2d9f909552d97e9680a6da5a1d0128dae7db31ee3ec4af397b617",
+   "note": "The grounds say \"where its Māori […]\", which the line restates.",
+   "rests_on": [
+    "wp:New_Zealand_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book gives the native names Tete, Tete-moroiti and Pohoriki.",
+   "key_sha256": "3602ac758e421b62542884be240834787dc9e2f0d46c1504d524f0f2ec1eb7b5",
+   "note": "Buller's second edition (1888) reads \"Native names.—Tete, Tete-moroiti, and Pohoriki.\" The kind of source and the year match.",
+   "rests_on": [
+    "native1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book heads its account Anas gibberifrons and calls the bird the Wood-Teal.",
+   "key_sha256": "7d08793ba08081c6563fc3b56f1452d3ea4e2a4918b5ef0692f305e2e19935af",
+   "note": "The 1888 Buller heading reads \"ANAS GIBBERIFRONS. (WOOD-TEAL.)\", which the line gives faithfully.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the grey teal was not counted as a species of its own: it stood under the Sunda teal, as the subspecies Anas gibberifrons gracilis.",
+   "key_sha256": "903f96f6430c911828306928b89a18f5c5a3000311e263d0a1d9172bacb20d37",
+   "note": "The grounds say \"formerly considered a […]\". Saying it was not then counted as a species of its own is a plain restatement of that.",
+   "rests_on": [
+    "wp:Description/p8/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Grey teal”, the revision of 30 June 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q783125, as it stood on 14 November 2026: one mass, 23 gram, marked “birth weight”; none of a grown bird. Buller, 1888, vol. 2, p. 262 and the unnumbered page before it: lengths and the spread of the wings, no weight.",
+   "key_sha256": "c7f95d6649207cbd557ac0975f170710341957e2826f84456ebaa8d5ed965473",
+   "note": "No sentence, list, table, caption or box of the article gives a weight; the egg is measured only in mm. Wikidata has only \"mass: 23 gram; marked: birth weight\", and the Buller passages give lengths and \"extent of wings\" but no weight. The book's page order (\"the unnumbered page before it\") cannot be checked from the file."
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both lengths are an 1888 book’s; it gives them in inches.",
+   "key_sha256": "3f05fd3e29698e96f31971786830d54064dc13534f26a3900ea486a09b8c692b",
+   "note": "Buller gives \"Adult male. … Length 17 inches\" and \"Female. … Length 15·5 inches\". These convert to 43.2 cm and 39.4 cm, so both lengths are the book's and are in inches.",
+   "rests_on": [
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are heights above sea level.",
+   "key_sha256": "66ccd5e3c7ceaf25864fdf3c638e89462f84a5a9cb516df5d705fb5314a813fc",
+   "note": "The sentence says \"above 900 m […]\" and \"below 300 m […]\", so both are heights above sea level.",
+   "rests_on": [
+    "wp:Habitat/p1/s5",
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "5973144dd5034c98dcd9ac4fad1bb2be69c45f294539a571b4b459c92ecb525e",
+   "note": "\"seeds from aquatic plants\" and \"insects are eaten […]\" are both Wikipedia's words. The beetle picture is judged a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s1",
+    "wp:Diet_and_foraging/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Timor, Flores, Celebes”, and the map does not draw it: three islands, none of them an area of the map’s set.",
+   "key_sha256": "ee3ba6f0b88b9433b1c5cf977e63098396ae222e36afb0c8c17ed828000507fa",
+   "note": "Buller lists \"Timor, Flores, Celebes\", but the grounds do not give the map's set of areas. So it cannot be checked that none of them is an area of the set; Timor holds the country Timor-Leste, which a set of countries could have.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “New Caledonia”, and the map does not draw it: the book says only that examples were recorded from there; Wikipedia’s article calls the bird a vagrant there, and a straggler’s land is not filled.",
+   "key_sha256": "faba30528d24694e244cef2f66703aebd7ec3967b47170b9766dd4cc5269af5a",
+   "note": "Buller says only \"examples having been recorded from … New Caledonia\". The article says \"it can also […].\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Oroua stream, near its junction with the Manawatu, in the Province of Wellington”, and the map does not draw it: where the writer got his first specimens in 1866: a stream, and a province of that time; New Zealand, of which the book speaks, is filled whole.",
+   "key_sha256": "61b23601255f440059ddaff88d479d0d3656ae0ebc31c623febf011466a22e2c",
+   "note": "The book says \"I obtained my first specimens of this somewhat rare Duck (in 1866) on the Oroua stream, near its junction with the Manawatu, in the Province of Wellington\". The note keeps the year, the stream and the province.",
+   "rests_on": [
+    "first1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "New Zealand and Australia are filled from a book of 1888, Indonesia for a sentence of Wikipedia’s that names all three as lands where the bird breeds. New Guinea, named in the first line below, is not drawn: the map’s set has no area for that island. New Caledonia and the Solomons are not drawn either: there the bird is a vagrant.",
+   "key_sha256": "ef6ed03a41d9ebe6e4cb5ea37f8a2727cc1e5226ec07db1caaf2a442a42c0228",
+   "note": "The grounds carry the 1888 book for New Zealand and Australia, the breeding sentence for Indonesia, and \"where it is vagrant\" for New Caledonia and the Solomons. Nothing in the grounds shows that \"the map's set has no area for that island\" (New Guinea), so that claim cannot be checked.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “of rare occurrence in most parts of New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3fd4de93c58c11250c33bd32fd373686c9266b54426e43640b9445c197753e6",
+   "note": "\"of rare occurrence in most parts of New Zealand\" says the bird is found there, though rarely. Rare is not the same as missing or a straggler, so \"Lives\" holds; the book's \"most parts\" still points to the whole land.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Northern Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c366e37ce0b94dd917a5cf10d017a450252f093bb646b41eecd5bc3965cd3116",
+   "note": "\"examples having been recorded from ... Northern Australia\" says the bird is found there. The book means only a part of Australia, which the rule allows, and it names South Australia separately as well.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f90455d0f7538f7b01102ae0ac114ea38f5f9aa77d111c7700512f4edacc645e",
+   "note": "\"examples having been recorded from ... South Australia\" names the area itself as a place where the bird is found.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a5b75c813026dd87c1a7841b0cfb1d38db75cb5f071ccf6be99e32f89b52622a",
+   "note": "\"can be found […]\" names Indonesia as a breeding land, with no hedge.",
+   "rests_on": [
+    "wp:Natural_global_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d798cbc6dc64082d0a74827c7a75b2adf1ca10ecb6db72554530499b232e9217",
+   "note": "\"evaluated as 'Least […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Description/p9/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5bfe26e6e6bae09cde904e64961406bc10fbec9ca96913dd8fb8b16f05b3a2db",
+   "note": "\"the bird kept […]\" names no Red List status and no year.",
+   "rests_on": [
+    "wp:Game_season_and_conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2491d87d4e20f502fecb533447a7dd73b35a5c7a791f2fdde6b232ba2d1edbce",
+   "note": "\"along with the […]\" speaks of a legal protection, not of a Red List status, and gives no year.",
+   "rests_on": [
+    "wp:Game_season_and_conservation_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3857e45400cda57983d9179823614d9233d750a76f6e801772d1699628045c9b",
+   "note": "The sentence about eels, rats and […] preying on ducklings states no status at all.",
+   "rests_on": [
+    "wp:Predators,_parasites,_and_diseases/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "389aa58bd9aa9ba0ff87a51f26de9a556cf1ddfe536f9addb60fa04d7da87bfa",
+   "note": "The sentence speaks only of adults with broods being at risk from ferrets and stoats. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Predators,_parasites,_and_diseases/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Following the rain",
+   "key_sha256": "91f96b4a668349e51d2367a0d2f17de8987b5adf01360e2c73423ffcd349be3d",
+   "note": "The grounds say the bird is 'nomadic in […]', and that 13 of 32 movements were 'due to […]'. The title claims no more than this.",
+   "rests_on": [
+    "wp:Migration/p2/s1",
+    "wp:Description/p5/s2",
+    "wp:Migration/p2/s9",
+    "wp:Migration/p2/s5",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s5",
+    "wp:Migration/p3/s5",
+    "wp:Migration/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s length",
+   "key_sha256": "33314867e7fa4099a404fa139eff5a54afdcef1bd462402b774d664ecd5821cd",
+   "note": "The book's 'Adult male. … Length 17 inches' is 43.2 cm, so the row name 'A grown male's length' matches what stands under it.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length",
+   "key_sha256": "7e650056b089f0de3ae08357622cfaf849e38106ecdeb3562a634836107d257f",
+   "note": "The book's 'Female. … Length 15·5 inches' is 39.4 cm, so the row name matches what stands under it.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b2928c8f54755f1875e9bf729fd0ce994c220389b219f681cd0a807959daf6db",
+   "note": "The part holds the lengths, the extent of wings, the plumage ('mottled brown duck […]') and the iris colour. 'Size and look' covers all of these and claims nothing more.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "size2",
+    "fem1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s5",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "61dc962a903d456f2bd41847759e528e3d0c9159e10bbefba233bab6ee9092db",
+   "note": "The block is Wikipedia's sentence word for word: 'a cuck, cuck […]'.",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0665fe57ffae4a6829b778d41f09935501279d805b988f94a7100fd463efabc0",
+   "note": "The part holds pair-bonds, swimming in flocks and flight ('Behaviour'), and the call, the night calling, the male's 'soft preep' and the female's 'loud quack' ('voice'). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4",
+    "wp:Song/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "habits1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "eye1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It can be told by the crimson iris of its eyes, which stands out more in adult males. A young bird’s eye is dull brown until it matures.",
+   "key_sha256": "5f5e50518a53dcf0369884f7cf338c553afc0f484eaf6a311e95bb420001d099",
+   "note": "The sources say there is a 'crimson coloured iris … relatively more prominent […]' and that juveniles 'can be identified […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Australia it feeds mostly on plants, and above all on seeds. Plant food makes up 87–97% of what it eats there.",
+   "key_sha256": "665dd71e205b5e1df43e3de7ef2cd294980ab6db2e6258e81a15dc097613e134",
+   "note": "The sources say that 'in Australia grey […]' and that 'It constitutes 87 […]', where 'it' is the plant material. The line keeps the hedge and the figure.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s3",
+    "wp:Diet_and_foraging/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "New Zealand and Australia are filled whole, though the 1888 book calls the bird rare in most parts of New Zealand and, of Australia, names its north and South Australia. The whole fill of New Zealand does not set apart its small islands, such as the Chatham Islands, where the article says the bird has been seen wandering. Indonesia is filled whole for a sentence of Wikipedia’s.",
+   "key_sha256": "7631e8ca88e3568ea5214e83258ad15a87d96b39833353ec7a216a2792ffef89",
+   "note": "The legend fills New Zealand and Australia from the book's words 'of rare occurrence in most parts of New Zealand' and 'Northern Australia', 'South Australia'. The article says the bird has been 'seen wandering […]'. Indonesia is filled under Breeds from Wikipedia's sentence.",
+   "rests_on": [
+    "range1",
+    "wp:New_Zealand_range/p2/s3",
+    "wp:Natural_global_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Timor, Flores, Celebes”, and the map does not draw it: three islands; no area of the map’s set has one of these names. The set has East Timor, a land on a part of the island of Timor, and an island that two lands share is not filled.",
+   "key_sha256": "a762ee662b766fa89725b833d9b6a29feac6cbb8d1f8afb844fccfe47e549708",
+   "note": "The book names 'Timor, Flores, Celebes', and the map lists them as not drawn. But the sources give neither the map's set of areas nor any statement that these are islands. So the claims about East Timor and the shared island cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "New Zealand and Australia are filled from a book of 1888, Indonesia for a sentence of Wikipedia’s that names all three as lands where the bird breeds. New Guinea, named in the first line below, is not drawn under its own name: it is an island, and the legend lists no place called New Guinea. New Caledonia and the Solomons are not drawn either: there the bird is a vagrant.",
+   "key_sha256": "2ffc1d7a3dddc66a5fa477e2c5feb2baa42e4c6238dc116eb8f032d702ecfbef",
+   "note": "The fills match the legend, and the sentence 'Australia, New Zealand […]' does name all three as breeding lands. The vagrant reason rests on 'Solomons and New […]'. However, 'it is an island', given as the reason New Guinea is not drawn, is not stated in the sources.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "590ed40d2f30e3b89ab0697c43afd2f38fdf3c6fe22e2072867e929f8f0adf6f",
+   "note": "Under the title stand the lengths and wing extents from the 1888 book, the 'mottled brown duck' description, the shared colouration and the iris colours. All of these are size and look.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "size2",
+    "fem1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “Timor, Flores, Celebes”, and the map does not draw it: no area of the map’s set has any of these three names.",
+   "key_sha256": "aee0a863918d8afa19278462030754ef1491094ebd22329b1b9983644888fb3f",
+   "note": "The book does name \"Timor, Flores, Celebes\" as places where examples were recorded. But this item's grounds do not give the map's set of area names, so neither the claim that no area has these names nor that the map does not draw them can be checked here.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "New Zealand and Australia are filled from a book of 1888, Indonesia for a sentence of Wikipedia’s that names all three as lands where the bird breeds. New Guinea, named in the first line below, is not drawn under its own name: the legend lists no place called New Guinea. New Caledonia and the Solomons are not drawn either: there the bird is a vagrant. Timor, Flores and Celebes, from which the book also records examples, have no fill of their own.",
+   "key_sha256": "f1d82ee6e168baaba5d3235d867fd318e3cf8ff48ce8ff38c38174a317df19d5",
+   "note": "Most of the note matches its grounds: the map lists New Zealand and Australia under Lives from the 1888 book, Indonesia under Breeds from \"a breeding species ... Australia, New Zealand […]\", New Caledonia and the Solomons as \"vagrant\", and Timor, Flores, Celebes as \"not drawn\". However, the claim that \"the legend lists no place called New Guinea\" cannot be checked, since the map's set of names is not among the grounds.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "New Zealand and Australia are filled whole, though the 1888 book calls the bird rare in most parts of New Zealand and, of Australia, names its north and South Australia. The whole fill of New Zealand does not set apart its small islands, such as the Chatham Islands, where the article says the bird has been seen wandering. Indonesia is filled whole for a sentence of Wikipedia’s.",
+   "key_sha256": "8cffb3130f9feeed0514d814939143f9835f87837ef19cca05537290999df2eb",
+   "note": "The legend fills New Zealand from \"of rare occurrence in most parts of New Zealand\" and Australia from \"Northern Australia\", and also fills South Australia; the article says the bird was seen \"wandering in […]\". Indonesia is filled under Breeds from Wikipedia's sentence naming \"Australia, New Zealand […]\".",
+   "rests_on": [
+    "range1",
+    "wp:New_Zealand_range/p2/s3",
+    "wp:Natural_global_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "New Zealand and Australia are filled from a book of 1888, Indonesia for a sentence of Wikipedia’s that names all three as lands where the bird breeds. New Guinea, named in the first line below, has no fill of its own. New Caledonia and the Solomons are not drawn: there the bird is a vagrant. Timor, Flores and Celebes, from which the book also records examples, have no fill of their own either.",
+   "key_sha256": "20487379a85bc2a8e1d528c4ff5eee7869d8a895cff87042dfb13204077aaf6a",
+   "note": "The fills, New Guinea's lack of a fill and Timor, Flores and Celebes having no fill of their own all match the map and the sentence \"Australia, New Zealand […]\". But \"not drawn: there the bird is a vagrant\" gives a reason the map does not give: the map lists New Caledonia as \"Named in the book, not drawn\" and does not name the Solomons at all, even though the article does say \"where it is vagrant\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "New Zealand and Australia are filled from a book of 1888, Indonesia for a sentence of Wikipedia’s that names all three as lands where the bird breeds. New Guinea, named in the first line below, has no fill of its own. Nor have New Caledonia and the Solomons, where that line calls the bird a vagrant. Timor, Flores and Celebes, from which the book also records examples, have no fill of their own either.",
+   "key_sha256": "e2620172fa7e64728b6e76077e331ff3a02039a59c39634f169e8ba6740ced10",
+   "note": "The map fills New Zealand, Australia and South Australia under Lives from Buller's 1888 book ('of rare occurrence in most parts of New Zealand', 'Northern Australia, South Australia'), and Indonesia under Breeds from 'can be found […]'. That sentence also names New Guinea, so 'all three' is not wrong. The map gives New Guinea, the Solomons, New Caledonia ('where […]'), Timor, Flores and Celebes no fill of their own.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s1",
+    "wp:Natural_global_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "clutch-avg",
+   "kind": "fig",
+   "round": "630",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch But another sentence of the article gives an average clutch:: 6–14 eggs",
+   "key_sha256": "18ce09ba77d2ba4c11d9323fe8134f6bd4ce2a8d74100a38c1c351d4068f0cad",
+   "note": "The figure matches the sentence: \"an average clutch […]\". But the name is garbled (\"Eggs in a clutch But another sentence of the article gives an average clutch::\"), and the grounds do not show the other figure it sets this against.",
+   "rests_on": [
+    "wp:Reproduction/p4/s2"
+   ]
+  },
+  {
+   "bird": "Anas gracilis",
+   "fact": "clutch2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The two figures for the clutch are both the article’s, each from a sentence of its own: one sentence counts 1–7 eggs in a nest at one time, another puts an average clutch at 6–14 eggs. The two do not sit well together.",
+   "key_sha256": "0dd7b66d3238dff6f2a9d0d516c93a6319d7dce6abbdddb006bdba60f5bf74ae",
+   "note": "The line gives both figures as the grounds do: \"Between 1–7 […]\" and \"an average clutch […]\". Dropping \"fluctuates\" loses no hedge on the figures, and calling the two at odds is a fair remark on the article's own words, not an added claim.",
+   "rests_on": [
+    "wp:Reproduction/p3/s5",
+    "wp:Reproduction/p4/s2"
+   ]
+  }
+ ]
+}

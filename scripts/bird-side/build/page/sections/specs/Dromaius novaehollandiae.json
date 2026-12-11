@@ -1,0 +1,916 @@
+{
+ "bird": "Dromaius novaehollandiae",
+ "slug": "emu",
+ "name": "Emu",
+ "sources": {
+  "wikipedia": "Emu",
+  "wikidata": "Q93208"
+ },
+ "why": [
+  "The lead is the tall bird that runs and cannot fly: Wikipedia opens with it, and the 1848 book puts the emu second in size to the Ostrich. The page has no picture, so the lead carries a ruler: the bird’s height against one stride at a walk and one at a gallop.",
+  "Nesting is the father’s part, where both sources are at their best, and the book’s eggs stand there in its own inches. Habitat was thin and stands in one line of “Where it lives”. The map is the 1848 book’s: the mainland. Its Van Diemen’s Land stays plain, and a line under the map tells what became of the island emus."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Tall, fast and flightless",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The emu is a tall bird of Australia that cannot fly.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Among living birds only two kinds, both ostriches of Africa, are taller.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height of the largest emus",
+       "stat": {
+        "id": "tall",
+        "fig": "150–190",
+        "unit": "cm",
+        "as": "up to 150 to 190 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "How fast it can sprint",
+       "stat": {
+        "id": "sprint",
+        "fig": "48",
+        "unit": "km/h",
+        "as": "48 km/h",
+        "on": [
+         "wp:lead/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "tall",
+        "label": "The largest emus, in height"
+       },
+       {
+        "label": "One stride, walking",
+        "stat": {
+         "id": "stride-walk",
+         "fig": "100",
+         "unit": "cm",
+         "as": "about 100 cm",
+         "on": [
+          "wp:Description/p2/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "One stride, galloping",
+        "other": true,
+        "stat": {
+         "id": "stride-run",
+         "fig": "275",
+         "unit": "cm",
+         "as": "as long as 275 cm",
+         "on": [
+          "wp:Description/p2/s6"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wings1",
+      "say": "It still has wings, vestigial leftovers, each tipped with a small claw.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "From bill to tail",
+       "stat": {
+        "id": "len",
+        "fig": "139–164",
+        "unit": "cm",
+        "as": "139 to 164 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "A grown emu’s weight",
+       "stat": {
+        "id": "weight",
+        "fig": "18–60",
+        "unit": "kg",
+        "as": "between 18 and 60 kg",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length, on average",
+        "stat": {
+         "id": "len-m",
+         "fig": "148.5",
+         "unit": "cm",
+         "as": "148.5 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length, on average",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "156.8",
+         "unit": "cm",
+         "as": "156.8 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are soft, shaggy and grey-brown. On the neck they are sparse, and the pale blue neck shows through.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1848 book calls the plumage dull brown, mottled with dirty grey.",
+      "on": [
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A newly hatched chick stands about 12 cm tall. Its stripes of cream and brown are camouflage.",
+      "on": [
+       "wp:Breeding/p10/s1",
+       "wp:Breeding/p10/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1848 book describes the newly hatched young as greyish white with broad black stripes.",
+      "on": [
+       "size5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s5",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s5",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The emu eats both plants and insects. Which plants depends on the season; acacias, casuarinas and grasses are favourites.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "stones1",
+      "say": "It swallows small stones, which help to grind up the plants it eats. A bird may have up to 745 g of them in its gizzard at once.",
+      "on": [
+       "wp:Diet/p2/s1",
+       "wp:Diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "water1",
+      "say": "It drinks seldom, but a great deal when it gets the chance. It can go without food for weeks.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:lead/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p6/s2",
+        "from": "five to fifteen"
+       },
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size3",
+         "from": "six or seven in number",
+         "to": "six or seven in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "56",
+        "unit": "days",
+        "as": "56 days",
+        "on": [
+         "wp:Breeding/p9/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are very large, thick-shelled and green, on average 13 cm by 9 cm. Their pale green surface turns dark green during the sitting.",
+      "on": [
+       "wp:Breeding/p6/s2",
+       "wp:Breeding/p6/s5",
+       "wp:Breeding/p6/s9",
+       "wp:Breeding/p6/s10"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1848 book gives the eggs as five inches and three-quarters long by three inches and three-quarters broad.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The male builds the nest: a rough one in a partly sheltered hollow in the ground, which he lines with leaves, sticks, grass and bark.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dad1",
+      "say": "The male does the sitting, for eight weeks. In that time he neither eats nor drinks, and his weight drops by a third.",
+      "on": [
+       "wp:Breeding/p7/s1",
+       "wp:Breeding/p7/s2",
+       "wp:Breeding/p7/s4"
+      ]
+     },
+     "more": {
+      "id": "dad1b",
+      "say": "An 1848 book says the male appears to take a large share in the sitting.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Emus are active by day. Outside the breeding season they are generally sociable: while some feed, others keep watch.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1848 book reports a traveller who saw at least a hundred within eight miles, in flocks of three, five, ten and more.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls are mostly booms, made with an inflatable throat pouch, and grunts. Females do most of the booming, males most of the grunting.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s2",
+       "wp:Behaviour_and_ecology/p3/s3",
+       "wp:Behaviour_and_ecology/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1848 book knew only one sound from the Emu: a low booming or pumping noise.",
+      "on": [
+       "range5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far a loud boom carries",
+       "stat": {
+        "id": "boom",
+        "fig": "2",
+        "unit": "km",
+        "as": "2 kilometres",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "dad2",
+      "say": "For as long as seven months the father guards the growing chicks and teaches them to find food.",
+      "on": [
+       "wp:Breeding/p10/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "universally dispersed over the whole of the Australian continent",
+       "to": "universally dispersed over the whole of the Australian continent"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "Van Diemen’s Land",
+       "to": "Van Diemen’s Land"
+      },
+      "why": "the book says the bird is almost extirpated there, with a few left in the western part"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "the islands in Bass’s Straits",
+       "to": "the islands in Bass’s Straits"
+      },
+      "why": "islands of a strait, where the book says the bird is almost extirpated; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "on the Liverpool Plains",
+       "to": "at the mouth of the Hunter"
+      },
+      "why": "plains, and islands of a river mouth with a “probably”: no area of the map’s set has either name; New South Wales, which the book names with them, lies inside the filled mainland"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habits3",
+       "from": "from Moreton Bay to Port Essington",
+       "to": "between the head of the Gulf of Carpentaria and Port Essington"
+      },
+      "why": "the two ends of a traveller’s route and a stretch of it; no area of the map’s set has these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland is filled whole, New South Wales too, where the book says the bird is almost extirpated. Van Diemen’s Land and the islands in Bass’s Straits are not drawn.",
+    "on": [
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1848. Tasmania, whose emu died out around 1865 by the last line below, is not filled; King Island and Kangaroo Island, named in that line too, are not on the map by name.",
+    "of": [
+     "map1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Emus range over most of mainland Australia, near the coast and inland. They are commonest in sclerophyll forest and savannah woodland.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1848 book has the emu spread over the whole Australian continent, but almost wiped out in Van Diemen’s Land, on the islands in Bass’s Straits and in New South Wales.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Tasmania, King Island and Kangaroo Island each had an emu subspecies of its own. All three died out after Europeans settled Australia in 1788, Tasmania’s around 1865.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Systematics/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Emus, as estimated in 2009",
+       "stat": {
+        "id": "pop",
+        "fig": "630,000–725,000",
+        "unit": "birds",
+        "as": "between 630,000 and 725,000 birds",
+        "on": [
+         "wp:Systematics/p2/s5"
+        ]
+       },
+       "whose": "It changes from decade to decade, mostly with the rainfall."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "More emus are thought to live on the mainland now than before Europeans settled, though some of the local populations are in danger of dying out.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Threats: deliberate killing, collisions with vehicles, the clearing and breaking up of their land, and animals that eat the eggs and young.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2",
+       "wp:lead/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the Emu War of 1932, in Western Australia, the army was called in with machine guns against emus that were wrecking crops. The emus largely kept clear of the hunters.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s3",
+       "wp:Relationship_with_humans/p2/s4",
+       "wp:Relationship_with_humans/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Emus kept by people have been known to swallow car keys, marbles, jewellery, bits of broken glass, and nuts and bolts.",
+      "on": [
+       "wp:Diet/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A giant emu stands in the sky, in the traditions of many Aboriginal language groups across Australia: the dark lanes of dust in the Milky Way.",
+      "on": [
+       "wp:Cultural_references/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Where the word “emu” comes from is uncertain. It is thought to go back to an Arabic word for a large bird.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name can be put into English: “fast-footed New Hollander”. New Holland was what Australia was called when the bird was named, in 1790.",
+      "on": [
+       "wp:History/p3/s1",
+       "wp:History/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1848 book says it was first described and pictured in 1789, as the New Holland Cassowary, and that in size only the Ostrich of Africa exceeds it.",
+      "on": [
+       "name12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In the Sydney basin, the Eora people and the Darug people called the bird murawung or birabayin.",
+      "on": [
+       "wp:Etymology/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It flaps its small wings when it runs, perhaps to steady itself; the wing chord is around 20 cm.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the lead keeps one short line on the wings; the page ran long"
+  },
+  {
+   "say": "Against a dingo, its chief predator today, an emu typically leaps up and kicks or stamps at it while coming down.",
+   "on": [
+    "wp:Predation/p1/s3",
+    "wp:Predation/p1/s5"
+   ],
+   "why": "Behaviour has four tiles and Fun facts three; the first to add if a part gains room"
+  },
+  {
+   "say": "Fewest emus live where many people do, and in dry country with under 600 millimetres of rain a year.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "Habitat was cut to one line under the map; the page ran long"
+  },
+  {
+   "say": "Once common along the east coast, emus are uncommon there now; farming and stock water have widened their range in the dry interior.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "Habitat was cut to one line under the map; the page ran long"
+  },
+  {
+   "say": "In Western Australia emus go north for the summer and south for the winter; on the east coast they seem to wander at random.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the page ran long; Where it lives has its three lines"
+  },
+  {
+   "say": "In the 20th century people introduced emus to Kangaroo Island, and those birds have built up a breeding population.",
+   "on": [
+    "wp:Systematics/p2/s6",
+    "wp:Systematics/p2/s8"
+   ],
+   "why": "the page ran long; the map’s set has no area for the island, which lies off South Australia"
+  },
+  {
+   "say": "Farm crops draw it too: wheat, fruit and whatever else it can reach, with high fences climbed easily.",
+   "on": [
+    "wp:Diet/p1/s6"
+   ],
+   "why": "the page ran long; Food keeps what the wild bird eats"
+  },
+  {
+   "say": "Insects and their kin, spiders and millipedes among them, supply a large part of the protein it needs.",
+   "on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A female is usually slightly larger than a male; on average she weighs 37 kg, he 31.5 kg.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "Size and look has four tiles; the ruler shows the lengths of the two sexes"
+  },
+  {
+   "say": "Each foot has three toes; toe and claw together are 15 cm long, and a kick with the sharp claws is its chief defence.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ],
+   "why": "Size and look has four tiles"
+  },
+  {
+   "say": "One nest can hold the eggs of several emus, usually 15 to 25 of them.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "a second count of eggs beside the clutch would need a line to explain it"
+  },
+  {
+   "say": "With the male on the eggs, the female usually leaves; she may take other mates and lay in other nests, and may nest three times in a good season.",
+   "on": [
+    "wp:Breeding/p7/s5",
+    "wp:Breeding/p8/s1"
+   ],
+   "why": "Nesting has four tiles and is told from the father’s side"
+  },
+  {
+   "say": "The sitting male lives on stored fat and on what dew he can get at, and rises only for turning the eggs, some ten times daily.",
+   "on": [
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p7/s4"
+   ],
+   "why": "the page ran long; the line keeps the fast and the lost weight"
+  },
+  {
+   "say": "At night the father wraps the chicks in his feathers, and he drives other emus off, the mother too.",
+   "on": [
+    "wp:Breeding/p10/s5",
+    "wp:Breeding/p10/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1848 book has the eggs merely placed in a cavity scooped in the earth, generally in sandy soil, and calls them a beautiful dark green.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s line on the nest says more; the book’s clutch and its egg measures are shown"
+  },
+  {
+   "say": "An 1848 book says emus quickly become tame in captivity and had been bred without difficulty in collections in its own country.",
+   "on": [
+    "habits4"
+   ],
+   "why": "about kept birds; the page ran long"
+  },
+  {
+   "say": "An 1848 book reports that the natives, on killing an Emu, always broke its wings, and that young men and boys were not allowed to eat it.",
+   "on": [
+    "food2"
+   ],
+   "why": "customs of people, told at second hand in 1848; not a fact about the bird"
+  },
+  {
+   "say": "An 1848 book says a few still ranged over the western part of Van Diemen’s Land, and that the bird might yet be met with on the Liverpool Plains.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; the box of the map keeps both places"
+  },
+  {
+   "say": "An 1848 book says the emu was more numerous in the tropical north than it seemed to have been in the south, and had suffered less in South Australia and at Swan River than in New South Wales.",
+   "on": [
+    "habitat2",
+    "habitat3"
+   ],
+   "why": "a comparison of colonies in 1848; Where it lives keeps one line of the book’s"
+  },
+  {
+   "say": "An 1848 book knew the booming pouch in the female and did not know whether the male has it.",
+   "on": [
+    "range5"
+   ],
+   "why": "an open question of 1848; the article has both sexes booming at times"
+  },
+  {
+   "say": "The government of New South Wales lists one cut-off population as endangered, that of Port Stephens and the state’s North Coast bioregion.",
+   "on": [
+    "wp:Status_and_conservation/p1/s6"
+   ],
+   "why": "a listing of one state for one population, named in status_read; cut for length"
+  },
+  {
+   "say": "John Gould, in a handbook that first came out in 1865, lamented the emu’s loss from Tasmania and proposed giving the species protection.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1"
+   ],
+   "why": "the writer of the page’s 1848 book, seventeen years on; cut for length"
+  },
+  {
+   "say": "Wild emus have had formal protection under a law of 1999; in the 1960s Western Australia still paid bounties for killing them.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It appears on Australia’s coat of arms, beside the red kangaroo, and on the 50-cent coin.",
+   "on": [
+    "wp:Cultural_references/p2/s2"
+   ],
+   "why": "an emblem of people; Fun facts has three"
+  },
+  {
+   "say": "A second theory traces “emu” to “ema”, which in Portuguese means a large bird resembling an ostrich or a crane.",
+   "on": [
+    "wp:Etymology/p1/s2"
+   ],
+   "why": "Its names has four tiles; the first theory stands"
+  },
+  {
+   "say": "Emus may reach 20 years in captivity, and more than 10 in the wild.",
+   "on": [
+    "wp:Breeding/p10/s10"
+   ],
+   "why": "a plain record; the page ran long"
+  },
+  {
+   "say": "Europeans first reported seeing emus in 1696, on the western coast.",
+   "on": [
+    "wp:History/p1/s1"
+   ],
+   "why": "a date of people’s history; Its names keeps the first description"
+  },
+  {
+   "say": "It can swim when it must, but seldom does.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "Behaviour has four tiles"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "How tall among birds: the article’s opening calls the emu third-tallest, after two species of ostrich; its Description calls it second, with only the ostrich above it. The page follows the opening and names no rank. The 1848 book puts it second in size to the Ostrich of Africa.",
+  "The height: the opening gives up to 1.9 m, the Description 150 to 190 cm for the largest birds. The page shows the second, in centimetres, so that it can stand on one ruler with the strides.",
+  "The weight: Wikipedia has 18 to 60 kg for adults, with averages of 31.5 kg (males) and 37 kg (females). Wikidata gives 32.7 kg and 38.3 kg as adult weights of male and female, from a paper on body sizes: near Wikipedia’s averages, not the same. Wikipedia’s span stands on the face; Wikidata’s two are not shown. Wikidata’s third mass, 581.2 gram, is marked birth weight (the article gives a chick 0.5 kg) and is not shown.",
+  "The clutch: Wikipedia writes five to fifteen in words; the generator reads number words only up to twelve, so the span stands as Wikipedia’s own words and not as a figure. The 1848 book has six or seven and is shown under it. Wikidata’s litter size of 8.7 has a fraction and may not be shown. The article’s 15 to 25 eggs is a count for one nest laid in by several emus, kept among the candidates.",
+  "The egg: Wikipedia’s average is 13 cm by 9 cm. The 1848 book’s five inches and three-quarters by three inches and three-quarters would be about 14.6 cm by 9.5 cm, a larger egg. The book’s measure stands in a line in its own inches and is not converted on the page.",
+  "The sitting male: the article’s opening says he eats and drinks hardly at all, its Breeding section that he takes no food and no water, and also that he lives on fat and on dew he can reach. The page follows the Breeding section and leaves the dew among the candidates.",
+  "The count of emus: 630,000 to 725,000 is dated to an estimate of 2009 under Systematics and given as what a census of 1992 suggested under Status and conservation. The page shows the figure from the first (that sentence names birds) with its year; the second date is told here only.",
+  "Company: Behaviour calls emus generally gregarious outside the breeding season; Distribution and habitat says they mostly travel in pairs and that large flocks are not typical. The page keeps “generally” and gives the 1848 book’s flocks as the book’s.",
+  "The voice: the 1848 book knew one sound only, a booming or pumping noise, and the pouch in the female; the article has booms and grunts from both sexes. Both are shown, each with its source.",
+  "The nest: the 1848 book has the eggs merely placed in a cavity scooped in the earth; the article has the male line a hollow with leaves, sticks, grass and bark. The article’s stands on the face; the card prints “ground”.",
+  "The map, the mainland: the book’s words on the whole of the Australian continent fill the set’s area Australia (main part), which leaves Tasmania out, as the guide says for a book that names a land’s far part by itself. No state is filled by itself: South Australia, New South Wales and the colony of Swan River (an old name of Western Australia), which the book names, lie inside the fill, as do Queensland, Victoria and Western Australia, which sentences of the article name. New South Wales is filled although the book of 1848 calls the bird almost extirpated in that colony: the book still has it on the Liverpool Plains, and the article has emus across Australia today.",
+  "The map, Tasmania: Van Diemen’s Land is the old name of Tasmania, but no source in hand says so, and so the page does not say it either: a first wording of the line under the map did (“the book’s name for Tasmania”), and the second reader doubted it. The page therefore names Van Diemen’s Land in the book’s lines and Tasmania in the article’s, side by side. The book of 1848 still had a few emus in the western part, which by the rule of names would fill Tasmania. It is left plain because the bird is missing there today: the article says the Tasmanian emu died out around 1865. A “not here” from Wikipedia was not possible, since the generator takes a land out only of a fill of the book’s.",
+  "The map, the islands: the islands of Bass’s Straits, King Island and Kangaroo Island have no area in the map’s set. King Island’s and Kangaroo Island’s own emus are extinct; emus brought to Kangaroo Island in the 20th century breed there (a candidate).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same twice and names no year. A listing by New South Wales of one cut-off population as endangered is named in status_read and kept among the candidates.",
+  "Names of lands: the article explains New Holland as the name Australia had when the bird was named; the 1848 book’s “New Holland Cassowary” is told as the book’s.",
+  "Not used from Wikidata: the range map image (a file, imported from Wikipedia); “endemic to: Australia” (no source; in the article only the first sentence carries the fact, and no line may rest on that sentence: see the next note); “diel cycle: diurnality” (the article says the same in words).",
+  "The article’s first sentence (flightless, found only in Australia, the tallest native bird there) carries marks inside it, and the build’s checker does not find it as plain words in the pinned bytes: no line may rest on it. The first line of the page first rested on it; it now rests on three other sentences (second in height among birds, under Description; flightless, in the sentence on the wings; the range over the mainland) and says less: tall, of Australia, cannot fly. That the emu lives nowhere but Australia, and that no native bird there is taller, is no longer said on the page: no other sentence and no statement of Wikidata’s with a source carries either.",
+  "No wingspan: the bird is flightless, the card prints none, and no source gives one; the article has only the wing chord. No note was written for it.",
+  "Length: Habitat is merged into “Where it lives”, and many facts of a long article are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:lead/p4/s2",
+   "why": "a listing of some local populations, not the Red List’s status of the species; no year of a listing"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s5",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s6",
+   "why": "a listing by the government of one state for one cut-off population, not the Red List; kept among the candidates"
+  },
+  {
+   "on": "wp:Status_and_conservation/p2/s1",
+   "why": "it speaks of local populations in danger and states no Red List status"
+  }
+ ]
+}

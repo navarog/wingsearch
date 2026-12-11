@@ -1,0 +1,26 @@
+{
+ "bird": "Botaurus lentiginosus",
+ "files": {
+  "sections/wikipedia/American_bittern.html": {
+   "url": "https://en.wikipedia.org/wiki/American_bittern",
+   "fetched": "2026-12-07T12:36:21Z",
+   "bytes": 201316,
+   "sha256": "1644011c8489772e78cdcf6b5620eb0d4ee245f0b450fd4a291a873fb1947125",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q743017.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q743017.json",
+   "fetched": "2026-12-07T12:37:18Z",
+   "bytes": 156882,
+   "sha256": "d10fc83bf2100fdfa48b79c2dbd37310e00237c356cd8eee65ef8167328e679a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q743017.html": {
+   "url": "https://www.wikidata.org/wiki/Q743017",
+   "fetched": "2026-12-07T12:36:47Z",
+   "bytes": 571231,
+   "sha256": "56e833934d54e02caae557679a9cf078a8116b45a53d8c975b85fd6ff9d04fa0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

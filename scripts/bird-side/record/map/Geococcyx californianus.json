@@ -1,0 +1,76 @@
+{
+ "bird": "Geococcyx californianus",
+ "fills": [
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "through California",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "S. through much of Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona, Nevada, Oklahoma, Utah",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NM",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona, Nevada, Oklahoma, Utah",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona, Nevada, Oklahoma, Utah",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OK",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona, Nevada, Oklahoma, Utah",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NV",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona, Nevada, Oklahoma, Utah",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-UT",
+   "kind": "lives",
+   "words": "Texas, New Mexico, Arizona, Nevada, Oklahoma, Utah",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Western U. S., southerly",
+   "why": "a region of the United States named as a whole; the map does not fill the whole land for it, only single states, which the legend lists",
+   "fact": "nd1"
+  },
+  {
+   "words": "to Oregon, and in the interior to Nevada, Utah, Colorado, and southwestern Kansas; E. to portions of Oklahoma and western and southeastern Texas",
+   "why": "limits: the book says how far north and how far east the bird goes; of these states Nevada, Utah, Oklahoma and Texas are filled for a sentence of Wikipedia’s",
+   "fact": "nd2"
+  },
+  {
+   "words": "including Lower California",
+   "why": "the peninsula lies inside Mexico, which is already filled",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page, Route } from '@playwright/test'
 import { test, expect, expectPath } from './fixtures'
-import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand } from './made-up-sightings'
+import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand, withoutItsPart } from './made-up-sightings'
 
 // The frame that the two maps of a bird's page share: the map of recorded sightings and the range map of
 // the part about the bird, one shown at a time.
@@ -15,7 +15,9 @@ import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand } from './made-u
 // The eight made-up birds (scripts/bird-side/sightings/made_up_site.py):
 //   four that have the part "The bird" and enough hexagons: both views, the sightings first;
 //   the Wrybill, with the part and three hexagons: its range map alone, as today;
-//   the American Robin, a card without the part: the sightings alone, under a heading of their own;
+//   the American Robin, for a card without the part: the sightings alone, under a heading of their own. The part
+//   has come to its page since, so the test of that card shows the site without the Robin's entry in its list
+//   of the cards that have the part (`withoutItsPart`), and every other test has the Robin as it is;
 //   the Trumpeter Swan with eight hexagons, the fewest that give the view, and the Red Junglefowl with seven.
 
 const ROOT = join(__dirname, '..')
@@ -600,9 +602,12 @@ test('a bird without the part “The bird” ends with the map of sightings alon
 }) => {
   await visitor(context, baseURL)
   await serveMadeUp(context)
+  // The card the made-up counts name for the sightings alone is shown as a card without the part is: the site's
+  // list of the cards that have the part is served without it, where the list has it.
+  const partless = await withoutItsPart(context, ALONE)
   await open(page, ALONE.id)
-  expect(ALONE.slug, 'the bird has no part on the site').toBeNull()
-  expect(madeUpBird(ALONE.name)).toMatchObject({ view: true, part: false })
+  expect(partless.times(), 'the card’s entry is taken out of the site’s list of the cards that have the part').toBe(partless.needed)
+  expect(madeUpBird(ALONE.name)).toMatchObject({ view: true })
   await toFrame(page)
 
   // Last on the sheet, where the part about the bird stands on the pages that have it.

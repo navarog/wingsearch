@@ -1,0 +1,49 @@
+{
+ "bird": "Corvus brachyrhynchos",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "They breed in almost every portion of the Union",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SPM",
+   "kind": "lives",
+   "words": "Saint-Pierre and Miquelon",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "northern Mexico",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from the Southern Cape of the Floridas to the extremities of Maine, and probably as far westward as the Pacific Ocean",
+   "why": "limits (“from … to”, “as far … as”), not lands of their own; the last is an ocean, and comes with a “probably”",
+   "fact": "nd1"
+  },
+  {
+   "words": "Generally distributed from the Gulf of Mexico to Columbia river; throughout the interior, and along the coast, northward to lat. 55°",
+   "why": "limits and directions, with no land’s name: a gulf, a river, the interior, the coast and a line of latitude",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the Southern and Western States during winter",
+   "why": "parts of the Union told by directions (“Southern”, “Western”), not the names of lands",
+   "fact": "nd3"
+  }
+ ]
+}

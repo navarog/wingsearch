@@ -1,0 +1,61 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with the two dots over the I in TADORNOÏDES, then a comma and 'Eyton.' in italics; second line 'Chestnut-coloured Shieldrake.' A stray mark crosses the stem of the d in 'Shieldrake'; the letter is a d.",
+   "words": "CASARCA TADORNOÏDES, Eyton. Chestnut-coloured Shieldrake."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Mountain Duck' in italics, then a comma.",
+   "words": "Mountain Duck, Colonists of Swan River."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "First word in small capitals (THIS) as type style; 'Die-men's' is divided at a line end; the apostrophe is the curly form, as given.",
+   "words": "This fine Shieldrake, although nowhere very plentiful, is universally spread over all such parts of Van Diemen’s Land, South and Western Australia, as present localities suitable to its habits."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "A small dot stands low after 'the' before 'interior' in the second line; it looks like a speck on the paper, not a full stop (the spacing is that of an ordinary word space). Curly apostrophe in 'Diemen's', as given.",
+   "words": "During my residence in Van Diemen’s Land I saw several fresh specimens that had been shot on the lakes of the interior of the island, and ascertained that it had formerly resorted to the rivers, heads of the bays, and inlets of the sea near Hobart Town."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Colon after 'district'; 'gum-trees' with hyphen.",
+   "words": "In South Australia it breeds annually at Gawler, on all the alluvial flats that abound in that district: it is also said to breed in the hollow spouts and boles of the lofty gum-trees."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Mr. Strange informed me that the nest is formed of the down plucked by the bird from its own breast, that he has taken thirteen eggs from a single nest, and that their colour was similar to those of the Teal."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It breeds early in the spring, which in Australia is at an opposite period of the year to the spring of the northern hemisphere."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'&c.' is printed with the ampersand, as given; no comma after it.",
+   "words": "Its food consists of the small fish, crustacea, mollusks, &c. which abound in the flats and swampy places."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "I have never received this species from New South Wales."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The sexes may be distinguished by the smaller size of the female, as well as by the whole of her markings being less pure, and by the ring of white or mottled feathers which surround the base of the bill."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Semicolons, commas and hyphens (tail-coverts, wing-coverts) as given.",
+   "words": "Head and upper part of the neck shining dark green; chest, lower part of the neck and upper part of the back pale chestnut or rusty red, between which colour and the green of the upper part of the neck is a ring of pure white; upper and under surface black, finely freckled and waved with pale chestnut; upper and under tail-coverts and tail black, glossed with green; wing-coverts pure white; primaries dull black; secondaries rich glossy green on their outer webs, black on the inner; tertiaries rich chestnut on their outer and grey on their inner webs; irides dark brown; bill black; legs greyish black."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "Here the print reads 'etc.' in letters (e, t, c, full stop), as given, where the food sentence of the same page has '&c.'; the cut-out is small, and the first of the three letters is of the height of a small e, not of an ampersand.",
+   "words": "Much information is yet to be obtained respecting the habits, range, etc. of this fine bird."
+  }
+ }
+}

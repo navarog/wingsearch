@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines agree. The scientific name and the words after the dash are set in capitals and small capitals (type style); a handwritten pencil cross stands before PICUS and is not print.",
+   "words": "RED-COCKADED WOODPECKER. Picus querulus, Wils. PLATE CCLXIV.—Males and Female."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "WILSON is in small capitals (type style).",
+   "words": "This species, which was first described by Wilson, is found abundantly from Texas to New Jersey, and inland as far as Tennessee. Pine-barrens suit it best, and it is nowhere more numerous than in those of the Floridas, Georgia, and South Carolina, where, at any time of the year, one is sure to be saluted by its peculiar note, or to see it busily and cheerfully engaged in searching for food, or flitting from one tree to another."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'com-mencement' is divided at a line end.",
+   "words": "It glides upwards and sidewise along the trunks and branches, on the lower as well as the upper side of the latter, moving with astonishing alertness, and at every motion emitting a short, shrill and clear note, which can be heard at a considerable distance. While on wing it also emits this note at the commencement of each curve of its undulated flight. Often when alighted it issues a tremulous note, which is also short, sharp, and shrill, and during the love-season its cries resound through the pine-woods."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "'cluck' is in italics (type style).",
+   "words": "In a few minutes, it made its way out, and leaped upon the floor, uttering its common cluck, hopped to the wall, and ascended as if it had been on the bark of one of its favourite trees. The room being unfinished, the bricks were bare, and as it passed along, it peeped into the interstices, and seized the spiders and other insects which it found lurking in them."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "When on a high tree, it looks as if entirely black. Generally too, even when seen close at hand, the red line over the eye is covered by the adjacent feathers; at least this was the case with the two individuals mentioned above."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "The two scientific names are in italics (type style).",
+   "words": "The one which died had its gizzard crammed with the heads of small ants and a few minute coleopterous insects. It is fond of the company of our small Woodpeckers, as well as of Sylvia pinus and Parus carolinensis."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "I have found this bird mated in January in the Floridas, and engaged in preparing a breeding place in February. The nest is not unfrequently bored in a decayed stump about thirty feet high, the wreck of a noble pine, destroyed by the irresistible fury of a hurricane."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The eggs, which are usually four, although I have found as many as six, are smooth and pure white. The young, like those of our other species, crawl out of their holes, and on the branches around wait for the food brought by their parents, until they are able to shift for themselves."
+  },
+  "food7-1": {
+   "same": true,
+   "words": "It is generally believed that all Woodpeckers are strictly insectivorous; but this opinion is by no means correct, for many species feed on grain and fruits of various kinds. Some of them even come to the ground to search for those which have fallen from the trees, as I found to be the case with the present species, which I repeatedly observed so occupied in the Pine Barrens of the Floridas. On such occasions it is always silent."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It moves in pairs at all seasons, and is extremely pugnacious during the period of incubation, when each male is constantly giving chase to intruders of its own kind. During these encounters, its cries are incessant, and much louder and sharper than on more ordinary occasions."
+  },
+  "size12-1": {
+   "same": true,
+   "note": "The fractions are small piece fractions; they read 1/2, 1/2, 3/8 and 1/4.",
+   "words": "Male, 8½, 14½. Female, 7⅜, 13¼."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "From Texas to New Jersey, along the Atlantic districts. Common. In the interior to Lower Mississippi. Resident."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length to end of tail 8½ inches"
+  },
+  "number3-1": {
+   "same": true,
+   "words": "Length to end of tail 8½ inches; extent of wings 14½"
+  },
+  "number4-1": {
+   "same": true,
+   "words": "Female."
+  },
+  "number4-2": {
+   "same": true,
+   "note": "The fractions are very small in the print; the three after 7, 6 and 6 each read 3 over 8 and the last reads 1 over 4, as given.",
+   "words": "Length to end of tail 7⅜ inches, to end of wings 6⅜, to end of claws 6⅜; extent of wings 13¼"
+  }
+ }
+}

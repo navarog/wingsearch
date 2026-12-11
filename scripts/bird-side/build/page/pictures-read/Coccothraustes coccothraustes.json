@@ -1,0 +1,25 @@
+{
+ "bird": "Coccothraustes coccothraustes",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf335",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one stout bird perched on a rough branch, seen from the side and facing left. It has a very thick, cone-shaped bill, a dark patch under the bill and around the eye, a pale band on its dark wing, and a short tail.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving on cream paper of a single thickset bird in side view, facing left, with both feet gripping a rough, knobbly branch. The bill is very deep and conical, black runs from the base of the bill to and around the eye and down the throat as a bib, a whitish band lies along the wing above the dark flight feathers, and the tail is short. Nothing in the line is absent from the picture; it leaves out the pale tip of the tail, the paler collar on the side of the neck, and that the bird sits rather level with its feet clasping the branch.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "saunders1899-leaf335",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 171, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top right of the page is 171, on the same line as the running head FRINGILLINAE, and the figure stands in the upper part of the page, above the heading THE HAWFINCH and the text. I searched all four enlarged quarters and found no name, initials, monogram or title on the figure; the broken strokes at the ends of the branch are bark hatching, not letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page names neither), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

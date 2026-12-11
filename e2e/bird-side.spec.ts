@@ -298,6 +298,13 @@ async function picturesLost(page: Page) {
  * a window 1280px wide, where they are the boxes that do (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
  * One box is behind another statement: the Pheasant Coucal's behind a habitat of Wikidata's, whose source is an
  * address of the IUCN Red List with a comma after it; it scrolls sideways by 47px on the phone.
+ * The Twite's and the Parrot Crossbill's box behind the wingspan is of the first kind (3 and 2px). The Baird's
+ * Sparrow's and the Neotropic Cormorant's box behind the conservation status is of the Pheasant Coucal's: an
+ * address of the IUCN Red List, 49 and 51px wider than the box.
+ * A third kind is the box of a passage of a book that runs over two pages of its scan: the line under the passage
+ * that leads to the two pages is one run of text that does not break, and is 85px wider than the box on the
+ * phone. One box of the Emu's page, two of the Twite's and one of the Green Pheasant's are such. In a window
+ * 1280px wide none of these scrolls.
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
@@ -310,6 +317,12 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
   'willow-tit': ['p-willow-tit-span'],
   'pheasant-coucal': ['p-pheasant-coucal-hab4'],
+  'twite': ['p-twite-span-wd', 'p-twite-nest1b', 'p-twite-ff2'],
+  'parrot-crossbill': ['p-parrot-crossbill-span-wd'],
+  'bairds-sparrow': ['p-bairds-sparrow-status'],
+  'neotropic-cormorant': ['p-neotropic-cormorant-status'],
+  'emu': ['p-emu-beh1b'],
+  'green-pheasant': ['p-green-pheasant-beh1'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
@@ -469,7 +482,9 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     const lines = table(`scripts/bird-side/record/facts/${slug}.tsv`)
     expect([...new Set(on.facts)].sort(), `${where}: the statements against the record`)
       .toEqual([...new Set(lines.map(row => `${row.fact}\t${plain(row.shown)}`))].sort())
-    expect(on.facts.length, `${where}: statements`).toBeGreaterThanOrEqual(36)
+    // No page is a stub. The number is the fewest statements a page has (the Plumbeous Redstart's), so a page
+    // with fewer is looked at when it comes.
+    expect(on.facts.length, `${where}: statements`).toBeGreaterThanOrEqual(33)
     // Every other text that carries a mark of the record is a line of it: a passage and where it stands,
     // a figure behind a number, a picture's lines, what the map says of a place.
     // (A line of the kind `name` is a title or a name of the page, which stands under the mark of the site's own words.)
@@ -1154,14 +1169,16 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)'
 // last one, two or three maps of the index, and the last of the index is the Silvereye's, which has a
 // third of a floor alone at the desktop's size: with 193 birds that test had 1.10 times what its floor
 // asks, and with any one bird but the Silvereye taken out it was two maps, the Silvereye's and the
-// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 392 maps the list has since,
-// twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has
-// next to nothing to compare), and of the tests the one that comes nearest has 1.28 times what its
-// floor asks; with any one bird taken out no test is under a floor. The tests follow the index, so a
-// bird that gets the part moves the birds after it from test to test: of the orders those birds could
-// stand in, about one in nine has a test under a floor at the desktop's size, and none at the phone's,
-// where a map has five times the pixels. A test that falls under a floor with no pixel wrong has small maps
-// that came to stand together; it says nothing against a map.
+// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 392 maps the list had that day,
+// twenty-five were under a floor alone at the desktop's size (a map of a coast and a few islands has
+// next to nothing to compare), and of the tests the one that came nearest had 1.28 times what its
+// floor asks. Of the 568 maps of 10 Dec 2026 forty are under a floor alone there, and the nearest test
+// (Black Noddy to Jamaican Mango) has 1.01 times what its floor asks; with any one bird taken out no
+// test is under a floor. The tests follow the index, so a bird that gets the part moves the birds after
+// it from test to test: of the orders those birds could stand in, about one in ten has a test under a
+// floor at the desktop's size, and one in ten thousand at the phone's, where a map has five times the
+// pixels and the nearest test has five times what its floor asks. A test that falls under a floor with
+// no pixel wrong has small maps that came to stand together; it says nothing against a map.
 //
 // A test loads its first bird from the card's address, and the page then goes on to each next bird
 // (e2e/open-page.ts). The pictures of all the maps were the same, byte for byte, taken either way

@@ -1,0 +1,944 @@
+{
+ "bird": "Falco novaeseelandiae",
+ "slug": "new-zealand-falcon",
+ "name": "New Zealand Falcon",
+ "sources": {
+  "wikipedia": "New_Zealand_falcon",
+  "wikidata": "Q756643"
+ },
+ "why": [
+  "The lead is the bird’s boldness: the article has it attack whatever intrudes near its nest, horses and helicopters among them, and the 1888 book tells of old birds “very bold” at a nest and of one that struck a pigeon out of a man’s hands. How far off the nest is defended stands on a ruler.",
+  "The bird has a book and no picture, so the page opens with its lead. The book’s bird is narrower than the card’s: its “Quail-Hawk” is the larger falcon of the open country, kept apart from a smaller “Bush-Hawk”; the page says so once, under Habitat, where the article’s forms stand. Where the sources give numbers they are drawn: the wings and weights of the two sexes, the prey against the hunter, the count of birds."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bold falcon",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "New Zealand’s only falcon defends its nest with attacks and loud noise. It mostly goes for people, dogs, cats and swamp harriers, but also for horses and helicopters that intrude.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How far off the nest is defended",
+        "stat": {
+         "id": "def-far",
+         "fig": "100",
+         "unit": "m",
+         "as": "over 100m",
+         "on": [
+          "wp:Breeding/p5/s1"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "How far off a male defends",
+        "other": true,
+        "stat": {
+         "id": "def-male",
+         "fig": "500",
+         "unit": "m",
+         "as": "up to 500m",
+         "on": [
+          "wp:Breeding/p5/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1888 book reports what another man found: a nesting-place on bare soil with two downy young, where “the old birds were very bold in defence of their offspring”.",
+      "on": [
+       "nest6",
+       "nest14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1888 book, which calls the bird the “Quail-Hawk”, has an eye-witness’s tale: one swooped down on a man carrying a dead pigeon and struck it out of his hands.",
+      "on": [
+       "habits1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average wingspan, eastern females",
+        "stat": {
+         "id": "span-f",
+         "fig": "83",
+         "unit": "cm",
+         "as": "83 cm",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Average wingspan, eastern males",
+        "other": true,
+        "stat": {
+         "id": "span-m",
+         "fig": "72",
+         "unit": "cm",
+         "as": "72 cm",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Length, in an 1888 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Females, eastern form",
+        "stat": {
+         "id": "w-f-east",
+         "fig": "450–600",
+         "unit": "g",
+         "as": "between 450 and 600 g",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Females, bush form",
+        "stat": {
+         "id": "w-f-bush",
+         "fig": "400–500",
+         "unit": "g",
+         "as": "between 400 and 500 g",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Males, eastern form",
+        "other": true,
+        "stat": {
+         "id": "w-m-east",
+         "fig": "300–350",
+         "unit": "g",
+         "as": "from 300 to 350 g",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Males, bush form",
+        "other": true,
+        "stat": {
+         "id": "w-m-bush",
+         "fig": "250–300",
+         "unit": "g",
+         "as": "from 250 to 300 g",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "In both forms the females are heavier."
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Males are smaller: about two-thirds as big as females.",
+      "on": [
+       "wp:Description/p2/s1"
+      ],
+      "others": [
+       {
+        "id": "size1b",
+        "say": "An 1888 book gives its bird a length of 19 inches, the adult female 19·5: “a slight difference in the size”.",
+        "on": [
+         "size1",
+         "size13"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown falcon is black, grey or barred reddish-brown on its crown, nape and back. White bars cross its black tail, and dark streaks run down its cream breast.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The falcon has three forms, which differ in size, colour and home. The eastern falcon, larger and paler, lives in open country; the bush falcon, smaller and darker, mainly in forest.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1888 book counts two species where Wikipedia’s article has forms of one: the larger “Quail-Hawk” of its account, which a collector found on the plains and lower hills, and a smaller “Bush-Hawk”, found near the summits of wooded ranges.",
+      "on": [
+       "H:s",
+       "habitat2",
+       "look1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Its native homes have shrunk as people took land for farming, vineyards, forestry and housing. But it has spread into the North Island’s pine plantations and the South Island’s farmland.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "In Marlborough, eastern falcons were moved into vineyards. Helped by extra food, vineyard pests to hunt and nest sites safe from predators, they have bred with success since 2006.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "waterfowl"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s7",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s8",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a beetle for “beetles” of any kind. The words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it hunts is live birds, native and introduced, which it catches in mid-air.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grey warbler",
+        "stat": {
+         "id": "prey-small",
+         "fig": "7",
+         "unit": "g",
+         "as": "7 g",
+         "on": [
+          "wp:Food_and_feeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "A pheasant",
+        "stat": {
+         "id": "prey-big",
+         "fig": "1,300",
+         "unit": "g",
+         "as": "1,300 g",
+         "on": [
+          "wp:Food_and_feeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "of": "w-m-east",
+        "label": "A male falcon, eastern form",
+        "other": true
+       }
+      ],
+      "note": "The warbler and the pheasant are birds it hunts successfully: it shows little preference for size."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The falcon evolved with no mammals to hunt. Now small ones, such as hares, rabbits, stoats, rats and mice, are a small share of its food. It also hunts hard-bodied insects and skinks.",
+      "on": [
+       "wp:Food_and_feeding/p1/s7",
+       "wp:Food_and_feeding/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "Two to four eggs",
+        "on": [
+         "wp:Breeding/p6/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on (a bush falcon’s: 25 on record)",
+       "stat": {
+        "id": "incub",
+        "fig": "30–35",
+        "unit": "days",
+        "as": "30–35 days",
+        "on": [
+         "wp:Breeding/p7/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds no nest: it uses a place that is already there as its nest scrape. Eastern falcons mostly choose cliff ledges. Bush falcons in native forest use holes, snags and epiphytes on mature trees, and failing those a sheltered spot on the ground.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A fresh egg is usually pink, anywhere from pale to very dark; brown blotches come later. Laying time is September to December.",
+      "on": [
+       "wp:Breeding/p6/s2",
+       "wp:Breeding/p6/s3",
+       "wp:Breeding/p6/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks1",
+      "say": "Chicks hatch with their eyes open, in white down, with pink legs. By 18 days they are as big as the adults; at around 5 weeks they fledge.",
+      "on": [
+       "wp:Breeding/p7/s2",
+       "wp:Breeding/p7/s14",
+       "wp:Breeding/p7/s16"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It looks for prey from a perch, in flight, or on the ground, stalking. From the air, its more effective way of searching is a fast flight that hugs the shape of the land, to sneak up on agile birds.",
+      "on": [
+       "wp:Food_and_feeding/p3/s4",
+       "wp:Food_and_feeding/p3/s6",
+       "wp:Food_and_feeding/p3/s8"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1888 book: it often takes its prey on the wing, “swooping down on its terrified quarry with the rapidity of an arrow”.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Length of a stoop, its dive on prey",
+       "stat": {
+        "id": "stoop",
+        "fig": "100–200",
+        "unit": "m",
+        "as": "100 to 200 m",
+        "on": [
+         "wp:Food_and_feeding/p4/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When a bird escapes its first attack, the falcon chases it for as long as 15 minutes, 2 to 4 m behind, until it catches it or gives up.",
+      "on": [
+       "wp:Food_and_feeding/p4/s6",
+       "wp:Food_and_feeding/p4/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a high “kek kek kek”, usually heard when it defends its territory; the male’s is higher than the female’s.",
+      "on": [
+       "wp:Ecology_and_behaviour/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-region-south-island",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range8",
+       "from": "all over the South Island",
+       "to": "all over the South Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest6",
+       "from": "above the upper gorge of the Ashburton or Haketere River",
+       "to": "above the upper gorge of the Ashburton or Haketere River"
+      },
+      "why": "the gorge of a river, where one nesting-place was found; a river is not filled, and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South Island is filled whole for the 1888 book’s words. The North Island is filled whole for a sentence of Wikipedia’s that names its centre and south, not for the book, whose own larger bird was seldom if ever met with there. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range8",
+     "range7",
+     "nest6",
+     "wp:Taxonomy/p2/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZ-region-north-island",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Taxonomy/p2/s2",
+      "from": "North Island"
+     }
+    },
+    {
+     "area": "NZ-X06",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Auckland Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The South Island is filled from a book of 1888, the Auckland Islands and the North Island for sentences of Wikipedia’s: of New Zealand, named in the first line below, only these three parts are filled. Stewart Island and Fiordland, named in the second line, have no fill of their own.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in New Zealand and nowhere else.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The eastern falcon lives in the east and centre of the South Island, the bush falcon in the North Island’s centre and south, the southern falcon on the Auckland Islands, on Stewart Island and in Fiordland.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1888 book says its larger falcon “is met with in suitable localities all over the South Island”, but “seldom if ever” in the North Island, where the other form is “comparatively plentiful”.",
+      "on": [
+       "range8",
+       "range7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "New Zealand’s own threat list has the falcon at Threatened, and stable. Its forms are listed apart: the eastern falcon Nationally Vulnerable, the southern Nationally Endangered, the bush falcon Nationally Increasing.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Taxonomy/p2/s6",
+       "wp:Taxonomy/p2/s7",
+       "wp:Taxonomy/p2/s8",
+       "wp:Taxonomy/p2/s9"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Falcons remaining",
+       "stat": {
+        "id": "pop",
+        "fig": "5,000–15,000",
+        "unit": "birds",
+        "as": "around 5000–15000 individuals",
+        "on": [
+         "wp:lead/p1/s3"
+        ],
+        "q": "about"
+       },
+       "whose": "Among New Zealand’s birds of prey, Wikipedia’s article says, none is more threatened."
+      },
+      {
+       "kicker": "Southern falcons, an estimate",
+       "stat": {
+        "id": "pop-south",
+        "fig": "1,000",
+        "unit": "birds",
+        "as": "less than 1000 estimated individuals",
+        "on": [
+         "wp:Taxonomy/p2/s8"
+        ],
+        "q": "under"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Electric shock is a lasting threat: in two studies almost half the deaths of birds were put down to it, at 11,000-volt transformers and structures.",
+      "on": [
+       "wp:Electrocution_threat/p1/s1",
+       "wp:Electrocution_threat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The Wildlife Act 1953 protects the falcon fully, yet many are reported shot against the law. In the 1970s an estimated 100 or more were shot each year in the South Island: people did not know the law, and the bird looks like the swamp harrier.",
+      "on": [
+       "wp:Illegal_shooting/p1/s1",
+       "wp:Illegal_shooting/p1/s2",
+       "wp:Illegal_shooting/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Falcons of every age play. One starts a game by turning its head upside down. Then they chase each other and make mock attacks; a falcon by itself attacks sticks, roots or clumps of grass.",
+      "on": [
+       "wp:Ecology_and_behaviour/p3/s8",
+       "wp:Ecology_and_behaviour/p3/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To teach its young to hunt, a parent steals a live chick from another bird’s nest, calls its fledglings and drops the chick for them to catch.",
+      "on": [
+       "wp:Breeding/p8/s2",
+       "wp:Breeding/p8/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is on the back of New Zealand’s $20 note, and Forest & Bird’s yearly competition has twice chosen it as Bird of the Year: 2012 and 2025.",
+      "on": [
+       "wp:Cultural_significance/p4/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its Māori names are kārearea, kārewarewa and kāiaia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book heads its account “Harpa novæ zealandiæ”, the “Quail-Hawk”, and lists six native names: Karearea, Kaiaia, Kaeaea, Kakarapiti, Karewarewa and Tawaka.",
+      "on": [
+       "H:s",
+       "name11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a German naturalist, named it Falco novaeseelandiae in 1788, going by a “New-Zealand falcon” that John Latham had described and pictured in 1781.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Māori watched the falcon to foretell the weather: its scream on a fine day meant rain the next day, its scream in the rain a fine day.",
+      "on": [
+       "wp:Cultural_significance/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1888 book ends its tale of the pigeon: the hawk waited in a puriri tree to see what would happen, and was shot at once.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the lead keeps the strike itself; the shooting is a sad end that adds nothing about the bird, and the page ran long"
+  },
+  {
+   "say": "An 1888 book tells its two falcons apart by the eyes too: yellow in the full-grown Quail-Hawk, dark brown in the smaller bird.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article is at odds with itself on the eye’s colour (told in the doubts), and the page ran long"
+  },
+  {
+   "say": "A young falcon is darker, with faint bars on its tail; by 16 months it wears its full adult feathers.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s4"
+   ],
+   "why": "the page ran long; Size and look keeps the grown bird"
+  },
+  {
+   "say": "The southern falcon comes between the other two in colour and size, and lives more like the bush falcon: in forest near the ocean.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; the southern falcon’s lands are told under the map"
+  },
+  {
+   "say": "Its commonest bird prey includes introduced kinds of thrush, pipit, lark and finch, and the yellowhammer, blackbirds and silvereyes.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "a list of names; the line on live birds says the main thing"
+  },
+  {
+   "say": "An 1888 book gives its food as “birds, rats, mice, lizards, and the larger kinds of insects”.",
+   "on": [
+    "food2"
+   ],
+   "why": "it agrees with the article’s lines, which say more"
+  },
+  {
+   "say": "“It never feeds on carrion or offal”, says an 1888 book. The article says in one place that carrion is no food of the falcon’s unless it is taught, in another that it occasionally takes some.",
+   "on": [
+    "food4",
+    "wp:Food_and_feeding/p7/s1",
+    "wp:Food_and_feeding/p1/s9"
+   ],
+   "why": "the article is at odds with itself, so the answer for a child would be a muddle; the book’s “never” may not stand alone against the article, and the page ran long (told in the doubts)"
+  },
+  {
+   "say": "An 1888 book reports one nesting-place “on the bare soil, sheltered by a large isolated rock”, above the upper gorge of the Ashburton River, with two young covered with grey down.",
+   "on": [
+    "nest6",
+    "nest14"
+   ],
+   "why": "the lead tells of this nesting-place already (bare soil, two downy young, the bold old birds); the rock and the river’s gorge were cut for length"
+  },
+  {
+   "say": "The falcon’s dive on prey ends with a blow of the feet; the male defends the nest from further off than the female.",
+   "on": [
+    "wp:Food_and_feeding/p4/s8",
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "small lines under figures, cut for length"
+  },
+  {
+   "say": "A southern falcon is on record eating a little blue penguin of 975 g.",
+   "on": [
+    "wp:Food_and_feeding/p1/s14"
+   ],
+   "why": "one meal on record, and the sentence does not say the falcon caught the penguin; the ruler keeps the two birds that are hunted"
+  },
+  {
+   "say": "It stores prey it has not finished, and may take days over a large one; often it kills several birds one after another and stores them all.",
+   "on": [
+    "wp:Food_and_feeding/p7/s3",
+    "wp:Food_and_feeding/p7/s4"
+   ],
+   "why": "a good fact, but Food and the fun facts are full"
+  },
+  {
+   "say": "The young falcons’ first kind of attack succeeds about 40% of the time.",
+   "on": [
+    "wp:Food_and_feeding/p4/s4"
+   ],
+   "why": "the figure’s sentence does not itself say which attack is meant; the stoop’s length is the figure shown"
+  },
+  {
+   "say": "Of a morning it may bask for as long as 30 minutes, with its darker back turned sunward.",
+   "on": [
+    "wp:Ecology_and_behaviour/p2/s1"
+   ],
+   "why": "three fun facts are the most a page holds; play, the hunting lesson and the banknote are the ones a child would repeat"
+  },
+  {
+   "say": "The breeding season runs from October to March; an observer in the 1888 book gives October, November and December as the breeding months.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "nest6"
+   ],
+   "why": "the page ran long; the laying months stand in the line on the eggs"
+  },
+  {
+   "say": "The male brings most of the prey to the nest; for about the first two weeks the female feeds it to the chicks.",
+   "on": [
+    "wp:Breeding/p7/s5",
+    "wp:Breeding/p7/s6",
+    "wp:Breeding/p7/s9"
+   ],
+   "why": "the page ran long; Nesting keeps the eggs, the nest and the chicks’ growth"
+  },
+  {
+   "say": "It can get under a bird it is chasing and cut it off, so that the bird cannot dive into cover.",
+   "on": [
+    "wp:Food_and_feeding/p4/s7"
+   ],
+   "why": "the page ran long; the line on the chase keeps its length and its distance"
+  },
+  {
+   "say": "Both sexes give the kek call all year, and it carries over long distances.",
+   "on": [
+    "wp:Ecology_and_behaviour/p4/s3"
+   ],
+   "why": "the page ran long; the line on the voice keeps the call and when it is heard"
+  },
+  {
+   "say": "It stays put: most of the time it keeps inside its home range or near it.",
+   "on": [
+    "wp:Ecology_and_behaviour/p1/s1"
+   ],
+   "why": "the page ran long; the article’s figures for the size of a home range are unclear (told in the doubts)"
+  },
+  {
+   "say": "Other deaths on record come from cats, roads, shooting, poison and windows; young falcons are a large share of the dead.",
+   "on": [
+    "wp:Breeding/p9/s5",
+    "wp:Breeding/p9/s6"
+   ],
+   "why": "the page ran long; Conservation keeps electricity and shooting, for which the article gives numbers"
+  },
+  {
+   "say": "Of 100 local people asked in a survey, a single one knew the falcon was protected.",
+   "on": [
+    "wp:Illegal_shooting/p1/s4"
+   ],
+   "why": "the page ran long, and the sentence names neither the place nor the year of the survey"
+  },
+  {
+   "say": "Its nearest relative is the aplomado falcon, one of three South American falcons it was once linked with.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the page ran long; Its names keeps the names and who gave them"
+  },
+  {
+   "say": "A proverb compares what is rarely seen to the nest of a kārearea; Māori warriors wore the falcon’s head plume so as to look fierce.",
+   "on": [
+    "wp:Cultural_significance/p3/s1",
+    "wp:Cultural_significance/p2/s1"
+   ],
+   "why": "the page ran long; the weather sign is the lore a child would repeat"
+  },
+  {
+   "say": "It is often taken for the swamp harrier, a larger and commoner bird.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the line on shooting says that the two look alike"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird is narrower than the card’s. Buller’s “Quail-Hawk” (1888) is his larger falcon of the open country; he keeps a smaller “Bush-Hawk” apart as a second species, under his next heading. The two are counted as one species today (the builder’s note to this page); the article does not name Buller’s two species, so the page says only what its grounds carry, once, under Habitat: the book counts two species where the article has forms of one. Every line from the book is told as the book’s, of its own bird.",
+  "The sexes: the article has males about two-thirds as big as females; the 1888 book measures 19 inches against 19·5 and calls the difference slight. The article’s stands on the face; the book’s is behind the “i” of that line, as another source. The page cannot say why they differ.",
+  "The length: the article gives none. The 1888 book’s 19 inches (48.3 cm) stands on the first ruler as the book’s. The book’s data names it for the adult male; the passage a second reader is given names no sex, so the row’s name names none (round 601). No note of the kind “length” exists, so it is said here.",
+  "The wingspan: the article’s averages for the eastern form (83 cm in females, 72 cm in males) stand on the ruler. The 1888 book’s “extent of wings 31” inches stands inside a quotation and is not shown as a figure; the card prints 70 cm; Wikidata’s 78.5 cm cites the Handbook of the Birds of the World, which this site links and never copies, and is not shown.",
+  "The weight: the article’s four spans are shown. Wikidata’s 330 g for a male and 531 g for a female lie inside the eastern form’s spans and are not shown; its 36.5 g, marked as a weight at birth, is not shown either (the article has an egg at about 40 g).",
+  "The clutch: two to four eggs in the article. Wikidata’s “litter size” of 2.8 is no whole number and is not shown. The 1888 book’s one nesting-place held two young.",
+  "Carrion: the 1888 book says the bird never feeds on it. The article says three things: that the bird does not eat it unless taught, that in winter the swamp harrier relies on carrion, which is no food of the falcon’s, and that the falcon occasionally takes it for a quick meal. A first build showed the book’s words and the article’s two positions in one small line; it was cut for length and because the answer is a muddle. The page now says nothing of carrion, so the book’s “never” does not stand against the article.",
+  "The eyes: one sentence of the article lists the eyes among the yellow parts, another in the same paragraph calls them dark brown. The 1888 book has yellow irides in the full-grown Quail-Hawk and dark brown ones in its smaller species. The page says no colour of the eye.",
+  "The breeding months: the article has the season from October to March and the laying from September to December, which begins a month before its season; the 1888 book’s observer gives October, November and December. The page shows the laying months only.",
+  "The down of the young: grey in the 1888 book’s nest; the article has white down at hatching and a thicker grey down that grows later. No clash; the page tells each with its source.",
+  "The observer of the nest: the passages nest6 and nest14 are Buller’s sentences reporting what a Mr. Potts found (the builder’s note to this page names him); the passages begin with “He” and do not. A second reader is given the passages alone, so the page says that the book reports what another man found, and does not name him.",
+  "The nest: the card prints “ground”. The article has eastern falcons mostly on cliff ledges and bush falcons in trees or on the ground; the 1888 book’s one nesting-place was on bare soil. All three are on the page.",
+  "The home range: the article’s sentence gives its two figures in km, the larger first, where an area would be in km²; the figure is not shown.",
+  "The numbers: about 5,000 to 15,000 birds is the article’s count in a revision of 25 November 2026; the sentence names no year. The southern falcon’s “less than 1000” is called an estimate there.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status; it says that no bird of prey of its country is under greater threat, and gives New Zealand’s own listing, for the bird and for each form. That listing stands as the second line beside the status (a country’s own list that stands today). The generator’s search by words found none of these sentences; they were found by reading.",
+  "The map: the South Island is filled from the book (“all over the South Island”). The North Island is filled whole for the article’s sentence on the bush falcon, which names its centre and south (clause “part”; ruling 6 of 7 Dec 2026). The book says its own larger bird is seldom if ever met with there, and that the smaller one is comparatively plentiful: the book’s words fill nothing on that island and stand in the third line under the map and in the line under the legend. The Auckland Islands are filled for the article’s sentence on the southern falcon (clause “named”): it names them outright, first of that form’s three homes. Another sentence says that the southern form’s populations lie far apart; the page does not take that for a cut-off population, and leaves the question to the builder.",
+  "The map, what is not filled: New Zealand as a whole (the sentences name parts that the set has, so the parts are filled, by GUIDE3’s rule of parts); the Chatham Islands and the Campbell Islands stay plain. Stewart Island and Fiordland are named for the southern falcon and the set has no area for either; by the writer’s own knowledge of the land, not from a source, both belong to the region of Southland, which the set counts to the filled South Island. Otago, Marlborough, the Cardrona Valley, Glenorchy and the Kaingaroa forest are named for studies or projects and lie inside the two filled islands; none has a fill of its own (Otago and Marlborough could be marked “Breeds”; the page keeps the one kind, “Lives”, for the whole map). Waikato, Whāngāpē and Whangārei stand in a legend about the bird, not as places of it. The Ashburton River’s gorge, where the book’s nesting-place was found, is a river and is listed as not drawn.",
+  "The food pictures: three pairs already held (a duck for the article’s waterfowl, a rat as a stand-in for its small mammals, a beetle as a stand-in for its beetles). Birds in general, the main food, have no picture that a reader has held, so they are said in the first line of Food.",
+  "The names: the article gives three Māori names with long marks, the 1888 book six without them; both are told. The book’s scientific name is its own of 1888.",
+  "The article has slips the page does not repeat: in the passage on stored prey it writes of the falcon where it means the prey, and it gives a height of 3 m with a conversion into miles.",
+  "Wikidata: only the status is used. “Endemic to New Zealand” has no source there and is not cited; the article’s own sentence carries the first line under the map.",
+  "Length: 58 statements and about 1,310 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 220 of them, the status with its fixed lines and the second line about 110. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s3",
+   "why": "it says that no bird of prey of the country is more threatened, and gives a count of birds; it names no Red List status and no year"
+  }
+ ]
+}

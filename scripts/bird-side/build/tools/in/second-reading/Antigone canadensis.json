@@ -1,0 +1,58 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in small capitals with larger initials: Southern Brown or Sand-hill Crane. Common Brown or Sand-hill Crane. (h of hill is a small capital; 'or' is lower case). The stress mark after 'mexica' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe. The mark is there in both; not counted as a difference.",
+   "words": "G. mexica'na. (Of Mexico.) Southern Brown or Sand-hill Crane. Common Brown or Sand-hill Crane."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult plumage plumbeous-gray, never whitening; primaries, their coverts, and alula, ashy-brown, little darker than the general plumage, shafts of primaries white."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "Young with head feathered, and plumage varied with rusty-brown, long persistent in full-grown birds. Nestlings quite reddish."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The fraction is printed as a stacked one-third after the 3; all figures agree (44.00, 80.00, 22.00).",
+   "words": "Smaller than americana; larger than canadensis; length 3⅓ to 4 feet, averaging about 44.00 inches; extent 80.00; wing 22.00; tail"
+  },
+  "size1-2": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "culmen 5.00–6.00",
+     "picture_has": "culmen 5.00-6.00",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The mark between 5.00 and 6.00 is clearly shorter than the dash in 9.50–10.50 on the same line and looks like a hyphen, not an en dash. The print is lighter at this place (the noughts of 5.00 are faint), so a worn dash cannot be ruled out; not certain. All figures and the other marks agree.",
+   "words": "9.00; tarsus 9.50–10.50; bill along culmen 5.00–6.00, its depth at base 1.00; middle toe 3.50.",
+   "then": "kept: enlarged to 800 % and set beside the dash of “9.50–10.50” on the same line, the mark between “5.00” and “6.00” is as long as that dash (about eleven pixels of the page’s picture against ten) and reaches from figure to figure; it is thinner because the print is pale there. It is a dash, not a hyphen, and the first reading stands"
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "This species has been said to lack tracheal convolutions, which is not true of the adult."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The trachea is at first simple and straight, not entering sternum; in the adult, about 8 inches of windpipe is coiled away in the breast-bone, the anterior half of the keel of which is excavated to receive the folds (fig. 100)."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Both dashes are long (em) dashes in the print, set close to 'extensive' and to 'a'; only the spacing differs.",
+   "words": "The disposition is the same as in americana, but much less extensive — 8 inches as against about 27 — a difference in degree, not of kind."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Temperate North America, rare or irregular in the East except Florida and Georgia, abundant in the West and some of South; apparently breeds in sufficiently wild places throughout its range; now hardly on the Atlantic coast N. of Florida and Georgia."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Figures read 4.10 × 2.40, 3.65 × 2.10, 3.90 × 2.60; 'include' as given.",
+   "words": "Eggs (2) cannot be distinguished from those of G. americana by color or texture of shell, or dimensions; the specimens examined average less capacious, and relatively more elongate, from 4.10 × 2.40 down to 3.65 × 2.10, average near 3.90 × 2.60; but this series probably include eggs of canadensis."
+  }
+ }
+}

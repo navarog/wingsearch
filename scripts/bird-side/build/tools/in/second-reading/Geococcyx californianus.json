@@ -1,0 +1,38 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after california is printed as a short slanting stroke (a prime); the words give it as a straight apostrophe. It is present in both, so not counted. The common names are set in capitals and small capitals with a large first letter to each word, taken as type style; the print goes on after PAISANO. with CORRE-.",
+   "words": "G. california'nus. (Of California. Figs. 416, 417.) Ground Cuckoo. Chaparral Cock. Road Runner. Snake Killer. Lizard Bird. Churca. Paisano."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The marks in 6–7 and 1.66–2.00 are short dashes; I read both as the en dash the words have, but at this size the dash in 1.66–2.00 cannot be told for certain from a hyphen. The decimal points stand on the line.",
+   "words": "Nearly two feet long; tail a foot or less; wing 6–7 inches; tarsus 2.00; bill 1.66–2.00."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Oregon is divided Ore-/gon at a line end.",
+   "words": "Western U. S., southerly; N. in the Pacific coast region through California to Oregon, and in the interior to Nevada, Utah, Colorado, and southwestern Kansas; E. to portions of Oklahoma and western and southeastern Texas; S. through much of Mexico, including Lower California; a common resident in most of its U. S. range."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "A bird of remarkable aspect, noted for its swiftness of foot; aided by its wings held as outriggers, it taxes the horse in a race; feeds on fruits, reptiles, insects, land mollusks, sometimes small mammals and birds."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest in bushes or low trees; a rather slight structure of twigs, with or without lining of various finer materials, as if the birds were just learning how to build, with a diameter of about a foot, and a depth of half as much; occasionally, an old nest of some other bird is appropriated."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The female sign and the multiplication sign are in the print as in the words; the decimal points stand on the line.",
+   "words": "Eggs indefinitely few or many, 2 to 12 in a nest, perhaps not all laid by the same ♀, ordinarily 4 to 6, 7, 8, or 9, ovate or elliptical, white in ground color with an overlying chalky film which may take a slight yellowish tint, ranging in length from 1.45 to 1.75, averaging 1.55 × 1.20."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "newly-hatched is printed with a hyphen inside the line.",
+   "words": "The development of the chicks is rapid; perfectly fresh eggs and newly-hatched young may be found together; and by the time the last young are breaking the shell the others may be graded up to half the size of the adult."
+  }
+ }
+}

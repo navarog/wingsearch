@@ -1,0 +1,584 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anser anser",
+ "common": "Greylag Goose",
+ "card": {
+  "id": 143,
+  "common": "Greylag Goose",
+  "set": "european",
+  "points": 7.0,
+  "wingspan_cm": 164,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The greylag goose was once linked to divine figures such as Ra, Aphrodite, and Ishtar.",
+  "power": "This bird counts double toward the end-of-round goal, if it qualifies for the goal.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-5",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     0
+    ],
+    [
+     13,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "ANSER FERUS. Grey Lag Goose. Anas anser, Linn. Faun. Suec., p. 40.",
+     "text": "ANSER FERUS. Grey Lag Goose. Anas anser, Linn. Faun. Suec., p. 40.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Anser ferus, “Grey Lag Goose”: the card's bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     10
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "Tue true habitat of the Grey Lag Goose is the temperate and northern regions of the Old World; as yet it has not been found in any portion of the New..",
+     "text": "The true habitat of the Grey Lag Goose is the temperate and northern regions of the Old World; as yet it has not been found in any portion of the New.",
+     "differences": [
+      {
+       "text_layer": "Tue true",
+       "scan": "The true"
+      },
+      {
+       "text_layer": "the New..",
+       "scan": "the New."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     11
+    ],
+    [
+     13,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "However general its distribution may have been in the British Islands in former times, it is at present confined to the northern part of Scotland, the Hebrides, and may be sparingly seen in Ireland.",
+     "text": "However general its distribution may have been in the British Islands in former times, it is at present confined to the northern part of Scotland, the Hebrides, and may be sparingly seen in Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     31
+    ],
+    [
+     13,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "During a visit to Lochs Shin and Merkland, as well as several parts of the Reay Forest, in the autumn of 1867, I saw Grey Lags and their broods of young in sufficient numbers to convince me that they might be considered a common bird in those parts of the British Islands",
+     "text": "During a visit to Lochs Shin and Merkland, as well as several parts of the Reay Forest, in the autumn of 1867, I saw Grey Lags and their broods of young in sufficient numbers to convince me that they might be considered a common bird in those parts of the British Islands",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     33
+    ],
+    [
+     14,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "Note of two Irish Grey Lag Geese received from Lord Enniskillen, December 15th, 1868.—One, a male, weighed ten pounds; the other, a female, seven pounds and a half.",
+     "text": "Note of two Irish Grey Lag Geese received from Lord Enniskillen, December 15th, 1868.—One, a male, weighed ten pounds; the other, a female, seven pounds and a half.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     48
+    ],
+    [
+     14,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Dresser found the Grey Lag Goose breeding all along the shores of the Gulf of Bothnia up to Tornea, and procured the eggs at the end of May.",
+     "text": "Mr. Dresser found the Grey Lag Goose breeding all along the shores of the Gulf of Bothnia up to Tornea, and procured the eggs at the end of May.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "gould1873-5",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     46
+    ],
+    [
+     14,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "The female resembles the male in colour, but is destitute of the black markings on the chest, and the grey of the rump is not so pure; she is also conspicuously less in size.",
+     "text": "The female resembles the male in colour, but is destitute of the black markings on the chest, and the grey of the rump is not so pure; she is also conspicuously less in size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita5goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita5goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "range1",
+     "nest4",
+     "size1",
+     "nest7",
+     "size21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 13,
+   "parts": [
+    "Zool., vol. xii. p. 28. palustris, Flem."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 13,
+   "parts": [
+    "Vog., tom. 3, p. 552. sylvestris, Brehm, V6g."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 13,
+   "parts": [
+    [
+     "Rosso-Asiat., tom. ll.",
+     "Hodgson?, Swinh."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 13,
+   "parts": [
+    [
+     "Fermanagh, have, I",
+     "December, 1868."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 13,
+   "parts": [
+    [
+     "Mr. R. Gray,",
+     "early in May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 13,
+   "parts": [
+    [
+     "Mr. Harvie Brown",
+     "the season.."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 13,
+   "parts": [
+    [
+     "The nest, which",
+     "six eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 13,
+   "parts": [
+    [
+     "When the young",
+     "the other.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 13,
+   "parts": [
+    [
+     "The forester on",
+     "the others.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 13,
+   "parts": [
+    [
+     "I shall close",
+     "to Gernsary."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 13,
+   "parts": [
+    [
+     "We are inclined",
+     "large body."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 13,
+   "parts": [
+    [
+     "They float and",
+     "after them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 13,
+   "parts": [
+    [
+     "For many a day,",
+     "years ago it"
+    ],
+    {
+     "leaf": 14,
+     "p": [
+      "struck us that",
+      "be organized."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 14,
+   "parts": [
+    [
+     "This we have",
+     "sharp-shooting 16."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 14,
+   "parts": [
+    [
+     "Rods, reels, boots,",
+     "the door."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 14,
+   "parts": [
+    [
+     "Bitters (that horrid",
+     "soon despatched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 14,
+   "parts": [
+    [
+     "Guns, ammunition, and",
+     "in winter!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 14,
+   "parts": [
+    [
+     "“Every glass is",
+     "to break."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 14,
+   "parts": [
+    [
+     "The birds get",
+     "within range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 14,
+   "parts": [
+    [
+     "They are easily",
+     "some towns.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 14,
+   "parts": [
+    [
+     "He asked “one",
+     "the latter.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "range1",
+  "nest4",
+  "size1",
+  "nest7",
+  "size21"
+ ]
+}

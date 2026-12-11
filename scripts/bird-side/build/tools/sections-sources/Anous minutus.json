@@ -1,0 +1,26 @@
+{
+ "bird": "Anous minutus",
+ "files": {
+  "sections/wikipedia/Black_noddy.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_noddy",
+   "fetched": "2026-12-08T00:14:23Z",
+   "bytes": 179829,
+   "sha256": "f513fc38b3a311bb1c260bf1832ef18bf7eb9fe85ff846954d4174b7f0ec85c2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1273772.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1273772.json",
+   "fetched": "2026-12-05T03:00:24Z",
+   "bytes": 161481,
+   "sha256": "78bcba98f0863dc43babc63de4dd392c0061baab586df52eb996f3a603b0563e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1273772.html": {
+   "url": "https://www.wikidata.org/wiki/Q1273772",
+   "fetched": "2026-12-08T00:14:28Z",
+   "bytes": 591315,
+   "sha256": "573bf952a7041ee32480f079c3ddc7f3b1c04312d8d7c073cb25f3d30cdbcae2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

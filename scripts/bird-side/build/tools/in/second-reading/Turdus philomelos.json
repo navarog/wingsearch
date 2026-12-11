@@ -1,0 +1,97 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals with the hyphen (THE SONG-THRUSH.); second line in capitals and small capitals as type style (TURDUS MÚSICUS, large T only), acute accent over the U of MÚSICUS present, comma, then Linnæus. in ordinary type with the æ ligature.",
+   "words": "THE SONG-THRUSH. Turdus músicus, Linnæus."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Both long dashes present (Song-Thrush—known, Mavis—is); Lepidoptera is in italics (type style); the n of 'in' before 'the cultivated' is a broken sort (its right stroke shows as two dots) but reads as n.",
+   "words": "The Song-Thrush—known in the North as the Throstle or the Mavis—is generally distributed throughout the British Islands, being equally at home in summer in the cultivated regions of the south, or amongst the storm-swept, surf-lashed rocks of the Outer Hebrides (where the birds are small and dark, like the Hebridean Lepidoptera)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Especially in the north, a migratory movement takes place among our native birds in autumn, when considerable numbers visit us from the Continent."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "From Norway it breeds (chiefly in the forest region) across Europe and Asia to Lake Baikal; sparingly and at increasing elevations in the south of Europe, down to the Pyrenean chain, the north of Italy, and the Caucasus; while in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia."
+  },
+  "voice3-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "sometimes",
+     "picture_has": "some- / mes (the letters 'ti' at the start of the second line are cut off by the left edge of the picture)",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The first line ends 'some-' and the second line of the cut-out begins 'mes be found': the left edge of the picture cuts away the first two letters of that line, so the 'ti' of 'sometimes' cannot be compared here (the same line shows whole, beginning 'times', in the cut-out of nest2-1). Everything that is in the picture agrees with the words.",
+   "words": "The Song-Thrush is an early breeder, and young birds may sometimes be found by the end of March.",
+   "then": "kept: the left edge of the cut-out fell inside the first word of its second line; the cut-out of the next passage (nest2-1) shows the same line whole, and there, enlarged to 220 %, the line begins “times be found”: the word is “sometimes”, divided at the line's end, and the first reading stands"
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The words end with 'generally' at the end of the line, with no point after it, as given.",
+   "words": "The well-known nest, with its smooth water-tight lining of rotten wood and dung, is generally"
+  },
+  "nest2-2": {
+   "same": true,
+   "note": "'unfrequently' is divided at the line end.",
+   "words": "placed in the middle of a thick bush or among ivy, and not unfrequently in a moss-covered bank; occasionally, but rarely, on level ground."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Short dash in 4–6; colon after 'uncommon'; '1 in. by ·78 in.' with a raised point before 78 and no figure before it, in print and in the words.",
+   "words": "The 4–6 eggs are of a shining greenish-blue, blotched with black or rusty-brown; spotless varieties being not uncommon: measurements 1 in. by ·78 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The female sits very closely, and is assisted to some extent by the male in the task of incubation, which lasts about a fortnight; two and sometimes three broods being produced in the season, and the young, presumably of the first, aiding in rearing the second."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Apostrophe in Blackbird’s is curly in print and in the words.",
+   "words": "I have known a pair of Thrushes take possession of a Blackbird’s nest, and hold it in despite of the owners."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "'characterized' is printed with z, as in the words.",
+   "words": "The much-admired song, characterized by a distinct repetition of its three or four component notes, may be heard on a warm bright day very early in the year, continues until the moulting season, and is often resumed in autumn; it is frequently uttered on fine nights."
+  },
+  "voice5-1": {
+   "same": true,
+   "words": "The Song-Thrush also readily adopts the notes of other birds."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'shellfish' falls at a line end (shell- / fish), so the print cannot show whether a hyphen belongs to the word; the words give it as one word without a hyphen, which is passed under the rule for words divided at a line end, though the other compounds of the passage (vine-countries, sea-coast) are printed with hyphens. Double curly quotation marks about the word in print and in the words. A very small speck shows close after 'its' (before 'diet') near the top of the letters; it is much smaller than an apostrophe of the type and is read as a speck, but it is named here as not certain.",
+   "words": "For nine months of the year it feeds on wild berries, insects, worms, and snails, the shells of the latter being broken against some convenient stone; but when fruit is ripe, the bird varies its diet, and in the vine-countries it feeds largely on grapes; while on the sea-coast whelks and other “shellfish” are eaten, and this may have something to do with the dark colour of the Hebridean birds."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Migration takes place at night, when flocks of this species drop suddenly and almost perpendicularly into wooded places, where numbers are frequently snared for the table, especially in Belgium, and also on Heligoland."
+  },
+  "voice6-1": {
+   "same": true,
+   "note": "Double curly quotation marks about Mavis in print and in the words (set off with thin spaces in print); Mauvis is in italics (type style).",
+   "words": "It may be mentioned that although the Song-Thrush is called “Mavis” in Scotland, yet the French Mauvis is the Redwing."
+  },
+  "voice7-1": {
+   "same": true,
+   "note": "The comma after 'Cromer' is in print as in the words; a small speck shows below the H of 'J. H.', under the line, not a point of the text.",
+   "words": "Mr. J. H. Gurney informs me that Mr. Bilham of Cromer, kept a Song-Thrush alive about fifteen years."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised decimal point in 4·6 in print and in the words.",
+   "words": "Length 9 in.; wing 4·6 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 9 in."
+  }
+ }
+}

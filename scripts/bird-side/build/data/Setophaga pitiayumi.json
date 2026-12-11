@@ -1,0 +1,379 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Setophaga pitiayumi",
+ "common": "Tropical Parula",
+ "card": {
+  "id": 694,
+  "common": "Tropical Parula",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 16,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The “pitiayumi” in this bird’s scientific name comes from Guarani in Paraguay, and means “little yellow chest.”",
+  "power": "Attract or return 1 [bee] or [topaz] hummingbird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 54,
+   "page": "20",
+   "lines": [
+    [
+     54,
+     1
+    ],
+    [
+     54,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "20",
+     "text_layer": "17. PARULA PITIAYUMI (Vieill.). (PITIAYUMI WOOD-SINGER.)",
+     "text": "17. PARULA PITIAYUMI (Vieill.). (PITIAYUMI WOOD-SINGER.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Pitiayumi Wood-singer”, Parula pitiayumi: the card’s bird under an older scientific name and the book’s English name",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 54,
+   "page": "20",
+   "lines": [
+    [
+     54,
+     8
+    ],
+    [
+     54,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "20",
+     "text_layer": "Description. — Above clear blue; mantle and upper back olive-yellow; central tail-feathers blue, all the others, also the quills, blackish; cheeks and under surface of body bright yellow; lower abdomen and under tail-coverts white; upper mandible black, lower yellow; eye brown: total length 4'0 inches, wing 2-05, tail 1-55.",
+     "text": "Description. — Above clear blue; mantle and upper back olive-yellow; central tail-feathers blue, all the others, also the quills, blackish; cheeks and under surface of body bright yellow; lower abdomen and under tail-coverts white; upper mandible black, lower yellow; eye brown: total length 4·0 inches, wing 2·05, tail 1·55.",
+     "differences": [
+      {
+       "text_layer": "4'0 inches",
+       "scan": "4·0 inches"
+      },
+      {
+       "text_layer": "wing 2-05",
+       "scan": "wing 2·05"
+      },
+      {
+       "text_layer": "tail 1-55",
+       "scan": "tail 1·55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 54,
+   "page": "20",
+   "lines": [
+    [
+     54,
+     14
+    ],
+    [
+     54,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "20",
+     "text_layer": "This is a southern representative of a small group of Wood- warblers, which is extensively diffused in the New World.",
+     "text": "This is a southern representative of a small group of Wood-warblers, which is extensively diffused in the New World.",
+     "differences": [
+      {
+       "text_layer": "Wood- warblers",
+       "scan": "Wood-warblers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 54,
+   "page": "20",
+   "lines": [
+    [
+     54,
+     18
+    ],
+    [
+     54,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "20",
+     "text_layer": "I have never heard it sing or utter any note beyond a very feeble chirp as it hops about through the foliage in quest of small caterpillars.",
+     "text": "I have never heard it sing or utter any note beyond a very feeble chirp as it hops about through the foliage in quest of small caterpillars.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 54,
+   "page": "20",
+   "lines": [
+    [
+     54,
+     20
+    ],
+    [
+     54,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "20",
+     "text_layer": "Its migration extends south to Buenos Ayres, where it is seen in woods and thickets in pairs or singly; but it is a rare bird, and I have been unable to find out anything about its nesting-habits.",
+     "text": "Its migration extends south to Buenos Ayres, where it is seen in woods and thickets in pairs or singly; but it is a rare bird, and I have been unable to find out anything about its nesting-habits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 54,
+   "page": "20",
+   "lines": [
+    [
+     54,
+     13
+    ],
+    [
+     54,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "20",
+     "text_layer": "Hab. South America.",
+     "text": "Hab. South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 54,
+   "page": "20",
+   "lines": [
+    [
+     54,
+     16
+    ],
+    [
+     54,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "20",
+     "text_layer": "The upper plumage of this small bird is mostly cerulean-blue, the breast and belly yellow. Its Guarani name, according to Azara, is \" Pitiayume\" which means little yellow-breast.",
+     "text": "The upper plumage of this small bird is mostly cerulean-blue, the breast and belly yellow. Its Guarani name, according to Azara, is “Pitiayume,” which means little yellow-breast.",
+     "differences": [
+      {
+       "text_layer": "\" Pitiayume\" which",
+       "scan": "“Pitiayume,” which"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n53/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "voice1",
+     "voice2",
+     "nest1",
+     "range1",
+     "name3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 54,
+   "parts": [
+    [
+     "Nomencl. p. 8;",
+     "Ayres); Salv."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 54,
+   "parts": [
+    [
+     "Ibis, 1880, p.",
+     "Barrows, Bull."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "voice1",
+  "voice2",
+  "nest1",
+  "range1",
+  "name3"
+ ]
+}

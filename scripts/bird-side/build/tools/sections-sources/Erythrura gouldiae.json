@@ -1,0 +1,40 @@
+{
+ "bird": "Erythrura gouldiae",
+ "files": {
+  "sections/wikipedia/Gouldian_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Gouldian_finch",
+   "fetched": "2026-12-07T21:31:45Z",
+   "bytes": 307620,
+   "sha256": "496b16532cd2fb313d1d3f33218f9805371756e01e4a11f9e156f2d08ac2fb21",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q752146.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752146.json",
+   "fetched": "2026-12-05T03:12:02Z",
+   "bytes": 77634,
+   "sha256": "bf36b2df392a0889f62a95f7c88cf1cfb04bfa1a15b7793a17b142c01f5d8940",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q752146.html": {
+   "url": "https://www.wikidata.org/wiki/Q752146",
+   "fetched": "2026-12-07T21:31:55Z",
+   "bytes": 311873,
+   "sha256": "71da74d51bf84b5edc55887d7065e278c0ada2d10e848c7e137e480350978ad3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21973758.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21973758.json",
+   "fetched": "2026-12-05T03:02:07Z",
+   "bytes": 76378,
+   "sha256": "9beed4632162c0c675a6289e158d5893d636dbb09f64df7eb7cc4a6dbcb391ca",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21973758.html": {
+   "url": "https://www.wikidata.org/wiki/Q21973758",
+   "fetched": "2026-12-07T21:31:50Z",
+   "bytes": 307062,
+   "sha256": "65c6098d830470b7dd5d5a4b6f388a7081cd797235f5e31a917bcf419c193599",
+   "licence": "CC0 1.0"
+  }
+ }
+}

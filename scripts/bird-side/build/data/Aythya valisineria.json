@@ -1,0 +1,466 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aythya valisineria",
+ "common": "Canvasback",
+ "card": {
+  "id": 61,
+  "common": "Canvasback",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 82,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "The fastest recorded canvasback was flying 116 kilometers per hour.",
+  "power": "All players draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 407,
+   "page": "927",
+   "lines": [
+    [
+     407,
+     3
+    ],
+    [
+     407,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "2E. (A.) vallisne'ria. (Name of a genus of aquatic plants, the wild celery, V. spiralis, dedicated to Antonio Vallisneri, an Italian naturalist. Figs. ()43, 647, 648.) Canvas-back. White-back. Bull-neck. \"Can.\"",
+     "text": "Æ. (A.) vallisne'ria. (Name of a genus of aquatic plants, the wild celery, V. spiralis, dedicated to Antonio Vallisneri, an Italian naturalist. Figs. 643, 647, 648.) Canvas-back. White-back. Bull-neck. “Can.”",
+     "differences": [
+      {
+       "text_layer": "2E. (A.)",
+       "scan": "Æ. (A.)"
+      },
+      {
+       "text_layer": "Figs. ()43,",
+       "scan": "Figs. 643,"
+      },
+      {
+       "text_layer": "\"Can.\"",
+       "scan": "“Can.”"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Æ. (A.) vallisneria, “Canvas-back”, “White-back”, “Bull-neck”: the card's bird under the genus name the Key uses",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 407,
+   "page": "927",
+   "lines": [
+    [
+     407,
+     5
+    ],
+    [
+     407,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "Bill high at base and narrow throughout or scarcely widened toward end, sloping gradually up to top of head in line with sweep of forehead, altogether somewhat like a Goose's in shape; decidedly longer than head, 2h inches to nearly or quite 3 in length, measured along culmen; nostrils reaching middle of hill, their fore end half-way from upper corner to end of hill.",
+     "text": "Bill high at base and narrow throughout or scarcely widened toward end, sloping gradually up to top of head in line with sweep of forehead, altogether somewhat like a Goose’s in shape; decidedly longer than head, 2½ inches to nearly or quite 3 in length, measured along culmen; nostrils reaching middle of bill, their fore end half-way from upper corner to end of bill.",
+     "differences": [
+      {
+       "text_layer": "2h inches",
+       "scan": "2½ inches"
+      },
+      {
+       "text_layer": "middle of hill",
+       "scan": "middle of bill"
+      },
+      {
+       "text_layer": "end of hill.",
+       "scan": "end of bill."
+      },
+      {
+       "text_layer": "Goose's",
+       "scan": "Goose’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 407,
+   "page": "927",
+   "lines": [
+    [
+     407,
+     30
+    ],
+    [
+     407,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "North America at large; breeds from the northwestern tier of States N. to Alaska, in tlie Rocky Mts. farther S. and in Nebraska, Oregon, and Nevada; winters in the U. S. and southward to Guatemala, formerly abundantly along Atlantic",
+     "text": "North America at large; breeds from the northwestern tier of States N. to Alaska, in the Rocky Mts. farther S. and in Nebraska, Oregon, and Nevada; winters in the U. S. and southward to Guatemala, formerly abundantly along Atlantic",
+     "differences": [
+      {
+       "text_layer": "in tlie Rocky",
+       "scan": "in the Rocky"
+      }
+     ]
+    },
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "coast S. from the middle districts, especially in the Chesa-",
+     "text": "coast S. from the middle districts, especially in the Chesa-",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "peake; rare from the middle districts northward.",
+     "text": "peake; rare from the middle districts northward.",
+     "differences": [],
+     "joins": "runs on in the middle of a word; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 407,
+   "page": "927",
+   "lines": [
+    [
+     407,
+     35
+    ],
+    [
+     407,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "I have found it breeding in North Dakota, hit. 49°.",
+     "text": "I have found it breeding in North Dakota, lat. 49°.",
+     "differences": [
+      {
+       "text_layer": "hit. 49°",
+       "scan": "lat. 49°"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 407,
+   "page": "927",
+   "lines": [
+    [
+     407,
+     36
+    ],
+    [
+     407,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "Nesting quite like that of the Red-head; eggs less buffy, greenish-drab or grayisholive, of a darker shade than usual in eggs of the Red-head.",
+     "text": "Nesting quite like that of the Red-head; eggs less buffy, greenish-drab or grayish-olive, of a darker shade than usual in eggs of the Red-head.",
+     "differences": [
+      {
+       "text_layer": "grayisholive",
+       "scan": "grayish-olive"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 407,
+   "page": "927",
+   "lines": [
+    [
+     407,
+     37
+    ],
+    [
+     407,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "When feeding on wild celery the tlcsh acquires a i)eculiarly fine flavor, which has gained for the bird great renown among gastronomers; l)Ut its flesh is of no special excellence under other circumstances, in fact inferior to tliat of most River Ducks (Anatinfe).",
+     "text": "When feeding on wild celery the flesh acquires a peculiarly fine flavor, which has gained for the bird great renown among gastronomers; but its flesh is of no special excellence under other circumstances, in fact inferior to that of most River Ducks (Anatinæ).",
+     "differences": [
+      {
+       "text_layer": "tlcsh",
+       "scan": "flesh"
+      },
+      {
+       "text_layer": "i)eculiarly",
+       "scan": "peculiarly"
+      },
+      {
+       "text_layer": "l)Ut",
+       "scan": "but"
+      },
+      {
+       "text_layer": "tliat",
+       "scan": "that"
+      },
+      {
+       "text_layer": "Anatinfe",
+       "scan": "Anatinæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 407,
+   "page": "927",
+   "lines": [
+    [
+     407,
+     47
+    ],
+    [
+     407,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "927",
+     "text_layer": "The earliest reference to this bird in literature that I know of is in President Jefferson's celebrated Notes on Virginia, where it api)eiirs as the \" Shcldrach, or Canvas back.\" r. rj. p. 77 of edition of 17d6.",
+     "text": "The earliest reference to this bird in literature that I know of is in President Jefferson’s celebrated Notes on Virginia, where it appears as the “Sheldrach, or Canvas back,” e. g. p. 77 of edition of 1786.",
+     "differences": [
+      {
+       "text_layer": "api)eiirs",
+       "scan": "appears"
+      },
+      {
+       "text_layer": "\" Shcldrach, or Canvas back.\" r. rj. p. 77",
+       "scan": "“Sheldrach, or Canvas back,” e. g. p. 77"
+      },
+      {
+       "text_layer": "17d6",
+       "scan": "1786"
+      },
+      {
+       "text_layer": "Jefferson's",
+       "scan": "Jefferson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "nest1",
+     "nest2",
+     "food1",
+     "voice2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 407,
+   "parts": [
+    [
+     "Size of the Red-head,",
+     "reach halfway."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 407,
+   "parts": [
+    [
+     "(R'rom nature, by",
+     "districts northward."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 407,
+   "parts": [
+    [
+     "One of the most",
+     "tlu! mash.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "nest1",
+  "nest2",
+  "food1",
+  "voice2"
+ ]
+}

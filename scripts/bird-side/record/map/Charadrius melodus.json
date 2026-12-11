@@ -1,0 +1,84 @@
+{
+ "bird": "Charadrius melodus",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "winters",
+   "words": "on the coast of Florida, in the winter months",
+   "fact": "map1"
+  },
+  {
+   "area": "US-MD",
+   "kind": "lives",
+   "words": "Maryland, New Jersey, and New York",
+   "fact": "map2"
+  },
+  {
+   "area": "US-NJ",
+   "kind": "lives",
+   "words": "Maryland, New Jersey, and New York",
+   "fact": "map2"
+  },
+  {
+   "area": "US-NY",
+   "kind": "lives",
+   "words": "Maryland, New Jersey, and New York",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-SD",
+   "kind": "lives",
+   "words": "South Dakota, North Dakota",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ND",
+   "kind": "lives",
+   "words": "South Dakota, North Dakota",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BHS",
+   "kind": "winters",
+   "words": "The Bahamas",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from the southern point of the Floridas to the confines of Maine",
+   "why": "the two ends of a stretch of coast (“from … to …”): limits, with no land named between them",
+   "fact": "nd1"
+  },
+  {
+   "words": "towards Labrador, you find it in every suitable place, as far as the Magdeleine Islands",
+   "why": "“towards Labrador” is a direction; “as far as” makes the Magdeleine Islands the end of a stretch, and they are a group of islands, though the writer saw pairs with eggs on their sands",
+   "fact": "nd2"
+  },
+  {
+   "words": "It breeds on all parts of the eastern coast",
+   "why": "the words speak of the United States’ eastern coast, and name no state of it",
+   "fact": "nd3"
+  },
+  {
+   "words": "From Texas, along the whole coast, to the Magdeleine Islands",
+   "why": "the two ends of a stretch of coast (“From … to …”); the book has the bird breeding everywhere along it, but it names Texas only as the place where the stretch begins, and no land between the ends",
+   "fact": "nd4"
+  },
+  {
+   "words": "from South Carolina to the mouths of the Mississippi",
+   "why": "the two ends of a stretch where the birds winter (“from … to …”), one of them the mouths of a river: limits",
+   "fact": "nd5"
+  }
+ ]
+}

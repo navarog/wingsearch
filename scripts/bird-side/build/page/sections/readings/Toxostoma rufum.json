@@ -1,0 +1,935 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is known for its songs. A male may have more of them than any other bird in North America.",
+   "key_sha256": "d60656dfdf7669b3fd143c04234c3bf6627f086ee7e69f9cc1ae1c7c5ae3d56f",
+   "note": "The line matches \"noted for having […] keeps the hedge in \"The male brown […]\".",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Vocal_development/p1/s1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "songs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Songs a male knows: over 1,000 songs",
+   "key_sha256": "a3108dd265e4ac48b9000a44e9d445426eacdb91fca6930d0b9319905c93080a",
+   "note": "The figure and its name match \"The male brown thrasher ... song repertoire ... documented to be […]\".",
+   "rests_on": [
+    "wp:Vocal_development/p1/s1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its songs are phrases, each repeated three times at most; yet the singing may go on for minutes.",
+   "key_sha256": "26b9281e9bfe9e549cc4f8d70823705037339c6a6cd57b18e1f8211c098abe8e",
+   "note": "The line matches \"iterated no more […]\", and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Vocal_development/p1/s4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John James Audubon, in a book of the 1840s, calls the bird the Ferruginous Mocking-bird. He writes that on a fair morning it “mounts the topmost twig of a detached tree, and pours forth its loud, richly varied, and highly melodious song”.",
+   "key_sha256": "2a458375693ed96f27e0172258d644e9866d04dc281c0cba4d990c2c9794f508",
+   "note": "The name \"FERRUGINOUS MOCKING-BIRD\" and the source, The Birds of America, vol. 3, 1840–44, match the grounds. The quote is exact, and \"on a fair morning\" fairly renders \"whenever a fair morning occurs\".",
+   "rests_on": [
+    "H:s",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: about 23.5–30.5 cm",
+   "key_sha256": "8c349665d0ced29291069df9a7c9c8ac31eed3fa66ae035ea7d3f038c33cbbd0",
+   "note": "The line matches \"Adults measure around […] ... long\", and \"about\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 29–33 cm",
+   "key_sha256": "633dd74d94f9fd609c494e73afb2f68910cc0d529e5d32d195f3eab03ded5bc8",
+   "note": "The line matches \"with a wingspan […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ridge of its bill: 2.2–2.9 cm",
+   "key_sha256": "d667085b6b3ee60838dfd3250783beec0f86a2a32d0d1b7d6f988a9068f7c8ca",
+   "note": "The line matches \"the culmen is […]\"; the culmen is the ridge of the bill.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 61–89 g",
+   "key_sha256": "7c861737c16440ceba53645adfaba0386158a8e3f91fdc3fe582ce6405b7921e",
+   "note": "The line matches \"weigh 61 to […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is a bright reddish brown; below, buff with thin dark streaks. Its eyes are bright yellow, and its long bill curves downward.",
+   "key_sha256": "d3bac7de44222595d4f0ff3beee6c295ec11a065ebd18c679609fe37cd7de062",
+   "note": "The line matches \"bright reddish-brown […]\" and \"Its bill is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often mistaken for the wood thrush, a smaller bird with dark eyes, a shorter tail and round dark spots in place of streaks.",
+   "key_sha256": "0b09fe0060f5073d0f79201db35cf21f90e865f31dec94ab8e968334737a878a",
+   "note": "The line matches \"often confused with […]\" and \"usually mistaken for\". It also matches \"dark rounded spots ... rather than ... elongated streaks, has […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Similar_species/p1/s3",
+    "wp:Similar_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes the edges of woods, thickets and thick brush best, and often hunts for food there on the ground, among dry leaves.",
+   "key_sha256": "3b75f5664989b21c1273ae789ee64293c042ad29c02677f54a5246cab678a9c0",
+   "note": "The line keeps what the source says: 'prefers to live […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live on farmland and near suburbs too, but is less likely than other birds to live near houses.",
+   "key_sha256": "ea9d79c28faee1cf500f9d442596ee4234b011560d302472a3427a952743bd6a",
+   "note": "The line matches 'can also inhabit […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "share-a",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animal food: 63%",
+   "key_sha256": "d83b98bd412d280c5bd03f6cf019af5cfcf17f5cb02337d20ec4b0cee1a851e2",
+   "note": "The source has '63% of stomach […] page's name 'Animal food' fits that figure.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "share-p",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plant food: 37%",
+   "key_sha256": "3b8d612794c0ffb215c7537200461bf91757816cba5bb411dfad839a7ed6b293",
+   "note": "The source has 'the remaining 37 […]'. The page's name 'Plant food' fits that figure.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It eats animals and plants alike. While breeding it lives mainly on grasshoppers, beetles and other such small animals, with seeds, nuts and fruits; by winter, usually on fruit and acorns.",
+   "key_sha256": "5c5b8bf92e5672e1fb3b637d3a462a0ce67f1b74c4537d10527ced75cd43b696",
+   "note": "The source has 'primarily of beetles […]'. 'Other such small animals' is wider than arthropods. 'Mainly on X, with Y' can be read as putting fruits, nuts and seeds outside 'primarily', which the source does not do. The winter part ('customary' given as 'usually') is fine.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually looks for food on the ground, working with its bill under leaves and litter, and sweeps the floor from side to side.",
+   "key_sha256": "c370db45505f6bd269e2a288892dceefb7f0b89027016931febedf0f0ee95258",
+   "note": "The line matches 'usually forages for […]' and 'swipes the floor […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: in winter they turn to the berries of dogwood, sumach and holly, and climb to the tops of the tallest trees in search of grapes.",
+   "key_sha256": "c725141f605c87cfa9b3bdc84aa0a65bc259c0bfc9b91318a901a7a6edca1e50",
+   "note": "The book is Audubon's Birds of America, vol. 3, 1840–44, so '1840s book' is right. The line follows 'resort to the berries of the dogwood, the sumach, and holly, and ascend to the tops of the tallest trees in search of grapes'.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "0570823638d7b9462695dabccab432dc4342b57712cb54c40b1794233d2abbf8",
+   "note": "The source says 'The female lays […]', which gives the 3–5 clutch.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female build the nest together: twigs, with a lining of grass, leaves and other dead plants. It usually sits low in a tree or in a thick shrub, now and then on the ground.",
+   "key_sha256": "32ce948da6e39dfe5c6906539fee15e516d4e5fcbea40910ecaaed5705900faa",
+   "note": "Each part has its grounds: 'Both sexes will […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book found it large, of dry twigs and briars outside, “thickly lined with fibrous roots, horse hair, and sometimes rags and feathers”.",
+   "key_sha256": "5238475a992786efffee0ec292557e91a6c21ea68aaf1e6266e723adbcc86624",
+   "note": "The book is Audubon, 1840–44, and it says 'large, composed externally of dry twigs, briars, or other small sticks'. The quotation matches the book's words exactly.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs usually have a bluish or greenish tint and reddish-brown spots. Rarely, an egg has no spots.",
+   "key_sha256": "b5a97bda7c917f971feb96fd24c4aed3fa9c74b38253429b7bef5a9a01dfc5bd",
+   "note": "The grounds say the eggs 'usually appears with […]' and 'rare occurrences of […]'. The line keeps both the 'usually' and the 'rare'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book counts “from four to six” eggs, “of a pale dull buff colour, thickly sprinkled with dots of brown”.",
+   "key_sha256": "30304ee586d789c8cf0f97f911c0881233ef4759f39ccc1b8dc247d48050c22c",
+   "note": "Audubon, vol. 3, 1840–44: 'The eggs are from four to six, of a pale dull buff colour, thickly sprinkled with dots of brown.' The quotes and the 1840s date match.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, mostly the female, and both feed the young. Hatching takes eleven days, or as much as two weeks; nine to thirteen days later the young start to leave the nest.",
+   "key_sha256": "ce86447df6e896dd945cb229161db816e2f2e601f5bd03458ca8b70798f7c9d7",
+   "note": "The grounds give 'Both parents incubate... female doing most […]' and 'Nine to thirteen […]'. The line follows them.",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "sit1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair raises two broods in a year, sometimes even three. An 1840s book: two are usual in the Southern States, but rarely more than one in the Middle and Northern Districts.",
+   "key_sha256": "e8b1e4c0926f156fb44ccfa3e921c036f038cbbaa592459919c042e416ab5f39",
+   "note": "Wikipedia says 'two, sometimes even […]'. Audubon (1840–44) says 'Two broods are usually raised in the Southern States, but rarely more than one in the Middle and Northern Districts.' The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s9",
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually hard to catch sight of: it flies low to stay hidden, and spends most of its time on the ground or close to it.",
+   "key_sha256": "003f76f195eabc7e9309e2664cc4377048a7a219d306bbeeab379f53e85d20a8",
+   "note": "The grounds say 'usually an elusive […]' and 'spend most of […]'. 'Usually' and 'most' are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It defends its nest fiercely, and is known to strike animals and even people.",
+   "key_sha256": "2b0071887c20a05922dfb00d40a8f55518c99aef1313eb9a37f8fa12e128223a",
+   "note": "The grounds say 'very aggressive in […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s10",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: they attack even a man, with a strong throaty “tchai, tchai” and a plaintive “weō”, until the enemy goes.",
+   "key_sha256": "5e26ab5e72352fa92788a10b2141a0245130b70f1ebac27a2a136d4587f59b93",
+   "note": "Audubon (1840–44) says 'resent the intrusion even of man, assaulting him, and emitting a strong guttural note resembling tchai, tchai, accompanied by a plaintive weō, and continued until the enemy retires'. The line paraphrases this faithfully.",
+   "rests_on": [
+    "voice15"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship, an 1840s book has the male often strut before the female with his tail trailing on the ground, moving round her “in the manner of some pigeons”.",
+   "key_sha256": "f36b0260174c601f5f11e5264e117de74df5045a4e298cb17debd44c4f2852be",
+   "note": "Audubon (1840–44) says 'the male often strutting before the female with his tail trailing on the ground, moving gracefully round her, in the manner of some pigeons'. The line keeps 'often' and the quote.",
+   "rests_on": [
+    "voice8"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is noted as a mimic of other birds, though it is less varied at it than its relative, the northern mockingbird. A breeding male imitates tufted titmice, northern cardinals, wood thrushes and northern flickers, among others.",
+   "key_sha256": "7b80426a6016f40971ae8eb029443d5eb088345b2451d6e7b9e5fd192559c57c",
+   "note": "The grounds say 'noted for their mimicry... not as diverse […]'. They add that in the breeding season the male impersonates 'tufted titmice... northern cardinals... wood thrushes, northern flickers... among other species'.",
+   "rests_on": [
+    "wp:Vocal_development/p2/s5",
+    "wp:Vocal_development/p2/s6"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled without Alaska and Hawaii. The Eastern States, the British provinces and Nova Scotia, which the book names too, are not drawn for its words.",
+   "key_sha256": "28db9a884f4056050ce3e0bfe459c6a9640c36d3b5a0a466183e8a3743e05b03",
+   "note": "The map summary shows 'Lives: United States (main part)' and 'Named in the book, not drawn: in all our Eastern States; enter the British provinces, and are sometimes seen in Nova Scotia'. The line describes the map as given.",
+   "rests_on": [
+    "range1",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is plentiful across the east and middle of the United States, and in Canada’s south and centre. No other thrasher lives mainly east of central Texas and the Rockies.",
+   "key_sha256": "25f3a944fdd709740501f3c55431578398ef258c4227810bb051db4acbb2c74b",
+   "note": "\"abundant throughout the […]\" carry both sentences, with \"mainly\" for \"primarily\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only some of the birds migrate: in the southern part of the range they stay the whole year. Birds that do migrate typically go only a short way, and by night.",
+   "key_sha256": "196f10528a778638f01cbed8b86b47525a9a09d147248af7f2780b175f45df9a",
+   "note": "\"partial migrant\", \"year-round resident […]\" and \"typically for short […]\" are all kept. Leaving out \"strong\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: birds that breed in the Middle and Eastern Districts go back south about the beginning of October; more than half of all the birds stay in the south at all seasons.",
+   "key_sha256": "cbbaeda2b438f5fd53c82fb2fd8954ae46e6e18cca01c629250b100769584f9d",
+   "note": "Audubon's Birds of America, vol. 3, 1840–44, fits \"an 1840s book\". \"return to the south about the beginning of October\" and \"more than half of the whole number remain at all seasons\" in that region are kept with the hedge \"about\".",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is still common and widespread, though in some areas loss of habitat that suits it has brought its numbers down.",
+   "key_sha256": "ac354b96358c4d4e6138cf6b705c0ec1cc3e47de4173733cb9dd468b6bfe0e69",
+   "note": "\"widespread and still […]\" matches the line, \"some areas\" included.",
+   "rests_on": [
+    "wp:Predation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest wild thrasher on record reached 12 years. Cold weather and disease are among the things that cut its life short.",
+   "key_sha256": "bcc5ef092e23d9bb548455a1ac1a6ca6699db051dba8f714eae9f1def6075bad",
+   "note": "\"the longest-lived […]\" carries \"oldest wild thrasher on record reached 12 years\". \"Disease and exposure […]\" carries the second sentence, with \"among\" kept.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "surv1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Survive the first year: 35%",
+   "key_sha256": "28ef32bbe4ad8ff12c57acc80114c601dac79ad993249a5db0c0a287f0ec402d",
+   "note": "\"a survival rate […]%\" gives the same figure under the same name.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "surv3",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Third year to fourth: 75%",
+   "key_sha256": "383970c22b9bc15724d5120a564568574b5861bf2488b9756ea4774ab4619c71",
+   "note": "\"75% between the […]\" gives the same figure and span.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cats, snakes and birds of prey are among its chief enemies. Grey catbirds, too, have been watched going into its nests and breaking the eggs.",
+   "key_sha256": "2bc50e4423420c3aa756784327aeb61ae7d798a03dcd090be4a5a23bb4d4fbe1",
+   "note": "\"snakes, birds of […]\" carries \"among its chief enemies\". \"Grey catbirds have […]\" carries the catbird sentence.",
+   "rests_on": [
+    "wp:Predation_and_threats/p1/s9",
+    "wp:Predation_and_threats/p1/s10"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its neck has more bones than a giraffe’s or a camel’s. It is noted for how nimbly that lets it catch quick insects.",
+   "key_sha256": "f59032c1f397f3749187f59d42c103df2e3661f9953b8ae6627d24770860b58e",
+   "note": "\"the number of […]\" carries \"more bones than a giraffe's or a camel's\". \"noted for its […]\" carries \"noted for how nimbly that lets it catch quick insects\".",
+   "rests_on": [
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One was watched as it scooped out a hole some 1.5 cm deep, put an acorn into it and struck the acorn till it cracked. That is counted as a kind of tool use.",
+   "key_sha256": "1e00a462ec983c4207116bf95c5d839c4d21f9252db50dbd1dd7895d759b3ec1",
+   "note": "\"In one case… observed to dig […]\" is kept, with \"some\" for \"about\".",
+   "rests_on": [
+    "wp:Feeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Georgia has it as its state bird. Atlanta’s former team in the National Hockey League, the Atlanta Thrashers, took its name from the bird.",
+   "key_sha256": "0cda484deda39751d8758091d52243449447e8a8fcdaf7737e909942dcb133e0",
+   "note": "Both points stand in the grounds: \"the state bird […]\" and \"the inspiration for […]\".",
+   "rests_on": [
+    "wp:State_bird/p1/s1",
+    "wp:State_bird/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it first, in 1758, as Turdus rufus. Toxostoma, the name of its genus, joins two Ancient Greek words: toxon, which is an arch or a bow, and stoma, a mouth.",
+   "key_sha256": "5826e6b1de042ee950a372ff9d365c19123df53803a2bec6cb3600a44c700ad6",
+   "note": "The grounds say \"originally described by […] ... 1758 10th edition ... as Turdus rufus\" and \"toxon, 'bow' or […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no thrush, yet it is sometimes wrongly called the brown thrush. The word thrasher itself is believed to come from “thrush”.",
+   "key_sha256": "5f415bd7a68a20c30103d57919d356664f3e528973e278ee819d71d638326f68",
+   "note": "The grounds say \"not in the […]\" and \"is believed to […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p2/s1",
+    "wp:Taxonomy_and_naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Others trace the name to the thrashing noise it makes as it digs through litter on the ground, or smashes big insects.",
+   "key_sha256": "2754448fd03e1cea460dc346485e294c41a4d4f42cce114b1618a3996e7da432",
+   "note": "The grounds say the name \"is believed to […]\" and \"also thought\" to come from \"smashing large insects\"; \"others trace\" keeps these as beliefs.",
+   "rests_on": [
+    "wp:Behavior/p1/s7",
+    "wp:Behavior/p1/s8"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840s book says the bird was generally known in its day as the Brown Thrush, or Thrasher, and also as the French Mocking-bird.",
+   "key_sha256": "abda1173b5a048a2eaeef12f18cf57e82f97ec33b8f57a244bf97ba1408add05",
+   "note": "Audubon's 1840–44 book says \"The Brown Thrush, or Thrasher, by which names this bird is generally known\" and \"also known by the name of French Mocking-bird\"; the line's \"also as\" keeps the second name apart from \"generally\".",
+   "rests_on": [
+    "range1",
+    "food5"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "1bf7e05a83d450c61d0e2fbdd447a90eff780cfb5616e577475e3658cf5214f0",
+   "note": "The picture under \"beetles\" was read as \"like an Egyptian scarab\" and held as a stand-in; the line says the picture stands for the word, which is accurate.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the stomachs of birds, over all seasons and across the range where it breeds.",
+   "key_sha256": "08bac852ce96e1acd19719c57f6a49120d6b6d91b91700d630320c8c28d76d76",
+   "note": "The grounds say \"Across seasons and […]\"; \"over all seasons\" is a plain rewording of \"across seasons\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in all our Eastern States”, and the map does not draw it: no area of the map’s set has the name “Eastern States”; the United States, where they lie, is filled.",
+   "key_sha256": "fbd859c69c0a3943d9cb4ba20c9496a1cea399fdbef971112839bdadd79fdec4",
+   "note": "The book's words are \"met with in all our Eastern States\"; no area of the map's set has that name, and the map's account shows \"Lives: United States (main part)\" filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “enter the British provinces, and are sometimes seen in Nova Scotia”, and the map does not draw it: “the British provinces” is a name that no area of the map’s set has; of Nova Scotia the book says only that the bird is sometimes seen there, so the province is not filled for the book’s words.",
+   "key_sha256": "7b7a492b6359f2213f7ffc1ac05eefa2a26704563bc1ccda626d0eec974d7b2c",
+   "note": "The book's words are \"enter the British provinces, and are sometimes seen in Nova Scotia\"; \"sometimes seen\" is too hedged to carry a fill. The line rightly limits itself to \"for the book's words\", since Canada is filled from another source.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1840–44; Canada, whole, from a sentence of Wikipedia’s that names only its part east of the Rockies. Nova Scotia lies inside it. The main part of the United States is filled whole too, though the first line below places the bird in its east and middle.",
+   "key_sha256": "5545a6d355b02e78e643e758418bade1311539c1d014b65ef0d65fa606cc7e84",
+   "note": "The map's account fills Canada under Breeds from \"Canada east of […] fills the United States (main part) whole. The line it points to says \"abundant throughout the […]\"; the other fills come from the 1840–44 book's words.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range12",
+    "nest4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The share of birds that live through that stretch; between the second year and the third it is 50%. It is not the same every year.",
+   "key_sha256": "be8204080f23b2fad9840b876ff5a43bc121b21161905066acb851104578d324",
+   "note": "The grounds say \"50% between the […] that the survival rate \"varies on a […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a constant resident in the United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "14a20ee3bf329a516d9186c7430e203aae9d00af41fd135ee6f85d5ca6b7e38f",
+   "note": "The book says the bird \"may be said to be a constant resident in the United States\" because \"immense numbers are found all the year round\", so it is found there. The book's United States of 1840–44 is only part of the area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1d9418c49824be008b88381ac6aad81fb44af216892eda50d4bdfb2ccb607e92",
+   "note": "The book says \"found all the year round in Louisiana\", which carries \"All year\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6e2eefb4bda5e9f6828882ef127f38c1295e8b737c0db65d935409c6f720b786",
+   "note": "\"the Floridas\" is an older name that covers Florida, and the book says the bird is \"found all the year round\" there. The old name also reached beyond the present state, but the area given is covered whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e851d172fa232670759b848e7cd7effe548e831ba816d69c159ae2e8df7bb7ad",
+   "note": "The book says \"found all the year round in ... Georgia\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6d0221fa4c6553af41bf17e8c486c837560f4827e4bf2eb7d9c64496a713c689",
+   "note": "\"the Carolinas\" holds North Carolina, and the book says the bird is \"found all the year round\" there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3cf5775e3734887dbda94ecd6130c6442790358407090de0aed6378a4b4b4e2d",
+   "note": "\"the Carolinas\" holds South Carolina, and the book says the bird is \"found all the year round\" there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “abundant in the Texas, and breeds there”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "baef743a7a9233edba9344d6495fa4c09529a026c011e72137b6f2890153c210",
+   "note": "The book says \"abundant in the Texas, and breeds there\". \"the Texas\" is an older name for the same land.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maine” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Maine, it seldom has it finished before June”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "43b8e352c25101db1c2d1006155df113cc7765da6bab91db1979eee1ca46ea59",
+   "note": "The book says that \"in Maine, it seldom has it finished before June\", where \"it\" is the nest it builds, so it nests in Maine.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d04a5189571cdb61b97d9cd9649bab5fef22e631b6d26c18787f48356a808d93",
+   "note": "The sentence says \"The breeding range […]\", so the bird breeds in Canada. That is only the eastern part of Canada, which the page's clause about a part fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "54e5680ce8e95b062f6a2e6246933dcee4b03c706d2c5a01e0692c38075493c3",
+   "note": "The sentence says only that 'the rate does […]'. It names no other Red List status for the bird and gives no year.",
+   "rests_on": [
+    "wp:Predation_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over a thousand songs",
+   "key_sha256": "e3c8be1ecc3cea917de9cbd98df49aa2281e5845f2b4fe5577d3d013949280c3",
+   "note": "The grounds say the bird 'is noted for […] that the male's repertoire 'has been documented […]'. The 'may' in the source hedges 'largest', not the count, so the title claims no more than its grounds.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Vocal_development/p1/s1",
+    "wp:Vocal_development/p1/s1",
+    "wp:Vocal_development/p1/s4",
+    "H:s",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "22f61b19699c9027f3ad73a696ed0f73b7138fcf9b407d5b03cab5e13b9c711b",
+   "note": "The part beneath gives length, wingspan, culmen and weight figures, then describes the plumage, eyes and bill and the likeness to the wood thrush. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:lead/p2/s3",
+    "wp:Similar_species/p1/s3",
+    "wp:Similar_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The words introduce what the game card prints, and the card prints 'nest: bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It eats animals and plants alike. Its main foods while breeding are grasshoppers, beetles and other arthropods (small animals with jointed legs), and seeds, nuts and fruits. By winter it usually lives on fruit and acorns.",
+   "key_sha256": "c9d731826a55c3ca05ed2395acaf936d12a9e0bc712051aec6d5e067bf8ff984",
+   "note": "\"Omnivorous\" carries \"eats animals and plants alike\". \"Consists primarily of […]\" carries \"main foods while breeding\", and \"customary diet ... is fruit and acorns\" carries \"usually lives on fruit and acorns\"; the gloss on arthropods adds no claim about the bird.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1840–44; Canada, whole, from a sentence of Wikipedia’s that names only its part east of the Rockies. Nova Scotia lies inside it. The first line below says less than the map shows: in the United States its east and middle, in Canada its south and centre.",
+   "key_sha256": "84ba0ce0ecf9c2b495796e79a45a3a7b0eb6d83d8e1d06d8914d13ae707aea46",
+   "note": "The map's Lives, Breeds and All year entries rest on Audubon's 1840–44 volume, except Canada under Breeds, which rests on \"The breeding range […]\". The first line says only \"east and middle\" and \"south and centre\", less than the map's whole Canada and United States (main part). That Nova Scotia lies within Canada is plain geography; the book names it only as \"sometimes seen\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range12",
+    "nest4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Toxostoma rufum",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Maine” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Maine, it seldom has it finished before June”. The legend’s word rests on: “builds its nest”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e60011ea273b38a491c02a45abc74dca3d0bfbbca9153d0974a81205d08902ad",
+   "note": "\"while in Maine, it seldom has it finished before June\" continues \"the Brown Thrush builds its nest\", so the book says the bird nests in Maine, and Maine is named. That carries \"Breeds\".",
+   "rests_on": [
+    "nest4"
+   ]
+  }
+ ]
+}
