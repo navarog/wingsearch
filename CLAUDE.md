@@ -2682,6 +2682,10 @@ and fifty cards opened in five seconds,
 which leave four requests a second with every fixed name sent and the cards' own names giving way,
 without a views address and with one,
 where the views of the cards leave first and a control that found no room among them is counted at its next press.
+The test of that tab is the one with two pages that both count:
+each page sends four requests a second by itself,
+so the test reads what the press told in Birdle's tab and what the tab's page load told each by itself,
+whichever arrives first.
 `e2e/count-names.ts` reads the lists of the fixed names from the service's own file and each family's members from the site's data, so no browser test writes either a second time.
 `e2e/analytics-controls.spec.ts` takes the same walks at the tests' own address and holds what Google Analytics is told on the way:
 for a visitor who accepted every event with its label,

@@ -450,6 +450,15 @@ no card's own name that waited leaves before the last of them,
 and the fold's name waits behind them or finds the sixteen places taken,
 and is then counted at its next press.
 The last test holds the families of this file and of count-controls.spec.ts to the list of the families.
+**A test with two pages under the published name reads what each page told by itself.**
+Each page sends four requests a second by a count of its own, and nothing orders what two pages send: a name that waits for its turn in one page can arrive before the other page's visit or after it.
+The test of the tab opened from a guessed bird's card is the one test with two such pages.
+The press that opens the tab says two names in Birdle's tab, which has just sent four requests, so the two wait for their turn there while the new tab loads.
+The test waits for those two by themselves and reads what the tab's page load said without them.
+It compared the names since the last visit whole at first,
+which holds only where the two leave before the tab's visit:
+on one busy machine that was red in 8 of 16 runs on two workers and in 15 of 16 on one,
+and in none of 12 on four (11 Dec 2026).
 
 [analytics-controls.spec.ts](analytics-controls.spec.ts) takes the same walks at the tests' own address, where nothing is counted, with the stand-in for Google's tag (analytics-stand-in.ts).
 For a visitor who accepted it requires the events of the walk,
