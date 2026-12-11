@@ -17,19 +17,39 @@ import {
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const cards = loadCards(join(root, 'src', 'assets', 'data'))
 
+// The shell names its own link preview, as src/index.html does: what a shared link to the home page shows.
 const SHELL = `<!doctype html>
 <html lang="en">
 <head>
   <title>Wingsearch - Wingspan cards search</title>
   <base href="/wingsearch/">
   <meta name="description" content="Browse all cards of popular board game Wingspan">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wingsearch">
+  <meta property="og:title" content="Wingsearch - Wingspan cards search">
+  <meta property="og:url" content="https://navarog.github.io/wingsearch/">
   <meta property="og:image" content="https://navarog.github.io/wingsearch/assets/ogimage.jpg">
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="The logo of Wingsearch, above the words: Wingsearch.">
   <meta property="og:description" content="Not sure how to play a card?" />
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://navarog.github.io/wingsearch/assets/ogimage.jpg">
+  <meta name="twitter:image:alt" content="The logo of Wingsearch, above the words: Wingsearch.">
 </head>
 <body><app-root></app-root></body>
 </html>`
+
+// The lines of a link preview. A page has each of them once.
+const PREVIEW_LINES = [
+  'property="og:type"', 'property="og:site_name"', 'property="og:title"', 'property="og:url"', 'property="og:description"',
+  'property="og:image"', 'property="og:image:width"', 'property="og:image:height"', 'property="og:image:type"', 'property="og:image:alt"',
+  'name="twitter:card"', 'name="twitter:image"', 'name="twitter:image:alt"',
+]
+// The shell as it was while it named a picture and a description and nothing else of its preview.
+const BARE_SHELL = SHELL.split('\n').filter(line =>
+  !/(og:type|og:site_name|og:title|og:url|og:image:type|og:image:alt|twitter:card|twitter:image|twitter:image:alt)"/.test(line)).join('\n')
 
 test('the data has the three kinds of card the /card/:id route resolves', () => {
   const kinds = new Set(cards.map(c => c.CardType))
@@ -118,6 +138,40 @@ test('a card page names its own preview picture, with its size and a description
     assert.equal(html.split(`<meta property="${tag}" `).length - 1, 1, tag)
   }
   assert.deepEqual([PREVIEW.width, PREVIEW.height, PREVIEW.type], [1200, 630, 'image/jpeg'])
+})
+
+// The shell names what a link to the home page shows. A page that says a line for itself takes the
+// shell's out, or it would say the thing twice, the home page's first.
+test('a page says each line of its link preview once, and a card\'s page says only its own', () => {
+  const osprey = cards.find(c => c['Common name'] === 'Osprey')
+  const card = renderPage(SHELL, describeCard(osprey))
+  for (const [what, html] of [['a card', card], ['the rules question page', renderRulingsPage(SHELL)], ['Birdle', renderDailyPage(SHELL)]]) {
+    for (const line of PREVIEW_LINES) assert.equal(html.split(`<meta ${line} `).length - 1, 1, `${what}: ${line}`)
+    assert.equal(html.split('<link rel="canonical"').length - 1, 1, `${what}: canonical`)
+    assert.doesNotMatch(html, /content="Wingsearch - Wingspan cards search"|content="https:\/\/navarog\.github\.io\/wingsearch\/"/, `${what}: the home page's title or address`)
+  }
+  assert.doesNotMatch(card, /The logo of Wingsearch|ogimage/, 'a card\'s page keeps nothing of the home page\'s picture')
+  // And it is the page it was before the shell named a preview of its own, letter for letter.
+  assert.equal(SHELL.split('\n').length - BARE_SHELL.split('\n').length, 9)
+  assert.equal(card, renderPage(BARE_SHELL, describeCard(osprey)))
+})
+
+// The rules question page and Birdle have no picture of their own. They show the site's, so they
+// keep what the shell says of it, and say their own title and address.
+test('the rules question page and Birdle keep the shell\'s picture, with its type and what it shows', () => {
+  const kept = ['og:image', 'og:image:width', 'og:image:height', 'og:image:type', 'og:image:alt', 'twitter:image', 'twitter:image:alt']
+  const lineOf = (html, name) => html.split('\n').filter(line => new RegExp(`<meta (property|name)="${name}" `).test(line))
+  for (const [what, html, title, url] of [
+    ['the rules question page', renderRulingsPage(SHELL), RULINGS_TITLE, RULINGS_URL], ['Birdle', renderDailyPage(SHELL), DAILY_TITLE, DAILY_URL],
+  ]) {
+    for (const name of kept) assert.deepEqual(lineOf(html, name), lineOf(SHELL, name), `${what}: ${name}`)
+    assert.deepEqual(lineOf(html, 'og:title'), [`  <meta property="og:title" content="${escapeHtml(title)}">`], `${what}: og:title`)
+    assert.deepEqual(lineOf(html, 'og:url'), [`  <meta property="og:url" content="${url}">`], `${what}: og:url`)
+    assert.deepEqual(lineOf(html, 'twitter:card'), ['  <meta name="twitter:card" content="summary_large_image">'], `${what}: twitter:card`)
+  }
+  // With a shell that names no such lines, they are the pages they were.
+  assert.doesNotMatch(renderDailyPage(BARE_SHELL), /og:image:type|og:image:alt|twitter:image/)
+  assert.doesNotMatch(renderRulingsPage(BARE_SHELL), /og:image:type|og:image:alt|twitter:/)
 })
 
 test('the fan-made bonus card\'s picture description does not say "fan-made" twice', () => {
