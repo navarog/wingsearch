@@ -476,9 +476,14 @@ test.describe('what is never in a name', () => {
     // A slider moved: the upper handle of the wingspan, some steps down. Where it stands then is a value.
     const handle = page.getByRole('slider', { name: 'Largest wingspan', exact: true })
     await handle.focus()
-    for (const _step of [1, 2, 3]) await page.keyboard.press('ArrowLeft')
-    const set = await handle.getAttribute('aria-valuenow')
-    await expect(page).toHaveURL(/wingspan=/)
+    // A key is not drawn inside its press: each step is waited for, on the handle, and the last in the address.
+    let set = await handle.getAttribute('aria-valuenow')
+    for (const _step of [1, 2, 3]) {
+      const was = set
+      await page.keyboard.press('ArrowLeft')
+      await expect.poll(async () => set = await handle.getAttribute('aria-valuenow'), 'the handle after an arrow key').not.toBe(was)
+    }
+    await expect.poll(() => new URL(page.url()).searchParams.get('wingspan') ?? '', 'the address after the last step').toContain(set)
     const inAddress = new URL(page.url()).searchParams.get('wingspan')
     await page.getByRole('button', { name: 'Reset all filters', exact: true }).click()
 
@@ -654,6 +659,64 @@ test.describe('what is never in a name', () => {
     await expectOnlyNames(told)
     await leave(told)
   })
+})
+
+// The six counts of the list and the rulings switch are real buttons: a browser clicks a button
+// at Space and at Enter, and the count hears a click. Each way of pressing has a page load of its
+// own, since a name leaves once after a load, and each is held to the same requests: the name of
+// the control once, in the order of first use, and after the names which count it was, once for
+// each. Every control is pressed a second time the same way, which says nothing again. The food
+// at the end is how the test knows that nothing more is on its way: names leave in the order of
+// their uses, so whatever a second press had said would have left before the food's.
+test.describe('the six counts of the list and the rulings switch are buttons', () => {
+  const chip = (page: Page, alt: string) => page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) })
+  const WAYS: [string, (page: Page, control: Locator) => Promise<void>][] = [
+    ['by a pointer', (_page, control) => control.click()],
+    ['with Space', async (page, control) => { await control.focus(); await page.keyboard.press('Space') }],
+    ['with Enter', async (page, control) => { await control.focus(); await page.keyboard.press('Enter') }],
+  ]
+  for (const [way, press] of WAYS)
+    test(`pressed ${way}: the control's name once, and which count it was once, also when each is pressed again`, async ({ browser, baseURL }) => {
+      const told = await counted(browser, baseURL)
+      const { page } = told
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      await openFilters(page)
+      const kinds = KINDS.map(([alt, , key]) => ({ at: chip(page, alt), which: member('filter-card-kinds', key) }))
+      const habitats = HABITATS.map(habitat => ({ at: chip(page, `${habitat} birds`), which: member('filter-habitats', habitat) }))
+      const rulings = page.getByRole('switch', { name: /^\d+ Official rulings$/ })
+      // A press is drawn after its click, so each is waited for: a kind of card out of the list
+      // and in it again, a habitat that filters and then leaves its birds out, the switch on and off.
+      for (const { at } of kinds) {
+        await expect(at).toHaveAttribute('aria-pressed', 'true')
+        await press(page, at)
+        await expect(at).toHaveAttribute('aria-pressed', 'false')
+        await press(page, at)
+        await expect(at).toHaveAttribute('aria-pressed', 'true')
+      }
+      for (const { at } of habitats) {
+        await expect(at).toHaveAttribute('aria-pressed', 'false')
+        await press(page, at)
+        await expect(at).toHaveAttribute('aria-pressed', 'true')
+        await expect(at).not.toHaveClass(/\bexclude\b/)
+        await press(page, at)
+        await expect(at).toHaveClass(/\bexclude\b/)
+      }
+      await expect(rulings).toHaveAttribute('aria-checked', 'false')
+      await press(page, rulings)
+      await expect(rulings).toHaveAttribute('aria-checked', 'true')
+      await press(page, rulings)
+      await expect(rulings).toHaveAttribute('aria-checked', 'false')
+      await page.getByRole('button', { name: 'seed', exact: true }).click()
+
+      const which = [...kinds, ...habitats].map(each => each.which)
+      await expect.poll(() => sinceLoad(told), { message: `the seven controls pressed ${way}, twice each, and a food`, timeout: 15_000 })
+        .toEqual(['filters-opened', 'filter-card-kinds', 'filter-habitats', 'filter-rulings', 'filter-food'])
+      await expect.poll(() => sinceLoad(told, true), { message: `which count each was, pressed ${way}, and which food`, timeout: 15_000 })
+        .toEqual([...which, member('filter-food', 'seed')])
+      await expectOnlyNames(told)
+      await leave(told)
+    })
 })
 
 test.describe('a finger', () => {

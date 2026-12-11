@@ -94,6 +94,8 @@ for (const [consent, who] of WHO) {
         for (const tile of [0, 1, 0]) {
           await tiles(page).nth(tile).click()
           await expect(page.getByRole('dialog')).toBeVisible()
+          // The address is read once it is the card's: a press is not drawn inside its click.
+          await expect(page).toHaveURL(/\/card\/\d+/)
           cards.push(cardAt(page))
           await closeCard(page)
         }

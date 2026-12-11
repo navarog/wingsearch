@@ -414,6 +414,8 @@ test.describe(`the build as it is (${STATE})`, () => {
     await tiles(page).first().click()
     await expect(page.getByRole('dialog')).toBeVisible()
     // The card of the list's first tile: its page is counted by its kind, by whether it ends with the part about the bird, and by its number.
+    // The address is read once it is the card's: a press is not drawn inside its click.
+    await expect(page).toHaveURL(/\/card\/\d+/)
     const first = cardOf(Number(/\/card\/(\d+)/.exec(page.url())[1]))
     expect(first.number, 'the first tile is not the bird this test guesses on Birdle').not.toBe(OSPREY)
     await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
