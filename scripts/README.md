@@ -234,6 +234,27 @@ game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 `logo-before.json` lists, by SHA-256, the files of the logo the site had before; the tests fail
 on one of them under `src` or in a build.
 
+`share-picture.mjs` makes the picture that a shared link to the site shows,
+`src/assets/ogimage.jpg` (1200 by 630 pixels): the logo's mark, the site's name, the line "Search
+every Wingspan card" and, small, "An unofficial fan site", on the logo's own ground. The mark is
+the drawing's shapes, drawn by the functions of `pwa-icons.mjs` at the drawing's own size, with
+no square and no outline about them. The words are type in two of the site's own faces
+(`src/assets/fonts`). Type has to be set by something, so this script starts the browser of the
+tests (`@playwright/test`), hands it one page that holds the mark and the fonts as data, and fails
+if the page asked for an address: nothing comes from outside the repository.
+
+```bash
+node scripts/images/share-picture.mjs           # writes src/assets/ogimage.jpg
+node scripts/images/share-picture.mjs --check   # writes nothing; says what is wrong with the file that is there
+```
+
+Run it after a change of the drawing, of a face it sets or of the tables at its top, and commit
+the file. The mark's pixels are the same on every machine and the letters are the browser's, so
+a file is held to a new run by bounds and not by its bytes: the script's comments say what was
+measured for them and what they do not see. `test/share-picture.test.mjs` holds what the file's
+bytes and the script's page show without a browser, and `tools/card-pages/share-picture.test.mjs`
+(in `npm run test:pages`) has the script draw the picture anew and holds the build's file to it.
+
 ## [flags/](flags/) — flag pictures, and where each is from
 
 `src/assets/icons/i18n/` holds a flag for a language, two files a code. The language picker
