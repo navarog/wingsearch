@@ -8,9 +8,9 @@ import { device } from './analytics-stand-in'
 import { paintedTexts } from './contrast'
 import {
   BIRDLE, COUNTS, FOOTER, HEADING, LINES, LINES_AS_BUILT, OLD_HEADING, QUESTION, SAYS, STATE, WHAT, WHAT_ADDRESS, draws, ends, guesses,
-  loads, opens, says, shows, uses,
+  loads, meets, opens, says, shows, uses,
 } from './count-lines'
-import { cardOf, isControl, isUse, isView } from './count-names'
+import { cardOf, isControl, isMet, isUse, isView, metBy } from './count-names'
 import {
   COUNTER, COUNTER_COOKIE, Counted, LIVE, LIVE_ORIGIN, NOTHING, SHIPPED_VIEWS, SHIPPED_VISITS, VIEWS, VISITS, counted, kept, leave,
 } from './count-stand-in'
@@ -153,7 +153,7 @@ test.describe('what is sent', () => {
     await leave(told)
   })
 
-  test('a visitor who declines: the same count, nothing more for the answer, and only the answer is kept', async ({ browser, baseURL }) => {
+  test('a visitor who declines: the same count, one fixed name for the answer, and only the answer is kept', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL)
     await open(told)
     await settled(told)
@@ -162,7 +162,10 @@ test.describe('what is sent', () => {
     await question(told.page).getByRole('button', { name: 'Decline' }).click()
     await expect(question(told.page)).toHaveCount(0)
     await settled(told)
-    expect(told.said(), 'the answer is not counted').toEqual([`${visit} b=153`])
+    expect(told.said(), 'the visit, once').toEqual([`${visit} b=153`])
+    // The answer has a name of its own since the count is told of the question's two buttons
+    // (count-met.spec.ts): one request more, with a fixed word for the answer and nothing of who gave it.
+    expect(told.controls()).toEqual(['consent-declined'])
     const declined = { ...NOTHING, cookies: ['consent=denied (navarog.github.io/wingsearch/)'], documentCookie: 'consent=denied' }
     expect(await kept(told)).toEqual(declined)
 
@@ -188,14 +191,19 @@ test.describe('what is sent', () => {
     await expect(question(told.page)).toHaveCount(0)
     await expect.poll(() => told.hits.map(hit => hit.get('en'))).toEqual(['page_view'])
     await settled(told)
-    expect(told.said(), 'the answer is not counted').toEqual([`${visit} b=153`])
+    expect(told.said(), 'the visit, once').toEqual([`${visit} b=153`])
+    // The answer has a name of its own since the count is told of the question's two buttons
+    // (count-met.spec.ts): one request more, with a fixed word for the answer and nothing of who gave it.
+    expect(told.controls()).toEqual(['consent-accepted'])
 
     await told.page.reload()
     await expect(tiles(told.page).first()).toBeVisible()
     await expect.poll(() => told.hits.map(hit => hit.get('en'))).toEqual(['page_view', 'page_view'])
     await settled(told)
     // The second visit is counted as the first was, before the answer: the visit, the language and the screen.
-    expect(told.counts.length).toBe(6)
+    // Between the two stands the one name of the answer.
+    expect(told.counts.length).toBe(7)
+    expect(told.met(), 'the list of a visit says nothing of what it met').toEqual([])
     for (const name of ['/', ...LIST_IN_ENGLISH]) {
       const [before, after] = named(told, name)
       expect(named(told, name).length, name).toBe(2)
@@ -204,7 +212,7 @@ test.describe('what is sent', () => {
     }
 
     const queued = await told.page.evaluate(() => JSON.stringify(Array.from((window as never)['dataLayer'] as unknown[], entry => Array.from(entry as never))))
-    expect(queued).not.toMatch(/count\.invalid|goatcounter|wingsearch-view|birdle-|view-list|language-shown/i)
+    expect(queued).not.toMatch(/count\.invalid|goatcounter|wingsearch-view|birdle-|view-list|language-shown|consent-accepted/i)
     for (const hit of told.hits) expect(hit.toString()).not.toMatch(/count\.invalid|goatcounter/i)
     expect((await kept(told)).cookies).toEqual(['consent=granted (navarog.github.io/wingsearch/)'])
     await leave(told)
@@ -282,7 +290,8 @@ test.describe('what is sent', () => {
     // The controls that were pressed on the way, each once though two tiles were pressed: to the visits
     // address. While the site has the rules question page, the link to it and the link to a card
     // under one of its results are two of them.
-    expect(told.controls()).toEqual(['card-opened-bird', ...(RULES_PAGE ? ['rules-link', 'card-link'] : []), 'birdle-link'])
+    // The way back from Birdle to the list is a control with a name of its own (count-met.spec.ts holds it).
+    expect(told.controls()).toEqual(['card-opened-bird', ...(RULES_PAGE ? ['rules-link', 'card-link'] : []), 'birdle-link', 'birdle-to-list'])
     // And the screens that were drawn, each once however often: to the visits address too, and none to the views address.
     expect(told.views().filter(name => !/^view-(no-)?bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', ...(RULES_PAGE ? ['view-rulings'] : [])])
     // Two cards from the list, and with the rules question page the card of one of its results.
@@ -459,10 +468,10 @@ test.describe(`the build as it is (${STATE})`, () => {
     // rules question page and that page's name are sent only while the site has the page
     // (src/app/store/rules-page.ts): without it the walk goes on from the card to Birdle.
     const everything = [
-      ...loads('list'), ...uses('card-opened-bird'), ...opens('card'), ...draws('card', first),
+      ...loads('list'), ...uses('card-opened-bird'), ...opens('card'), ...draws('card', first), ...meets(first),
       ...(RULES_PAGE ? [...uses('rules-link'), ...opens('rulings'), ...draws('rulings'), ...opens('list')] : []),
       ...uses('birdle-link'), ...opens('birdle', true),
-      ...guesses(1, solved), ...(solved ? [] : ends('gave-up')), ...opens('list'), ...opens('birdle'),
+      ...guesses(1, solved), ...(solved ? [] : ends('gave-up')), ...uses('birdle-to-list'), ...opens('list'), ...opens('birdle'),
     ]
     // No more than four leave in a second, so the last of them follow a little later.
     await expect.poll(() => asked(told), { timeout: 10_000 }).toEqual([...everything].sort())
@@ -479,7 +488,9 @@ test.describe(`the build as it is (${STATE})`, () => {
     // that page).
     const kind = (address: string) => {
       const name = new URL(address).searchParams.get('p')
-      return isControl(name) ? 'control' : isView(name) ? 'screen' : isUse(name) ? 'which one' : 'other'
+      // What the card's page met without a press (a plate or none, its maps) leaves last and is held by the sorted list above:
+      // the two can leave in one moment, and the stand-in can then hear of the second first.
+      return isControl(name) ? 'control' : isView(name) ? 'screen' : isMet(name) ? 'met' : isUse(name) ? 'which one' : 'other'
     }
     const ofKind = (addresses: string[], which: string) => addresses.filter(address => kind(address) === which)
     expect(ofKind(told.arrived, 'control'), 'the names of the controls, in the order they were sent').toEqual(ofKind(everything, 'control'))
@@ -798,13 +809,19 @@ test.describe('what is never sent', () => {
 
     expect(told.plain(), 'everything counted through all of that, but for the names of the controls').toEqual([visit, view('list')])
     // The search field, the panel and the row of power colours each said that they were used, once.
-    // A chip that was taken away, Back and Forward, the footer's button and the two answers said nothing.
-    expect(told.controls()).toEqual(['search-typed', 'filters-opened', 'filter-power'])
+    // A chip that was taken away and Back and Forward said nothing. The footer's button and the two answers
+    // say their own names since the count is told of them (count-met.spec.ts holds each): three fixed
+    // words, which say that the button and each answer was pressed and nothing of what else was done here.
+    expect(told.controls()).toEqual(['search-typed', 'filters-opened', 'filter-power', 'cookie-settings', 'consent-declined', 'consent-accepted'])
     // The row of power colours also said which colour: the button's own, a value of the site's
     // list. And the search field what the typing came to once it rested, which is one of four words.
     expect(told.members().filter(name => !name.startsWith('search-typed-'))).toEqual(['filter-power-brown'])
     for (const name of told.members().filter(name => name.startsWith('search-typed-'))) expect(name).toMatch(/^search-typed-(text|names|sentence|nothing)$/)
-    for (const request of everything(told)) expect(request).not.toMatch(new RegExp(`${WORD}|heron|wetland|tuck|cheap|decline|granted|denied|consent`, 'i'))
+    // No word of the search, and of the answers nothing but those two names: not what is kept of an answer (`granted`, `denied`).
+    const answers = /[?&]p=consent-(?:accepted|declined)&/
+    for (const request of everything(told).filter(request => !answers.test(request)))
+      expect(request).not.toMatch(new RegExp(`${WORD}|heron|wetland|tuck|cheap|decline|granted|denied|consent`, 'i'))
+    expect(everything(told).filter(request => answers.test(request)).length, 'the two answers, each by its one name').toBe(2)
     await leave(told)
   })
 
@@ -884,6 +901,8 @@ test.describe('a counter that fails', () => {
       await open(told)
       await tiles(page).first().click()
       await expect(page.getByRole('dialog')).toBeVisible()
+      await expect(page).toHaveURL(/\/card\/\d+/)
+      const card = cardOf(Number(/\/card\/(\d+)/.exec(page.url())[1]))
       await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
       await searchBox(page).fill('osprey')
       await expect(tiles(page)).toHaveCount(1)
@@ -896,12 +915,14 @@ test.describe('a counter that fails', () => {
       expect(told.controls()).toEqual(['card-opened-bird', 'search-typed'])
       // The language, the list, and the card's page by its kind, by its part and by its number: each once.
       expect(told.uses().length - told.controls().length - told.members().length, 'the names of the screens and the language').toBe(5)
+      // And what the card's page met without a press: a plate or none, a picture of fan art, its maps. Each once, and not asked again.
+      expect([...told.met()].sort()).toEqual(metBy(card).sort())
       expect(new Set(told.arrived).size, 'no request twice').toBe(told.arrived.length)
       expect(told.errors).toEqual([])
       expect(rejections).toEqual([])
       const lines = told.consoleErrors
       // One line of the console for each request that was refused or answered with an error.
-      expect(told.counts.length).toBe(11)
+      expect(told.counts.length).toBe(11 + metBy(card).length)
       expect(lines.length, `console errors: ${lines.join(' | ')}`).toBe(says ? told.counts.length : 0)
       for (const text of lines) expect(text).toMatch(says)
       await leave(told)

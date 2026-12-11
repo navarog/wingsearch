@@ -1,0 +1,853 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
+import { ANATOMIST, AVOCET, staysHere } from './controls-walk'
+import { FORM_ADDRESS, noTabs, tabs } from './correction-form'
+import { FAMILIES_NOT_ON_THE_SITE, MORE_CONTROLS, MORE_FAMILIES, NOT_ON_THE_SITE } from './count-more'
+import {
+  CONTROL_NAMES, FAMILIES, MET_FAMILIES, STATE_NAMES, cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, member, membersOf, metBy,
+} from './count-names'
+import { Counted, VIEWS, VISITS, counted, leave } from './count-stand-in'
+import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
+import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { languageFile, manyLanguages, withLanguages } from './made-up-languages'
+import { madeUp, serveMadeUp } from './made-up-sightings'
+import { LIST as GERMAN_SHIPPED, OWL, change } from './translated-cards'
+
+// What the count without cookies is told beyond the controls of the walks and the screens
+// (src/app/count.service.ts): the controls that came after those (the footer's links, the cookie
+// question's two answers, the "Bird display" list, the language picker's field and a pick, the
+// two forms of a bird's page, Birdle's cards and its way back, a first visit's line and the
+// controls of texts that are not printed), which kind of link or of source a press was on, and
+// what a page meets without a press: a plate on a bird's page or none, a picture of fan art, its
+// maps, an empty list, an address the site has no page for, a file that does not arrive, an error
+// that nothing caught, and the installed app.
+//
+// Every test shows the build under the site's published name, where alone anything is counted,
+// with the counter answered by a stand-in (count-stand-in.ts). Nothing leaves the machine. Every
+// test ends with `leave()`, which also fails on a name of use that was sent twice after one page
+// load, with a field beside it, or to another address than the visits address.
+//
+// The walks of count-controls.spec.ts and the families of count-usage.spec.ts each end with a
+// test that every name of the service's lists is sent by some test; the names this file sends
+// are in count-more.ts, and its last test holds the file to them.
+
+const WORD = 'zzyzxq'
+const WHO = [[undefined, 'has not answered'], ['denied', 'declined'], ['granted', 'accepted']] as const
+const SITE = process.env.E2E_SITE || 'dist/wingsearch'
+const json = (file: string) => JSON.parse(readFileSync(file, 'utf8'))
+
+/** Names leave four a second, so the last of a batch can follow some seconds later. */
+const soon = { timeout: 20_000, intervals: [200] }
+/** Every name that arrived at the counter since the last page load, in the order the browser sent it. */
+const sinceLoad = (told: Counted) => {
+  const all = told.arrived.map(address => new URL(address).searchParams.get('p'))
+  return all.slice(all.lastIndexOf('/') + 1)
+}
+/** The controls that were used since the last page load, each by its fixed name. */
+const pressed = (told: Counted) => sinceLoad(told).filter(name => CONTROL_NAMES.includes(name))
+/** Which one each of them was, where a control says so: no card's own name, no language and nothing a page met by itself. */
+const which = (told: Counted) => sinceLoad(told).filter(name => isMember(name) && !isCard(name) && !isLanguage(name) && !isMet(name))
+/** What the page met without a press since it was loaded. */
+const met = (told: Counted) => sinceLoad(told).filter(isMet)
+const sorted = (names: string[]) => [...names].sort()
+
+/**
+ * Every request to the counter is a POST without a body, a cookie or a referrer, with the fields
+ * `p`, `r`, `e` and the mark of a test's browser and no other; only a view by kind is at the
+ * views address; and a name of use stands alone, in small letters and hyphens, with a digit only
+ * in the number of a card or of a guess.
+ */
+async function expectOnlyNames(told: Counted) {
+  // Both lists are read at every look: a request can still arrive while this waits.
+  await expect.poll(() => told.arrived.length - told.counts.length, { message: 'every request that arrived has been read' }).toBe(0)
+  for (const count of told.counts) {
+    expect(count.method).toBe('POST')
+    expect(count.body).toBeNull()
+    expect(Object.keys(count.headers)).not.toContain('cookie')
+    expect(Object.keys(count.headers)).not.toContain('referer')
+    expect(Object.keys(count.fields).filter(name => !['p', 'r', 'e', 'b'].includes(name)), `fields of ${count.url}`).toEqual([])
+    const name = count.fields.p
+    if (count.to !== VISITS) expect(name, count.url).toMatch(/^wingsearch-view-(list|card|rulings|birdle)$/)
+    if (!isUse(name)) continue
+    expect(count.fields, count.url).toEqual({ p: name, e: 'true', b: '153' })
+    if (isCard(name) || name.startsWith('bonus-filter-')) expect(name, 'a card by its number').toMatch(/^[a-z]+(-[a-z]+)+-[1-9][0-9]*$/)
+    else expect(name, 'a name of use is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
+  }
+}
+
+const sheet = (page: Page) => page.getByRole('dialog')
+const question = (page: Page) => page.locator('app-consent')
+const cardPage = (page: Page) => page.locator('.card-page-panel')
+
+/** A link that writes a letter is kept from opening anything, as a link that leaves the site is (`staysHere`). */
+const noLetters = (told: Counted) => told.context.addInitScript(() => addEventListener('click', event => {
+  if ((event.target as Element).closest?.('a[href^="mailto:"]')) event.preventDefault()
+}, true))
+
+/** The links of the footer, each by the word the code has for it and by its address, in the order of the page. */
+const FOOTER_LINKS: [string, string][] = [
+  ['author', 'https://github.com/navarog'],
+  ['data', 'https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet'],
+  ['cardenio-modern', 'http://nilscordes.com/?page_id=564&lang=en'],
+  ['jost', 'https://indestructibletype.com/Jost.html'],
+  ['open-sans', 'https://github.com/googlefonts/opensans'],
+  ['pangolin', 'https://github.com/googlefonts/pangolin'],
+  ['amatic-sc', 'https://github.com/googlefonts/AmaticSC'],
+  ['yellowtail', 'https://github.com/google/fonts/tree/main/apache/yellowtail'],
+  ['what-is-counted', 'https://github.com/navarog/wingsearch#what-is-counted'],
+]
+
+/** A bird that has neither a plate, nor the part about the bird, nor a picture of fan art: its page meets the least. */
+const BARE = cardsOf('bird').find(card => !card.plate && !card.part && !card.fanArt)
+const HUMMINGBIRD = cardsOf('hummingbird')[0]
+
+// Each of these is the same for a visitor who has not answered the cookie question, one who
+// declined and one who accepted. With a views address set (the visitor who declined), nothing of
+// it goes there.
+for (const [consent, who] of WHO) {
+  const views = consent === 'denied' ? VIEWS : ''
+  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { consent, views, more })
+  /** The test is over: what was told is of the make every name has, nothing of it went to the views address, and no cookie came of it. */
+  async function over(told: Counted) {
+    await expectOnlyNames(told)
+    await leave(told)
+  }
+
+  test.describe(`a visitor who ${who}`, () => {
+    test('every link of the footer says that a link of the footer was pressed, and after it which link; '
+      + 'its "Plate credits" and "Cookie settings" say their own names', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      await staysHere(told.context)
+      // A list of one card: the footer stands under it, and stays there.
+      await page.goto('./?find=avocet')
+      await expect(tiles(page).first()).toBeVisible()
+      const foot = page.locator('footer')
+      expect(FOOTER_LINKS.map(([word]) => member('link-footer', word)), 'the links this test presses are the family\'s').toEqual(membersOf('link-footer'))
+      for (const [word, address] of FOOTER_LINKS) {
+        const link = foot.locator(`a[href="${address}"]`)
+        await expect(link, word).toHaveCount(1)
+        await link.click()
+      }
+      await expect.poll(() => pressed(told), soon).toEqual(['link-footer'])
+      await expect.poll(() => which(told), soon).toEqual(membersOf('link-footer'))
+
+      // The button that ends the footer's line about the painted birds, and the button under the footer's lines.
+      const credits = foot.getByRole('button', { name: 'Plate credits', exact: true })
+      await expect(credits).toHaveCount(1)
+      await credits.click()
+      await expect(sheet(page).locator('.plate-credits')).toBeVisible()
+      await page.keyboard.press('Escape')
+      await expect(sheet(page)).toHaveCount(0)
+      await expect(foot.locator('.cookie-settings')).toHaveCount(1)
+      await foot.locator('.cookie-settings').evaluate((button: HTMLElement) => button.click())
+      await expect.poll(() => pressed(told), soon).toEqual(MORE_CONTROLS.foot)
+      await page.waitForTimeout(1500)
+      expect(pressed(told)).toEqual(MORE_CONTROLS.foot)
+      expect(which(told)).toEqual(membersOf('link-footer'))
+      expect(met(told), 'a list that shows a card meets nothing').toEqual([])
+      // No address of a link is in any request: the word of each is the code's.
+      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1])).not.toMatch(/github|boardgamegeek|nilscordes|indestructible|https?:/)
+      await over(told)
+    })
+
+    test('the cookie question: each of its two answers says its own name, a fixed word, and nothing of what is kept of the answer', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      let answered = !!consent
+      for (const [answer, name] of [['Accept', 'consent-accepted'], ['Decline', 'consent-declined']]) {
+        await page.goto('./')
+        await expect(tiles(page).first()).toBeVisible()
+        const expected: string[] = []
+        // A visitor who has answered is asked again by the footer's button, which has a name of its own.
+        if (answered) {
+          await page.locator('footer .cookie-settings').evaluate((button: HTMLElement) => button.click())
+          expected.push('cookie-settings')
+        }
+        const button = question(page).getByRole('button', { name: answer, exact: true })
+        await expect(button).toHaveCount(1)
+        await button.click()
+        await expect(question(page).getByRole('button')).toHaveCount(0)
+        answered = true
+        expected.push(name)
+        await expect.poll(() => pressed(told), { message: answer, ...soon }).toEqual(expected)
+        await page.waitForTimeout(1500)
+        expect(pressed(told), answer).toEqual(expected)
+        expect(which(told)).toEqual([])
+        expect(met(told)).toEqual([])
+      }
+      expect(sorted(told.controls().filter(name => name.startsWith('consent-')))).toEqual(sorted(MORE_CONTROLS.answers))
+      // What the browser keeps of an answer is `granted` or `denied`: neither word is in any request.
+      for (const count of told.counts) expect(count.url).not.toMatch(/granted|denied/i)
+      await over(told)
+    })
+
+    test('the filter panel: the "Bird display" list says which display was picked, and the language picker that its field found a language, '
+      + 'that the way to help with a language was pressed, and which language was picked', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      await staysHere(told.context)
+      await noLetters(told)
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      await openFilters(page)
+
+      // The three displays, each picked from the list: the list's name once, and each display by the word the code has for it.
+      const list = page.locator('.assetPack-select mat-select')
+      for (const name of ['Silhouettes', 'Robbie\'s birds', 'Historical plates']) {
+        await list.click()
+        const option = page.getByRole('option', { name, exact: true })
+        await expect(option).toHaveCount(1)
+        await option.click()
+        if (name !== 'Robbie\'s birds') continue
+        // The note of Robbie's birds: the link to the one who drew them is a source of fan art.
+        const note = sheet(page).filter({ has: page.locator('app-asset-pack-dialog') })
+        const drewThem = note.locator('a[href="https://github.com/nightpool"]')
+        await expect(drewThem).toHaveCount(1)
+        await drewThem.click()
+        await note.getByRole('button', { name: 'Close', exact: true }).click()
+        await expect(sheet(page)).toHaveCount(0)
+      }
+      const displays = ['silhouette', 'robbie', 'plates'].map(pack => member('bird-display', pack))
+      expect(sorted(displays), 'the displays this test picks are the family\'s').toEqual(sorted(membersOf('bird-display')))
+
+      // The picker: a made-up word typed into its field finds no language and says nothing; letters that find one say so.
+      const open = page.getByRole('button', { name: 'Language: English', exact: true })
+      await open.click()
+      const field = languagePanel(page).getByRole('searchbox', { name: 'Search languages' })
+      await field.pressSequentially(WORD)
+      await expect(languagePanel(page).locator('.none')).toBeVisible()
+      await page.waitForTimeout(500)
+      expect(pressed(told)).not.toContain('language-searched')
+      await field.fill('deu')
+      await expect(languageRow(page, 'Deutsch')).toBeVisible()
+      await field.fill('')
+      // The way to the dialog about helping with a language, and the two links in it.
+      const help = languagePanel(page).getByRole('button', { name: 'More about language support', exact: true })
+      await expect(help).toHaveCount(1)
+      await help.click()
+      const about = sheet(page).filter({ hasText: 'Contribute to your language' })
+      const toTheFiles = about.locator('a[href="https://github.com/navarog/wingsearch/tree/master/i18n"]')
+      await expect(toTheFiles).toHaveCount(1)
+      await toTheFiles.click()
+      const letter = about.locator('a[href^="mailto:"]')
+      await expect(letter).toHaveCount(1)
+      await letter.click()
+      await about.getByRole('button', { name: 'Close', exact: true }).click()
+      await expect(sheet(page)).toHaveCount(0)
+      // A language picked: that one was, and which, by the site's code for it.
+      if (!(await languagePanel(page).count())) await open.click()
+      await languageRow(page, 'Deutsch').click()
+      await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+
+      const expected = ['filters-opened', 'bird-display', 'link-source', 'language-opened', ...MORE_CONTROLS.panel.filter(name => name !== 'bird-display')]
+      await expect.poll(() => pressed(told), soon).toEqual(expected)
+      await expect.poll(() => which(told), soon)
+        .toEqual([displays[0], displays[1], member('link-source', 'fan-art'), displays[2], member('language-picked', 'de')])
+      await page.waitForTimeout(1500)
+      expect(pressed(told)).toEqual(expected)
+      expect(met(told)).toEqual([])
+      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1])).not.toMatch(new RegExp(`${WORD}|deu|mailto|@|nightpool`))
+      await over(told)
+    })
+
+    test('a bird\'s page says what it meets without a press: a plate or none, a picture of fan art and its maps; its links say which kind each is, '
+      + 'and the two forms which form', async ({ browser, baseURL, isMobile }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      await staysHere(told.context)
+
+      // A bird with a plate, a picture of fan art and the part about the bird, whose range map is the one map it has.
+      const avocet = cardOf(AVOCET)
+      expect(metBy(avocet)).toEqual(['view-plate', 'view-fan-art', 'view-bird-maps-range'])
+      await page.goto(`./card/${AVOCET}`)
+      await expect(sheet(page).locator('.sheet')).toBeVisible()
+      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(metBy(avocet)))
+
+      // "Plate credits" under the plate: the name the footer's button has.
+      const credit = sheet(page).locator('app-page-plate figcaption')
+      await expect(credit.locator('.source a')).toBeVisible()
+      await credit.getByRole('button', { name: 'Plate credits', exact: true }).click()
+      await expect(page.locator('app-plate-credits-dialog')).toBeVisible()
+      await page.keyboard.press('Escape')
+      await expect(page.locator('app-plate-credits-dialog')).toHaveCount(0)
+      // The bird on three other sites, under the card: each link by the site it leads to.
+      const species = sheet(page).locator('app-species-links a')
+      await expect(species).toHaveCount(3)
+      for (const link of [0, 1, 2]) await species.nth(link).click()
+      // Five kinds of source: a ruling's, the plate's scan, the scan's licence, the credit of a picture of fan art, and a source of the part.
+      if (isMobile) await sheet(page).locator('details.related > summary').click()
+      await sheet(page).locator('.rulings .ruling').first().locator('.marks > a[target="_blank"]').click()
+      await credit.locator('.source a').click()
+      await credit.locator('.licence a').first().click()
+      await sheet(page).locator('app-fan-art figcaption a[target="_blank"]').first().click()
+      const part = page.locator('app-bird-side')
+      await part.locator('main a[target="_blank"]:not(nav.sx-links a):visible').last().click()
+      // The way to correct the part, after it.
+      await expect(part.locator('app-correct-page a')).toHaveCount(1)
+      await part.locator('app-correct-page a').click()
+
+      await expect.poll(() => pressed(told), soon).toEqual(['plate-credits', 'link-species', 'link-source', 'bird-page-form'])
+      const kinds = [
+        ...membersOf('link-species'), ...['ruling', 'scan', 'licence', 'fan-art', 'bird-part'].map(kind => member('link-source', kind)),
+        member('bird-page-form', 'correct'),
+      ]
+      expect(sorted(kinds.filter(name => name.startsWith('link-source-'))), 'the kinds of source this test presses are the family\'s').toEqual(sorted(membersOf('link-source')))
+      await expect.poll(() => which(told), soon).toEqual(kinds)
+      await page.waitForTimeout(1500)
+      expect(sorted(met(told)), 'each once, however much was pressed').toEqual(sorted(metBy(avocet)))
+
+      // A bird without a plate, a picture or the part: no plate, no map, and the way to propose the part.
+      expect(metBy(BARE)).toEqual(['view-no-plate', 'view-bird-maps-none'])
+      await page.goto(`./card/${BARE.number}`)
+      await expect(sheet(page).locator('.sheet')).toBeVisible()
+      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(metBy(BARE)))
+      await expect(page.locator('app-propose-page a')).toHaveCount(1)
+      await page.locator('app-propose-page a').click()
+      await expect.poll(() => pressed(told), soon).toEqual(MORE_CONTROLS.page)
+      await expect.poll(() => which(told), soon).toEqual([member('bird-page-form', 'propose')])
+
+      // A hummingbird's page says the same things of itself, and a bonus card's dialog none of them.
+      await page.goto(`./card/${HUMMINGBIRD.number}`)
+      await expect(sheet(page).locator('.sheet')).toBeVisible()
+      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(metBy(HUMMINGBIRD)))
+      await page.goto(`./card/${ANATOMIST}`)
+      await expect(sheet(page)).toBeVisible()
+      await expect.poll(() => sinceLoad(told), soon).toContain('language-shown-en')
+      await page.waitForTimeout(1500)
+      expect(met(told)).toEqual([])
+      await over(told)
+    })
+
+    test('Birdle: a card opened over it says one name whichever card it is, the results cleared and the way back to the list their own, '
+      + 'and Share how the result went out; no card, no bird and no word of the result is in any request', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL, ZONE)
+      const { page } = told
+      await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
+      const answer = answerOf()['Common name']
+      const [wrong] = wrongGuesses(1)
+      await openDaily(page)
+      // A guessed bird's card, by the button of its row.
+      await guess(page, wrong)
+      await rows(page).getByRole('button', { name: `Open the card of ${wrong}`, exact: true }).click()
+      await expect(cardPage(page).locator('h1')).toHaveText(wrong)
+      await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
+      await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+      await expect(cardPage(page)).toHaveCount(0)
+      await expect.poll(() => pressed(told), soon).toEqual(['birdle-card'])
+      // The day's bird's card, which the reveal draws once the game is over: the same name, which was said.
+      await guess(page, answer)
+      await expect(reveal(page).locator('.result')).toBeVisible()
+      await reveal(page).locator('.card').click()
+      await expect(cardPage(page).locator('h1')).toHaveText(answer)
+      await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
+      await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+      await expect(cardPage(page)).toHaveCount(0)
+      // Share, which in this browser copies the text; "Your results", the results cleared; and the way back to the list.
+      await reveal(page).locator('button.share').click()
+      await expect(reveal(page).locator('.share-note')).toBeVisible()
+      const shared: string = await page.evaluate(() => navigator.clipboard.readText())
+      expect(shared, 'the text that was shared').toMatch(/^Birdle #\d+ 2\/8/)
+      await reveal(page).locator('button.results').click()
+      await page.locator('app-daily-stats .clear').click()
+      await page.locator('app-daily-stats .clear-yes').click()
+      await page.locator('app-daily-stats .done').click()
+      await page.locator('.daily a.back').click()
+      await expect(tiles(page).first()).toBeVisible()
+
+      await expect.poll(() => pressed(told), soon).toEqual(['birdle-card', 'birdle-share', 'birdle-sheet', 'birdle-results-cleared', 'birdle-to-list'])
+      await expect.poll(() => which(told), soon).toEqual([member('birdle-share', 'copied'), member('birdle-sheet', 'your-results')])
+      await page.waitForTimeout(1500)
+      // Nothing of either card: no card's own name, and nothing of what a card's page meets, which is a thing of the bird.
+      expect(told.cards()).toEqual([])
+      expect(met(told)).toEqual([])
+      expect(told.views(), 'the list, which the way back led to').toEqual(['view-list'])
+      const squares = shared.split('\n').filter(line => /[^\x00-\x7f]/.test(line))
+      expect(squares.length, 'the lines of squares of the shared text').toBeGreaterThan(0)
+      for (const count of told.counts) {
+        const said = decodeURIComponent(count.url.split('?')[1])
+        for (const name of [wrong, answer]) expect(said.toLowerCase(), count.url).not.toContain(name.toLowerCase())
+        // A digit stands in the number of a guess and in the mark of a test's browser: no card's number, no puzzle's and no count of guesses.
+        expect(count.fields.p.replace(/^birdle-try-[12]-/, ''), `${count.fields.p}: a digit but the number of a guess`).not.toMatch(/[0-9]/)
+        for (const line of squares) expect(said).not.toContain(line)
+        expect(said).not.toMatch(/#|2\/8|Birdle/)
+      }
+      await over(told)
+    })
+
+    test('what a page meets without a press: a list that shows no card, an address the site has no page for, a file that does not arrive, '
+      + 'an error that nothing caught and the installed app, each by a fixed name and once', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      /** A page that is loaded and has said the language: what it met is then said too, or follows within the second the list rests. */
+      const loaded = async (address: string) => {
+        await page.goto(address)
+        await page.waitForLoadState('load')
+        await expect.poll(() => sinceLoad(told), soon).toContain('view-list')
+      }
+
+      // A search that an address brings and that finds no card, no name near it and no sentence.
+      await loaded(`./?find=${WORD}${WORD}`)
+      await expect(tiles(page)).toHaveCount(0)
+      await expect.poll(() => met(told), soon).toEqual(['list-empty'])
+      // A list that shows cards says nothing, and one that a visitor's typing empties says so once it has rested.
+      await loaded('./')
+      await expect(tiles(page)).toHaveCount(18)
+      await page.waitForTimeout(2000)
+      expect(met(told)).toEqual([])
+      await searchBox(page).fill(`${WORD}${WORD}`)
+      await expect(tiles(page)).toHaveCount(0)
+      await expect.poll(() => met(told), soon).toEqual(['list-empty'])
+      await searchBox(page).fill('')
+      await expect(tiles(page)).toHaveCount(18)
+      await searchBox(page).fill(`${WORD}${WORD}`)
+      await expect(tiles(page)).toHaveCount(0)
+      await page.waitForTimeout(2500)
+      expect(met(told), 'once for a page load').toEqual(['list-empty'])
+
+      // An address the site has no page for, and a card's address that names no card: the list is shown, and the count is told
+      // that the address was unknown. The router's own error about it is not counted as an error of the app.
+      for (const address of [`./${WORD}/${WORD}`, './card/99999', `./card/${WORD}`]) {
+        await loaded(address)
+        await expect.poll(() => met(told), { message: address, ...soon }).toEqual(['address-unknown'])
+        await page.waitForTimeout(1500)
+        expect(met(told), address).toEqual(['address-unknown'])
+      }
+      // The addresses the site has are known: the list's own, the list as a file, and the address the rules question page had.
+      for (const address of ['./index.html', './rulings', './?find=heron']) {
+        await loaded(address)
+        await page.waitForTimeout(2000)
+        expect(met(told), address).toEqual([])
+      }
+
+      // A language's file that does not arrive: told by the kind of file, with nothing of the language.
+      await told.context.route('**/assets/data/i18n/tr.json', route => route.abort('connectionrefused'))
+      await loaded('./?lang=tr')
+      await expect.poll(() => met(told), soon).toEqual(['error-file-language'])
+
+      // An error that nothing caught, and a promise that nobody waited for: one name, once, and no word of either.
+      await loaded('./')
+      await page.evaluate(word => { setTimeout(() => { throw new Error(`${word} thrown`) }) }, WORD)
+      await expect.poll(() => met(told), soon).toEqual(['error-app'])
+      await page.evaluate(word => { void Promise.reject(new Error(`${word} refused`)) }, WORD)
+      await page.evaluate(word => { setTimeout(() => { throw new TypeError(`${word} again`) }) }, WORD)
+      await page.waitForTimeout(2000)
+      expect(met(told), 'once for a page load, whatever the error').toEqual(['error-app'])
+      expect(told.errors, 'the errors this test threw').toEqual([`${WORD} thrown`, `${WORD} refused`, `${WORD} again`])
+      told.errors.length = 0
+      await loaded('./')
+      await page.evaluate(word => { void Promise.reject(`${word} a text that was refused`) }, WORD)
+      await expect.poll(() => met(told), soon).toEqual(['error-app'])
+      told.errors.length = 0
+
+      // The installed app: a page that is shown in a window of its own, as the browser says by a media query.
+      const session = await told.context.newCDPSession(page)
+      await session.send('Emulation.setEmulatedMedia', { features: [{ name: 'display-mode', value: 'standalone' }] })
+      await loaded('./')
+      await expect.poll(() => met(told), soon).toEqual(['visit-installed'])
+      // And the installing itself, as the browser says it.
+      await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
+      await expect.poll(() => met(told), soon).toEqual(['visit-installed', 'app-installed'])
+      await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
+      await page.waitForTimeout(1500)
+      expect(met(told)).toEqual(['visit-installed', 'app-installed'])
+
+      // No control was pressed but the search field, and no word of an error, of an address or of a file is in any request.
+      expect(told.controls().filter(name => name !== 'search-typed')).toEqual([])
+      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(new RegExp(`${WORD}|99999|thrown|refused|Error|i18n|json|tr\\b`))
+      await over(told)
+    })
+  })
+}
+
+// A file of the site that does not arrive is counted by its kind, one of a few fixed words, once
+// for a kind and a page load: the request fails, or the server has no such file, or what arrives
+// is no file of that kind. Nothing is asked again for the count, and nothing is kept to be told.
+test.describe('a file that does not arrive is told by its kind', () => {
+  const failing: [string, string, string, (told: Counted) => Promise<unknown>][] = [
+    ['bird-part', 'the file of the part about the bird', `./card/${AVOCET}`,
+      told => told.context.route('**/assets/data/bird-side/*.json', route => route.abort('connectionrefused'))],
+    ['sightings', 'the list of the birds that have a map of sightings', `./card/${AVOCET}`,
+      told => told.context.route('**/assets/data/bird-sightings/index.json', route => route.fulfill({ status: 404, body: 'Not Found' }))],
+    ['plates', 'the credits of the plates', `./card/${AVOCET}`,
+      told => told.context.route('**/assets/data/plates.json', route => route.fulfill({ status: 500, body: '' }))],
+    ['fan-art', 'the players\' pictures', `./card/${AVOCET}`,
+      told => told.context.route('**/assets/data/community-art.json', route => route.abort('connectionrefused'))],
+    ['species', 'the species links', `./card/${AVOCET}`,
+      told => told.context.route('**/assets/data/species/en.json', route => route.abort('connectionrefused'))],
+    // A page in the place of the file, as a server answers that has no such file: what arrives is no language file.
+    ['language', 'a language file that is a page', './?lang=pl',
+      told => told.context.route('**/assets/data/i18n/pl.json', route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>no</title>' }))],
+  ]
+  for (const [kind, what, address, fails] of failing)
+    test(`${what}: error-file-${kind}, once, with nothing of the file's name or address`, async ({ browser, baseURL }) => {
+      const told = await counted(browser, baseURL, { views: VIEWS })
+      const { page } = told
+      await fails(told)
+      await page.goto(address)
+      await page.waitForLoadState('load')
+      await expect.poll(() => met(told), soon).toContain(member('error-file', kind))
+      await page.waitForTimeout(2500)
+      // What the page of the bird meets beside it is what it always meets, but for the maps of a page whose part did not arrive.
+      const page_ = address.includes('/card/') ? metBy(cardOf(AVOCET)).map(name => kind === 'bird-part' ? name.replace(/-range$/, '-none') : name) : []
+      expect(sorted(met(told))).toEqual(sorted([member('error-file', kind), ...page_]))
+      // The file is not asked for again for the count's sake, and no error of the app is counted for it.
+      expect(met(told)).not.toContain('error-app')
+      for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(/assets|json|\.css|https?:|[A-Z]/)
+      expect(told.errors, 'uncaught errors').toEqual([])
+      await expectOnlyNames(told)
+      await leave(told)
+    })
+
+  test('the rulings of a language that says it has them: error-file-rulings', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL)
+    const { page } = told
+    // The build's German file, with the mark of a language that has a rulings file; the build has no such file.
+    const german = JSON.parse(languageFile('de', {}))
+    german.parameters['Translated rulings'] = { Value: true }
+    await told.context.route('**/assets/data/i18n/de.json', route => route.fulfill({ contentType: 'application/json', body: JSON.stringify(german) }))
+    await told.context.route('**/assets/data/rulings/de.json', route => route.fulfill({ status: 404, body: 'Not Found' }))
+    await page.goto(`./card/${ANATOMIST}?lang=de`)
+    await expect(sheet(page)).toBeVisible()
+    await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+    await expect.poll(() => met(told), soon).toEqual(['error-file-rulings'])
+    await page.waitForTimeout(1500)
+    expect(met(told)).toEqual(['error-file-rulings'])
+    await expectOnlyNames(told)
+    await leave(told)
+  })
+
+  test('Birdle\'s code, which is fetched when Birdle is first opened: error-file-birdle', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL)
+    const { page } = told
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+    await page.waitForLoadState('networkidle')
+    // From here on no script arrives: the puzzle's is asked for at the press on its link.
+    await told.context.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, route => route.abort('connectionrefused'))
+    await page.getByRole('link', { name: 'Birdle Guess today\'s bird Play', exact: true }).click()
+    await expect(page.locator('.daily-wait')).toBeVisible()
+    await expect.poll(() => met(told), soon).toEqual(['error-file-birdle'])
+    await page.waitForTimeout(1500)
+    expect(met(told)).toEqual(['error-file-birdle'])
+    expect(pressed(told)).toEqual(['birdle-link'])
+    await expectOnlyNames(told)
+    await leave(told)
+  })
+})
+
+// A page load says at most four names of what it met before a control is used on it, which is
+// what the page of a bird has in the installed app. Where one file after the other fails on such
+// a page, the count is not told a name for each: the fifth and the later ones are neither sent
+// nor kept to be sent.
+test('a page that is loaded says no more than four names of what it met before anything is pressed, whatever fails on it, '
+  + 'and keeps none of the rest to say later', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL, { views: VIEWS })
+  const { page, context } = told
+  const session = await context.newCDPSession(page)
+  await session.send('Emulation.setEmulatedMedia', { features: [{ name: 'display-mode', value: 'standalone' }] })
+  for (const file of ['bird-side/*.json', 'bird-sightings/index.json', 'plates.json', 'community-art.json', 'species/en.json'])
+    await context.route(`**/assets/data/${file}`, route => route.abort('connectionrefused'))
+  await page.goto(`./card/${AVOCET}`)
+  await expect(sheet(page).locator('.sheet')).toBeVisible()
+  await expect.poll(() => met(told).length, soon).toBe(4)
+  await page.waitForTimeout(4000)
+  expect(met(told).length, `what the page met: ${met(told).join(', ')}`).toBe(4)
+  expect(met(told)).toContain('visit-installed')
+  expect(met(told)).toContain('view-plate')
+  // The page load as a whole: the visit, the view of the page, the three names of the card's screen, the language, and those four.
+  expect(sinceLoad(told).length + 1, `the requests of the page load: ${sinceLoad(told).join(', ')}`).toBe(1 + 1 + 3 + 1 + 4)
+
+  // A control is used: its name, and nothing of what was not sent before.
+  await sheet(page).locator('details.fold > summary').click()
+  await expect.poll(() => pressed(told), soon).toEqual(['card-words-fold'])
+  await page.waitForTimeout(2500)
+  expect(met(told).length, 'nothing was kept to be sent').toBe(4)
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
+// A first visit's line about its language: with a list of languages of the test's own, in which
+// German has shipped with an edition behind it and Finnish without one (made-up-languages.ts). The
+// site as it is shows the line to nobody.
+test.describe('a first visit\'s line about its language', () => {
+  const LIST = manyLanguages({ de: { state: 'shipped' }, fi: { state: 'shipped' } })
+  const line = (page: Page) => page.locator('app-first-visit .first-visit')
+  /** A visitor whose browser asks for `wanted`, shown the build with that list of languages. */
+  async function arrives(browser: Parameters<typeof counted>[0], baseURL: string, wanted: string[]) {
+    const told = await counted(browser, baseURL, { views: VIEWS })
+    await told.context.addInitScript(languages => Object.defineProperty(navigator, 'languages', { get: () => languages }), wanted)
+    const made = await withLanguages(told.context, LIST, {}, new URL(baseURL).origin)
+    const load = async () => {
+      const before = made.times()
+      await told.page.goto('./')
+      await expect(tiles(told.page).first()).toBeVisible()
+      expect(made.times(), 'the list of languages was put into the site\'s script').toBe(before + 1)
+    }
+    return { told, load }
+  }
+
+  test('each button of a first visit\'s line says that a button of the line was pressed, and after it which; the line itself says by which '
+    + 'of its two kinds it is drawn, and never the language', async ({ browser, baseURL }) => {
+    // The browser's language is shown by itself: the line says so and has two ways.
+    const { told, load } = await arrives(browser, baseURL, ['de-DE', 'de', 'en'])
+    const { page } = told
+    await load()
+    await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+    await expect(line(page).getByRole('button')).toHaveText(['English', 'Keep German'])
+    await expect.poll(() => met(told), soon).toEqual(['first-visit-line-shown'])
+    await line(page).getByRole('button', { name: 'English', exact: true }).click()
+    await expect(line(page)).toHaveCount(0)
+    await expect.poll(() => [...pressed(told), ...which(told)], soon).toEqual(['first-visit-way', 'first-visit-way-english'])
+    // Nothing is kept for a visitor who has not answered: the plain address shows the line again.
+    await load()
+    await expect.poll(() => met(told), soon).toEqual(['first-visit-line-shown'])
+    await line(page).getByRole('button', { name: 'Keep German', exact: true }).click()
+    await expect(line(page)).toHaveCount(0)
+    await expect.poll(() => [...pressed(told), ...which(told)], soon).toEqual(['first-visit-way', 'first-visit-way-kept'])
+    await page.waitForTimeout(1500)
+    expect(met(told), 'the line, once').toEqual(['first-visit-line-shown'])
+    await expectOnlyNames(told)
+    await leave(told)
+
+    // A language that has shipped without an edition or a reader is offered: the page is English, and the line has one way.
+    const offered = await arrives(browser, baseURL, ['fi-FI', 'fi', 'en'])
+    await offered.load()
+    await expect(offered.told.page.locator('html')).toHaveAttribute('lang', 'en')
+    await expect(line(offered.told.page).getByRole('button')).toHaveCount(1)
+    await expect.poll(() => met(offered.told), soon).toEqual(['first-visit-line-offered'])
+    await line(offered.told.page).getByRole('button').click()
+    await expect(line(offered.told.page)).toHaveCount(0)
+    await expect.poll(() => [...pressed(offered.told), ...which(offered.told)], soon).toEqual(['first-visit-way', 'first-visit-way-taken'])
+    await offered.told.page.waitForTimeout(1500)
+    expect(met(offered.told)).toEqual(['first-visit-line-offered'])
+
+    // The two kinds and the three ways are fixed words: no name of the line holds a language.
+    for (const visit of [told, offered.told])
+      for (const name of visit.arrived.map(address => new URL(address).searchParams.get('p')).filter(name => name.startsWith('first-visit-')))
+        expect(name).toMatch(/^first-visit-(line-(shown|offered)|way(-(english|kept|taken))?)$/)
+    expect(sorted([...told.met(), ...offered.told.met()].filter((name, at, all) => all.indexOf(name) === at))).toEqual(sorted(membersOf('first-visit-line')))
+    await expectOnlyNames(offered.told)
+    await leave(offered.told)
+  })
+
+  test('no line, and no name of it, for a browser set to English, for a language that is only listed, and on the build as it is', async ({ browser, baseURL }) => {
+    for (const wanted of [['en-GB', 'en'], ['sv-SE', 'sv', 'en']]) {
+      const { told, load } = await arrives(browser, baseURL, wanted)
+      await load()
+      await expect.poll(() => sinceLoad(told), soon).toContain('language-shown-en')
+      await told.page.waitForTimeout(1500)
+      expect(met(told), wanted[0]).toEqual([])
+      await leave(told)
+    }
+    // The build as it is, in a browser that asks for German: English alone has shipped.
+    const told = await counted(browser, baseURL)
+    await told.context.addInitScript(() => Object.defineProperty(navigator, 'languages', { get: () => ['de-DE', 'de', 'en'] }))
+    await told.page.goto('./')
+    await expect(tiles(told.page)).toHaveCount(18)
+    await expect.poll(() => sinceLoad(told), soon).toContain('language-shown-en')
+    await told.page.waitForTimeout(1500)
+    expect(met(told)).toEqual([])
+    await leave(told)
+  })
+})
+
+// The controls of a card's texts that are not printed and of a ruling that is shown in
+// translation: with a German of the test's own that says of some texts who wrote them and that
+// has a rulings file (translated-cards.ts). The site as it is shows none of them.
+test('a card\'s texts that are not printed and a ruling shown in translation: the note\'s mark, "Show the English text", '
+  + '"Suggest a better translation" and "English original" each say their own name, and nothing of the card or of a text', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL, { consent: 'denied' })
+  const { page, context } = told
+  await noTabs(page)
+  // The Eurasian Eagle-Owl: all four of its texts are not printed, and its page shows one ruling, which is given a translation.
+  const general = Object.values(json(join(SITE, 'assets', 'data', 'general.json'))) as { text: string }[]
+  const owl = json(join(SITE, 'assets', 'data', 'master.json')).find((card: { id: number }) => card.id === OWL)
+  const ruling = general[owl.additionalRulings[0]].text
+  const german = JSON.parse(languageFile('de', change()))
+  german.parameters['Translated rulings'] = { Value: true }
+  const made = await withLanguages(context, GERMAN_SHIPPED, { de: JSON.stringify(german) }, new URL(baseURL).origin)
+  await context.route('**/assets/data/rulings/de.json', route =>
+    route.fulfill({ json: { rulings: { [ruling]: { t: 'Zzz: eine Regel, die viele Karten teilen.', m: true } }, headings: {} } }))
+  await page.goto(`./card/${OWL}?lang=de`)
+  expect(made.times()).toBe(1)
+  await expect(sheet(page).locator('.sheet')).toBeVisible()
+  await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+
+  // The mark of the note on the card's texts, and in its box the button that shows the English text and a row's button to the form.
+  const note = sheet(page).locator('app-translation-note')
+  await expect(note.locator('button.mark')).toHaveCount(1)
+  await note.locator('button.mark').click()
+  await expect(note.locator('.box')).toBeVisible()
+  await note.locator('button.swap').click()
+  await note.locator('button.correction').first().click()
+  await page.keyboard.press('Escape')
+  // "English original" under the ruling that is shown in translation.
+  const original = sheet(page).locator('app-ruling-original button.toggle')
+  if (await sheet(page).locator('details.related').count()) await sheet(page).locator('details.related > summary').click()
+  await expect(original).toHaveCount(1)
+  await original.click()
+
+  await expect.poll(() => pressed(told), soon).toEqual(MORE_CONTROLS.translated)
+  await page.waitForTimeout(1500)
+  expect(pressed(told)).toEqual(MORE_CONTROLS.translated)
+  expect(which(told)).toEqual([])
+  // The form was asked for once, by the page's own way of opening a tab, and nothing of its address is in any request to the counter.
+  const asked = await tabs(page)
+  expect(asked.length).toBe(1)
+  expect(asked[0][0].startsWith(FORM_ADDRESS)).toBe(true)
+  for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(/Zzz|Uhu|owl|issues|github|Regel/i)
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
+// The other ways a result of Birdle goes out, each after a load of its own: the device's share
+// sheet, a share sheet that the visitor closes, and a browser that lets the text be neither
+// shared nor copied. The browser of the tests has no share sheet, so the page is given one.
+test('Share says how the result went out: by the share sheet, copied, or not at all; a share sheet that is closed is the press alone', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL, { more: ZONE })
+  const { page } = told
+  // The way of each load is the window's name, which a tab keeps over a load.
+  await told.context.addInitScript(() => {
+    const way = () => window.name
+    const share = () => way() === 'closed' ? Promise.reject(new DOMException('closed', 'AbortError')) : Promise.resolve()
+    Object.defineProperty(Navigator.prototype, 'share', { configurable: true, get: () => ['sheet', 'closed'].includes(way()) ? share : undefined })
+    Object.defineProperty(Navigator.prototype, 'canShare', { configurable: true, get: () => undefined })
+    Clipboard.prototype.writeText = () => way() === 'copied' ? Promise.resolve() : Promise.reject(new Error('refused'))
+  })
+  await openDaily(page)
+  await guess(page, answerOf()['Common name'])
+  await expect(reveal(page).locator('.result')).toBeVisible()
+  const ways: [string, string[]][] = [['sheet', ['sheet']], ['copied', ['copied']], ['failed', ['failed']], ['closed', []]]
+  for (const [way, said] of ways) {
+    await page.evaluate(name => { window.name = name }, way)
+    await page.reload()
+    await expect(reveal(page).locator('.result')).toBeVisible()
+    await reveal(page).locator('button.share').click()
+    await expect.poll(() => pressed(told), { message: way, ...soon }).toEqual(['birdle-share'])
+    await expect.poll(() => which(told), { message: way, ...soon }).toEqual(said.map(word => member('birdle-share', word)))
+    await page.waitForTimeout(1500)
+    expect(which(told), way).toEqual(said.map(word => member('birdle-share', word)))
+  }
+  expect(sorted(told.members())).toEqual(sorted(membersOf('birdle-share')))
+  for (const count of told.counts) expect(count.fields.p.replace(/^birdle-try-1-/, ''), count.url).not.toMatch(/[0-9]/)
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
+// A bird with a map of recorded sightings: no bird of the build has one yet, so the page is
+// answered with made-up maps (made-up-sightings.ts), each under the words "Made-up counts, not
+// data". A bird with the part and such a map has both maps, and one without the part the map of
+// sightings alone.
+test('the maps a bird\'s page has, with made-up maps of sightings: both for a bird with the part, the sightings alone for one without', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL)
+  const { page, context } = told
+  await serveMadeUp(context)
+  const birds = madeUp().birds.filter(bird => bird.view)
+  const [both, alone] = [birds.find(bird => bird.part), birds.find(bird => !bird.part)]
+  expect(both && alone, 'a made-up bird of each kind').toBeTruthy()
+  for (const [bird, maps] of [[both, 'both'], [alone, 'sightings']] as const) {
+    await page.goto(`./card/${bird.card}`)
+    await expect(sheet(page).locator('.sheet')).toBeVisible()
+    await expect.poll(() => met(told).filter(name => name.startsWith('view-bird-maps-')), { message: bird.bird, ...soon }).toEqual([member('view-bird-maps', maps)])
+    await page.waitForTimeout(1500)
+    expect(sorted(met(told)), bird.bird).toEqual(sorted(metBy({ ...cardOf(bird.card), maps })))
+  }
+  expect(told.controls()).toEqual([])
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
+// Nothing of what a page meets is told before the page was in sight, and what it met until then
+// is told once when it is first seen. And none of it is told where no visit is counted.
+test.describe('what a page meets is told only where a visit is, and not before it', () => {
+  test('a page that is not in sight says nothing of what it meets, and says it once when it is first seen', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL, { views: VIEWS })
+    const { page } = told
+    // A tab opened in the background. The test browser has no such tab, so the page is told it is one.
+    await told.context.addInitScript(() => {
+      let hidden = true
+      Object.defineProperty(Document.prototype, 'visibilityState', { get: () => hidden ? 'hidden' : 'visible' })
+      Object.assign(window, { comeToFront: () => { hidden = false; document.dispatchEvent(new Event('visibilitychange')) } })
+    })
+    await told.context.route('**/assets/data/species/en.json', route => route.abort('connectionrefused'))
+    await page.goto(`./card/${AVOCET}`)
+    await expect(sheet(page).locator('.sheet')).toBeVisible()
+    await page.evaluate(word => { setTimeout(() => { throw new Error(word) }) }, WORD)
+    await page.waitForTimeout(3000)
+    expect(told.arrived, 'counted while the page was not in sight').toEqual([])
+
+    await page.evaluate(() => (window as never as { comeToFront(): void }).comeToFront())
+    // The page's own three and, of what it met while nobody looked, as much as a page load says before a press: four in all.
+    await expect.poll(() => met(told).length, soon).toBe(4)
+    await page.waitForTimeout(2500)
+    expect(sorted(met(told)).slice(0, 4).every(name => [...metBy(cardOf(AVOCET)), 'error-file-species', 'error-app'].includes(name))).toBe(true)
+    expect(new Set(met(told)).size).toBe(4)
+    expect(told.errors).toEqual([WORD])
+    told.errors.length = 0
+    await expectOnlyNames(told)
+    await leave(told)
+  })
+
+  for (const shownAt of ['https://somebody.github.io/wingsearch/', 'http://localhost:4200/wingsearch/'])
+    test(`under another name (${new URL(shownAt).host}): no request to the counter, whatever the page meets`, async ({ browser, baseURL }) => {
+      const told = await counted(browser, baseURL, { shownAt, views: VIEWS })
+      const { page } = told
+      await told.context.route('**/assets/data/species/en.json', route => route.abort('connectionrefused'))
+      await page.goto(`./card/${AVOCET}`)
+      await expect(sheet(page).locator('.sheet')).toBeVisible()
+      await page.evaluate(word => { setTimeout(() => { throw new Error(word) }) }, WORD)
+      await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
+      await page.goto(`./${WORD}`)
+      await expect(tiles(page).first()).toBeVisible()
+      await page.goto(`./?find=${WORD}${WORD}`)
+      await page.waitForTimeout(2500)
+      expect(told.arrived).toEqual([])
+      told.errors.length = 0
+      await leave(told)
+    })
+})
+
+// The rules question page, while the site has it (src/app/store/rules-page.ts): a question that
+// has rested says that a question was asked and whether a ruling was close, and an example says
+// that an example was pressed. Without the page, src/app/count-told.spec.ts holds both.
+test('the rules question page: a question says whether a ruling was close, by one of two words, and an example that one was pressed; never the question', async ({ browser, baseURL }) => {
+  test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts): src/app/count-told.spec.ts holds what its field and its examples say')
+  const told = await counted(browser, baseURL)
+  const { page } = told
+  const finder = page.getByRole('dialog', { name: 'Rules questions' })
+  const box = finder.getByRole('textbox', { name: 'Ask a rules question' })
+  await page.goto('./rulings')
+  await box.pressSequentially('Can the Bronzed Cowbird hold any eggs?')
+  await expect.poll(() => [...pressed(told), ...which(told)], soon).toEqual(['rulings-asked', 'rulings-asked-found'])
+  await page.goto('./rulings')
+  await box.pressSequentially(`${WORD} ${WORD}`)
+  await expect.poll(() => [...pressed(told), ...which(told)], soon).toEqual(['rulings-asked', 'rulings-asked-nothing'])
+  await page.goto('./rulings')
+  await finder.locator('.finder-examples button').first().click()
+  await expect.poll(() => pressed(told), soon).toEqual(['rulings-example'])
+  for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(new RegExp(`${WORD}|cowbird|eggs`, 'i'))
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
+test('the tests of this file send every name of count-more.ts, every fixed name of what a page meets and every member of the three families beside them', () => {
+  // The controls: every name of count-more.ts is a name of the list, and none is there twice.
+  const controls = Object.values(MORE_CONTROLS).flat()
+  expect(new Set(controls).size).toBe(controls.length)
+  for (const name of [...controls, ...NOT_ON_THE_SITE]) expect(CONTROL_NAMES, name).toContain(name)
+  // The families: those of count-more.ts are families of the list.
+  for (const family of [...MORE_FAMILIES, ...FAMILIES_NOT_ON_THE_SITE]) expect(FAMILIES, family).toContain(family)
+  // What a page meets: each fixed name is waited for by a test above, and so is each member of the three families.
+  const here = [
+    'list-empty', 'address-unknown', 'error-app', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', 'view-fan-art',
+  ]
+  expect(sorted(here)).toEqual(sorted(STATE_NAMES))
+  const members = [
+    'first-visit-line-shown', 'first-visit-line-offered', 'view-bird-maps-both', 'view-bird-maps-range', 'view-bird-maps-sightings',
+    'view-bird-maps-none', ...['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'].map(kind => member('error-file', kind)),
+  ]
+  expect(sorted(members)).toEqual(sorted(MET_FAMILIES.flatMap(membersOf)))
+})

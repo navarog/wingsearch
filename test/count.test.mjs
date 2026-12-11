@@ -623,7 +623,8 @@ test('every name a template or a component hands over is a name of the list, wri
 // says which card it was, so a pick is both, and the test picks a card after a load of its own
 // and holds the field's name and, after it, the card's number.
 const SEVERAL_OF_ONE_NAME = [
-  ['src/app/app.component.html', 'link-footer', 9, 'every link of the footer says that a link of the footer was pressed, and after it which link'],
+  ['src/app/app.component.html', 'link-footer', 9, 'every link of the footer says that a link of the footer was pressed, and after it which link',
+    'e2e/count-met.spec.ts'],
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
   ['src/app/first-visit/first-visit.component.html', 'first-visit-way', 3, 'each button of a first visit\'s line says that a button of the line was pressed, and after it which', 'e2e/count-met.spec.ts'],
@@ -646,7 +647,7 @@ test('a template that puts one name on several elements is one of a list, and a 
     assert.ok(read(tests).includes(title), `${tests} has no test "${title} …", which is to press each element of ${file} that says ${name}`)
   // The test of the links tries as many links as those three templates have.
   const links = SEVERAL_OF_ONE_NAME.filter(([, name]) => name === 'link-source').reduce((sum, [, , count]) => sum + count, 0)
-  const kinds = /const kinds: \[string, number, \(\) => Promise<unknown>\]\[\] = \[\n([\s\S]*?)\n {4}\]\n/.exec(spec)
+  const kinds = /const kinds: \[string, number, \(\) => Promise<unknown>, string\]\[\] = \[\n([\s\S]*?)\n {4}\]\n/.exec(spec)
   assert.ok(kinds, 'the test of the links has its list of kinds')
   assert.equal(kinds[1].split('\n').filter(line => /^ {6}\['/.test(line)).length, links, 'the kinds of link the test presses, against the links of the three templates')
 })

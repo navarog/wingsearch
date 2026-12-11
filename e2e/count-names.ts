@@ -98,19 +98,48 @@ export const isCard = (name: string) => /^view-card-(bird|hummingbird|bonus)$/.t
 /** Whether it says which language the site is shown in. */
 export const isLanguage = (name: string) => MEMBERS.get(name) === 'language-shown'
 
-/** A card as the count names its page: its kind, its number, and whether its page ends with the part about the bird. */
-export interface Drawn { kind: 'bird' | 'hummingbird' | 'bonus', number: number, part: boolean }
-const withPart = json('src/assets/data/bird-side/index.json').birds
+/**
+ * A card as the count names its page: its kind, its number, and whether its page ends with the
+ * part about the bird. And what the page of a bird or a hummingbird meets without a press: a
+ * historical plate or none, a picture in its "Fan art" part (Robbie's drawing or a player's), and
+ * which maps it has (the range map of the part about the bird, the map of recorded sightings).
+ */
+export interface Drawn {
+  kind: 'bird' | 'hummingbird' | 'bonus', number: number, part: boolean
+  plate: boolean, fanArt: boolean, maps: 'both' | 'range' | 'sightings' | 'none'
+}
+const withPart: Record<string, string> = json('src/assets/data/bird-side/index.json').birds
+const packs: Record<string, number[]> = json('src/assets/data/extra-assets.json')
+const players = Object.keys(json('src/assets/data/community-art.json').pictures).map(Number)
+const sightings: Record<string, unknown> = json('src/assets/data/bird-sightings/index.json').birds ?? {}
+/** Whether the part about that bird has a range map, as the page reads it from the part's own markup (src/app/count-part.ts). */
+const rangeMap = (scientific: string) => Object.hasOwn(withPart, scientific)
+  && (json(`src/assets/data/bird-side/${withPart[scientific]}.json`).part as string).includes('<div class="sx-map"')
+const mapsOf = (range: boolean, seen: boolean): Drawn['maps'] => range && seen ? 'both' : range ? 'range' : seen ? 'sightings' : 'none'
 const CARDS = new Map<number, Drawn>((['bird', 'hummingbird', 'bonus'] as const).flatMap(kind =>
   json(`src/assets/data/${{ bird: 'master', hummingbird: 'hummingbirds', bonus: 'bonus' }[kind]}.json`)
-    .map((card: { id: number, 'Scientific name'?: string }) =>
-      [card.id, { kind, number: card.id, part: kind !== 'bonus' && Object.hasOwn(withPart, card['Scientific name']) }] as const)))
+    .map((card: { id: number, 'Scientific name'?: string }) => {
+      const scientific = card['Scientific name']
+      const drawn: Drawn = {
+        kind, number: card.id, part: kind !== 'bonus' && Object.hasOwn(withPart, scientific),
+        plate: kind !== 'bonus' && packs.plates.includes(card.id),
+        fanArt: kind !== 'bonus' && (packs.robbie.includes(card.id) || players.includes(card.id)),
+        maps: kind === 'bonus' ? 'none' : mapsOf(rangeMap(scientific), Object.hasOwn(sightings, scientific)),
+      }
+      return [card.id, drawn] as const
+    })))
 /** The card with this number, as the card data and the list of the birds that have the part say it. The app's own is `cardOf` in count-families.ts. */
 export const cardOf = (number: number): Drawn => {
   const card = CARDS.get(number)
   if (!card) throw new Error(`the card data has no card ${number}`)
   return card
 }
+/**
+ * The names the page of a card says of what it meets without a press, the first time it is drawn after a page load: a plate or
+ * none, a picture of fan art, and its maps. None for a bonus card. (The app's own are `tellStates` and `holds` in count.service.ts.)
+ */
+export const metBy = (card: Drawn): string[] => card.kind === 'bonus' ? []
+  : [card.plate ? 'view-plate' : 'view-no-plate', ...(card.fanArt ? ['view-fan-art'] : []), `view-bird-maps-${card.maps}`]
 /** Every card of a kind, in the data's order. */
 export const cardsOf = (kind: Drawn['kind']): Drawn[] => [...CARDS.values()].filter(card => card.kind === kind)
 

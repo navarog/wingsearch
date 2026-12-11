@@ -754,7 +754,9 @@ export class DailyPageComponent {
     const navigator = this.document.defaultView.navigator
     this.shareFallback.set('')
     let note = ''
-    // How the result went out, for the count: one of three words, and nothing of the result.
+    // How the result went out, for the count: one of three words, and nothing of the result. The
+    // press itself is counted by the button, as it always was, so a share sheet that the visitor
+    // closed is a press and no way.
     let way: ShareWay = 'failed'
     try {
       if (typeof navigator.share === 'function' && (!navigator.canShare || navigator.canShare({ text }))) {

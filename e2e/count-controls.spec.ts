@@ -6,7 +6,8 @@ import { RULES_PAGE } from '../src/app/store/rules-page'
 import {
   ANATOMIST, AVOCET, HABITATS, KINDS, ROBIN, ROWS, SETS, SLIDERS, birdPage, birdPart, birdle, list, listens, panel, pickSets, slide, staysHere,
 } from './controls-walk'
-import { cardOf, cardsOf, isCard, isMember, isUse, isView, member } from './count-names'
+import { MORE_CONTROLS, NOT_ON_THE_SITE } from './count-more'
+import { cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, isView, member } from './count-names'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, guessBox, helpSheet, reveal } from './daily'
 import { test, expect, languageButton, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
@@ -45,8 +46,6 @@ const PANEL = [
 // and after the first a link to a card under a ruling. The link to the rules question page is on the list, and is pressed,
 // only while the site has that page (src/app/store/rules-page.ts).
 const LIST = ['link-source', 'card-link', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'link-source', ...(RULES_PAGE ? ['rules-link'] : [])]
-/** The names no control of the site sends as it is: the link to the rules question page, while the site has no such page. */
-const NOT_ON_THE_SITE = RULES_PAGE ? [] : ['rules-link']
 const PAGE = (phone: boolean) => ['card-words-fold', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit']
 const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
 const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
@@ -64,6 +63,11 @@ const sent = (told: Counted, names: string[]) => expect.poll(told.controls, { ti
 const sinceLoad = (told: Counted, which = false) => {
   const all = told.arrived.map(address => new URL(address).searchParams.get('p'))
   return all.slice(all.lastIndexOf('/') + 1).filter(name => which ? isMember(name) && /^(filter|bonus)-/.test(name) : CONTROL_NAMES.includes(name))
+}
+/** Which one of a control's own things each press since the last page load was: no card's own name, no language and nothing a page met by itself. */
+const whichSince = (told: Counted) => {
+  const all = told.arrived.map(address => new URL(address).searchParams.get('p'))
+  return all.slice(all.lastIndexOf('/') + 1).filter(name => isMember(name) && !isCard(name) && !isLanguage(name) && !isMet(name))
 }
 
 /**
@@ -92,12 +96,15 @@ async function expectOnlyNames(told: Counted) {
 }
 
 test('the walks of this file send every name of the list between them, and the map\'s test and the spreadsheet\'s the last two', () => {
-  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP, SHEET])
-  // Every name of the list but one that no control of the site sends as it is (the link to a page the site does not have).
+  // The controls that came after these walks were written (the footer's links, the cookie question's answers, the picker's
+  // field, a first visit's line and so on) are pressed by the tests of count-met.spec.ts, which holds itself to this list of them.
+  const elsewhere = Object.values(MORE_CONTROLS).flat()
+  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP, SHEET, ...elsewhere])
+  // Every name of the list but those that no control of the site sends as it is (the link to a page the site does not have, and that page's own).
   expect([...walked].sort()).toEqual(CONTROL_NAMES.filter(name => !NOT_ON_THE_SITE.includes(name)).sort())
   // The fold of the related rulings is a phone's: a wide page shows those rulings open.
-  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET]).has(name)))
-    .toEqual(['related-rulings-fold', ...NOT_ON_THE_SITE])
+  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET, ...elsewhere]).has(name)).sort())
+    .toEqual(['related-rulings-fold', ...NOT_ON_THE_SITE].sort())
 })
 
 // One walk through every control of a screen, as a visitor with a pointer makes it, two buttons of
@@ -272,34 +279,44 @@ test.describe('every button of a row says the row\'s name', () => {
       await expect(line).toHaveText(begins)
       await line.locator('a').click()
     }
-    const kinds: [string, number, () => Promise<unknown>][] = [
-      ['the scan of a plate whose page names no holder, under the plate', ROBIN, () => pressScan(under.locator('.source'), /^Source: /)],
-      ['the scan of a plate whose page names a holder, under the plate', AVOCET, () => pressScan(under.locator('.source'), /^Scan: /)],
-      ['the licence of a plate\'s scan, under the plate', AVOCET, () => under.locator('.licence a:not(.offered)').click()],
-      ['the licence a plate\'s picture is offered under, under the plate', SHARE_ALIKE, () => under.locator('.licence a.offered').click()],
+    // After the link's name each says which kind of source it was, by one of the code's fixed words: a scan, a licence, fan art.
+    const kinds: [string, number, () => Promise<unknown>, string][] = [
+      ['the scan of a plate whose page names no holder, under the plate', ROBIN, () => pressScan(under.locator('.source'), /^Source: /), 'scan'],
+      ['the scan of a plate whose page names a holder, under the plate', AVOCET, () => pressScan(under.locator('.source'), /^Scan: /), 'scan'],
+      ['the licence of a plate\'s scan, under the plate', AVOCET, () => under.locator('.licence a:not(.offered)').click(), 'licence'],
+      ['the licence a plate\'s picture is offered under, under the plate', SHARE_ALIKE, () => under.locator('.licence a.offered').click(), 'licence'],
       ['the credit of Robbie\'s drawing', AVOCET, async () => {
         await expect(fanArt.locator('a')).toHaveCount(1)
         await fanArt.locator('.by a').click()
-      }],
-      ['a player\'s name', ROBIN, () => fanArt.locator('.by a').last().click()],
-      ['the licence of a player\'s picture', ROBIN, () => fanArt.locator('.terms a').click()],
-      ['the scan of a plate whose page names a holder, in the list of credits', AVOCET, async () => pressScan((await rowOf('American Avocet')).locator('.source'), /^Scan: /)],
-      ['the scan of a plate whose page names no holder, in the list of credits', AVOCET, async () => pressScan((await rowOf('American Robin')).locator('.source'), /^Source: /)],
-      ['the licence of a plate\'s scan, in the list of credits', AVOCET, async () => (await rowOf('American Avocet')).locator('.licence a:not(.offered)').click()],
+      }, 'fan-art'],
+      ['a player\'s name', ROBIN, () => fanArt.locator('.by a').last().click(), 'fan-art'],
+      ['the licence of a player\'s picture', ROBIN, () => fanArt.locator('.terms a').click(), 'licence'],
+      ['the scan of a plate whose page names a holder, in the list of credits', AVOCET,
+        async () => pressScan((await rowOf('American Avocet')).locator('.source'), /^Scan: /), 'scan'],
+      ['the scan of a plate whose page names no holder, in the list of credits', AVOCET,
+        async () => pressScan((await rowOf('American Robin')).locator('.source'), /^Source: /), 'scan'],
+      ['the licence of a plate\'s scan, in the list of credits', AVOCET,
+        async () => (await rowOf('American Avocet')).locator('.licence a:not(.offered)').click(), 'licence'],
       ['the licence a plate\'s picture is offered under, in the list of credits', SHARE_ALIKE,
-        async () => (await rowOf(SHARE_ALIKE_BIRD)).locator('.licence a.offered').click()],
+        async () => (await rowOf(SHARE_ALIKE_BIRD)).locator('.licence a.offered').click(), 'licence'],
     ]
+    // The list of credits is opened by a button that is counted too, under a name of its own, before the link in it is pressed.
+    const said = (kind: string) => [...(/in the list of credits$/.test(kind) ? ['plate-credits'] : []), 'link-source']
     // Every kind is tried, and the kinds that said something else are named together.
     const heard: Record<string, string[]> = {}
-    for (const [kind, card, press] of kinds) {
+    const which: Record<string, string[]> = {}
+    for (const [kind, card, press, source] of kinds) {
       madeUp = card === SHARE_ALIKE
       await page.goto(`./card/${card}`)
       await expect(sheet.locator('.sheet')).toBeVisible()
       await press()
-      await expect.poll(() => sinceLoad(told), { timeout: 5_000 }).toEqual(['link-source']).catch(() => undefined)
+      await expect.poll(() => sinceLoad(told), { timeout: 5_000 }).toEqual(said(kind)).catch(() => undefined)
+      await expect.poll(() => whichSince(told), { timeout: 5_000 }).toEqual([member('link-source', source)]).catch(() => undefined)
       heard[kind] = sinceLoad(told)
+      which[kind] = whichSince(told)
     }
-    expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, ['link-source']])))
+    expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, said(kind)])))
+    expect(which).toEqual(Object.fromEntries(kinds.map(([kind, , , source]) => [kind, [member('link-source', source)]])))
     await expectOnlyNames(told)
     await leave(told)
   })
@@ -337,36 +354,41 @@ test('every link to a card on the rules question page says the link\'s name afte
 
 // A bird's page has two links to a form of the site's repository: on a bird without the part about
 // the bird the way to propose one, and after the part of a bird that has it the way to correct it.
-// Neither has a name in the list, so a press on either says nothing. The second stands inside the
-// part's own element, whose one listener tells the count of a press on a link of the part: left to
-// that listener it was a link that leaves the site, and was counted as a source.
-test('the two links of a bird\'s page that lead to a form say nothing: the way to propose the part about the bird, and the way to correct it, which stands inside the part', async ({ browser, baseURL }) => {
+// The two have one name, and after it each says which of the two forms it leads to. (They had no
+// name, and said nothing, until the count was told of the links that leave the site by their kind.)
+// The second stands inside the part's own element, whose one listener tells the count of a press on
+// a link of the part: left to that listener it was a link that leaves the site, and was counted as
+// a source, which it is not.
+test('the two links of a bird\'s page that lead to a form each say the form\'s name and which form: the way to propose the part about the bird, and the way to correct it, which stands inside the part and is no source', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL)
   const { page } = told
   await staysHere(told.context)
   const [withPart, without] = [cardsOf('bird').find(card => card.part), cardsOf('bird').find(card => !card.part)]
-  const kinds: [string, number, Locator][] = [
-    ['the way to correct the part, after it', withPart.number, page.locator('app-bird-side app-correct-page a')],
-    ['the way to propose the part, on a bird without it', without.number, page.locator('app-propose-page a')],
+  const kinds: [string, number, Locator, string][] = [
+    ['the way to correct the part, after it', withPart.number, page.locator('app-bird-side app-correct-page a'), 'correct'],
+    ['the way to propose the part, on a bird without it', without.number, page.locator('app-propose-page a'), 'propose'],
   ]
   const heard: Record<string, string[]> = {}
-  for (const [kind, card, link] of kinds) {
+  for (const [kind, card, link, form] of kinds) {
     await page.goto(`./card/${card}`)
     await expect(link, kind).toBeVisible()
     await link.click()
-    // A control's name leaves at its press, or a second and a tenth later where the page's own names have just left.
-    await page.waitForTimeout(2500)
-    heard[kind] = sinceLoad(told)
+    // A control's name leaves at its press, or a second and a tenth later where the page's own names have just left,
+    // and which one it was after that.
+    await expect.poll(() => whichSince(told), { timeout: 10_000 }).toEqual([member('bird-page-form', form)]).catch(() => undefined)
+    await page.waitForTimeout(1500)
+    heard[kind] = [...sinceLoad(told), ...whichSince(told)]
   }
-  expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, []])))
+  expect(heard).toEqual(Object.fromEntries(kinds.map(([kind, , , form]) => [kind, ['bird-page-form', member('bird-page-form', form)]])))
 
-  // The part's listener still hears the part: a source at its end, pressed after the line, is told.
+  // The part's listener still hears the part: a source at its end, pressed after the line, is told, as a source of the part.
   await page.goto(`./card/${withPart.number}`)
   const part = page.locator('app-bird-side')
   await expect(part.locator('app-correct-page a')).toBeVisible()
   await part.locator('app-correct-page a').click()
   await part.locator('main a[target="_blank"]:not(nav.sx-links a):visible').last().click()
-  await expect.poll(() => sinceLoad(told), { timeout: 10_000 }).toEqual(['link-source'])
+  await expect.poll(() => sinceLoad(told), { timeout: 10_000 }).toEqual(['bird-page-form', 'link-source'])
+  await expect.poll(() => whichSince(told), { timeout: 10_000 }).toEqual([member('bird-page-form', 'correct'), member('link-source', 'bird-part')])
   await expectOnlyNames(told)
   await leave(told)
 })
@@ -380,8 +402,14 @@ test('Birdle\'s three buttons that open a sheet each say the sheet\'s name after
   const told = await counted(browser, baseURL, { more: ZONE })
   const { page } = told
   await page.clock.install({ time: at() })
-  /** Everything that arrived at the counter, by what it names, in the order the browser sent it. */
-  const everything = () => told.arrived.map(address => new URL(address).searchParams.get('p'))
+  /**
+   * Everything that arrived at the counter, by what it names, in the order the browser sent it, but for which sheet it was:
+   * that name follows the button's own in a later turn, behind a guess that was made meanwhile, and is held by itself below.
+   */
+  const everything = () => told.arrived.map(address => new URL(address).searchParams.get('p')).filter(name => !isMember(name) || isLanguage(name))
+  /** Which sheet each button opened, by the fixed word the code has for it. It is waited for before the page is loaded again, which would take it away. */
+  const sheets = (...names: string[]) => expect.poll(told.members, { message: 'which sheet it was', timeout: 10_000 })
+    .toEqual(names.map(name => member('birdle-sheet', name)))
   const loadBirdle = async () => {
     await page.goto('./birdle')
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
@@ -395,6 +423,7 @@ test('Birdle\'s three buttons that open a sheet each say the sheet\'s name after
   await page.locator('app-daily-page .open-help').click()
   await expect(helpSheet(page).locator('button.done')).toHaveText('Close')
   await expect.poll(everything, { message: '"How to play"', timeout: 10_000 }).toEqual([...loaded, 'birdle-sheet'])
+  await sheets('how-to-play')
 
   await loadBirdle()
   await page.locator('app-daily-page .open-stats').click()
@@ -405,11 +434,13 @@ test('Birdle\'s three buttons that open a sheet each say the sheet\'s name after
   await expect(reveal(page).locator('.result')).toBeVisible()
   const solved = [...loaded, 'birdle-sheet', ...loaded, 'birdle-sheet', 'birdle-try-1-successful']
   await expect.poll(everything, { message: 'a guess after a control', timeout: 10_000 }).toEqual(solved)
+  await sheets('how-to-play', 'results')
 
   await loadBirdle()
   await reveal(page).locator('button.results').click()
   await page.locator('app-daily-stats .done').click()
   await expect.poll(everything, { message: '"Your results"', timeout: 10_000 }).toEqual([...solved, ...loaded, 'birdle-sheet'])
+  await sheets('how-to-play', 'results', 'your-results')
   await page.waitForTimeout(1500)
   expect(everything()).toEqual([...solved, ...loaded, 'birdle-sheet'])
   await expectOnlyNames(told)
@@ -603,9 +634,11 @@ test.describe('what is never in a name', () => {
     await source.click()
     // Four requests leave in a second, so a name can wait for its turn, and a page that is left for
     // another takes with it what still waits: everything of this page has left before the next is loaded.
+    // The picker's field says that something typed into it found a language, by one fixed name, and the pick says that a
+    // language was picked and after it which: the site's code for it. Neither holds a letter of what was typed.
     const onTheList = [
-      'search-typed', 'filters-opened', 'bonus-filter', 'filter-wingspan', 'filter-reset', 'language-opened', 'card-opened-bird', 'card-link',
-      'link-source',
+      'search-typed', 'filters-opened', 'bonus-filter', 'filter-wingspan', 'filter-reset', 'language-opened', 'language-searched',
+      'language-picked', 'card-opened-bird', 'card-link', 'link-source',
     ]
     await sent(told, onTheList)
     const drawn = [...new Set([182, Number(other)])].map(number => member(`view-card-${cardOf(number).kind}`, number))
@@ -627,7 +660,8 @@ test.describe('what is never in a name', () => {
       await expect(tiles(page).first()).toBeVisible()
       await expect(page.getByRole('dialog')).toHaveCount(0)
     }
-    const afterTheQuestion = [...onTheList, ...(RULES_PAGE ? ['link-source'] : [])]
+    // With the rules question page: that a question was asked, by whether a ruling was close, and the source of a result.
+    const afterTheQuestion = [...onTheList, ...(RULES_PAGE ? ['rulings-asked', 'link-source'] : [])]
     await sent(told, afterTheQuestion)
     await expect.poll(() => told.languages().length, { timeout: 10_000 }).toBe(3)
 
@@ -643,10 +677,13 @@ test.describe('what is never in a name', () => {
     // What was told of all that: which controls, and of the site's own things which one.
     expect(told.controls()).toEqual(afterTheQuestion)
     await expectOnlyNames(told)
-    // The bonus card that was picked, by its number, and what the typing in the search field came to: one of four words.
+    // The bonus card that was picked, by its number, the language that was picked, by its code, and the kind of source
+    // that was pressed, a ruling's; and what the typing in the search field came to: one of four words.
     const which = told.members()
-    expect(which.filter(name => !name.startsWith('search-typed-'))).toEqual([member('bonus-filter', ANATOMIST)])
+    expect(which.filter(name => !/^(search-typed|rulings-asked)-/.test(name)))
+      .toEqual([member('bonus-filter', ANATOMIST), member('language-picked', 'de'), ...Array(RULES_PAGE ? 2 : 1).fill(member('link-source', 'ruling'))])
     for (const name of which.filter(name => name.startsWith('search-typed-'))) expect(name).toMatch(/^search-typed-(text|names|sentence|nothing)$/)
+    for (const name of which.filter(name => name.startsWith('rulings-asked-'))) expect(name).toMatch(/^rulings-asked-(found|nothing)$/)
     // The cards whose pages were drawn, each by its number and once, and no card of Birdle's: not the bird that was guessed.
     expect(told.cards()).toEqual(drawn)
     // The language the site was shown in: English at each load (nothing is kept for a visitor who has not answered), and German once it was picked.
@@ -936,20 +973,27 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   // page, or without that page the page of the card the fourth press's link leads to: the router
   // arrives between two presses of one moment), by their fixed names: none of them
   // took a control's place. Then what says which one, in the order it came: the cards by their own
-  // names, and which one each control was, for the eight that have such a name, in the order of the presses.
+  // names, and which one each control was, for the nine that have such a name, in the order of the presses
+  // (the first press was the source of a ruling, which says of itself that it is a ruling's).
   const which = [
+    member('link-source', 'ruling'),
     member('filter-power', 'pink'), member('filter-food', 'fish'), member('filter-nest', 'bowl'), member('filter-beak', 'left'),
     member('filter-packs', 'promoUK'), member('filter-card-kinds', 'bonuses'), member('filter-habitats', 'wetland'),
     member('filter-expansions', 'americas'),
   ]
   const after = () => left.slice(20).map(({ name }) => name)
-  await expect.poll(() => after().filter(name => !isView(name) && !isCard(name)), { timeout: 15_000 }).toEqual(which)
+  await expect.poll(() => after().filter(name => !isView(name) && !isCard(name) && !isMet(name)), { timeout: 15_000 }).toEqual(which)
   await page.waitForTimeout(1500)
   const screens = after().filter(isView)
   expect(screens, 'the screens that were drawn').toContain(RULES_PAGE ? 'view-rulings' : 'view-card-bird')
   if (!RULES_PAGE) expect(screens, 'no screen of a page the site does not have').not.toContain('view-rulings')
   expect(after().slice(0, screens.length), 'the screens first: no name that says which one before a screen\'s fixed name').toEqual(screens)
-  expect(after().slice(screens.length).filter(name => !isCard(name)), 'which one each control was, in the order of the presses').toEqual(which)
+  expect(after().slice(screens.length).filter(name => !isCard(name) && !isMet(name)), 'which one each control was, in the order of the presses').toEqual(which)
+  // What the pages of the cards met without a press (a plate or none, a picture of fan art, their maps) left last of all: none
+  // of it took the turn of a control, of a screen or of a name that says which one.
+  const met = after().filter(isMet)
+  expect(met.length, 'what the cards\' pages met').toBeGreaterThan(0)
+  expect(after().slice(-met.length), 'what a page met leaves after everything else').toEqual(met)
   for (let first = 0; first + 4 < left.length; first++)
     expect(left[first + 4].at - left[first].at, `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
   await expectOnlyNames(told)
