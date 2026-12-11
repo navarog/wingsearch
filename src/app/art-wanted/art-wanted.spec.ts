@@ -3,6 +3,7 @@ import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { provideHttpClient } from '@angular/common/http'
 import { provideHttpClientTesting } from '@angular/common/http/testing'
 import { MAT_DIALOG_DATA, MatDialog } from '@angular/material/dialog'
+import { Router } from '@angular/router'
 import { RouterTestingModule } from '@angular/router/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { Observable, Subject, of } from 'rxjs'
@@ -10,6 +11,9 @@ import { AnalyticsService } from '../analytics.service'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { BirdCardComponent } from '../bird-card/bird-card.component'
 import { CardPageData } from '../bird-card/card-page-dialog'
+import { CountSearch } from '../count-search'
+import { CountDirective } from '../count.directive'
+import { CountService } from '../count.service'
 import { PART_SHEET_LOADER } from '../bird-side/bird-side.service'
 import { BirdSightingsService } from '../bird-sightings/bird-sightings.service'
 import { DisplayComponent } from '../display/display.component'
@@ -185,7 +189,7 @@ describe('ArtWantedComponent', () => {
 
     expect(el.querySelector('img, picture, svg, mat-icon, button, input')).toBeNull()
     expect(Array.from(el.querySelectorAll('*')).map(part => part.localName)).toEqual(['a', 'span'])
-    expect(el.querySelector('[appAnalyticsEvent], [appanalyticsevent]')).toBeNull()
+    expect(el.querySelector('[appAnalyticsEvent], [appanalyticsevent], [appCount], [appcount]')).toBeNull()
     // On the English site nothing says a language.
     expect(el.querySelector('[lang], [dir]')).toBeNull()
   })
@@ -300,12 +304,16 @@ describe('the list', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      imports: [RouterTestingModule],
+      // The directive that tells the count without cookies of a press is at work, as on the site:
+      // a card's control carries it, and the sign beside the control does not.
+      imports: [RouterTestingModule, CountDirective],
       declarations: [DisplayComponent, ArtWantedComponent, TranslatePipe, ...WORDS],
       providers: [
         TranslatePipe,
         provideMockStore({ initialState: state() }),
         { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['sendEvent']) },
+        { provide: CountService, useValue: jasmine.createSpyObj('CountService', ['used']) },
+        { provide: CountSearch, useValue: jasmine.createSpyObj('CountSearch', ['typed']) },
         { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -384,6 +392,24 @@ describe('the list', () => {
 
     expect(told).not.toHaveBeenCalled()
     expect(booby.querySelector('app-art-wanted [appAnalyticsEvent], app-art-wanted[appAnalyticsEvent]')).toBeNull()
+  })
+
+  it('tells the count without cookies nothing of the sign, beside a card whose own press is counted', () => {
+    const [booby] = draw()
+    const used = TestBed.inject(CountService).used as jasmine.Spy
+    // The card's control leads to the card's address: the spec's router is not asked to go there.
+    spyOn(TestBed.inject(Router), 'navigateByUrl').and.resolveTo(true)
+    const link = booby.querySelector<HTMLAnchorElement>('app-art-wanted a')
+    link.addEventListener('click', event => event.preventDefault())
+
+    link.click()
+
+    expect(used).not.toHaveBeenCalled()
+    expect(booby.querySelector('app-art-wanted [appCount], app-art-wanted[appCount]')).toBeNull()
+    // The control beside the sign is heard, so the count is listening in this tile: the sign's
+    // press is not the card's.
+    booby.querySelector<HTMLElement>('mat-card').click()
+    expect(used.calls.allArgs()).toEqual([['card-opened-bird']])
   })
 })
 

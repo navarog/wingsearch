@@ -10431,7 +10431,9 @@ It is shown to a visitor whose display is the historical plates, in the list and
   the link's name holds the bird's name in the visitor's language,
   so the mark cannot stand on the link.
   `i18n/README.md` tells translators what the sign is, and to promise nothing in it.
-- **Nothing is counted**: the sign carries no `appAnalyticsEvent` and sends no event when it is pressed, and the count without cookies is told nothing of it.
+- **Nothing is counted**: the sign carries no `appAnalyticsEvent` and no `appCount`, stands inside no element that carries one, and sends no event when it is pressed.
+  The count without cookies is told nothing of it.
+  The card beside it is counted when it is opened, and so is a press on the link of the "Fan art" part, which leads to the same form.
 
 ### The AI-made pack is for a local build only
 
