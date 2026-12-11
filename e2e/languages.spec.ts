@@ -1,6 +1,6 @@
 import { Locator } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage } from './fixtures'
-import { PUZZLE, PUZZLE_ROW, QUESTION, SAYS } from './count-lines'
+import { QUESTION } from './count-lines'
 import { workbookFile, workbooksAlone } from './workbook-only'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
@@ -18,19 +18,14 @@ const languageFiles = (requests: string[]) =>
   requests.filter(url => /\/assets\/data\/i18n\//.test(url)).map(url => new URL(url).pathname.split('/').pop())
 
 /**
- * The sentences of the cookie question's line about the count that the German file has no words
- * for, as this build shows them: in English. The line's sentences are rows of their own, and a
- * build says the ones its two count lines switch on (count-lines.ts), so this follows the file
- * and the build: it is no sentence on a site that counts nothing, and none once German has them all.
+ * The texts of the cookie question that the German file has no words for, as this build shows
+ * them: in English. The question is its one line and its two choices, each a row of the file, so
+ * this follows the file: it is no text while German has all three.
  */
 function englishInTheGermanQuestion(): string[] {
+  // German's file as its workbook alone has it, which is how this test is answered the file.
   const { other } = workbookFile('de')
-  return SAYS.sentences.filter(sentence => {
-    const row = sentence === PUZZLE ? PUZZLE_ROW : sentence
-    const translated = other[row]?.Translated
-    // A translation that has lost the place of the puzzle's name is not used.
-    return !translated || translated.includes('{name}') !== row.includes('{name}')
-  })
+  return [QUESTION, 'Accept', 'Decline'].filter(text => !other[text]?.Translated)
 }
 
 test('the page says which language it is shown in, and marks what is English inside another one', async ({ page, context }) => {
@@ -47,8 +42,7 @@ test('the page says which language it is shown in, and marks what is English ins
   await expect(html).toHaveAttribute('lang', 'de')
   await expect(html).toHaveAttribute('dir', 'ltr')
   // What the German file has is German and unmarked: the cookie question and the cards' names.
-  // Of the question, the one thing German can lack is a sentence about the count, and each such
-  // sentence says for itself that it is English.
+  // A text of the question that German lacks says for itself that it is English.
   await expect(page.locator('app-consent')).not.toContainText(QUESTION)
   const english = englishInTheGermanQuestion()
   const marked = page.locator('app-consent [lang]')
