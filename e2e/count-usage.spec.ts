@@ -131,28 +131,37 @@ for (const [consent, who] of WHO) {
         await leave(told)
       })
 
-    test('a screen that an address opens says its name as one that a press opens: every kind of page, and an address that names no card',
-      async ({ browser, baseURL }) => {
+    // Two tests, the loop around the test: a load with its names takes about a second and a half,
+    // and as one test the thirteen addresses took 20 to 22 s of the 30 s every test has (10 and 11
+    // Dec 2026, on a busy machine).
+    type Load = [string, string[], string]
+    const of = (kind: Drawn['kind'], part: boolean) => cardsOf(kind).find(card => card.part === part)
+    const ADDRESSES: [string, number, () => Load[]][] = [
+      ['the list, every kind of card, and a card\'s address with a view', 7, () => [
+        ['./', ['view-list'], 'the list'],
+        ...[of('bird', true), of('bird', false), of('hummingbird', true), of('hummingbird', false), of('bonus', false)].filter(Boolean)
+          .map((card): Load =>
+            [`./card/${card.number}`, pageOf(card), `the ${card.kind} card ${card.number}, ${card.part ? 'with' : 'without'} the part about the bird`]),
+        // A card's address with a view after it: the card, and nothing of the view.
+        [`./card/${of('bird', true).number}?find=heron&food=fish&nest=bowl&lang=en#range`, pageOf(of('bird', true)), 'a card\'s address with a view'],
+      ]],
+      ['the rules question page, Birdle, and an address that names no card', 6, () => [
+        ['./rulings', ['view-rulings'], 'the rules question page'],
+        ['./rulings?ask=cowbird%20egg', ['view-rulings'], 'the rules question page with a question'],
+        // Birdle has its own line, and no name of a screen.
+        ['./birdle', [], 'Birdle'],
+        // An address that names no card, and one the site has no page for: the list, which is what the app shows there.
+        ['./card/99999', ['view-list'], 'a card\'s address with a number no card has'],
+        [`./card/${WORD}`, ['view-list'], 'a card\'s address with a word for a number'],
+        [`./${WORD}`, ['view-list'], 'an address the site has no page for'],
+      ]],
+    ]
+    for (const [which, many, addresses] of ADDRESSES)
+      test(`a screen that an address opens says its name as one that a press opens: ${which}`, async ({ browser, baseURL }) => {
         const told = await visitor(browser, baseURL)
         const { page } = told
-        const of = (kind: Drawn['kind'], part: boolean) => cardsOf(kind).find(card => card.part === part)
-        const loads: [string, string[], string][] = [
-          ['./', ['view-list'], 'the list'],
-          ...[of('bird', true), of('bird', false), of('hummingbird', true), of('hummingbird', false), of('bonus', false)].filter(Boolean)
-            .map((card): [string, string[], string] =>
-              [`./card/${card.number}`, pageOf(card), `the ${card.kind} card ${card.number}, ${card.part ? 'with' : 'without'} the part about the bird`]),
-          ['./rulings', ['view-rulings'], 'the rules question page'],
-          ['./rulings?ask=cowbird%20egg', ['view-rulings'], 'the rules question page with a question'],
-          // Birdle has its own line, and no name of a screen.
-          ['./birdle', [], 'Birdle'],
-          // An address that names no card, and one the site has no page for: the list, which is what the app shows there.
-          ['./card/99999', ['view-list'], 'a card\'s address with a number no card has'],
-          [`./card/${WORD}`, ['view-list'], 'a card\'s address with a word for a number'],
-          [`./${WORD}`, ['view-list'], 'an address the site has no page for'],
-          // A card's address with a view after it: the card, and nothing of the view.
-          [`./card/${of('bird', true).number}?find=heron&food=fish&nest=bowl&lang=en#range`, pageOf(of('bird', true)), 'a card\'s address with a view'],
-        ]
-        expect(loads.length, 'every kind of card the data has').toBe(13)
+        const loads = addresses()
+        expect(loads.length, 'every address of this test, with every kind of card the data has').toBe(many)
         for (const [address, names, what] of loads) {
           await page.goto(address)
           await page.waitForLoadState('load')
@@ -256,6 +265,10 @@ for (const [consent, who] of WHO) {
     })
 
     test('a typed search says what it came to once the typing rests: cards the text found, the closest names, a sentence, or nothing', async ({ browser, baseURL }) => {
+      // About ten seconds of this test are waits of its own: four searches that each rest for a
+      // second, and three waits of a second and a half for what must not be told. With them it
+      // took 16 to 19 s, and once 23 s (10 and 11 Dec 2026, on a busy machine).
+      test.setTimeout(60_000)
       const told = await visitor(browser, baseURL)
       const { page } = told
       // A search that the address brings is no use of the search field, and says nothing.

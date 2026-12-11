@@ -235,13 +235,15 @@ and `test/count.test.mjs` has the list of those templates with the number of suc
 **An element that joins one of them fails there.**
 That test reads no press, so its list is changed only once the element is pressed after a load of its own.
 A row has one name:
-two tests press every button of each row of the panel,
-every handle of the sliders,
-every count chip and every set,
-one of each after each load,
-and require the row's name each time,
+a test for each place in a row presses the button that every row of the panel has at that place,
+with the handle of each slider,
+the count chip of each kind and the set that stand there,
+after one load,
+and requires the row's name each time,
 and after it which button it was,
 by the name the site's data has for it.
+The tests are as many as the longest row has buttons, eight.
+They were two, the places 1 and 2 and the places 3 to 8, and the second took 24 to 28 s of the 30 s every test has, because the names of a load leave four a second.
 One test presses the eleven links to a source that share a template with another,
 each after a load of its own,
 with a made-up picture of a player answered in the place of the players' file:
@@ -326,7 +328,7 @@ one who declined (with a views address, which is told nothing of it) and one who
 on both screens:
 the screens by a press (the list, two birds' pages and the first again, the rules question page, and Birdle, which has no name of a screen);
 the screens by an address,
-thirteen loads:
+thirteen loads in two tests:
 a card of each kind with the part about the bird and without,
 the rules question page with a question and without,
 Birdle,

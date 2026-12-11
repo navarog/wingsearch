@@ -195,21 +195,23 @@ test.describe('every button of a row says the row\'s name', () => {
   }
   const longest = Math.max(...ROWS.map(([, , buttons]) => buttons.length), SETS.length)
 
-  for (const [from, to] of [[0, 2], [2, longest]])
-    test(`the buttons ${from + 1} to ${to} of the rows of the filter panel, the handles of the sliders, the count chips and the sets`, async ({ browser, baseURL }) => {
+  // A test a place in a row, as many as the longest row has buttons: the loop goes around the
+  // test. The names of a load leave four a second, so as two tests (the places 1 and 2, then 3
+  // to 8) the second took 24 to 28 s of the 30 s every test has, and once, on a busy machine,
+  // more (11 Dec 2026).
+  for (let at = 0; at < longest; at++)
+    test(`button ${at + 1} of each row of the filter panel, with the handles of the sliders, the count chips and the sets that stand there`, async ({ browser, baseURL }) => {
       const told = await counted(browser, baseURL)
       const { page } = told
-      for (let at = from; at < to; at++) {
-        await page.goto('./')
-        await expect(tiles(page)).toHaveCount(18)
-        await openFilters(page)
-        const { names, which } = await pressEach(page, at)
-        expect(names.length, `rows with a button number ${at + 1}`).toBeGreaterThan(0)
-        await expect.poll(() => sinceLoad(told), { message: `button number ${at + 1} of each row`, timeout: 10_000 }).toEqual(['filters-opened', ...names])
-        // Which button of its row each was follows, once the rows' names have left: every button by its own name.
-        for (const name of which) expect(isMember(name), `${name} is a name the site's data makes`).toBe(true)
-        await expect.poll(() => sinceLoad(told, true), { message: `which button number ${at + 1} of each row is`, timeout: 15_000 }).toEqual(which)
-      }
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      await openFilters(page)
+      const { names, which } = await pressEach(page, at)
+      expect(names.length, `rows with a button number ${at + 1}`).toBeGreaterThan(0)
+      await expect.poll(() => sinceLoad(told), { message: `button number ${at + 1} of each row`, timeout: 10_000 }).toEqual(['filters-opened', ...names])
+      // Which button of its row each was follows, once the rows' names have left: every button by its own name.
+      for (const name of which) expect(isMember(name), `${name} is a name the site's data makes`).toBe(true)
+      await expect.poll(() => sinceLoad(told, true), { message: `which button number ${at + 1} of each row is`, timeout: 15_000 }).toEqual(which)
       await expectOnlyNames(told)
       await leave(told)
     })
