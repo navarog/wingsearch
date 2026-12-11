@@ -244,7 +244,8 @@ describe('ArtWantedComponent', () => {
     fixture.detectChanges()
 
     expect(el.querySelector('a').getAttribute('href')).toBe(submitArtUrl('Clark\'s Grebe', 74))
-    expect(el.querySelector('a').getAttribute('aria-label')).toBe('Draw this bird for Wingsearch? Clark\'s Grebe (opens GitHub in a new tab)')
+    expect(el.querySelector('a').getAttribute('aria-label'))
+      .toBe('Draw this bird for Wingsearch? Clark\'s Grebe (opens GitHub in a new tab)')
   })
 
   it('says its words in the visitor\'s language once the language has them, also when the file arrives after the sign was drawn', () => {
