@@ -1,12 +1,18 @@
-import { Browser, Page } from '@playwright/test'
+import { Browser, BrowserContextOptions, Page } from '@playwright/test'
 import { test, expect } from './fixtures'
-import { LATE_MS, latePage } from './late-page'
+import { LATE_MS, lateContexts, latePage, latePagesOf } from './late-page'
 
 // The late page (late-page.ts) is a tool for whoever writes a browser test: on it a page draws a
 // press late, so a read that does not wait for the press comes too early every time. These tests
 // hold the tool itself, on a page of their own that draws a press as the site does: in its next
 // pass, which it asks for through a timer and a frame at once. Nothing here is measured against a
 // clock from outside the page: a late timer can only be later still, so every number is a least one.
+//
+// All but one run in every run of the suite. The one that does not is the last: that a run with
+// E2E_LATE_MS set is a late one. The suite and the workflow never set the variable, so that test is
+// tried only by whoever runs a late page. What the suite holds of the switch without it: that the
+// fixtures hand every worker's browser over, and that a browser which is handed over with a number
+// makes late contexts.
 
 /** How late these tests make their page: what the run was told, or 80 ms in a run that was told nothing. */
 const MS = LATE_MS || 80
@@ -132,6 +138,34 @@ test('without E2E_LATE_MS no page of the suite is late: the timers and the frame
   await standIn(other)
   expect(await timersOf(other)).toEqual({ late: null, native: true })
   await context.close()
+})
+
+test('the fixtures hand every worker\'s browser to the late page, with what the run was told', async ({ browser }) => {
+  // Without E2E_LATE_MS that is 0, and the browser's contexts are left as they are (the test above).
+  expect(latePagesOf(browser)).toBe(LATE_MS)
+})
+
+test('a browser that is handed to the late page with a number makes late contexts, and is handed over once', async ({ browser, baseURL }) => {
+  // A stand-in for a worker's browser, which makes its contexts with the worker's: the worker's own
+  // stays as the run has it, for the tests that come after this one.
+  const handed = { newContext: (options?: BrowserContextOptions) => browser.newContext(options) } as unknown as Browser
+  expect(latePagesOf(handed)).toBeUndefined()
+  lateContexts(handed, MS)
+  expect(latePagesOf(handed)).toBe(MS)
+  const context = await ownContext(handed, baseURL)
+  const page = await context.newPage()
+  await standIn(page)
+  expect(await timersOf(page)).toEqual({ late: MS, native: false })
+  await context.close()
+  // A second hand-over, with another number, changes nothing.
+  lateContexts(handed, MS + 50)
+  expect(latePagesOf(handed)).toBe(MS)
+  // And one that is handed over with 0 is marked and makes its contexts as it did.
+  const left = { newContext: (options?: BrowserContextOptions) => browser.newContext(options) } as unknown as Browser
+  const makes = left.newContext
+  lateContexts(left, 0)
+  expect(latePagesOf(left)).toBe(0)
+  expect(left.newContext).toBe(makes)
 })
 
 test('with E2E_LATE_MS every page of the suite is that late, also in a context that a test makes itself', async ({ page, browser, baseURL }) => {

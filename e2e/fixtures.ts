@@ -51,7 +51,8 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
  */
 export const test = base.extend<{ guard: SiteGuard }>({
   // A run with E2E_LATE_MS set makes every page late, to find a test that reads the page once straight
-  // after a press (late-page.ts). The suite and the workflow do not set it, and nothing is done here then.
+  // after a press (late-page.ts). The suite and the workflow do not set it: the browser is then handed
+  // over with 0, and its contexts are left as they are.
   browser: [async ({ browser }, use) => {
     lateContexts(browser)
     await use(browser)

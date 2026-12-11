@@ -78,12 +78,15 @@ export async function latePage(context: BrowserContext, ms = LATE_MS): Promise<v
 
 /**
  * Makes every page of every context that the browser makes from now on late by `ms`: the context of
- * Playwright's own `page`, and the ones a test makes with `browser.newContext`. With 0 it does nothing.
+ * Playwright's own `page`, and the ones a test makes with `browser.newContext`. With 0 its contexts
+ * are left as they are. Either way the browser is marked with how late its pages are, once, so that a
+ * test can see that it was handed over (`latePagesOf`), and a second hand-over changes nothing.
  */
 export function lateContexts(browser: Browser, ms = LATE_MS): void {
   const made = browser as Browser & { latePages?: number }
-  if (ms <= 0 || made.latePages !== undefined) return
-  made.latePages = ms
+  if (made.latePages !== undefined) return
+  made.latePages = Math.max(0, ms)
+  if (ms <= 0) return
   const newContext = browser.newContext.bind(browser)
   browser.newContext = async options => {
     const context = await newContext(options)
@@ -91,3 +94,6 @@ export function lateContexts(browser: Browser, ms = LATE_MS): void {
     return context
   }
 }
+
+/** How late the pages of a browser are that was handed to `lateContexts`, in ms; `undefined` for one that was not. */
+export const latePagesOf = (browser: Browser): number | undefined => (browser as Browser & { latePages?: number }).latePages
