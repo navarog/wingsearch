@@ -91,7 +91,8 @@ test.describe('the public site', () => {
     await expect(dialog).toContainText('This fan art is drawn by Robbie')
     await expect(dialog).not.toContainText(/AI-made|diffusion/i)
     await dialog.getByRole('button', { name: 'Close' }).click()
-    await expect(tiles(page)).toHaveCount(18)
+    // The list is there, with its first cards and whatever it took while the page was brought to the field.
+    await expect(tiles(page).nth(17)).toBeAttached()
     await expect.poll(async () => (await pictures(page)).filter(picture => /\/assets\/cards\/birds-robbie\//.test(picture)).length)
       .toBeGreaterThan(0)
   })

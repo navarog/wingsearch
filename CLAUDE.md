@@ -9709,7 +9709,16 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   had the new stylesheet and none of the fonts it asks for.
   A new visitor's browser already has the first seven in its cache when the worker installs, so those cost them nothing (measured: seven font files at the server, as without the group).
   The eighth is a download the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's.
-  `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks, or the group names one they no longer load.
+  **In a window narrower than 1080px one of the seven is the worker's download as well,
+  or the visitor's when the filters are first shown**:
+  Pangolin (75 kB),
+  the face of the six counts and of the filters' labels.
+  The filters are closed there when the page opens and are not laid out while they are closed (see "The band, the search row and the filters' frame"),
+  and a browser asks for a face only when a text set in it is laid out.
+  While the filters were a panel their closed form was laid out, and every first screen asked for the face.
+  `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks,
+  or the group names one they no longer load;
+  it shows the filters before it reads the first screen's fonts.
   It also holds what a page shows of a letter whose file the group does not name: Jost's long vowels are such letters (see "What it costs" above).
   (2) Every other font (the other italics, the subsets another language uses) is in the lazy group,
   which keeps a file only once a request for it has passed through the worker,

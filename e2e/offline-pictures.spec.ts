@@ -4,7 +4,7 @@ import { BrowserContext, Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
-import { test, expect, tiles, openFilters, SiteGuard } from './fixtures'
+import { test, expect, tiles, openFilters, showList, SiteGuard } from './fixtures'
 
 // A visitor who comes back without a connection. With offline-fonts.spec.ts these are the specs
 // that let the service worker register (playwright.config.ts blocks it everywhere else).
@@ -108,7 +108,7 @@ async function brokenPictures(page: Page): Promise<string[]> {
  * Brings a tile onto the screen as a visitor does before clicking it, and returns once the page
  * has been told of the scroll: the browser tells it with the next frame it draws.
  *
- * With the filter panel open every tile is below the screen. A click alone scrolls to its tile
+ * A tile can be below the screen. A click alone scrolls to its tile
  * too, but its dialog then pins the page, which reads as scrolled back to the top, and whether
  * the list had heard of the scroll by then differed from run to run. It had when what Playwright
  * does between the scroll and the click, a snapshot of the page for its trace above all, took
@@ -166,6 +166,8 @@ async function expectWholeFirstScreen(page: Page, lost: string[]) {
   // The first bird of the list that has no historical plate. The page of a bird that has one asks
   // for the plate's credit and its picture as well, and what that page is without a connection
   // has tests of its own below; which bird the list begins with is not what this one stands on.
+  // The list again: in a narrow window it is not drawn while the filters stand in its place.
+  await showList(page)
   const plain = tiles(page).nth((await cardsOfTiles(page)).findIndex(id => id > 0 && !PLATES[id]))
   await scrollToTile(page, plain)
   await plain.click()

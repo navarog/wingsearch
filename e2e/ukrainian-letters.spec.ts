@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, searchBox, openFilters } from './fixtures'
+import { test, expect, tiles, searchBox, openFilters, showList } from './fixtures'
 
 // Jost, the face of the site's running text, has the Russian alphabet but not the letters
 // Ukrainian adds to it that the site's text uses: Є І Ї є і ї. A browser took those six from a
@@ -141,6 +141,8 @@ const PLACES = [
       await openFilters(page)
       await page.locator('.rulings-toggle').click()
       await searchBox(page).fill('ібіс')
+      // The list again: in a narrow window it is not drawn while the filters stand in its place.
+      await showList(page)
       await expect(page.locator('app-ruling-card').first()).toBeVisible()
       // A ruling names eight birds and keeps the rest behind a "+N" button.
       const more = page.locator('app-ruling-card .more')
