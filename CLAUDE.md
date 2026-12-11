@@ -952,6 +952,9 @@ what a first visit gets in each language,
 and whether a language's built files hold a machine's texts,
 which the built files are held to in both directions,
 with a rulings file for exactly those languages;
+that a language which says how many of its card texts are shown in English says the numbers of its built file,
+which are then more than 2 in 100,
+with the count tried on made-up cards;
 that the footer's sentence that the site is no official app of the publisher's has a text in no language file,
 so that it is said in English in every language;
 and that every language has its flag,
@@ -978,6 +981,7 @@ to having each key once and every row the chips of a sentence read (see "Interna
 and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
 and the appendix entry about caching food to Mountain Chickadee,
 for which the publisher's appendix was not read,
+and the appendix entries of 44 birds to the words of the printed appendix,
 and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
@@ -1032,6 +1036,48 @@ each to the entry its Carolina Chickadee carries:
 they had it so while the English data had the entry on the Dove,
 and the place of the entry rests on them and on the powers.
 The publisher's appendix was not read for it, and the test's comment says so.
+Read since,
+the printed appendix of the base game names Mountain Chickadee among the five birds of that entry (p. 7) and Mourning Dove among four birds that lay an egg on themselves and have no entry (p. 8).
+The appendix entries of 44 birds are held to the printed appendix of their box, which was read for them in December 2026: the base game's, the European expansion's, the Oceania expansion's and Asia's.
+The test's comments name the box and the page of each.
+Six birds that showed no entry carry the passage the print gives them:
+Broad-Winged Hawk,
+Canvasback,
+Red-Breasted Merganser,
+Eurasian Nuthatch and Hooded Merganser the text of the other birds of their printed cell,
+and Brant the 25 words of a passage that stood on no card.
+Four entries are without a slip of typing (Masked Lapwing, Coal Tit, Common Little Bittern and Squacco Heron),
+and the entries of Emu,
+Kea and Southern Cassowary have the sentence of their passage that they lacked.
+Four passages of the base game stand on their 25 birds in the print's words:
+"These birds" for "The cowbird" on the five birds that lay an egg when another player lays eggs,
+"the size specified on your predator’s power" on the ten birds that hunt a card from the deck,
+the passage whole on Gray Catbird and Northern Mockingbird,
+where the print doubles one word and the entry has it once,
+and the print's 116 words on the eight birds that move to another habitat.
+The two passages that were written from the print are held by their count of words and by the words they gained, not by a second copy of the passage.
+Three entries of Asia have a symbol they lacked,
+`[invertebrate]` on Verditer Flycatcher and `[card]` on Rhinoceros Auklet and Sri Lanka Frogmouth,
+each taken from the bird's own power and not from a look at the print's drawing.
+Eurasian Golden Oriole and Eurasian Tree Sparrow have the print's square brackets around "specific food type", which the site shows as text, and Zebra Dove's entry has the print's comma.
+The entries of fourteen birds differ from that printing in their words and were left so,
+and the test does not hold them:
+on eleven birds of the base game the site says more than the print,
+and on Green Pheasant,
+Rhinoceros Auklet and Sri Lanka Frogmouth it shows the sentences of a shared printed cell that fit the bird's own power.
+No other printing of the appendix was read.
+The test also holds twelve entries of four translations,
+each copied or moved inside its language and none translated:
+in Danish,
+Polish and Portuguese Broad-Winged Hawk,
+Canvasback and Red-Breasted Merganser carry what the language's American Kestrel,
+Northern Shoveler and Black Tern carry,
+the Danish Loggerhead Shrike what the Danish Acorn Woodpecker carries,
+the Portuguese Hooded Merganser what the Portuguese Gray Catbird carries,
+and the French entry that stood on American Redstart,
+to which the print gives no passage,
+stands on White-Backed Woodpecker,
+to which the print gives it.
 `test/note-sheet.test.mjs` holds the notes sheet (`scripts/transform/wingspan-note-list.xlsx`, sheet `Birds`) and the card data to each other,
 because the notebook takes a bird's native name and appendix entry from that sheet by position (see "Data pipeline"):
 every row that has a name,
@@ -5536,6 +5582,16 @@ the cards on which one of its texts leaves its box or is cut,
 as they were measured when its texts came in.
 Such a language keeps what stands behind it in the list, its edition or the sentence that offers it.
 **When those cards are whole, `heldBack` goes and the language's state follows its count**, in its line of the list, its line of that file and its row below.
+**A language's count is how many of its card texts are shown in English, and a language is shipped where that is at most 2 in 100.**
+A card text is a text of a card that is not its name and whose English text has a word, and it is shown in English where the language's built file has no text for it.
+A change of an English card text takes a translation run's line of that text out of the built file until the text is translated again,
+so a language whose texts a run brought can come to stand past that line.
+Its line then says how many of how many card texts are shown in English, and which they are (`englishTexts`), and the language is only listed, with what stands behind it in the list kept.
+Where its cards hold it back as well, its line keeps its `heldBack`.
+`test/languages.test.mjs` holds the two numbers to the built file:
+when the texts have a translation again and at most 2 in 100 are left,
+it fails and says that `englishTexts` can go,
+and the language's state then follows its count.
 `test/languages.test.mjs` holds the list of languages and the built files to the file, `test/fonts.test.mjs` the letters, and the Karma specs and the browser tests of today's state are made from it.
 **A language that changes its state changes its line of the list, its line of that file and its row below, and no line of a test.**
 What a language's own commit changes beside them is its place in the tests:
