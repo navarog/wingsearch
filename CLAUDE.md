@@ -3348,7 +3348,8 @@ By one machine's times of runs of 10 and 11 Dec 2026 the slowest of a hundred an
 by the runner's own cut,
 takes 6.7 minutes of tests on that machine and 8.7 by that most,
 with two more shards over 8 and sixty-six under 3,
-which no run of the workflow has timed either.
+which no run of the workflow had timed when it was reckoned.
+The two runs of 11 Dec 2026 that were read (below) ran that list: the slowest shard's job took 6 min 33 s on the pull request's checks and 7 min 28 s on the push.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -3407,6 +3408,13 @@ and so can a pull request that is merged on a head that does not hold master:
 its checks ran on the merge with master as it stood then.
 Then run the suite by hand on the tree that landed (`npm run build-pages && npm run test:e2e`), or start the workflow by hand on master.
 **A run that is started by hand has the shards, and on master it deploys as a push does**: the shards run beside the deploy and hold nothing, so they report on a site that is already live.
+Such a run keeps master's other runs waiting until its last shard has ended,
+about 21 minutes by the push of 11 Dec 2026,
+which ran the same jobs:
+runs on master go one at a time,
+so the run of a push that lands meanwhile,
+and its deploy,
+wait for it (not tried).
 On another branch such a run builds, checks the bird pages and runs the shards, and deploys nothing.
 Whether the repository refuses to merge a pull request whose head does not hold master is a repository setting the workflow cannot show (not checked).
 On the runs of 11 Dec 2026 that were read, a push still ran the shards and the deploy needed every one of them.

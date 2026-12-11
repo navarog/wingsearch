@@ -197,8 +197,12 @@ jobs:
   # by hand on the tree that landed (npm run build-pages && npm run test:e2e), or start this
   # workflow by hand on master: a manual run has the shards, and on master it deploys as a
   # push does, with the shards running beside the deploy and holding nothing, so they report
-  # on a site that is already live. Whether the repository refuses to merge a pull request
-  # whose head does not hold master is a setting this file cannot show (not checked).
+  # on a site that is already live. Such a run keeps master's other runs waiting until its
+  # last shard has ended, about 21 minutes by the push of 11 Dec 2026, which ran the same
+  # jobs: runs on master go one at a time (the top of this file), so the run of a push that
+  # lands meanwhile, and its deploy, wait for it (not tried). Whether the repository refuses
+  # to merge a pull request whose head does not hold master is a setting this file cannot
+  # show (not checked).
   # test/ci-browser-shards.test.mjs holds the `if` to its words, `pull_request` above to
   # having no filter beneath it, and the shards and the deploy to waiting for no job that has
   # an `if` of its own.
@@ -291,8 +295,9 @@ jobs:
   # bird. One machine's times of runs of 10 and 11 Dec 2026, laid on the runner's own cut of
   # that list into a hundred and forty, make the slowest shard 6.7 minutes of tests on that
   # machine and 8.7 by that most (tests of e2e/bird-side.spec.ts on the phone): two more shards
-  # are over 8 by that most and sixty-six are under 3. No run of the workflow has timed that
-  # list either.
+  # are over 8 by that most and sixty-six are under 3. No run of the workflow had timed that
+  # list when it was reckoned. The two runs of 11 Dec 2026 named above ran it: the slowest
+  # shard's job took 6m 33s on the pull request's checks and 7m 28s on the push.
   #
   # The limit is for a stuck run, not for a slow machine or a suite that has grown: it is about
   # four times the 8 to 10 and a half minutes expected for the slowest job (its tests and about

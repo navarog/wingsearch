@@ -4436,6 +4436,7 @@ and the repository squashes,
 so the tree that lands is the tree the shards ran on when the pull request is merged on a head that holds master as it then stands.
 A push straight to master deploys a tree that no browser test ran on, and so can a pull request that is merged on a head that does not hold master.
 Then run the suite on the tree that landed, as above, or start the workflow by hand on master: such a run has the shards, which run beside its deploy and hold nothing (CLAUDE.md, "Deployment").
+It keeps the run of a push that lands meanwhile, and that push's deploy, waiting until its last shard has ended (not tried).
 
 To see that the shards together are the whole suite, list the tests of each and compare with the list of all (after a build; the lists are made from it):
 
@@ -4579,7 +4580,7 @@ a shard of this file's tests on the phone:
 two more shards are over 8 by that most (one more of this file's tests on the phone, with 8.4, and one of `every-card.spec.ts` on the desktop, just over 8),
 and sixty-six are under 3.
 Cut plainly, the same times make the slowest of thirty-eight about 21 minutes by that most, of a hundred 12, of a hundred and twenty 10 and of a hundred and thirty 9.
-No run of the workflow has timed that list either.
+No run of the workflow had timed that list when it was reckoned; the two runs of 11 Dec 2026 below ran it.
 By those times a hundred and forty shards take about 596 minutes of machines by that most and thirty-eight 487;
 with twenty machines at once the last of a hundred and forty would end about 34 minutes after the build job and the last of thirty-eight about 35,
 and with a machine for each about 10 minutes after it and about 22.
