@@ -14705,10 +14705,6 @@
       "Translated": "\u00d7",
       "m": true
     },
-    "May Google Analytics count your visit too?": {
-      "Translated": "\u041c\u043e\u0436\u0435 \u043b\u0438 Google Analytics \u0434\u0430 \u0431\u0440\u043e\u0438 \u0438 \u043f\u043e\u0441\u0435\u0449\u0435\u043d\u0438\u0435\u0442\u043e \u0442\u0438?",
-      "m": true
-    },
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "\u0412\u0441\u044f\u043a\u043e \u043f\u043e\u0441\u0435\u0449\u0435\u043d\u0438\u0435 \u0441\u0435 \u0431\u0440\u043e\u0438 \u0431\u0435\u0437 \u0431\u0438\u0441\u043a\u0432\u0438\u0442\u043a\u0438 \u043e\u0442 GoatCounter: \u0441\u0430\u0439\u0442\u044a\u0442, \u043e\u0442 \u043a\u043e\u0439\u0442\u043e \u0441\u0438 \u0434\u043e\u0448\u044a\u043b, \u0438 \u0442\u0432\u043e\u044f\u0442\u0430 \u0434\u044a\u0440\u0436\u0430\u0432\u0430.",
       "m": true
@@ -15783,6 +15779,15 @@
       "Translated": null
     },
     "The painted birds are plates from old bird books, not the game's art.": {
+      "Translated": null
+    },
+    "May Google Analytics count your visit?": {
+      "Translated": null
+    },
+    "Visits are counted with GoatCounter, no cookies.": {
+      "Translated": null
+    },
+    "What is counted": {
       "Translated": null
     }
   },

@@ -33,9 +33,11 @@ $switched-off-symbol: #8e8e8e;
     // is the row's. So the two are columns of one grid: the row has the panel's column as far as the
     // question's column leaves it, and the question's column is as wide as the question. A row that is
     // narrower wraps its chips sooner; nothing here depends on how many there are or how long.
-    // The room is no least height then. It is as tall as the question, which is what it came to when
-    // the question was pulled up into it and the cards followed the question, or as the row where
-    // that is taller.
+    // The room is the one every other visitor has: its least height here and the 64px of the two
+    // links, which follow the form in the flow while it holds the question. The question is one
+    // line and two buttons in the room's top corner, so the cards start where they start once it
+    // is answered, and do not move at the answer. A question or a row that is taller than the room
+    // pushes the links and the cards down.
     :host(.with-question) .search-area:not(.expanded) .below-panel {
         display: grid;
         // The panel's left margin, the panel's column, what is left over, the question.
@@ -43,6 +45,24 @@ $switched-off-symbol: #8e8e8e;
         // 15px and the question's own 5px are the 20px it keeps from the panel.
         grid-template-rows: 15px auto;
         align-items: start;
+        min-height: calc(var(--room-below) - 64px);
+    }
+
+    // On a first visit the room slides with the panel as it does for everyone else, and what slides
+    // is this box's least height: the row's own is a keyword while the panel is closed
+    // (understood.component.scss), and nothing slides from a keyword or to one. Under the open panel
+    // the box holds the row's 100px and the question under it (77px: one row of the question, 56px,
+    // and its margins), so that is its least height there, and the list goes with the panel both
+    // ways. A question whose buttons stand under its line, which a long translation's do in a
+    // narrow window, is 28px taller than that: the list then goes up by those 28px in the first
+    // frame of the closing. The moment the question leaves the form this rule is no longer the
+    // box's, and nothing slides.
+    :host(.with-question) .below-panel {
+        transition: min-height 225ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    :host(.with-question) .search-area.expanded .below-panel {
+        min-height: calc(var(--room-below) + 77px);
     }
 }
 

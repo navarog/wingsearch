@@ -2683,7 +2683,7 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Шукалося, але не знайдено:","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Найменша вартість у кормі","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Заздалегідь дякуємо!","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May Google Analytics count your visit too?","t":"Чи може Google Analytics також врахувати ваш візит?","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"May Google Analytics count your visit?","t":"Чи може Google Analytics врахувати ваш візит?","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"May we count your visit?","t":"Чи можемо ми врахувати ваш візит?","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"More about language support","t":"Більше про підтримку мов","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Найбільше яєць","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
@@ -2860,11 +2860,13 @@
 {"kind":"ui","en":"Use card name or description","t":"Вкажіть назву або опис карти","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Uses the following fonts:","t":"Використовує такі шрифти:","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Using {link|data} made by {name}","t":"Використовує {link|дані}, створені {name}","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
+{"kind":"ui","en":"Visits are counted with GoatCounter, no cookies.","t":"Візити рахуються сервісом GoatCounter, без cookie.","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Vulnerable: the Red List’s name for a species at high risk of dying out in the wild.","t":"Уразливий: назва Червоного списку для виду з високим ризиком вимирання в дикій природі.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"WHEN ACTIVATED","t":"При активації","from":"official","source":"i18n/uk.xlsx, sheet Other: printed edition, typed in by a player"}
 {"kind":"ui","en":"WHEN PLAYED","t":"При розіграші","from":"official","source":"i18n/uk.xlsx, sheet Other: printed edition, typed in by a player"}
 {"kind":"ui","en":"We want to support every language that Wingspan was translated into, so truly {i|anyone} can freely look up any card. Currently many languages are missing translated names for some birds, translations of their powers or appendix info. There might be typos in the translation or some languages are not supported at all!","t":"Ми хочемо підтримувати кожну мову, на яку переклали Wingspan, щоб справді {i|кожен} міг вільно знайти будь-яку карту. Наразі в багатьох мовах бракує перекладів назв деяких птахів, їхніх властивостей або інформації з додатка. У перекладі можуть бути помилки, а деякі мови взагалі не підтримуються!","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"Wetland","t":"Болото","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
+{"kind":"ui","en":"What is counted","t":"Що рахується","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"What is shared: the squares, the number of the puzzle and the link. No names and no clues.","t":"Що надсилається: квадрати, номер головоломки і посилання. Ні назв, ні підказок.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"What it eats","t":"Чим живиться","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"What it is known for","t":"Чим відомий","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}

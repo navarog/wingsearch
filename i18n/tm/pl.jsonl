@@ -3301,7 +3301,7 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Sprawdzono, nie znaleziono:","from":"machine","by":"haiku","run":"2026-12-08-pl-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Najniższy koszt","from":"machine","by":"haiku","run":"2026-12-05-pl-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Z góry dziękujemy!","from":"machine","by":"haiku","run":"2026-12-05-pl-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May Google Analytics count your visit too?","t":"Czy Google Analytics też może policzyć Twoją wizytę?","from":"community","source":"i18n/pl.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"May Google Analytics count your visit?","t":"Czy Google Analytics może policzyć Twoją wizytę?","from":"community","source":"i18n/pl.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"May we count your visit?","t":"Czy możemy policzyć Twoją wizytę?","from":"community","source":"i18n/pl.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"More about language support","t":"Więcej o obsłudze języków","from":"machine","by":"haiku","run":"2026-12-05-pl-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Najwięcej jaj","from":"machine","by":"haiku","run":"2026-12-05-pl-02","glossary":1,"mcheck":"ok"}
@@ -3478,11 +3478,13 @@
 {"kind":"ui","en":"Use card name or description","t":"Użyj nazwy karty lub opisu","from":"machine","by":"haiku","run":"2026-12-05-pl-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Uses the following fonts:","t":"Korzysta z następujących czcionek:","from":"machine","by":"haiku","run":"2026-12-08-pl-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Using {link|data} made by {name}","t":"Korzysta z {link|data} przygotowanych przez {name}","from":"machine","by":"haiku","run":"2026-12-08-pl-03","glossary":3,"mcheck":"ok"}
+{"kind":"ui","en":"Visits are counted with GoatCounter, no cookies.","t":"Wizyty są liczone przez GoatCounter, bez plików cookie.","from":"community","source":"i18n/pl.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Vulnerable: the Red List’s name for a species at high risk of dying out in the wild.","t":"Narażony: nazwa z Czerwonej Listy dla gatunku o wysokim ryzyku wymarcia na wolności.","from":"machine","by":"haiku","run":"2026-12-08-pl-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"WHEN ACTIVATED","t":"Gdy aktywujesz","from":"official","source":"i18n/pl.xlsx, sheet Other: printed edition, typed in by a player"}
 {"kind":"ui","en":"WHEN PLAYED","t":"Gdy zagrywasz","from":"official","source":"i18n/pl.xlsx, sheet Other: printed edition, typed in by a player"}
 {"kind":"ui","en":"We want to support every language that Wingspan was translated into, so truly {i|anyone} can freely look up any card. Currently many languages are missing translated names for some birds, translations of their powers or appendix info. There might be typos in the translation or some languages are not supported at all!","t":"Chcemy wspierać każdy język, na który przetłumaczono Wingspan, aby naprawdę {i|każdy} mógł swobodnie wyszukiwać dowolną kartę. Obecnie w wielu językach brakuje przetłumaczonych nazw niektórych ptaków, tłumaczeń ich zdolności lub informacji z aneksu. W tłumaczeniu mogą znajdować się błędy literowe, a niektóre języki w ogóle nie są obsługiwane!","from":"machine","by":"haiku","run":"2026-12-08-pl-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Wetland","t":"Mokradła","from":"machine","by":"haiku","run":"2026-12-08-pl-03","glossary":3,"mcheck":"ok"}
+{"kind":"ui","en":"What is counted","t":"Co jest liczone","from":"community","source":"i18n/pl.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"What is shared: the squares, the number of the puzzle and the link. No names and no clues.","t":"Udostępniane są: kwadraty, numer zagadki i link. Bez nazw i wskazówek.","from":"machine","by":"haiku","run":"2026-12-05-pl-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"What it eats","t":"Czym się żywi","from":"machine","by":"haiku","run":"2026-12-08-pl-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"What it is known for","t":"Z czego słynie","from":"machine","by":"haiku","run":"2026-12-08-pl-03","glossary":3,"mcheck":"ok"}

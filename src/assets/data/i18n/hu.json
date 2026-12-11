@@ -15467,10 +15467,6 @@
       "Translated": "\u00d7",
       "m": true
     },
-    "May Google Analytics count your visit too?": {
-      "Translated": "A Google Analytics is sz\u00e1molhatja a l\u00e1togat\u00e1sodat?",
-      "m": true
-    },
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "Minden l\u00e1togat\u00e1st s\u00fcti n\u00e9lk\u00fcl sz\u00e1mol a GoatCounter: az oldal, ahonnan \u00e9rkezt\u00e9l, \u00e9s az orsz\u00e1god.",
       "m": true
@@ -16545,6 +16541,15 @@
       "Translated": null
     },
     "The painted birds are plates from old bird books, not the game's art.": {
+      "Translated": null
+    },
+    "May Google Analytics count your visit?": {
+      "Translated": null
+    },
+    "Visits are counted with GoatCounter, no cookies.": {
+      "Translated": null
+    },
+    "What is counted": {
       "Translated": null
     }
   },
