@@ -705,6 +705,9 @@ for (const { name, answered } of VISITS) {
               await page.keyboard.press('Tab')
             }
             await expect(at).toBeFocused()
+            // The suggestions of the bonus cards field open in the page's next passes and lie at the window's
+            // corner until they are at their place: over the field itself, on a phone.
+            await suggestionsHear(page)
             const { strong, sides, box } = await ringOf(page, at)
 
             if (field) {
