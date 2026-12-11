@@ -10,9 +10,11 @@ import { PLATES } from '../store/asset-packs'
 /**
  * Why a plate is in the public domain. `scripts/plates/import-plates.py` decides which applies.
  * `cc0` is another kind than the five before it: not the age of a plate, but its maker's own word
- * that they gave up their rights in the picture.
+ * that they gave up their rights in the picture. `died-by-1955` rests on two years that were read:
+ * everyone who painted or drew the plate died in 1955 or earlier, and the plate was published
+ * before 1929; the credit prints both years.
  */
-export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849' | 'cc0'
+export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849' | 'cc0' | 'died-by-1955'
 
 /**
  * What the cutter left out of a plate for this site besides the paper around the picture.
@@ -65,8 +67,8 @@ export interface PlateCredit {
   /** Why the plate is in the public domain. A plate that rests on its licence alone has none. */
   ground?: PlateGround
   /**
-   * For the `artist` ground: who died last of those who drew the plate, and when, which the line
-   * about the ground names. Beside a ground that rests on a
+   * For the `artist` ground and for `died-by-1955`: who died last of those who drew the plate, and
+   * when, which the line about the ground names. Beside a ground that rests on a
    * year: the artist who is known to have died less than 100 years ago, which the credit then says.
    */
   last?: string
@@ -83,6 +85,11 @@ export interface PlateCredit {
    * credit says so, because a reader who looks the name up finds the other bird.
    */
   nameOfAnother?: string
+  /**
+   * The name the plate itself prints for its bird, where that is an older name or the name of a
+   * race and not the card's: the credit says it.
+   */
+  printedName?: string
   /** The licence the scan's page states, beside the ground or in its place */
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
@@ -162,6 +169,11 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
   'printed-by-1849': phrase('Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago'),
   // The maker's own word, in the text of CC0 1.0: they waive all their rights in the picture.
   cc0: phrase('Public domain: its maker waived all rights in it (CC0 1.0)'),
+  // Two years that were read, and the line prints both: who died last of those who painted or drew
+  // the plate, and when; and the year, or the span of years, in which the plate was published. One
+  // string with its three places (`groundFill()`), which a translation puts where its grammar wants them.
+  // eslint-disable-next-line max-len
+  'died-by-1955': phrase('Public domain: {artist} died in {died}, more than 70 years ago, and the plate was published in {year}, before 1929'),
 }
 
 /**
@@ -209,6 +221,12 @@ export const RIGHTS_NONE = phrase('The source states no rights in its record of 
 export const RIGHTS_NOTICE = phrase('The source notes a copyright of {year} in its record of the book and says nothing else about rights.')
 export const ARTIST_DIED = phrase('{artist} died in {year}.')
 export const NAME_OF_ANOTHER = 'The book names this bird {name}, a name that was first given to another bird.'
+/**
+ * A fifth sentence, in the same place: the plate itself prints another name under its bird than
+ * the card has, an older name or the name of a race, and the credit says which, so that a reader
+ * who sees that name on the plate knows that it was seen. The name goes where the braces are.
+ */
+export const PRINTED_NAME = 'The plate names this bird {name}.'
 
 /**
  * What the credit of a plate says where the larger picture of the plate was enlarged by an
@@ -355,6 +373,46 @@ export const groundDetail = (credit: PlateCredit): string =>
   credit.ground === 'artist' && credit.last ? ` (${credit.last}, ${credit.died})` : ''
 
 /**
+ * What fills the places of the line about a plate's ground. Only the line of `died-by-1955` has
+ * places: who died last of those who painted or drew the plate, the year of that death, and the
+ * year, or the span of years, in which the plate was published, as the credit's first line has it.
+ */
+export const groundFill = (credit: PlateCredit): { [name: string]: string | number } | undefined =>
+  credit.ground === 'died-by-1955' ? { artist: credit.last ?? '', died: credit.died ?? '', year: credit.year } : undefined
+
+/** Whether a translation of a ground's line has each place of that line exactly once; so has every line without places. */
+const groundWhole = (credit: PlateCredit, translated: string): boolean =>
+  Object.keys(groundFill(credit) ?? {}).every(place => translated.split(`{${place}}`).length === 2)
+
+/**
+ * The line about a plate's ground, in the reader's language, with what follows it (`groundDetail()`),
+ * under a card's plate and in the list of all credits; nothing for a plate that rests on its licence
+ * alone. `words` is the translation. The line of `died-by-1955` has three places, and a translation
+ * that has lost one of them is not used: the credit would then leave out the name or a year that
+ * the ground rests on.
+ */
+export const groundLine = (credit: PlateCredit, words: (text: string) => string): string => {
+  const key = GROUND_TEXT[credit.ground]
+  if (!key)
+    return ''
+  const fill = groundFill(credit) ?? {}
+  const translated = words(key)
+  // A function, because a name is not a pattern: "$&" in one would otherwise be read as one.
+  return (groundWhole(credit, translated) ? translated : key)
+    .replace(/\{(\w+)\}/g, (place, name: string) => name in fill ? String(fill[name]) : place) + groundDetail(credit)
+}
+
+/**
+ * Whether that line is English inside another language, for the element that shows it: the language
+ * has no row for it (`inEnglish`, the lookup's own answer), or its translation lost a place and was
+ * not used.
+ */
+export const groundInEnglish = (credit: PlateCredit, words: (text: string) => string, inEnglish: (text: string) => boolean): boolean => {
+  const key = GROUND_TEXT[credit.ground]
+  return !!key && (inEnglish(key) || !groundWhole(credit, words(key)))
+}
+
+/**
  * The sentences that follow a plate's ground, in the reader's language: "Louis Agassiz Fuertes
  * died in 1927." beside a ground that rests on a year, and what the source's record of the book
  * says about rights where it gives no statement of them: nothing, or a copyright notice of long
@@ -364,7 +422,8 @@ export const groundDetail = (credit: PlateCredit): string =>
  */
 export const groundFacts = (credit: PlateCredit, words: (text: string) => string): string[] => {
   const facts: string[] = []
-  if (credit.ground !== 'artist' && credit.last && credit.died) {
+  // The lines of `artist` and of `died-by-1955` name the one who died last themselves.
+  if (credit.ground !== 'artist' && credit.ground !== 'died-by-1955' && credit.last && credit.died) {
     const translated = words(ARTIST_DIED)
     const whole = translated.split('{artist}').length === 2 && translated.split('{year}').length === 2
     facts.push((whole ? translated : ARTIST_DIED).replace('{artist}', credit.last).replace('{year}', String(credit.died)))
@@ -379,6 +438,10 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
     const translated = words(NAME_OF_ANOTHER)
     // A function, because a name is not a pattern: "$&" in one would otherwise be read as one.
     facts.push((translated.split('{name}').length === 2 ? translated : NAME_OF_ANOTHER).replace('{name}', () => credit.nameOfAnother))
+  }
+  if (credit.printedName) {
+    const translated = words(PRINTED_NAME)
+    facts.push((translated.split('{name}').length === 2 ? translated : PRINTED_NAME).replace('{name}', () => credit.printedName))
   }
   return facts
 }

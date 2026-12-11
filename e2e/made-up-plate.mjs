@@ -1,4 +1,4 @@
-// Two plates that do not exist, for the tests: plates from books at the Internet Archive, not from
+// Three plates that do not exist, for the tests: plates from books at the Internet Archive, not from
 // Wikimedia Commons. test/plates.test.mjs gives each record and its picture to
 // scripts/plates/import-plates.py and expects the credit below; e2e/plates.spec.ts serves that
 // credit and that picture in the place of a real plate's and expects the card to show them.
@@ -123,6 +123,67 @@ export const MADE_UP_FACTS_CREDIT = {
     last: 'Ben Example',
     died: 1927,
     rights: 'none',
+}
+
+// The third one stands on two years that were read: its painter died in 1941, which is less than
+// 100 years ago and not later than 1955, and its book is of 1912, before 1929. The credit's line
+// about the ground says both years. The plate also prints who put it on stone, and no fetched page
+// gives that one's year of death: the record names him with "year not read", and the one who drew
+// the picture decides.
+const STRAITS = 'madeupbirdsofthestraits'
+
+export const MADE_UP_1955_RECORD = {
+    bird: 'American Bittern',
+    scientific: 'Botaurus lentiginosus',
+    artist: 'Cora Example',
+    work: 'A Made-Up Book of the Birds of the Straits',
+    date: '1912',
+    source: { name: 'Internet Archive', page: `https://archive.org/details/${STRAITS}` },
+    scan: { page: `https://archive.org/details/${STRAITS}/page/n77/mode/1up`, by: 'Example Town Library' },
+    ground: 'died-by-1955',
+    evidence: {
+        last: 'Cora Example',
+        died: 1941,
+        names: 'printed',
+        latest: 1912,
+        others: [{ who: 'W. Sample', what: 'put the plate on stone', died: 'year not read' }],
+        read: 'the plate prints who drew it; her year of death is in the record of the book, under its creator, and the year of the book under its date',
+    },
+    fetched: {
+        page: { address: `https://archive.org/metadata/${STRAITS}`, sha256: '5'.repeat(64) },
+        rendition: {
+            address: `https://ia800000.us.archive.org/BookReader/BookReaderImages.php?id=${STRAITS}&itemPath=%2F1%2Fitems%2F${STRAITS}&server=ia800000.us.archive.org&page=n77_w960.jpg`,
+            sha256: '6'.repeat(64),
+        },
+    },
+    read: {
+        artist: [{ on: 'plate', words: 'C. Example del. W. Sample lith.' }],
+        work: [{ field: 'title', words: 'A made-up book of the birds of the straits' }],
+        date: [{ field: 'date', words: '1912' }],
+        died: [{ who: 'Cora Example', died: 1941, field: 'creator', words: 'Example, Cora, 1868-1941' }],
+        scanBy: [{ field: 'contributor', words: 'Example Town Library' }],
+        name: [{ on: 'plate', words: 'Botaurus lentiginosus.' }],
+    },
+    pageSays: {
+        creator: 'Example, Cora, 1868-1941',
+        date: '1912',
+        artist: 'C. Example del. W. Sample lith.',
+        people: [['Cora Example', 1941]],
+        licence: 'NOT_IN_COPYRIGHT',
+        licenceField: 'possible-copyright-status',
+    },
+}
+
+export const MADE_UP_1955_CREDIT = {
+    artist: 'Cora Example',
+    work: 'A Made-Up Book of the Birds of the Straits',
+    year: '1912',
+    source: 'Internet Archive',
+    scan: 'Example Town Library',
+    page: `https://archive.org/details/${STRAITS}/page/n77/mode/1up`,
+    ground: 'died-by-1955',
+    last: 'Cora Example',
+    died: 1941,
 }
 
 /**
