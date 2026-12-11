@@ -941,6 +941,11 @@ because it reads no scan,
 and the edit tool's check is what holds such a picture to its edit.
 The larger picture of a plate that was edited after the cut is pinned like any other, comes from the scan alone, and is in the credits.
 It names the edited plates whose larger picture a look kept out, fails on a larger picture of one of them, and holds the folder's README to the same plates.
+It counts the edited plates that have no larger picture and that no look kept out,
+whose scan gives none worth its file,
+and holds the folder's README and this file to that number,
+the README to their cards,
+and both to the number of edited plates that were looked at.
 It names the 49 plates of which an enlarged picture was made and kept out by a look, and fails on an enlarged picture of one of them.
 With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan,
 on an edited plate's record that pins the cutter's own cut-out,
@@ -9227,8 +9232,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
     52 of the 156 plates that were edited after the cut have the larger picture of their edit.
-    7 have a scan that gives none worth its file.
-    **Each of the other 149 was looked at before it came in**,
+    8 have a scan that gives none worth its file.
+    **Each of the other 148 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
