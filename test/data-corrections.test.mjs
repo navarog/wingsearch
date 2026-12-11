@@ -337,7 +337,9 @@ test('Gould\'s Finch faces right, as the data said until October 2025 and the Wi
 // on this bird.", carried none. The entry stood in the Dove's row, directly under the Chickadee's
 // empty one, from the first commit that holds appendix entries (aebe3f8e, 6 September 2020).
 // The publisher's appendix was not read: no printed appendix and no file of the publisher's was
-// consulted for this. What the place of the entry rests on:
+// consulted for this. (Read since: the printed appendix of the base game names Mountain Chickadee
+// among the five birds of this entry, p. 7, and Mourning Dove among four birds that lay an egg on
+// themselves and have no entry, p. 8.) What the place of the entry rests on:
 // - the entry and the powers. The entry is about caching and speaks of several birds: "The birds
 //   with these powers are known for caching extra food and saving it for later." Mountain
 //   Chickadee caches a seed. The four other birds that have its power, word for word, carry the
@@ -407,15 +409,14 @@ for (const [language, name] of Object.entries({ da: 'Danish', fr: 'French', lt: 
 }
 
 // The tests from here to the one about raw line breaks hold appendix entries to the printed
-// appendix: the appendix of the base game, and the pages of the rulebooks of the European
-// expansion, of the Oceania expansion and of Asia that explain the birds' powers. The entries of
-// the birds of those four boxes were held against it in December 2026, word for word, and each
-// test says which box and which page its entries were read on. No other printing of the appendix
-// was read. An entry is the field Note of a bird; a symbol of the print is the site's word in
-// square brackets. Each bird is found by its name and not by its id, for the reason given at the
-// Bushlark's test. Whoever reads another word in the printed appendix changes the cell (the sheet
-// Birds of scripts/transform/wingspan-note-list.xlsx), makes the data again, and writes here
-// where it was read.
+// appendix of their box: the base game's, the European expansion's, the Oceania expansion's and
+// Asia's. The entries of the birds of those four boxes were held against it in December 2026,
+// word for word, and each test says which box and which page its entries were read on. No other
+// printing of the appendix was read. An entry is the field Note of a bird; a symbol of the print
+// is the site's word in square brackets. Each bird is found by its name and not by its id, for
+// the reason given at the Bushlark's test. Whoever reads another word in the printed appendix
+// changes the cell (the sheet Birds of scripts/transform/wingspan-note-list.xlsx), makes the
+// data again, and writes here where it was read.
 const entryOf = name => {
   const note = birdNamed(name).Note
   assert.ok(note, `${name} has no appendix entry`)
