@@ -7582,11 +7582,17 @@ Birdle's page has no band and is as it was.
   From 1024px the field stands under the doors, in the middle one of three columns that the band has as well.
 - **A control that takes the keyboard is never under the row.**
   The row lies over the page's top, and a browser that brings a focused control into view stops as soon as the control is inside the window.
-  So the page keeps the row's height and 12px free at its top for what is brought into view (`scroll-padding-top` on `html`,
-  written from the form's stylesheet with `::ng-deep`,
-  because it holds while the form is drawn).
-  While the filters are open the page keeps 72px free at its foot as well, for the filters' own foot, which stays (below).
-  The sidebar, which scrolls by itself, keeps the same 72px at its own foot.
+  So everything under the row keeps the row's height and 12px free above itself when it is brought into view:
+  `scroll-margin-top` on what stands in the page after the row,
+  the footer too,
+  written from the form's stylesheet with `::ng-deep`.
+  **The room is on what is brought into view and never on the page** (`scroll-padding-top` on `html`).
+  The row's own controls stand inside such a room,
+  a browser brings a control that takes the keyboard out of it,
+  and with the room on the page the page went up under a visitor who had scrolled down the list and came to the field or to the row's button with the keyboard:
+  by 818px for the field and by 409px for the button,
+  from 900px down the list at 1280x800.
+  The controls of the filters keep 72px free under themselves in the same way, for the filters' own foot, which stays (below), in the list's place and in the sidebar alike.
 - **The row under the search row** (`.found`) holds three things.
   The button that shows and hides the filters says "Filters" or "Hide filters", with `aria-expanded` and `aria-controls`.
   **The count of cards the list holds is the page's one `h1`**, "{n} cards" or "1 card", told politely to a screen reader when it changes (`aria-live="polite"`, `aria-atomic`).

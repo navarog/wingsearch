@@ -32,17 +32,22 @@
 }
 
 // A control of the page that takes the keyboard is brought into view clear of the search row, which
-// lies over the page's top: the page's scroll keeps the row's height, and a little more, free there.
-// A rule for the page, written from here because it is the row's: it holds while the form is drawn.
-::ng-deep html {
-    scroll-padding-top: calc(var(--ws-field-h) + var(--ws-s3));
+// lies over the page's top: everything under the row keeps the row's height, and a little more,
+// free above itself when it is brought into view. The room is on what is brought into view and not
+// on the page (`scroll-padding-top`): the row's own controls stand inside such a room, a browser
+// brings a control that takes the keyboard out of it, and the page went up under a visitor who had
+// scrolled down the list and came to the field or to the row's button.
+.wrap ::ng-deep *,
+::ng-deep app-search ~ footer * {
+    scroll-margin-top: calc(var(--ws-field-h) + var(--ws-s3));
 }
 
-// The same at the other end while the filters are open: their foot stays at the window's lower
-// edge in a window where they stand in the list's place, and a control that is brought into view
-// stops above it. (Beside the list the filters scroll by themselves and keep that room themselves.)
-::ng-deep html:has(app-search .lay.is-open) {
-    scroll-padding-bottom: 72px;
+// The same at the other end for the controls of the filters: the filters' foot stays at the lower
+// edge of the window where they stand in the list's place, and of the sidebar beside the list, and
+// a control of the form that is brought into view stops above it. On the controls and not on what
+// scrolls them, for the foot's own buttons' sake.
+.filters-form ::ng-deep * {
+    scroll-margin-bottom: 72px;
 }
 
 // ---- The search row ----
@@ -363,8 +368,6 @@
         overflow-y: auto;
         overscroll-behavior: contain;
         scrollbar-width: thin;
-        // A control of the form that is brought into view stops above the foot, which stays.
-        scroll-padding-bottom: 72px;
     }
 
     // The list is beside the filters and needs no button to be shown.

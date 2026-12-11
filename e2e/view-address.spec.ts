@@ -624,6 +624,7 @@ test.describe('what Analytics is told', () => {
       // A change of the fragment, which a visitor can make by hand.
       await told.page.evaluate(() => { location.hash = 'top' })
       await settled(told.page, '?find=osprey&food=fish&nest=platform#top')
+      await openFilters(told.page)
       await toggle(told.page, 'ground nest')
       await expect.poll(() => events(told).filter(name => name === 'Toggle nest').length).toBe(2)
 

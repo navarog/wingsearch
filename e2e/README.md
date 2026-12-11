@@ -2975,7 +2975,8 @@ At 1023px of window the band does not hold the site's name and the first stop of
 at 1024px it holds it,
 as a link to the list with its name for a screen reader,
 clear of the doors,
-and the search field begins where the doors' pill begins.
+and the search field stands under the bird and the doors,
+in their column.
 At 419px Birdle's door is the puzzle's name alone and at 420px it says what the puzzle is after the name,
 inside the door,
 with the whole line told to a screen reader at both,
