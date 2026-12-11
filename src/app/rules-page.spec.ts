@@ -384,7 +384,10 @@ describe('the rules question page behind its flag', () => {
         expect(sent.some(name => name.includes('rulings'))).toBe(on)
       })
 
-      it(`the count ${on ? 'says the page\'s screen by its name' : 'says the list\'s screen, and never the page\'s,'} for the address the page ${on ? 'has' : 'had'}`, () => {
+      const screen = on
+        ? 'says the page\'s screen by its name for the address the page has'
+        : 'says the list\'s screen, never the page\'s, for the address the page had'
+      it(`the count ${screen}`, () => {
         const sent: string[] = []
         const window = {
           location: { hostname: LIVE_HOST, origin: `https://${LIVE_HOST}` },
@@ -405,7 +408,8 @@ describe('the rules question page behind its flag', () => {
         TestBed.configureTestingModule({
           providers: [
             { provide: COUNT_WINDOW, useValue: window },
-            // A stand-in: no request leaves a spec, `fetch` is the stand-in browser's. No views address, as a screen's name goes to the visits address.
+            // A stand-in: no request leaves a spec, `fetch` is the stand-in browser's. No views address:
+            // a screen's name goes to the visits address.
             { provide: COUNT_ADDRESSES, useValue: { visits: 'https://visits.count.invalid/count', views: '' } },
           ],
         })

@@ -222,7 +222,7 @@ describe('CountShown, on a first visit', () => {
     expect(told()).toEqual(['en'])
   })
 
-  it('without the rules question page tells the browser\'s language, and never English, at the address that page had: it is the list\'s', () => {
+  it('without the rules question page tells the browser\'s language, and never English, at the address that page had: the list\'s', () => {
     tryRulesPage(false)
     const address = start(GERMAN_BROWSER, shipped('de'), '/rulings')
     // The router turns the address to the list's.
