@@ -8926,7 +8926,7 @@
     "Wildlife Gardener":null,
     "id":49,
     "Native name":null,
-    "Note":null,
+    "Note":"If there are fewer than 3 cards in the tray, draw what is remaining from the tray. You don\u2019t get to draw from the deck.",
     "CardType":"Bird",
     "rulings":[
 
@@ -9244,7 +9244,7 @@
     "Wildlife Gardener":null,
     "id":51,
     "Native name":null,
-    "Note":null,
+    "Note":"Birds that eat rodents or fish roll all dice that are not in the birdfeeder. (Note that you will never roll more than 4 dice, because when all 5 dice are out of the birdfeeder it must reset immediately.) Roll dice on the table; they do not go back into the birdfeeder. If one or more dice show the specified type, take at most 1 token of that type from the supply and cache it on your card (see \u201cCaching food\u201d). Each token on a bird card is worth 1 point at the end of the game.",
     "CardType":"Bird",
     "rulings":[
 
@@ -10927,7 +10927,7 @@
     "Wildlife Gardener":"X",
     "id":61,
     "Native name":null,
-    "Note":null,
+    "Note":"Draw clockwise, starting with the current player.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -19522,7 +19522,7 @@
     "Wildlife Gardener":null,
     "id":115,
     "Native name":null,
-    "Note":null,
+    "Note":"[seed] cached on these birds do not count as being in your supply for the purposes of end-of-round goals, even though they can be used to play more birds.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -27290,7 +27290,7 @@
     "Wildlife Gardener":null,
     "id":148,
     "Native name":null,
-    "Note":null,
+    "Note":"A few birds have the power to repeat another bird\u2019s brown power. The repeated bird must be in the same habitat and it can be to the left or to the right of the \u201crepeat\u201d brown power. This \u201crepeat\u201d power allows a bird to activate twice in one turn. For example, if the Gray Catbird \u201crepeats\u201d a bird that tucks a card behind itself, the card is tucked behind that bird, not the Gray Catbird.",
     "CardType":"Bird",
     "rulings":[
       {
@@ -41216,7 +41216,7 @@
     "Wildlife Gardener":null,
     "id":199,
     "Native name":null,
-    "Note":null,
+    "Note":"This power adds cards to the wetland\u2019s draw card(s) action, but it has a cost. The next player may start their turn while you are deciding which card(s) to discard.",
     "CardType":"Bird",
     "rulings":[
 

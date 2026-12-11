@@ -526,6 +526,43 @@ test('four passages of the base game\'s appendix stand on their birds in the wor
   noEntrySays('These birds are all able to live', 'is how that entry began until December 2026')
 })
 
+// Six birds showed no appendix entry where the printed appendix gives them a passage. For five
+// of them the passage stood on the other birds that the same printed cell serves, and they
+// carry that text now:
+// - Broad-Winged Hawk the entry of American Kestrel and of the other birds that roll the dice
+//   that are not in the birdfeeder (base game, p. 11);
+// - Canvasback the entry of Northern Shoveler: "Draw clockwise, starting with the current
+//   player." (base game, p. 9);
+// - Red-Breasted Merganser the entry of Black Tern and of the other birds that draw and then
+//   discard a card (base game, p. 9);
+// - Eurasian Nuthatch the entry of Coal Tit, which has the same power (European expansion, p. 5);
+// - Hooded Merganser the entry of Gray Catbird and Northern Mockingbird, with which it shares
+//   one printed cell (base game, p. 12).
+// The sixth is Brant, whose passage of 25 words (base game, p. 9) stood on no card.
+const SAME_PRINTED_CELL = {
+  'Broad-Winged Hawk': ['American Kestrel', 'Barn Owl', 'Burrowing Owl', 'Eastern Screech-Owl', 'Ferruginous Hawk', 'Mississippi Kite', 'Anhinga'],
+  'Canvasback': ['Northern Shoveler', 'Purple Gallinule', 'Spotted Sandpiper', 'Wilson\'s Snipe'],
+  'Red-Breasted Merganser': ['Black Tern', 'Common Yellowthroat', 'Pied-Billed Grebe', 'Ruddy Duck', 'Wood Duck'],
+  'Eurasian Nuthatch': ['Coal Tit'],
+  'Hooded Merganser': ['Gray Catbird', 'Northern Mockingbird'],
+}
+
+for (const [name, others] of Object.entries(SAME_PRINTED_CELL)) {
+  test(`${name} carries the appendix entry of ${others[0]}, as the printed appendix gives the two one cell`, () => {
+    assert.ok(birdNamed(name).Note, `${name} has no appendix entry again, as in this data until December 2026`)
+    for (const other of others) {
+      assert.equal(entryOf(name), entryOf(other), `${name} carries another text than ${other}, which the same printed cell serves`)
+    }
+  })
+}
+
+test('Brant carries the passage that the printed appendix gives it', () => {
+  assert.ok(birdNamed('Brant').Note, 'Brant has no appendix entry again, as in this data until December 2026')
+  assert.equal(entryOf('Brant'),
+    'If there are fewer than 3 cards in the tray, draw what is remaining from the tray. You don’t get to draw from the deck.')
+  assert.equal(wordsOf(entryOf('Brant')), 25)
+})
+
 test('no English card text has a raw line break (the app needs <br>)', () => {
   const bad = []
   for (const [file, cards] of [['bonus.json', bonuses], ['master.json', birds], ['hummingbirds.json', hummingbirds]]) {
