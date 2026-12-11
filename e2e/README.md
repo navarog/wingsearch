@@ -99,7 +99,9 @@ and once for a page load,
 however often Birdle is opened again.
 With a views address a walk through the list,
 cards,
-the rules question page and Birdle is exactly the views of the pages that were opened,
+the rules question page,
+while the site has it,
+and Birdle is exactly the views of the pages that were opened,
 and none for closing a card,
 with Birdle's own line once at the visits address;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
@@ -149,7 +151,7 @@ both addresses and none,
 in three of the translated languages and in one that has none of the rows,
 and no link to the counter anywhere) and the question on a first visit at 1280x800,
 1000x800 and 390x844:
-its buttons and the two links under it each take a press at their middle and near both ends,
+its buttons and the links under it each take a press at their middle and near both ends,
 the question is inside the window,
 and its three texts,
 the line and the two choices,
@@ -937,6 +939,52 @@ its picture must load,
 its credit must stand under it with no empty line,
 and where the page holds a room for the credit the credit must fit it.
 
+[rules-page.spec.ts](rules-page.spec.ts) is about the rules question page as a whole, which is behind one flag (`RULES_PAGE` in `src/app/store/rules-page.ts`).
+It reads the flag and holds the build to the state it says, as [fan-art-filter.spec.ts](fan-art-filter.spec.ts) does for its filter; the tests of the other state are skipped.
+While the flag is off, the tests that run are those of the site without the page.
+One holds the row between the search panel and the cards:
+the puzzle's link alone in it,
+with its words,
+its symbol,
+its size and its target,
+in the middle of the page,
+and no link to the rules question page.
+One walks the list, a search that finds nothing, the list with its rulings, a bird's page, a bonus card's dialog and the puzzle, and fails on anything that leads to the page or speaks of it.
+Four open the page's address from before,
+alone,
+with a question,
+with a question and a search of the list and with a question and a campaign tag:
+the server answers with status 200,
+the list is shown at the list's own address (the search and the tag kept, the question gone),
+no dialog opens,
+the tab has the list's title,
+the load is one entry of the history,
+and Back leads to the card the test came from and Forward to the list.
+One puts an entry with the old address into the open page's history, as the site wrote one while it had the page, and goes Back onto it: the list, at the list's address, and no way round.
+One answers the analytics tag with the stand-in of [view-address.spec.ts](view-address.spec.ts) for a visitor who accepted,
+opens an old link with a question and fails on a word of the question in anything the tag is told or asks for.
+Three are a first visit at 1280x800,
+900x800 and 390x844:
+the puzzle's link is under the cookie question and above the cards,
+in the middle of the page,
+and the link and the question's two buttons take a press at their middle and just inside each end.
+With the flag set one test runs in their place: the link before the puzzle's, and the page's address showing the page with its question.
+**While the flag is off these are skipped**,
+each with a message that names the flag:
+every test of [rules-question.spec.ts](rules-question.spec.ts);
+the rules question page as one of the places of [ruling-note.spec.ts](ruling-note.spec.ts) and of [translated-rulings.spec.ts](translated-rulings.spec.ts),
+with that file's test of a mouse on the page;
+the test of a ruling of that page in [english-in-parts.spec.ts](english-in-parts.spec.ts);
+the four tests of [way-back.spec.ts](way-back.spec.ts) that open a card from a question;
+the tests of a rules question in [view-address.spec.ts](view-address.spec.ts);
+and the test of [chips-and-links.spec.ts](chips-and-links.spec.ts) that puts the two links one under the other.
+Other tests go on without the page:
+the walks of [count.spec.ts](count.spec.ts) leave the page out and hold its address to being counted as the list,
+[bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) measures the one other cross,
+the three walks of [translated-rulings.spec.ts](translated-rulings.spec.ts) with the tag's stand-in go through the list's rulings,
+and the tests of the row of links hold the links the site has.
+The skipped tests were run with the flag set, on a build made that way, when the flag was added.
+
 [rules-question.spec.ts](rules-question.spec.ts) covers the rules question page at `/rulings`,
 with the question in the address as `?ask=`:
 the link on the list opens it over the list;
@@ -1568,7 +1616,7 @@ on a phone 320,
 the disc reaches into the card's corner on a narrow phone,
 and over the card's edge on each of the three once the card is scrolled under it.
 As the card opens and with the card scrolled by 40px, every point of the disc takes the press, every pixel of the rim's ring is white and every pixel of the ring just inside it is the disc's face.
-The last measures the two other crosses that close a dialog, the rules question page's and a bird's page's, against every pixel under them.
+The last measures the other crosses that close a dialog, a bird's page's and, while the site has that page, the rules question page's, against every pixel under them.
 [way-back.spec.ts](way-back.spec.ts) holds where the cross leads.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
@@ -2206,7 +2254,7 @@ on the phone it is below them;
 and twelve chips under the open filter panel,
 which need 140px where the panel leaves 100px,
 end above the cards instead of on them.
-Two more are the row beside the link to the rules question page,
+Two more are the row beside the first link under the form (the link to the rules question page while the site has it, the puzzle's otherwise),
 for a visitor who has answered the banner,
 at the project's size and at 900px wide:
 with the panel closed the link is under the row,
@@ -2267,8 +2315,8 @@ Then it removes the last of six chips with a real click on its cross and answers
 A second test does the same with the filter panel open,
 each point scrolled to the lower edge of the window,
 and a third (from 850px) holds the banner,
-the rules link and the first card to where they were before the first chip appeared.
-A fourth is the link to the rules question page,
+the first link under the form and the first card to where they were before the first chip appeared.
+A fourth is that link,
 which on a first visit follows the form instead of standing in the foot of its room:
 with each of those sentences and one of sixteen chips,
 and then with the panel open,
@@ -2277,7 +2325,7 @@ above the list,
 and take a press at its middle and just inside each end.
 The banner has to be whole inside the window as well: its buttons are at its left, and a row that kept its width would push its right half out while the buttons stayed in reach.
 
-[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the two links under the search panel, to the rules question page and to the daily puzzle.
+[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the links under the search panel: to the daily puzzle, and before it to the rules question page while the site has it.
 From 850px wide those links are pulled up into the foot of the room under the closed panel, which is where the chips stand; while the chips show anything the links follow the form in the flow instead.
 The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one),
 each on a first visit and after the banner was declined.
@@ -2310,7 +2358,7 @@ Accept,
 Decline,
 and the footer's "Cookie settings" before an answer,
 after which it floats in the corner.
-From 850px wide the room under the closed panel is then the 300px every other visitor has, with the two links in its foot, and the list has to be at its place in one step.
+From 850px wide the room under the closed panel is then the 300px every other visitor has, with the row of links in its foot, and the list has to be at its place in one step.
 For one build it slid there: the cards jumped up to the panel and came down again over 225 ms.
 The tests read where the list starts in every frame from the click until it has stood still for thirty frames,
 with nothing typed and with a sentence of six chips,
@@ -2323,7 +2371,10 @@ at rest it is 300px under the closed panel,
 and where a visitor who has answered finds it after a reload.
 After the footer's link, answering the floating banner must move nothing.
 The room has 200px for the banner, and the banner is one line and two buttons, one row of 56px on a wide window.
-So the first card does not move there (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080), with and without the row of chips, and on the phone it goes up to 96px under the panel in one step.
+So the first card does not move there (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080),
+with and without the row of chips,
+and on the phone it goes up in one step,
+to 48px under the panel for each link of the row (96px with both).
 A banner taller than the 200px would put the list lower, and the tests hold the step to exactly what the banner is taller, which for one row is nothing.
 The same is asked on the German site at 1280x800, where the words are a translator's, for the answer and for the footer's link.
 The last wide tests open and close the filters with the banner still in the form,
@@ -2511,6 +2562,7 @@ A link with a search text and no language is read in English, a link with filter
 A browser whose language has shipped without an edition gets the English site and one line that offers the language, in that language where the list has the sentence and in English where not.
 No line is shown to a browser set to English, to one whose language is only listed, and, on the build as it is, to a German browser.
 With the cookie question unanswered each kind of line and everything beside it take their own presses at three sizes, a test a size and kind.
+Beside the line are its own ways, the question's two buttons and the links of the row under the form: the puzzle's, and before it the rules question page's while the site has it.
 From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered, and the test is a desktop's.
 Two tests walk a first visit with the stand-in for the tag:
 nothing reaches an analytics host before an answer and after Decline,
@@ -2521,6 +2573,15 @@ the tag hears of no change of the address and the title is the one title.
 The line stands under the list's search panel and the picker among the list's filters, so a page view that opens anywhere else is English until the list is seen in it.
 These tests bring a list of their own too, in which German has shipped and Arabic is offered, and a German browser.
 The daily puzzle, a bird's page, a bonus card's dialog and the rules question page are each English as a first visit, and ask for no language file.
+The rules question page is one of them only while the site has it (`RULES_PAGE` in `src/app/store/rules-page.ts`):
+without it the tests go over the other three,
+the test of a first visit on that page is skipped,
+the test that closes a bonus card and then that page ends with the bonus card,
+and one test runs in the skipped one's place:
+a first visit at the address the page had is a first visit to the list,
+in German with its line,
+at the list's own address,
+with the language file asked for once and nothing kept.
 The tests wait until the network rests before they read a page's language: a language file that was on its way would otherwise still be on its way.
 When a card is closed, the rules question page is closed or the puzzle is left for the list, the list is German with its line, and the language file is asked for then.
 The puzzle after the list is German, with the birds that were guessed under their German names, through Back as well.
@@ -2723,20 +2784,21 @@ as a tick is,
 would be drawn by whatever the visitor's device has.
 
 One group is a first visit, with the cookie question on the page and not answered, at 1280×800, 960×800 and 390×844.
-On the list the links to the rules question page and to the puzzle,
-which share a row,
-and the question's two buttons are each hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel),
+On the list the links of the row under the search panel (the puzzle's,
+and before it the rules question page's while the site has it) and the question's two buttons are each hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel),
 as the page stands,
 scrolled to the screen's lower edge and with the filter panel open,
-and neither link may share a part of the screen with the question.
+and no link may share a part of the screen with the question.
 That is also done at 850×800: from 850px the question lies in the room under the closed panel, where the links go once the question is answered, and 850px is where they are nearest.
 The row itself is held at 1280×800,
 850×800 and 390×844,
 with the question unanswered,
 once it is answered and on a later visit:
-in a window on a desk the two links are one row and the first card starts where it starts with the row taken away,
+in a window on a desk the links are one row and the first card starts where it starts with the row taken away,
 before the answer and after it;
-on the phone the puzzle's link is 48px under the rules link and the cards start 96px lower than without the two.
+on the phone each link is a row of 48px,
+the puzzle's under the rules link while the site has that page,
+and the cards start that much lower than without the row.
 On the puzzle's page every link,
 button,
 field,
@@ -3039,6 +3101,7 @@ a test for a ruling that is shown in translation and one for a ruling that is sh
 For these the test gives the page a window's height more at its end, as a longer card's page has, so that every ruling can be scrolled up to the bar.
 On a bird's page the keyboard reaches the button after the ruling's note and opens and closes the English text with the focus staying on it.
 Three tests walk the rules question page with the stand-in for the tag, one for each state of the cookie question: nothing of it reaches an analytics host.
+While the site has no rules question page they walk the list with its rulings, the other place whose rulings tell Analytics of a source that is followed.
 
 [translation-note.spec.ts](translation-note.spec.ts) is about the note on a card's texts that are not a printed edition's.
 No language file of the site says of a text who wrote it,

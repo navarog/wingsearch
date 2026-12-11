@@ -2,6 +2,7 @@ import * as fromRouter from '@ngrx/router-store'
 import { createSelector, createFeatureSelector } from '@ngrx/store'
 import { AppState, BirdCard, BonusCard } from './app.interfaces'
 import { dynamicPercentage } from './bonus-search-map'
+import { rulesPage } from './rules-page'
 
 export interface State {
     router: fromRouter.RouterReducerState<any>
@@ -37,5 +38,9 @@ export const selectCard = createSelector(
  */
 export const RULINGS_PATH = 'rulings'
 
-/** Whether the router's address `url` is the rules question page. */
-export const isRulingsUrl = (url: string): boolean => new RegExp(`^/${RULINGS_PATH}(?:[?#]|$)`).test(url || '')
+/**
+ * Whether the router's address `url` is the rules question page. While the site has no such page
+ * (rules-page.ts) no address is: the page's dialog does not open for it, no question is kept in it
+ * and no view of the page is counted, whoever asks.
+ */
+export const isRulingsUrl = (url: string): boolean => rulesPage() && new RegExp(`^/${RULINGS_PATH}(?:[?#]|$)`).test(url || '')

@@ -6,6 +6,7 @@ import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { BehaviorSubject, NEVER, Subject, of } from 'rxjs'
 import { DisplayComponent, HOME_TITLE } from './display.component'
 import { selectCard } from '../store/router'
+import { tryRulesPage } from '../store/rules-page'
 import { AnalyticsService } from '../analytics.service'
 import { RouterTestingModule } from '@angular/router/testing'
 import { NO_ERRORS_SCHEMA } from '@angular/core'
@@ -233,6 +234,7 @@ describe('DisplayComponent leaving a card', () => {
     history.scrollRestoration = scrollRestoration
     // Not every dialog here closes, so the width a page holds the list at is let go here.
     document.body.style.removeProperty('width')
+    tryRulesPage()
   })
 
   for (const [kind, card, id] of kinds) {
@@ -333,12 +335,17 @@ describe('DisplayComponent leaving a card', () => {
   })
 
   it('keeps the page where it is behind the rules question, as behind a card', () => {
+    tryRulesPage(true)
     visit('/rulings')
     expect(history.scrollRestoration).toBe('manual')
     visit('/')
     expect(history.scrollRestoration).toBe('auto')
     visit('/card/182')
     expect(history.scrollRestoration).toBe('manual')
+    // Without the page (store/rules-page.ts) its address is the list's, and is kept as the list's is.
+    tryRulesPage(false)
+    visit('/rulings')
+    expect(history.scrollRestoration).toBe('auto')
   })
 })
 
