@@ -162,8 +162,7 @@
     // sizes everything in it from the box's height, so the height must not come from the content.
     aspect-ratio: 400 / 624;
     flex-shrink: 0;
-    // 2.5% of the card's height.
-    border-radius: 3.9% / 2.5%;
+    border-radius: var(--ws-r-card);
     overflow: hidden;
     background-color: var(--ws-print-paper);
     box-shadow: var(--ws-shadow-drop);

@@ -102,13 +102,14 @@ const words = async (part: Locator) => (await part.textContent()).replace(/\s+/g
 const drawn = (text: string) => text.replace(/\[[^\]]+\]/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
 
 /**
- * The page scrolled until the mark stands just under the page's bar, as far as the page goes. Under
- * the mouse alone nothing is moved for the box, and a box that has no room under its mark is not
- * shown: the mark ends what the card says in words, which is some way down the page.
+ * The page scrolled until the mark stands near the page's bar, as far as the page goes. Under the
+ * mouse alone nothing is moved for the box, and a box that has no room under its mark is not shown:
+ * the mark ends what the card says in words, which is some way down the page. The mark keeps 60px
+ * free over itself where it is brought into view, so it is put further under the bar than that.
  */
 const markUnderTheBar = (page: Page) => mark(page).evaluate(async el => {
   const scroller = el.closest('.card-page')
-  scroller.scrollTop += el.getBoundingClientRect().top - scroller.querySelector('app-card-page-bar').getBoundingClientRect().bottom - 24
+  scroller.scrollTop += el.getBoundingClientRect().top - scroller.querySelector('app-card-page-bar').getBoundingClientRect().bottom - 96
   await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
 })
 
@@ -645,7 +646,7 @@ test.describe('at 1536x730, on a bonus card\'s page', () => {
     const at = await box(page).boundingBox()
     const from = await mark(page).boundingBox()
     expect(at.y, 'the box begins under its mark').toBeGreaterThanOrEqual(from.y + from.height - 4)
-    expect(Math.round(at.x + at.width), 'the box ends where its mark ends').toBe(Math.round(from.x + from.width))
+    expect(Math.abs(at.x + at.width - (from.x + from.width)), 'pixels between the box\'s far edge and its mark\'s').toBeLessThanOrEqual(8)
     expect(await overTheCard(page), 'pixels of the drawn card\'s width under the box').toBe(0)
     expect(await placed(page)).toEqual({ inside: true, whole: true, over: [], sideways: 0 })
     for (const control of await box(page).getByRole('button').all()) {

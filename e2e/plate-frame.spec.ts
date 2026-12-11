@@ -393,8 +393,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         // one thing it holds does: asked for its own place, it is at the window's corner wherever the page is.
         const drawn = (part: Element) => getComputedStyle(part).display === 'contents' ? part.firstElementChild : part
         const frame = sheet.querySelector('app-page-plate .frame').getBoundingClientRect()
-        // Not the sheet's height: below 1200px the plate is the last part of the page, no room is
-        // held for its credit there, and the sheet grows downwards by the credit, under everything.
+        // Not the sheet's height: where the plate is the last part of the page no room is held for
+        // its credit, and the sheet grows downwards by the credit, under everything.
         return {
           parts: [...sheet.querySelectorAll(partsOfAPage)].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(drawn(part))]),
           frame: [frame.width, frame.height],

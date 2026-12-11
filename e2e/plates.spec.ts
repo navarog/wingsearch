@@ -59,8 +59,8 @@ const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard Un
 const OYSTERCATCHER = { id: 9, credit: 'John Gerrard Keulemans · 1896' }
 // A hummingbird with a plate. Hummingbird cards print no beak direction.
 const WOODSTAR = { id: 2000, name: 'Amethyst Woodstar' }
-// The Coppersmith Barbet: its page is one of the few on which the plate's column is the tallest of
-// the three where that column is 320px wide (in English on 37 of the pack's cards, by the most here).
+// The Coppersmith Barbet: a page that has little beside its plate, so that the plate's column is
+// taller than the parts beside it.
 const BARBET = 376
 // The plates whose credit takes the most lines under the page's plate (measured over every plate
 // in every language, in a column 270px and 320px wide): the long name of a library, a second

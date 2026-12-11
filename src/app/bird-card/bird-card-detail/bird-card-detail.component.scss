@@ -57,8 +57,8 @@ $measure: 540px;
 
     // The related rulings' fold, on a phone. Its line is their heading and their number.
     .related {
-        border: 1.5px solid var(--ws-line);
-        border-radius: 14px;
+        border: 1.5px solid var(--ws-ink-3);
+        border-radius: var(--ws-s3);
         background-color: var(--ws-ground);
 
         &:not(:first-child) {

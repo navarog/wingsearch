@@ -21,8 +21,9 @@ import { QUESTION } from './count-lines'
 // colour now, and it is read like any other text. The footer's text is on a picture and is not
 // looked at. One thing on a picture is
 // known to be under 3 to 1 and is left as it is: the site's name over the background. The cross
-// that closes a bonus card was the other, white at half strength over the dimmed list; it stands on
-// a disc of its own now and is read here like any symbol (bonus-card-cross.spec.ts holds the disc).
+// that closed a bonus card was the other, white at half strength over the dimmed list; a bonus card
+// opens as a page now, and what leaves it is the word "Back" in its bar, which is read here like
+// any text (bonus-card-cross.spec.ts holds its edge).
 
 const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
   + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
@@ -207,10 +208,11 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
   const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
   expect(at(texts, 'div.ruling').length, 'texts of the rulings').toBeGreaterThan(5)
   expect(at(texts, 'div.note').length, 'texts of the note').toBeGreaterThan(0)
-  // The cross that closes the card is among them, on a ground that can be read: its own disc.
-  const cross = symbol(texts, 'close')
-  expect(cross, 'the cross that closes the card').toHaveLength(1)
-  expect(cross[0].ratio, 'the cross on its ground').not.toBeNull()
+  // What leaves the card is among them, on a ground that can be read: the word "Back" on its fill.
+  const back = texts.filter(text => text.where.includes('button.back'))
+  expect(back, 'the word "Back" of the page\'s bar').toHaveLength(1)
+  expect(back[0].ratio, '"Back" on its ground').not.toBeNull()
+  expect(symbol(texts, 'close'), 'a cross on the page').toHaveLength(0)
   expect(faint(texts)).toEqual([])
 })
 

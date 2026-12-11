@@ -1364,7 +1364,7 @@ test.describe('what Analytics is told', () => {
       `puzzle_guess puzzle_number=${TODAY} guess_number=1`, `puzzle_guess puzzle_number=${TODAY} guess_number=2`]
     await expect.poll(() => said(told)).toEqual(game)
 
-    // (c) Opened by the row's button, closed by Escape, by the cross of its bar, pressed and from the
+    // (c) Opened by the row's button, closed by Escape, by "Back" in its bar, pressed and from the
     // keyboard; Back and Forward.
     await open(first)
     await page.keyboard.press('Escape')

@@ -126,7 +126,8 @@ async function look(page: Page, control: Locator = back(page)): Promise<Look> {
   const fill = middle(parts.fill)
   expect(parts.letters.length, 'pixels of the word').toBeGreaterThan(30)
   // A letter's rim is a blend of the letter and the fill. The word is what its letters are where
-  // they are whole: of the pixels the word changed, the tenth that stands out most from the fill.
+  // they are whole: of the pixels the word changed, the faintest of the tenth that stand out most
+  // from the fill.
   const word = parts.letters.slice().sort((a, b) => contrast(b, fill) - contrast(a, fill))[Math.floor(parts.letters.length / 10)]
   return {
     word, fill, edge: middle(parts.edge), ring: middle(parts.ring),

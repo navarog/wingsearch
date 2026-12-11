@@ -11,7 +11,7 @@ import { test, expect, expectPath, tabToBack, tiles } from './fixtures'
 // its label, and once the game is over the day's bird is drawn as its card, which is a button too.
 // Either opens the page the list opens for a card, over the puzzle: the address stays the
 // puzzle's, and the open card is one more entry of the history, told by a mark in its state. Its
-// bar has the one control every card's page has, the cross, and the cross, Escape and Back lead to
+// bar is the bar every card's page has, and "Back" in it, Escape and the browser's Back lead to
 // the puzzle as it was (way-back.spec.ts walks the three from every place a card is opened). The
 // guard of fixtures.ts is on every page, so each test also fails on an error, a failed request or
 // a request to another host.
@@ -267,7 +267,7 @@ for (const [width, height, phone] of WIDTHS) {
   })
 }
 
-// Back, Escape, the cross of the card's bar (by a press, and by Enter and Space with the keyboard
+// Back, Escape, "Back" in the card's bar (by a press, and by Enter and Space with the keyboard
 // on it) and, where the screen has room beside the sheet, a click there: each closes the card and
 // ends on the puzzle's own entry, the one before the card's, with nothing added to the history.
 // The game, what is typed, the place on the page and the keyboard are where they were.
@@ -573,10 +573,10 @@ test('before the game is over the day\'s bird cannot be told from a bird that wa
 
 // What a card's page links to. A ruling can name another card: that link leaves the puzzle for
 // the other card's own address, where the list opens it. That card was opened on the site, so its
-// cross, Escape and Back are each the step back to the card over the puzzle, and none of them
+// "Back", Escape and the browser's Back are each the step back to the card over the puzzle, and none of them
 // ends at the list, which this visitor never opened. The links to the species' pages elsewhere
 // open in a new tab and are not followed here.
-test('a link in the card to another card leads to that card\'s address; its cross, Escape and Back each lead back to the puzzle\'s card',
+test('a link in the card to another card leads to that card\'s address; its "Back", Escape and the browser\'s Back each lead back to the puzzle\'s card',
   async ({ page }) => {
   const cards: { id: number, 'Common name': string, Set: string, rulings?: { text: string }[] }[] =
     JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'master.json'), 'utf8'))

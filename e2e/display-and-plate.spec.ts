@@ -569,8 +569,12 @@ async ({ page, context, baseURL }) => {
   await shown(page, FACES_NEITHER_WAY.id)
   await expect(credit(page).locator('.note')).toHaveText(BEAK_NOTE)
   await expect(beak.locator('img')).toHaveCount(0)
-  // The page does say the direction: under the fold, as two faint symbols and in words for a screen reader.
-  await expect(sheet(page).locator('app-card-tiles .visually-hidden', { hasText: 'Beak direction' })).toHaveText('Beak direction: Neither')
+  // The page does say the direction: in the card in words, under the label "Beak direction", as two
+  // faint symbols and in a word for a screen reader.
+  const tile = sheet(page).locator('app-card-tiles .tile', { has: page.locator('dt', { hasText: 'Beak direction' }) })
+  await expect(tile.locator('dt')).toHaveText('Beak direction')
+  await expect(tile.locator('dd .visually-hidden')).toHaveText('Neither')
+  await expect(tile.locator('dd .neither img')).toHaveCount(2)
 
   // With nothing chosen the card is painted with the plate and prints the direction under its
   // picture for this bird too: both icons, struck through.

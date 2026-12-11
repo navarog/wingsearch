@@ -313,7 +313,7 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     await expect(cardName(page)).toHaveText(FIRST_IN_ENGLISH)
     await expect(html(page)).toHaveAttribute('lang', 'en')
     expect(await kept(context)).toEqual({})
-    // Its cross leads to the list it was opened from, which is seen once more.
+    // "Back" in its bar leads to the list it was opened from, which is seen once more.
     await cross(page).click()
     await listWithItsLine(page)
 

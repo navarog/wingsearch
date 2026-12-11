@@ -74,7 +74,7 @@ const waysOfAPage = (isMobile: boolean) => isMobile ? WAYS : [...WAYS, BESIDE]
 
 /**
  * The one dialog that is open is the card's of this name. Where a card of another kind takes a
- * card's place (a bird's page for a bonus card's dialog, and on the way back the other way round)
+ * card's place (a bird's page for a bonus card's page, and on the way back the other way round)
  * the one closes while the other opens, and for a moment both are in the document. So the dialog
  * that is wanted is looked for by its name first, and only then is it required to be the only one:
  * a count of one alone is also true of the card that is on its way out, and a locator that finds

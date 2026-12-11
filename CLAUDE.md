@@ -157,8 +157,8 @@ and a bonus card's dialog,
 which has neither.
 Its specs of a card's page go by a list of their own of the birds that have the part, with one bird in it, so none of them changes when a bird gets its page.
 `src/app/bird-card/pack-beak/pack-beak.component.spec.ts` holds the line about the beak of a bird's Fan Art Pack card to the birds whose pack card faces another way, and to its words and symbols.
-`bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
-`src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
+`bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order in the two containers, what is left out, the pair of its bar, the click beside the sheet, the plate's place),
+`src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles of the card in words, each with its label, and the power in words as the last of them,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
 `src/app/page-plate/plate-frame.spec.ts` holds the frame of that plate:
@@ -180,10 +180,22 @@ the list in the card's place for a card the visit started on,
 one step for a wish that is made twice,
 and the list when the step back is not heard of.
 `src/app/display/display.component.spec.ts` holds that no kind of card closes itself and that Escape and a click on the backdrop ask to leave it,
-`src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to its one control and to an Enter that is held on it,
+`src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to "Back",
+a word,
+as its one way out,
+to the link to the list before it,
+to the pair "Card" and "Bird" (two buttons in a named group, neither marked when the page opens, the count's one name for both),
+to an Enter that is held on "Back",
 with Shift or another such key or without,
-pressing the cross once and nothing after it,
-and to saying of the cross's name and of the card's name when they are English,
+pressing it once and nothing after it,
+and to saying of its words and of the card's name when they are English,
+`src/app/bird-card/card-page-head/card-page-head.component.spec.ts` holds the head of a card's page:
+the kind of card,
+the set by its mark and its name,
+a promo pack by two marks,
+the one heading of the first rank,
+the scientific name and after it the native name,
+and its words saying when they are English,
 and `src/app/bird-card/card-page-sign/card-page-sign.component.spec.ts` holds the sign of a page that waits:
 its half second by the stylesheet's clock,
 its line told to a screen reader once,
@@ -364,7 +376,7 @@ the chips of a search read as a sentence with their notes,
 the "Fan art" part,
 the note beside a ruling,
 the cookie question's one line,
-the power in words under a card's fold,
+the power in words among a card's tiles,
 the name of a ruling's source in a bonus card's dialog and in the list's panel,
 and the line about a plate's upscaled picture under the plate and in the list of credits (see "Internationalization").
 It also holds the part about the bird, which is the other way round: the part says that it is English, and a word of the site's in it that the language has says the site's language.
@@ -1175,7 +1187,7 @@ and the link previews are drawn for a visitor whose stored choice is the silhoue
 which the store's first state honours.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
-with the fold's line translated in all eleven and the tiles handing over no word of their own,
+with the heading over the card in words translated in all eleven and the tiles saying their labels through the lookup,
 no group the worker fetches by itself reaches a plate or the plates' credits,
 and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page"),
 and every colour and the measure that the stylesheet of a part of the page names as the page's own does has the page's value.
@@ -1879,7 +1891,7 @@ whose page asks the pack for nothing;
 the place given up when the credits cannot be fetched,
 and the next page asking again;
 the place given up in sight when the credits fail once the page is shown,
-which from 1200px takes the sheet from three columns to two,
+which from 860px takes the container "Bird" from two columns to one,
 each of the three for a visitor who chose nothing and for one who chose the silhouettes;
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
 at six widths,
@@ -1954,34 +1966,50 @@ and the first of them at one size on a first visit,
 after a reload and from the list.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
-what the first screen holds at 1280×800 and 1920×1080,
-the fold over what the card says at both sizes (closed when the page opens, the power in words as its last row and nowhere else beside the drawn card),
-that with the cookie question unanswered the fold's line takes a press at its middle and just inside each end at 1280,
+what the first screen holds at 1280×800 and 1920×1080 (the name, the card in words, the start of the appendix entry, and the card, whole from 900px of height and but for its foot at 800px),
+the card in words open under its heading at both sizes (a label over every value, the power as its last tile and nowhere else beside the drawn card),
+that with the cookie question unanswered the line about the beak of the bird's Fan Art Pack card has nothing lying over it at 1280,
 1000 and 390px,
-that the line under it about the beak of the bird's Fan Art Pack card has nothing lying over it there,
-with the fold closed and open,
 and every link,
-button and fold line of the page a press at its middle,
-the two folds and the row of bonus cards on a phone,
-that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the symbols, the fonts and the species links held back),
+button and fold line of the page takes a press at its middle,
+a bonus card's page with "Back" and no pair,
+the fold of the related rulings and the row of bonus cards on a phone,
+that nothing moves while the page loads (at seven widths, with the symbols, the fonts and the species links held back),
 that a page that is shown stays shown when the visitor's language arrives after it,
 that the species links are one line at every width,
 when the bar names the card,
-the bar's one cross at four widths (its size, its place, the device's font),
-the keyboard (the first Tab is the cross; Enter, Space and Escape leave the card for its tile),
-that with the cookie question unanswered the cross takes a press at its middle and just inside each end at 1280,
+the bar with "Back", the pair and the card's name at four widths (their size, their place, nothing of them moving),
+the keyboard (Tab reaches "Back"; Enter, Space and Escape leave the card for its tile),
+that with the cookie question unanswered "Back" takes a press at its middle and just inside each end at 1280,
 1000 and 390px,
-and that the first screen of a bird that has a historical plate holds the plate in a column of its own beside what the card says,
-where the page of a bird without one has two columns.
+and that the page of a bird that has a historical plate holds the plate in a column of its own in the container "Bird",
+where the page of a bird without one has no such column.
+`e2e/look-card-page.spec.ts` holds the look of a card's page (see "The look of a card's page"),
+by one look that names what is not so,
+on a bird with the part about the bird and a plate,
+a bird with neither,
+a bird of a promo pack,
+a hummingbird and a bonus card,
+each opened by its address and from the list:
+the ground and no picture behind the page,
+the bar,
+the head,
+the two containers with their parts in their order;
+the pair (neither button marked at opening, a press that brings its container's head up to the bar and gives the container the focus, the keyboard, the marks following the page as it is scrolled, a page that goes on to another card);
+Tab down the whole page and up again never leaving the keyboard on a control under the bar;
+the bar's name and its link to the list at 559,
+560,
+859 and 860px;
+and the look tried on planted faults.
 `e2e/way-back.spec.ts` holds where a card leads when it is left (see "Leaving a card"):
 it opens a card from the list,
 from a rules question,
 over the daily puzzle (from a guess's row and from the reveal's card),
 from a ruling's link in a card over the puzzle,
 from another card's page,
-from a bonus card's dialog,
+from a bonus card's page,
 by its own address and in a new tab,
-leaves it by the cross,
+leaves it by "Back" in the bar,
 by Escape and by Back,
 and requires the place the visitor came from as it was,
 no entry added to the history and no way back onto the card that was left;
@@ -2001,13 +2029,14 @@ with a views address,
 one view of a card counted for a step back to the card before,
 by each way out,
 and none for the list or for a card over the puzzle;
-and one step for the second press of a double press of the cross and for Escape,
+and one step for the second press of a double press of "Back" and for Escape,
 Enter or Space that is held,
 for Enter held with Shift,
 from the second of two cards and over the puzzle,
-and for Enter held on the cross of a bonus card's dialog.
+and for Enter held on "Back" of a bonus card's page.
 `e2e/card-page-sign.spec.ts` holds a page whose files are late:
-the cross in the bar in every frame,
+"Back" in the bar in every frame,
+the bar's boxes and the page's layout standing still when its faces arrive,
 the card's name and "Loading…" on the empty sheet once the page has been seen for half a second and not before,
 told to a screen reader once,
 nothing of it on a page that is shown sooner,
@@ -2167,7 +2196,7 @@ nothing reaching sideways,
 no text left to a font of the device,
 and the page left as any card's page is,
 by Escape,
-the bar's cross or a click beside the sheet;
+"Back" in the bar or a click beside the sheet;
 that the looks at the pictures,
 the boxes and the way out each name a planted fault;
 for three birds that differ,
@@ -2263,24 +2292,21 @@ the way Back and Forward go on to it,
 and the same page in a window made another size.
 Its head says what was measured to be the same on that road as on a page loaded for every look, and a test takes it for nothing else.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
-`e2e/bonus-card-cross.spec.ts` holds the cross that closes a bonus card,
+`e2e/bonus-card-cross.spec.ts` holds what leaves a bonus card,
+"Back" in the bar of its page,
 from the pixels a browser paints (the same section):
-the cross to 3 to 1 on its disc,
-and the disc,
-by its face or by its rim,
-to 3 to 1 on every pixel round it,
-with the list behind it at its top,
+its word to 4.5 to 1 on its fill and its edge to 3 to 1 on the bar round it,
+with the list behind the page at its top,
 at a card's coloured band and at the background between two rows of cards;
 what the keyboard shows on it;
-the cross and the disc held to the same 3 to 1 under the pointer and under a press;
+the same lines under the pointer and under a press;
 its size and its name;
 a press at its middle on a first visit at 1280,
 1000 and 390px;
-the disc whole above the card on a phone 320,
+"Back" whole in the window on a phone 320,
 360 and 390px wide,
-as the card opens and with the card scrolled under the disc,
-by its pixels and by what every point of it takes of a press;
-and the two other crosses that close a dialog,
+as the page opens and with the page scrolled under the bar;
+and the other ways out of a dialog that are drawn in that manner,
 each on a ground of its own.
 `e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
 Hidden:
@@ -2534,7 +2560,7 @@ a mouse on its way from the mark to a box that stands under a ruling's open Engl
 which arrives in the box,
 and one that rests on that way,
 the open note of a bird's page keeping off the page's bar at six sizes of the window from 320 to 1280px wide,
-with the cross leaving the card while the note is open,
+with "Back" leaving the card while the note is open,
 the open note of a ruling whose English text is open leaving "English original" its press near the bar at the same six sizes,
 the note closing when the page is scrolled until its mark is under the bar,
 on a ruling that is shown in translation and on one that is shown in English,
@@ -2552,18 +2578,18 @@ its sentences,
 the tint,
 the box inside the window and over none of the card's texts,
 and what each row hands to the form;
-the open box over none of the drawn card at four sizes of the window from 761 to 819px wide,
+the open box over none of the drawn card at four sizes of the window from 860 to 877px wide,
 where the column beside the card is narrower than the box;
-the open box over none of the plate's column at 1536×730 and at 1920×880,
-where that column is as wide as the box and the window too low for the box under its mark,
+the open box hanging under its mark at 1536×730 and at 1920×880,
+where the window is too low for the box under its mark,
 opened by a press,
 by the keyboard and under the mouse alone,
-with every link of the plate's credit taking a press;
-the box of a bonus card's dialog beside what holds the card's texts at 1536×730;
+over none of the plate and of the drawn card;
+the box of a bonus card's page hanging under its mark at 1536×730;
 the keyboard coming to the mark of a hummingbird's page in sight under the page's bar at 1536×730,
 on the page as the browser leaves it and on a page that stands with the mark half under the bar;
 the open box closing when the page is scrolled until its mark is under the page's bar,
-and the cross leaving the card after it;
+and "Back" leaving the card after it;
 no mark on a card that is printed throughout,
 none on a tile,
 and none on the build as it is;
@@ -2610,7 +2636,7 @@ of the results and of the solved page says that it is English,
 a bird's German name and a sentence the language has say nothing,
 the text to share has its one line of words in the language where the language has it,
 the tab's title has its words in the language and keeps its two names,
-the name of the cross of a guessed bird's card says that it is English,
+the word "Back" in the bar of a guessed bird's card says that it is English,
 and nothing once the language has its row,
 and nothing says which bird it is before the game is over (no request, the language file's included, not the address, the title or an event).
 `e2e/english-in-parts.spec.ts` opens one view of each part that says its texts through its component,
@@ -2964,7 +2990,7 @@ is drawn by the font of the names and asks for no script's font;
 a page in Japanese asks for its script's file once,
 and a visitor who has read the site in Japanese has the font when they come back without a connection;
 in Japanese no character of a tile,
-of a card's page with its folds open,
+of a card's page with its fold open,
 or of the open filter panel with the cookie question under it is left to a font of the device,
 which the look is held to on a tile whose lists of families leave Japanese to the device,
 and no text reaches sideways out of its box;
@@ -5492,9 +5518,9 @@ No language file of the site has such a text today, so no card of today's eleven
   On a bird's page that is after the appendix entry,
   at the end of `.how`;
   on a hummingbird's page,
-  which has no such part,
-  at the end of `.head`;
-  in a bonus card's dialog under the card's texts and before its rulings.
+  which has no appendix entry,
+  `.how` holds the mark alone;
+  on a bonus card's page it stands under the appendix entry and before the rulings.
   The box opens downward from there, over what follows the card's texts and over none of them.
   Under the card,
   the other place a line can be added,
@@ -5514,42 +5540,32 @@ No language file of the site has such a text today, so no card of today's eleven
   the box stands beside it,
   at the window's foot,
   beginning where the holder of the card's texts ends (`clear`),
-  and nothing moves:
-  a bonus card's dialog at 1280×800,
-  at 1000×800 and at 1536×730.
+  and nothing moves.
   **The room beside the mark is the box's only where no other part of the page stands there** (`freeBeside()` in `note-box.ts`).
   A part that stands with the holder of the card's texts, in what holds them both, and reaches into the box's width after that holder has that room, at whatever height it stands.
-  On the page of a bird that has a historical plate that part is the plate's column.
-  From 1456px of window the box's 440px fit after the column of the card's texts there,
-  and until 9 December 2026 a box that had no room under its mark stood in them,
+  Both rules were made for the page before its new look.
+  A bonus card's dialog had the room beside its mark, in the dialog's other half, and its box stood there at 1280×800, at 1000×800 and at 1536×730.
+  A bird's page had a column for its plate beside the column of the card's texts from 1200px,
+  and until 9 December 2026 a box that had no room under its mark stood in that column,
   over the plate and the plate's credit,
   whose link to the scan then took no press.
-  For the bird with four such texts that was every window up to 909px tall, and 1536×730 is one.
-  The box now hangs under its mark in such a window as it does in a narrower one,
-  48px before the plate's column,
-  and a press or the keyboard moves the page for it (below):
-  by 179px at 1536×730 and by 29px at 1920×880 for that bird.
-  The holder of a bonus card's texts stands alone in its half of the dialog, so that box stands beside its mark as it did.
-  There it stands in the dialog's other half:
-  over the empty room beside the carousel of compatible bonus cards,
-  and in a window narrower than 1400px over part of that carousel as well (190 of its 200px at 1000×800, 72 of its 256px at 1280×800),
-  which holds no control.
-  So does the box of a bird's page that has no plate's column,
-  in a window from 1960px wide that is too low for it under its mark:
-  after the column of the card's texts there is the sheet's own margin and then the window's ground beside the sheet,
-  and the box lies over nothing of the page.
+  **On a card's page as it is now nothing stands beside the column of the card's texts but the card** (see "The look of a card's page"):
+  the plate is in the page's second container,
+  a bonus card's page is laid out as a bird's,
+  and after the column come the container's edge and the ground beside the page.
+  So in every window that was tried the box hangs under its mark,
+  on a bonus card's page too,
+  and a press or the keyboard moves the page for it (below).
+  The room beside the mark is as wide as the box only in a window wider than about 2070px,
+  where the box would stand over the ground beside the page (worked out from the page's 1180px; not tried).
   Under its mark the box hangs back from the mark, its far edge at the mark's.
   **A box that is narrower than the window keeps to the column of the card's texts**:
   it begins no further back than the holder of those texts begins (`clear`),
   and is no wider than the window has room from there.
-  On a bird's page of two columns the drawn card stands beside that column, and the column is narrower than the box's 440px in a narrow window (351px at 761px, 409px at 819px).
-  Hung back from the mark by its whole width, the box lay over the card in a window of 761 to 819px, by 59px at 761px and by 10px at 810px.
-  It now begins where the column begins, and is 401px wide at 761px, 408px at 768px and 440px from 800px.
-  From 1200px the page of a bird that has a historical plate has a third column,
-  for the plate (see "A bird's page"),
-  and the column of the card's texts is narrower than the box once more,
-  from 1200 to 1223px (416px at 1200px).
-  There the box begins where the column begins as well and ends up to 24px past the column's end, in the 34px between that column and the plate's: at 1200px it ends 10px before the plate.
+  The drawn card stands beside that column from 860px, and the column is narrower than the box's 440px in a window of 860 to 877px (429px at 860px).
+  Hung back from the mark by its whole width, the box would lie over the card there.
+  It begins where the column begins, and ends past the column's end, in the container's own margin.
+  (Before the page's new look the card stood beside the column from 761px, and the box lay over the card in a window of 761 to 819px, by 59px at 761px, until it kept to the column.)
   A phone's box is as wide as the window lets it be and has no column to keep to: it is where it was.
   Where it has neither,
   a press or the keyboard's focus moves the page up by what the box lacks,
@@ -5557,16 +5573,22 @@ No language file of the site has such a text today, so no card of today's eleven
   and lends the scroller an empty element at its end for as long as the box is open,
   so that a page that ends too soon can be moved that far.
   Under the mouse alone nothing moves, and a box that would have less than 120px is not shown.
-  Measured on the build,
-  with the longest box there is (a bird with four such texts: 440 by 410px at 1280×800, 374 by 491px at 390×844):
+  `e2e/translation-note.spec.ts` holds it on the build,
+  with the longest box there is (a bird with four such texts):
   the box is whole and inside the window,
-  over none of the card's texts and not over the card's cross,
+  over none of the card's texts,
   on every kind of card at 1280×800,
   1000×800 and 390×844,
-  and over none of the drawn card at 761×800,
-  768×1024,
-  800×800 and 819×800 on a bird with three such texts,
+  and over none of the drawn card at 860×800,
+  864×1024,
+  870×800 and 877×800 on a bird with three such texts,
   on the bird with four and on a hummingbird.
+  **The mark stands lower on the page than it did**:
+  the card in words stands open above the appendix entry,
+  so the window has less room under the mark when the page opens,
+  a press moves the page for the box more often,
+  and under the mouse alone the box shows only where the window has its 120px under the mark (the tests bring the mark near the bar before they hover).
+  What follows was measured on the page before its new look, where the box was 440 by 410px at 1280×800 and 374 by 491px at 390×844.
   At 1280×800 and 1000×800 nothing moved for the four cards with one to three such texts;
   for the bird with four the page moved by 87 and 50px,
   and by 383 and 318px with the longest appendix entry of the card data in its place.
@@ -6418,11 +6440,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   The request goes on, and the part shows what it brings when it comes (see "The Fan art part of a bird's page").
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture, the pictures of the "Fan art" part and the species links, whose places are held.
   **What is under a closed fold is waited for too.**
-  The tiles and the power in words are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
-  A reader who opens the fold gets its rows whole.
-  `e2e/card-page.spec.ts` opens the fold at the end of each load of a bird with a power and requires every symbol of the power's row in the frame that first draws it,
-  no request for a symbol or a font after that,
-  and the row in its place some frames later.
+  On a phone the related rulings are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
+  A reader who opens the fold gets its rulings whole.
+  The card in words stands open, so its symbols are waited for like the card's own:
+  `e2e/card-page.spec.ts` requires every symbol of the power's tile on the page as it is first shown,
+  and no request for a symbol or a font after that.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
   The bird side is the one part that has none, because it is the last part of the sheet (see "The bird side of a bird's page").
   `e2e/card-page.spec.ts` holds the symbols back for one card,
@@ -6437,7 +6459,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   and then the faces the Polish words ask for:
   once the page is shown,
   no later frame may be without the sheet's content.
-  And it moves an open page to another card with the focus on the cross, which must keep it, and with the focus on a link of the sheet, after which it must be in the page.
+  And it moves an open page to another card with the focus on "Back", which must keep it, and with the focus on a link of the sheet, after which it must be in the page.
   It compares the place of every element before the links and after,
   because the browser's layout-shift entries are not enough alone:
   they leave out the first move of an element that was first drawn as the dialog began to fade in,
@@ -7783,45 +7805,32 @@ So:
   The power in words on a bird's page is on no picture: it is the last tile of the card in words, on the tiles' ground whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
   One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
-- **The cross that closes a bonus card has a ground of its own, because the dialog has none.**
-  A bonus card's dialog has no surface,
-  so its cross stands on whatever lies behind the dialog:
+- **What leaves a bonus card is "Back" in its page's bar, on a ground of its own.**
+  A bonus card's dialog had no surface,
+  and the cross that closed it stood on whatever lay behind the dialog:
   the dimmed list,
   a card's coloured band,
-  the site's background,
-  and on a desktop the corner of the carousel's title.
-  It was white at half strength: 1.54 to 1 over the dimmed search panel on a phone, and 1.04 to 1 where it lay over the carousel's title.
-  What can lie there runs from black to that title's paper with every brightness between, so no one colour is 3 to 1 on all of it.
-  The cross is white on a dark disc, which is the button itself (15 to 1, whatever is behind), and the disc has a white rim of 2px.
-  Where the ground is light the disc's face stands out from it by 3 to 1 or more,
-  and where it is dark the rim does;
-  the face alone on a dark ground is under 3 to 1,
-  and so is the rim alone on a light one.
-  That covers a ground of any brightness for as long as the face's luminance is 0.066 or less,
-  so the dialog's stylesheet also sets how strong the layer is that Material lays over a button under the pointer,
-  the keyboard and a press.
-  Under a press, the strongest of the three, the cross is 9.8 to 1 on the face and the disc 3.15 to 1 on the grey that suits it least.
-  The disc is 48px where it was,
-  and 44px below 600px,
-  2px from the window's corner,
-  where the box was 40px;
-  it is above the card (`z-index`),
-  which it reaches a few pixels into on a screen narrower than about 360px,
-  and whose edge passes under it once the card is scrolled,
-  on every phone from 320 to 390px wide (7px of the disc at 390px).
-  The keyboard shows on it as a rim of 5px, drawn inside the disc, so that the pane cannot cut it off.
-  `e2e/bonus-card-cross.spec.ts` reads these from the pixels:
-  the cross on its disc and the disc on what lies round it,
+  the site's background.
+  No one colour is 3 to 1 on all of that, so the cross was white on a dark disc with a white rim.
+  A bonus card opens as a page now, with the bar every card's page has (see "The look of a card's page"), and the cross is gone with the dialog.
+  The bar is opaque, so "Back" stands on the bar whatever the list behind it shows:
+  its word is 11.9 to 1 on its fill,
+  its edge 4.25 to 1 on the bar,
+  and the ring the keyboard shows round it 6.09 to 1 on the bar (read from the pixels on 11 Dec 2026).
+  It is 44px high.
+  `e2e/bonus-card-cross.spec.ts` reads these from the pixels,
+  with the list behind the page at several places:
+  the word on its fill and the edge on the bar round it,
   left alone,
   under the pointer,
   under a press and with the keyboard on it,
-  and the disc whole above the card.
-  Of its size it holds 42px or more each way, inside the window.
-  Of the site's other dialogs two draw a cross,
+  and "Back" whole in the window above the page that scrolls under the bar,
+  on phones 320, 360 and 390px wide.
+  Its last test holds the other ways out of a dialog that are drawn in that manner,
   each on a ground of its own:
-  the rules question page (the same symbol, `#666666` on the page's paper, 5.3 to 1) and a bird's page (a character in the page's ink on its bar, 9.2 to 1);
-  the others close with the word "Close",
-  and the same spec holds the two.
+  "Back" of a bird's page,
+  and the cross of the rules question page while the site has that page (`#666666` on the page's paper, 5.3 to 1);
+  the other dialogs close with the word "Close".
 - **The reader follows a text's ancestors only.**
   A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
 

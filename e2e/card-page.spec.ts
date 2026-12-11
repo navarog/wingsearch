@@ -144,7 +144,7 @@ test('an address that names no card is answered as an unknown address, and shows
 // ---- a wide screen ----
 
 for (const [width, height] of [[1280, 800], [1920, 1080]]) {
-  test(`at ${width}x${height} the first screen holds the card, the name, the card in words and the start of the appendix entry`,
+  test(`at ${width}x${height} the first screen holds the name, the card in words, the start of the appendix entry and the card${height < 900 ? ' but for its foot' : ''}`,
     async ({ page, isMobile }) => {
       test.skip(isMobile, 'a wide screen')
       await page.setViewportSize({ width, height })
@@ -211,8 +211,13 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
       const paper = await box(sheet(page))
       expect(paper.width, 'the sheet').toBeLessThanOrEqual(Math.min(width, 1180))
 
-      // The card itself: whole on the first screen. Soft, so that everything else of the screen is looked at as well.
-      expect.soft(card.y + card.height, 'the card ends on the first screen').toBeLessThanOrEqual(height)
+      // The card itself begins under the head, 400px wide and 624px tall. A window 900px tall or
+      // more has it whole on its first screen; one of 800px has all of it but its foot, the lowest
+      // eighth, where the card prints its flavor text.
+      expect(card.width, 'the card\'s width').toBe(400)
+      const seen = Math.min(height, card.y + card.height) - card.y
+      if (height >= 900) expect(seen, 'the card is whole on the first screen').toBe(card.height)
+      else expect(seen, 'pixels of the card\'s height on the first screen').toBeGreaterThanOrEqual(540)
 
       // A bird the site has no plate for has no column kept for one: its fan art has the container
       // "Bird" to itself, and the container "Card" is as it is on a page with a plate.

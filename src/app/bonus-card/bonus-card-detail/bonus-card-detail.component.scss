@@ -33,7 +33,7 @@ $measure: 540px;
 
 .carousel {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(168px, max(140px, calc(50% - var(--ws-s2)))), 1fr));
     gap: var(--ws-s5) var(--ws-s4);
     margin: 10px 0 0;
     padding: 0;
@@ -48,7 +48,7 @@ $measure: 540px;
     aspect-ratio: 400 / 624;
     // The bonus card is a size container, which reports no size of its own: nothing may shrink the box.
     flex-shrink: 0;
-    border-radius: 3.9% / 2.5%;
+    border-radius: var(--ws-r-card);
     overflow: hidden;
     background-color: var(--ws-print-paper);
     outline: 1.5px solid var(--ws-line);

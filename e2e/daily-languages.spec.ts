@@ -159,13 +159,13 @@ test(marked, async ({ page, context, baseURL }) => {
   // A guessed bird's card, opened over the puzzle: its bar has one way out, "Back", which does not
   // name the puzzle. The word is a row the language lacks, and says that it is English.
   await rows(page).first().locator('button.open').click()
-  const cross = page.locator('.card-page-panel app-card-page-bar button.back')
+  const back = page.locator('.card-page-panel app-card-page-bar button.back')
   await expect(page.locator('.card-page-panel app-card-page-bar button')).toHaveText(['Back', 'Card', 'Bird'])
   await expect(page.locator('.card-page-panel app-card-page-bar')).not.toContainText('Birdle')
-  await expect(cross).toHaveText('Back')
-  await expect(cross).toHaveAttribute('lang', 'en')
-  await expect(cross).toHaveAttribute('dir', 'ltr')
-  await cross.click()
+  await expect(back).toHaveText('Back')
+  await expect(back).toHaveAttribute('lang', 'en')
+  await expect(back).toHaveAttribute('dir', 'ltr')
+  await back.click()
   await expect(page.locator('.card-page-panel')).toHaveCount(0)
 
   // The results.
@@ -233,10 +233,10 @@ test('a sentence of the puzzle the language has is shown in it and is not called
 
   // The way out of a guessed bird's card has its word in the language, and is not called English.
   await rows(page).first().locator('button.open').click()
-  const cross = page.locator('.card-page-panel app-card-page-bar button.back')
-  await expect(cross).toHaveText('Zurück')
-  await expect(cross).not.toHaveAttribute('lang')
-  await cross.click()
+  const back = page.locator('.card-page-panel app-card-page-bar button.back')
+  await expect(back).toHaveText('Zurück')
+  await expect(back).not.toHaveAttribute('lang')
+  await back.click()
   await expect(page.locator('.card-page-panel')).toHaveCount(0)
 
   await page.locator('button.hint').click()
