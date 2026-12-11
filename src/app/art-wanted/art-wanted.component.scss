@@ -57,7 +57,7 @@ $link: #33627a;
     background-color: #ffffff;
     box-shadow: 0 1px 4px rgba(40, 30, 20, 0.25);
     color: $link;
-    font-family: Jost, sans-serif;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
     // 4.2% of the card's height (the room is 23% of it), and never under 11px: where a card is
     // small the words go onto more lines, and the sign keeps its size for a mouse or a finger.
     font-size: clamp(11px, 18.26cqh, 16px);
