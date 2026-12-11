@@ -529,7 +529,8 @@ test('the button that fetches a language\'s texts as a spreadsheet says its name
       expect(whole, `${part} in ${each.url}`).not.toContain(part.toLowerCase())
   }
   // What the page load said of the language is the language's own name, as before there was a button.
-  expect(told.uses().filter(name => name.startsWith('language-'))).toEqual([member('language-shown', code), 'language-opened', SHEET])
+  // (Sorted: the language leaves when its words are on the page, which is before the picker is opened or after it.)
+  expect(told.uses().filter(name => name.startsWith('language-')).sort()).toEqual([member('language-shown', code), 'language-opened', SHEET].sort())
   await expectOnlyNames(told)
   await leave(told)
 })
