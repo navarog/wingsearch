@@ -2783,10 +2783,11 @@ the maps on either screen and the late credit in a language on the phone,
 so they were slow by the number of those tests and get shorter with more shards,
 as the cuts fall;
 the fourth held the desktop tests of `e2e/plate-large.spec.ts` and of the files beside it in the list.
-The list of 10 Dec 2026, with 568 birds, has 5,360 tests where the list before it had 4,564.
-By one machine's times of a run of it the slowest of thirty-eight shards takes 17.9 minutes of tests on that machine and about 25 by that most,
+By one machine's times of a run of the list of 10 Dec 2026,
+with 568 birds,
+the slowest of thirty-eight shards takes 17.9 minutes of tests on that machine and about 25 by that most,
 with fourteen more shards over 10:
-it holds 141 tests of the maps on the phone and nothing else.
+it holds tests of the maps on the phone and nothing else.
 The slowest of a hundred and forty,
 by the runner's own cut,
 takes 7.2 minutes on that machine and 9.4 by that most,
@@ -2797,13 +2798,8 @@ two at a time:
 it gets shorter with more shards,
 as the cuts fall,
 and cut plainly it comes to 10 minutes by that most with a hundred and thirty shards and under 10 with a hundred and thirty-six.
-The list of 11 Dec 2026 has 6,014 tests,
-where the list without the pages of the 176 birds has 4,894:
-the pages bring 828,
-and a cut of tests of `e2e/bird-side.spec.ts` brought 292,
-most of them tests of the maps at the phone's size,
-which hold four maps a test.
-By one machine's times of runs of 10 and 11 Dec 2026 the slowest of a hundred and forty shards,
+A cut of tests of `e2e/bird-side.spec.ts` made the list about a twentieth longer again on 11 Dec 2026, most of what it brought being tests of the maps at the phone's size, which hold four maps a test.
+By one machine's times of runs of 10 and 11 Dec 2026 the slowest of a hundred and forty shards of that list,
 by the runner's own cut,
 takes 6.7 minutes of tests on that machine and 8.7 by that most,
 with two more shards over 8 and sixty-six under 3,

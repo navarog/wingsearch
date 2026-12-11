@@ -1196,9 +1196,9 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)'
 //
 // The two sizes have a number of their own because they pull apart. At the phone's size a picture has
 // about five times the pixels, and the measure takes that much longer: with five maps a test, the
-// phone's 114 tests took 15 to 29 s in one run and 18 to 32 s in the next, three of them half a minute
+// phone's tests took 15 to 29 s in one run and 18 to 32 s in the next, three of them half a minute
 // and more (10 and 11 Dec 2026, a busy machine at four workers), where the desktop's took 10 to 23 s.
-// With four maps a test the phone's 142 tests took 13 to 27 s, 18 in the middle where five took 21 and
+// With four maps a test the phone's tests took 13 to 27 s, 18 in the middle where five took 21 and
 // 24 (11 Dec 2026, the same machine). The floors below are the desktop's matter, where a map has a
 // fifth of the pixels, and there fewer maps a test would cost more than they save: of the orders the
 // birds could stand in, one in ten has a test under a floor with five maps a test and one in three with

@@ -3541,10 +3541,10 @@ More maps a test make that rarer and every such test longer: with seven a test i
 Fewer make it commoner: with four a test at the desktop's size it is one order in three.
 **The two sizes have a number of maps a test each, because they pull apart.**
 At the phone's size a picture has about five times the pixels and the measure takes that much longer:
-with five maps a test the phone's 114 tests took 15 to 29 s in one run and 18 to 32 s in the next,
+with five maps a test the phone's tests took 15 to 29 s in one run and 18 to 32 s in the next,
 three of them half a minute and more (10 and 11 Dec 2026, a busy machine at four workers),
 where the desktop's took 10 to 23 s.
-So the phone has four maps a test, 142 tests that took 13 to 27 s on that machine and 18 in the middle, and the desktop, where the floors are near, keeps five.
+So the phone has four maps a test, which took 13 to 27 s on that machine and 18 in the middle, and the desktop, where the floors are near, keeps five.
 Both sizes' tests are in the list of either screen, and a test is skipped on the screen it is not for.
 The maps are dealt evenly so that no test is what the fives leave over.
 Cut into plain fives, the last test held the last one, two or three maps of the index, and the index ends with the Silvereye's map, which has a third of a floor alone.
@@ -3644,7 +3644,9 @@ with the sightings alone.
 The part has come to the Robin's page since,
 so the test of a card without the part shows the site without the Robin's entry in its list of the cards that have it:
 `withoutItsPart()` answers the request for the site's script with the script as the build made it but for that entry,
-and the test fails where the entry is not found exactly once.
+and a test fails where the entry is not found exactly once for a page that is loaded.
+Those are the test of a card without the part and the three that also look at that card's frame: the lines of its map, the two narrow widths, and the band over a made-up map.
+Each holds the frame to standing alone, with no chip, no arrow and no part around it.
 What is held:
 that a bird of eight hexagons has both views with the sightings first and one of seven or three has no chip,
 no arrow and no second map,
@@ -3952,14 +3954,14 @@ a few among the tests a bird,
 would do more than more shards:
 by the same times the slowest of thirty-eight would then have taken about 13 minutes by that most,
 of forty-eight 11 and of sixty 9 and a half.
-With 568 birds the list is a sixth longer again: 5,360 tests, where the list had 4,564 before the pages of 176 more birds came.
-The tests of `bird-side.spec.ts` were 1,325 on each screen in that list, where they had been 945.
+With 568 birds the list is a sixth longer again.
+The tests of `bird-side.spec.ts` on each screen are two fifths more in that list than they had been.
 One machine's times of a run of that list on 10 Dec 2026 (four at a time, on a busy machine) come to 464 minutes of tests in all, 98 of them this file's on the desktop and 164 on the phone.
 Laid on the runner's own cut into thirty-eight (`npx playwright test --list --shard=k/38 --workers=2`, the workflow's two workers) and played two at a time,
 they make the slowest shard 17.9 minutes of tests on that machine and about 25 by that most,
 with fourteen more shards over 10 by it.
-That shard holds 141 tests of the maps on the phone and nothing else.
-Such a test takes 15 to 29 seconds on that machine, 21 in the middle, and 1.3 times as long by that most, so ten minutes hold about 43 of them, two at a time.
+That shard holds tests of the maps on the phone and nothing else.
+Such a test takes 15 to 29 seconds on that machine, 21 in the middle, and 1.3 times as long by that most, and a shard runs two at a time, so such a shard is as long as its tests are many.
 Cut plainly into other numbers of shards,
 the same times make the slowest of forty-eight about 19 minutes by that most,
 of sixty 21,
@@ -3972,7 +3974,6 @@ and of a hundred and forty-four 10 again and of a hundred and forty-six 11,
 where a shard of `every-card.spec.ts` on the desktop is the slowest.
 So the shards are a hundred and forty.
 By the runner's own cut the slowest of them takes 7.2 minutes of tests on that machine and 9.4 by that most:
-a shard has 38 to 41 tests,
 three more shards are over 8 by that most (two more of the maps on the phone, with 8.6 and 8.5, and one of `every-card.spec.ts` on the desktop, with 8.1),
 and a hundred are under 3.
 No run of the workflow has timed that list.
@@ -3981,17 +3982,13 @@ With twenty machines at once the last of a hundred and forty would end about 31 
 with a machine for each,
 about 10 and a half minutes after it and about 26.
 Whether GitHub gives the repository that many machines at once was not checked.
-The list of 11 Dec 2026 has 6,014 tests,
-where the list without the pages of the 176 birds has 4,894:
-the pages bring 828,
-and 292 came when tests of `bird-side.spec.ts` were cut (the maps at the phone's size to a test for every four birds, and the reader's text at 20px and the contrast to a test a bird).
-The tests of `bird-side.spec.ts` are 1,494 in the list of each screen,
-of which the 142 of the maps at the phone's size are skipped on the desktop and the 114 of the maps at the desktop's size on the phone.
+The list of 11 Dec 2026 is about a twentieth longer again,
+by a cut of tests of `bird-side.spec.ts` (the maps at the phone's size to a test for every four birds, and the reader's text at 20px and the contrast to a test a bird).
+The maps' tests of both sizes are in the list of each screen, where those of the phone's size are skipped on the desktop and those of the desktop's size on the phone.
 One machine's times of runs of 10 and 11 Dec 2026 (four at a time, on a busy machine) come to 503 minutes of tests in all, 117 of them this file's on the desktop and 175 on the phone.
 Laid on the runner's own cut into a hundred and forty and played two at a time,
 they make the slowest shard 6.7 minutes of tests on that machine and 8.7 by that most,
 a shard of this file's tests on the phone:
-a shard has 42 to 46 tests,
 two more shards are over 8 by that most (one more of this file's tests on the phone, with 8.4, and one of `every-card.spec.ts` on the desktop, just over 8),
 and sixty-six are under 3.
 Cut plainly, the same times make the slowest of thirty-eight about 21 minutes by that most, of a hundred 12, of a hundred and twenty 10 and of a hundred and thirty 9.

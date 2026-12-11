@@ -242,27 +242,25 @@ jobs:
   # sixty 9 and a half.
   #
   # A hundred and forty for the list of 10 Dec 2026 with 568 birds, which is a sixth longer
-  # again: 5,360 tests, where the list before it had 4,564. One machine's times of a run of
-  # that list, laid on the runner's own cut and played the same way, make the slowest of
-  # thirty-eight shards 17.9 minutes of tests on that machine and about 25 by that most, with
-  # fourteen more shards over 10 by it. It holds tests of the maps on the phone and nothing
-  # else, 141 of them: such a test takes about 21 seconds on that machine and 27 by that most,
-  # so ten minutes hold about 43 of them, two at a time. By the same times, cut plainly, the
-  # slowest of forty-eight takes about 19 minutes by that most, of sixty 21, of seventy-six 17,
-  # of a hundred 13, of a hundred and twenty 11 and of a hundred and thirty 10. Of a hundred
-  # and forty, by the runner's own cut, it takes 7.2 minutes on that machine and 9.4 by that
-  # most: a shard has 38 to 41 tests, three more shards are over 8 by that most (two more of
-  # the maps on the phone, and one of e2e/every-card.spec.ts on the desktop, with 8.1) and a
-  # hundred are under 3. No run of the workflow has timed that list.
+  # again. One machine's times of a run of that list, laid on the runner's own cut and played
+  # the same way, make the slowest of thirty-eight shards 17.9 minutes of tests on that machine
+  # and about 25 by that most, with fourteen more shards over 10 by it. It holds tests of the
+  # maps on the phone and nothing else: such a test takes about 21 seconds on that machine and
+  # 27 by that most, and a shard runs two at a time, so such a shard is as long as its tests are
+  # many. By the same times, cut plainly, the slowest of forty-eight takes about 19 minutes by
+  # that most, of sixty 21, of seventy-six 17, of a hundred 13, of a hundred and twenty 11 and
+  # of a hundred and thirty 10. Of a hundred and forty, by the runner's own cut, it takes 7.2
+  # minutes on that machine and 9.4 by that most: three more shards are over 8 by that most (two
+  # more of the maps on the phone, and one of e2e/every-card.spec.ts on the desktop, with 8.1)
+  # and a hundred are under 3. No run of the workflow has timed that list.
   #
-  # The list of 11 Dec 2026 has 6,014 tests, where the list without the pages of the 176 birds
-  # has 4,894: the pages bring 828, and 292 came when the maps' tests at the phone's size were
-  # cut to four maps a test and two more tests of e2e/bird-side.spec.ts to a test a bird. One
-  # machine's times of runs of 10 and 11 Dec 2026, laid on the runner's own cut into a hundred
-  # and forty, make the slowest shard 6.7 minutes of tests on that machine and 8.7 by that
-  # most (tests of e2e/bird-side.spec.ts on the phone): a shard has 42 to 46 tests, two more
-  # shards are over 8 by that most and sixty-six are under 3. No run of the workflow has timed
-  # that list either.
+  # The list of 11 Dec 2026 is about a twentieth longer again: the maps' tests at the phone's
+  # size were cut to four maps a test and two more tests of e2e/bird-side.spec.ts to a test a
+  # bird. One machine's times of runs of 10 and 11 Dec 2026, laid on the runner's own cut of
+  # that list into a hundred and forty, make the slowest shard 6.7 minutes of tests on that
+  # machine and 8.7 by that most (tests of e2e/bird-side.spec.ts on the phone): two more shards
+  # are over 8 by that most and sixty-six are under 3. No run of the workflow has timed that
+  # list either.
   #
   # The limit is for a stuck run, not for a slow machine or a suite that has grown: it is about
   # four times the 8 to 10 and a half minutes expected for the slowest job (its tests and about
