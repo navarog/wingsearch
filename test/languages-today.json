@@ -10,7 +10,7 @@
   "languages": {
     "da": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Tomtit (card 543) takes two lines over the card's native name and leaves the name plate" },
     "de": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate" },
-    "es": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page" },
+    "es": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page, and the names of Black Robin (card 523), Red-Crowned Parakeet (card 536) and Shore Plover (card 538), with the bonus cards' symbols that Spanish prints after a name, take two lines over the cards' native names and leave their name plates" },
     "fr": { "firstVisit": "english", "machineTexts": false },
     "ja": { "firstVisit": "english", "machineTexts": false },
     "lt": { "firstVisit": "english", "machineTexts": false },

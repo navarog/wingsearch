@@ -4286,7 +4286,13 @@ The other languages, in the order of the list:
   so a browser that asks for it gets the English site and no line;
   its files hold a machine's texts beside the printed ones,
   and it has a rulings file.
-  Its count of English card texts would make it shipped, and it is held back: the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page.
+  Its count of English card texts would make it shipped,
+  and it is held back:
+  the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page,
+  and the names of Black Robin (card 523),
+  Red-Crowned Parakeet (card 536) and Shore Plover (card 538),
+  with the bonus cards' symbols that Spanish prints after a name,
+  take two lines over the cards' native names and leave their name plates.
 - French (`fr`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
 - Japanese (`ja`):
   only listed,
